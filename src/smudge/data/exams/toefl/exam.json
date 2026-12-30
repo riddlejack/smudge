@@ -1,0 +1,165 @@
+{
+  "id": "toefl",
+  "name": "TOEFL iBT",
+  "full_name": "Test of English as a Foreign Language (internet-based)",
+  "group": "College",
+  "aliases": [
+    "english test",
+    "toefl",
+    "esl",
+    "ets"
+  ],
+  "status": "outline",
+  "edition": {
+    "year": "2026",
+    "checked": "2026-12-22",
+    "from": "2026-01-21"
+  },
+  "body": {
+    "name": "ETS",
+    "url": "https://www.ets.org/toefl"
+  },
+  "knowledge": false,
+  "scale": {
+    "kind": "points",
+    "min": 1,
+    "max": 6,
+    "unit": "score in half-point steps",
+    "shown": "Since January 21, 2026, each section and the total are scored 1 to 6 in half points. For two years reports also show a comparable 0 to 120 total. This app shows only your own accuracy and never turns it into a TOEFL score.",
+    "scored_questions": 120
+  },
+  "sections": [
+    {
+      "id": "reading",
+      "name": "Reading",
+      "short": "Reading",
+      "scored_sections": 1,
+      "questions_per_section": 50,
+      "scored_questions_per_test": 50,
+      "minutes": 30,
+      "seconds_per_question": 36,
+      "blocks": [
+        {
+          "name": "Reading",
+          "questions": 50,
+          "minutes": 30
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "name": "Listening",
+      "short": "Listening",
+      "scored_sections": 1,
+      "questions_per_section": 47,
+      "scored_questions_per_test": 47,
+      "minutes": 29,
+      "seconds_per_question": 37,
+      "blocks": [
+        {
+          "name": "Listening",
+          "questions": 47,
+          "minutes": 29
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Writing",
+      "short": "Writing",
+      "scored_sections": 1,
+      "questions_per_section": 12,
+      "scored_questions_per_test": 12,
+      "minutes": 23,
+      "seconds_per_question": 115,
+      "blocks": [
+        {
+          "name": "Writing",
+          "questions": 12,
+          "minutes": 23
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "name": "Speaking",
+      "short": "Speaking",
+      "scored_sections": 1,
+      "questions_per_section": 11,
+      "scored_questions_per_test": 11,
+      "minutes": 8,
+      "seconds_per_question": 44,
+      "blocks": [
+        {
+          "name": "Speaking",
+          "questions": 11,
+          "minutes": 8
+        }
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Reading",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Listening",
+      "minutes": 29
+    },
+    {
+      "kind": "section",
+      "label": "Writing",
+      "minutes": 23
+    },
+    {
+      "kind": "section",
+      "label": "Speaking",
+      "minutes": 8
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Reading questions",
+      "here": "partly",
+      "note": "Passages with choice questions can be shown. Filling in missing letters cannot."
+    },
+    {
+      "name": "Listening questions",
+      "here": "no",
+      "note": "There is no audio here."
+    },
+    {
+      "name": "Writing tasks",
+      "here": "no",
+      "note": "This app cannot grade writing."
+    },
+    {
+      "name": "Speaking tasks",
+      "here": "no",
+      "note": "This app cannot record or grade speech."
+    }
+  ],
+  "missing": [
+    "There are no Smudge questions for this exam yet. This is the outline only: log practice you do elsewhere.",
+    "Only part of the reading section could be practiced here.",
+    "The test adapts, so its time and number of items vary."
+  ],
+  "links": [
+    {
+      "name": "TOEFL iBT content",
+      "what": "ETS's description of each task, with links to practice",
+      "url": "https://www.ets.org/toefl/test-takers/ibt/about/content.html"
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 90
+}

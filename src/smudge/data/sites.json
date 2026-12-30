@@ -1,0 +1,2971 @@
+{
+ "checked": "2026-12-22",
+ "sites": [
+  {
+   "id": "lawhub",
+   "name": "LSAC LawHub",
+   "url": "https://app.lawhub.org",
+   "exams": [
+    "lsat"
+   ],
+   "kind": "official",
+   "ways": [
+    "file",
+    "paste",
+    "type"
+   ],
+   "why": "LSAC limits automated reading, so there is no button for it. Its own report comes across.",
+   "steps": [
+    "Open the PrepTest in LawHub and choose View History, then Report.",
+    "Choose Print Report (PDF). Put the test number and date in the file name.",
+    "Drop the file here."
+   ],
+   "comes": [
+    "Each question number, your answer, right or wrong, time, type and level, when the report has the detailed table"
+   ],
+   "missing": [
+    "The right answer",
+    "Drill sets, as far as we know"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.lsac.org/about/lsac-policies/terms-conditions-use",
+     "quote": "use any robot, spider, scraper, or other automated means or interface not provided by us to access the Website or extract data",
+     "updated": "April 4, 2025",
+     "automated": "forbidden",
+     "own_extension": "unclear",
+     "read": true,
+     "note": "The ban is qualified: it applies to use 'in a way that interferes with or is inconsistent with the intended operation of the Website', as LSAC decides. LawHub's own terms (https://www.lawhub.org/terms-and-conditions, no date shown) were also read and have no robot or scraping clause; they ban unauthorized reproduction of content."
+    }
+   ],
+   "gets": [
+    {
+     "what": "PrepTest score report, printable PDF",
+     "form": "pdf",
+     "fields": [
+      "score"
+     ],
+     "looks": "Site text: the Report tab shows 'an overview of each section'; 'Print Report (PDF)' opens a printable PDF in a new window. LSAC does not list the fields.",
+     "evidence": "https://www.lawhub.org/frequently-asked-questions/the-lsat",
+     "evidence_date": "2025-02-27",
+     "certainty": "site says so"
+    },
+    {
+     "what": "Question table inside the detailed score report",
+     "form": "pdf",
+     "fields": [
+      "given",
+      "correct",
+      "time",
+      "date",
+      "topic",
+      "difficulty",
+      "score",
+      "question_ref"
+     ],
+     "looks": "Header reads '# Response Subtype Difficulty Total Question Time', one table per 'Section N'. Row shape: question number, letter A-E, subtype, 'Level 1' style difficulty, time such as '1m 24s'. Right or wrong is only a coloured mark (teal right, orange wrong), not a word, so text copied from the PDF loses it. First page has 'Scaled Score: NNN'. Test number and date are taken from the PDF title or file name. From the parser of an open-source tool calibrated on real reports.",
+     "evidence": "https://github.com/Bakar404/lsat-tracker",
+     "evidence_date": "2026-11-09",
+     "certainty": "third party"
+    },
+    {
+     "what": "Conflicting account of the same report",
+     "form": "pdf",
+     "fields": [
+      "given",
+      "correct",
+      "score",
+      "question_ref"
+     ],
+     "looks": "LSAT Lens says the report has NO question types and NO per-question time, only your answer, the correct answer and right/wrong. Probably a simpler view or older version (inferred). An importer must cope with both.",
+     "evidence": "https://www.lsatlens.store/lawhub-score-report",
+     "evidence_date": "2026-09-03",
+     "certainty": "third party"
+    }
+   ]
+  },
+  {
+   "id": "7sage",
+   "name": "7Sage",
+   "url": "https://7sage.com",
+   "exams": [
+    "lsat"
+   ],
+   "kind": "paid",
+   "ways": [
+    "paste",
+    "extension",
+    "shots",
+    "type"
+   ],
+   "why": null,
+   "steps": [
+    "Open Analytics and show the list of questions.",
+    "Select the list, copy it, and paste it here."
+   ],
+   "comes": [
+    "Right or wrong, topic, difficulty and time for each question on the page"
+   ],
+   "missing": [
+    "The date, unless the page shows it: you add it"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://7sage.com/pages/subscriptions-terms-of-service",
+     "quote": "None of the material may be copied, reproduced, distributed, republished, downloaded, displayed, posted or transmitted in any form or by any means",
+     "updated": null,
+     "automated": "silent",
+     "own_extension": "not addressed",
+     "read": true,
+     "note": "No robot, scraping, automation or extension clause. This quote is the general copying ban ('without the prior written permission of 7Sage'). Terms add that 7Sage does not feed licensed LSAT material to third-party AI, following LSAC policy."
+    }
+   ],
+   "gets": [
+    {
+     "what": "PrepTest or problem set results page",
+     "form": "page",
+     "fields": [
+      "given",
+      "correct",
+      "time",
+      "topic",
+      "difficulty",
+      "question_ref"
+     ],
+     "looks": "Staff description of the older site: per question 'Timing, Answer Choices, Curve, Difficulty, and Priority'. Actual time sits beside a target time; answer choices A-E carry percentages and average scores of other users. Your pick and right/wrong are implied by the page, not described in words. Current layout not confirmed.",
+     "evidence": "https://7sage.com/discussion/31801/problem-set-review-results-analytics",
+     "evidence_date": "2020-06-25",
+     "certainty": "site says so"
+    },
+    {
+     "what": "Analytics, question table",
+     "form": "page",
+     "fields": [
+      "given",
+      "question_ref"
+     ],
+     "looks": "Sortable 'Your Answer' column; a second click groups the misses. Old interface. Read only as a search extract; the page itself was blocked.",
+     "evidence": "https://www.7sage.com/forums/discussion/comment/161812/",
+     "evidence_date": null,
+     "certainty": "third party"
+    },
+    {
+     "what": "Export",
+     "form": "none",
+     "fields": [],
+     "looks": "No export found on any public page. Staff say 7Sage cannot import other sites' tests automatically either; answers are typed on a paper-style sheet.",
+     "evidence": "https://7sage.com/discussion/46769/how-to-add-lsac-pt-to-7sage-analytics",
+     "evidence_date": "2025-05-23",
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "lsat-demon",
+   "name": "LSAT Demon",
+   "url": "https://lsatdemon.com",
+   "exams": [
+    "lsat"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms ban copying its pages, by hand or by software. Type your totals.",
+   "steps": [
+    "Open your performance page.",
+    "Type right and total for each question type."
+   ],
+   "comes": [
+    "Right and total for each topic"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://lsatdemon.com/terms",
+     "quote": "Use any robot, spider, or other automatic device, process, or means to access the Website for any purpose, including monitoring or copying any of the material",
+     "updated": "September 29, 2026",
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": "The next line also bans 'any manual process to monitor or copy any of the material'. So keep to the student's own totals, never question content."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Dashboard and Question Types stats",
+     "form": "page",
+     "fields": [
+      "topic",
+      "score"
+     ],
+     "looks": "Totals only as documented: Score range (last five timed tests), Variance, Accuracy, LR and RC Mastery, Time Split (time on questions got right, got wrong, and review), Study Quality rated Great/Good/Okay/Meh, Test Progress. Accuracy per question type, split into timed practice and drilling. Drill accuracy leaves out questions above your level, so it is not a plain percent correct.",
+     "evidence": "https://lsatdemon.com/resources/frequently-asked-questions/what-do-my-lsat-demon-stats-mean",
+     "evidence_date": "2026-10-28",
+     "certainty": "site says so"
+    },
+    {
+     "what": "Test Import (into Demon, not out)",
+     "form": "none",
+     "fields": [],
+     "looks": "Brings LawHub sections and tests in. No export described.",
+     "evidence": "https://lsatdemon.com/resources/Features/test-import",
+     "evidence_date": "2026-02-13",
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "lsat-lab",
+   "name": "LSAT Lab",
+   "url": "https://www.lsatlab.com",
+   "exams": [
+    "lsat"
+   ],
+   "kind": "paid",
+   "ways": [
+    "paste",
+    "type"
+   ],
+   "why": "Its terms ban scripts, and ban giving LSAT questions to an AI. Copy your results only.",
+   "steps": [
+    "Open your analytics.",
+    "Copy the results, not the questions, and paste them here."
+   ],
+   "comes": [
+    "What the page lists about your answers"
+   ],
+   "missing": [
+    "We have not confirmed what its results page lists"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.lsatlab.com/terms-of-service",
+     "quote": "use automated tools (bots, crawlers, scripts) to access the Service or collect data from it",
+     "updated": "December 15, 2026",
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": "Also: 'You may print or save reasonable portions of content for your own personal study.' It bans putting official LSAT questions or passages into any third-party AI tool, so a screenshot showing question text must not go to an AI reader. It also bans using content to build a competing product or dataset."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Analytics",
+     "form": "page",
+     "fields": [],
+     "looks": "Home page claims '200+ parameters per question - from timing to question-type accuracy' and that you can analyse a test you already took. No fields or layout published: not confirmed.",
+     "evidence": "https://www.lsatlab.com/",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "blueprint",
+   "name": "Blueprint Prep",
+   "url": "https://blueprintprep.com/lsat",
+   "exams": [
+    "lsat",
+    "mcat"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms ban any method of gathering data from its pages. Type your totals.",
+   "steps": [
+    "Open your analytics before you reset any set: a reset erases it.",
+    "Type right and total for each topic."
+   ],
+   "comes": [
+    "Right and total for each topic. Test scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://blueprintprep.com/terms-of-use",
+     "quote": "use any robot, spider, scraper or other automated means to access the Blueprint’s online program resources",
+     "updated": "January 1, 2021",
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": "A separate line bans 'any data mining, data gathering or extraction method', which reaches an extension that reads results."
+    },
+    {
+     "url": "https://blueprintprep.com/terms-of-use",
+     "quote": "use any robot, spider, scraper or other automated means to access the Blueprint’s online program resources",
+     "updated": "January 1, 2021",
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": "The same sentence goes on to ban \"any data mining, data gathering or extraction method\", which covers an extension pulling results. Archiving and downloading are banned too."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Exam Score Report",
+     "form": "page",
+     "fields": [
+      "correct",
+      "time",
+      "topic",
+      "score",
+      "question_ref"
+     ],
+     "looks": "Help centre: detailed analytics 'including timing on each question'; accuracy percentages and question-type analytics. Aggregate page covers exams, sections and Qbank with a calendar date filter, plus 'Questions Where You Changed Your Answer' and 'Bookmarked Questions' (correct, unanswered, incorrect).",
+     "evidence": "https://help.blueprintprep.com/en/articles/9757728-mcat-lsat-account-analytics",
+     "evidence_date": "2024-09-09",
+     "certainty": "site says so"
+    },
+    {
+     "what": "Older answered-question table",
+     "form": "page",
+     "fields": [
+      "time",
+      "topic",
+      "difficulty"
+     ],
+     "looks": "Rows pair type and difficulty with a target time and how far you were from it: green faster, red slower. May be the old interface. Read only as a search extract; the page itself was blocked.",
+     "evidence": "https://help.blueprintlsat.com/en/articles/679834-what-analytics-are-available-on-my-answered-lsat-questions",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Reset warning",
+     "form": "none",
+     "fields": [],
+     "looks": "'Once reset, all previous analytics and score data will be permanently removed.'",
+     "evidence": "https://help.blueprintprep.com/en/articles/9758139-taking-practice-exams",
+     "evidence_date": "2026-08-20",
+     "certainty": "site says so"
+    },
+    {
+     "what": "Account analytics and Score Report",
+     "form": "page",
+     "fields": [
+      "correct",
+      "time",
+      "date",
+      "topic",
+      "score"
+     ],
+     "looks": "Score Report gives detailed analytics including timing on each question. Other panels: scores over time, answers changed (right-to-wrong, wrong-to-right, wrong-to-wrong), bookmarked questions as correct, unanswered or incorrect, and a category table with subcategories. No export mentioned.",
+     "evidence": "https://help.blueprintprep.com/en/articles/9757728-mcat-lsat-account-analytics",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "powerscore",
+   "name": "PowerScore",
+   "url": "https://www.powerscore.com",
+   "exams": [
+    "lsat"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its analytics are sold as confidential, and we could not read the rest of its terms. Type your totals.",
+   "steps": [
+    "Open your test analytics.",
+    "Type right and total for each question type."
+   ],
+   "comes": [
+    "Right and total for each topic. Test scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://powerscore.com/documents/38240/78461/Subscription-LSAT-Testing-and-Analytics-Package-Purchase-Agreement.pdf/1db224bd-eaca-1902-7a09-4250d2f103a6?t=1706600277437",
+     "quote": "Student shall use the PowerScore LSAT Digital Test Interface and Analytics Subscription Content for the sole purpose of preparing for the LSAT",
+     "updated": "updated 6/30/23",
+     "automated": "unknown",
+     "own_extension": "unknown",
+     "read": false,
+     "note": "powerscore.com site terms were blocked (403) and not read. The quote is from the analytics purchase agreement, which was read in full: it has no automation clause but makes the student keep the content confidential and not 'describe, summarize, or otherwise reveal' it to others."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Testing and Analytics score report",
+     "form": "page",
+     "fields": [
+      "correct",
+      "time",
+      "topic",
+      "difficulty",
+      "score"
+     ],
+     "looks": "PowerScore's blog says reports break down question type, reasoning type and pacing for one test or all tests. Read only as a search extract; the page itself was blocked.",
+     "evidence": "https://blog.powerscore.com/lsat/the-ultimate-powerscore-practice-lsat-resource-list/",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Same report, as captured by an extension",
+     "form": "page",
+     "fields": [
+      "topic",
+      "difficulty",
+      "time",
+      "score"
+     ],
+     "looks": "ScoreGap says it captures 'Scores, question types, difficulty, and timing' from the BARBRI account. Column names not confirmed.",
+     "evidence": "https://scoregap.com/updates",
+     "evidence_date": null,
+     "certainty": "third party"
+    }
+   ]
+  },
+  {
+   "id": "adeptlr",
+   "name": "AdeptLR",
+   "url": "https://www.adeptlr.com",
+   "exams": [
+    "lsat"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms ban software that takes data from its pages. Type your totals.",
+   "steps": [
+    "Open your progress page.",
+    "Type right and total for each question type."
+   ],
+   "comes": [
+    "Right and total for each topic"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.adeptlr.com/terms-of-service",
+     "quote": "to generate automated searches, requests, or queries to (or to strip, scrape, or mine data from) the Site",
+     "updated": "May 5, 2025",
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": "The clause opens 'use software or automated agents or scripts to', so software that pulls data from a page is covered."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Performance analytics",
+     "form": "page",
+     "fields": [],
+     "looks": "Marketing page describes automatic progress tracking and one-click LawHub import into AdeptLR. No fields and no export listed: not confirmed.",
+     "evidence": "https://www.adeptlr.com/platform/comprehensive-performance-analytics",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "kaplan",
+   "name": "Kaplan",
+   "url": "https://www.kaptest.com",
+   "exams": [
+    "lsat",
+    "gre",
+    "gmat",
+    "sat",
+    "act",
+    "mcat",
+    "cfa",
+    "sie",
+    "series-7",
+    "series-63",
+    "series-65",
+    "series-66"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms ban screenshots, copying and use with AI. Type your totals.",
+   "steps": [
+    "Open your performance report.",
+    "Type right and total for each topic."
+   ],
+   "comes": [
+    "Right and total for each topic. Test scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://kaplan.com/terms-of-use",
+     "quote": "you must not use any robot, spider, crawler, scraper or other automated means to access, collect, extract or index the Site, Content, or any programs or services for any such purpose",
+     "updated": "September, 2026",
+     "automated": "forbidden",
+     "own_extension": "unclear",
+     "read": true,
+     "note": "'Such purpose' points back to AI and dataset uses, so an extension that feeds an AI or builds a dataset looks banned; one that does neither is not plainly covered. The same clause bans using content in 'prompting' any AI. Terms also ban downloading or storing site material."
+    },
+    {
+     "url": "https://kaplan.com/terms-of-use",
+     "quote": "Resell, share, distribute, download, record, screenshot, copy, lease, transfer or commercially use the Site, Content, or any programs or services.",
+     "updated": "Rev. September, 2026",
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": "This is from the \"You must not\" list, which also bans scraping. The robot and scraper ban is tied to AI and dataset uses. It names screenshots and AI prompting, so a screenshot read by AI would break it. Whether a student's own results count as Content is not spelled out."
+    },
+    {
+     "url": "https://kaplan.com/terms-of-use",
+     "quote": "you must not use any robot, spider, crawler, scraper or other automated means to access, collect, extract or index the Site, Content, or any programs or services for any such purpose",
+     "updated": "Rev. September, 2026",
+     "automated": "forbidden",
+     "own_extension": "unclear",
+     "read": true,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "Practice test score report",
+     "form": "page",
+     "fields": [
+      "time",
+      "topic",
+      "score"
+     ],
+     "looks": "Kaplan's guide has the student compare pace per question by section and problem type. Exact columns not shown: not confirmed.",
+     "evidence": "https://www.kaptest.com/study/gmat/why-take-kaplans-free-gmat-practice-test/",
+     "evidence_date": "2025-01-14",
+     "certainty": "site says so"
+    },
+    {
+     "what": "Smart Reports export",
+     "form": "none",
+     "fields": [],
+     "looks": "A Kaplan rep told a student around August 2013 there was no way to export Smart Reports to a spreadsheet. Old; nothing newer found. Read only as a search extract; the page itself was blocked.",
+     "evidence": "https://gmatclub.com/forum/kaplan-smartreports-157707.html",
+     "evidence_date": null,
+     "certainty": "third party"
+    },
+    {
+     "what": "Score reports and performance dashboard",
+     "form": "page",
+     "fields": [
+      "score"
+     ],
+     "looks": "Kaplan advertises \"detailed score reports\" for the MCAT and a \"Digital performance dashboard\" for the SAT without naming fields. A review site claims topic-level results and pacing by question type. No export, column names or per-question time confirmed.",
+     "evidence": "https://www.kaptest.com/mcat",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "QBank past exams (securities)",
+     "form": "page",
+     "fields": [
+      "correct",
+      "time",
+      "score"
+     ],
+     "looks": "Product page says you can review performance on past exams and track time spent on a question and/or exam. Column names not shown. Printing applies to the practice exams themselves; printing of results not confirmed",
+     "evidence": "https://www.kaplanfinancial.com/securities/series-3",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Schweser Learner Dashboard: Course Performance History",
+     "form": "page",
+     "fields": [
+      "score",
+      "date"
+     ],
+     "looks": "Said to list finished exams and questions with dates and scores; a separate 'QBank Summary Details' view covers topics. Column order not confirmed",
+     "evidence": "https://www.schweser.com/cfa/blog/career-information/learner-dashboard",
+     "evidence_date": null,
+     "certainty": "inferred"
+    }
+   ]
+  },
+  {
+   "id": "manhattan-prep",
+   "name": "Manhattan Prep",
+   "url": "https://www.manhattanprep.com",
+   "exams": [
+    "gre",
+    "gmat"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "It runs on Kaplan, whose terms ban copying, and its own terms page would not open for us. Type your totals.",
+   "steps": [
+    "Open your test and choose the assessment report.",
+    "Type right and total for each topic."
+   ],
+   "comes": [
+    "Right and total for each topic. Test scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.manhattanprep.com/terms/",
+     "quote": "",
+     "updated": null,
+     "automated": "unknown",
+     "own_extension": "unknown",
+     "read": false,
+     "note": "The terms page came back empty, so nothing was read. The site says 'Powered by Kaplan'; whether Kaplan's terms (https://kaplan.com/terms-of-use) govern it is not confirmed."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Practice test problem list",
+     "form": "page",
+     "fields": [
+      "correct",
+      "time",
+      "difficulty",
+      "topic",
+      "question_ref"
+     ],
+     "looks": "One row per question with a 'correct/incorrect' column, difficulty and time spent. Clicking the 'Time' heading sorts fastest to slowest. Older instructor post; current screen may differ.",
+     "evidence": "https://www.manhattanprep.com/gre/blog/analyzing-your-practice-tests-part-1/",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Saved copy of a problem list",
+     "form": "page",
+     "fields": [
+      "time",
+      "difficulty",
+      "topic",
+      "question_ref"
+     ],
+     "looks": "2015 GRE list with columns for question name, difficulty, time, cumulative time, type and topics. Read only as a search extract; the page itself was blocked.",
+     "evidence": "https://www.scribd.com/document/359781938/1st-Quant",
+     "evidence_date": null,
+     "certainty": "third party"
+    },
+    {
+     "what": "Assessment reports",
+     "form": "page",
+     "fields": [
+      "topic",
+      "difficulty",
+      "time",
+      "score"
+     ],
+     "looks": "Totals by format and difficulty and by content area and topic, for one or several tests. Read only as a search extract; the page itself was blocked.",
+     "evidence": "https://www.manhattanprep.com/gre/blog/analyzing-your-practice-tests-part-2/",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "ets",
+   "name": "ETS POWERPREP",
+   "url": "https://www.ets.org/gre",
+   "exams": [
+    "gre"
+   ],
+   "kind": "official",
+   "ways": [
+    "paste",
+    "shots",
+    "type"
+   ],
+   "why": null,
+   "steps": [
+    "Open your finished POWERPREP test and its score page.",
+    "Copy the list of right and wrong answers and paste it here. Leave the questions out.",
+    "Type your scaled scores under Progress."
+   ],
+   "comes": [
+    "Right or wrong for each question the page lists",
+    "Scaled scores, typed"
+   ],
+   "missing": [
+    "Topics and times: the page may not show them"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.ets.org/legal/terms.html",
+     "quote": "you may only download, display and print not more than three (3) copies of the Contents solely for your personal, private and noncommercial use",
+     "updated": "July 21, 2011",
+     "automated": "silent",
+     "own_extension": "not addressed",
+     "read": true,
+     "note": "No robot, scraping or extension clause in the website terms. POWERPREP may show separate terms after sign-in; those could not be read."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Test Taker Score Report",
+     "form": "pdf",
+     "fields": [
+      "score",
+      "date"
+     ],
+     "looks": "Titled 'TEST TAKER SCORE REPORT'. 'Your Test Score History' table: Test Date (as 'November 5, 2023'), Verbal Reasoning Scaled Score and Percentile, Quantitative Reasoning Scaled Score and Percentile, Analytical Writing Score and Percentile. No question-level data. Also shows name, address, birth date and phone.",
+     "evidence": "https://www.ets.org/content/dam/ets-org/pdfs/gre/examinee-score-report.pdf",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "POWERPREP and POWERPREP PLUS results",
+     "form": "page",
+     "fields": [
+      "correct",
+      "score"
+     ],
+     "looks": "ETS promises 'instant scoring and detailed score reports', explanations and, for PLUS, difficulty levels. Per-question time, a print button and column names: not confirmed.",
+     "evidence": "https://www.ets.org/gre/test-takers/general-test/prepare/powerprep.html",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Older POWERPREP review screen",
+     "form": "page",
+     "fields": [
+      "given",
+      "correct"
+     ],
+     "looks": "Listed all correct and incorrect responses with your original answer; tutor advised screenshots, and warned that restarting a test wiped the saved one. PLUS results were said to stay up 90 days.",
+     "evidence": "https://gre.myprepclub.com/forum/how-to-navigate-the-free-gre-powerprep-software-2286.html",
+     "evidence_date": "2017-08-18",
+     "certainty": "third party"
+    }
+   ]
+  },
+  {
+   "id": "gregmat",
+   "name": "GregMat",
+   "url": "https://www.gregmat.com",
+   "exams": [
+    "gre",
+    "gmat"
+   ],
+   "kind": "paid",
+   "ways": [
+    "paste",
+    "shots",
+    "type"
+   ],
+   "why": "We found no terms to check, so there is no button for it.",
+   "steps": [
+    "Open the quiz you finished.",
+    "Copy the results and paste them here. Leave the questions out."
+   ],
+   "comes": [
+    "What the results page lists: question number, right or wrong"
+   ],
+   "missing": [
+    "We have not confirmed what its history keeps"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.gregmat.com/privacy",
+     "quote": "",
+     "updated": null,
+     "automated": "unknown",
+     "own_extension": "unknown",
+     "read": false,
+     "note": "No terms-of-use page found: common addresses returned 404 and the home and privacy pages show no terms link. Only the privacy page was read. An open robots.txt is not permission."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Quizzes, diagnostic tests and progress",
+     "form": "page",
+     "fields": [],
+     "looks": "Privacy page says it tracks progress on the platform. The Quant Foundation Test gives section breakdowns and one overall figure (search extract). No attempt history, per-question time or export found: not confirmed.",
+     "evidence": "https://www.gregmat.com/privacy",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "magoosh",
+   "name": "Magoosh",
+   "url": "https://magoosh.com",
+   "exams": [
+    "gre",
+    "gmat",
+    "sat",
+    "act",
+    "mcat"
+   ],
+   "kind": "paid",
+   "ways": [
+    "paste",
+    "shots",
+    "type"
+   ],
+   "why": "Its terms ban automated reading. Copying your own results by hand is up to you.",
+   "steps": [
+    "Open Review and show your answers as a list.",
+    "Select the list, copy it, and paste it here."
+   ],
+   "comes": [
+    "Right or wrong, topic, difficulty and time for each question listed"
+   ],
+   "missing": [
+    "The date, unless the page shows it: you add it"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://gre.magoosh.com/terms",
+     "quote": "You agree not to scrape or otherwise use automated means to access or gather information from the Service",
+     "updated": null,
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": "A second line bans using 'automated scripts to collect information from or otherwise interact with the Site'. An extension that gathers results is covered. The GMAT site's terms (https://gmat.magoosh.com/terms) carry the same scraping line."
+    },
+    {
+     "url": "https://sat.magoosh.com/terms",
+     "quote": "You agree not to scrape or otherwise use automated means to access or gather information from the Service",
+     "updated": null,
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": "The same wording is on the GRE and MCAT terms pages. The page also bans automated scripts that collect information from or otherwise interact with the Site, which fits an extension. Whether MCAT prep is still sold was not checked."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Review tab",
+     "form": "page",
+     "fields": [
+      "correct",
+      "topic",
+      "difficulty",
+      "time"
+     ],
+     "looks": "Lists every question you have answered. Reviewers report filters for section, subject, difficulty, correct/incorrect, pace and flagged, with percent correct and your pace beside others' pace. Whether each row shows your pick or seconds is not confirmed.",
+     "evidence": "https://sojourningscholar.com/magoosh-gre-prep-course-review/",
+     "evidence_date": null,
+     "certainty": "third party"
+    },
+    {
+     "what": "After each question",
+     "form": "page",
+     "fields": [
+      "correct",
+      "difficulty",
+      "time"
+     ],
+     "looks": "Shows the correct answer, difficulty level, pace compared with others, text and video explanation.",
+     "evidence": "https://testprepnerds.com/gre/magoosh-gre-prep-review/",
+     "evidence_date": "2020-05-11",
+     "certainty": "third party"
+    },
+    {
+     "what": "Dashboard statistics",
+     "form": "page",
+     "fields": [
+      "score",
+      "time"
+     ],
+     "looks": "Estimated Score, Questions Answered and Average Question Pace, shown after at least 75 answers in a section.",
+     "evidence": "https://schools.magoosh.com/getting-started-with-magoosh-student-onboarding",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Review answers",
+     "form": "page",
+     "fields": [
+      "given",
+      "correct"
+     ],
+     "looks": "Filterable list of past answers. Clicking a question shows your answer and, if wrong, the correct one (described for the instructor view). Columns not confirmed. No export found.",
+     "evidence": "https://schools.magoosh.com/schools-blog/new-bulk-account-feature-student-answer-review",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "target-test-prep",
+   "name": "Target Test Prep",
+   "url": "https://www.targettestprep.com",
+   "exams": [
+    "gre",
+    "gmat"
+   ],
+   "kind": "paid",
+   "ways": [
+    "paste",
+    "extension",
+    "shots",
+    "type"
+   ],
+   "why": null,
+   "steps": [
+    "Open your analytics or a finished chapter test.",
+    "Copy the results table and paste it here."
+   ],
+   "comes": [
+    "Topics with right and total, and single questions where the page lists them"
+   ],
+   "missing": [
+    "We have not confirmed which pages list single questions"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://gre.targettestprep.com/terms",
+     "quote": "You may not: (a) copy, distribute, rent, loan, lease or sublicense all or any portion of the Intellectual Property",
+     "updated": "April 25, 2025",
+     "automated": "silent",
+     "own_extension": "not addressed",
+     "read": true,
+     "note": "No robot, scraping or script clause found. The copying ban covers their content. Harvesting is banned only for information on other people."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Analytics and Error Tracker",
+     "form": "page",
+     "fields": [
+      "topic",
+      "score"
+     ],
+     "looks": "Site says the dashboard shows 'speed, accuracy, and topic mastery' and the error tracker shows your most common mistakes overall and by topic. Per-question rows, column names and export: not confirmed.",
+     "evidence": "https://gre.targettestprep.com/",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "princeton-review",
+   "name": "The Princeton Review",
+   "url": "https://www.princetonreview.com",
+   "exams": [
+    "lsat",
+    "gre",
+    "gmat",
+    "sat",
+    "act",
+    "mcat"
+   ],
+   "kind": "paid",
+   "ways": [
+    "paste",
+    "shots",
+    "type"
+   ],
+   "why": "Its terms ban automated reading. Copies for your own use are allowed.",
+   "steps": [
+    "Open your score report for the test.",
+    "Copy the list of your answers and paste it here."
+   ],
+   "comes": [
+    "Your answer, the right answer and the topic, where the report lists them"
+   ],
+   "missing": [
+    "Time for each question"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.princetonreview.com/terms",
+     "quote": "engage in spidering, \"screen scraping,\" \"database scraping,\" harvesting of e-mail addresses, wireless addresses or other contact or personal information, or any other automatic means of accessing",
+     "updated": "December 10, 2025",
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": "The sentence goes on to cover 'obtaining or accessing other information or features on, from or through the Site', which reaches an extension reading results."
+    },
+    {
+     "url": "https://www.princetonreview.com/terms",
+     "quote": "engage in spidering, \"screen scraping,\" \"database scraping,\"",
+     "updated": "December 10, 2025",
+     "automated": "forbidden",
+     "own_extension": "unclear",
+     "read": true,
+     "note": "The clause ends with \"any other automatic means of accessing\" the Site. A student opening the page by hand is not automatic access, but \"screen scraping\" could fit an extension. The terms do allow single copies or prints for personal, non-commercial use."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Interactive Score Report",
+     "form": "page",
+     "fields": [
+      "topic",
+      "time",
+      "score"
+     ],
+     "looks": "Course page: 'Sort your score report by topic, question type, and time spent'. That is stated for GRE; LSAT and GMAT not confirmed. No sample, PDF or export found.",
+     "evidence": "https://www.princetonreview.com/grad/gre-selfguided-course",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Practice test score report download",
+     "form": "pdf",
+     "fields": [
+      "score"
+     ],
+     "looks": "The help page says to download then print; it does not state the file type or whether question rows are inside. The page still mentions Adobe Flash, so the clicks may be out of date.",
+     "evidence": "https://www.princetonreview.com/help/online-help",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Online score report",
+     "form": "page",
+     "fields": [
+      "given",
+      "correct",
+      "topic",
+      "score",
+      "question_ref"
+     ],
+     "looks": "Question numbers are listed by section; clicking one opens a pop-up with the question, correct answer, your answer and explanation. Undated guide on a third-party page, so the layout may have changed.",
+     "evidence": "http://tprstudents.weebly.com/uploads/8/0/6/6/80665084/guide_to_your_student_dashboard.pdf",
+     "evidence_date": null,
+     "certainty": "third party"
+    }
+   ]
+  },
+  {
+   "id": "achievable",
+   "name": "Achievable",
+   "url": "https://achievable.me",
+   "exams": [
+    "gre",
+    "sie",
+    "series-7",
+    "series-63",
+    "series-65",
+    "series-66"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its export leaves scores out, and its terms ban automated reading. Type your totals.",
+   "steps": [
+    "Open your progress page.",
+    "Type right and total for each topic."
+   ],
+   "comes": [
+    "Right and total for each topic. Practice exam scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://achievable.me/terms",
+     "quote": "adopting any automated process to extract, harvest or scrape information, data and/or content from this Application",
+     "updated": "June 15, 2023",
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": "The page redirects to iubenda. The ban ends 'unless where explicitly allowed to do so by the Owner'."
+    },
+    {
+     "url": "https://www.iubenda.com/terms-and-conditions/18707085",
+     "quote": "adopting any automated process to extract, harvest or scrape information, data and/or content from this Application",
+     "updated": null,
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "Progress charts and quiz results",
+     "form": "page",
+     "fields": [
+      "topic",
+      "score"
+     ],
+     "looks": "Site mentions 'Progress charts' and current strength by section. No attempt list, per-question time or export described: not confirmed.",
+     "evidence": "https://achievable.me/exams/gre/prepare/",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Practice exam scores",
+     "form": "page",
+     "fields": [
+      "score"
+     ],
+     "looks": "Past exams listed with score; finished exams reopen through 'Review' or 'Focus' tiles lower on the page. Column names not confirmed",
+     "evidence": "https://talk.achievable.me/t/sie-practice-exam-record-not-working/5974",
+     "evidence_date": "2024-08-18",
+     "certainty": "site says so"
+    },
+    {
+     "what": "Past quiz results",
+     "form": "page",
+     "fields": [
+      "score"
+     ],
+     "looks": "Staff say past quiz results are on the dashboard, but a past end-of-page quiz session cannot be reopened question by question",
+     "evidence": "https://talk.achievable.me/t/excel-view-of-study-plan-with-previously-studied-materials/9650",
+     "evidence_date": "2025-09-10",
+     "certainty": "site says so"
+    },
+    {
+     "what": "Study plan export (Excel)",
+     "form": "csv",
+     "fields": [],
+     "looks": "Excel file of the study plan only. Staff say it does not include history or quiz scores; they suggest adding scores to the sheet by hand. Not a results export",
+     "evidence": "https://talk.achievable.me/t/excel-view-of-study-plan-with-previously-studied-materials/9650",
+     "evidence_date": "2025-09-10",
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "gmat-official",
+   "name": "mba.com Official Practice Exams",
+   "url": "https://www.mba.com",
+   "exams": [
+    "gmat"
+   ],
+   "kind": "official",
+   "ways": [
+    "paste",
+    "shots",
+    "type"
+   ],
+   "why": "We could not open its terms, so there is no button for it.",
+   "steps": [
+    "Open the finished practice exam before you reset it: a reset may erase it.",
+    "Copy the list of questions, with results and times, and paste it here.",
+    "Type your scores under Progress."
+   ],
+   "comes": [
+    "Right or wrong and time for each question, as others describe the page"
+   ],
+   "missing": [
+    "Topics, if the page does not show them"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.mba.com/legal/terms-and-conditions.aspx",
+     "quote": "",
+     "updated": null,
+     "automated": "unknown",
+     "own_extension": "unknown",
+     "read": false,
+     "note": "Blocked by the site's bot filter on both the general terms and the product terms, so nothing was read. A person must open it in a browser before any tool is offered."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Question bank session review",
+     "form": "page",
+     "fields": [
+      "given",
+      "correct",
+      "time",
+      "date",
+      "topic",
+      "difficulty",
+      "question_ref"
+     ],
+     "looks": "An open-source tool reads these from a signed-in tab: question code, category, difficulty, confidence, right/wrong, your answer, correct answer, time (it parses 'N mins N secs') and session date. It calls the site's internal data feed, which is not a public API. Column order not confirmed.",
+     "evidence": "https://github.com/pletopichaiyoot/gmat-error-log",
+     "evidence_date": "2026-10-14",
+     "certainty": "third party"
+    },
+    {
+     "what": "Question bank dashboard",
+     "form": "page",
+     "fields": [
+      "correct",
+      "time"
+     ],
+     "looks": "Wiley: 'your correct to incorrect ratio, your average time spent per question, and more'. Totals.",
+     "evidence": "https://www.wiley.com/en-us/learning/student-resources/exam-guides/gmat",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Official Practice Exam results",
+     "form": "page",
+     "fields": [
+      "score"
+     ],
+     "looks": "Support says to save question-level detail before a reset, because only summary scores remain. Exact fields, per-question time and any download: not confirmed. Read only as a search extract; the page itself was blocked.",
+     "evidence": "https://support.mba.com/hc/en-us/articles/52121740753435-Using-GMAT-Practice-Exams-and-EA-Practice-Assessments",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Official Score Report (real exam)",
+     "form": "page",
+     "fields": [
+      "time",
+      "score"
+     ],
+     "looks": "Performance and minutes per question including review, against an average expected time; percentiles by content domain and question type. Support says no paper or PDF copies are supplied. Read only as a search extract; the page itself was blocked.",
+     "evidence": "https://www.mba.com/exams/gmat-exam/scores/official-score-reports",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "gmat-club",
+   "name": "GMAT Club",
+   "url": "https://gmatclub.com",
+   "exams": [
+    "gmat"
+   ],
+   "kind": "free",
+   "ways": [
+    "file",
+    "paste",
+    "type"
+   ],
+   "why": "It has its own export, so there is no need to read its pages.",
+   "steps": [
+    "Open your Error Log and choose all questions.",
+    "Export to Excel.",
+    "Drop the file here. If it is an old .xls, save it as .xlsx first."
+   ],
+   "comes": [
+    "The questions in your log, matched column by column"
+   ],
+   "missing": [
+    "Dates may not be in the file: you add them",
+    "Export may need a paid plan"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://gmatclub.com/static/gmatclub-terms-and-conditions-and-privacy-policy.php",
+     "quote": "collect, manually or through an automatic process, information about other users without their express consent or other information relating to this Website",
+     "updated": "October 6, 2026",
+     "automated": "forbidden",
+     "own_extension": "unclear",
+     "read": true,
+     "note": "Loosely worded and does not name bots, scrapers or extensions. It allows 'a simple recording of documents on your personal computer for your own use'. It also bans using the site's information to compete with GMAT Club, which matters to the app more than the student."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Error log, Excel export",
+     "form": "csv",
+     "fields": [],
+     "looks": "Excel (.xls), not CSV. Export to an .xls file of the whole log or ticked questions; forum timer attempts, Forum Quiz and GMAT Club Tests feed one log. Column names NOT confirmed. One user asked for dates to be added, so dates may be missing. Read only as a search extract; the page itself was blocked.",
+     "evidence": "https://gmatclub.com/forum/new-feature-gmat-club-inbuilt-error-log-functionality-267762.html",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Plan limits on export",
+     "form": "none",
+     "fields": [],
+     "looks": "Lists 'Full error log + export' among plan features while the older thread calls the log free. Whether export now needs a paid plan is not confirmed. Read only as a search extract; the page itself was blocked.",
+     "evidence": "https://gmatclub.com/quiz/home/",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "e-gmat",
+   "name": "e-GMAT",
+   "url": "https://e-gmat.com",
+   "exams": [
+    "gmat"
+   ],
+   "kind": "paid",
+   "ways": [
+    "paste",
+    "extension",
+    "shots",
+    "type"
+   ],
+   "why": null,
+   "steps": [
+    "Open the results of a quiz or your error log.",
+    "Copy the table and paste it here."
+   ],
+   "comes": [
+    "Right or wrong, time, date and difficulty where the page lists them"
+   ],
+   "missing": [
+    "The site's own topic names may need matching once"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://e-gmat.com/terms-and-conditions",
+     "quote": "You agree not to disassemble, copy, distribute, resell, loan, share, or reverse engineer any content on YPS",
+     "updated": null,
+     "automated": "silent",
+     "own_extension": "not addressed",
+     "read": true,
+     "note": "No robot, scraping or script clause. The nearest is a ban on harvesting other users' contact details and on overburdening the site."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Neuron Attempts Dashboard",
+     "form": "page",
+     "fields": [
+      "correct",
+      "time",
+      "date",
+      "difficulty"
+     ],
+     "looks": "'Every question you've attempted gets logged with timing data, accuracy, difficulty level, and when you solved it.' Feedback says 'correct or incorrect, time taken, and question tags'. Column order not confirmed.",
+     "evidence": "https://e-gmat.com/blogs/announcing-neuron/",
+     "evidence_date": "2025-06-16",
+     "certainty": "site says so"
+    },
+    {
+     "what": "Scholaranium attempts and skill data",
+     "form": "page",
+     "fields": [
+      "correct",
+      "time",
+      "topic"
+     ],
+     "looks": "Onboarding slides: accuracy, average time on correct and on incorrect questions, filters by subject. Students are told to keep their own error log and link questions into it.",
+     "evidence": "https://egmat-managed-content.s3.ap-south-1.amazonaws.com/On+boarding+sessions+/OB-2_Flow.pdf",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "college-board",
+   "name": "College Board (Bluebook)",
+   "url": "https://mypractice.collegeboard.org",
+   "exams": [
+    "sat"
+   ],
+   "kind": "official",
+   "ways": [
+    "paste",
+    "shots",
+    "type"
+   ],
+   "why": "Its terms ban scraping. Your scores and results belong to you, so copying them by hand is the safe way.",
+   "steps": [
+    "Sign in to My Practice, open a test, and choose Score Details.",
+    "Set View to All.",
+    "Select all, copy, and paste it here. Do not open Review: that is the question text.",
+    "Type your scores under Progress."
+   ],
+   "comes": [
+    "Section, question number, topic, right or wrong"
+   ],
+   "missing": [
+    "Time for each question",
+    "A blank counts as wrong there"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://privacy.collegeboard.org/student-legal-terms",
+     "quote": "You may not attempt to decompile, reverse engineer, scrape or data-mine College Board Services or Content.",
+     "updated": null,
+     "automated": "forbidden",
+     "own_extension": "unclear",
+     "read": true,
+     "note": "\"Scrape\" is not defined, so an extension reading one open page is not plainly in or out. The same page says information generated through your use, including assessment scores, \"belongs to you\". Extensions that do this exist (Clairity, Sharp, Point One Prep); that is not permission."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Score Details question table for each full-length Bluebook practice test",
+     "form": "page",
+     "fields": [
+      "given",
+      "correct",
+      "topic",
+      "question_ref"
+     ],
+     "looks": "College Board says it lists every question, the correct answer, the answer selected and a Review button. No column headers are given by College Board.",
+     "evidence": "https://satsuite.collegeboard.org/practice/my-practice-101",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "The same table when copied and pasted",
+     "form": "page",
+     "fields": [
+      "correct",
+      "topic",
+      "question_ref"
+     ],
+     "looks": "Per an open-source parser with a sample paste: columns Question | Section | Your Answer | Domain. With correct answers hidden, the Your Answer cell holds the word Correct or Incorrect, not the letter. Each row pastes over several lines: \"1<TAB>Reading and Writing<TAB><TAB>\", then \"Correct\", a blank line, then \"Craft and Structure\". Module is not named; numbering restarting at 1 marks Module 2. That parser says blanks are counted as Incorrect. No time.",
+     "evidence": "https://github.com/alexander-rosenthal/claude/blob/HEAD/src/parsers/bluebook.ts",
+     "evidence_date": "2026-10-17 (repo last pushed)",
+     "certainty": "third party"
+    },
+    {
+     "what": "Score Details printed to PDF",
+     "form": "pdf",
+     "fields": [
+      "correct",
+      "topic",
+      "difficulty",
+      "score",
+      "question_ref"
+     ],
+     "looks": "A third-party tool reads domain, skill, difficulty and right/wrong per question from its upload. It says the file has no timing, no flagged questions and no changed answers, and that skipping All Questions leaves rows out. Whether difficulty is visibly printed, or looked up by the tool, is not confirmed.",
+     "evidence": "https://www.highscores.ai/bluebook-result-analysis/",
+     "evidence_date": null,
+     "certainty": "third party"
+    },
+    {
+     "what": "Practice score report download",
+     "form": "pdf",
+     "fields": [
+      "score",
+      "topic"
+     ],
+     "looks": "High-level summary: number of questions correct and performance by content domain. College Board does not state the file type on this page; not question by question.",
+     "evidence": "https://satsuite.collegeboard.org/practice/my-practice-101",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Official SAT score report",
+     "form": "pdf",
+     "fields": [
+      "score",
+      "topic"
+     ],
+     "looks": "Total score, Reading and Writing score, Math score, score range, percentiles, and a Knowledge and Skills graphic for eight domains with approximate question counts. No per-question list is described.",
+     "evidence": "https://satsuite.collegeboard.org/scores/what-scores-mean",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Student Question Bank history",
+     "form": "none",
+     "fields": [],
+     "looks": "A third-party maker of a competing tracker says students must log their own answers. College Board does not say either way. Whether Tailored Practice quiz results are kept is not confirmed.",
+     "evidence": "https://getsharp.app/blog/how-to-use-the-sat-question-bank",
+     "evidence_date": null,
+     "certainty": "third party"
+    }
+   ]
+  },
+  {
+   "id": "khan",
+   "name": "Khan Academy",
+   "url": "https://www.khanacademy.org",
+   "exams": [
+    "sat",
+    "mcat"
+   ],
+   "kind": "free",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms ban copying data from it with software. Type your totals.",
+   "steps": [
+    "Open your progress page.",
+    "Type right and total for each skill."
+   ],
+   "comes": [
+    "Right and total for each topic"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.khanacademy.org/about/tos",
+     "quote": "to use any software, technology or other means or processes to scrape the Services or otherwise copy materials or other data from the Services",
+     "updated": "January 30, 2026",
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": "Listed under Prohibited Conduct. \"Any software ... or otherwise copy ... other data\" is wide enough to cover a student's own extension."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Progress page activity log",
+     "form": "page",
+     "fields": [
+      "time",
+      "date",
+      "topic",
+      "score"
+     ],
+     "looks": "One row per activity, not per question. Khan staff named the columns Level, Change and Correct/Total Problems in 2020; date and time are also shown but those exact labels are not confirmed. Seen only as search excerpts because the help site blocks automated reading.",
+     "evidence": "https://support.khanacademy.org/hc/en-us/articles/360032987591-How-can-I-understand-my-progress-in-Khan-Academy",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Export of the Progress page",
+     "form": "none",
+     "fields": [],
+     "looks": "Not confirmed whether this has changed since 2021.",
+     "evidence": "https://support.khanacademy.org/hc/en-us/community/posts/360076209351-Exporting-Data",
+     "evidence_date": "2021-01",
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "uworld",
+   "name": "UWorld",
+   "url": "https://www.uworld.com",
+   "exams": [
+    "sat",
+    "act",
+    "mcat",
+    "cpa",
+    "cfa"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms ban capturing its screens or uploading its material anywhere else. Type your totals.",
+   "steps": [
+    "Open Reports, then Subjects.",
+    "Type right and total for each subject."
+   ],
+   "comes": [
+    "Right and total for each topic. Test scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.uworld.com/terms_conditions.aspx",
+     "quote": "you shall not copy, or attempt in any way to copy, or capture the contents of any screen",
+     "updated": "Feb 28, 2024",
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": "Bots are not named, but the clause goes on to include third-party applications and to ban uploading UWorld materials to any other application. Accounts can be disabled without refund, and UWorld says its software detects screenshot keys. Printing is allowed only where UWorld shows a print icon. So screenshots, paste and uploads carry risk too, not just extensions."
+    },
+    {
+     "url": "https://www.uworld.com/terms_conditions.aspx",
+     "quote": "you shall not copy, or attempt in any way to copy, or capture the contents of any screen (including via any OEM-provided functionality or third-party applications), or upload UWorld materials to any other application",
+     "updated": "Feb 28, 2024",
+     "automated": "silent",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "Previous Tests list",
+     "form": "page",
+     "fields": [
+      "score",
+      "date",
+      "topic"
+     ],
+     "looks": "From UWorld's own screenshot of its bar-exam bank: SCORE (45%), a test number, DATE (Dec 18, 2020), MODE (Tutor), Q.POOL (Unused), SUBJECTS, CHAPTERS, # QS (20), ACTIONS. Same layout in SAT, ACT and MCAT is assumed, not confirmed.",
+     "evidence": "https://legal.uworld.com/blog/bar-review/mbe-qbank-reporting-updates-simplified-reports-with-more-flexibility/",
+     "evidence_date": "Dec 2020 (dates in screenshot)",
+     "certainty": "site says so"
+    },
+    {
+     "what": "Results for one test, with question list",
+     "form": "page",
+     "fields": [
+      "correct",
+      "time",
+      "topic",
+      "question_ref"
+     ],
+     "looks": "Copy gives question IDs only. The results table itself: a user-made template mirrors it as Question Number, ID, Subject, Systems, Topic, % Correct Others, Time Spent; exact headers and order not confirmed. Reviewers disagree on whether the ID tool works for MCAT; not confirmed for SAT or ACT.",
+     "evidence": "https://ankiweb.net/shared/info/444814983",
+     "evidence_date": "2024-07-19",
+     "certainty": "third party"
+    },
+    {
+     "what": "Each reviewed question",
+     "form": "page",
+     "fields": [
+      "given",
+      "correct",
+      "time"
+     ],
+     "looks": "UWorld medical app screenshot: \"Correct\" in green, \"66% Answered correctly\", \"5mins 35 secs Time Spent\".",
+     "evidence": "https://medical.uworld.com/usmle/features/",
+     "evidence_date": "2023-07-18 (in screenshot)",
+     "certainty": "site says so"
+    },
+    {
+     "what": "Performance: Overall, Reports, Graphs",
+     "form": "pdf",
+     "fields": [
+      "score",
+      "topic",
+      "time"
+     ],
+     "looks": "Totals only: correct, incorrect, omitted, average time in seconds, and percent by subject, system and topic. No per-question rows. The tool's author found no CSV and copied the per-test graph by hand. Medical bank.",
+     "evidence": "https://github.com/MarioBeamer/UWorldHelper",
+     "evidence_date": "2023-04-12",
+     "certainty": "third party"
+    },
+    {
+     "what": "Printed test analysis",
+     "form": "pdf",
+     "fields": [
+      "score"
+     ],
+     "looks": "UWorld's help page says analysis can be printed per test. That help is company-wide for QBanks, not CPA- or CFA-specific; saving the print as PDF is done by the browser. Fields on the printout not confirmed",
+     "evidence": "https://www.uworld.com/contact_us.aspx",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Cumulative performance report",
+     "form": "pdf",
+     "fields": [
+      "score",
+      "topic"
+     ],
+     "looks": "Help page says cumulative performance/score reports can be printed. CPA course page promises 'Performance Metrics by Topic' but shows no columns",
+     "evidence": "https://www.uworld.com/contact_us.aspx",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Previous Tests list",
+     "form": "page",
+     "fields": [
+      "score"
+     ],
+     "looks": "Has an Actions column with Resume and an Edit Test Mode button. Unanswered questions are called 'omitted'. Other columns, their order and score display not confirmed for CPA or CFA",
+     "evidence": "https://www.uworld.com/contact_us.aspx",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Unofficial CSV by a third-party extension (warning, do not recommend)",
+     "form": "csv",
+     "fields": [
+      "given",
+      "correct"
+     ],
+     "looks": "It exports the questions, options, picks, correct answers and explanations, which copies protected content. CPA/CFA support not stated",
+     "evidence": "https://chromewebstore.google.com/detail/yourworld/mpgoccdcieccjjfkocklkedmkbpkmfjb",
+     "evidence_date": "Jul 1, 2026",
+     "certainty": "third party"
+    }
+   ]
+  },
+  {
+   "id": "prepscholar",
+   "name": "PrepScholar",
+   "url": "https://www.prepscholar.com",
+   "exams": [
+    "sat",
+    "act"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms ban tools that gather data from it. Type your totals.",
+   "steps": [
+    "Open your progress page.",
+    "Type right and total for each skill."
+   ],
+   "comes": [
+    "Right and total for each topic"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.prepscholar.com/terms-of-service/",
+     "quote": "use data mining, robots, or similar data gathering and extraction tools with respect to this Site",
+     "updated": null,
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": "Banned without prior written consent. \"Data gathering and extraction tools\" fits an extension that pulls results off the page."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Lesson history and skill graph",
+     "form": "page",
+     "fields": [
+      "topic",
+      "correct"
+     ],
+     "looks": "Full history of lessons, each marked mastered, assigned for retake or downgraded, plus a line graph of skill over time. Lesson level, not question level.",
+     "evidence": "https://www.prepscholar.com/sat/s/faq",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Weekly progress email",
+     "form": "email",
+     "fields": [
+      "time"
+     ],
+     "looks": "Summarises time spent on the program. PrepScholar marketing elsewhere adds lessons finished and quiz performance; layout not confirmed.",
+     "evidence": "https://www.prepscholar.com/sat/s/faq",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "test-innovators",
+   "name": "Test Innovators",
+   "url": "https://testinnovators.com",
+   "exams": [
+    "sat",
+    "act"
+   ],
+   "kind": "paid",
+   "ways": [
+    "paste",
+    "type"
+   ],
+   "why": "Its terms allow a copy for yourself and no other copying.",
+   "steps": [
+    "Open the finished test and its results.",
+    "Copy the list of questions and results and paste it here."
+   ],
+   "comes": [
+    "Your answer, right or wrong, time, topic and difficulty, as the site describes it"
+   ],
+   "missing": [
+    "The date, unless the page shows it: you add it"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://testinnovators.com/tos/",
+     "quote": "make single copies or prints of the content on the Site for your personal, internal use only",
+     "updated": null,
+     "automated": "silent",
+     "own_extension": "not addressed",
+     "read": true,
+     "note": "No mention of robots, scraping or automated access. The page does ban other downloading or copying of \"any content, code, data or materials\", so a personal print is the clearly allowed route."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Practice test analysis",
+     "form": "page",
+     "fields": [
+      "given",
+      "correct",
+      "time",
+      "topic",
+      "difficulty",
+      "score"
+     ],
+     "looks": "Section summary with difficulty, question subtype and pacing. Expanding a Question List row shows right/wrong, difficulty, type and how others answered. Seen only as search excerpts because the help centre blocked reading. No PDF export confirmed.",
+     "evidence": "https://testinnovators.zendesk.com/hc/en-us/articles/360018300451-Viewing-Practice-Test-Analyses",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "act",
+   "name": "MyACT",
+   "url": "https://my.act.org",
+   "exams": [
+    "act"
+   ],
+   "kind": "official",
+   "ways": [
+    "type"
+   ],
+   "why": "My Answer Key may not be copied, and practice tests on its site are erased when you close them. Type your totals.",
+   "steps": [
+    "Open your score report in MyACT.",
+    "Type right and total for each reporting category.",
+    "Type your scores under Progress."
+   ],
+   "comes": [
+    "Right and total for each category. Scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.act.org/content/act/en/terms-of-use.html",
+     "quote": "No material may be distributed, downloaded, modified, reused, reproduced, reposted, retransmitted, disseminated, sold, published, broadcast, circulated, or otherwise used except as expressly stated",
+     "updated": null,
+     "automated": "silent",
+     "own_extension": "not addressed",
+     "read": true,
+     "note": "act.org's terms do not mention robots or scraping. MyACT has separate sign-up terms; a search excerpt from an unusual ACT address shows a ban on \"any automatic device to monitor or copy Web pages\" without written permission, but I could not open the live MyACT version, so treat MyACT as unknown. ACT also says My Answer Key materials may not be copied, scanned, emailed or transferred without written permission."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Student score report",
+     "form": "pdf",
+     "fields": [
+      "score",
+      "date",
+      "topic"
+     ],
+     "looks": "Sample report: \"TEST DATE: SEPTEMBER 2026\", section scores, then Detailed Results with each reporting category as \"11 of 17\" under Correct/Total and \"65%\" under Percent Correct, plus ACT Readiness Range. No question rows.",
+     "evidence": "https://www.act.org/content/dam/act/unsecured/documents/act-online-reporting-act-sample-score-report-emrsw.pdf",
+     "evidence_date": "September 2026 (sample test date)",
+     "certainty": "site says so"
+    },
+    {
+     "what": "My Answer Key (paid add-on)",
+     "form": "pdf",
+     "fields": [
+      "given",
+      "correct",
+      "score",
+      "question_ref"
+     ],
+     "looks": "ACT says it holds the questions, your answers, the answer key and the conversion table. A third-party guide describes one table per section with rows labelled Correct Answers and Your Answers. The report and the test booklet are separate files. Third-party prices: $36 before, $44 after. No time.",
+     "evidence": "https://www.act.org/content/dam/act/unsecured/documents/ACT-UserHandbook.pdf",
+     "evidence_date": "2026-2027",
+     "certainty": "site says so"
+    },
+    {
+     "what": "Official online practice tests",
+     "form": "page",
+     "fields": [],
+     "looks": "ACT says \"closing the page erases your responses\" and that you use the scoring key to convert your raw score, so months-old results cannot be recovered. An older school copy of an ACT guide shows a Summary Report with question number, score 1 or 0 and \"Not Answered\"; whether today's version matches is not confirmed.",
+     "evidence": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/free-act-test-prep.html",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "aamc",
+   "name": "AAMC MCAT Prep Hub",
+   "url": "https://www.aamc.org",
+   "exams": [
+    "mcat"
+   ],
+   "kind": "official",
+   "ways": [
+    "type"
+   ],
+   "why": "The Prep Hub terms ban copying or recording any part of it, also for AI. Type your totals.",
+   "steps": [
+    "Open the score report of your practice exam.",
+    "Type right and total for each content category."
+   ],
+   "comes": [
+    "Right and total for each topic. Test scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.aamc.org/website-terms-conditions",
+     "quote": "collect content or information or otherwise mirror or access our site using automated means (such as harvesting bots, robots, spiders, or scrapers)",
+     "updated": null,
+     "automated": "forbidden",
+     "own_extension": "unclear",
+     "read": true,
+     "note": "The examples are bots, but \"automated means\" is open-ended. The separate Prep Hub terms (last updated 8/21/2026, https://www.aamc.org/services/mcat-prep-hub-terms-conditions) take priority and also ban copying or recording \"any portion of the Hub\", including for AI. AAMC may delete score reports three years after access expires."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Practice exam Score Report",
+     "form": "page",
+     "fields": [
+      "given",
+      "correct",
+      "score",
+      "question_ref"
+     ],
+     "looks": "AAMC says you can see which questions you answered correctly or incorrectly. That your pick is shown is inferred from review mode. Scored exams give scaled scores and percentile; the unscored sample gives number and percent correct (third party). Time per question not confirmed.",
+     "evidence": "https://www.uh.edu/health-professions-advising/areas/medicine/aamc-mcat-study-plan.pdf",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Content and Skills Breakdown tab",
+     "form": "page",
+     "fields": [
+      "topic"
+     ],
+     "looks": "Foundational Concept, Content Category, Scientific Inquiry and Reasoning Skill, and Discipline. AAMC's study plan tells students to write these on a worksheet by hand. No export is mentioned.",
+     "evidence": "https://www.uh.edu/health-professions-advising/areas/medicine/aamc-mcat-study-plan.pdf",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Official MCAT score report",
+     "form": "page",
+     "fields": [
+      "score"
+     ],
+     "looks": "Table with four section rows and an MCAT Total row; columns for score, confidence band, percentile rank and score profile. Seen as a search excerpt. No question results.",
+     "evidence": "https://www.aamc.org/services/mcat-admissions-officers/resources/score-report",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "jack-westin",
+   "name": "Jack Westin",
+   "url": "https://jackwestin.com",
+   "exams": [
+    "mcat"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "We could not open the terms of its main site. Type your totals.",
+   "steps": [
+    "Open your results.",
+    "Type right and total for each skill."
+   ],
+   "comes": [
+    "Right and total for each topic"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://renderer.jackwestin.com/tos",
+     "quote": "access Jack through bots, scripts, or other automated means, or overload the service",
+     "updated": null,
+     "automated": "silent",
+     "own_extension": "not addressed",
+     "read": true,
+     "note": "This ban covers \"Jack\", its AI assistant, not the whole site. All content is for \"personal, non-commercial study use only\". Read on a Jack Westin subdomain; the main site returned an access block, so the live terms there are unconfirmed. The privacy part is dated September 27, 2023; the terms part has no date."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Practice and exam results",
+     "form": "page",
+     "fields": [
+      "score",
+      "topic"
+     ],
+     "looks": "Jack Westin's own guide, seen as a search excerpt, says score reports split results by subject. Its newer product page lists score-trend analytics. Columns, per-question time and export not confirmed.",
+     "evidence": "https://jackwestin.com/resources/blog/mcat-a-comprehensive-guide",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "altius",
+   "name": "Altius",
+   "url": "https://altiustestprep.com",
+   "exams": [
+    "mcat"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms cover everything its software shows. Type your totals.",
+   "steps": [
+    "Open your analytics.",
+    "Type right and total for each topic."
+   ],
+   "comes": [
+    "Right and total for each topic. Test scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://altiustestprep.com/terms-and-conditions/",
+     "quote": "cannot be reprinted, used, shared, distributed or disseminated in any way whatsoever without express written consent from Altius",
+     "updated": null,
+     "automated": "silent",
+     "own_extension": "not addressed",
+     "read": true,
+     "note": "No mention of robots, scraping or automated access. This clause covers all content displayed in its software, so avoid copying pages. Access ends 12 months after purchase."
+    }
+   ],
+   "gets": [
+    {
+     "what": "Detailed Exam Analysis",
+     "form": "page",
+     "fields": [
+      "topic",
+      "difficulty",
+      "score"
+     ],
+     "looks": "Altius says results can be reviewed by topics, subtopics, difficulty levels and other metrics. Column names, per-question time and export not confirmed.",
+     "evidence": "https://altiustestprep.com/mcat-prep/practice-exam/",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "cfa-institute",
+   "name": "CFA Institute",
+   "url": "https://www.cfainstitute.org",
+   "exams": [
+    "cfa"
+   ],
+   "kind": "official",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms ban automated reading and copying. Type your totals.",
+   "steps": [
+    "Open your practice results by topic.",
+    "Type right and total for each topic."
+   ],
+   "comes": [
+    "Right and total for each topic. Mock scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.cfainstitute.org/about/governance/policies/terms-conditions",
+     "quote": "automated script, or other automated device, process, or means to access, monitor, collect, extract, copy, download, index, archive, reproduce, harvest, or otherwise obtain site material",
+     "updated": "Updated 15 Oct 2026",
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "Official exam results report",
+     "form": "page",
+     "fields": [
+      "score",
+      "topic"
+     ],
+     "looks": "Page 1: section A gives Result (Pass / Did Not Pass), Your Score (scale score) and Minimum Passing Score; section B charts them (thin grey line = MPS, dashed blue = average, thick grey = your score, blue box = confidence interval). Page 2 charts each topic against 50% and 70% lines and the group average. Topic results are graphical, not exact percentages. Level III passers get only an email",
+     "evidence": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/cfa_understanding_your_exam_results.pdf",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Learning Ecosystem progress dashboard",
+     "form": "page",
+     "fields": [
+      "topic",
+      "score"
+     ],
+     "looks": "A review says progress and practice questions are shown by topic and module. Column names, dates and time per question not confirmed",
+     "evidence": "https://analyst.guide/guides/cfa-learning-ecosystem-review",
+     "evidence_date": null,
+     "certainty": "third party"
+    },
+    {
+     "what": "Practice Pack mock review",
+     "form": "page",
+     "fields": [
+      "given",
+      "correct"
+     ],
+     "looks": "Review shows question, options, correct solution and the confidence tag you set (low, medium, high). The Prometric-style mock's score report was visible only once, straight after finishing",
+     "evidence": "https://300hours.com/cfa-practice-pack/",
+     "evidence_date": null,
+     "certainty": "third party"
+    }
+   ]
+  },
+  {
+   "id": "analystprep",
+   "name": "AnalystPrep",
+   "url": "https://analystprep.com",
+   "exams": [
+    "cfa"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms ban copying its material. Type your totals.",
+   "steps": [
+    "Open your results by topic.",
+    "Type right and total for each topic."
+   ],
+   "comes": [
+    "Right and total for each topic. Practice exam scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://analystprep.com/terms-and-conditions/",
+     "quote": "under this license, you may not: modify or copy the materials",
+     "updated": null,
+     "automated": "silent",
+     "own_extension": "not addressed",
+     "read": true,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "Quiz history and performance dashboard",
+     "form": "page",
+     "fields": [
+      "score",
+      "topic"
+     ],
+     "looks": "A reviewer reports topic-by-topic breakdown, mock exam scores and quiz history. AnalystPrep says you can compare your score with other users. Column names, dates and time not confirmed",
+     "evidence": "https://big4accountingfirms.org/analystprep-cfa-review/",
+     "evidence_date": null,
+     "certainty": "third party"
+    }
+   ]
+  },
+  {
+   "id": "mark-meldrum",
+   "name": "Mark Meldrum",
+   "url": "https://www.markmeldrum.com",
+   "exams": [
+    "cfa"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms ban making your own copy of its question bank. Type your totals.",
+   "steps": [
+    "Open your results by topic.",
+    "Type right and total for each topic."
+   ],
+   "comes": [
+    "Right and total for each topic. Practice exam scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.markmeldrum.com/terms-conditions/",
+     "quote": "creation of alternative access that is otherwise NOT already available (downloading of videos, PDFs of mocks and/or Q-Banks, etc)",
+     "updated": "December 15, 2026",
+     "automated": "silent",
+     "own_extension": "unclear",
+     "read": true,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "Performance Stats",
+     "form": "page",
+     "fields": [
+      "score"
+     ],
+     "looks": "A competitor's comparison describes real-time 'Performance Stats' and benchmarks in the Quiz Builder and mock exams. No layout, topic split or history confirmed",
+     "evidence": "https://finance.uworld.com/cfa/uworld-cfa-vs-mark-meldrum-cfa/",
+     "evidence_date": null,
+     "certainty": "third party"
+    }
+   ]
+  },
+  {
+   "id": "salt-solutions",
+   "name": "Salt Solutions",
+   "url": "https://www.saltsolutions.com",
+   "exams": [
+    "cfa"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms ban taking information in ways the site does not offer. Type your totals.",
+   "steps": [
+    "Open your results by topic.",
+    "Type right and total for each topic."
+   ],
+   "comes": [
+    "Right and total for each topic. Practice exam scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.saltsolutions.com/terms-of-use/",
+     "quote": "You may not obtain or attempt to obtain any materials or information through any means not intentionally made available or provided for through the Salt Solutions websites.",
+     "updated": null,
+     "automated": "silent",
+     "own_extension": "unclear",
+     "read": true,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "Focus dashboard",
+     "form": "page",
+     "fields": [
+      "topic",
+      "score"
+     ],
+     "looks": "Salt says it shows performance across each topic from quizzes and exams. The 'Learn' dashboard shows course completion, not scores. Column names not confirmed",
+     "evidence": "https://www.saltsolutions.com/blog/cfa-insights/maximizing-your-cfa-exam-prep-with-an-interactive-online-platform/",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "300hours",
+   "name": "300Hours",
+   "url": "https://300hours.com",
+   "exams": [
+    "cfa"
+   ],
+   "kind": "free",
+   "ways": [
+    "paste",
+    "type"
+   ],
+   "why": "We found no terms to check, so there is no button for it.",
+   "steps": [
+    "Open the results email for your mock.",
+    "Copy the topic results and paste them here, or type them."
+   ],
+   "comes": [
+    "Right and total for each topic"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://300hours.com/privacy-policy/",
+     "quote": "",
+     "updated": null,
+     "automated": "unknown",
+     "own_extension": "unknown",
+     "read": false,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "Mock exam results email",
+     "form": "email",
+     "fields": [
+      "score",
+      "topic",
+      "correct"
+     ],
+     "looks": "Email holds overall score and percentage correct, full answer key with explanations, topic-by-topic breakdown and percentile ranking. Exact layout and whether your own picks are listed not confirmed",
+     "evidence": "https://300hours.com/free-cfa-level-1-mock-exam/",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "aicpa",
+   "name": "AICPA sample tests",
+   "url": "https://www.aicpa-cima.com/resources/article/get-familiar-with-the-cpa-exam-by-practicing-with-our-sample-tests",
+   "exams": [
+    "cpa"
+   ],
+   "kind": "official",
+   "ways": [
+    "type"
+   ],
+   "why": "Sample tests keep no record. Note your result before you close one.",
+   "steps": [
+    "Finish the sample test and read the result.",
+    "Type right and total for each topic."
+   ],
+   "comes": [
+    "Right and total, typed"
+   ],
+   "missing": [
+    "Anything you did not note down"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.aicpa-cima.com/help/terms-and-conditions",
+     "quote": "automated device, program, tool, algorithm, code, process or methodology to access, obtain, copy, monitor or republish any portion of the site or any data, content, information or services",
+     "updated": "Version 4 (no date shown)",
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "Sample test result",
+     "form": "none",
+     "fields": [],
+     "looks": "AICPA says you can see the correct answer for each item but the sample test is not scored",
+     "evidence": "https://www.aicpa-cima.com/resources/article/get-familiar-with-the-cpa-exam-by-practicing-with-our-sample-tests",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "nasba",
+   "name": "NASBA score notice",
+   "url": "https://nasba.org/exams/cpaexam/scores/",
+   "exams": [
+    "cpa"
+   ],
+   "kind": "official",
+   "ways": [
+    "type"
+   ],
+   "why": "Type what your score notice says.",
+   "steps": [
+    "Download your score notice.",
+    "Type your score under Progress."
+   ],
+   "comes": [
+    "Your score"
+   ],
+   "missing": [
+    "Single questions: the exam never shows them"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://nasba.org/termsofuse/",
+     "quote": "AUTOMATED TOOLS AND PROCESSES ARE NOT ELIGIBLE FOR ACCESS OR USE OF NASBA SITES OR SERVICES. DATA EXTRACTION, SCRAPING AND DATA MINING IS STRICTLY PROHIBITED",
+     "updated": "July 16, 2026",
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "Score Notice",
+     "form": "pdf",
+     "fields": [
+      "score"
+     ],
+     "looks": "Official score for the section, possibly credit status. Not kept indefinitely. NASBA's January 2026 guide says Texas and California get only the number from NASBA, not the notice. File type not stated",
+     "evidence": "https://nasba.org/exams/cpaexam/scores/",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Candidate Performance Report (failed sections only)",
+     "form": "pdf",
+     "fields": [
+      "topic",
+      "score"
+     ],
+     "looks": "One rating per content area plus overall by item type (multiple choice, simulations). Words used: Stronger, Comparable, Weaker, against candidates who scored 75-80. AICPA says percentages shown are the content weights, not your score",
+     "evidence": "https://nasba.org/exams/cpaexam/scores/",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "becker",
+   "name": "Becker",
+   "url": "https://www.becker.com",
+   "exams": [
+    "cpa"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms ban automated reading and use with AI. Type your totals.",
+   "steps": [
+    "Open your results by topic.",
+    "Type right and total for each topic."
+   ],
+   "comes": [
+    "Right and total for each topic. Practice exam scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.becker.com/terms-of-service",
+     "quote": "use automated means (including bots, scrapers, or similar tools) to access or collect information from the Website without Company’s prior written consent",
+     "updated": "November 1, 2026",
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "Practice Test Report",
+     "form": "page",
+     "fields": [
+      "score",
+      "time",
+      "date",
+      "correct",
+      "topic"
+     ],
+     "looks": "Summary: Attempt Date, Time Spent, Mode, Total, Correct, Incorrect, Unanswered, Score (sample: 35 of 43 correct, 81%, 48m 35s). Questions list: Unit, Module, Time Spent, Grade, with 'View by Testlet'. Order read from garbled text of an August 2024 student upload seen through a search extract; the page itself blocked us. Current layout not confirmed",
+     "evidence": "https://www.cliffsnotes.com/study-notes/20864364",
+     "evidence_date": "August 2024",
+     "certainty": "third party"
+    }
+   ]
+  },
+  {
+   "id": "gleim",
+   "name": "Gleim",
+   "url": "https://www.gleim.com/cpa-review/",
+   "exams": [
+    "cpa"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms ban saving its screens. Type your totals.",
+   "steps": [
+    "Open your results by topic.",
+    "Type right and total for each topic."
+   ],
+   "comes": [
+    "Right and total for each topic. Practice exam scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.gleim.com/terms-of-service/",
+     "quote": "You may not download and/or save a copy of any of the screens, except as otherwise provided in these Terms and Conditions of Service, for any purpose. However, you may print a copy",
+     "updated": null,
+     "automated": "silent",
+     "own_extension": "unclear",
+     "read": true,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "Performance Analysis",
+     "form": "page",
+     "fields": [
+      "score",
+      "topic"
+     ],
+     "looks": "The product page for a sister Gleim course names 'Performance Analysis'; a search extract mentions grade reports, session statistics and topic-level results. CPA column names and time format not confirmed",
+     "evidence": "https://www.gleim.com/fmaa-review/",
+     "evidence_date": null,
+     "certainty": "inferred"
+    }
+   ]
+  },
+  {
+   "id": "surgent",
+   "name": "Surgent",
+   "url": "https://www.surgent.com/exam-review/cpa-exam-review/",
+   "exams": [
+    "cpa"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms ban automated reading. Type your totals.",
+   "steps": [
+    "Open your results by topic.",
+    "Type right and total for each topic."
+   ],
+   "comes": [
+    "Right and total for each topic. Practice exam scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.surgent.com/terms-conditions/",
+     "quote": "You will not use automated means, including spiders, robots, crawlers, data mining tools, or the like to download or scrape data from the Websites, directly or indirectly",
+     "updated": "June 23, 2026",
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "ReadySCORE and progress reports",
+     "form": "page",
+     "fields": [
+      "score",
+      "topic"
+     ],
+     "looks": "Surgent says ReadySCORE is shown cumulatively, by content area and topic, and by question type. Quiz history columns not confirmed",
+     "evidence": "https://www.surgent.com/exam-review/cpa-review/resources/b2b-cpa-for-firms/",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "ninja-cpa",
+   "name": "NINJA CPA Review",
+   "url": "https://www.ninjacpareview.com",
+   "exams": [
+    "cpa"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms ban automated reading. Type your totals.",
+   "steps": [
+    "Open your results by topic.",
+    "Type right and total for each topic."
+   ],
+   "comes": [
+    "Right and total for each topic. Practice exam scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.ninjacpareview.com/terms-conditions/",
+     "quote": "you shall not use any manual or automated software, devices or other processes (including but not limited to spiders, robots, scrapers, crawlers, avatars, data mining tools or the like) to",
+     "updated": "February 2024",
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "Progress report",
+     "form": "page",
+     "fields": [
+      "score",
+      "topic"
+     ],
+     "looks": "Shows 'Average Score' (everything so far) and 'Trending Average Score' (last 5 sessions, weighted by topic). A user listed results as topic, question count, percent, e.g. 1071 questions at 74%. Forum posts are old and undated, so the present layout is not confirmed",
+     "evidence": "https://community.another71.com/c/ninja-cpa-review/ninja-mcq-discussion-thread",
+     "evidence_date": null,
+     "certainty": "third party"
+    }
+   ]
+  },
+  {
+   "id": "wiley-efficient-learning",
+   "name": "Wiley Efficient Learning",
+   "url": "https://www.efficientlearning.com",
+   "exams": [
+    "cpa",
+    "cfa"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its CPA and CFA courses were due to close by April 2024. Type totals from anything you saved.",
+   "steps": [
+    "Find a report you saved.",
+    "Type right and total for each topic."
+   ],
+   "comes": [
+    "Right and total for each topic"
+   ],
+   "missing": [
+    "Anything that closed with the course"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.wiley.com/en-us/legal/terms",
+     "quote": "Use any scraper, crawler, spider, robot or other automated means of any kind to access to copy this site, the Services, Company Content, data therein",
+     "updated": null,
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "Old Wiley course results",
+     "form": "none",
+     "fields": [],
+     "looks": "UWorld bought the business in March 2023. Its FAQ told CFA students to start building notes and metrics in the UWorld course; whether old scores moved is not confirmed",
+     "evidence": "https://www.efficientlearning.com/about-us/frequently-asked-questions/",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "finra",
+   "name": "FINRA",
+   "url": "https://www.finra.org",
+   "exams": [
+    "sie",
+    "series-7",
+    "series-63",
+    "series-65",
+    "series-66"
+   ],
+   "kind": "official",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms ban data tools. Type what your result says.",
+   "steps": [
+    "Open your result.",
+    "Type right and total, or your score."
+   ],
+   "comes": [
+    "Your score and topic results"
+   ],
+   "missing": [
+    "Single questions: the exam never shows them"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.finra.org/terms-of-use",
+     "quote": "data mining, scraping or harvesting tools (including robots)",
+     "updated": "November 9, 2023",
+     "automated": "forbidden",
+     "own_extension": "unclear",
+     "read": true,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "Official results report",
+     "form": "email",
+     "fields": [
+      "score",
+      "topic",
+      "date"
+     ],
+     "looks": "Pass: status only, no score. Fail: overall exam score and performance on each topic section. Column names and section scale not confirmed",
+     "evidence": "https://www.finra.org/registration-exams-ce/qualification-exams/testonline",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "SIE practice test feedback",
+     "form": "page",
+     "fields": [],
+     "looks": "FINRA says only: 'Get feedback at the end to see what you know and what you need to review.' Score, topic split, saving and printing not confirmed",
+     "evidence": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam/practice-test",
+     "evidence_date": null,
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "stc",
+   "name": "STC",
+   "url": "https://www.stcusa.com",
+   "exams": [
+    "sie",
+    "series-7",
+    "series-63",
+    "series-65",
+    "series-66"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms ban screenshots and use with AI. Type your totals.",
+   "steps": [
+    "Open your results by topic.",
+    "Type right and total for each topic."
+   ],
+   "comes": [
+    "Right and total for each topic. Practice exam scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.stcusa.com/eula/",
+     "quote": "use any automated tools, bots, scripts, or similar methods to access, monitor, or interact with the Services or Company Content",
+     "updated": "October 28, 2026",
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "My Scores",
+     "form": "page",
+     "fields": [
+      "score",
+      "time",
+      "topic",
+      "correct"
+     ],
+     "looks": "Three tabs. Shows score per attempt and time spent testing; clicking an exam gives detailed results including missed questions; topic breakdown follows the study manual's chapters. Tabs come from a 2018 guide; the time field from the Series 3 page. Column names, order and time format not confirmed",
+     "evidence": "https://www.stcusa.com/wp-content/uploads/2020/04/STC_ParticipantOverviewBook.pdf",
+     "evidence_date": "2018",
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "knopman-marks",
+   "name": "Knopman Marks",
+   "url": "https://knopman.com",
+   "exams": [
+    "sie",
+    "series-7",
+    "series-63",
+    "series-65",
+    "series-66"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms do not mention copying results, and we have not seen its pages. Type your totals.",
+   "steps": [
+    "Open your results by topic.",
+    "Type right and total for each topic."
+   ],
+   "comes": [
+    "Right and total for each topic. Practice exam scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://knopman.com/terms-and-conditions",
+     "quote": "Unauthorized use of an account or any attempt to share access with others may result in termination of access",
+     "updated": null,
+     "automated": "silent",
+     "own_extension": "not addressed",
+     "read": true,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "Benchmark exam scores",
+     "form": "page",
+     "fields": [
+      "score"
+     ],
+     "looks": "Site says benchmark exam scores show readiness and quizzes filter by topic, difficulty or question type. No results layout shown",
+     "evidence": "https://knopman.com/courses/series-7",
+     "evidence_date": null,
+     "certainty": "site says so"
+    },
+    {
+     "what": "Printed SIE practice exam score sheet",
+     "form": "pdf",
+     "fields": [
+      "topic",
+      "score"
+     ],
+     "looks": "Table 'Breakdown of Score': Topic, Correct Answers, Total Possible, Percentage; rows Chapter 1 to 14, then Overall out of 75. A blank paper form, not an account export",
+     "evidence": "https://info.knopman.com/hubfs/PDFs/Knopman%20Marks_SIE%20Practice%20Exam_1.pdf",
+     "evidence_date": "2018",
+     "certainty": "site says so"
+    }
+   ]
+  },
+  {
+   "id": "pass-perfect",
+   "name": "Pass Perfect",
+   "url": "https://www.passperfect.com",
+   "exams": [
+    "sie",
+    "series-7",
+    "series-63",
+    "series-65",
+    "series-66"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms ban copying what its software shows. Type your totals.",
+   "steps": [
+    "Open your results by topic.",
+    "Type right and total for each topic."
+   ],
+   "comes": [
+    "Right and total for each topic. Practice exam scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://www.passperfect.com/terms-and-conditions",
+     "quote": "(iii) modify, translate, reverse engineer, decompile, disassemble or create derivative works based upon the Software or Documentation; (iv) copy the Software or Documentation",
+     "updated": null,
+     "automated": "silent",
+     "own_extension": "not addressed",
+     "read": true,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "Online exam scores",
+     "form": "page",
+     "fields": [
+      "score"
+     ],
+     "looks": "The guarantee depends on practice final scores, which implies they are recorded. No layout, topic split, history or export confirmed",
+     "evidence": "https://www.passperfect.com/securities/sie-series-7",
+     "evidence_date": null,
+     "certainty": "inferred"
+    }
+   ]
+  },
+  {
+   "id": "examfx",
+   "name": "ExamFX",
+   "url": "https://www.examfx.com",
+   "exams": [
+    "sie",
+    "series-7",
+    "series-63",
+    "series-65",
+    "series-66"
+   ],
+   "kind": "paid",
+   "ways": [
+    "type"
+   ],
+   "why": "Its terms ban automated reading. Type your totals.",
+   "steps": [
+    "Open your results by topic.",
+    "Type right and total for each topic."
+   ],
+   "comes": [
+    "Right and total for each topic. Practice exam scores go under Progress"
+   ],
+   "missing": [
+    "Single questions and their times"
+   ],
+   "tried": false,
+   "terms": [
+    {
+     "url": "https://cas.examfx.com/website_terms.html",
+     "quote": "use any robots, spiders, scrapers or any other automated means to access the Websites for any purpose",
+     "updated": "January 1, 2026",
+     "automated": "forbidden",
+     "own_extension": "forbidden",
+     "read": true,
+     "note": null
+    }
+   ],
+   "gets": [
+    {
+     "what": "Score sheet and missed questions",
+     "form": "page",
+     "fields": [
+      "score",
+      "correct"
+     ],
+     "looks": "ExamFX's Series 7 calendar tells students to 'Review score sheet and missed questions' and then study missed topics. Columns, history, printing and time not confirmed",
+     "evidence": "https://www.examfx.com/hubfs/Sales%20Enablement%20Files/Study%20Calendars/StudyCalendar_Series%207_15-Day_LLMS_New%20Brand.pdf",
+     "evidence_date": "2023",
+     "certainty": "site says so"
+    }
+   ]
+  }
+ ]
+}

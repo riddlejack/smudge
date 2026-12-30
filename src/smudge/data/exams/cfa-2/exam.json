@@ -1,0 +1,126 @@
+{
+  "id": "cfa-2",
+  "name": "CFA Level II",
+  "full_name": "CFA Program Level II exam",
+  "group": "Finance",
+  "family": {
+    "id": "cfa",
+    "name": "CFA Program",
+    "order": 2
+  },
+  "aliases": [
+    "chartered financial analyst",
+    "cfa level 2",
+    "cfa level two",
+    "cfa 2"
+  ],
+  "status": "outline",
+  "knowledge": true,
+  "edition": {
+    "year": "2027",
+    "checked": "2026-12-22"
+  },
+  "body": {
+    "name": "CFA Institute",
+    "url": "https://www.cfainstitute.org/programs/cfa-program"
+  },
+  "links": [
+    {
+      "name": "Level II sample item sets",
+      "what": "CFA Institute's example item sets (PDF)",
+      "url": "https://www.cfainstitute.org/-/media/documents/support/programs/cfa/sample-level-II-itemset-questions.pdf",
+      "free": true
+    },
+    {
+      "name": "2027 Level II topic outlines",
+      "what": "Every learning outcome in the 2027 curriculum (PDF)",
+      "url": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/2027-cfa_l2_topic_outline.pdf",
+      "free": true
+    },
+    {
+      "name": "CFA Program Learning Ecosystem",
+      "what": "The curriculum, practice questions and mock exams. For registered candidates",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam",
+      "free": false,
+      "account": true
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Item sets: a vignette with four multiple-choice questions",
+      "share": "100%",
+      "here": "no",
+      "note": "The app can show questions about a passage, but we have written none for this exam."
+    },
+    {
+      "name": "Practical Skills Module",
+      "here": "no",
+      "note": "Not part of the exam, but you must finish one at each level before your result is released. It is done on CFA Institute's site."
+    }
+  ],
+  "missing": [
+    "There are no questions of ours for this exam yet, only its outline.",
+    "There are no lessons. You need the CFA Institute curriculum or another course as well.",
+    "The app cannot turn your percent into a CFA scale score."
+  ],
+  "scale": {
+    "kind": "points",
+    "min": 2000,
+    "max": 2900,
+    "pass": 2600,
+    "unit": "scale score",
+    "shown": "CFA Institute reports pass or did not pass, plus a scale score from 2000 to 2900 with 2600 to pass, and your results by topic. It alone can turn right answers into that score, so this app shows only your percent right here, which does not say whether you will pass.",
+    "scored_questions": 80
+  },
+  "sections": [
+    {
+      "id": "exam",
+      "name": "Level II exam",
+      "short": "Level II exam",
+      "scored_sections": 1,
+      "questions_per_section": 88,
+      "scored_questions_per_test": 80,
+      "minutes": 264,
+      "seconds_per_question": 180,
+      "blocks": [
+        {
+          "name": "Session 1",
+          "questions": 44,
+          "minutes": 132
+        },
+        {
+          "name": "Session 2",
+          "questions": 44,
+          "minutes": 132
+        }
+      ],
+      "tools": [
+        "calculator"
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Session 1 (11 item sets, 44 questions)",
+      "minutes": 132
+    },
+    {
+      "kind": "break",
+      "label": "Optional break",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Session 2 (11 item sets, 44 questions)",
+      "minutes": 132
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4
+}

@@ -1,0 +1,92 @@
+{
+  "stages": [
+    "reading",
+    "understanding",
+    "setup",
+    "working",
+    "evaluating_choices",
+    "pacing"
+  ],
+  "causes": [
+    {
+      "id": "RULE",
+      "label": "Wrong rule or test",
+      "stage": "understanding",
+      "sections": [
+        "mbe",
+        "mee"
+      ],
+      "description": "Used a rule that does not govern these facts, or left out an element."
+    },
+    {
+      "id": "EXCEPTION",
+      "label": "Forgot an exception",
+      "stage": "understanding",
+      "sections": [
+        "mbe",
+        "mee"
+      ],
+      "description": "Knew the main rule and missed the exception these facts raise."
+    },
+    {
+      "id": "FACT",
+      "label": "Missed a fact in the question",
+      "stage": "reading",
+      "sections": [
+        "mbe",
+        "mee",
+        "mpt"
+      ],
+      "description": "A detail that changes the answer was read past."
+    },
+    {
+      "id": "ASK",
+      "label": "Missed what was asked",
+      "stage": "reading",
+      "sections": [
+        "mbe"
+      ],
+      "description": "Skipped a word such as first, best, most likely, not or except."
+    },
+    {
+      "id": "HALF",
+      "label": "Picked a half-right choice",
+      "stage": "evaluating_choices",
+      "sections": [
+        "mbe"
+      ],
+      "description": "The choice was true, but did not answer this question or was only partly right."
+    },
+    {
+      "id": "RUSHED",
+      "label": "Ran short of time",
+      "stage": "pacing",
+      "sections": [
+        "mbe",
+        "mee",
+        "mpt"
+      ],
+      "description": "Guessed or hurried because the clock was low."
+    },
+    {
+      "id": "PLAN",
+      "label": "No clear plan",
+      "stage": "setup",
+      "sections": [
+        "mee",
+        "mpt"
+      ],
+      "description": "Started before deciding the point and the order of ideas."
+    },
+    {
+      "id": "SUPPORT",
+      "label": "Thin support",
+      "stage": "working",
+      "sections": [
+        "mee",
+        "mpt"
+      ],
+      "description": "The point was stated without enough reasons, facts or examples."
+    }
+  ]
+}

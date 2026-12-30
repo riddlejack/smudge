@@ -1,0 +1,170 @@
+{
+  "id": "usmle-2",
+  "name": "USMLE Step 2 CK",
+  "full_name": "United States Medical Licensing Examination Step 2 Clinical Knowledge",
+  "group": "Medicine and health",
+  "family": {
+    "id": "usmle",
+    "name": "USMLE",
+    "order": 2
+  },
+  "aliases": [
+    "usmle",
+    "step 2",
+    "step 2 ck",
+    "medical boards",
+    "medical school"
+  ],
+  "status": "outline",
+  "edition": {
+    "year": "2026",
+    "checked": "2026-12-22"
+  },
+  "body": {
+    "name": "USMLE",
+    "url": "https://www.usmle.org"
+  },
+  "knowledge": true,
+  "scale": {
+    "kind": "points",
+    "min": 1,
+    "max": 300,
+    "unit": "three-digit score",
+    "shown": "USMLE reports a three-digit score and pass or fail. The pass mark is 218 for tests from July 1, 2025. This app shows only your own accuracy and never turns it into a Step score.",
+    "pass": 218,
+    "scored_questions": 320
+  },
+  "sections": [
+    {
+      "id": "mcq",
+      "name": "Step 2 CK",
+      "short": "Step 2",
+      "scored_sections": 16,
+      "questions_per_section": 20,
+      "scored_questions_per_test": 320,
+      "minutes": 30,
+      "seconds_per_question": 90,
+      "blocks": [
+        {
+          "name": "Step 2 CK",
+          "questions": 20,
+          "minutes": 30
+        }
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Step 2 CK 1",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Step 2 CK 2",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Step 2 CK 3",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Step 2 CK 4",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Step 2 CK 5",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Step 2 CK 6",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Step 2 CK 7",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Step 2 CK 8",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Step 2 CK 9",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Step 2 CK 10",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Step 2 CK 11",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Step 2 CK 12",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Step 2 CK 13",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Step 2 CK 14",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Step 2 CK 15",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Step 2 CK 16",
+      "minutes": 30
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, one answer",
+      "here": "yes"
+    },
+    {
+      "name": "Questions with images, graphs and tables",
+      "here": "partly",
+      "note": "Graphs and tables can be shown. There are no clinical photos or scans here."
+    }
+  ],
+  "missing": [
+    "There are no Smudge questions for this exam yet. This is the outline only: log practice you do elsewhere.",
+    "Nutrition is 15-20% of the test, but each nutrition question also belongs to one of the systems, so it has no row of its own here.",
+    "There are no scans, clinical photos or heart sounds here."
+  ],
+  "links": [
+    {
+      "name": "USMLE practice materials",
+      "what": "Free sample questions in the real test software",
+      "url": "https://www.usmle.org/exam-resources",
+      "free": true
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 90
+}

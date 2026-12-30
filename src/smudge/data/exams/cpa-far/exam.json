@@ -1,0 +1,224 @@
+{
+  "id": "cpa-far",
+  "name": "CPA FAR",
+  "full_name": "Uniform CPA Examination: Financial Accounting and Reporting (FAR)",
+  "group": "Accounting and tax",
+  "family": {
+    "id": "cpa",
+    "name": "CPA Exam",
+    "order": 2
+  },
+  "aliases": [
+    "cpa",
+    "certified public accountant",
+    "uniform cpa examination",
+    "far",
+    "financial accounting and reporting",
+    "financial accounting",
+    "gaap"
+  ],
+  "status": "starter",
+  "knowledge": true,
+  "edition": {
+    "year": "2027",
+    "checked": "2026-12-26",
+    "from": "2027-01-01",
+    "until": "2027-06-30",
+    "next": "The exam moves to new test software on July 12, 2027, with no testing July 1 to 11 and slower score release for a year after."
+  },
+  "body": {
+    "name": "AICPA",
+    "url": "https://www.aicpa-cima.com/resources/toolkit/cpa-exam"
+  },
+  "links": [
+    {
+      "name": "AICPA sample test",
+      "what": "The real exam software with sample questions and simulations",
+      "url": "https://www.aicpa-cima.com/resources/article/get-familiar-with-the-cpa-exam-by-practicing-with-our-sample-tests",
+      "free": true
+    },
+    {
+      "name": "CPA Exam Blueprints 2027",
+      "what": "The official outline, with sample tasks for every topic",
+      "url": "https://assets.ctfassets.net/rb9cdnjh59cm/71s84dkfo3KEsoLlz4vv6G/c4c2a547b9c16f737b75e5e465031d3c/2609-168676_PA_Pipe_2027_CPAExam_Blueprints_Final.pdf",
+      "free": true
+    },
+    {
+      "name": "AICPA exam content page",
+      "what": "Blueprints, testlets and the policy on new rules, plus retired simulations for AUD and FAR",
+      "url": "https://www.aicpa-cima.com/resources/download/learn-what-is-tested-on-the-cpa-exam",
+      "free": true
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple-choice questions",
+      "share": "50% of the score",
+      "here": "yes"
+    },
+    {
+      "name": "Task-based simulations",
+      "share": "50% of the score",
+      "here": "partly",
+      "note": "Twenty-five short simulations, with documents in tabs and answers you type or pick. As on the real exam, each right row earns part of the credit. A result shows multiple choice and simulations apart. Your record by topic still counts a simulation as right only when every row is."
+    },
+    {
+      "name": "Research simulations with excerpts",
+      "here": "partly",
+      "note": "Two simulations here use short summaries of the rules as exhibits. The real exam gives excerpts of the standards themselves. There is no search."
+    },
+    {
+      "name": "Document review simulation",
+      "here": "partly",
+      "note": "Two simulations here ask you to pick the right wording for marked sentences of a draft. The real one has you edit the document."
+    },
+    {
+      "name": "Spreadsheet work",
+      "here": "no",
+      "note": "The real exam has a spreadsheet tool. Here you type the final numbers."
+    }
+  ],
+  "missing": [
+    "No teacher or candidate has judged these questions yet. They were checked at their sources and by three AI solvers.",
+    "This is enough for one full practice exam and about 180 questions besides. The real exam can ask more than this covers, so use a main course or book as well.",
+    "25 short simulations, 7 of them used by the full test. They are half of the real score, and the real ones have more exhibits. Work the AICPA's sample and retired simulations as well.",
+    "Research simulations with excerpts of the source materials, editing in a document review, and the spreadsheet tool. Practice them in the AICPA sample test.",
+    "How the AICPA weighs each row of a simulation is not public. Here every row counts the same.",
+    "There are no chapters to read. The lessons teach a method for each topic, not the whole subject.",
+    "Some rules are cited to the original FASB Statement, because the current Codification is not free to read in full. Not-for-profit gifts are the main case."
+  ],
+  "scale": {
+    "kind": "points",
+    "min": 0,
+    "max": 99,
+    "pass": 75,
+    "unit": "scaled score",
+    "shown": "The AICPA reports a scaled score from 0 to 99, and 75 passes. It is not a percent correct, so this app shows your accuracy by topic and never turns it into a CPA score.",
+    "scored_questions": 57
+  },
+  "sections": [
+    {
+      "id": "far",
+      "name": "Financial Accounting and Reporting",
+      "short": "FAR",
+      "scored_sections": 1,
+      "questions_per_section": 57,
+      "scored_questions_per_test": 57,
+      "minutes": 240,
+      "seconds_per_question": 144,
+      "blocks": [
+        {
+          "name": "Testlet 1: multiple choice",
+          "questions": 25,
+          "minutes": 60
+        },
+        {
+          "name": "Testlet 2: multiple choice",
+          "questions": 25,
+          "minutes": 60
+        },
+        {
+          "name": "Testlet 3: simulations",
+          "form": true,
+          "questions": 2,
+          "minutes": 34
+        },
+        {
+          "name": "Testlet 4: simulations",
+          "form": true,
+          "questions": 3,
+          "minutes": 51
+        },
+        {
+          "name": "Testlet 5: simulations",
+          "form": true,
+          "questions": 2,
+          "minutes": 35
+        }
+      ],
+      "tools": [
+        "calculator"
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Testlets 1 to 3 (50 questions, 2 simulations)",
+      "minutes": 154
+    },
+    {
+      "kind": "break",
+      "label": "Break, clock stopped",
+      "minutes": 15
+    },
+    {
+      "kind": "section",
+      "label": "Testlets 4 and 5 (5 simulations)",
+      "minutes": 86
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 20,
+  "full_test": {
+    "order": "fixed",
+    "parts": [
+      {
+        "section": "far"
+      },
+      {
+        "section": "far"
+      },
+      {
+        "section": "far"
+      },
+      {
+        "section": "far"
+      },
+      {
+        "section": "far"
+      }
+    ],
+    "breaks": [
+      {
+        "after": 3,
+        "minutes": 15
+      }
+    ],
+    "says": "The break after the third testlet stops the clock. A testlet cannot be opened again once it is handed in. The real one has one clock of 4 hours, and the minutes for each testlet here are our split.",
+    "sims_share": 0.5
+  },
+  "know": [
+    {
+      "text": "50 multiple-choice questions and 7 simulations in four hours. Each kind is half of the score, so practice simulations from the start and leave about two hours for them.",
+      "url": "https://assets.ctfassets.net/rb9cdnjh59cm/71s84dkfo3KEsoLlz4vv6G/c4c2a547b9c16f737b75e5e465031d3c/2609-168676_PA_Pipe_2027_CPAExam_Blueprints_Final.pdf",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "The passing score is 75 on a scale from 0 to 99. It is not a percent correct.",
+      "url": "https://www.aicpa-cima.com/resources/article/learn-more-about-cpa-exam-scoring-and-pass-rates",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "One break of 15 minutes stops the clock. It comes after the first two simulations. Any other break uses your time.",
+      "url": "https://www.aicpa-cima.com/resources/article/find-answers-to-frequently-asked-questions-about-cpa-exam",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "There is no testing from July 1 to 11, 2027. From July 12 the exam runs on new software, so practice on the sample test that matches your date.",
+      "url": "https://www.aicpa-cima.com/professional-insights/article/cpa-exam-UI-tech-changes-what-you-need-to-know",
+      "read": "2026-12-26"
+    }
+  ],
+  "start": [
+    "far.reporting",
+    "far.balance",
+    "far.transactions"
+  ]
+}

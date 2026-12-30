@@ -1,0 +1,14 @@
+{
+  "name": "smudge",
+  "displayName": "Smudge",
+  "version": "0.1.0",
+  "description": "LSAT, GRE, GMAT, SAT and ACT practice inside Claude Code. New questions, checked keys, and answers saved to your own record on this computer.",
+  "author": { "name": "Smudge", "url": "https://github.com/riddlejack/smudge" },
+  "homepage": "https://github.com/riddlejack/smudge",
+  "repository": "https://github.com/riddlejack/smudge",
+  "license": "MIT",
+  "keywords": ["lsat", "gre", "gmat", "sat", "act", "study"],
+  "mcpServers": {
+    "smudge": { "command": "uv", "args": ["run", "--script", "${CLAUDE_PLUGIN_ROOT}/src/smudge/connect/run.py"] }
+  }
+}

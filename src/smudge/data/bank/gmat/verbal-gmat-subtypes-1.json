@@ -1,0 +1,256 @@
+{
+ "format": 1,
+ "pack": "gmat-verbal-subtypes-1",
+ "exam": "gmat",
+ "title": "Sub-types 1",
+ "licence": "CC BY 4.0",
+ "passages": [
+  {
+   "id": "gmat-di-early-hour",
+   "exam": "gmat",
+   "kind": "tabs",
+   "title": "Opening an hour earlier",
+   "body": "",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "parts": [
+    {
+     "id": "a",
+     "label": "Email 1",
+     "body": "*From Ines Rao, head of stores, to Tom Beck, March 3*\n\nIn January we began to open the Quay bakery at seven and not at eight. Its sales have gone up by 12 percent. I would like to open all four of our bakeries at seven, beginning in April. The people who come in the first hour at Quay are mostly on their way to the ferry, and they tell us that they are glad to find us open. The extra hour costs about \\$150 a day in wages at each bakery."
+    },
+    {
+     "id": "b",
+     "label": "Email 2",
+     "body": "*From Tom Beck, head of finance, to Ines Rao, March 4*\n\nPlease look at the figures for the other bakeries first. Sales rose this winter at three of the four, and only one of the three had changed its hours. At Quay, we sell \\$220 worth of goods a day between seven and eight, but I cannot tell how many of those customers would have come later in the day if we had been closed.\n\nI suggest that we open Mill Street at seven for two months and leave Garden and Hill as they are. Mill Street is the same size as Quay, it sold as much as Quay did before January, and it stands next to the bus station."
+    },
+    {
+     "id": "c",
+     "label": "Sales",
+     "body": "Average sales a day. No bakery but Quay has changed its hours.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Bakery",
+       "November and December ($)",
+       "January and February ($)"
+      ],
+      "rows": [
+       [
+        "Quay",
+        "2,500",
+        "2,800"
+       ],
+       [
+        "Mill Street",
+        "2,500",
+        "2,600"
+       ],
+       [
+        "Garden",
+        "3,000",
+        "3,240"
+       ],
+       [
+        "Hill",
+        "2,000",
+        "1,960"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "gmat-di-early-hour-2",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.msr",
+   "subtype": "look_up",
+   "skills": [
+    "compare the rise with the added hour"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The three sources, taken together, most strongly support which of the following conclusions about the bakery at Quay?",
+   "passage": "gmat-di-early-hour",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most of those who buy something there between seven and eight would not have come later in the day."
+    },
+    {
+     "id": "B",
+     "text": "Its sales after eight o'clock were higher, on average, in January and February than in November and December."
+    },
+    {
+     "id": "C",
+     "text": "Its sales would have fallen in January and February if it had gone on opening at eight."
+    },
+    {
+     "id": "D",
+     "text": "Its sales went up by a smaller percentage than the sales of the bakery at Garden did."
+    },
+    {
+     "id": "E",
+     "text": "It takes in less between seven and eight each day than it pays in wages for that hour."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Take the first hour's sales away from the total for January and February.",
+    "trap": "The choice about who would have come later is just what Beck says that he cannot tell.",
+    "full": "In January and February, Quay sold \\$2,800 worth a day, \\$220 of it before eight. That leaves \\$2,580 after eight. In November and December, it opened at eight and sold \\$2,500 worth.",
+    "per_choice": {
+     "A": "Beck says that he cannot tell, and nothing else in the sources settles it.",
+     "C": "Sales after eight went up, so this is not supported.",
+     "D": "They went up by 12 percent at Quay and by 8 percent at Garden.",
+     "E": "It sells \\$220 worth of goods in that hour, and the wages are about \\$150."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-di-early-hour-4",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.msr",
+   "subtype": "infer",
+   "skills": [
+    "test each claim on both writers"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The two emails most strongly support the claim that Rao and Beck disagree about whether",
+   "passage": "gmat-di-early-hour",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Mill Street should open at seven for a time"
+    },
+    {
+     "id": "B",
+     "text": "Quay should go back to opening at eight"
+    },
+    {
+     "id": "C",
+     "text": "Hill should open at seven in April"
+    },
+    {
+     "id": "D",
+     "text": "Garden should close earlier in the evening"
+    },
+    {
+     "id": "E",
+     "text": "the bakeries should look for customers at the ferry"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Go through the bakeries one at a time and ask what each writer wants.",
+    "trap": "They do differ about Mill Street, but over how long to try it and not over whether to open it early.",
+    "full": "Rao would open all four bakeries at seven, beginning in April. Beck would leave Garden and Hill as they are.",
+    "per_choice": {
+     "A": "Both of them would have it open at seven.",
+     "B": "Neither of them suggests it.",
+     "D": "Neither of them mentions the evening.",
+     "E": "Neither of them suggests it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-di-five-talks",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.two_part",
+   "subtype": "logic",
+   "skills": [
+    "place the pair first"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "first",
+      "label": "Must speak first"
+     },
+     {
+      "id": "either",
+      "label": "Could speak second and could also speak last"
+     }
+    ]
+   },
+   "stem": "Five people, Farr, Gomes, Hahn, Jarvis and Kemp, will each give one talk, one after another. Jarvis will speak immediately after Gomes. Hahn will speak at some time before Gomes but will not speak first. Kemp will speak at some time after Farr.\n\nSelect the person who must speak first and the person who could speak second and could also speak last. Make only two selections, one in each row.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Farr"
+    },
+    {
+     "id": "B",
+     "text": "Gomes"
+    },
+    {
+     "id": "C",
+     "text": "Hahn"
+    },
+    {
+     "id": "D",
+     "text": "Jarvis"
+    },
+    {
+     "id": "E",
+     "text": "Kemp"
+    }
+   ],
+   "key": {
+    "first": "A",
+    "either": "E"
+   },
+   "explanation": {
+    "key_step": "Ask who cannot be first: Gomes, Jarvis and Kemp each follow someone, and Hahn is ruled out.",
+    "trap": "Jarvis can speak last, but Gomes and Hahn must both come earlier, so Jarvis can never speak second.",
+    "full": "Farr must be first, since each of the others comes after someone or is barred from going first. That leaves Hahn, then the pair Gomes and Jarvis, with Kemp placed anywhere among them: Kemp, Hahn, Gomes, Jarvis; or Hahn, Kemp, Gomes, Jarvis; or Hahn, Gomes, Jarvis, Kemp. Only Kemp can be both second and last."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

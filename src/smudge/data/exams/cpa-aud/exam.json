@@ -1,0 +1,195 @@
+{
+  "id": "cpa-aud",
+  "name": "CPA AUD",
+  "full_name": "Uniform CPA Examination: Auditing and Attestation (AUD)",
+  "group": "Accounting and tax",
+  "family": {
+    "id": "cpa",
+    "name": "CPA Exam",
+    "order": 1
+  },
+  "aliases": [
+    "cpa",
+    "certified public accountant",
+    "uniform cpa examination",
+    "aud",
+    "auditing and attestation",
+    "audit",
+    "auditing",
+    "attestation"
+  ],
+  "status": "starter",
+  "knowledge": true,
+  "edition": {
+    "year": "2027",
+    "checked": "2026-12-22",
+    "from": "2027-01-01",
+    "until": "2027-06-30",
+    "next": "The exam moves to new test software on July 12, 2027, with no testing July 1 to 11 and slower score release for a year after. Amendments to PCAOB standard QC 1000 can be tested from the third quarter of 2027."
+  },
+  "body": {
+    "name": "AICPA",
+    "url": "https://www.aicpa-cima.com/resources/toolkit/cpa-exam"
+  },
+  "links": [
+    {
+      "name": "AICPA sample test",
+      "what": "The real exam software with sample questions and simulations",
+      "url": "https://www.aicpa-cima.com/resources/article/get-familiar-with-the-cpa-exam-by-practicing-with-our-sample-tests",
+      "free": true
+    },
+    {
+      "name": "CPA Exam Blueprints 2027",
+      "what": "The official outline, with sample tasks for every topic",
+      "url": "https://assets.ctfassets.net/rb9cdnjh59cm/71s84dkfo3KEsoLlz4vv6G/c4c2a547b9c16f737b75e5e465031d3c/2609-168676_PA_Pipe_2027_CPAExam_Blueprints_Final.pdf",
+      "free": true
+    },
+    {
+      "name": "AICPA exam content page",
+      "what": "Blueprints, testlets and the policy on new rules, plus retired simulations for AUD and FAR",
+      "url": "https://www.aicpa-cima.com/resources/download/learn-what-is-tested-on-the-cpa-exam",
+      "free": true
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple-choice questions",
+      "share": "50% of the score",
+      "here": "yes"
+    },
+    {
+      "name": "Task-based simulations",
+      "share": "50% of the score",
+      "here": "partly",
+      "note": "A few short simulations, with documents in tabs and answers you type or pick. As on the real exam, each right row earns part of the credit. Your record by topic still counts a simulation as right only when every row is."
+    },
+    {
+      "name": "Research simulations with excerpts",
+      "here": "no",
+      "note": "The real exam gives excerpts of source materials as exhibits. There is no search. Practice these in the AICPA sample test."
+    },
+    {
+      "name": "Document review simulation",
+      "here": "no",
+      "note": "There is no tool here for editing marked passages in a document."
+    },
+    {
+      "name": "Spreadsheet work",
+      "here": "no",
+      "note": "The real exam has a spreadsheet tool. Here you type the final numbers."
+    }
+  ],
+  "missing": [
+    "A full bank: this is a starting set, too small for a full practice exam.",
+    "Full-length simulations with many exhibits.",
+    "Research simulations with excerpts of the source materials, document review and the spreadsheet tool. Practice them in the AICPA sample test.",
+    "Partial credit on simulations.",
+    "Government auditing standards (the Yellow Book) have no questions here, because we could not open the GAO page to check them."
+  ],
+  "scale": {
+    "kind": "points",
+    "min": 0,
+    "max": 99,
+    "pass": 75,
+    "unit": "scaled score",
+    "shown": "The AICPA reports a scaled score from 0 to 99, and 75 passes. It is not a percent correct, so this app shows your accuracy by topic and never turns it into a CPA score.",
+    "scored_questions": 85
+  },
+  "sections": [
+    {
+      "id": "aud",
+      "name": "Auditing and Attestation",
+      "short": "AUD",
+      "scored_sections": 1,
+      "questions_per_section": 85,
+      "scored_questions_per_test": 85,
+      "minutes": 240,
+      "seconds_per_question": 92,
+      "blocks": [
+        {
+          "name": "Testlet 1: multiple choice",
+          "questions": 39,
+          "minutes": 60
+        },
+        {
+          "name": "Testlet 2: multiple choice",
+          "questions": 39,
+          "minutes": 60
+        },
+        {
+          "name": "Testlet 3: simulations",
+          "form": true,
+          "questions": 2,
+          "minutes": 34
+        },
+        {
+          "name": "Testlet 4: simulations",
+          "form": true,
+          "questions": 3,
+          "minutes": 51
+        },
+        {
+          "name": "Testlet 5: simulations",
+          "form": true,
+          "questions": 2,
+          "minutes": 35
+        }
+      ],
+      "tools": [
+        "calculator"
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Testlets 1 to 3 (78 questions, 2 simulations)",
+      "minutes": 154
+    },
+    {
+      "kind": "break",
+      "label": "Break, clock stopped",
+      "minutes": 15
+    },
+    {
+      "kind": "section",
+      "label": "Testlets 4 and 5 (5 simulations)",
+      "minutes": 86
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 20,
+  "full_test": {
+    "order": "fixed",
+    "parts": [
+      {
+        "section": "aud"
+      },
+      {
+        "section": "aud"
+      },
+      {
+        "section": "aud"
+      },
+      {
+        "section": "aud"
+      },
+      {
+        "section": "aud"
+      }
+    ],
+    "breaks": [
+      {
+        "after": 3,
+        "minutes": 15
+      }
+    ],
+    "says": "The break after the third testlet stops the clock. A testlet cannot be opened again once it is handed in. The real one has one clock of 4 hours, and the minutes for each testlet here are our split."
+  }
+}

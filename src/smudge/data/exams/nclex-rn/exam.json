@@ -1,0 +1,100 @@
+{
+  "id": "nclex-rn",
+  "name": "NCLEX-RN",
+  "full_name": "National Council Licensure Examination for Registered Nurses",
+  "group": "Medicine and health",
+  "aliases": [
+    "nclex",
+    "nursing",
+    "registered nurse",
+    "rn boards",
+    "ncsbn"
+  ],
+  "status": "outline",
+  "edition": {
+    "year": "2026",
+    "checked": "2026-12-22",
+    "from": "2026-04-01",
+    "until": "2029-03-31"
+  },
+  "body": {
+    "name": "NCSBN",
+    "url": "https://www.nclex.com"
+  },
+  "knowledge": true,
+  "scale": {
+    "kind": "pass_fail",
+    "unit": "pass or fail",
+    "shown": "NCSBN reports pass or fail against a passing standard. This app shows only your own accuracy and never turns it into a pass or fail guess.",
+    "scored_questions": 103
+  },
+  "sections": [
+    {
+      "id": "nclex",
+      "name": "NCLEX",
+      "short": "NCLEX",
+      "scored_sections": 1,
+      "questions_per_section": 118,
+      "scored_questions_per_test": 103,
+      "minutes": 300,
+      "seconds_per_question": 153,
+      "blocks": [
+        {
+          "name": "NCLEX",
+          "questions": 118,
+          "minutes": 300
+        }
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "NCLEX",
+      "minutes": 300
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, one answer",
+      "here": "yes"
+    },
+    {
+      "name": "Select all that apply",
+      "here": "partly",
+      "note": "This app can ask these. The real test gives part credit on some items and this app does not."
+    },
+    {
+      "name": "Case studies",
+      "share": "18 questions on every exam",
+      "here": "no",
+      "note": "Three sets of six linked questions on one patient. There are none here."
+    },
+    {
+      "name": "Other computer item types",
+      "here": "no",
+      "note": "NCSBN uses several item formats. This app can show choice, typed number, menu and yes/no table questions, not every format."
+    }
+  ],
+  "missing": [
+    "There are no Smudge questions for this exam yet. This is the outline only: log practice you do elsewhere.",
+    "The real exam adapts: it picks each question from your answers and stops between 85 and 150 questions. A fixed set here cannot copy that.",
+    "The clock is five hours in all, breaks included, whatever length you get."
+  ],
+  "links": [
+    {
+      "name": "NCLEX test plan",
+      "what": "The official outline, with sample questions and writing tips",
+      "url": "https://www.nclex.com/files/2026_rn_test-plan.pdf",
+      "free": true
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 90
+}

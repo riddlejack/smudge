@@ -1,0 +1,2974 @@
+{
+ "format": 1,
+ "pack": "gre-quant-data-analysis",
+ "exam": "gre",
+ "title": "Data Analysis & Probability",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "averages",
+   "skills": [
+    "averages as totals"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The average (arithmetic mean) weight of 8 packages is 33 pounds. When one of them is left out, the average of the remaining 7 is 35 pounds. What is the weight, in pounds, of the one left out?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Work with totals: 8 × 33 = 264 before and 7 × 35 = 245 after.",
+    "trap": "Averages of different-sized groups cannot be subtracted. Totals can.",
+    "full": "The one left out accounts for the whole drop in the total: 264 − 245 = 19 pounds. The average went up, so it was a below-average one.",
+    "per_choice": {
+     "A": "The change times the old count.",
+     "B": "Uses 8 items where only 7 remain.",
+     "D": "Moves the average the other way once, ignoring how many items there are.",
+     "E": "Adds the averages."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared the totals, then checked by trying every whole number."
+   },
+   "family": "t:gre-one-value-removed",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "16"
+    },
+    {
+     "id": "B",
+     "text": "17"
+    },
+    {
+     "id": "C",
+     "text": "19"
+    },
+    {
+     "id": "D",
+     "text": "31"
+    },
+    {
+     "id": "E",
+     "text": "68"
+    }
+   ],
+   "id": "gre-one-value-removed-15cd7ef5"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "averages",
+   "skills": [
+    "averages as totals"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The average (arithmetic mean) length of 10 interviews is 27 minutes. When one of them is left out, the average of the remaining 9 is 25 minutes. What is the length, in minutes, of the one left out?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Work with totals: 10 × 27 = 270 before and 9 × 25 = 225 after.",
+    "trap": "Averages of different-sized groups cannot be subtracted. Totals can.",
+    "full": "The one left out accounts for the whole drop in the total: 270 − 225 = 45 minutes. The average went down, so it was an above-average one.",
+    "per_choice": {
+     "A": "Gets the direction backward.",
+     "B": "The new average.",
+     "C": "Moves the average the other way once, ignoring how many items there are.",
+     "D": "One item too few."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared the totals, then checked by trying every whole number."
+   },
+   "family": "t:gre-one-value-removed",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "9"
+    },
+    {
+     "id": "B",
+     "text": "25"
+    },
+    {
+     "id": "C",
+     "text": "29"
+    },
+    {
+     "id": "D",
+     "text": "43"
+    },
+    {
+     "id": "E",
+     "text": "45"
+    }
+   ],
+   "id": "gre-one-value-removed-6341068a"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "averages",
+   "skills": [
+    "averages as totals"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The average (arithmetic mean) weight of 7 packages is 36 pounds. When one of them is left out, the average of the remaining 6 is 32 pounds. What is the weight, in pounds, of the one left out?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Work with totals: 7 × 36 = 252 before and 6 × 32 = 192 after.",
+    "trap": "Averages of different-sized groups cannot be subtracted. Totals can.",
+    "full": "The one left out accounts for the whole drop in the total: 252 − 192 = 60 pounds. The average went down, so it was an above-average one.",
+    "per_choice": {
+     "A": "The change times the new count.",
+     "B": "The new average.",
+     "C": "Moves the average the other way once, ignoring how many items there are.",
+     "E": "Uses 7 items where only 6 remain."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared the totals, then checked by trying every whole number."
+   },
+   "family": "t:gre-one-value-removed",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "24"
+    },
+    {
+     "id": "B",
+     "text": "32"
+    },
+    {
+     "id": "C",
+     "text": "40"
+    },
+    {
+     "id": "D",
+     "text": "60"
+    },
+    {
+     "id": "E",
+     "text": "64"
+    }
+   ],
+   "id": "gre-one-value-removed-edc02c63"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "averages",
+   "skills": [
+    "a combined average leans toward the bigger group"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The average (arithmetic mean) score of the morning class on a quiz was 88. The average score of the evening class was 82. The average score of all the students in the two classes was 86.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The number of students in the morning class | The number of students in the evening class |",
+   "key": "A",
+   "explanation": {
+    "key_step": "Compare 86 with the midpoint of 88 and 82, which is 85.",
+    "trap": "The class sizes are unknown, which makes D tempting. The three averages still fix the ratio of the sizes.",
+    "full": "If the classes were the same size, the combined average would be 85. It is 86, which is closer to 88, so the morning class is larger.",
+    "per_choice": {
+     "B": "That would pull the combined average closer to 82.",
+     "C": "Equal classes would average exactly 85.",
+     "D": "You cannot find the sizes, but you can find their ratio, and that is enough to compare them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared with the midpoint, then checked every pair of class sizes up to 59."
+   },
+   "family": "t:gre-which-group-is-bigger",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-which-group-is-bigger-7a638462"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "averages",
+   "skills": [
+    "a combined average leans toward the bigger group"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The average (arithmetic mean) score of the morning class on a quiz was 75. The average score of the evening class was 95. The average score of all the students in the two classes was 87.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The number of students in the morning class | The number of students in the evening class |",
+   "key": "B",
+   "explanation": {
+    "key_step": "Compare 87 with the midpoint of 75 and 95, which is 85.",
+    "trap": "The class sizes are unknown, which makes D tempting. The three averages still fix the ratio of the sizes.",
+    "full": "If the classes were the same size, the combined average would be 85. It is 87, which is closer to 95, so the evening class is larger.",
+    "per_choice": {
+     "A": "That would pull the combined average closer to 75.",
+     "C": "Equal classes would average exactly 85.",
+     "D": "You cannot find the sizes, but you can find their ratio, and that is enough to compare them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared with the midpoint, then checked every pair of class sizes up to 59."
+   },
+   "family": "t:gre-which-group-is-bigger",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-which-group-is-bigger-5c79da4a"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "averages",
+   "skills": [
+    "a combined average leans toward the bigger group"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The average (arithmetic mean) score of the morning class on a quiz was 74. The average score of the evening class was 66. The average score of all the students in the two classes was 70.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The number of students in the morning class | The number of students in the evening class |",
+   "key": "C",
+   "explanation": {
+    "key_step": "Compare 70 with the midpoint of 74 and 66, which is 70.",
+    "trap": "The class sizes are unknown, which makes D tempting. The three averages still fix the ratio of the sizes.",
+    "full": "If the classes were the same size, the combined average would be 70. It is 70, so the classes are the same size.",
+    "per_choice": {
+     "A": "That would pull the combined average closer to 74.",
+     "B": "That would pull the combined average closer to 66.",
+     "D": "You cannot find the sizes, but you can find their ratio, and that is enough to compare them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared with the midpoint, then checked every pair of class sizes up to 59."
+   },
+   "family": "t:gre-which-group-is-bigger",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-which-group-is-bigger-6c1c6150"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "counting",
+   "skills": [
+    "count the cases you want"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many different groups of 4 people can be chosen from 7 editors and 4 designers to form a review team if the group must include at least one editor and at least one designer?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Count all the groups, then take away those with only editors and those with only designers.",
+    "trap": "Choosing one of each first and then filling the other places counts the same group several times.",
+    "full": "All groups: $\\binom{11}{4} = 330$. Only editors: $\\binom{7}{4} = 35$. Only designers: $\\binom{4}{4} = 1$. That leaves 330 − 35 − 1 = 294.",
+    "per_choice": {
+     "B": "Removes the groups with only editors but not those with only designers.",
+     "C": "Removes the groups with only designers but not those with only editors.",
+     "D": "Counts every group, including those with only one kind of person.",
+     "E": "Picks one of each first, then fills up. That counts the same group more than once."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted the unwanted groups, then checked by listing every group."
+   },
+   "family": "t:gre-pick-a-committee",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "294"
+    },
+    {
+     "id": "B",
+     "text": "295"
+    },
+    {
+     "id": "C",
+     "text": "329"
+    },
+    {
+     "id": "D",
+     "text": "330"
+    },
+    {
+     "id": "E",
+     "text": "1,008"
+    }
+   ],
+   "id": "gre-pick-a-committee-a8c8491a"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "counting",
+   "skills": [
+    "count the cases you want"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many different groups of 4 people can be chosen from 8 sopranos and 5 tenors to form a small ensemble if the group must include at least one soprano and at least one tenor?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Count all the groups, then take away those with only sopranos and those with only tenors.",
+    "trap": "Choosing one of each first and then filling the other places counts the same group several times.",
+    "full": "All groups: $\\binom{13}{4} = 715$. Only sopranos: $\\binom{8}{4} = 70$. Only tenors: $\\binom{5}{4} = 5$. That leaves 715 − 70 − 5 = 640.",
+    "per_choice": {
+     "A": "Counts only one of the possible splits.",
+     "C": "Removes the groups with only tenors but not those with only sopranos.",
+     "D": "Removes one group in place of all the bad ones.",
+     "E": "Picks one of each first, then fills up. That counts the same group more than once."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted the unwanted groups, then checked by listing every group."
+   },
+   "family": "t:gre-pick-a-committee",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "280"
+    },
+    {
+     "id": "B",
+     "text": "640"
+    },
+    {
+     "id": "C",
+     "text": "710"
+    },
+    {
+     "id": "D",
+     "text": "714"
+    },
+    {
+     "id": "E",
+     "text": "2,200"
+    }
+   ],
+   "id": "gre-pick-a-committee-25e9f830"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "counting",
+   "skills": [
+    "count the cases you want"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many different groups of 3 people can be chosen from 5 botanists and 4 chemists to form a field crew if the group must include at least one botanist and at least one chemist?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Count all the groups, then take away those with only botanists and those with only chemists.",
+    "trap": "Choosing one of each first and then filling the other places counts the same group several times.",
+    "full": "All groups: $\\binom{9}{3} = 84$. Only botanists: $\\binom{5}{3} = 10$. Only chemists: $\\binom{4}{3} = 4$. That leaves 84 − 10 − 4 = 70.",
+    "per_choice": {
+     "A": "Counts the groups you should remove.",
+     "B": "Picks only one botanist and one chemist.",
+     "C": "Counts only one of the possible splits.",
+     "D": "Counts only one of the possible splits."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted the unwanted groups, then checked by listing every group."
+   },
+   "family": "t:gre-pick-a-committee",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "14"
+    },
+    {
+     "id": "B",
+     "text": "20"
+    },
+    {
+     "id": "C",
+     "text": "30"
+    },
+    {
+     "id": "D",
+     "text": "40"
+    },
+    {
+     "id": "E",
+     "text": "70"
+    }
+   ],
+   "id": "gre-pick-a-committee-dc3e0be3"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "probability",
+   "skills": [
+    "draws without putting back"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bag holds 3 black buttons and 5 white buttons. Two buttons are drawn at random, one after the other, without replacement. What is the probability that the two are the same color?",
+   "key": "D",
+   "explanation": {
+    "key_step": "After the first draw only 7 are left, and one color has one fewer.",
+    "trap": "Two cases count: both black and both white. Add them.",
+    "full": "Both black: $\\frac{3}{8} \\times \\frac{2}{7}$. Both white: $\\frac{5}{8} \\times \\frac{4}{7}$. Together: $\\frac{13}{28}$.",
+    "per_choice": {
+     "A": "Counts only two black.",
+     "B": "Counts only one order: black then white.",
+     "C": "Counts only two white.",
+     "E": "The chance that the first one is white."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied along each branch, then checked by listing every ordered pair."
+   },
+   "family": "t:gre-two-the-same",
+   "variant": "10",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{3}{28}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{15}{56}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{5}{14}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{13}{28}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{5}{8}$"
+    }
+   ],
+   "id": "gre-two-the-same-d092541f"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "probability",
+   "skills": [
+    "draws without putting back"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bag holds 7 red marbles and 9 blue marbles. Two marbles are drawn at random, one after the other, without replacement. What is the probability that the two are different colors?",
+   "key": "A",
+   "explanation": {
+    "key_step": "After the first draw only 15 are left, and one color has one fewer.",
+    "trap": "Either color can come first, so there are two orders to add.",
+    "full": "Red then blue: $\\frac{7}{16} \\times \\frac{9}{15}$. Blue then red is the same size. Together: $\\frac{21}{40}$.",
+    "per_choice": {
+     "B": "Assumes the two outcomes are equally likely.",
+     "C": "The chance that the first one is red.",
+     "D": "Counts only two blue.",
+     "E": "Counts only two red."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied along each branch, then checked by listing every ordered pair."
+   },
+   "family": "t:gre-two-the-same",
+   "variant": "14",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{21}{40}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{7}{16}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{3}{10}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{7}{40}$"
+    }
+   ],
+   "id": "gre-two-the-same-7274a4c4"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "probability",
+   "skills": [
+    "draws without putting back"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bag holds 6 black buttons and 6 white buttons. Two buttons are drawn at random, one after the other, without replacement. What is the probability that the two are the same color?",
+   "key": "C",
+   "explanation": {
+    "key_step": "After the first draw only 11 are left, and one color has one fewer.",
+    "trap": "Two cases count: both black and both white. Add them.",
+    "full": "Both black: $\\frac{6}{12} \\times \\frac{5}{11}$. Both white: $\\frac{6}{12} \\times \\frac{5}{11}$. Together: $\\frac{5}{11}$.",
+    "per_choice": {
+     "A": "Counts only two black.",
+     "B": "Counts only one order: black then white.",
+     "D": "Puts the first one back before drawing the second.",
+     "E": "The probability of different colors."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied along each branch, then checked by listing every ordered pair."
+   },
+   "family": "t:gre-two-the-same",
+   "variant": "15",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{5}{22}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{3}{11}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{5}{11}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{6}{11}$"
+    }
+   ],
+   "id": "gre-two-the-same-c88bfc36"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "data_interpretation",
+   "skills": [
+    "percent change from a chart"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The chart shows books lent by a village library, in thousands, for six years. Between which two consecutive years was the percent increase greatest?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Divide each rise by the bar it starts from.",
+    "trap": "The tallest step up is not always the largest percent increase. A small rise from a low bar can beat it.",
+    "full": "2017 to 2018: 20 to 25, +25%; 2018 to 2019: 25 to 50, +100%; 2019 to 2020: 50 to 75, +50%; 2020 to 2021: 75 to 85, +13%; 2021 to 2022: 85 to 90, +6%. The greatest is from 2018 to 2019.",
+    "per_choice": {
+     "A": "From 20 to 25 is an increase of 5 on 20, about 25 percent.",
+     "C": "From 50 to 75 is an increase of 25 on 50, about 50 percent.",
+     "D": "From 75 to 85 is an increase of 10 on 75, about 13 percent.",
+     "E": "From 85 to 90 is an increase of 5 on 85, about 6 percent."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided each change by its starting value, then checked by comparing the fractions pair by pair."
+   },
+   "family": "t:gre-biggest-percent-jump",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "From 2017 to 2018"
+    },
+    {
+     "id": "B",
+     "text": "From 2018 to 2019"
+    },
+    {
+     "id": "C",
+     "text": "From 2019 to 2020"
+    },
+    {
+     "id": "D",
+     "text": "From 2020 to 2021"
+    },
+    {
+     "id": "E",
+     "text": "From 2021 to 2022"
+    }
+   ],
+   "figure": {
+    "kind": "chart",
+    "type": "bar",
+    "categories": [
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022"
+    ],
+    "series": [
+     {
+      "name": "Books lent by a village library",
+      "data": [
+       20,
+       25,
+       50,
+       75,
+       85,
+       90
+      ]
+     }
+    ],
+    "y": {
+     "min": 0,
+     "label": "Thousands"
+    },
+    "caption": "Books lent by a village library"
+   },
+   "id": "gre-biggest-percent-jump-418d26a2"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "data_interpretation",
+   "skills": [
+    "percent change from a chart"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The chart shows visitors to a botanical garden, in thousands, for six years. Between which two consecutive years was the percent increase greatest?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Divide each rise by the bar it starts from.",
+    "trap": "The tallest step up is not always the largest percent increase. A small rise from a low bar can beat it.",
+    "full": "2017 to 2018: 25 to 15, -40%; 2018 to 2019: 15 to 10, -33%; 2019 to 2020: 10 to 25, +150%; 2020 to 2021: 25 to 15, -40%; 2021 to 2022: 15 to 40, +167%. The greatest is from 2021 to 2022.",
+    "per_choice": {
+     "A": "This was not an increase. From 25 to 15 is a change of -10 on 25, about -40 percent.",
+     "B": "This was not an increase. From 15 to 10 is a change of -5 on 15, about -33 percent.",
+     "C": "From 10 to 25 is an increase of 15 on 10, about 150 percent.",
+     "D": "This was not an increase. From 25 to 15 is a change of -10 on 25, about -40 percent."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided each change by its starting value, then checked by comparing the fractions pair by pair."
+   },
+   "family": "t:gre-biggest-percent-jump",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "From 2017 to 2018"
+    },
+    {
+     "id": "B",
+     "text": "From 2018 to 2019"
+    },
+    {
+     "id": "C",
+     "text": "From 2019 to 2020"
+    },
+    {
+     "id": "D",
+     "text": "From 2020 to 2021"
+    },
+    {
+     "id": "E",
+     "text": "From 2021 to 2022"
+    }
+   ],
+   "figure": {
+    "kind": "chart",
+    "type": "bar",
+    "categories": [
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022"
+    ],
+    "series": [
+     {
+      "name": "Visitors to a botanical garden",
+      "data": [
+       25,
+       15,
+       10,
+       25,
+       15,
+       40
+      ]
+     }
+    ],
+    "y": {
+     "min": 0,
+     "label": "Thousands"
+    },
+    "caption": "Visitors to a botanical garden"
+   },
+   "id": "gre-biggest-percent-jump-8b87694e"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "data_interpretation",
+   "skills": [
+    "percent change from a chart"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The chart shows visitors to a botanical garden, in thousands, for six years. Between which two consecutive years was the percent increase greatest?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Divide each rise by the bar it starts from.",
+    "trap": "The tallest step up is not always the largest percent increase. A small rise from a low bar can beat it.",
+    "full": "2016 to 2017: 50 to 55, +10%; 2017 to 2018: 55 to 45, -18%; 2018 to 2019: 45 to 55, +22%; 2019 to 2020: 55 to 75, +36%; 2020 to 2021: 75 to 80, +7%. The greatest is from 2019 to 2020.",
+    "per_choice": {
+     "A": "From 50 to 55 is an increase of 5 on 50, about 10 percent.",
+     "B": "This was not an increase. From 55 to 45 is a change of -10 on 55, about -18 percent.",
+     "C": "From 45 to 55 is an increase of 10 on 45, about 22 percent.",
+     "E": "From 75 to 80 is an increase of 5 on 75, about 7 percent."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided each change by its starting value, then checked by comparing the fractions pair by pair."
+   },
+   "family": "t:gre-biggest-percent-jump",
+   "variant": "29",
+   "choices": [
+    {
+     "id": "A",
+     "text": "From 2016 to 2017"
+    },
+    {
+     "id": "B",
+     "text": "From 2017 to 2018"
+    },
+    {
+     "id": "C",
+     "text": "From 2018 to 2019"
+    },
+    {
+     "id": "D",
+     "text": "From 2019 to 2020"
+    },
+    {
+     "id": "E",
+     "text": "From 2020 to 2021"
+    }
+   ],
+   "figure": {
+    "kind": "chart",
+    "type": "bar",
+    "categories": [
+     "2016",
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021"
+    ],
+    "series": [
+     {
+      "name": "Visitors to a botanical garden",
+      "data": [
+       50,
+       55,
+       45,
+       55,
+       75,
+       80
+      ]
+     }
+    ],
+    "y": {
+     "min": 0,
+     "label": "Thousands"
+    },
+    "caption": "Visitors to a botanical garden"
+   },
+   "id": "gre-biggest-percent-jump-79880403"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "data_interpretation",
+   "skills": [
+    "read a table, then take a percent"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "The table shows the number of new accounts a credit union opened in each region. From 2023 to 2024, by how many percentage points did the South region's share of all new accounts increase?\n\nGive your answer to the nearest 0.1.",
+   "key": {
+    "value": "3",
+    "accept": [],
+    "tolerance": "0.05"
+   },
+   "explanation": {
+    "key_step": "Find the region's share of the total in each year, then subtract the shares.",
+    "trap": "A share needs the column total, which the table does not print. Add the column first.",
+    "full": "Totals: 1,640 in 2023 and 1,430 in 2024. South: 490 ÷ 1,640 is about 29.88%, and 470 ÷ 1,430 is about 32.87%. The difference is about 3 percentage points."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Computed both shares exactly, then checked in decimals."
+   },
+   "family": "t:gre-share-of-the-total",
+   "variant": "0",
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Region",
+     "2023",
+     "2024"
+    ],
+    "rows": [
+     [
+      "North",
+      430,
+      210
+     ],
+     [
+      "South",
+      490,
+      470
+     ],
+     [
+      "West",
+      180,
+      510
+     ],
+     [
+      "East",
+      540,
+      240
+     ]
+    ],
+    "caption": "New accounts by region"
+   },
+   "id": "gre-share-of-the-total-cff7c070"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "data_interpretation",
+   "skills": [
+    "read a table, then take a percent"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "The table shows the number of new accounts a credit union opened in each region. From 2024 to 2025, by how many percentage points did the East region's share of all new accounts decrease?\n\nGive your answer to the nearest 0.1.",
+   "key": {
+    "value": "2.3",
+    "accept": [],
+    "tolerance": "0.05"
+   },
+   "explanation": {
+    "key_step": "Find the region's share of the total in each year, then subtract the shares.",
+    "trap": "A share needs the column total, which the table does not print. Add the column first.",
+    "full": "Totals: 1,200 in 2024 and 1,820 in 2025. East: 140 ÷ 1,200 is about 11.67%, and 170 ÷ 1,820 is about 9.34%. The difference is about 2.3 percentage points."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Computed both shares exactly, then checked in decimals."
+   },
+   "family": "t:gre-share-of-the-total",
+   "variant": "1",
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Region",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "South",
+      530,
+      590
+     ],
+     [
+      "East",
+      140,
+      170
+     ],
+     [
+      "Central",
+      270,
+      590
+     ],
+     [
+      "West",
+      260,
+      470
+     ]
+    ],
+    "caption": "New accounts by region"
+   },
+   "id": "gre-share-of-the-total-9d0fe3ff"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "data_interpretation",
+   "skills": [
+    "read a table, then take a percent"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "The table shows the number of new accounts a credit union opened in each region. From 2024 to 2025, by how many percentage points did the Central region's share of all new accounts increase?\n\nGive your answer to the nearest 0.1.",
+   "key": {
+    "value": "2.9",
+    "accept": [],
+    "tolerance": "0.05"
+   },
+   "explanation": {
+    "key_step": "Find the region's share of the total in each year, then subtract the shares.",
+    "trap": "A share needs the column total, which the table does not print. Add the column first.",
+    "full": "Totals: 1,860 in 2024 and 1,610 in 2025. Central: 570 ÷ 1,860 is about 30.65%, and 540 ÷ 1,610 is about 33.54%. The difference is about 2.9 percentage points."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Computed both shares exactly, then checked in decimals."
+   },
+   "family": "t:gre-share-of-the-total",
+   "variant": "3",
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Region",
+     "2024",
+     "2025"
+    ],
+    "rows": [
+     [
+      "Coastal",
+      470,
+      120
+     ],
+     [
+      "North",
+      470,
+      520
+     ],
+     [
+      "Central",
+      570,
+      540
+     ],
+     [
+      "West",
+      350,
+      430
+     ]
+    ],
+    "caption": "New accounts by region"
+   },
+   "id": "gre-share-of-the-total-8bf6464c"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "data_interpretation",
+   "skills": [
+    "compare two lines on a chart"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The chart shows the monthly revenue and cost of a bookshop, in thousands of dollars. (Profit is revenue minus cost.) In how many of the eight months was the profit greater than \\$10,000?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Look for months where the revenue point is more than 10 above the cost point.",
+    "trap": "A gap of exactly 10 does not count.",
+    "full": "Revenue less cost, month by month: Jan 5, Feb 25, Mar 5, Apr 20, May 25, Jun 10, Jul 25, Aug 5. More than 10: Feb, Apr, May, Jul, so 4.",
+    "per_choice": {
+     "A": "Counts every month with any profit.",
+     "B": "Two months too many.",
+     "C": "Counts months when the profit was exactly \\$10,000. The question says greater.",
+     "E": "Two months too few."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted month by month, then checked by comparing the lines directly."
+   },
+   "family": "t:gre-gap-between-lines",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "4"
+    },
+    {
+     "id": "E",
+     "text": "2"
+    }
+   ],
+   "figure": {
+    "kind": "chart",
+    "type": "line",
+    "categories": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug"
+    ],
+    "series": [
+     {
+      "name": "Revenue",
+      "data": [
+       40,
+       50,
+       30,
+       60,
+       45,
+       30,
+       45,
+       35
+      ]
+     },
+     {
+      "name": "Cost",
+      "data": [
+       35,
+       25,
+       25,
+       40,
+       20,
+       20,
+       20,
+       30
+      ]
+     }
+    ],
+    "y": {
+     "min": 0,
+     "step": 10,
+     "label": "Thousands of dollars"
+    }
+   },
+   "id": "gre-gap-between-lines-0994be79"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "data_interpretation",
+   "skills": [
+    "compare two lines on a chart"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The chart shows the monthly revenue and cost of a bakery, in thousands of dollars. (Profit is revenue minus cost.) In how many of the eight months was the profit greater than \\$15,000?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Look for months where the revenue point is more than 15 above the cost point.",
+    "trap": "A gap of exactly 15 does not count.",
+    "full": "Revenue less cost, month by month: Jan -10, Feb 5, Mar 15, Apr 25, May -5, Jun -10, Jul 20, Aug -5. More than 15: Apr, Jul, so 2.",
+    "per_choice": {
+     "A": "One month too few. Check each gap against the scale.",
+     "C": "Counts months when the profit was exactly \\$15,000. The question says greater.",
+     "D": "Counts every month with any profit.",
+     "E": "Counts the months that do not qualify."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted month by month, then checked by comparing the lines directly."
+   },
+   "family": "t:gre-gap-between-lines",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "4"
+    },
+    {
+     "id": "E",
+     "text": "6"
+    }
+   ],
+   "figure": {
+    "kind": "chart",
+    "type": "line",
+    "categories": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug"
+    ],
+    "series": [
+     {
+      "name": "Revenue",
+      "data": [
+       20,
+       40,
+       35,
+       60,
+       20,
+       15,
+       55,
+       15
+      ]
+     },
+     {
+      "name": "Cost",
+      "data": [
+       30,
+       35,
+       20,
+       35,
+       25,
+       25,
+       35,
+       20
+      ]
+     }
+    ],
+    "y": {
+     "min": 0,
+     "step": 10,
+     "label": "Thousands of dollars"
+    }
+   },
+   "id": "gre-gap-between-lines-63d80de2"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "data_interpretation",
+   "skills": [
+    "compare two lines on a chart"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The chart shows the monthly revenue and cost of a repair shop, in thousands of dollars. (Profit is revenue minus cost.) In how many of the eight months was the profit greater than \\$10,000?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Look for months where the revenue point is more than 10 above the cost point.",
+    "trap": "A gap of exactly 10 does not count.",
+    "full": "Revenue less cost, month by month: Jan 10, Feb 20, Mar 10, Apr 25, May 20, Jun 5, Jul 10, Aug -10. More than 10: Feb, Apr, May, so 3.",
+    "per_choice": {
+     "B": "One month too many. Check each gap against the scale.",
+     "C": "Counts the months that do not qualify.",
+     "D": "Counts months when the profit was exactly \\$10,000. The question says greater.",
+     "E": "Counts every month with any profit."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted month by month, then checked by comparing the lines directly."
+   },
+   "family": "t:gre-gap-between-lines",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "6"
+    },
+    {
+     "id": "E",
+     "text": "7"
+    }
+   ],
+   "figure": {
+    "kind": "chart",
+    "type": "line",
+    "categories": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug"
+    ],
+    "series": [
+     {
+      "name": "Revenue",
+      "data": [
+       45,
+       45,
+       45,
+       65,
+       60,
+       35,
+       45,
+       30
+      ]
+     },
+     {
+      "name": "Cost",
+      "data": [
+       35,
+       25,
+       35,
+       40,
+       40,
+       30,
+       35,
+       40
+      ]
+     }
+    ],
+    "y": {
+     "min": 0,
+     "step": 10,
+     "label": "Thousands of dollars"
+    }
+   },
+   "id": "gre-gap-between-lines-88756e93"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "distributions",
+   "skills": [
+    "standard deviations from the mean"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The weights of the parcels a depot handles are normally distributed with a mean of 350 grams and a standard deviation of 15 grams. Approximately what percent of them are between 320 and 365 grams?\n\n(In a normal distribution, about 34 percent of the values lie between the mean and 1 standard deviation above it, about 14 percent between 1 and 2 above it, and about 2 percent more than 2 above it.)",
+   "key": "C",
+   "explanation": {
+    "key_step": "Turn each number into standard deviations from the mean: 320 is 2 standard deviations below and 365 is 1 standard deviation above.",
+    "trap": "The curve is symmetric, so the same shares hold below the mean. Add the pieces on both sides when the range crosses the mean.",
+    "full": "The pieces from left to right are 2, 14, 34, 34, 14 and 2 percent. Adding those that are between 320 and 365 gives 82 percent.",
+    "per_choice": {
+     "A": "The share more than 1 standard deviation out on one side.",
+     "B": "The share within 1 standard deviation on one side only.",
+     "D": "The share on one side of a point 1 standard deviation out.",
+     "E": "The share within 2 standard deviations on both sides."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the pieces of the curve, then checked by subtracting cumulative shares."
+   },
+   "family": "t:gre-normal-share",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "16%"
+    },
+    {
+     "id": "B",
+     "text": "34%"
+    },
+    {
+     "id": "C",
+     "text": "82%"
+    },
+    {
+     "id": "D",
+     "text": "84%"
+    },
+    {
+     "id": "E",
+     "text": "96%"
+    }
+   ],
+   "id": "gre-normal-share-cfcd4be4"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "distributions",
+   "skills": [
+    "standard deviations from the mean"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The lifetimes of a certain battery are normally distributed with a mean of 540 hours and a standard deviation of 20 hours. Approximately what percent of them are between 500 and 540 hours?\n\n(In a normal distribution, about 34 percent of the values lie between the mean and 1 standard deviation above it, about 14 percent between 1 and 2 above it, and about 2 percent more than 2 above it.)",
+   "key": "E",
+   "explanation": {
+    "key_step": "Turn each number into standard deviations from the mean: 500 is 2 standard deviations below and 540 is the mean.",
+    "trap": "The curve is symmetric, so the same shares hold below the mean. Add the pieces on both sides when the range crosses the mean.",
+    "full": "The pieces from left to right are 2, 14, 34, 34, 14 and 2 percent. Adding those that are between 500 and 540 gives 48 percent.",
+    "per_choice": {
+     "A": "The share more than 2 standard deviations out on one side.",
+     "B": "The share between 1 and 2 standard deviations on one side.",
+     "C": "The share more than 1 standard deviation out on one side.",
+     "D": "The share within 1 standard deviation on one side only."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the pieces of the curve, then checked by subtracting cumulative shares."
+   },
+   "family": "t:gre-normal-share",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2%"
+    },
+    {
+     "id": "B",
+     "text": "14%"
+    },
+    {
+     "id": "C",
+     "text": "16%"
+    },
+    {
+     "id": "D",
+     "text": "34%"
+    },
+    {
+     "id": "E",
+     "text": "48%"
+    }
+   ],
+   "id": "gre-normal-share-936fb5e7"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "distributions",
+   "skills": [
+    "standard deviations from the mean"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The weights of the parcels a depot handles are normally distributed with a mean of 580 grams and a standard deviation of 8 grams. Approximately what percent of them are between 564 and 588 grams?\n\n(In a normal distribution, about 34 percent of the values lie between the mean and 1 standard deviation above it, about 14 percent between 1 and 2 above it, and about 2 percent more than 2 above it.)",
+   "key": "E",
+   "explanation": {
+    "key_step": "Turn each number into standard deviations from the mean: 564 is 2 standard deviations below and 588 is 1 standard deviation above.",
+    "trap": "The curve is symmetric, so the same shares hold below the mean. Add the pieces on both sides when the range crosses the mean.",
+    "full": "The pieces from left to right are 2, 14, 34, 34, 14 and 2 percent. Adding those that are between 564 and 588 gives 82 percent.",
+    "per_choice": {
+     "A": "The share more than 2 standard deviations out on one side.",
+     "B": "The share more than 1 standard deviation out on one side.",
+     "C": "The share within 1 standard deviation on one side only.",
+     "D": "The share within 1 standard deviation on both sides."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the pieces of the curve, then checked by subtracting cumulative shares."
+   },
+   "family": "t:gre-normal-share",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2%"
+    },
+    {
+     "id": "B",
+     "text": "16%"
+    },
+    {
+     "id": "C",
+     "text": "34%"
+    },
+    {
+     "id": "D",
+     "text": "68%"
+    },
+    {
+     "id": "E",
+     "text": "82%"
+    }
+   ],
+   "id": "gre-normal-share-aecf17a1"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "spread",
+   "skills": [
+    "what changes a standard deviation"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "List $R$: 8, 21, 22, 25, 36\n\nList $S$: 28, 41, 42, 45, 56\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The standard deviation of the numbers in $R$ | The standard deviation of the numbers in $S$ |",
+   "key": "C",
+   "explanation": {
+    "key_step": "Standard deviation depends only on how far apart the numbers are.",
+    "trap": "No calculation is needed. A list of larger numbers does not have to have a larger standard deviation.",
+    "full": "Each number in $S$ is 20 more than one in $R$. Sliding a list along does not change how spread out it is.",
+    "per_choice": {
+     "A": "Compare the gaps between the numbers, not their size.",
+     "B": "Compare the gaps between the numbers, not their size.",
+     "D": "Both lists are given in full, so both standard deviations are fixed."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Computed both variances exactly, then checked using the gaps between every pair."
+   },
+   "family": "t:gre-spread-of-a-list",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-spread-of-a-list-2825688d"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "spread",
+   "skills": [
+    "what changes a standard deviation"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "List $R$: 9, 10, 22, 34, 40\n\nList $S$: 9, 10, 22, 34, 35\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The standard deviation of the numbers in $R$ | The standard deviation of the numbers in $S$ |",
+   "key": "A",
+   "explanation": {
+    "key_step": "Standard deviation depends only on how far apart the numbers are.",
+    "trap": "No calculation is needed. A list of larger numbers does not have to have a larger standard deviation.",
+    "full": "The lists match except that the largest number in $R$ is 5 further out, which spreads it more.",
+    "per_choice": {
+     "B": "Compare the gaps between the numbers, not their size.",
+     "C": "The gaps are not the same in the two lists.",
+     "D": "Both lists are given in full, so both standard deviations are fixed."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Computed both variances exactly, then checked using the gaps between every pair."
+   },
+   "family": "t:gre-spread-of-a-list",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-spread-of-a-list-10220c54"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "spread",
+   "skills": [
+    "what changes a standard deviation"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "List $R$: 3, 5, 10, 14, 28\n\nList $S$: 6, 10, 20, 28, 56\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The standard deviation of the numbers in $R$ | The standard deviation of the numbers in $S$ |",
+   "key": "B",
+   "explanation": {
+    "key_step": "Standard deviation depends only on how far apart the numbers are.",
+    "trap": "No calculation is needed. A list of larger numbers does not have to have a larger standard deviation.",
+    "full": "Each number in $S$ is twice one in $R$, so every gap doubles and the spread doubles.",
+    "per_choice": {
+     "A": "Compare the gaps between the numbers, not their size.",
+     "C": "The gaps are not the same in the two lists.",
+     "D": "Both lists are given in full, so both standard deviations are fixed."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Computed both variances exactly, then checked using the gaps between every pair."
+   },
+   "family": "t:gre-spread-of-a-list",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-spread-of-a-list-6db393a0"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "averages",
+   "skills": [
+    "how far an unknown can move the median"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "many"
+   },
+   "stem": "A list has seven numbers: 21, 26, 25, 24, 3, 17 and $x$. Which of the following could be the median of the list?\n\nIndicate all such values.",
+   "key": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "explanation": {
+    "key_step": "Put the six known numbers in order: 3, 17, 21, 24, 25, 26. The median of seven is the 4th.",
+    "trap": "The list is not given in order. Sort it before you find the middle.",
+    "full": "If $x$ is small, the 4th number is 21. If $x$ is large, it is 24. If $x$ lies between them, the median is $x$ itself. So the median can be any value from 21 to 24.",
+    "per_choice": {
+     "A": "The median cannot fall below 21.",
+     "B": "Happens when $x$ is 21 or less.",
+     "C": "Happens when $x$ is 22.",
+     "D": "Happens when $x$ is 22.5.",
+     "E": "Happens when $x$ is 24 or more.",
+     "F": "The median cannot rise above 24."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the range by moving x, then checked half steps from -20 to 80."
+   },
+   "family": "t:gre-possible-medians",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "17"
+    },
+    {
+     "id": "B",
+     "text": "21"
+    },
+    {
+     "id": "C",
+     "text": "22"
+    },
+    {
+     "id": "D",
+     "text": "22.5"
+    },
+    {
+     "id": "E",
+     "text": "24"
+    },
+    {
+     "id": "F",
+     "text": "25"
+    }
+   ],
+   "id": "gre-possible-medians-9094c3b0"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "averages",
+   "skills": [
+    "how far an unknown can move the median"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "many"
+   },
+   "stem": "A list has seven numbers: 29, 17, 20, 15, 33, 35 and $x$. Which of the following could be the median of the list?\n\nIndicate all such values.",
+   "key": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "explanation": {
+    "key_step": "Put the six known numbers in order: 15, 17, 20, 29, 33, 35. The median of seven is the 4th.",
+    "trap": "The list is not given in order. Sort it before you find the middle.",
+    "full": "If $x$ is small, the 4th number is 20. If $x$ is large, it is 29. If $x$ lies between them, the median is $x$ itself. So the median can be any value from 20 to 29.",
+    "per_choice": {
+     "A": "The median cannot fall below 20.",
+     "B": "Happens when $x$ is 20 or less.",
+     "C": "Happens when $x$ is 24.5.",
+     "D": "Happens when $x$ is 25.",
+     "E": "Happens when $x$ is 29 or more.",
+     "F": "The median cannot rise above 29."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the range by moving x, then checked half steps from -20 to 80."
+   },
+   "family": "t:gre-possible-medians",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "17"
+    },
+    {
+     "id": "B",
+     "text": "20"
+    },
+    {
+     "id": "C",
+     "text": "24.5"
+    },
+    {
+     "id": "D",
+     "text": "25"
+    },
+    {
+     "id": "E",
+     "text": "29"
+    },
+    {
+     "id": "F",
+     "text": "33"
+    }
+   ],
+   "id": "gre-possible-medians-0a85266e"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "averages",
+   "skills": [
+    "how far an unknown can move the median"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "many"
+   },
+   "stem": "A list has seven numbers: 27, 5, 8, 24, 6, 37 and $x$. Which of the following could be the median of the list?\n\nIndicate all such values.",
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "explanation": {
+    "key_step": "Put the six known numbers in order: 5, 6, 8, 24, 27, 37. The median of seven is the 4th.",
+    "trap": "The list is not given in order. Sort it before you find the middle.",
+    "full": "If $x$ is small, the 4th number is 8. If $x$ is large, it is 24. If $x$ lies between them, the median is $x$ itself. So the median can be any value from 8 to 24.",
+    "per_choice": {
+     "A": "The median cannot fall below 8.",
+     "B": "Happens when $x$ is 8 or less.",
+     "C": "Happens when $x$ is 16.",
+     "D": "Happens when $x$ is 24 or more.",
+     "E": "The median cannot rise above 24."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the range by moving x, then checked half steps from -20 to 80."
+   },
+   "family": "t:gre-possible-medians",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "16"
+    },
+    {
+     "id": "D",
+     "text": "24"
+    },
+    {
+     "id": "E",
+     "text": "27"
+    }
+   ],
+   "id": "gre-possible-medians-4dc4a9f1"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "counting",
+   "skills": [
+    "at least: add the cases"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A committee of 4 people is chosen from 5 teachers and 5 parents. How many different committees have at least 2 teachers?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Add the cases: exactly 2 teachers, exactly 3, exactly 4.",
+    "trap": "Picking 2 teachers and then anyone counts the same committee more than once.",
+    "full": "$10 \\times 10 + 10 \\times 5 + 5 \\times 1 = 155$.",
+    "per_choice": {
+     "A": "Counts the committees that do not fit.",
+     "B": "Counts exactly 2 teachers and leaves out more.",
+     "C": "Close, but no right step leads to it.",
+     "E": "Counts at least 1 teacher."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the cases, then listed every committee."
+   },
+   "family": "t:gre-at-least-two",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "55"
+    },
+    {
+     "id": "B",
+     "text": "100"
+    },
+    {
+     "id": "C",
+     "text": "150"
+    },
+    {
+     "id": "D",
+     "text": "155"
+    },
+    {
+     "id": "E",
+     "text": "205"
+    }
+   ],
+   "id": "gre-at-least-two-bc55275f"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "counting",
+   "skills": [
+    "at least: add the cases"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A committee of 3 people is chosen from 5 teachers and 6 parents. How many different committees have at least 2 teachers?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Add the cases: exactly 2 teachers, exactly 3.",
+    "trap": "Picking 2 teachers and then anyone counts the same committee more than once.",
+    "full": "$10 \\times 6 + 10 \\times 1 = 70$.",
+    "per_choice": {
+     "A": "Close, but no right step leads to it.",
+     "C": "Counts the committees that do not fit.",
+     "D": "Counts at least 1 teacher.",
+     "E": "Counts every committee."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the cases, then listed every committee."
+   },
+   "family": "t:gre-at-least-two",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "64"
+    },
+    {
+     "id": "B",
+     "text": "70"
+    },
+    {
+     "id": "C",
+     "text": "95"
+    },
+    {
+     "id": "D",
+     "text": "145"
+    },
+    {
+     "id": "E",
+     "text": "165"
+    }
+   ],
+   "id": "gre-at-least-two-862a5bf4"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "counting",
+   "skills": [
+    "at least: add the cases"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A committee of 4 people is chosen from 5 teachers and 3 parents. How many different committees have at least 2 teachers?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Add the cases: exactly 2 teachers, exactly 3, exactly 4.",
+    "trap": "Picking 2 teachers and then anyone counts the same committee more than once.",
+    "full": "$10 \\times 3 + 10 \\times 3 + 5 \\times 1 = 65$.",
+    "per_choice": {
+     "A": "Counts the committees that do not fit.",
+     "B": "Close, but no right step leads to it.",
+     "D": "Counts every committee.",
+     "E": "Picks 2 teachers, then anyone. That counts some committees more than once."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the cases, then listed every committee."
+   },
+   "family": "t:gre-at-least-two",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "text": "62"
+    },
+    {
+     "id": "C",
+     "text": "65"
+    },
+    {
+     "id": "D",
+     "text": "70"
+    },
+    {
+     "id": "E",
+     "text": "150"
+    }
+   ],
+   "id": "gre-at-least-two-20ad3600"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "probability",
+   "skills": [
+    "at least one is 1 minus none"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The probability that it rains on Saturday is $\\frac{3}{5}$. The probability that it rains on Sunday is $\\frac{1}{4}$, whatever happens on Saturday. What is the probability that it rains on at least one of the two days?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Find the chance of no rain: $\\frac{2}{5} \\times \\frac{3}{4}$.",
+    "trap": "Adding the two chances counts a weekend with rain on both days twice.",
+    "full": "$1 - \\frac{3}{10} = \\frac{7}{10}$.",
+    "per_choice": {
+     "B": "Adds the two, which counts rain on both days twice.",
+     "C": "No rain at all.",
+     "D": "Rain on exactly one day.",
+     "E": "The larger one alone."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took away the chance of none, then added the three ways it can rain."
+   },
+   "family": "t:gre-at-least-one",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{7}{10}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{17}{20}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{3}{10}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{11}{20}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{3}{5}$"
+    }
+   ],
+   "id": "gre-at-least-one-6e099dfc"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "probability",
+   "skills": [
+    "at least one is 1 minus none"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The probability that it rains on Saturday is $\\frac{1}{5}$. The probability that it rains on Sunday is $\\frac{1}{4}$, whatever happens on Saturday. What is the probability that it rains on at least one of the two days?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Find the chance of no rain: $\\frac{4}{5} \\times \\frac{3}{4}$.",
+    "trap": "Adding the two chances counts a weekend with rain on both days twice.",
+    "full": "$1 - \\frac{3}{5} = \\frac{2}{5}$.",
+    "per_choice": {
+     "A": "At least one dry day.",
+     "B": "The larger one alone.",
+     "C": "Rain on exactly one day.",
+     "E": "Rain on both days."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took away the chance of none, then added the three ways it can rain."
+   },
+   "family": "t:gre-at-least-one",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{19}{20}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{1}{4}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{7}{20}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{2}{5}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{1}{20}$"
+    }
+   ],
+   "id": "gre-at-least-one-217f45ab"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "probability",
+   "skills": [
+    "at least one is 1 minus none"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The probability that it rains on Saturday is $\\frac{1}{5}$. The probability that it rains on Sunday is $\\frac{2}{3}$, whatever happens on Saturday. What is the probability that it rains on at least one of the two days?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Find the chance of no rain: $\\frac{4}{5} \\times \\frac{1}{3}$.",
+    "trap": "Adding the two chances counts a weekend with rain on both days twice.",
+    "full": "$1 - \\frac{4}{15} = \\frac{11}{15}$.",
+    "per_choice": {
+     "A": "The larger one alone.",
+     "B": "Rain on exactly one day.",
+     "C": "No rain at all.",
+     "D": "Rain on both days."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took away the chance of none, then added the three ways it can rain."
+   },
+   "family": "t:gre-at-least-one",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{2}{3}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{3}{5}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{4}{15}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{2}{15}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{11}{15}$"
+    }
+   ],
+   "id": "gre-at-least-one-281a157e"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "probability",
+   "skills": [
+    "the second draw depends on the first"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bag holds 3 green tickets and 8 yellow tickets. Two tickets are taken out at random, one after the other, and the first is not put back. What is the probability that both are the same color?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Add two cases: both green, or both yellow.",
+    "trap": "After the first draw there is one fewer in the bag, and one fewer of that color.",
+    "full": "$\\frac{3}{11} \\times \\frac{1}{5} + \\frac{8}{11} \\times \\frac{7}{10} = \\frac{31}{55}$.",
+    "per_choice": {
+     "A": "Treats same and different as equally likely.",
+     "B": "Both yellow only.",
+     "C": "Two different colors.",
+     "D": "Both green only."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the two cases, then listed every pair."
+   },
+   "family": "t:gre-two-the-same",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{28}{55}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{24}{55}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{3}{55}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{31}{55}$"
+    }
+   ],
+   "id": "gre-same-color-bd5a3ab4"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "probability",
+   "skills": [
+    "the second draw depends on the first"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bag holds 5 black socks and 8 gray socks. Two socks are taken out at random, one after the other, and the first is not put back. What is the probability that both are the same color?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Add two cases: both black, or both gray.",
+    "trap": "After the first draw there is one fewer in the bag, and one fewer of that color.",
+    "full": "$\\frac{5}{13} \\times \\frac{1}{3} + \\frac{8}{13} \\times \\frac{7}{12} = \\frac{19}{39}$.",
+    "per_choice": {
+     "A": "Two different colors.",
+     "B": "Both black only.",
+     "D": "Both gray only.",
+     "E": "Treats same and different as equally likely."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the two cases, then listed every pair."
+   },
+   "family": "t:gre-two-the-same",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{20}{39}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{5}{39}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{19}{39}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{14}{39}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{1}{2}$"
+    }
+   ],
+   "id": "gre-same-color-97064f7e"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "probability",
+   "skills": [
+    "the second draw depends on the first"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bag holds 4 black socks and 8 gray socks. Two socks are taken out at random, one after the other, and the first is not put back. What is the probability that both are the same color?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Add two cases: both black, or both gray.",
+    "trap": "After the first draw there is one fewer in the bag, and one fewer of that color.",
+    "full": "$\\frac{1}{3} \\times \\frac{3}{11} + \\frac{2}{3} \\times \\frac{7}{11} = \\frac{17}{33}$.",
+    "per_choice": {
+     "A": "Treats same and different as equally likely.",
+     "B": "Two different colors.",
+     "C": "Both gray only.",
+     "E": "Puts the first one back."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the two cases, then listed every pair."
+   },
+   "family": "t:gre-two-the-same",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{16}{33}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{14}{33}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{17}{33}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{5}{9}$"
+    }
+   ],
+   "id": "gre-same-color-1561a522"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "spread",
+   "skills": [
+    "spread does not change when everything shifts"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "List K is 7, 12, 17, 25, 29. List L is made by moving each number in list K halfway toward the mean of list K.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The standard deviation of list K | The standard deviation of list L |",
+   "key": "A",
+   "explanation": {
+    "key_step": "Ask how far the numbers are from their mean, not how big they are.",
+    "trap": "You never need to work out a standard deviation here.",
+    "full": "Every distance from the mean is halved.",
+    "per_choice": {
+     "B": "Quantity B is not larger here. You never need to work out a standard deviation here.",
+     "C": "One is larger. You never need to work out a standard deviation here.",
+     "D": "What is given settles it: every allowed case comes out the same way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-spread",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-spread-29bb8b86"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "spread",
+   "skills": [
+    "spread does not change when everything shifts"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "List K is 7, 10, 24, 29, 30. List L is made by multiplying each number in list K by 4.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The standard deviation of list K | The standard deviation of list L |",
+   "key": "B",
+   "explanation": {
+    "key_step": "Ask how far the numbers are from their mean, not how big they are.",
+    "trap": "You never need to work out a standard deviation here.",
+    "full": "Every distance from the mean is multiplied by 4.",
+    "per_choice": {
+     "A": "Quantity A is not larger here. You never need to work out a standard deviation here.",
+     "C": "One is larger. You never need to work out a standard deviation here.",
+     "D": "What is given settles it: every allowed case comes out the same way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-spread",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-spread-937095bb"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "spread",
+   "skills": [
+    "spread does not change when everything shifts"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "List K is 7, 20, 25, 28, 35. List L is made by adding 3 to each number in list K.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The standard deviation of list K | The standard deviation of list L |",
+   "key": "C",
+   "explanation": {
+    "key_step": "Ask how far the numbers are from their mean, not how big they are.",
+    "trap": "You never need to work out a standard deviation here.",
+    "full": "Every number and the mean move by the same amount, so the distances do not change.",
+    "per_choice": {
+     "A": "Quantity A is not larger here. You never need to work out a standard deviation here.",
+     "B": "Quantity B is not larger here. You never need to work out a standard deviation here.",
+     "D": "What is given settles it: every allowed case comes out the same way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-spread",
+   "variant": "14",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-spread-b439f62d"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "probability",
+   "skills": [
+    "when chances may be added"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The probability of event R is $\\frac{1}{3}$ and the probability of event S is $\\frac{2}{5}$.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The probability that at least one of R and S happens | $\\frac{11}{15}$ |",
+   "key": "D",
+   "explanation": {
+    "key_step": "Adding the two counts the case where both happen twice.",
+    "trap": "You can add two chances only when both cannot happen at once. Independent does not mean that.",
+    "full": "If both can happen, the chance is less than the sum. If they cannot, it equals the sum. The question does not say which.",
+    "per_choice": {
+     "A": "True in some cases the question allows, not in all.",
+     "B": "True in some cases the question allows, not in all.",
+     "C": "They are equal in one case at most."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-either",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-either-0c4dbff1"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "probability",
+   "skills": [
+    "when chances may be added"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The probability of event R is $\\frac{1}{3}$ and the probability of event S is $\\frac{2}{5}$. Events R and S are independent.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The probability that at least one of R and S happens | $\\frac{11}{15}$ |",
+   "key": "B",
+   "explanation": {
+    "key_step": "Adding the two counts the case where both happen twice.",
+    "trap": "You can add two chances only when both cannot happen at once. Independent does not mean that.",
+    "full": "Both happen with probability $\\frac{2}{15}$, so the chance of at least one is $\\frac{3}{5}$, less than the sum.",
+    "per_choice": {
+     "A": "Quantity A is not larger here. You can add two chances only when both cannot happen at once. Independent does not mean that.",
+     "C": "One is larger. You can add two chances only when both cannot happen at once. Independent does not mean that.",
+     "D": "What is given settles it: every allowed case comes out the same way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-either",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-either-ec2dc784"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "probability",
+   "skills": [
+    "when chances may be added"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The probability of event R is $\\frac{1}{4}$ and the probability of event S is $\\frac{1}{6}$.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The probability that at least one of R and S happens | $\\frac{5}{12}$ |",
+   "key": "D",
+   "explanation": {
+    "key_step": "Adding the two counts the case where both happen twice.",
+    "trap": "You can add two chances only when both cannot happen at once. Independent does not mean that.",
+    "full": "If both can happen, the chance is less than the sum. If they cannot, it equals the sum. The question does not say which.",
+    "per_choice": {
+     "A": "True in some cases the question allows, not in all.",
+     "B": "True in some cases the question allows, not in all.",
+     "C": "They are equal in one case at most."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-either",
+   "variant": "400",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-either-9bcae779"
+  }
+ ]
+}

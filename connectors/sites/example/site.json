@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "example-prep",
+  "name": "Example Prep",
+  "url": "https://prep.example",
+  "exams": ["gre"],
+  "run": ["python3", "connector.py"],
+  "topics": {
+    "Algebra": "quant.algebra",
+    "Geometry": "quant.geometry",
+    "Sentence Equivalence": "verbal.se"
+  }
+}

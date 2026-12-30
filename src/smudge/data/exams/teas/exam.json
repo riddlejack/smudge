@@ -1,0 +1,172 @@
+{
+  "id": "teas",
+  "name": "ATI TEAS",
+  "full_name": "ATI Test of Essential Academic Skills, Version 7",
+  "group": "Medicine and health",
+  "aliases": [
+    "nursing school",
+    "teas 7",
+    "nursing entrance",
+    "allied health"
+  ],
+  "status": "outline",
+  "edition": {
+    "year": "Version 7",
+    "checked": "2026-12-22"
+  },
+  "body": {
+    "name": "ATI",
+    "url": "https://www.atitesting.com/teas"
+  },
+  "knowledge": true,
+  "scale": {
+    "kind": "points",
+    "min": 0,
+    "max": 100,
+    "unit": "percent, adjusted for form difficulty",
+    "shown": "ATI reports a total and four section scores from 0 to 100%, adjusted for how hard the form was. Each school sets its own bar. This app shows only your own accuracy and never turns it into a TEAS score.",
+    "scored_questions": 150
+  },
+  "sections": [
+    {
+      "id": "reading",
+      "name": "Reading",
+      "short": "Reading",
+      "scored_sections": 1,
+      "questions_per_section": 45,
+      "scored_questions_per_test": 39,
+      "minutes": 55,
+      "seconds_per_question": 73,
+      "blocks": [
+        {
+          "name": "Reading",
+          "questions": 45,
+          "minutes": 55
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "name": "Math",
+      "short": "Math",
+      "scored_sections": 1,
+      "questions_per_section": 38,
+      "scored_questions_per_test": 34,
+      "minutes": 57,
+      "seconds_per_question": 90,
+      "blocks": [
+        {
+          "name": "Math",
+          "questions": 38,
+          "minutes": 57
+        }
+      ],
+      "tools": [
+        "calculator"
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "short": "Science",
+      "scored_sections": 1,
+      "questions_per_section": 50,
+      "scored_questions_per_test": 44,
+      "minutes": 60,
+      "seconds_per_question": 72,
+      "blocks": [
+        {
+          "name": "Science",
+          "questions": 50,
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "id": "english",
+      "name": "English and Language Usage",
+      "short": "English",
+      "scored_sections": 1,
+      "questions_per_section": 37,
+      "scored_questions_per_test": 33,
+      "minutes": 37,
+      "seconds_per_question": 60,
+      "blocks": [
+        {
+          "name": "English and Language Usage",
+          "questions": 37,
+          "minutes": 37
+        }
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Reading",
+      "minutes": 55
+    },
+    {
+      "kind": "section",
+      "label": "Math",
+      "minutes": 57
+    },
+    {
+      "kind": "break",
+      "label": "Break (optional)",
+      "minutes": 10
+    },
+    {
+      "kind": "section",
+      "label": "Science",
+      "minutes": 60
+    },
+    {
+      "kind": "section",
+      "label": "English",
+      "minutes": 37
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, one answer",
+      "here": "yes"
+    },
+    {
+      "name": "Select all that apply",
+      "here": "yes"
+    },
+    {
+      "name": "Fill in the number",
+      "here": "yes"
+    },
+    {
+      "name": "Put in order",
+      "here": "no",
+      "note": "This app cannot show it."
+    },
+    {
+      "name": "Hot spot on a picture",
+      "here": "no",
+      "note": "This app cannot show it."
+    }
+  ],
+  "missing": [
+    "There are no Smudge questions for this exam yet. This is the outline only: log practice you do elsewhere."
+  ],
+  "links": [
+    {
+      "name": "TEAS exam details",
+      "what": "ATI's description of the test and its paid prep",
+      "url": "https://www.atitesting.com/teas/exam-details"
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 90
+}

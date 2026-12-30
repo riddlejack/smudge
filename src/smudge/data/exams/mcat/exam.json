@@ -1,0 +1,396 @@
+{
+  "id": "mcat",
+  "name": "MCAT",
+  "full_name": "Medical College Admission Test",
+  "group": "Graduate school",
+  "aliases": [
+    "medical college admission test",
+    "medical school",
+    "med school",
+    "premed",
+    "pre-med",
+    "aamc"
+  ],
+  "status": "starter",
+  "edition": {
+    "year": "2027",
+    "checked": "2026-12-22"
+  },
+  "body": {
+    "name": "Association of American Medical Colleges (AAMC)",
+    "url": "https://students-residents.aamc.org/prepare-mcat-exam/prepare-mcat-exam"
+  },
+  "knowledge": true,
+  "scale": {
+    "kind": "points",
+    "min": 472,
+    "max": 528,
+    "unit": "total score (four sections, 118 to 132 each)",
+    "scored_questions": 230,
+    "shown": "The AAMC reports 118 to 132 for each section and 472 to 528 in total, with percentile ranks and no passing score. This app shows how many you got right. It cannot turn that into an MCAT score."
+  },
+  "sections": [
+    {
+      "id": "chem",
+      "name": "Chemical and Physical Foundations of Biological Systems",
+      "short": "Chem/Phys",
+      "scored_sections": 1,
+      "questions_per_section": 59,
+      "scored_questions_per_test": 59,
+      "minutes": 95,
+      "seconds_per_question": 97,
+      "blocks": [
+        {
+          "name": "Chem/Phys",
+          "questions": 59,
+          "minutes": 95,
+          "shape": {
+            "says": "10 passages with 4 to 6 questions each, and 15 questions that stand alone",
+            "order": "mixed",
+            "parts": [
+              {
+                "name": "passages",
+                "sets": [
+                  10,
+                  10
+                ],
+                "each": [
+                  4,
+                  6
+                ],
+                "near": [
+                  3,
+                  7
+                ],
+                "questions": [
+                  44,
+                  44
+                ]
+              },
+              {
+                "name": "stand-alone questions",
+                "not_kinds": [
+                  "prose",
+                  "paired",
+                  "tabs"
+                ],
+                "questions": [
+                  15,
+                  15
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cars",
+      "name": "Critical Analysis and Reasoning Skills",
+      "short": "CARS",
+      "scored_sections": 1,
+      "questions_per_section": 53,
+      "scored_questions_per_test": 53,
+      "minutes": 90,
+      "seconds_per_question": 102,
+      "blocks": [
+        {
+          "name": "CARS",
+          "questions": 53,
+          "minutes": 90,
+          "shape": {
+            "says": "9 passages with 5 to 7 questions each",
+            "order": "mixed",
+            "parts": [
+              {
+                "name": "passages",
+                "sets": [
+                  9,
+                  9
+                ],
+                "each": [
+                  5,
+                  7
+                ],
+                "questions": [
+                  53,
+                  53
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bio",
+      "name": "Biological and Biochemical Foundations of Living Systems",
+      "short": "Bio/Biochem",
+      "scored_sections": 1,
+      "questions_per_section": 59,
+      "scored_questions_per_test": 59,
+      "minutes": 95,
+      "seconds_per_question": 97,
+      "blocks": [
+        {
+          "name": "Bio/Biochem",
+          "questions": 59,
+          "minutes": 95,
+          "shape": {
+            "says": "10 passages with 4 to 6 questions each, and 15 questions that stand alone",
+            "order": "mixed",
+            "parts": [
+              {
+                "name": "passages",
+                "sets": [
+                  10,
+                  10
+                ],
+                "each": [
+                  4,
+                  6
+                ],
+                "near": [
+                  3,
+                  7
+                ],
+                "questions": [
+                  44,
+                  44
+                ]
+              },
+              {
+                "name": "stand-alone questions",
+                "not_kinds": [
+                  "prose",
+                  "paired",
+                  "tabs"
+                ],
+                "questions": [
+                  15,
+                  15
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "psych",
+      "name": "Psychological, Social, and Biological Foundations of Behavior",
+      "short": "Psych/Soc",
+      "scored_sections": 1,
+      "questions_per_section": 59,
+      "scored_questions_per_test": 59,
+      "minutes": 95,
+      "seconds_per_question": 97,
+      "blocks": [
+        {
+          "name": "Psych/Soc",
+          "questions": 59,
+          "minutes": 95,
+          "shape": {
+            "says": "10 passages with 4 to 6 questions each, and 15 questions that stand alone",
+            "order": "mixed",
+            "parts": [
+              {
+                "name": "passages",
+                "sets": [
+                  10,
+                  10
+                ],
+                "each": [
+                  4,
+                  6
+                ],
+                "near": [
+                  3,
+                  7
+                ],
+                "questions": [
+                  44,
+                  44
+                ]
+              },
+              {
+                "name": "stand-alone questions",
+                "not_kinds": [
+                  "prose",
+                  "paired",
+                  "tabs"
+                ],
+                "questions": [
+                  15,
+                  15
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Chem/Phys (59 Q)",
+      "minutes": 95
+    },
+    {
+      "kind": "break",
+      "label": "Break (optional)",
+      "minutes": 10
+    },
+    {
+      "kind": "section",
+      "label": "CARS (53 Q)",
+      "minutes": 90
+    },
+    {
+      "kind": "break",
+      "label": "Mid-exam break (optional)",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Bio/Biochem (59 Q)",
+      "minutes": 95
+    },
+    {
+      "kind": "break",
+      "label": "Break (optional)",
+      "minutes": 10
+    },
+    {
+      "kind": "section",
+      "label": "Psych/Soc (59 Q)",
+      "minutes": 95
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "links": [
+    {
+      "name": "AAMC free practice tests",
+      "what": "Free: two full-length tests of 230 questions, Practice Exam 1 and the Unscored Sample Test. Only Practice Exam 1 gives a scaled score",
+      "url": "https://students-residents.aamc.org/prepare-mcat-exam/free-planning-and-study-resources",
+      "free": true,
+      "account": true,
+      "sections": 8
+    },
+    {
+      "name": "AAMC Practice Exams 2 to 6",
+      "what": "Paid: five more full-length scored tests, $35 each for a year. The AAMC also sells question packs and section banks",
+      "url": "https://store.aamc.org/mcat-prep/aamc-mcat-official-prep-product-comparison.html",
+      "free": false,
+      "account": true,
+      "sections": 20
+    },
+    {
+      "name": "What's on the MCAT Exam?",
+      "what": "The full official outline, with 120 practice questions in the free online course",
+      "url": "https://students-residents.aamc.org/prepare-mcat-exam/whats-mcat-exam-pdf-outline",
+      "free": true,
+      "account": true
+    },
+    {
+      "name": "The MCAT Essentials",
+      "what": "Required reading before you register: rules, fees and test day",
+      "url": "https://students-residents.aamc.org/media/11711/download",
+      "free": true
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Science passages, each with 4 to 6 questions",
+      "share": "about 44 of 59 in each science section",
+      "here": "yes"
+    },
+    {
+      "name": "Stand-alone science questions",
+      "share": "about 15 of 59 in each science section",
+      "here": "yes"
+    },
+    {
+      "name": "CARS passages, each with 5 to 7 questions",
+      "share": "all 53 in CARS",
+      "here": "yes"
+    }
+  ],
+  "missing": [
+    "Biology and biochemistry is thinner than the other sections: 105 questions, where one real section has 59.",
+    "No teacher or student has judged these questions yet. They were checked at their sources and by AI.",
+    "Many questions can be answered from the choices alone, without the passage. In CARS that matters most, because the real ones lean on the passage much more. Practice CARS mainly with the AAMC's own.",
+    "There is no full-length practice test. Take the AAMC's own before test day.",
+    "Many of the science passages describe experiments that were made up for practice. Real passages are often adapted from published studies and are harder to read.",
+    "The periodic table that the real test shows on screen is not built in.",
+    "Most CARS passages were written for this app. Real ones come from published books and journals.",
+    "How hard each question is has been guessed. No students have tested them yet."
+  ],
+  "know": [
+    {
+      "text": "Four sections and 230 questions: 10 passages and 15 stand-alone questions in each science section, 9 passages in CARS.",
+      "url": "https://students-residents.aamc.org/whats-mcat-exam/publication-chapters/whats-mcat-exam",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "A wrong answer costs nothing, so answer every question.",
+      "url": "https://students-residents.aamc.org/register-mcat-exam/publication-chapters/mcat-exam-scoring",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "CARS needs no outside knowledge. Everything you need is in the passage and the question.",
+      "url": "https://students-residents.aamc.org/whats-mcat-exam/critical-analysis-and-reasoning-skills-section-overview",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "Only about a third of the science questions ask for a fact or idea alone. The rest ask you to reason with it, test a study or read data.",
+      "url": "https://students-residents.aamc.org/prepare-mcat-exam/whats-mcat-exam-pdf-outline",
+      "read": "2026-12-26"
+    }
+  ],
+  "start": [
+    "bio.fc1",
+    "cars.comprehension",
+    "chem.fc5",
+    "psych.fc6"
+  ],
+  "full_test": {
+    "order": "fixed",
+    "parts": [
+      {
+        "section": "chem"
+      },
+      {
+        "section": "cars"
+      },
+      {
+        "section": "bio"
+      },
+      {
+        "section": "psych"
+      }
+    ],
+    "breaks": [
+      {
+        "after": 1,
+        "minutes": 10
+      },
+      {
+        "after": 2,
+        "minutes": 30
+      },
+      {
+        "after": 3,
+        "minutes": 10
+      }
+    ],
+    "says": "All three breaks are optional. The real one has some unscored questions and does not say which."
+  }
+}

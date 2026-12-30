@@ -1,0 +1,27 @@
+{
+  "types": [
+    {"id": "lr.flaw", "section": "lr", "name": "Flaw", "test_weight": 7.5, "also": ["Flawed Reasoning", "Flaw in the reasoning", "Error in reasoning", "Descriptive Weakening", "Vulnerable to criticism", "Identify the Flaw"]},
+    {"id": "lr.principle", "section": "lr", "name": "Principle", "test_weight": 4.5, "also": ["Principle (Conform)", "Principle (Strengthen)", "Principle Support", "Conform to a Principle", "Principle Application", "Principle-Strengthen", "Principle-Justify", "Pseudo-Sufficient Assumption", "PSA", "Identify the Principle"]},
+    {"id": "lr.most_strongly_supported", "section": "lr", "name": "Most Strongly Supported", "test_weight": 4.5, "also": ["MSS", "Soft Must Be True", "Inference", "Inference (LR)", "Implication", "Complete the Argument", "Complete the Passage", "Fill in the Blank", "Logically completes the argument", "Strongly Supported Inference"]},
+    {"id": "lr.necessary_assumption", "section": "lr", "name": "Necessary Assumption", "test_weight": 4.5, "also": ["NA", "Assumption", "Assumption (Necessary)", "Nec. Assumption", "Required Assumption", "Depends on"]},
+    {"id": "lr.weaken", "section": "lr", "name": "Weaken", "test_weight": 4.0, "also": ["Weakening", "Undermine", "Weaken the argument"]},
+    {"id": "lr.strengthen", "section": "lr", "name": "Strengthen", "test_weight": 4.0, "also": ["Strengthening", "Support the argument"]},
+    {"id": "lr.resolve_paradox", "section": "lr", "name": "Resolve the Paradox", "test_weight": 3.5, "also": ["Paradox", "Resolve", "Explain", "RRE", "Resolve / Explain", "Explain a Result", "Resolve Reconcile Explain", "Reconcile", "Discrepancy"]},
+    {"id": "lr.sufficient_assumption", "section": "lr", "name": "Sufficient Assumption", "test_weight": 3.0, "also": ["SA", "Justify", "Justify the Conclusion", "Assumption (Sufficient)", "Suff. Assumption", "Follows logically if"]},
+    {"id": "lr.main_conclusion", "section": "lr", "name": "Main Conclusion", "test_weight": 2.5, "also": ["MC", "Main Point", "Conclusion", "Identify the Conclusion"]},
+    {"id": "lr.point_at_issue", "section": "lr", "name": "Point at Issue", "test_weight": 2.5, "also": ["PAI", "Point of Disagreement", "Disagreement", "Point of Agreement", "Disagree", "Agree or Disagree", "Agree/Disagree", "Dialogue"]},
+    {"id": "lr.must_be_true", "section": "lr", "name": "Must Be True", "test_weight": 2.0, "also": ["MBT", "Must Be False", "MBF", "Cannot Be True", "Must Be True / Inference", "Deduction", "Entailment"]},
+    {"id": "lr.parallel_flaw", "section": "lr", "name": "Parallel Flaw", "test_weight": 2.0, "also": ["Parallel Flawed Reasoning", "Match the Flaw", "Flawed Parallel Reasoning", "PF"]},
+    {"id": "lr.role", "section": "lr", "name": "Role of a Statement", "test_weight": 2.0, "also": ["Role", "Role in the argument", "Argument Part", "Identify the Role", "Statement Role", "Role in Argument"]},
+    {"id": "lr.method", "section": "lr", "name": "Method of Reasoning", "test_weight": 1.5, "also": ["Method", "Method of Argument", "Argumentative Strategy", "Technique", "Reasoning Structure", "Describe", "Method & Role"]},
+    {"id": "lr.parallel", "section": "lr", "name": "Parallel Reasoning", "test_weight": 1.5, "also": ["Parallel", "Match the Reasoning", "Match the Structure", "Parallel / Match the Flaw"]},
+    {"id": "lr.evaluate", "section": "lr", "name": "Evaluate the Argument", "test_weight": 0.5, "also": ["Evaluation", "Evaluate", "Useful to know"]},
+    {"id": "rc.inference", "section": "rc", "name": "Inference", "test_weight": 5.5, "also": ["RC Inference", "Implied", "Implied Idea", "Passage Inference", "Meaning in Context", "Word in Context", "Vocabulary in Context"]},
+    {"id": "rc.application", "section": "rc", "name": "Application, Analogy & New Evidence", "test_weight": 4.5, "also": ["Analogy", "Application", "Apply", "RC Strengthen", "RC Weaken", "Strengthen/Weaken (RC)", "RC Principle", "New Evidence"]},
+    {"id": "rc.comparative", "section": "rc", "name": "Comparative Reading", "test_weight": 4.0, "also": ["Comparative", "Comparative Relationship", "Dual Passage", "Passage A and B"]},
+    {"id": "rc.detail", "section": "rc", "name": "Stated Detail", "test_weight": 4.0, "also": ["Detail", "Stated", "Explicit", "Explicit Idea", "Specific Reference", "According to the passage", "Detail / Must Be True"]},
+    {"id": "rc.main_point", "section": "rc", "name": "Main Point & Primary Purpose", "test_weight": 3.5, "also": ["Main Point", "Primary Purpose", "Main Idea", "Global", "Main Point / Primary Purpose"]},
+    {"id": "rc.function_structure", "section": "rc", "name": "Function & Organization", "test_weight": 3.0, "also": ["Function", "Organization", "Structure", "Passage Structure", "Purpose of a paragraph", "Purpose in Context"]},
+    {"id": "rc.author_attitude", "section": "rc", "name": "Author's View & Attitude", "test_weight": 2.5, "also": ["Author's Attitude", "Author Attitude", "Attitude", "Tone", "Author's Viewpoint", "Viewpoint", "Perspective", "Author's Perspective", "Author Attitude / Viewpoint"]}
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "stages": [
+    "reading",
+    "understanding",
+    "setup",
+    "working",
+    "evaluating_choices",
+    "pacing"
+  ],
+  "causes": [
+    {
+      "id": "RULE_UNKNOWN",
+      "label": "Did not know the rule or fact",
+      "stage": "understanding",
+      "sections": [
+        "series-65"
+      ],
+      "description": "The rule, limit or product feature was new or forgotten."
+    },
+    {
+      "id": "RULE_MIXED_UP",
+      "label": "Mixed up two similar rules",
+      "stage": "understanding",
+      "sections": [
+        "series-65"
+      ],
+      "description": "Used the deadline, limit or body that belongs to a neighboring rule."
+    },
+    {
+      "id": "OLD_RULE",
+      "label": "Used a rule that has changed",
+      "stage": "understanding",
+      "sections": [
+        "series-65"
+      ],
+      "description": "Answered from an older version, such as two-day settlement or a $100 gift limit."
+    },
+    {
+      "id": "SETUP",
+      "label": "Wrong formula or side",
+      "stage": "setup",
+      "sections": [
+        "series-65"
+      ],
+      "description": "Used the call formula for a put, the discount order for a premium bond, or the wrong base for a percent."
+    },
+    {
+      "id": "ARITHMETIC",
+      "label": "Arithmetic slip",
+      "stage": "working",
+      "sections": [
+        "series-65"
+      ],
+      "description": "Right method, wrong number, such as a missed 100-share multiplier."
+    },
+    {
+      "id": "MISREAD",
+      "label": "Misread the question",
+      "stage": "reading",
+      "sections": [
+        "series-65"
+      ],
+      "description": "Missed a word such as except, uncovered, short or first, or answered for the wrong party."
+    },
+    {
+      "id": "HALF_RIGHT",
+      "label": "Picked a half-right choice",
+      "stage": "evaluating_choices",
+      "sections": [
+        "series-65"
+      ],
+      "description": "The first half of the choice was right and the reason or limit was wrong."
+    },
+    {
+      "id": "RUSHED",
+      "label": "Ran short of time",
+      "stage": "pacing",
+      "sections": [
+        "series-65"
+      ],
+      "description": "Guessed or hurried because of the clock."
+    }
+  ]
+}

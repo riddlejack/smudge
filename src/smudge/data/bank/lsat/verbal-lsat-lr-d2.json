@@ -1,0 +1,1298 @@
+{
+ "format": 1,
+ "pack": "lsat-lr-d2",
+ "exam": "lsat",
+ "title": "Logical reasoning D2: parallel arguments and principles",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "lsat-lr-d-pa-01",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel",
+   "skills": [
+    "parallel reasoning"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Every novel on the reading list was first published in a magazine. Most of the books on the reading list are novels. So most of the books on the reading list were first published in a magazine.\n\nThe pattern of reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Everyone who rows for the club has signed the safety form. Most of the members of the club row for it. So most of the members of the club have signed the safety form."
+    },
+    {
+     "id": "B",
+     "text": "Every bus that stops at the school runs on electricity. The number 8 bus stops at the school. So the number 8 bus runs on electricity."
+    },
+    {
+     "id": "C",
+     "text": "Every violin in the shop was made before 1950. Most of the instruments in the shop that were made before 1950 are violins. So most of the instruments in the shop are violins."
+    },
+    {
+     "id": "D",
+     "text": "Every pilot at the airfield has passed an eye test. Most of the people at the airfield who have passed an eye test are not pilots. So most of the people at the airfield are not pilots."
+    },
+    {
+     "id": "E",
+     "text": "Most of the trees in the park are oaks. Most of the trees in the park were planted by volunteers. So some of the oaks in the park were planted by volunteers."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Every N is M; most of the list is N; so most of the list is M.",
+    "trap": "C uses \"every\" and \"most\" in the same places but counts the wrong group in the second sentence.",
+    "full": "In the original, most members of a group are of a kind that always has a certain feature, so most of the group has the feature. A does the same with the members, the rowers and the form.",
+    "per_choice": {
+     "B": "Sound, but it is about one bus. The original is about most of a group.",
+     "C": "The second sentence is about the instruments made before 1950, not about all of the instruments. The conclusion does not follow.",
+     "D": "This one is sound, but by another route: the pilots are outnumbered even among those who passed. The original moves the feature from the pilots to the group.",
+     "E": "Two \"most\" claims about one group lead to \"some\". The original has one \"every\" and one \"most\"."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pa-02",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel",
+   "skills": [
+    "parallel reasoning"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The gate was either left open by the groundskeeper or forced by a thief. If the groundskeeper left it open, then he broke the club's rules by failing to lock up. If a thief forced it, then the groundskeeper broke the club's rules by failing to report the damage. So the groundskeeper broke the club's rules.\n\nThe pattern of reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The tenant must either repair the roof or move out. If she repairs the roof, then she will be out of pocket. She will not move out. So the tenant will be out of pocket."
+    },
+    {
+     "id": "B",
+     "text": "The package will go either by air or by sea. If it goes by air, then it will have to be weighed by the post office. If it goes by sea, then it will have to be weighed by the shipping line. So the package will have to be weighed."
+    },
+    {
+     "id": "C",
+     "text": "The choir will sing either in the hall or in the church. If it sings in the hall, then it will need microphones. If it sings in the church, then it will need heaters. So whichever of the two it chooses, the choir will need either microphones or heaters."
+    },
+    {
+     "id": "D",
+     "text": "The stain was made either by wine or by ink. If it was made by wine, then salt would have lifted it. Salt did not lift the stain. So the stain was made by ink."
+    },
+    {
+     "id": "E",
+     "text": "If the museum raises its prices, then it will lose visitors. If it shortens its hours, then it will lose visitors. So if the museum either raises its prices or shortens its hours, it will lose visitors."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Either P or Q; P leads to R; Q leads to R; so R, whichever it was.",
+    "trap": "C has the same opening, but its two branches never meet.",
+    "full": "The original does not find out who opened the gate. Either way, a rule was broken, though not in the same manner. B does not find out how the package will go. Either way, it must be weighed, though not by the same people.",
+    "per_choice": {
+     "A": "One option is ruled out, which leaves the other. The original leaves both open.",
+     "C": "The two branches end in different needs, and the conclusion is still an \"either/or\". In the original both branches end in the same result.",
+     "D": "This strikes out one possibility and accepts the other. The original strikes out neither.",
+     "E": "The conclusion is an \"if\". Nothing says that the museum will do one of the two."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pa-03",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel",
+   "skills": [
+    "parallel reasoning"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The leak in the east tunnel is much like last year's leak in the west tunnel: it is at the same kind of joint, and it began after the same kind of frost. Filling the joint with resin stopped the leak in the west tunnel. So resin will probably stop the leak in the east tunnel.\n\nThe pattern of reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The new bridge is much like the old one: it has the same span, and it was built by the same firm. The old bridge has been safe only because it is repainted every five years. So the new bridge will certainly not be safe unless it, too, is repainted every five years."
+    },
+    {
+     "id": "B",
+     "text": "Of the twelve towns that have tried a later school day, eleven saw fewer students miss class. Marsh End is about to try a later school day. So fewer students will probably miss class in Marsh End."
+    },
+    {
+     "id": "C",
+     "text": "The dispute at the mill is much like the one at the dockyard: it is over the same clause of the contract, and it began after the same kind of pay cut. Bringing in a mediator ended the dispute at the dockyard. So a mediator will probably end the dispute at the mill."
+    },
+    {
+     "id": "D",
+     "text": "The cough that is going round the school is much like the one that went round last winter: it lasts as long, and it brings the same kind of fever. Last winter's cough was caused by a virus. So the two coughs are probably the same illness."
+    },
+    {
+     "id": "E",
+     "text": "The north field is much like the south field: it has the same soil, and it was sown on the same day. Only the south field was given lime, and only the south field did well. So the lime probably helped the south field."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Two cases alike in two ways; a remedy worked on the first; so it will probably work on the second.",
+    "trap": "A also argues from likeness, but it drops the \"probably\" and concerns what is needed.",
+    "full": "The original gives two points of likeness, one past success, and a cautious prediction. C matches all three: the clause and the pay cut, the mediator at the dockyard, and \"probably\".",
+    "per_choice": {
+     "A": "Close, but the conclusion is certain where the original says \"probably\", and it is about a need, not about a remedy that worked.",
+     "B": "This rests on a count of many cases, not on how closely one case resembles another.",
+     "D": "This concludes that two things are the same. The original concludes that what worked on one will work on the other.",
+     "E": "This finds a cause by comparing two cases. The original starts from a known remedy and applies it to a new case."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pa-04",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel",
+   "skills": [
+    "parallel reasoning"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The village means to floodlight its old bridge, so that visitors will be able to see it by night as it looked long ago. But floodlighting the bridge would mean bolting steel frames to its arches, and a bridge with steel frames on its arches does not look as this one did long ago. So the village should give up its plan.\n\nThe pattern of reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The farm means to drain its marsh, so that it will have more pasture. But draining the marsh would mean killing the frogs that live there, and it is wrong to kill the frogs merely for the sake of pasture. So the farm should give up its plan."
+    },
+    {
+     "id": "B",
+     "text": "The orchard means to cover its trees with nets, so that birds will not eat the fruit. But covering the trees would mean mending the nets each week, and no one at the orchard knows how to mend a net. So the orchard should give up its plan."
+    },
+    {
+     "id": "C",
+     "text": "The newspaper means to print letters without names, so that readers will write more frankly. But readers already write as frankly as anyone could wish in letters that are printed with their names. So the newspaper should give up its plan."
+    },
+    {
+     "id": "D",
+     "text": "The school means to buy tablets, so that its students will write more. But the tablets would cost as much as two new teachers, and two new teachers would get the students to write a good deal more than the tablets would. So the school should give up its plan."
+    },
+    {
+     "id": "E",
+     "text": "The club means to cut its membership, so that every member will have a say in how it is run. But cutting the membership would mean giving one committee the power to turn people out, and in a club where one committee has that power, hardly any member has a say. So the club should give up its plan."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "The plan needs a step, and that very step destroys what the plan was for.",
+    "trap": "A also has a step with a bad result, but the bad result is not the loss of the plan's own goal.",
+    "full": "The village wants the bridge to look as it did, and the plan would keep it from looking so. In E the club wants every member to have a say, and the plan would take that say away. Only there does the means defeat the end.",
+    "per_choice": {
+     "A": "The objection is a harm of another kind. The farm would still get its pasture.",
+     "B": "The objection is a practical difficulty. The nets would still keep the birds off.",
+     "C": "The objection is that the plan is not needed, not that it would undo its own aim.",
+     "D": "The objection is that something else would work better. In the original, the plan defeats itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pa-05",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel",
+   "skills": [
+    "parallel reasoning"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "More than half of the sailing club's members can swim a mile, and more than half of them can read a chart. So at least one member of the club can do both.\n\nThe pattern of reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most of the cooks who work at the inn have trained abroad, and most of the cooks at the inn who have trained abroad can bake bread. So at least one of the cooks who work at the inn can bake bread."
+    },
+    {
+     "id": "B",
+     "text": "Most of the songs on the record are short, and none of the short songs on the record is sad. So at least one of the songs on the record is not sad."
+    },
+    {
+     "id": "C",
+     "text": "Most of the players in the first team are tall, and most of the players in the second team are fast. So at least one player in the two teams is both tall and fast."
+    },
+    {
+     "id": "D",
+     "text": "Most of the houses on Elm Road have been sold since May, and most of the houses on Elm Road have red doors. So at least one of the houses on Elm Road that have been sold since May has a red door."
+    },
+    {
+     "id": "E",
+     "text": "Most of the maps in the drawer are old, and at least one of the maps in the drawer is torn. So at least one of the old maps in the drawer is torn."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Two majorities of one group must share at least one member.",
+    "trap": "C has two majorities, but they belong to two different groups.",
+    "full": "If more than half of a group has one feature and more than half has another, there is not enough room for the two parts to be separate. D says this of houses, sales and red doors.",
+    "per_choice": {
+     "A": "The second \"most\" is about those who trained abroad, not about all of the cooks. The two \"most\" claims are linked in a chain.",
+     "B": "Sound, but it uses \"none\" and has no two majorities that must overlap.",
+     "C": "The two claims are about different teams, so nothing forces an overlap.",
+     "E": "One torn map could be among those that are not old. The argument does not hold."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pf-01",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel_flaw",
+   "skills": [
+    "parallel flaw"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At Orin College last year, a larger share of the law students than of the medical students failed a course. So at Orin College last year, more law students than medical students failed a course.\n\nThe flawed reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "More of the town's cyclists than of its bus passengers were hurt on the roads last year. So in this town last year, it was more dangerous to go by bicycle than to go by bus."
+    },
+    {
+     "id": "B",
+     "text": "A greater proportion of the club's tall members than of its short members play basketball. So the club's tall members play basketball better than its short members do."
+    },
+    {
+     "id": "C",
+     "text": "Most of the library's novels are in French, and most of its plays are in French as well. So most of the books in the library are in French."
+    },
+    {
+     "id": "D",
+     "text": "A greater proportion of the first-year students than of the second-year students play chess. So a student chosen at random from the first year is more likely to play chess than one chosen from the second year."
+    },
+    {
+     "id": "E",
+     "text": "A greater proportion of the bakery's rye loaves than of its white loaves are left unsold each day. So each day the bakery is left with more unsold rye loaves than unsold white loaves."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "A bigger share of a group need not be a bigger number, because the groups can differ in size.",
+    "trap": "A mixes up the same two things in the opposite direction.",
+    "full": "If Orin has few law students and many medical students, a large share of the first can be fewer people than a small share of the second. In E the bakery may bake far fewer rye loaves than white, so the same mistake is made.",
+    "per_choice": {
+     "A": "This runs the other way: from numbers of people to a rate of danger.",
+     "B": "The slip is from how large a share play to how well they play.",
+     "C": "The error here is to forget that a library holds other kinds of books. No share is taken for a number.",
+     "D": "This is sound. A share of a group is the chance for a member of it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pf-02",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel_flaw",
+   "skills": [
+    "parallel flaw"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "By law, a will may be challenged by anyone who has an interest in it. Dr. Pell, who has spent years studying the wills of the old merchant families, takes a great interest in this one. So by law, Dr. Pell may challenge this will.\n\nThe flawed reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "By law, a coin may be kept by anyone who has found it if no one claims it within a year. No one has claimed the coin that Ms. Thorne found last month. So by law, Ms. Thorne may keep the coin."
+    },
+    {
+     "id": "B",
+     "text": "By law, a marriage may be witnessed by anyone who is over the age of eighteen. Ms. Thorne looks a good deal older than that. So by law, Ms. Thorne may witness the marriage."
+    },
+    {
+     "id": "C",
+     "text": "Under its rules, the contest may be entered by any amateur, that is, by anyone who has never been paid to paint. The judges say that Ms. Thorne's clumsy picture is plainly the work of an amateur. So under the rules, Ms. Thorne may enter the contest."
+    },
+    {
+     "id": "D",
+     "text": "Under its rules, the library may lend its rare books to anyone who has a letter from a teacher. Ms. Thorne has a letter from a man who has been a teacher at her old school for many years. So under the rules, the library may lend its rare books to Ms. Thorne."
+    },
+    {
+     "id": "E",
+     "text": "Under its rules, the club may be joined only by people who live in the county. Ms. Thorne has lived in the county for the whole of her life. So under the rules, Ms. Thorne may join the club."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "\"Interest\" means a legal stake in the first sentence and curiosity in the second.",
+    "trap": "E is a well-known flaw set in the same legal language, but no word in it shifts its meaning.",
+    "full": "The original meets the rule with a different sense of the rule's own word. In C the rule uses \"amateur\" for someone who has never been paid, and the judges use it for someone unskilled. A clumsy painter may have been paid many times.",
+    "per_choice": {
+     "A": "The condition has not yet been met. \"Claim\" means the same thing throughout.",
+     "B": "The evidence that she meets the condition is weak, but the condition does not change.",
+     "D": "As far as we are told, she meets the condition as it is written.",
+     "E": "The error is to treat a requirement as if it were enough. No word changes its meaning."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pf-03",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel_flaw",
+   "skills": [
+    "parallel flaw"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The panel did not find that the witness had told the truth. So the panel found that the witness had lied.\n\nThe flawed reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The doctors did not say that the new treatment was safe. So the doctors said that the new treatment was dangerous."
+    },
+    {
+     "id": "B",
+     "text": "The mayor did not keep the promise that she had made. So the mayor never meant to keep the promise."
+    },
+    {
+     "id": "C",
+     "text": "The editor said that the story was not worth printing. So the editor did not say that the story was good."
+    },
+    {
+     "id": "D",
+     "text": "The guide did not say that every one of the caves was open to visitors. So there is at least one cave that is not open to visitors."
+    },
+    {
+     "id": "E",
+     "text": "The inspectors did not find any crack in the main beam. So the main beam has no crack in it."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Not finding one thing is not the same as finding its opposite; the panel may have been unable to tell.",
+    "trap": "E is a flaw about finding too, but it ends with a claim about the beam and not about what the inspectors found.",
+    "full": "The panel could have reached no view about the witness. The original skips this middle ground. A skips it too: the doctors may have said nothing either way about the treatment.",
+    "per_choice": {
+     "B": "The slip is from what she did to what she intended.",
+     "C": "This runs from something that was said to something that was not. The original runs the other way.",
+     "D": "This moves from what the guide left unsaid to a fact about the caves.",
+     "E": "The slip is from what was found to what is so. In the original, premise and conclusion are both about what the panel found."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pf-04",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel_flaw",
+   "skills": [
+    "parallel flaw"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Any one of the twelve people waiting at the desk could be given a seat on tonight's flight. So all twelve of the people waiting at the desk could be given seats on tonight's flight.\n\nThe flawed reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Each of the three roads out of the village leads to the mill. So the three roads out of the village are all equally good ways to reach the mill."
+    },
+    {
+     "id": "B",
+     "text": "Whichever of her three sons Rui chooses, she could leave him the whole of her farm. So Rui could, in one and the same will, leave the whole of her farm to each of her three sons."
+    },
+    {
+     "id": "C",
+     "text": "Each of the four runners in the club has won the race at one time or another. So there must have been a year in which all four of the runners won the race together."
+    },
+    {
+     "id": "D",
+     "text": "It could rain tonight, and it could also stay dry tonight. So it is just as likely to rain tonight as it is to stay dry."
+    },
+    {
+     "id": "E",
+     "text": "Each of the twelve stones in the wall can be lifted by a child. So the wall that is made of the twelve stones can be lifted by a child."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "What could be done for any one of them may be impossible for all of them together.",
+    "trap": "E is the part-to-whole mistake. It looks alike, but the conclusion is about a new thing, the wall.",
+    "full": "With one free seat, any one of the twelve could have it, and all twelve could not. In B, any one of the sons could be left the whole farm, but all three could not be. In both, a choice that is open for each is taken to be open for all at once.",
+    "per_choice": {
+     "A": "The slip is from \"leads there\" to \"equally good\". Nothing is said about what could happen all at once.",
+     "C": "This moves from different times to a single time. The original is about what could be done tonight.",
+     "D": "The slip is from \"possible\" to \"equally likely\".",
+     "E": "Tempting, but this passes from the parts to the whole that they make up. The original keeps to the same twelve people."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pf-05",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel_flaw",
+   "skills": [
+    "parallel flaw"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "There are burglars who can open any lock that is sold today. So it makes no difference to the safety of your house whether you fit it with a good lock or a poor one.\n\nThe flawed reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most of the people who burn their dinners say that they were watching the stove. So watching the stove makes it more likely that you will burn your dinner."
+    },
+    {
+     "id": "B",
+     "text": "Many burglars do not bother with a house that has a lock on its door. So a house with a lock on its door will never be broken into."
+    },
+    {
+     "id": "C",
+     "text": "A good lock costs more than most burglars take from a house. So it makes no sense to buy a good lock for your house."
+    },
+    {
+     "id": "D",
+     "text": "Even the most careful drivers are sometimes in crashes. So it makes no difference to your safety on the road whether you drive with care or without it."
+    },
+    {
+     "id": "E",
+     "text": "No careful swimmer has ever drowned at this beach. So it makes no difference to a careful swimmer whether there is a lifeguard here."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "A protection that sometimes fails can still help most of the time.",
+    "trap": "E ends with \"makes no difference\" as well, but its premise is about a safeguard that has never been seen to fail.",
+    "full": "That some burglars can beat a good lock does not show that it stops no one. The original treats \"not perfect\" as \"no use\". D does the same with careful driving.",
+    "per_choice": {
+     "A": "This says that a safeguard does harm, not that it does nothing.",
+     "B": "This makes too much of a safeguard. The original makes too little of one.",
+     "C": "This weighs cost against loss. The original does not mention cost.",
+     "E": "This starts from a safeguard that has never failed. The original starts from one that sometimes does."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pr-01",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "justify",
+   "skills": [
+    "principle"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A pharmacist was handed a prescription that called for ten times the usual dose of a medicine. She was fairly sure that the doctor had written one zero too many, but she could not reach him. She neither filled the prescription as it was written nor filled it with the usual dose. She sent the patient, who was in some discomfort, home to wait until the doctor could be asked.\n\nWhich one of the following principles, if valid, most helps to justify the pharmacist's conduct?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "One who gives a mistaken instruction should bear the cost of any delay that is needed in order to correct it."
+    },
+    {
+     "id": "B",
+     "text": "One who is given an instruction that contains an obvious mistake should correct the mistake and carry out what the person who gave the instruction must have meant."
+    },
+    {
+     "id": "C",
+     "text": "One who is responsible for a patient's care should put the relief of the patient's discomfort before all other concerns."
+    },
+    {
+     "id": "D",
+     "text": "One who is asked to do something for another should not do it unless she would have advised it herself."
+    },
+    {
+     "id": "E",
+     "text": "One who is given an instruction that seems to be mistaken should neither follow it nor change it until the person who gave it has been consulted."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "She refused two things, following the order and correcting it, so the principle has to support both refusals.",
+    "trap": "D covers only one of the two refusals.",
+    "full": "The pharmacist could have followed the paper or her own guess. She did neither, and waited for the doctor. E forbids each of the first two and calls for the third.",
+    "per_choice": {
+     "A": "This is about the doctor's duties and not about what the pharmacist should do.",
+     "B": "If this applied, it would tell her to give the usual dose.",
+     "C": "This counts against sending the patient home.",
+     "D": "This might bar the large dose, but it does not explain why she did not give the usual one."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pr-02",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "justify",
+   "skills": [
+    "principle"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A travel website tells its visitors that they will find on its pages every review that it has ever received. When a hotel complained, the site removed several bad reviews, all of them accurate. The site's owner says that the pages are his and that he may print what he likes on them. No doubt he may. But since he went on telling visitors that every review was there, what he did was wrong.\n\nWhich one of the following principles, if valid, most helps to justify the reasoning above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "One who tells people how he does something must either do it in that way or stop telling them that he does."
+    },
+    {
+     "id": "B",
+     "text": "One who runs a site that the public uses should run it for the good of the public and not for his own."
+    },
+    {
+     "id": "C",
+     "text": "One who prints the opinions of others should make sure that the opinions are accurate before he prints them."
+    },
+    {
+     "id": "D",
+     "text": "One who receives a complaint about a review should let the person who wrote it reply before removing it."
+    },
+    {
+     "id": "E",
+     "text": "One who owns the pages on which something is printed should not remove from them anything that is accurate."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "\"But since he went on telling visitors\" is the reason given, so look for a principle about what one says.",
+    "trap": "E condemns the removal itself, when the author grants that the owner may print what he likes.",
+    "full": "The author accepts that the owner may choose what to print. What was wrong was to take reviews down while telling visitors that every review was there. A forbids this mismatch between what is said and what is done.",
+    "per_choice": {
+     "B": "Too general. It does not explain why the claim about every review matters.",
+     "C": "The accuracy of the reviews is not in question.",
+     "D": "The reasoning does not say that the reviewers were treated unfairly.",
+     "E": "This would make the removal wrong even if the site had dropped its claim. The reasoning turns on the claim."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pr-03",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "apply",
+   "skills": [
+    "applying a principle"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Principle: An official should withdraw from a decision if she stands to gain from one of its outcomes, or if a reasonable person who knew all of the facts would doubt that she could be fair. Otherwise she should not withdraw.\n\nWhich one of the following judgments most closely conforms to the principle above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Assessor Eng, who has nothing to gain, should withdraw. She has ruled on many cases of this kind, and the work could be shared more evenly if someone else decided this one."
+    },
+    {
+     "id": "B",
+     "text": "Commissioner Cole should not withdraw. He will gain nothing whether the road is built or not, and an official who has nothing to gain from a decision has no reason to withdraw from it."
+    },
+    {
+     "id": "C",
+     "text": "Judge Arden, who has nothing to gain, should not withdraw. The newspapers have questioned her fairness, but only because they do not know all of the facts, and no reasonable person who did would doubt it."
+    },
+    {
+     "id": "D",
+     "text": "Judge Dray should not withdraw. She owns shares that will rise if the company wins its case, but everyone who knows her agrees that she would never let such a thing affect her decision."
+    },
+    {
+     "id": "E",
+     "text": "Inspector Bell, who has nothing to gain, should withdraw. The owner of the restaurant that she is to inspect has said again and again, to her and to the newspapers, that he does not believe that she can be fair to him."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Check both grounds. If either holds, withdraw; if neither holds, do not.",
+    "trap": "B reaches a judgment that may be right, but by a rule that drops one of the two grounds.",
+    "full": "Arden has nothing to gain, and no reasonable person who knew the facts would doubt her fairness. Neither ground holds, so the principle says that she should not withdraw. C says this.",
+    "per_choice": {
+     "A": "Sharing out the work is not one of the two grounds, and without a ground she should not withdraw.",
+     "B": "This ignores the second condition. He should withdraw if a reasonable person would doubt his fairness.",
+     "D": "She stands to gain from one outcome. That alone means that she should withdraw.",
+     "E": "An owner who says so may not be a reasonable person who knows all of the facts."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pr-04",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "apply",
+   "skills": [
+    "applying a principle"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Principle: One who finds lost property and can tell whose it is must return it, whatever the trouble, unless the owner has plainly thrown it away. One who cannot tell whose it is must keep it safe for a year in case the owner comes, and after that may treat it as his own.\n\nWhich one of the following judgments most closely conforms to the principle above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Tomas found a wallet with a name and address inside. As it would have cost him a day's pay to take it back, he did nothing wrong in waiting for its owner to come for it."
+    },
+    {
+     "id": "B",
+     "text": "Sela found a ring with no mark on it, asked in vain whose it was, and kept it in a drawer for fourteen months. She did nothing wrong when she then sold it."
+    },
+    {
+     "id": "C",
+     "text": "Ulla found her neighbor's old umbrella sticking out of the neighbor's trash can. As she knew whose it was, it was wrong of her to keep it for herself."
+    },
+    {
+     "id": "D",
+     "text": "Viktor found a scarf and could not tell whose it was. As no one came for it within a month, he did nothing wrong when he began to wear it as his own."
+    },
+    {
+     "id": "E",
+     "text": "Wen found a coat, could not tell whose it was, and kept it safe for two years. As the owner might still have come, it was wrong of her to give it away."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Sort each case first: can the finder tell whose it is, and has a year gone by?",
+    "trap": "E feels considerate, but the principle sets a limit of one year.",
+    "full": "Sela could not tell whose the ring was, kept it safe for more than a year, and then treated it as hers. The second sentence of the principle allows exactly that, so B is right.",
+    "per_choice": {
+     "A": "The principle says \"whatever the trouble\". He could tell whose it was and had to return it.",
+     "C": "The owner had plainly thrown it away, so she did not have to return it.",
+     "D": "He had to keep it safe for a year.",
+     "E": "After a year she could treat it as her own."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pr-05",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "illustrate",
+   "skills": [
+    "principle illustrated"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A translator whose first concern is that no one should be able to correct her will choose only words to which no one could object. Her version will have no mistakes in it, and no life.\n\nWhich one of the following most closely conforms to the principle illustrated above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A teacher whose first concern is that her students should make no mistakes will correct every one that they make. They will make few mistakes, and they will be afraid to speak."
+    },
+    {
+     "id": "B",
+     "text": "A gardener whose first concern is that frost should not kill her flowers will plant them late in the spring. They will bloom after her neighbor's do, and they will last until the fall."
+    },
+    {
+     "id": "C",
+     "text": "A cook whose first concern is that the sauce should not burn will watch it so closely that she forgets the meat. Her sauce will be perfect, and her meat will be burned."
+    },
+    {
+     "id": "D",
+     "text": "An architect whose first concern is that no one should be able to blame him for a leak will give every house the same plain roof. None of his houses will leak, and none will be loved."
+    },
+    {
+     "id": "E",
+     "text": "A climber whose first concern is that he should not fall will hold on to the rock much too tightly. His arms will tire sooner than they should, and he will fall."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Taking care to give no one grounds for blame can leave a work with no faults in it and no life.",
+    "trap": "C also trades one thing for another, but what the cook ends up with is a mistake of another kind.",
+    "full": "The translator plays safe, succeeds in avoiding blame, and ends with something lifeless. D has all three parts: the wish to avoid blame, the safe choice that works, and a result that no one loves.",
+    "per_choice": {
+     "A": "The harm is done to others, and it is fear, not dullness in the teacher's own work.",
+     "B": "The flowers come late, but nothing suggests that they are any less good. The original describes a loss of what gives the work its life.",
+     "C": "One fault is avoided at the price of another fault. In the original there is no mistake anywhere, only a lack of life.",
+     "E": "Here the fear brings about the very thing that was feared. The translator does avoid mistakes."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pr-06",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "justify",
+   "skills": [
+    "principle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Editor: The letter that we printed in May accused the mill of poisoning the river, and we now know that the accusation was false. We are sorry for the harm that was done to the mill. But we had looked into the matter with care and had printed the mill's answer beside the letter, and at the time no one could have found out that the accusation was false. We did nothing wrong.\n\nWhich one of the following principles, if valid, most helps to justify the editor's conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Whether it was wrong to do something depends on what a careful person could have known when it was done, and not on how things turned out."
+    },
+    {
+     "id": "B",
+     "text": "An accusation should not be printed unless whoever is accused has been given the chance to answer it and the answer is printed beside it."
+    },
+    {
+     "id": "C",
+     "text": "It is worse to print an accusation that one could have found to be false than to keep back an accusation that one could have found to be true."
+    },
+    {
+     "id": "D",
+     "text": "A newspaper that prints a letter from one of its readers is responsible for the truth of whatever is said in the letter."
+    },
+    {
+     "id": "E",
+     "text": "Whoever has harmed another by printing something false should admit it as soon as he learns that it is false, and should say that he is sorry."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The editor's last sentence judges the act by what could be known in May.",
+    "trap": "B names something that the editor did, but it is a requirement. Meeting one requirement does not show that nothing was wrong.",
+    "full": "The harm is real and the letter was false, so the editor needs a principle on which a bad result does not make an act wrong. A supplies it: a careful person could not have known, and so printing the letter was not wrong.",
+    "per_choice": {
+     "B": "This says what must be done before printing. It does not say that printing is right once this has been done.",
+     "C": "This is about accusations that one could have found to be false. The editor says that this one could not have been.",
+     "D": "This would count against the editor, since what was said in the letter was false.",
+     "E": "The editor has done this, but it is about what to do afterward, not about whether the printing was wrong."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pr-07",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "illustrate",
+   "skills": [
+    "principle illustrated"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The harbor master says that the merchants must think the harbor tax fair, since not one of them has ever refused to pay it. But a merchant who refused would have lost the right to land his goods. That they have all paid tells us nothing about what they think of the tax.\n\nWhich one of the following arguments conforms most closely to the principle that underlies the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The manager says that the staff must like the new hours, since most of them voted for the change. But some of the staff did not vote. So we cannot be sure of what all of them think."
+    },
+    {
+     "id": "B",
+     "text": "The manager says that the staff must like the new hours, since no one has asked for a change. But the new hours began only yesterday. It is too early for the staff to know what they think."
+    },
+    {
+     "id": "C",
+     "text": "The manager says that the staff must like the new hours, since no one has asked for a change. But several of the staff have told their families that they hate the new hours. So the manager is mistaken about what they think."
+    },
+    {
+     "id": "D",
+     "text": "The manager says that the staff must dislike the new hours, since many of them have asked for a change. But the staff ask for changes whatever their hours are. Their asking does not show what they think."
+    },
+    {
+     "id": "E",
+     "text": "The manager says that the staff must like the new hours, since no one has asked for a change. But the staff all know that those who ask for changes are the first to be let go. Their silence does not show what they think."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Going along with something shows nothing about your opinion when refusing would cost you dearly.",
+    "trap": "B also calls the manager's evidence too weak, but for a different reason.",
+    "full": "A merchant who refused to pay would have lost the right to land goods. In E, those who ask for a change are the first to be let go. In both, behavior under a threat is said to be no evidence of what people think.",
+    "per_choice": {
+     "A": "The trouble here is that some people are not counted.",
+     "B": "The trouble here is time, not the price of speaking up.",
+     "C": "This shows that the claim is false by means of new evidence. The original shows only that the evidence is worthless.",
+     "D": "Here people would act the same in any case. The argument does not say that they would pay a price for doing otherwise."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pr-08",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "justify",
+   "skills": [
+    "principle"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A fund had promised its scholarship to the student with the highest scores. It announced a winner, who then turned down a one-year job in order to study. Before any money was paid, the fund found that it had added up his scores wrongly and that another student had the highest. It gave the whole scholarship to her. To him it paid a sum equal to what the job would have brought him.\n\nWhich one of the following principles, if valid, most helps to justify the fund's actions?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "One who has offered a prize on certain terms owes it to whoever meets the terms, and owes nothing at all to anyone who does not meet them."
+    },
+    {
+     "id": "B",
+     "text": "One whose mistake leads another to give something up owes him the worth of what he gave up, but does not owe him what he was told by mistake that he would get."
+    },
+    {
+     "id": "C",
+     "text": "One who finds that two people have good claims to the same thing should divide it between them in proportion to the strength of their claims."
+    },
+    {
+     "id": "D",
+     "text": "One who has made a mistake that harms another should do whatever that other person asks in order to make up for the harm."
+    },
+    {
+     "id": "E",
+     "text": "One who has told another that he will be given something must give it to him, even if it later turns out that he was told so by mistake."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Two acts need support: he does not get the scholarship, and he does get the lost wages.",
+    "trap": "A is half right. It covers what she got and says that he was owed nothing.",
+    "full": "The fund's error cost him a job, so it paid what the job was worth. It did not treat its mistaken announcement as a promise to be kept. B supports both the payment and its limit.",
+    "per_choice": {
+     "A": "This justifies the award to her but gives no reason for the payment to him.",
+     "C": "The scholarship was not divided. She got the whole of it.",
+     "D": "We are not told what he asked for, and this does not explain why he was not given the scholarship.",
+     "E": "Then the fund should have paid him the scholarship."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pr-09",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "justify",
+   "skills": [
+    "principle"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Coach: When a runner has a fever, I do not let her train, even if she begs me to. I would send home the slowest runner in the club, and so I send home the fastest too, a week before the finals or not. If I made an exception for her, I would be telling the others that I look after them only because their races matter less.\n\nWhich one of the following principles most helps to justify the coach's practice?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A person who is ill is not the best judge of whether she is well enough to do hard work."
+    },
+    {
+     "id": "B",
+     "text": "A rule should not be set aside unless all of the people to whom it applies have been told of the reason."
+    },
+    {
+     "id": "C",
+     "text": "A rule that is there to protect everyone should not be set aside for some because of what they can achieve."
+    },
+    {
+     "id": "D",
+     "text": "Those who have the greatest ability should be held to stricter rules than those who have less."
+    },
+    {
+     "id": "E",
+     "text": "A coach should do what is most likely to bring the whole team success in its most important races."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The coach's stress is on treating the fastest and the slowest alike.",
+    "trap": "A sounds sensible and fits \"even if she begs me to\", but it misses the reason that the coach gives.",
+    "full": "The coach refuses to let talent buy an exception, because the rule protects each of the runners. C says just this.",
+    "per_choice": {
+     "A": "This may be why begging does not help, but it does not explain why the fastest is treated like the slowest.",
+     "B": "The coach does not set the rule aside at all.",
+     "D": "The coach holds all of them to the same rule.",
+     "E": "Sending the fastest runner home before the finals may well cost the team a race."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pr-10",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "apply",
+   "skills": [
+    "applying a principle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Principle: One should tell another person of a danger to him if he is not likely to learn of it in time in any other way, unless telling him would put someone else in danger.\n\nApplication: Ada, who has found that the water of the village well is foul, should tell Benno, who has just moved in next door.\n\nWhich one of the following, if true, most justifies the above application of the principle?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Benno would thank Ada for telling him, the two of them have become good friends, and Ada would want him to tell her if she were in his place."
+    },
+    {
+     "id": "B",
+     "text": "Benno means to drink from the well tonight, the foul water would make him very ill, and Ada is the only person in the village whose word he would trust."
+    },
+    {
+     "id": "C",
+     "text": "Benno will not find out before he drinks from the well that it is foul unless Ada tells him, and the man who fouled it has sworn to hurt Ada's brother if she tells anyone."
+    },
+    {
+     "id": "D",
+     "text": "Benno means to drink from the well tonight, he will not find out that it is foul unless Ada tells him, and her telling him would put no one else in danger."
+    },
+    {
+     "id": "E",
+     "text": "Benno will hear about the well from the council next week, he has enough water in the house for a month, and no one would be harmed if Ada told him sooner."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The principle has two tests: he will not learn of it in time otherwise, and telling him endangers no one else.",
+    "trap": "C passes the first test in plain words and fails the second.",
+    "full": "For the principle to apply, both tests must be passed. D says that he will drink tonight, that he will not find out unless Ada tells him, and that no one else would be put in danger. The others leave one of the tests open or fail it.",
+    "per_choice": {
+     "A": "None of this bears on either part of the principle.",
+     "B": "Trusting only Ada does not show that he would not learn of it in time, say from a notice. And nothing is said about danger to others.",
+     "C": "The first part is met, but telling him would put someone else in danger.",
+     "E": "He is likely to learn of the danger in time without Ada."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pr-11",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "justify",
+   "skills": [
+    "principle"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The city has a rule that no street may be named after a person who is still living. Last month the council named a bridge after a swimmer who is twenty-six years old. The council says that it has broken no rule, since a bridge is not a street. But the point of the rule is that a living person may yet do something of which the city would be ashamed, and this is as true of a swimmer with a bridge as of a swimmer with a street. The council should have treated the rule as covering bridges.\n\nWhich one of the following principles, if valid, most helps to justify the reasoning above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "If the reason for a rule applies just as well to a case that the rule does not mention, then the rule should be treated as covering that case."
+    },
+    {
+     "id": "B",
+     "text": "If the reason for a rule does not apply to a case that the rule does mention, then the rule need not be followed in that case."
+    },
+    {
+     "id": "C",
+     "text": "If it is not clear whether a rule covers a certain case, then those who must follow it should ask before they act."
+    },
+    {
+     "id": "D",
+     "text": "If a rule does not mention a case that is like the ones it does mention, then the rule should be rewritten so that it mentions that case."
+    },
+    {
+     "id": "E",
+     "text": "If those who must follow a rule are also the ones who made it, then they are the best judges of the cases that it covers."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Same reason, different thing: the argument stretches the rule from streets to bridges.",
+    "trap": "B also ties a rule to its reason, but it runs the other way: it shrinks the rule instead of stretching it.",
+    "full": "The rule says \"street\", and its reason fits bridges just as well. To get from there to \"should have treated the rule as covering bridges\", we need the reason, and not the wording, to decide what a rule covers. A says so.",
+    "per_choice": {
+     "B": "This would let a rule cover less than it says. The argument wants it to cover more.",
+     "C": "The argument does not say that the rule is unclear, or that the council should have asked.",
+     "D": "The argument says how the council should have read the rule, not that the rule should be rewritten.",
+     "E": "This would favor the council's own reading."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pr-12",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "apply",
+   "skills": [
+    "applying a principle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Principle: A person deserves no praise for a good result of what he did unless he was aiming at that result when he did it.\n\nWhich one of the following judgments most closely conforms to the principle above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Sim built the wall because he wanted to save the harbor, but the wall fell in the first storm. He deserves praise all the same, since a good result was what he was aiming at."
+    },
+    {
+     "id": "B",
+     "text": "Rado bought the empty mill only to keep a rival from having it. As a result, forty people kept their jobs. He deserves no praise for having saved the jobs."
+    },
+    {
+     "id": "C",
+     "text": "Una fed the stray cats because she wanted them to live, and also because she liked their company. She deserves no praise for the fact that they lived."
+    },
+    {
+     "id": "D",
+     "text": "Viggo sold his boat for the money, without a thought for the seals that it used to scare away. The seals came back. He deserves blame for not having thought of them."
+    },
+    {
+     "id": "E",
+     "text": "Tove gave money to the school because she wanted to help it to buy books, and the books were bought. For that reason alone, she deserves praise for the gift."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "\"No praise unless he was aiming at it\": the principle can take praise away but can never award it.",
+    "trap": "E reads \"unless\" as a guarantee. Aiming at the result is required, not enough.",
+    "full": "Rado was aiming at his rival, not at the jobs. The jobs were a good result that he was not aiming at, so he deserves no praise for it. Only B draws a conclusion that the principle supports.",
+    "per_choice": {
+     "A": "There was no good result, and the principle does not say who does deserve praise.",
+     "C": "She was aiming at that result, so the principle does not rule out praise. Having a second aim makes no difference.",
+     "D": "The principle is about praise. To deserve no praise is not to deserve blame.",
+     "E": "The principle says what rules praise out. It never says that aiming at a good result is enough to earn praise."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

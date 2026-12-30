@@ -1,0 +1,773 @@
+{
+ "format": 1,
+ "pack": "gre-quant-problems-4",
+ "exam": "gre",
+ "title": "Quantitative reasoning, set 4",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "gre-q4-seq-term",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "sequences",
+   "skills": [
+    "find the pattern"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a sequence, $a_1 = 1$ and $a_{n+1} = 2a_n + 1$ for every integer $n \\ge 1$.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $a_{10}$ | $2^{10}$ |",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Write the first few terms: 1, 3, 7, 15.",
+    "trap": "You do not need to work out ten terms.",
+    "full": "Each term is one less than a power of 2: $a_n = 2^n - 1$. So $a_{10} = 2^{10} - 1$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared both quantities over every allowed case tested."
+   }
+  },
+  {
+   "id": "gre-q4-abs-square",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "absolute_value",
+   "skills": [
+    "numbers below 1"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$-1 < x < 0$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $|x|$ | $x^2$ |",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "$|x|$ is between 0 and 1.",
+    "trap": "Squaring a positive number below 1 makes it smaller.",
+    "full": "If $x = -\\frac12$, then $|x| = \\frac12$ and $x^2 = \\frac14$. It works the same way for every $x$ in the range."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared both quantities over every allowed case tested."
+   }
+  },
+  {
+   "id": "gre-q4-linear-two",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "linear_equations",
+   "skills": [
+    "one equation, two unknowns"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$2x + 3y = 12$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $x$ | $y$ |",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "One equation with two unknowns has many solutions.",
+    "trap": "The larger number in front of $y$ does not make $y$ smaller.",
+    "full": "$(6, 0)$ makes $x$ greater, and $(0, 4)$ makes $y$ greater."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared both quantities over every allowed case tested."
+   }
+  },
+  {
+   "id": "gre-q4-linear-parameter",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "linear_equations",
+   "skills": [
+    "parallel lines"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$$3x - 6y = 5$$\n$$kx + 4y = 7$$\n\nFor what value of the constant $k$ does the system of equations have no solution?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-4.5$"
+    },
+    {
+     "id": "B",
+     "text": "$-2$"
+    },
+    {
+     "id": "C",
+     "text": "$2$"
+    },
+    {
+     "id": "D",
+     "text": "$3$"
+    },
+    {
+     "id": "E",
+     "text": "$4.5$"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "No solution means that the lines are parallel: the left sides are multiples.",
+    "trap": "The right sides must not be in the same ratio. Here they are not.",
+    "full": "$-6$ becomes 4 when it is multiplied by $-\\frac23$. $3 \\times -\\frac23 = -2$.",
+    "per_choice": {
+     "A": "Uses the wrong pair of numbers for the ratio.",
+     "C": "The lines must slope the same way. Check the sign.",
+     "D": "The numbers in front of $x$ need not be equal.",
+     "E": "Turns the ratio over and loses the sign."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gre-q4-func-domain",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "functions",
+   "skills": [
+    "keep the restriction"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "many"
+   },
+   "stem": "The function $f$ is defined by $f(x) = \\dfrac{x^2 - 9}{x - 3}$ for all $x \\ne 3$. Which of the following could be a value of $f(x)$?\n\nIndicate **all** such values.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "9"
+    }
+   ],
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "explanation": {
+    "key_step": "For every $x$ but 3, $f(x) = x + 3$.",
+    "trap": "Canceling $x - 3$ does not bring back $x = 3$.",
+    "full": "$x + 3$ takes every value except the one at $x = 3$, which is 6.",
+    "per_choice": {
+     "A": "$f(-3) = 0$.",
+     "B": "$f(0) = 3$.",
+     "C": "$x + 3 = 6$ only when $x = 3$, which is not allowed.",
+     "D": "$f(6) = 9$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Every choice was tested."
+   }
+  },
+  {
+   "id": "gre-q4-func-solve",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "functions",
+   "skills": [
+    "put it in for x"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number",
+    "form": "decimal"
+   },
+   "stem": "If $f(x) = 3x - 5$ and $f(2a) = f(a) + 12$, what is the value of $a$?",
+   "key": {
+    "value": "4",
+    "accept": [],
+    "tolerance": 0
+   },
+   "explanation": {
+    "key_step": "$f(2a) = 6a - 5$.",
+    "trap": "$f(2a)$ is not $2f(a)$.",
+    "full": "$6a - 5 = 3a - 5 + 12$, so $3a = 12$ and $a = 4$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by a second method."
+   }
+  },
+  {
+   "id": "gre-q4-angles-bisect",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.geometry",
+   "subtype": "lines_angles",
+   "skills": [
+    "straight line"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two lines cross and form angles of two different sizes. The larger angle measures 24 degrees less than twice the smaller angle. What is the measure, in degrees, of the smaller angle?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "24"
+    },
+    {
+     "id": "B",
+     "text": "52"
+    },
+    {
+     "id": "C",
+     "text": "68"
+    },
+    {
+     "id": "D",
+     "text": "78"
+    },
+    {
+     "id": "E",
+     "text": "112"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Two different angles at a crossing add up to 180°.",
+    "trap": "Angles opposite each other are equal, so the two sizes sit side by side on a line.",
+    "full": "$a + (2a - 24) = 180$, so $3a = 204$ and $a = 68$.",
+    "per_choice": {
+     "A": "This is the number taken away.",
+     "B": "Takes 24 from 180 in place of adding it.",
+     "D": "This is half of $180 - 24$.",
+     "E": "This is the larger angle."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gre-q4-solid-cube",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.geometry",
+   "subtype": "solids",
+   "skills": [
+    "faces to edge"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The surface area of a cube is 96.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The volume of the cube | 64 |",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Each of the 6 faces has an area of 16.",
+    "trap": "Do not compare 96 with 64. One is an area.",
+    "full": "The edge is 4, so the volume is $4^3 = 64$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared both quantities over every allowed case tested."
+   }
+  },
+  {
+   "id": "gre-q4-solid-water",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.geometry",
+   "subtype": "solids",
+   "skills": [
+    "volume stays"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A closed rectangular tank measures 6 feet by 4 feet by 10 feet. When it rests on its smallest face, the water in it is 5 feet deep. How deep, in feet, is the water when the tank rests on its largest face?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "2.4"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "5"
+    },
+    {
+     "id": "E",
+     "text": "12.5"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The amount of water stays the same: $6 \\times 4 \\times 5 = 120$ cubic feet.",
+    "trap": "The smallest face is 4 by 6, and the largest is 6 by 10.",
+    "full": "$120 \\div 60 = 2$ feet.",
+    "per_choice": {
+     "B": "The base is 60 square feet, not 50.",
+     "C": "This is the depth on a face of 4 by 10 feet.",
+     "D": "The depth changes with the face.",
+     "E": "This is more than the height of the tank."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gre-q4-normal",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "distributions",
+   "skills": [
+    "normal curve"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "many"
+   },
+   "stem": "The weights of a large group of apples are normally distributed with a mean of 160 grams and a standard deviation of 12 grams. Which of the following statements are true?\n\nIndicate **all** such statements.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "More apples weigh between 154 and 166 grams than between 166 and 178 grams."
+    },
+    {
+     "id": "B",
+     "text": "The number of apples under 148 grams is about equal to the number over 172 grams."
+    },
+    {
+     "id": "C",
+     "text": "About half of the apples weigh between 148 and 172 grams."
+    }
+   ],
+   "key": [
+    "A",
+    "B"
+   ],
+   "explanation": {
+    "key_step": "Mark the mean and count in steps of 12.",
+    "trap": "For ranges of equal width, the one nearer the mean holds more.",
+    "full": "The curve is symmetric and highest at the mean, which settles the first two. About 68 percent lie within 1 standard deviation.",
+    "per_choice": {
+     "A": "Both ranges are 12 grams wide, but the first is centered on the mean.",
+     "B": "Both limits are 1 standard deviation from the mean.",
+     "C": "About two-thirds lie within 1 standard deviation of the mean."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Every choice was tested."
+   }
+  },
+  {
+   "id": "gre-q4-random-sum",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "distributions",
+   "skills": [
+    "mean of a random variable"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number",
+    "form": "decimal",
+    "before": "$"
+   },
+   "stem": "A game pays \\$10 with probability 0.15, \\$4 with probability 0.25 and nothing otherwise. What is the mean amount, in dollars, that the game pays per play?",
+   "key": {
+    "value": "2.5",
+    "accept": [
+     "2.50"
+    ],
+    "tolerance": 0
+   },
+   "explanation": {
+    "key_step": "Multiply each amount by its chance and add.",
+    "trap": "Do not divide by the number of outcomes.",
+    "full": "$10 \\times 0.15 + 4 \\times 0.25 + 0 = 1.5 + 1 = 2.5$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by a second method."
+   }
+  },
+  {
+   "id": "gre-q4-eq-consecutive",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "equations",
+   "skills": [
+    "name the first"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number",
+    "form": "decimal"
+   },
+   "stem": "The sum of three consecutive odd integers is 32 more than the greatest of the three. What is the least of the three integers?",
+   "key": {
+    "value": "15",
+    "accept": [],
+    "tolerance": 0
+   },
+   "explanation": {
+    "key_step": "Take the greatest away from both sides: the first two add up to 32.",
+    "trap": "Consecutive odd integers are 2 apart, not 1.",
+    "full": "$n + (n + 2) = 32$, so $n = 15$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by a second method."
+   }
+  },
+  {
+   "id": "gre-q4-eq-split",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "equations",
+   "skills": [
+    "one letter"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Three friends share a prize of \\$1,170. Bea gets \\$50 more than Ali, and Cal gets twice as much as Bea. How much does Cal get?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$255"
+    },
+    {
+     "id": "B",
+     "text": "\\$305"
+    },
+    {
+     "id": "C",
+     "text": "\\$560"
+    },
+    {
+     "id": "D",
+     "text": "\\$585"
+    },
+    {
+     "id": "E",
+     "text": "\\$610"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Write all three in terms of Ali's share: $a$, $a + 50$ and $2a + 100$.",
+    "trap": "Answer for Cal, not Ali.",
+    "full": "$4a + 150 = 1{,}170$, so $a = 255$. Bea gets \\$305 and Cal gets \\$610.",
+    "per_choice": {
+     "A": "This is Ali's share.",
+     "B": "This is Bea's share.",
+     "C": "This is Ali's and Bea's shares together.",
+     "D": "This is half the prize."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gre-q4-eq-prices",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "equations",
+   "skills": [
+    "compare the totals"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Four pens and three pads cost \\$17. Three pens and four pads cost \\$18.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The price of a pen | The price of a pad |",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Subtract one statement from the other.",
+    "trap": "You need not find either price.",
+    "full": "Changing one pen for one pad adds \\$1. So a pad costs \\$1 more than a pen."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared both quantities over every allowed case tested."
+   }
+  },
+  {
+   "id": "gre-q4-profit-both",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "profit",
+   "skills": [
+    "work back to the cost"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A dealer sold two bicycles for \\$240 each. On one she made a profit of 20 percent of its cost, and on the other she lost 20 percent of its cost. What was the result of the two sales together?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A loss of \\$20"
+    },
+    {
+     "id": "B",
+     "text": "A loss of \\$10"
+    },
+    {
+     "id": "C",
+     "text": "Neither a profit nor a loss"
+    },
+    {
+     "id": "D",
+     "text": "A profit of \\$10"
+    },
+    {
+     "id": "E",
+     "text": "A profit of \\$20"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Find each cost: $240 \\div 1.2 = 200$ and $240 \\div 0.8 = 300$.",
+    "trap": "Equal percents of different amounts do not cancel.",
+    "full": "She paid \\$500 and took in \\$480: a loss of \\$20.",
+    "per_choice": {
+     "B": "Check the two costs: \\$200 and \\$300.",
+     "C": "The two percents are of different costs.",
+     "D": "The costs add up to more than \\$480.",
+     "E": "The sign is the wrong way round."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  }
+ ]
+}

@@ -1,0 +1,5257 @@
+{
+ "format": 1,
+ "pack": "sat-quant-geometry-trig",
+ "exam": "sat",
+ "title": "Geometry and Trigonometry",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "circles",
+   "skills": [
+    "a tangent is at right angles to the radius"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A circle in the $xy$-plane has the equation $(x - 1)^2 + (y - 1)^2 = 13$. The point $(4, 3)$ is on the circle. What is the slope of the line that touches the circle at that point?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The radius runs from $(1, 1)$ to $(4, 3)$, so its slope is $\\frac{2}{3}$.",
+    "trap": "The tangent's slope is the negative reciprocal: flip it and change the sign.",
+    "full": "The radius has slope $\\frac{2}{3}$. The tangent is at right angles to it, so its slope is $-\\frac{3}{2}$.",
+    "per_choice": {
+     "A": "A sign slip.",
+     "C": "The slope from the origin, which is not the center.",
+     "D": "Changes the sign of the radius's slope but does not flip it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Flipped the radius's slope, then searched for the slope that makes a right angle."
+   },
+   "family": "t:sat-tangent-slope",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{3}{2}$"
+    },
+    {
+     "id": "B",
+     "text": "$-\\frac{3}{2}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{3}{4}$"
+    },
+    {
+     "id": "D",
+     "text": "$-\\frac{2}{3}$"
+    }
+   ],
+   "id": "sat-tangent-slope-0ae49d80"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "circles",
+   "skills": [
+    "a tangent is at right angles to the radius"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A circle in the $xy$-plane has the equation $(x - 4)^2 + (y + 1)^2 = 25$. The point $(8, 2)$ is on the circle. What is the slope of the line that touches the circle at that point?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The radius runs from $(4, -1)$ to $(8, 2)$, so its slope is $\\frac{3}{4}$.",
+    "trap": "The tangent's slope is the negative reciprocal: flip it and change the sign.",
+    "full": "The radius has slope $\\frac{3}{4}$. The tangent is at right angles to it, so its slope is $-\\frac{4}{3}$.",
+    "per_choice": {
+     "A": "A sign slip.",
+     "B": "The slope of the radius.",
+     "C": "The slope from the origin, which is not the center."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Flipped the radius's slope, then searched for the slope that makes a right angle."
+   },
+   "family": "t:sat-tangent-slope",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{4}{3}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{3}{4}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{1}{4}$"
+    },
+    {
+     "id": "D",
+     "text": "$-\\frac{4}{3}$"
+    }
+   ],
+   "id": "sat-tangent-slope-13bb5433"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "circles",
+   "skills": [
+    "a tangent is at right angles to the radius"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A circle in the $xy$-plane has the equation $(x - 4)^2 + (y + 2)^2 = 169$. The point $(9, 10)$ is on the circle. What is the slope of the line that touches the circle at that point?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The radius runs from $(4, -2)$ to $(9, 10)$, so its slope is $\\frac{12}{5}$.",
+    "trap": "The tangent's slope is the negative reciprocal: flip it and change the sign.",
+    "full": "The radius has slope $\\frac{12}{5}$. The tangent is at right angles to it, so its slope is $-\\frac{5}{12}$.",
+    "per_choice": {
+     "B": "The slope of the radius.",
+     "C": "A sign slip.",
+     "D": "Changes the sign of the radius's slope but does not flip it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Flipped the radius's slope, then searched for the slope that makes a right angle."
+   },
+   "family": "t:sat-tangent-slope",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-\\frac{5}{12}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{12}{5}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{5}{12}$"
+    },
+    {
+     "id": "D",
+     "text": "$-\\frac{12}{5}$"
+    }
+   ],
+   "id": "sat-tangent-slope-56ff7739"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "sine of an angle is cosine of what completes it to 90"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a right triangle, one acute angle measures $(5x + 13)°$ and $\\sin(5x + 13)° = \\cos(3x + 29)°$, where both angles are between 0° and 90°. What is the value of $x$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The two angles add up to 90°.",
+    "trap": "Sine and cosine are equal when the angles add up to 90, not when they are the same.",
+    "full": "$(5x + 13) + (3x + 29) = 90$, so $8x = 48$ and $x = 6$.",
+    "per_choice": {
+     "A": "The second angle, not $x$.",
+     "B": "Sets the two angles equal.",
+     "D": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the angles to 90, then tried every whole number."
+   },
+   "family": "t:sat-sine-is-cosine",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "47"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "3"
+    }
+   ],
+   "id": "sat-sine-is-cosine-8a35bb88"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "sine of an angle is cosine of what completes it to 90"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a right triangle, one acute angle measures $(3x + 8)°$ and $\\sin(3x + 8)° = \\cos(4x + 26)°$, where both angles are between 0° and 90°. What is the value of $x$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The two angles add up to 90°.",
+    "trap": "Sine and cosine are equal when the angles add up to 90, not when they are the same.",
+    "full": "$(3x + 8) + (4x + 26) = 90$, so $7x = 56$ and $x = 8$.",
+    "per_choice": {
+     "A": "An arithmetic slip.",
+     "C": "An arithmetic slip.",
+     "D": "The second angle, not $x$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the angles to 90, then tried every whole number."
+   },
+   "family": "t:sat-sine-is-cosine",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "10"
+    },
+    {
+     "id": "D",
+     "text": "58"
+    }
+   ],
+   "id": "sat-sine-is-cosine-b5b73d48"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "sine of an angle is cosine of what completes it to 90"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a right triangle, one acute angle measures $(5x + 10)°$ and $\\sin(5x + 10)° = \\cos(2x + 3)°$, where both angles are between 0° and 90°. What is the value of $x$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The two angles add up to 90°.",
+    "trap": "Sine and cosine are equal when the angles add up to 90, not when they are the same.",
+    "full": "$(5x + 10) + (2x + 3) = 90$, so $7x = 77$ and $x = 11$.",
+    "per_choice": {
+     "A": "The first angle, not $x$.",
+     "B": "The second angle, not $x$.",
+     "C": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the angles to 90, then tried every whole number."
+   },
+   "family": "t:sat-sine-is-cosine",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "65"
+    },
+    {
+     "id": "B",
+     "text": "25"
+    },
+    {
+     "id": "C",
+     "text": "13"
+    },
+    {
+     "id": "D",
+     "text": "11"
+    }
+   ],
+   "id": "sat-sine-is-cosine-7ef9c5ba"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "area grows with the square of the scale"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two similar polygons have perimeters of 35 centimeters and 42 centimeters. The area of the smaller one is 150 square centimeters. What is the area of the larger one, in square centimeters?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The sides are in the ratio 5 to 6, so the areas are in the ratio 25 to 36.",
+    "trap": "Double the sides and the area is four times as big.",
+    "full": "$150 \\times \\frac{36}{25} = 216$.",
+    "per_choice": {
+     "A": "Adds the difference of the perimeters.",
+     "B": "Scales the area by the ratio of the perimeters. Area uses its square.",
+     "D": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Squared the scale, then searched for the area in proportion."
+   },
+   "family": "t:sat-similar-areas",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "157"
+    },
+    {
+     "id": "B",
+     "text": "180"
+    },
+    {
+     "id": "C",
+     "text": "216"
+    },
+    {
+     "id": "D",
+     "text": "221"
+    }
+   ],
+   "id": "sat-similar-areas-7e1447ee"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "area grows with the square of the scale"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two similar polygons have perimeters of 10 centimeters and 25 centimeters. The area of the smaller one is 8 square centimeters. What is the area of the larger one, in square centimeters?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The sides are in the ratio 2 to 5, so the areas are in the ratio 4 to 25.",
+    "trap": "Double the sides and the area is four times as big.",
+    "full": "$8 \\times \\frac{25}{4} = 50$.",
+    "per_choice": {
+     "B": "An arithmetic slip.",
+     "C": "Uses the cube of the ratio.",
+     "D": "Forgets to divide by 4."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Squared the scale, then searched for the area in proportion."
+   },
+   "family": "t:sat-similar-areas",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "50"
+    },
+    {
+     "id": "B",
+     "text": "52"
+    },
+    {
+     "id": "C",
+     "text": "125"
+    },
+    {
+     "id": "D",
+     "text": "200"
+    }
+   ],
+   "id": "sat-similar-areas-800d5585"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "area grows with the square of the scale"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two similar polygons have perimeters of 32 centimeters and 40 centimeters. The area of the smaller one is 112 square centimeters. What is the area of the larger one, in square centimeters?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The sides are in the ratio 4 to 5, so the areas are in the ratio 16 to 25.",
+    "trap": "Double the sides and the area is four times as big.",
+    "full": "$112 \\times \\frac{25}{16} = 175$.",
+    "per_choice": {
+     "A": "Adds the difference of the perimeters.",
+     "B": "Adds the difference of the squares.",
+     "C": "Scales the area by the ratio of the perimeters. Area uses its square."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Squared the scale, then searched for the area in proportion."
+   },
+   "family": "t:sat-similar-areas",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "120"
+    },
+    {
+     "id": "B",
+     "text": "121"
+    },
+    {
+     "id": "C",
+     "text": "140"
+    },
+    {
+     "id": "D",
+     "text": "175"
+    }
+   ],
+   "id": "sat-similar-areas-acc63571"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "percent changes to a radius count twice"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company redesigns a can shaped like a right circular cylinder. The radius goes up by 50% and the height goes down by 30%. By what percent does the volume go up?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The volume is multiplied by $1.5^2 \\times 0.7$.",
+    "trap": "The radius is squared, so its change counts twice.",
+    "full": "$1.5^2 \\times 0.7 = 1.575$, which is 57.5% more.",
+    "per_choice": {
+     "B": "An arithmetic slip.",
+     "C": "Leaves out the height.",
+     "D": "The new volume as a percent of the old one, not the change."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the factors, then worked out both volumes from a can 100 by 100."
+   },
+   "family": "t:sat-can-redesigned",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "57.5%"
+    },
+    {
+     "id": "B",
+     "text": "62.5%"
+    },
+    {
+     "id": "C",
+     "text": "125%"
+    },
+    {
+     "id": "D",
+     "text": "157.5%"
+    }
+   ],
+   "id": "sat-can-redesigned-87384b23"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "percent changes to a radius count twice"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company redesigns a can shaped like a right circular cylinder. The radius goes up by 50% and the height goes down by 40%. By what percent does the volume go up?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The volume is multiplied by $1.5^2 \\times 0.6$.",
+    "trap": "The radius is squared, so its change counts twice.",
+    "full": "$1.5^2 \\times 0.6 = 1.35$, which is 35% more.",
+    "per_choice": {
+     "A": "Leaves out the height.",
+     "B": "Adds the percent changes.",
+     "D": "Subtracts the two percents."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the factors, then worked out both volumes from a can 100 by 100."
+   },
+   "family": "t:sat-can-redesigned",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "125%"
+    },
+    {
+     "id": "B",
+     "text": "60%"
+    },
+    {
+     "id": "C",
+     "text": "35%"
+    },
+    {
+     "id": "D",
+     "text": "10%"
+    }
+   ],
+   "id": "sat-can-redesigned-a1d9cd78"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "percent changes to a radius count twice"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company redesigns a can shaped like a right circular cylinder. The radius goes up by 30% and the height goes down by 20%. By what percent does the volume go up?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The volume is multiplied by $1.3^2 \\times 0.8$.",
+    "trap": "The radius is squared, so its change counts twice.",
+    "full": "$1.3^2 \\times 0.8 = 1.352$, which is 35.2% more.",
+    "per_choice": {
+     "A": "Counts the radius once. The volume uses its square.",
+     "C": "Adds the two numbers.",
+     "D": "The new volume as a percent of the old one, not the change."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the factors, then worked out both volumes from a can 100 by 100."
+   },
+   "family": "t:sat-can-redesigned",
+   "variant": "15",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4%"
+    },
+    {
+     "id": "B",
+     "text": "35.2%"
+    },
+    {
+     "id": "C",
+     "text": "50%"
+    },
+    {
+     "id": "D",
+     "text": "135.2%"
+    }
+   ],
+   "id": "sat-can-redesigned-f70d653d"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "circles",
+   "skills": [
+    "a sector is a share of the circle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a circle with a radius of 12, an arc has a length of $3\\pi$. What is the area of the sector with that arc?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The arc is $\\frac{1}{8}$ of the full circumference, $24\\pi$.",
+    "trap": "The share is the same for the area, but it is a share of $\\pi r^2$.",
+    "full": "$\\frac{1}{8} \\times 144\\pi$ is $18\\pi$.",
+    "per_choice": {
+     "A": "The rest of the circle.",
+     "B": "Adds the arc.",
+     "D": "Adds the radius."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took the share of the circle, then used half the arc times the radius."
+   },
+   "family": "t:sat-sector-from-arc",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$126\\pi$"
+    },
+    {
+     "id": "B",
+     "text": "$21\\pi$"
+    },
+    {
+     "id": "C",
+     "text": "$18\\pi$"
+    },
+    {
+     "id": "D",
+     "text": "$15\\pi$"
+    }
+   ],
+   "id": "sat-sector-from-arc-84e55081"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "circles",
+   "skills": [
+    "a sector is a share of the circle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a circle with a radius of 9, an arc has a length of $6\\pi$. What is the area of the sector with that arc?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The arc is $\\frac{1}{3}$ of the full circumference, $18\\pi$.",
+    "trap": "The share is the same for the area, but it is a share of $\\pi r^2$.",
+    "full": "$\\frac{1}{3} \\times 81\\pi$ is $27\\pi$.",
+    "per_choice": {
+     "A": "Adds the radius.",
+     "C": "Adds the arc.",
+     "D": "The area of the whole circle."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took the share of the circle, then used half the arc times the radius."
+   },
+   "family": "t:sat-sector-from-arc",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$15\\pi$"
+    },
+    {
+     "id": "B",
+     "text": "$27\\pi$"
+    },
+    {
+     "id": "C",
+     "text": "$33\\pi$"
+    },
+    {
+     "id": "D",
+     "text": "$81\\pi$"
+    }
+   ],
+   "id": "sat-sector-from-arc-905e2bd9"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "circles",
+   "skills": [
+    "a sector is a share of the circle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a circle with a radius of 9, an arc has a length of $2\\pi$. What is the area of the sector with that arc?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The arc is $\\frac{1}{9}$ of the full circumference, $18\\pi$.",
+    "trap": "The share is the same for the area, but it is a share of $\\pi r^2$.",
+    "full": "$\\frac{1}{9} \\times 81\\pi$ is $9\\pi$.",
+    "per_choice": {
+     "A": "The area of the whole circle.",
+     "B": "The rest of the circle.",
+     "C": "Leaves out the half."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took the share of the circle, then used half the arc times the radius."
+   },
+   "family": "t:sat-sector-from-arc",
+   "variant": "9",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$81\\pi$"
+    },
+    {
+     "id": "B",
+     "text": "$72\\pi$"
+    },
+    {
+     "id": "C",
+     "text": "$18\\pi$"
+    },
+    {
+     "id": "D",
+     "text": "$9\\pi$"
+    }
+   ],
+   "id": "sat-sector-from-arc-8b1dc998"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "an equilateral triangle hides two 30-60-90 triangles"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "An equilateral triangle has a perimeter of 192 centimeters. The height of the triangle is $h\\sqrt{3}$ centimeters. What is the value of $h$?",
+   "key": {
+    "value": "32",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The height cuts the triangle into two 30-60-90 triangles, and the short leg is half of a side.",
+    "trap": "The height is $\\sqrt{3}$ times half of a side, not $\\sqrt{3}$ times the whole side.",
+    "full": "A side is 192 ÷ 3 = 64. Half of that is 32, so the height is $32\\sqrt{3}$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the 30-60-90 ratio, then the Pythagorean theorem."
+   },
+   "family": "t:sat-height-of-equal-sides",
+   "variant": "0",
+   "id": "sat-height-of-equal-sides-7c5879fb"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "an equilateral triangle hides two 30-60-90 triangles"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "The height of an equilateral triangle is $20\\sqrt{3}$ centimeters. What is the perimeter, in centimeters, of the triangle?",
+   "key": {
+    "value": "120",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The height cuts the triangle into two 30-60-90 triangles, and the short leg is half of a side.",
+    "trap": "The height is $\\sqrt{3}$ times half of a side, not $\\sqrt{3}$ times the whole side.",
+    "full": "Half of a side is 20, so a side is 40 and the perimeter is 120."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the 30-60-90 ratio, then the Pythagorean theorem."
+   },
+   "family": "t:sat-height-of-equal-sides",
+   "variant": "1",
+   "id": "sat-height-of-equal-sides-8b76e543"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "an equilateral triangle hides two 30-60-90 triangles"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "The height of an equilateral triangle is $28\\sqrt{3}$ centimeters. What is the perimeter, in centimeters, of the triangle?",
+   "key": {
+    "value": "168",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The height cuts the triangle into two 30-60-90 triangles, and the short leg is half of a side.",
+    "trap": "The height is $\\sqrt{3}$ times half of a side, not $\\sqrt{3}$ times the whole side.",
+    "full": "Half of a side is 28, so a side is 56 and the perimeter is 168."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the 30-60-90 ratio, then the Pythagorean theorem."
+   },
+   "family": "t:sat-height-of-equal-sides",
+   "variant": "2",
+   "id": "sat-height-of-equal-sides-4f9919cb"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "angles where a line crosses two parallel lines"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the figure, line $m$ is parallel to line $n$, and line $t$ crosses both lines. What is the value of $x$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The two marked angles are inside the parallel lines and on the same side of $t$, so they add to 180°.",
+    "trap": "Angles made by one line crossing two parallel lines are either equal or add to 180°. Decide which before you write the equation.",
+    "full": "$3x + 12 + 84 = 180$, so $3x = 84$ and $x = 28$.",
+    "per_choice": {
+     "B": "Has a sign error when moving the constant.",
+     "C": "The measure of the smaller angle, not $x$.",
+     "D": "The measure of the larger angle, not $x$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the angle sum, then tried every whole number."
+   },
+   "family": "t:sat-across-two-parallels",
+   "variant": "51",
+   "choices": [
+    {
+     "id": "A",
+     "text": "28"
+    },
+    {
+     "id": "B",
+     "text": "36"
+    },
+    {
+     "id": "C",
+     "text": "84"
+    },
+    {
+     "id": "D",
+     "text": "96"
+    }
+   ],
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "P": [
+      0,
+      3
+     ],
+     "R": [
+      8,
+      3
+     ],
+     "U": [
+      0,
+      0
+     ],
+     "V": [
+      8,
+      0
+     ],
+     "A": [
+      3.315,
+      3
+     ],
+     "B": [
+      3,
+      0
+     ],
+     "T": [
+      3.473,
+      4.5
+     ],
+     "W": [
+      2.842,
+      -1.5
+     ]
+    },
+    "segments": [
+     {
+      "ends": [
+       "P",
+       "R"
+      ],
+      "arrows": 1,
+      "extend": "both"
+     },
+     {
+      "ends": [
+       "U",
+       "V"
+      ],
+      "arrows": 1,
+      "extend": "both"
+     },
+     {
+      "ends": [
+       "W",
+       "T"
+      ],
+      "extend": "both"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       8.5,
+       3.35
+      ],
+      "text": "m"
+     },
+     {
+      "at": [
+       8.5,
+       0.35
+      ],
+      "text": "n"
+     },
+     {
+      "at": [
+       3.873,
+       4.6
+      ],
+      "text": "t"
+     }
+    ],
+    "angles": [
+     {
+      "at": "A",
+      "from": "R",
+      "to": "B",
+      "label": "(3x + 12)°"
+     },
+     {
+      "at": "B",
+      "from": "V",
+      "to": "A",
+      "label": "84°"
+     }
+    ],
+    "marks": [
+     {
+      "point": "P",
+      "label": false
+     },
+     {
+      "point": "R",
+      "label": false
+     },
+     {
+      "point": "U",
+      "label": false
+     },
+     {
+      "point": "V",
+      "label": false
+     },
+     {
+      "point": "A",
+      "label": false
+     },
+     {
+      "point": "B",
+      "label": false
+     },
+     {
+      "point": "T",
+      "label": false
+     },
+     {
+      "point": "W",
+      "label": false
+     }
+    ]
+   },
+   "id": "sat-across-two-parallels-72d3db3c"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "angles where a line crosses two parallel lines"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the figure, line $m$ is parallel to line $n$, and line $t$ crosses both lines. What is the value of $x$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The two marked angles are inside the parallel lines and on the same side of $t$, so they add to 180°.",
+    "trap": "Angles made by one line crossing two parallel lines are either equal or add to 180°. Decide which before you write the equation.",
+    "full": "$4x - 4 + 76 = 180$, so $4x = 108$ and $x = 27$.",
+    "per_choice": {
+     "A": "The measure of the larger angle, not $x$.",
+     "B": "The measure of the smaller angle, not $x$.",
+     "C": "Leaves out the 76°."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the angle sum, then tried every whole number."
+   },
+   "family": "t:sat-across-two-parallels",
+   "variant": "67",
+   "choices": [
+    {
+     "id": "A",
+     "text": "104"
+    },
+    {
+     "id": "B",
+     "text": "76"
+    },
+    {
+     "id": "C",
+     "text": "46"
+    },
+    {
+     "id": "D",
+     "text": "27"
+    }
+   ],
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "P": [
+      0,
+      3
+     ],
+     "R": [
+      8,
+      3
+     ],
+     "U": [
+      0,
+      0
+     ],
+     "V": [
+      8,
+      0
+     ],
+     "A": [
+      3.748,
+      3
+     ],
+     "B": [
+      3,
+      0
+     ],
+     "T": [
+      4.122,
+      4.5
+     ],
+     "W": [
+      2.626,
+      -1.5
+     ]
+    },
+    "segments": [
+     {
+      "ends": [
+       "P",
+       "R"
+      ],
+      "arrows": 1,
+      "extend": "both"
+     },
+     {
+      "ends": [
+       "U",
+       "V"
+      ],
+      "arrows": 1,
+      "extend": "both"
+     },
+     {
+      "ends": [
+       "W",
+       "T"
+      ],
+      "extend": "both"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       8.5,
+       3.35
+      ],
+      "text": "m"
+     },
+     {
+      "at": [
+       8.5,
+       0.35
+      ],
+      "text": "n"
+     },
+     {
+      "at": [
+       4.522,
+       4.6
+      ],
+      "text": "t"
+     }
+    ],
+    "angles": [
+     {
+      "at": "A",
+      "from": "R",
+      "to": "B",
+      "label": "(4x - 4)°"
+     },
+     {
+      "at": "B",
+      "from": "V",
+      "to": "A",
+      "label": "76°"
+     }
+    ],
+    "marks": [
+     {
+      "point": "P",
+      "label": false
+     },
+     {
+      "point": "R",
+      "label": false
+     },
+     {
+      "point": "U",
+      "label": false
+     },
+     {
+      "point": "V",
+      "label": false
+     },
+     {
+      "point": "A",
+      "label": false
+     },
+     {
+      "point": "B",
+      "label": false
+     },
+     {
+      "point": "T",
+      "label": false
+     },
+     {
+      "point": "W",
+      "label": false
+     }
+    ]
+   },
+   "id": "sat-across-two-parallels-b7768b59"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "angles where a line crosses two parallel lines"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the figure, line $m$ is parallel to line $n$, and line $t$ crosses both lines. What is the value of $x$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The two marked angles are inside the parallel lines and on the same side of $t$, so they add to 180°.",
+    "trap": "Angles made by one line crossing two parallel lines are either equal or add to 180°. Decide which before you write the equation.",
+    "full": "$4x + 2 + 66 = 180$, so $4x = 112$ and $x = 28$.",
+    "per_choice": {
+     "B": "Has a sign error when moving the constant.",
+     "C": "The measure of the smaller angle, not $x$.",
+     "D": "The measure of the larger angle, not $x$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the angle sum, then tried every whole number."
+   },
+   "family": "t:sat-across-two-parallels",
+   "variant": "79",
+   "choices": [
+    {
+     "id": "A",
+     "text": "28"
+    },
+    {
+     "id": "B",
+     "text": "29"
+    },
+    {
+     "id": "C",
+     "text": "66"
+    },
+    {
+     "id": "D",
+     "text": "114"
+    }
+   ],
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "P": [
+      0,
+      3
+     ],
+     "R": [
+      8,
+      3
+     ],
+     "U": [
+      0,
+      0
+     ],
+     "V": [
+      8,
+      0
+     ],
+     "A": [
+      4.336,
+      3
+     ],
+     "B": [
+      3,
+      0
+     ],
+     "T": [
+      5.004,
+      4.5
+     ],
+     "W": [
+      2.332,
+      -1.5
+     ]
+    },
+    "segments": [
+     {
+      "ends": [
+       "P",
+       "R"
+      ],
+      "arrows": 1,
+      "extend": "both"
+     },
+     {
+      "ends": [
+       "U",
+       "V"
+      ],
+      "arrows": 1,
+      "extend": "both"
+     },
+     {
+      "ends": [
+       "W",
+       "T"
+      ],
+      "extend": "both"
+     }
+    ],
+    "labels": [
+     {
+      "at": [
+       8.5,
+       3.35
+      ],
+      "text": "m"
+     },
+     {
+      "at": [
+       8.5,
+       0.35
+      ],
+      "text": "n"
+     },
+     {
+      "at": [
+       5.404,
+       4.6
+      ],
+      "text": "t"
+     }
+    ],
+    "angles": [
+     {
+      "at": "A",
+      "from": "R",
+      "to": "B",
+      "label": "(4x + 2)°"
+     },
+     {
+      "at": "B",
+      "from": "V",
+      "to": "A",
+      "label": "66°"
+     }
+    ],
+    "marks": [
+     {
+      "point": "P",
+      "label": false
+     },
+     {
+      "point": "R",
+      "label": false
+     },
+     {
+      "point": "U",
+      "label": false
+     },
+     {
+      "point": "V",
+      "label": false
+     },
+     {
+      "point": "A",
+      "label": false
+     },
+     {
+      "point": "B",
+      "label": false
+     },
+     {
+      "point": "T",
+      "label": false
+     },
+     {
+      "point": "W",
+      "label": false
+     }
+    ]
+   },
+   "id": "sat-across-two-parallels-d7f7f43e"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "matching angles of similar triangles are equal"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "Triangle $ABC$ is similar to triangle $DEF$, where $A$ corresponds to $D$ and $B$ corresponds to $E$. In triangle $ABC$, the measure of angle $A$ is 51° and the measure of angle $B$ is 77°. What is the measure, in degrees, of angle $F$?",
+   "key": {
+    "value": "52",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Angle $F$ matches angle $C$, and the angles of a triangle add to 180°.",
+    "trap": "Similar triangles can have different side lengths, but matching angles are always equal.",
+    "full": "Angle $C$ is 180 − 51 − 77 = 52 degrees, so angle $F$ is 52 degrees as well."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the angle sum, then tried every whole number of degrees."
+   },
+   "family": "t:sat-matching-angles",
+   "variant": "0",
+   "id": "sat-matching-angles-986b7342"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "matching angles of similar triangles are equal"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "Triangle $JKL$ is similar to triangle $RST$, where $J$ corresponds to $R$ and $K$ corresponds to $S$. In triangle $JKL$, the measure of angle $J$ is 43° and the measure of angle $K$ is 45°. What is the measure, in degrees, of angle $T$?",
+   "key": {
+    "value": "92",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Angle $T$ matches angle $L$, and the angles of a triangle add to 180°.",
+    "trap": "Similar triangles can have different side lengths, but matching angles are always equal.",
+    "full": "Angle $L$ is 180 − 43 − 45 = 92 degrees, so angle $T$ is 92 degrees as well."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the angle sum, then tried every whole number of degrees."
+   },
+   "family": "t:sat-matching-angles",
+   "variant": "1",
+   "id": "sat-matching-angles-79baf3dd"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "matching angles of similar triangles are equal"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "Triangle $PQR$ is similar to triangle $XYZ$, where $P$ corresponds to $X$ and $Q$ corresponds to $Y$. In triangle $PQR$, the measure of angle $P$ is 42° and the measure of angle $Q$ is 26°. What is the measure, in degrees, of angle $Z$?",
+   "key": {
+    "value": "112",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Angle $Z$ matches angle $R$, and the angles of a triangle add to 180°.",
+    "trap": "Similar triangles can have different side lengths, but matching angles are always equal.",
+    "full": "Angle $R$ is 180 − 42 − 26 = 112 degrees, so angle $Z$ is 112 degrees as well."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the angle sum, then tried every whole number of degrees."
+   },
+   "family": "t:sat-matching-angles",
+   "variant": "2",
+   "id": "sat-matching-angles-67a736c2"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "equal sides, equal angles, then the straight line"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In triangle $ABC$ shown, $AB = AC$, and point $D$ lies on the line through $B$ and $C$. The measure of angle $A$ is 70°. What is the measure of angle $ACD$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Angles $B$ and $C$ inside the triangle are equal, so each is (180° − 70°) ÷ 2 = 55°.",
+    "trap": "The equal angles are across from the equal sides. Angle $A$ is the one left over.",
+    "full": "Angle $ACB$ and angle $ACD$ make a straight line, so angle $ACD$ is 180° − 55° = 125°.",
+    "per_choice": {
+     "A": "The measure of angle $ACB$, which is next to the angle asked for.",
+     "B": "Leaves out that angle $A$ is only one of the three angles inside the triangle.",
+     "D": "Halves angle $A$ instead of sharing the rest between the two equal angles."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the straight line, then checked with the sum of the two far angles."
+   },
+   "family": "t:sat-equal-sides-outside-angle",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "55°"
+    },
+    {
+     "id": "B",
+     "text": "110°"
+    },
+    {
+     "id": "C",
+     "text": "125°"
+    },
+    {
+     "id": "D",
+     "text": "145°"
+    }
+   ],
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "B": [
+      0,
+      0
+     ],
+     "C": [
+      6,
+      0
+     ],
+     "A": [
+      3,
+      4.284
+     ],
+     "D": [
+      9,
+      0
+     ]
+    },
+    "segments": [
+     {
+      "ends": [
+       "B",
+       "A"
+      ],
+      "ticks": 1
+     },
+     {
+      "ends": [
+       "A",
+       "C"
+      ],
+      "ticks": 1
+     },
+     {
+      "ends": [
+       "B",
+       "D"
+      ]
+     }
+    ],
+    "angles": [
+     {
+      "at": "A",
+      "from": "B",
+      "to": "C",
+      "label": "70°"
+     }
+    ]
+   },
+   "id": "sat-equal-sides-outside-angle-49b44e35"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "equal sides, equal angles, then the straight line"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In triangle $ABC$ shown, $AB = AC$, and point $D$ lies on the line through $B$ and $C$. The measure of angle $A$ is 58°. What is the measure of angle $ACD$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Angles $B$ and $C$ inside the triangle are equal, so each is (180° − 58°) ÷ 2 = 61°.",
+    "trap": "The equal angles are across from the equal sides. Angle $A$ is the one left over.",
+    "full": "Angle $ACB$ and angle $ACD$ make a straight line, so angle $ACD$ is 180° − 61° = 119°.",
+    "per_choice": {
+     "A": "The measure of angle $ACB$, which is next to the angle asked for.",
+     "C": "Leaves out that angle $A$ is only one of the three angles inside the triangle.",
+     "D": "Treats angle $B$ as a right angle."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the straight line, then checked with the sum of the two far angles."
+   },
+   "family": "t:sat-equal-sides-outside-angle",
+   "variant": "29",
+   "choices": [
+    {
+     "id": "A",
+     "text": "61°"
+    },
+    {
+     "id": "B",
+     "text": "119°"
+    },
+    {
+     "id": "C",
+     "text": "122°"
+    },
+    {
+     "id": "D",
+     "text": "148°"
+    }
+   ],
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "B": [
+      0,
+      0
+     ],
+     "C": [
+      6,
+      0
+     ],
+     "A": [
+      3,
+      5.412
+     ],
+     "D": [
+      9,
+      0
+     ]
+    },
+    "segments": [
+     {
+      "ends": [
+       "B",
+       "A"
+      ],
+      "ticks": 1
+     },
+     {
+      "ends": [
+       "A",
+       "C"
+      ],
+      "ticks": 1
+     },
+     {
+      "ends": [
+       "B",
+       "D"
+      ]
+     }
+    ],
+    "angles": [
+     {
+      "at": "A",
+      "from": "B",
+      "to": "C",
+      "label": "58°"
+     }
+    ]
+   },
+   "id": "sat-equal-sides-outside-angle-31ecfafa"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "equal sides, equal angles, then the straight line"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In triangle $ABC$ shown, $AB = AC$, and point $D$ lies on the line through $B$ and $C$. The measure of angle $A$ is 74°. What is the measure of angle $ACD$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Angles $B$ and $C$ inside the triangle are equal, so each is (180° − 74°) ÷ 2 = 53°.",
+    "trap": "The equal angles are across from the equal sides. Angle $A$ is the one left over.",
+    "full": "Angle $ACB$ and angle $ACD$ make a straight line, so angle $ACD$ is 180° − 53° = 127°.",
+    "per_choice": {
+     "A": "Leaves out that angle $A$ is only one of the three angles inside the triangle.",
+     "C": "Halves angle $A$ instead of sharing the rest between the two equal angles.",
+     "D": "Treats angle $B$ as a right angle."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the straight line, then checked with the sum of the two far angles."
+   },
+   "family": "t:sat-equal-sides-outside-angle",
+   "variant": "32",
+   "choices": [
+    {
+     "id": "A",
+     "text": "106°"
+    },
+    {
+     "id": "B",
+     "text": "127°"
+    },
+    {
+     "id": "C",
+     "text": "143°"
+    },
+    {
+     "id": "D",
+     "text": "164°"
+    }
+   ],
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "B": [
+      0,
+      0
+     ],
+     "C": [
+      6,
+      0
+     ],
+     "A": [
+      3,
+      3.981
+     ],
+     "D": [
+      9,
+      0
+     ]
+    },
+    "segments": [
+     {
+      "ends": [
+       "B",
+       "A"
+      ],
+      "ticks": 1
+     },
+     {
+      "ends": [
+       "A",
+       "C"
+      ],
+      "ticks": 1
+     },
+     {
+      "ends": [
+       "B",
+       "D"
+      ]
+     }
+    ],
+    "angles": [
+     {
+      "at": "A",
+      "from": "B",
+      "to": "C",
+      "label": "74°"
+     }
+    ]
+   },
+   "id": "sat-equal-sides-outside-angle-8736d671"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "what is enough to prove two triangles similar"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In triangles $ABC$ and $DEF$, angles $A$ and $D$ each have a measure of 56°, and the measure of angle $B$ is 67°. Which additional piece of information is sufficient to prove that triangle $ABC$ is similar to triangle $DEF$, where $A$, $B$, and $C$ correspond to $D$, $E$, and $F$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Two pairs of equal matching angles prove that triangles are similar.",
+    "trap": "Match the letters in order: $F$ goes with $C$, not with $B$.",
+    "full": "Angle $C$ is 180 − 56 − 67 = 57 degrees. If angle $F$ is also 57°, then two pairs of matching angles are equal, and the triangles are similar.",
+    "per_choice": {
+     "A": "This was already known from the 56° and the 67°. It says nothing new about triangle $DEF$.",
+     "B": "One pair of sides with one pair of angles is not enough.",
+     "D": "Angle $F$ corresponds to angle $C$, which measures 57°."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the third angle, then tested what each choice adds."
+   },
+   "family": "t:sat-enough-for-similar",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The measure of angle $C$ is 57°."
+    },
+    {
+     "id": "B",
+     "text": "The length of $\\overline{BC}$ is 11, and the length of $\\overline{EF}$ is 33."
+    },
+    {
+     "id": "C",
+     "text": "The measure of angle $F$ is 57°."
+    },
+    {
+     "id": "D",
+     "text": "The measure of angle $F$ is 67°."
+    }
+   ],
+   "id": "sat-enough-for-similar-a68b5484"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "what is enough to prove two triangles similar"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In triangles $ABC$ and $DEF$, angles $A$ and $D$ each have a measure of 57°, and the measure of angle $B$ is 59°. Which additional piece of information is sufficient to prove that triangle $ABC$ is similar to triangle $DEF$, where $A$, $B$, and $C$ correspond to $D$, $E$, and $F$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Two pairs of equal matching angles prove that triangles are similar.",
+    "trap": "Match the letters in order: $F$ goes with $C$, not with $B$.",
+    "full": "Angle $C$ is 180 − 57 − 59 = 64 degrees. If angle $F$ is also 64°, then two pairs of matching angles are equal, and the triangles are similar.",
+    "per_choice": {
+     "B": "Angle $F$ corresponds to angle $C$, which measures 64°.",
+     "C": "This was already known from the 57° and the 59°. It says nothing new about triangle $DEF$.",
+     "D": "One pair of sides with one pair of angles is not enough."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the third angle, then tested what each choice adds."
+   },
+   "family": "t:sat-enough-for-similar",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The measure of angle $F$ is 64°."
+    },
+    {
+     "id": "B",
+     "text": "The measure of angle $F$ is 59°."
+    },
+    {
+     "id": "C",
+     "text": "The measure of angle $C$ is 64°."
+    },
+    {
+     "id": "D",
+     "text": "The length of $\\overline{BC}$ is 5, and the length of $\\overline{EF}$ is 15."
+    }
+   ],
+   "id": "sat-enough-for-similar-48f43fd7"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "what is enough to prove two triangles similar"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In triangles $ABC$ and $DEF$, angles $A$ and $D$ each have a measure of 63°, and the measure of angle $B$ is 52°. Which additional piece of information is sufficient to prove that triangle $ABC$ is similar to triangle $DEF$, where $A$, $B$, and $C$ correspond to $D$, $E$, and $F$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Two pairs of equal matching angles prove that triangles are similar.",
+    "trap": "Match the letters in order: $F$ goes with $C$, not with $B$.",
+    "full": "Angle $C$ is 180 − 63 − 52 = 65 degrees. If angle $F$ is also 65°, then two pairs of matching angles are equal, and the triangles are similar.",
+    "per_choice": {
+     "A": "One pair of sides with one pair of angles is not enough.",
+     "B": "One pair of sides with one pair of angles is not enough.",
+     "C": "Angle $F$ corresponds to angle $C$, which measures 65°."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the third angle, then tested what each choice adds."
+   },
+   "family": "t:sat-enough-for-similar",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The length of $\\overline{AB}$ is 4, and the length of $\\overline{DE}$ is 12."
+    },
+    {
+     "id": "B",
+     "text": "The length of $\\overline{BC}$ is 11, and the length of $\\overline{EF}$ is 33."
+    },
+    {
+     "id": "C",
+     "text": "The measure of angle $F$ is 52°."
+    },
+    {
+     "id": "D",
+     "text": "The measure of angle $F$ is 65°."
+    }
+   ],
+   "id": "sat-enough-for-similar-da63ac31"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "turn a ratio of parts into a ratio of whole sides"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In triangle $PQR$ shown, points $S$ and $T$ lie on sides $\\overline{PQ}$ and $\\overline{PR}$, and $\\overline{ST}$ is parallel to $\\overline{QR}$. The length of $\\overline{SQ}$ is twice the length of $\\overline{PS}$, and $ST = 23$. What is the length of $\\overline{QR}$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "If $PS$ is 1 part, then $SQ$ is 2 and the whole side $PQ$ is 3 parts.",
+    "trap": "The side of the large triangle is $\\overline{PQ}$, not $\\overline{SQ}$.",
+    "full": "Triangles $PST$ and $PQR$ are similar with a ratio of 1 to 3. So $QR = 23 \\times 3 = 69$.",
+    "per_choice": {
+     "A": "Compares $\\overline{PS}$ with $\\overline{SQ}$. The matching sides are $\\overline{PS}$ and the whole side $\\overline{PQ}$.",
+     "C": "Counts one part too many in the whole side.",
+     "D": "Uses the scale factor for areas."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the ratio of whole sides, then added the two parts of the base."
+   },
+   "family": "t:sat-part-to-whole-side",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "46"
+    },
+    {
+     "id": "B",
+     "text": "69"
+    },
+    {
+     "id": "C",
+     "text": "92"
+    },
+    {
+     "id": "D",
+     "text": "207"
+    }
+   ],
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "P": [
+      3,
+      6
+     ],
+     "Q": [
+      0,
+      0
+     ],
+     "R": [
+      9,
+      0
+     ],
+     "S": {
+      "on": [
+       "P",
+       "Q"
+      ],
+      "at": 0.3333
+     },
+     "T": {
+      "on": [
+       "P",
+       "R"
+      ],
+      "at": 0.3333
+     }
+    },
+    "polygons": [
+     {
+      "points": [
+       "P",
+       "Q",
+       "R"
+      ]
+     }
+    ],
+    "segments": [
+     {
+      "ends": [
+       "S",
+       "T"
+      ],
+      "arrows": 1,
+      "label": "23"
+     },
+     {
+      "ends": [
+       "Q",
+       "R"
+      ],
+      "arrows": 1
+     }
+    ]
+   },
+   "id": "sat-part-to-whole-side-9ccdde40"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "turn a ratio of parts into a ratio of whole sides"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In triangle $PQR$ shown, points $S$ and $T$ lie on sides $\\overline{PQ}$ and $\\overline{PR}$, and $\\overline{ST}$ is parallel to $\\overline{QR}$. The length of $\\overline{SQ}$ is 4 times the length of $\\overline{PS}$, and $ST = 22$. What is the length of $\\overline{QR}$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "If $PS$ is 1 part, then $SQ$ is 4 and the whole side $PQ$ is 5 parts.",
+    "trap": "The side of the large triangle is $\\overline{PQ}$, not $\\overline{SQ}$.",
+    "full": "Triangles $PST$ and $PQR$ are similar with a ratio of 1 to 5. So $QR = 22 \\times 5 = 110$.",
+    "per_choice": {
+     "B": "Compares $\\overline{PS}$ with $\\overline{SQ}$. The matching sides are $\\overline{PS}$ and the whole side $\\overline{PQ}$.",
+     "C": "Treats $S$ as the middle of the side.",
+     "D": "Adds the ratio instead of multiplying by it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the ratio of whole sides, then added the two parts of the base."
+   },
+   "family": "t:sat-part-to-whole-side",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "110"
+    },
+    {
+     "id": "B",
+     "text": "88"
+    },
+    {
+     "id": "C",
+     "text": "44"
+    },
+    {
+     "id": "D",
+     "text": "26"
+    }
+   ],
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "P": [
+      3,
+      6
+     ],
+     "Q": [
+      0,
+      0
+     ],
+     "R": [
+      9,
+      0
+     ],
+     "S": {
+      "on": [
+       "P",
+       "Q"
+      ],
+      "at": 0.2
+     },
+     "T": {
+      "on": [
+       "P",
+       "R"
+      ],
+      "at": 0.2
+     }
+    },
+    "polygons": [
+     {
+      "points": [
+       "P",
+       "Q",
+       "R"
+      ]
+     }
+    ],
+    "segments": [
+     {
+      "ends": [
+       "S",
+       "T"
+      ],
+      "arrows": 1,
+      "label": "22"
+     },
+     {
+      "ends": [
+       "Q",
+       "R"
+      ],
+      "arrows": 1
+     }
+    ]
+   },
+   "id": "sat-part-to-whole-side-2eadc5a8"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "turn a ratio of parts into a ratio of whole sides"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In triangle $PQR$ shown, points $S$ and $T$ lie on sides $\\overline{PQ}$ and $\\overline{PR}$, and $\\overline{ST}$ is parallel to $\\overline{QR}$. The length of $\\overline{SQ}$ is half the length of $\\overline{PS}$, and $ST = 30$. What is the length of $\\overline{QR}$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "If $PS$ is 1 part, then $SQ$ is 0.5 and the whole side $PQ$ is 1.5 parts.",
+    "trap": "The side of the large triangle is $\\overline{PQ}$, not $\\overline{SQ}$.",
+    "full": "Triangles $PST$ and $PQR$ are similar with a ratio of 1 to 1.5. So $QR = 30 \\times 1.5 = 45$.",
+    "per_choice": {
+     "A": "Counts one part too many in the whole side.",
+     "B": "Uses the scale factor for areas.",
+     "C": "Treats $S$ as the middle of the side."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the ratio of whole sides, then added the two parts of the base."
+   },
+   "family": "t:sat-part-to-whole-side",
+   "variant": "9",
+   "choices": [
+    {
+     "id": "A",
+     "text": "75"
+    },
+    {
+     "id": "B",
+     "text": "67.5"
+    },
+    {
+     "id": "C",
+     "text": "60"
+    },
+    {
+     "id": "D",
+     "text": "45"
+    }
+   ],
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "P": [
+      3,
+      6
+     ],
+     "Q": [
+      0,
+      0
+     ],
+     "R": [
+      9,
+      0
+     ],
+     "S": {
+      "on": [
+       "P",
+       "Q"
+      ],
+      "at": 0.6667
+     },
+     "T": {
+      "on": [
+       "P",
+       "R"
+      ],
+      "at": 0.6667
+     }
+    },
+    "polygons": [
+     {
+      "points": [
+       "P",
+       "Q",
+       "R"
+      ]
+     }
+    ],
+    "segments": [
+     {
+      "ends": [
+       "S",
+       "T"
+      ],
+      "arrows": 1,
+      "label": "30"
+     },
+     {
+      "ends": [
+       "Q",
+       "R"
+      ],
+      "arrows": 1
+     }
+    ]
+   },
+   "id": "sat-part-to-whole-side-8ceafb2d"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "use the Pythagorean theorem"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "A rectangular garden is 16 meters long and 12 meters wide. A straight path runs from one corner to the opposite corner. What is the length, in meters, of the path?",
+   "key": {
+    "value": "20",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The path is the hypotenuse of a right triangle.",
+    "trap": "Add the squares only when the hypotenuse is the missing side.",
+    "full": "$12^2 + 16^2 = 400$, and $\\sqrt{400} = 20$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the theorem, then checked with whole-number squares."
+   },
+   "family": "t:sat-shortcut-across",
+   "variant": "0",
+   "id": "sat-shortcut-across-01e090bc"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "use the Pythagorean theorem"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "A straight ramp is 82 feet long and rises a vertical distance of 18 feet. What is the horizontal distance, in feet, that the ramp covers?",
+   "key": {
+    "value": "80",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The ramp is the hypotenuse of a right triangle.",
+    "trap": "Add the squares only when the hypotenuse is the missing side.",
+    "full": "$82^2 - 18^2 = 6400$, and $\\sqrt{6400} = 80$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the theorem, then checked with whole-number squares."
+   },
+   "family": "t:sat-shortcut-across",
+   "variant": "5",
+   "id": "sat-shortcut-across-98499723"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "use the Pythagorean theorem"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "A rectangular garden is 24 meters long and 10 meters wide. A straight path runs from one corner to the opposite corner. What is the length, in meters, of the path?",
+   "key": {
+    "value": "26",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The path is the hypotenuse of a right triangle.",
+    "trap": "Add the squares only when the hypotenuse is the missing side.",
+    "full": "$10^2 + 24^2 = 676$, and $\\sqrt{676} = 26$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the theorem, then checked with whole-number squares."
+   },
+   "family": "t:sat-shortcut-across",
+   "variant": "7",
+   "id": "sat-shortcut-across-c677d338"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "sides of a 45-45-90 triangle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An isosceles right triangle has a hypotenuse of length 6 centimeters. What is the length of one leg, in centimeters, of this triangle?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Each leg is the hypotenuse divided by $\\sqrt{2}$: $\\frac{6}{\\sqrt{2}} = 3\\sqrt{2}$.",
+    "trap": "From leg to hypotenuse, multiply by $\\sqrt{2}$. From hypotenuse to leg, divide.",
+    "full": "Check: $2(3\\sqrt{2})^2 = 36 = 6^2$.",
+    "per_choice": {
+     "A": "Adds half of the hypotenuse, which is not a side.",
+     "B": "Multiplies by $2\\sqrt{2}$ instead of dividing by $\\sqrt{2}$.",
+     "D": "Multiplies by $\\sqrt{2}$. That goes from a leg to the hypotenuse."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the side ratio, then checked the size against the Pythagorean theorem."
+   },
+   "family": "t:sat-equal-legs",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$3 + 3\\sqrt{2}$"
+    },
+    {
+     "id": "B",
+     "text": "$12\\sqrt{2}$"
+    },
+    {
+     "id": "C",
+     "text": "$3\\sqrt{2}$"
+    },
+    {
+     "id": "D",
+     "text": "$6\\sqrt{2}$"
+    }
+   ],
+   "id": "sat-equal-legs-1c3a8014"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "sides of a 45-45-90 triangle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An isosceles right triangle has a hypotenuse of length 32 centimeters. What is the length of one leg, in centimeters, of this triangle?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Each leg is the hypotenuse divided by $\\sqrt{2}$: $\\frac{32}{\\sqrt{2}} = 16\\sqrt{2}$.",
+    "trap": "From leg to hypotenuse, multiply by $\\sqrt{2}$. From hypotenuse to leg, divide.",
+    "full": "Check: $2(16\\sqrt{2})^2 = 1024 = 32^2$.",
+    "per_choice": {
+     "B": "Adds half of the hypotenuse, which is not a side.",
+     "C": "Multiplies by $\\sqrt{2}$. That goes from a leg to the hypotenuse.",
+     "D": "Multiplies by $2\\sqrt{2}$ instead of dividing by $\\sqrt{2}$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the side ratio, then checked the size against the Pythagorean theorem."
+   },
+   "family": "t:sat-equal-legs",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$16\\sqrt{2}$"
+    },
+    {
+     "id": "B",
+     "text": "$16 + 16\\sqrt{2}$"
+    },
+    {
+     "id": "C",
+     "text": "$32\\sqrt{2}$"
+    },
+    {
+     "id": "D",
+     "text": "$64\\sqrt{2}$"
+    }
+   ],
+   "id": "sat-equal-legs-1bba7f82"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "sides of a 45-45-90 triangle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An isosceles right triangle has a hypotenuse of length 20 centimeters. What is the perimeter, in centimeters, of this triangle?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Each leg is the hypotenuse divided by $\\sqrt{2}$: $\\frac{20}{\\sqrt{2}} = 10\\sqrt{2}$.",
+    "trap": "From leg to hypotenuse, multiply by $\\sqrt{2}$. From hypotenuse to leg, divide.",
+    "full": "The two legs add to $20\\sqrt{2}$, so the perimeter is $20 + 20\\sqrt{2}$ centimeters.",
+    "per_choice": {
+     "A": "Uses the hypotenuse times $\\sqrt{2}$ for each leg. A leg is shorter than the hypotenuse.",
+     "B": "Adds the two legs and leaves out the hypotenuse.",
+     "C": "Counts only one of the two legs."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the side ratio, then checked the size against the Pythagorean theorem."
+   },
+   "family": "t:sat-equal-legs",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$20 + 40\\sqrt{2}$"
+    },
+    {
+     "id": "B",
+     "text": "$20\\sqrt{2}$"
+    },
+    {
+     "id": "C",
+     "text": "$20 + 10\\sqrt{2}$"
+    },
+    {
+     "id": "D",
+     "text": "$20 + 20\\sqrt{2}$"
+    }
+   ],
+   "id": "sat-equal-legs-b2803b27"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "similar right triangles share their trig ratios"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Triangle $ABC$ is similar to triangle $DEF$, where $A$ corresponds to $D$ and $C$ corresponds to $F$. Angles $C$ and $F$ are right angles. Each side of triangle $DEF$ is 3 times as long as the corresponding side of triangle $ABC$. If $AB = 10$ and $BC = 6$, what is the value of $\\tan D$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Angles $A$ and $D$ are equal, so $\\tan D = \\tan A$.",
+    "trap": "The factor of 3 changes the lengths, not the ratios between them.",
+    "full": "The other leg is $AC = \\sqrt{10^2 - 6^2} = 8$. So $\\tan A = \\frac{3}{4}$, and $\\tan D$ is the same.",
+    "per_choice": {
+     "A": "Multiplies the ratio by 3. Both sides grow by the same factor, so the ratio does not change.",
+     "C": "Divides the ratio by 3. The ratio does not change.",
+     "D": "This is the cosine of $D$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the small triangle, then the large one."
+   },
+   "family": "t:sat-ratio-is-shared",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{9}{4}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{3}{4}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{1}{4}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{4}{5}$"
+    }
+   ],
+   "id": "sat-ratio-is-shared-c2f8434d"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "similar right triangles share their trig ratios"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Triangle $ABC$ is similar to triangle $DEF$, where $A$ corresponds to $D$ and $C$ corresponds to $F$. Angles $C$ and $F$ are right angles. Each side of triangle $DEF$ is 2 times as long as the corresponding side of triangle $ABC$. If $AB = 29$ and $BC = 20$, what is the value of $\\sin D$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Angles $A$ and $D$ are equal, so $\\sin D = \\sin A$.",
+    "trap": "The factor of 2 changes the lengths, not the ratios between them.",
+    "full": "The other leg is $AC = \\sqrt{29^2 - 20^2} = 21$. So $\\sin A = \\frac{20}{29}$, and $\\sin D$ is the same.",
+    "per_choice": {
+     "A": "Multiplies the ratio by 2. Both sides grow by the same factor, so the ratio does not change.",
+     "B": "Divides the ratio by 2. The ratio does not change.",
+     "D": "This is the ratio for angle $E$, the other acute angle."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the small triangle, then the large one."
+   },
+   "family": "t:sat-ratio-is-shared",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{40}{29}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{10}{29}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{20}{29}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{21}{29}$"
+    }
+   ],
+   "id": "sat-ratio-is-shared-9770ed42"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "similar right triangles share their trig ratios"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Triangle $ABC$ is similar to triangle $DEF$, where $A$ corresponds to $D$ and $C$ corresponds to $F$. Angles $C$ and $F$ are right angles. Each side of triangle $DEF$ is 2 times as long as the corresponding side of triangle $ABC$. If $AB = 15$ and $BC = 9$, what is the value of $\\cos D$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Angles $A$ and $D$ are equal, so $\\cos D = \\cos A$.",
+    "trap": "The factor of 2 changes the lengths, not the ratios between them.",
+    "full": "The other leg is $AC = \\sqrt{15^2 - 9^2} = 12$. So $\\cos A = \\frac{4}{5}$, and $\\cos D$ is the same.",
+    "per_choice": {
+     "B": "Divides the ratio by 2. The ratio does not change.",
+     "C": "This is the ratio for angle $E$, the other acute angle.",
+     "D": "This is the tangent of $D$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the small triangle, then the large one."
+   },
+   "family": "t:sat-ratio-is-shared",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{4}{5}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{2}{5}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{3}{5}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{3}{4}$"
+    }
+   ],
+   "id": "sat-ratio-is-shared-f779c19b"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "use a given ratio to find a side"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "In right triangle $ABC$, angle $C$ is the right angle and $\\sin A = \\frac{20}{29}$. If $AB = 87$, what is the length of $\\overline{BC}$?",
+   "key": {
+    "value": "60",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Sine is opposite over hypotenuse, so $\\sin A = \\frac{BC}{AB}$.",
+    "trap": "The ratio does not say that $BC$ is 20. It says how $BC$ compares with $AB$.",
+    "full": "$\\frac{BC}{87} = \\frac{20}{29}$, so $BC = 87 \\times \\frac{20}{29} = 60$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the ratio, then tried every whole number."
+   },
+   "family": "t:sat-side-from-a-ratio",
+   "variant": "0",
+   "id": "sat-side-from-a-ratio-5d9fd31c"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "use a given ratio to find a side"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "In right triangle $ABC$, angle $C$ is the right angle and $\\sin A = \\frac{3}{5}$. If $AB = 25$, what is the length of $\\overline{BC}$?",
+   "key": {
+    "value": "15",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Sine is opposite over hypotenuse, so $\\sin A = \\frac{BC}{AB}$.",
+    "trap": "The ratio does not say that $BC$ is 3. It says how $BC$ compares with $AB$.",
+    "full": "$\\frac{BC}{25} = \\frac{3}{5}$, so $BC = 25 \\times \\frac{3}{5} = 15$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the ratio, then tried every whole number."
+   },
+   "family": "t:sat-side-from-a-ratio",
+   "variant": "1",
+   "id": "sat-side-from-a-ratio-4126b70e"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "use a given ratio to find a side"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "In right triangle $ABC$, angle $C$ is the right angle and $\\cos A = \\frac{3}{5}$. If $AB = 35$, what is the length of $\\overline{AC}$?",
+   "key": {
+    "value": "21",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Cosine is adjacent over hypotenuse, so $\\cos A = \\frac{AC}{AB}$.",
+    "trap": "The ratio does not say that $AC$ is 3. It says how $AC$ compares with $AB$.",
+    "full": "$\\frac{AC}{35} = \\frac{3}{5}$, so $AC = 35 \\times \\frac{3}{5} = 21$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the ratio, then tried every whole number."
+   },
+   "family": "t:sat-side-from-a-ratio",
+   "variant": "2",
+   "id": "sat-side-from-a-ratio-8bc8ce12"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "circles",
+   "skills": [
+    "change degrees and radians"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An angle has a measure of 24°. What is the measure of the angle in radians?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Multiply by $\\frac{\\pi}{180}$.",
+    "trap": "180° is $\\pi$ radians. A full circle, 360°, is $2\\pi$ radians.",
+    "full": "$\\frac{24\\pi}{180}$ is $\\frac{2\\pi}{15}$ in lowest terms.",
+    "per_choice": {
+     "A": "Divides by 90 instead of 180.",
+     "B": "Turns the fraction upside down.",
+     "C": "This is the measure of the supplementary angle."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used 180 degrees, then the share of a full circle."
+   },
+   "family": "t:sat-degrees-and-radians",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{4\\pi}{15}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{15\\pi}{2}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{13\\pi}{15}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{2\\pi}{15}$"
+    }
+   ],
+   "id": "sat-degrees-and-radians-5162fef7"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "circles",
+   "skills": [
+    "change degrees and radians"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An angle has a measure of 140°. What is the measure of the angle in radians?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Multiply by $\\frac{\\pi}{180}$.",
+    "trap": "180° is $\\pi$ radians. A full circle, 360°, is $2\\pi$ radians.",
+    "full": "$\\frac{140\\pi}{180}$ is $\\frac{7\\pi}{9}$ in lowest terms.",
+    "per_choice": {
+     "A": "Divides by 360. A full circle is $2\\pi$ radians, so 180° is $\\pi$ radians.",
+     "B": "Divides by 90 instead of 180.",
+     "D": "Turns the fraction upside down."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used 180 degrees, then the share of a full circle."
+   },
+   "family": "t:sat-degrees-and-radians",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{7\\pi}{18}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{14\\pi}{9}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{7\\pi}{9}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{9\\pi}{7}$"
+    }
+   ],
+   "id": "sat-degrees-and-radians-fa85a018"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "circles",
+   "skills": [
+    "change degrees and radians"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An angle has a measure of 50°. What is the measure of the angle in radians?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Multiply by $\\frac{\\pi}{180}$.",
+    "trap": "180° is $\\pi$ radians. A full circle, 360°, is $2\\pi$ radians.",
+    "full": "$\\frac{50\\pi}{180}$ is $\\frac{5\\pi}{18}$ in lowest terms.",
+    "per_choice": {
+     "A": "Divides by 90 instead of 180.",
+     "C": "This is the measure of the supplementary angle.",
+     "D": "Turns the fraction upside down."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used 180 degrees, then the share of a full circle."
+   },
+   "family": "t:sat-degrees-and-radians",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{5\\pi}{9}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{5\\pi}{18}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{13\\pi}{18}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{18\\pi}{5}$"
+    }
+   ],
+   "id": "sat-degrees-and-radians-6393a465"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "circles",
+   "skills": [
+    "an arc is a share of the circumference"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Points $A$ and $B$ lie on a circle with center $O$ and a radius of 18 inches. The measure of angle $AOB$ is 30°. What is the length, in inches, of minor arc $AB$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The arc is $\\frac{30}{360}$ of the circumference.",
+    "trap": "Arc length uses the circumference, $2\\pi r$. The area of a sector uses $\\pi r^2$.",
+    "full": "The circumference is $36\\pi$. $\\frac{30}{360} \\times 36\\pi$ is $3\\pi$.",
+    "per_choice": {
+     "A": "This is the longer arc between the points.",
+     "C": "Uses the diameter as the radius.",
+     "D": "This is the number for the area of the sector, not for the length of the arc."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took a share of the circumference, then used radius times angle in radians."
+   },
+   "family": "t:sat-arc-from-an-angle",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$33\\pi$"
+    },
+    {
+     "id": "B",
+     "text": "$3\\pi$"
+    },
+    {
+     "id": "C",
+     "text": "$6\\pi$"
+    },
+    {
+     "id": "D",
+     "text": "$27\\pi$"
+    }
+   ],
+   "id": "sat-arc-from-an-angle-4f7d24dd"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "circles",
+   "skills": [
+    "an arc is a share of the circumference"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Points $A$ and $B$ lie on a circle with center $O$ and a radius of 20 inches. The measure of angle $AOB$ is 36°. What is the length, in inches, of minor arc $AB$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The arc is $\\frac{36}{360}$ of the circumference.",
+    "trap": "Arc length uses the circumference, $2\\pi r$. The area of a sector uses $\\pi r^2$.",
+    "full": "The circumference is $40\\pi$. $\\frac{36}{360} \\times 40\\pi$ is $4\\pi$.",
+    "per_choice": {
+     "B": "Uses the diameter as the radius.",
+     "C": "This is the longer arc between the points.",
+     "D": "Uses $\\pi r$ for the circumference instead of $2\\pi r$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took a share of the circumference, then used radius times angle in radians."
+   },
+   "family": "t:sat-arc-from-an-angle",
+   "variant": "11",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$4\\pi$"
+    },
+    {
+     "id": "B",
+     "text": "$8\\pi$"
+    },
+    {
+     "id": "C",
+     "text": "$36\\pi$"
+    },
+    {
+     "id": "D",
+     "text": "$2\\pi$"
+    }
+   ],
+   "id": "sat-arc-from-an-angle-f2fab77d"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "circles",
+   "skills": [
+    "an arc is a share of the circumference"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Points $A$ and $B$ lie on a circle with center $O$ and a radius of 18 inches. The measure of angle $AOB$ is 150°. What is the length, in inches, of minor arc $AB$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The arc is $\\frac{150}{360}$ of the circumference.",
+    "trap": "Arc length uses the circumference, $2\\pi r$. The area of a sector uses $\\pi r^2$.",
+    "full": "The circumference is $36\\pi$. $\\frac{150}{360} \\times 36\\pi$ is $15\\pi$.",
+    "per_choice": {
+     "A": "This is the longer arc between the points.",
+     "B": "Uses the diameter as the radius.",
+     "C": "This is the whole circumference."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took a share of the circumference, then used radius times angle in radians."
+   },
+   "family": "t:sat-arc-from-an-angle",
+   "variant": "26",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$21\\pi$"
+    },
+    {
+     "id": "B",
+     "text": "$30\\pi$"
+    },
+    {
+     "id": "C",
+     "text": "$36\\pi$"
+    },
+    {
+     "id": "D",
+     "text": "$15\\pi$"
+    }
+   ],
+   "id": "sat-arc-from-an-angle-599c667b"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "circles",
+   "skills": [
+    "move and resize a circle in its equation"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Circle $A$ in the $xy$-plane is defined by the equation $(x - 3)^2 + (y - 8)^2 = 36$. Circle $B$ is the result of shifting circle $A$ left 5 units and then making its radius 2 times as long. Which equation defines circle $B$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The center moves from $(3, 8)$ to $(-2, 8)$, and the radius goes from 6 to 12.",
+    "trap": "The number on the right is the radius squared.",
+    "full": "With center $(-2, 8)$ and radius 12, the equation is $(x + 2)^2 + (y - 8)^2 = 144$.",
+    "per_choice": {
+     "A": "Multiplies the squared radius by 2. A radius 2 times as long makes $r^2$ 4 times as great.",
+     "B": "Shifts the wrong way and scales $r^2$ as if it were $r$.",
+     "D": "Uses the radius where the equation needs the radius squared."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Moved the center and scaled the radius, then rebuilt both from the first equation."
+   },
+   "family": "t:sat-circle-moved",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(x + 2)^2 + (y - 8)^2 = 72$"
+    },
+    {
+     "id": "B",
+     "text": "$(x - 8)^2 + (y - 8)^2 = 72$"
+    },
+    {
+     "id": "C",
+     "text": "$(x + 2)^2 + (y - 8)^2 = 144$"
+    },
+    {
+     "id": "D",
+     "text": "$(x + 2)^2 + (y - 8)^2 = 12$"
+    }
+   ],
+   "id": "sat-circle-moved-5b2efbbe"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "circles",
+   "skills": [
+    "move and resize a circle in its equation"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Circle $A$ in the $xy$-plane is defined by the equation $(x - 2)^2 + (y - 6)^2 = 9$. Circle $B$ is the result of shifting circle $A$ up 7 units and then making its radius 2 times as long. Which equation defines circle $B$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The center moves from $(2, 6)$ to $(2, 13)$, and the radius goes from 3 to 6.",
+    "trap": "The number on the right is the radius squared.",
+    "full": "With center $(2, 13)$ and radius 6, the equation is $(x - 2)^2 + (y - 13)^2 = 36$.",
+    "per_choice": {
+     "A": "Multiplies the squared radius by 2. A radius 2 times as long makes $r^2$ 4 times as great.",
+     "B": "Shifts the circle the wrong way. The sign inside the parentheses is the opposite of the center's coordinate.",
+     "D": "Shifts the wrong way and scales $r^2$ as if it were $r$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Moved the center and scaled the radius, then rebuilt both from the first equation."
+   },
+   "family": "t:sat-circle-moved",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(x - 2)^2 + (y - 13)^2 = 18$"
+    },
+    {
+     "id": "B",
+     "text": "$(x - 2)^2 + (y + 1)^2 = 36$"
+    },
+    {
+     "id": "C",
+     "text": "$(x - 2)^2 + (y - 13)^2 = 36$"
+    },
+    {
+     "id": "D",
+     "text": "$(x - 2)^2 + (y + 1)^2 = 18$"
+    }
+   ],
+   "id": "sat-circle-moved-74cdbb43"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "circles",
+   "skills": [
+    "move and resize a circle in its equation"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Circle $A$ in the $xy$-plane is defined by the equation $(x - 8)^2 + (y - 1)^2 = 9$. Circle $B$ is the result of shifting circle $A$ down 7 units and then making its radius 2 times as long. Which equation defines circle $B$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The center moves from $(8, 1)$ to $(8, -6)$, and the radius goes from 3 to 6.",
+    "trap": "The number on the right is the radius squared.",
+    "full": "With center $(8, -6)$ and radius 6, the equation is $(x - 8)^2 + (y + 6)^2 = 36$.",
+    "per_choice": {
+     "B": "Uses the radius where the equation needs the radius squared.",
+     "C": "Multiplies the squared radius by 2. A radius 2 times as long makes $r^2$ 4 times as great.",
+     "D": "Shifts the wrong way and scales $r^2$ as if it were $r$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Moved the center and scaled the radius, then rebuilt both from the first equation."
+   },
+   "family": "t:sat-circle-moved",
+   "variant": "9",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(x - 8)^2 + (y + 6)^2 = 36$"
+    },
+    {
+     "id": "B",
+     "text": "$(x - 8)^2 + (y + 6)^2 = 6$"
+    },
+    {
+     "id": "C",
+     "text": "$(x - 8)^2 + (y + 6)^2 = 18$"
+    },
+    {
+     "id": "D",
+     "text": "$(x - 8)^2 + (y - 8)^2 = 18$"
+    }
+   ],
+   "id": "sat-circle-moved-8cf32db0"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "go from surface area to volume"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "A cube has a volume of 27 cubic centimeters. What is the surface area, in square centimeters, of the cube?",
+   "key": {
+    "value": "54",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Find the length of an edge first: 3 centimeters.",
+    "trap": "The edge is the cube root of the volume, not the square root.",
+    "full": "$\\sqrt[3]{27} = 3$, and $6 \\times 3^2 = 54$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the edge, then searched for it among whole numbers."
+   },
+   "family": "t:sat-cube-from-its-faces",
+   "variant": "0",
+   "id": "sat-cube-from-its-faces-ad6f6402"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "go from surface area to volume"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "A cube has a volume of 2,744 cubic centimeters. What is the surface area, in square centimeters, of the cube?",
+   "key": {
+    "value": "1176",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Find the length of an edge first: 14 centimeters.",
+    "trap": "The edge is the cube root of the volume, not the square root.",
+    "full": "$\\sqrt[3]{2{,}744} = 14$, and $6 \\times 14^2 = 1{,}176$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the edge, then searched for it among whole numbers."
+   },
+   "family": "t:sat-cube-from-its-faces",
+   "variant": "1",
+   "id": "sat-cube-from-its-faces-d787b7c5"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "go from surface area to volume"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "A cube has a surface area of 96 square centimeters. What is the volume, in cubic centimeters, of the cube?",
+   "key": {
+    "value": "64",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Find the length of an edge first: 4 centimeters.",
+    "trap": "A cube has 6 faces, and each one is a square.",
+    "full": "One face is $96 \\div 6 = 16$, so an edge is 4. The volume is $4^3 = 64$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the edge, then searched for it among whole numbers."
+   },
+   "family": "t:sat-cube-from-its-faces",
+   "variant": "2",
+   "id": "sat-cube-from-its-faces-bcf5a90c"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "write an area as a function of a length"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A square garden has sides of length $x$ feet. A walkway that is 6 feet wide goes all the way around the outside of the garden. The function $f$ gives the total area, in square feet, of the garden and the walkway together. Which equation defines $f$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The walkway adds 6 feet at both ends, so each side of the large square is $x + 12$.",
+    "trap": "A border adds its width twice to each side length.",
+    "full": "The area of the large square is $(x + 12)^2$.",
+    "per_choice": {
+     "A": "Squares the two parts separately. $(a + b)^2$ is not $a^2 + b^2$.",
+     "B": "Adds the walkway to only one end of each side.",
+     "C": "Leaves out the four corners."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built the side length, then compared every choice at three sizes."
+   },
+   "family": "t:sat-border-around-a-square",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(x) = x^2 + 144$"
+    },
+    {
+     "id": "B",
+     "text": "$f(x) = (x + 6)^2$"
+    },
+    {
+     "id": "C",
+     "text": "$f(x) = x^2 + 24x$"
+    },
+    {
+     "id": "D",
+     "text": "$f(x) = (x + 12)^2$"
+    }
+   ],
+   "id": "sat-border-around-a-square-8e021c7e"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "write an area as a function of a length"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A square tile has sides of length $x$ centimeters. A border that is 6 centimeters wide goes all the way around the outside of the tile. The function $f$ gives the total area, in square centimeters, of the tile and the border together. Which equation defines $f$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The border adds 6 centimeters at both ends, so each side of the large square is $x + 12$.",
+    "trap": "A border adds its width twice to each side length.",
+    "full": "The area of the large square is $(x + 12)^2$.",
+    "per_choice": {
+     "A": "Leaves out the four corners.",
+     "C": "Adds the border to only one end of each side.",
+     "D": "Adds the width on all four sides to one side length."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built the side length, then compared every choice at three sizes."
+   },
+   "family": "t:sat-border-around-a-square",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(x) = x^2 + 24x$"
+    },
+    {
+     "id": "B",
+     "text": "$f(x) = (x + 12)^2$"
+    },
+    {
+     "id": "C",
+     "text": "$f(x) = (x + 6)^2$"
+    },
+    {
+     "id": "D",
+     "text": "$f(x) = (x + 24)^2$"
+    }
+   ],
+   "id": "sat-border-around-a-square-501295c4"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "write an area as a function of a length"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A square tile has sides of length $x$ centimeters. A border that is 2 centimeters wide goes all the way around the outside of the tile. The function $f$ gives the total area, in square centimeters, of the tile and the border together. Which equation defines $f$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The border adds 2 centimeters at both ends, so each side of the large square is $x + 4$.",
+    "trap": "A border adds its width twice to each side length.",
+    "full": "The area of the large square is $(x + 4)^2$.",
+    "per_choice": {
+     "B": "Squares the two parts separately. $(a + b)^2$ is not $a^2 + b^2$.",
+     "C": "Adds the border to only one end of each side.",
+     "D": "Adds the width on all four sides to one side length."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built the side length, then compared every choice at three sizes."
+   },
+   "family": "t:sat-border-around-a-square",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(x) = (x + 4)^2$"
+    },
+    {
+     "id": "B",
+     "text": "$f(x) = x^2 + 16$"
+    },
+    {
+     "id": "C",
+     "text": "$f(x) = (x + 2)^2$"
+    },
+    {
+     "id": "D",
+     "text": "$f(x) = (x + 8)^2$"
+    }
+   ],
+   "id": "sat-border-around-a-square-1554d3fd"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "find a height from a volume"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "A right circular cylinder has a volume of $612\\pi$ cubic inches and a base with a diameter of 12 inches. What is the height, in inches, of the cylinder?",
+   "key": {
+    "value": "17",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The radius is 6, so the area of the base is $36\\pi$.",
+    "trap": "The question gives the diameter. The formula uses the radius.",
+    "full": "$612\\pi \\div 36\\pi = 17$. The height is 17 inches."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided, then tried every whole number height."
+   },
+   "family": "t:sat-height-from-a-volume",
+   "variant": "0",
+   "id": "sat-height-from-a-volume-86fdb526"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "find a height from a volume"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "A storage tank is a right rectangular prism. Its base is 9 feet long and 7 feet wide, and it holds 945 cubic feet when it is full. What is the height, in feet, of the tank?",
+   "key": {
+    "value": "15",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The area of the base is 9 × 7 = 63.",
+    "trap": "Divide the volume by the area of the base, not by one side.",
+    "full": "945 ÷ 63 = 15. The height is 15 feet."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided, then tried every whole number height."
+   },
+   "family": "t:sat-height-from-a-volume",
+   "variant": "1",
+   "id": "sat-height-from-a-volume-2071e3f6"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "find a height from a volume"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "A storage tank is a right rectangular prism. Its base is 29 feet long and 21 feet wide, and it holds 11,571 cubic feet when it is full. What is the height, in feet, of the tank?",
+   "key": {
+    "value": "19",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The area of the base is 29 × 21 = 609.",
+    "trap": "Divide the volume by the area of the base, not by one side.",
+    "full": "11,571 ÷ 609 = 19. The height is 19 feet."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided, then tried every whole number height."
+   },
+   "family": "t:sat-height-from-a-volume",
+   "variant": "2",
+   "id": "sat-height-from-a-volume-c9619544"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "circles",
+   "skills": [
+    "complete the square twice"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$x^2 + y^2 - 6x - 16y = -48$\n\nThe graph of the given equation in the $xy$-plane is a circle. What is the length of its radius?",
+   "key": {
+    "value": "5",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Complete both squares: $(x - 3)^2 + (y - 8)^2 = 25$.",
+    "trap": "The right side is the radius squared, so take the square root.",
+    "full": "Add 9 and 64 to both sides: $-48 + 9 + 64 = 25$. The radius is 5."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Completed the squares, then checked by finding the two ends of a diameter."
+   },
+   "family": "t:sat-circle-from-equation",
+   "variant": "0",
+   "id": "sat-circle-from-equation-7c8b6920"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "circles",
+   "skills": [
+    "complete the square twice"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$x^2 + y^2 + 18x - 16y = -81$\n\nThe graph of the given equation in the $xy$-plane is a circle. What is the length of its diameter?",
+   "key": {
+    "value": "16",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Complete both squares: $(x + 9)^2 + (y - 8)^2 = 64$.",
+    "trap": "The right side is the radius squared, so take the square root.",
+    "full": "Add 81 and 64 to both sides: $-81 + 81 + 64 = 64$. The radius is 8 and the diameter is 16."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Completed the squares, then checked by finding the two ends of a diameter."
+   },
+   "family": "t:sat-circle-from-equation",
+   "variant": "1",
+   "id": "sat-circle-from-equation-83b75474"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "circles",
+   "skills": [
+    "complete the square twice"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$x^2 + y^2 + 16x + 16y = -7$\n\nThe graph of the given equation in the $xy$-plane is a circle. What is the length of its diameter?",
+   "key": {
+    "value": "22",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Complete both squares: $(x + 8)^2 + (y + 8)^2 = 121$.",
+    "trap": "The right side is the radius squared, so take the square root.",
+    "full": "Add 64 and 64 to both sides: $-7 + 64 + 64 = 121$. The radius is 11 and the diameter is 22."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Completed the squares, then checked by finding the two ends of a diameter."
+   },
+   "family": "t:sat-circle-from-equation",
+   "variant": "2",
+   "id": "sat-circle-from-equation-9f2f6a27"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "similar triangles"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "In the figure, $\\overline{DE}$ is parallel to $\\overline{BC}$, $AD = 3$, $DE = 9$, and $BC = 18$. What is the length of $\\overline{DB}$?",
+   "key": {
+    "value": "3",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Triangles $ADE$ and $ABC$ are similar, with a scale factor of $2$.",
+    "trap": "Compare whole side with whole side: $AD$ to $AB$, not $AD$ to $DB$.",
+    "full": "$\\frac{BC}{DE} = 2$, so $AB = 3 \\times 2 = 6$, and $DB = 6 - 3 = 3$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the scale factor, then checked with the ratio of the parts."
+   },
+   "family": "t:sat-parallel-cut",
+   "variant": "14",
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "A": [
+      3,
+      6
+     ],
+     "B": [
+      0,
+      0
+     ],
+     "C": [
+      8,
+      0
+     ],
+     "D": {
+      "on": [
+       "A",
+       "B"
+      ],
+      "at": 0.5
+     },
+     "E": {
+      "on": [
+       "A",
+       "C"
+      ],
+      "at": 0.5
+     }
+    },
+    "polygons": [
+     {
+      "points": [
+       "A",
+       "B",
+       "C"
+      ]
+     }
+    ],
+    "segments": [
+     {
+      "ends": [
+       "D",
+       "E"
+      ],
+      "arrows": 1
+     },
+     {
+      "ends": [
+       "B",
+       "C"
+      ],
+      "arrows": 1
+     }
+    ],
+    "to_scale": false
+   },
+   "id": "sat-parallel-cut-94f1c64b"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "similar triangles"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "In the figure, $\\overline{DE}$ is parallel to $\\overline{BC}$, $AD = 6$, $AB = 12$, and $DE = 3$. What is the length of $\\overline{BC}$?",
+   "key": {
+    "value": "6",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Triangles $ADE$ and $ABC$ are similar, with a scale factor of $2$.",
+    "trap": "Compare whole side with whole side: $AD$ to $AB$, not $AD$ to $DB$.",
+    "full": "$\\frac{AB}{AD} = 2$, so $BC = 3 \\times 2 = 6$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the scale factor, then checked with the ratio of the parts."
+   },
+   "family": "t:sat-parallel-cut",
+   "variant": "19",
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "A": [
+      3,
+      6
+     ],
+     "B": [
+      0,
+      0
+     ],
+     "C": [
+      8,
+      0
+     ],
+     "D": {
+      "on": [
+       "A",
+       "B"
+      ],
+      "at": 0.5
+     },
+     "E": {
+      "on": [
+       "A",
+       "C"
+      ],
+      "at": 0.5
+     }
+    },
+    "polygons": [
+     {
+      "points": [
+       "A",
+       "B",
+       "C"
+      ]
+     }
+    ],
+    "segments": [
+     {
+      "ends": [
+       "D",
+       "E"
+      ],
+      "arrows": 1
+     },
+     {
+      "ends": [
+       "B",
+       "C"
+      ],
+      "arrows": 1
+     }
+    ],
+    "to_scale": false
+   },
+   "id": "sat-parallel-cut-5480ca73"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "similar triangles"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "In the figure, $\\overline{DE}$ is parallel to $\\overline{BC}$, $AD = 9$, $DE = 4$, and $BC = 8$. What is the length of $\\overline{DB}$?",
+   "key": {
+    "value": "9",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Triangles $ADE$ and $ABC$ are similar, with a scale factor of $2$.",
+    "trap": "Compare whole side with whole side: $AD$ to $AB$, not $AD$ to $DB$.",
+    "full": "$\\frac{BC}{DE} = 2$, so $AB = 9 \\times 2 = 18$, and $DB = 18 - 9 = 9$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the scale factor, then checked with the ratio of the parts."
+   },
+   "family": "t:sat-parallel-cut",
+   "variant": "25",
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "A": [
+      3,
+      6
+     ],
+     "B": [
+      0,
+      0
+     ],
+     "C": [
+      8,
+      0
+     ],
+     "D": {
+      "on": [
+       "A",
+       "B"
+      ],
+      "at": 0.5
+     },
+     "E": {
+      "on": [
+       "A",
+       "C"
+      ],
+      "at": 0.5
+     }
+    },
+    "polygons": [
+     {
+      "points": [
+       "A",
+       "B",
+       "C"
+      ]
+     }
+    ],
+    "segments": [
+     {
+      "ends": [
+       "D",
+       "E"
+      ],
+      "arrows": 1
+     },
+     {
+      "ends": [
+       "B",
+       "C"
+      ],
+      "arrows": 1
+     }
+    ],
+    "to_scale": false
+   },
+   "id": "sat-parallel-cut-a36a6d3b"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "sine and cosine of complements"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "In the equation $\\sin(2x + 11)° = \\cos(3x + 29)°$, both angles are acute. What is the value of $x$?",
+   "key": {
+    "value": "10",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The angles must add to 90: $(2x + 11) + (3x + 29) = 90$.",
+    "trap": "Equal sine and cosine does not mean equal angles, except at 45°.",
+    "full": "$5x + 40 = 90$, so $x = 10$. The angles are 31° and 59°, which add to 90°."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the angle sum, then checked every whole number of degrees."
+   },
+   "family": "t:sat-complement-rule",
+   "variant": "16",
+   "id": "sat-complement-rule-b60bc9a4"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "sine and cosine of complements"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "In the equation $\\sin(3x + 15)° = \\cos(5x + 27)°$, both angles are acute. What is the value of $x$?",
+   "key": {
+    "value": "6",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The angles must add to 90: $(3x + 15) + (5x + 27) = 90$.",
+    "trap": "Equal sine and cosine does not mean equal angles, except at 45°.",
+    "full": "$8x + 42 = 90$, so $x = 6$. The angles are 33° and 57°, which add to 90°."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the angle sum, then checked every whole number of degrees."
+   },
+   "family": "t:sat-complement-rule",
+   "variant": "53",
+   "id": "sat-complement-rule-cf07f9cb"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "sine and cosine of complements"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "In the equation $\\sin(5x + 17)° = \\cos(4x - 17)°$, both angles are acute. What is the value of $x$?",
+   "key": {
+    "value": "10",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The angles must add to 90: $(5x + 17) + (4x - 17) = 90$.",
+    "trap": "Equal sine and cosine does not mean equal angles, except at 45°.",
+    "full": "$9x = 90$, so $x = 10$. The angles are 67° and 23°, which add to 90°."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the angle sum, then checked every whole number of degrees."
+   },
+   "family": "t:sat-complement-rule",
+   "variant": "57",
+   "id": "sat-complement-rule-d8514c48"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "sides to a trig ratio"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "In the right triangle shown, what is the value of $\\tan A$?",
+   "key": {
+    "value": "0.75",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "From angle $A$, the opposite side is 12, the adjacent side is 16 and the hypotenuse is 20.",
+    "trap": "Name the sides from angle $A$. Opposite and adjacent switch if you use angle $B$.",
+    "full": "The missing side comes from $12^2 + 16^2 = 20^2$. Tangent is opposite over adjacent: $\\frac{3}{4}$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the ratio from the sides, then checked with sin² + cos² = 1."
+   },
+   "family": "t:sat-ratio-from-sides",
+   "variant": "1",
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "C": [
+      0,
+      0
+     ],
+     "A": [
+      16,
+      0
+     ],
+     "B": [
+      0,
+      12
+     ]
+    },
+    "polygons": [
+     {
+      "points": [
+       "A",
+       "B",
+       "C"
+      ]
+     }
+    ],
+    "segments": [
+     {
+      "ends": [
+       "C",
+       "B"
+      ],
+      "label": "12"
+     },
+     {
+      "ends": [
+       "A",
+       "B"
+      ],
+      "label": "20"
+     }
+    ],
+    "angles": [
+     {
+      "at": "C",
+      "from": "A",
+      "to": "B",
+      "right": true
+     }
+    ]
+   },
+   "id": "sat-ratio-from-sides-9954de33"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "sides to a trig ratio"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "In the right triangle shown, what is the value of $\\tan A$?",
+   "key": {
+    "value": "7/24",
+    "accept": [
+     "0.291",
+     "0.292",
+     "0.2916",
+     "0.2917"
+    ]
+   },
+   "explanation": {
+    "key_step": "From angle $A$, the opposite side is 7, the adjacent side is 24 and the hypotenuse is 25.",
+    "trap": "Name the sides from angle $A$. Opposite and adjacent switch if you use angle $B$.",
+    "full": "The missing side comes from $7^2 + 24^2 = 25^2$. Tangent is opposite over adjacent: $\\frac{7}{24}$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the ratio from the sides, then checked with sin² + cos² = 1."
+   },
+   "family": "t:sat-ratio-from-sides",
+   "variant": "2",
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "C": [
+      0,
+      0
+     ],
+     "A": [
+      24,
+      0
+     ],
+     "B": [
+      0,
+      7
+     ]
+    },
+    "polygons": [
+     {
+      "points": [
+       "A",
+       "B",
+       "C"
+      ]
+     }
+    ],
+    "segments": [
+     {
+      "ends": [
+       "C",
+       "B"
+      ],
+      "label": "7"
+     },
+     {
+      "ends": [
+       "A",
+       "C"
+      ],
+      "label": "24"
+     }
+    ],
+    "angles": [
+     {
+      "at": "C",
+      "from": "A",
+      "to": "B",
+      "right": true
+     }
+    ]
+   },
+   "id": "sat-ratio-from-sides-813a4fff"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "right_triangles_trig",
+   "skills": [
+    "sides to a trig ratio"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "In the right triangle shown, what is the value of $\\sin A$?",
+   "key": {
+    "value": "0.8",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "From angle $A$, the opposite side is 20, the adjacent side is 15 and the hypotenuse is 25.",
+    "trap": "Name the sides from angle $A$. Opposite and adjacent switch if you use angle $B$.",
+    "full": "The missing side comes from $20^2 + 15^2 = 25^2$. Sine is opposite over hypotenuse: $\\frac{4}{5}$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the ratio from the sides, then checked with sin² + cos² = 1."
+   },
+   "family": "t:sat-ratio-from-sides",
+   "variant": "5",
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "C": [
+      0,
+      0
+     ],
+     "A": [
+      15,
+      0
+     ],
+     "B": [
+      0,
+      20
+     ]
+    },
+    "polygons": [
+     {
+      "points": [
+       "A",
+       "B",
+       "C"
+      ]
+     }
+    ],
+    "segments": [
+     {
+      "ends": [
+       "C",
+       "B"
+      ],
+      "label": "20"
+     },
+     {
+      "ends": [
+       "A",
+       "C"
+      ],
+      "label": "15"
+     }
+    ],
+    "angles": [
+     {
+      "at": "C",
+      "from": "A",
+      "to": "B",
+      "right": true
+     }
+    ]
+   },
+   "id": "sat-ratio-from-sides-4584e9cf"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "volume formulas"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A right circular cone has a height of 6 centimeters and a base with a diameter of 12 centimeters. What is its volume, in cubic centimeters?",
+   "key": "A",
+   "explanation": {
+    "key_step": "$V = \\frac{1}{3}\\pi r^2 h$ with $r = 6$ and $h = 6$.",
+    "trap": "The formula needs the radius. Halve the diameter first.",
+    "full": "$\\frac{1}{3}\\pi \\times 6^2 \\times 6 = 72\\pi$.",
+    "per_choice": {
+     "B": "Doubles the volume.",
+     "C": "Forgets the $\\frac{1}{3}$ in the cone formula.",
+     "D": "Uses the diameter as the radius."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the volume formula, then checked starting from the diameter."
+   },
+   "family": "t:sat-cone-and-cylinder",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$72\\pi$"
+    },
+    {
+     "id": "B",
+     "text": "$144\\pi$"
+    },
+    {
+     "id": "C",
+     "text": "$216\\pi$"
+    },
+    {
+     "id": "D",
+     "text": "$288\\pi$"
+    }
+   ],
+   "id": "sat-cone-and-cylinder-f9b70149"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "volume formulas"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A right circular cone has a height of 12 centimeters and a base with a radius of 5 centimeters. What is its volume, in cubic centimeters?",
+   "key": "A",
+   "explanation": {
+    "key_step": "$V = \\frac{1}{3}\\pi r^2 h$ with $r = 5$ and $h = 12$.",
+    "trap": "Square the radius before you multiply by the height.",
+    "full": "$\\frac{1}{3}\\pi \\times 5^2 \\times 12 = 100\\pi$.",
+    "per_choice": {
+     "B": "Doubles the volume.",
+     "C": "Squares the height instead of the radius.",
+     "D": "Forgets the $\\frac{1}{3}$ in the cone formula."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the volume formula, then checked starting from the diameter."
+   },
+   "family": "t:sat-cone-and-cylinder",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$100\\pi$"
+    },
+    {
+     "id": "B",
+     "text": "$200\\pi$"
+    },
+    {
+     "id": "C",
+     "text": "$240\\pi$"
+    },
+    {
+     "id": "D",
+     "text": "$300\\pi$"
+    }
+   ],
+   "id": "sat-cone-and-cylinder-f961325f"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "volume formulas"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A right circular cylinder has a height of 6 centimeters and a base with a radius of 3 centimeters. What is its volume, in cubic centimeters?",
+   "key": "D",
+   "explanation": {
+    "key_step": "$V = \\pi r^2 h$ with $r = 3$ and $h = 6$.",
+    "trap": "Square the radius before you multiply by the height.",
+    "full": "$\\pi \\times 3^2 \\times 6 = 54\\pi$.",
+    "per_choice": {
+     "A": "The area of the base.",
+     "B": "Uses the cone formula.",
+     "C": "Uses the formula for the side area."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the volume formula, then checked starting from the diameter."
+   },
+   "family": "t:sat-cone-and-cylinder",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$9\\pi$"
+    },
+    {
+     "id": "B",
+     "text": "$18\\pi$"
+    },
+    {
+     "id": "C",
+     "text": "$36\\pi$"
+    },
+    {
+     "id": "D",
+     "text": "$54\\pi$"
+    }
+   ],
+   "id": "sat-cone-and-cylinder-f0ef7439"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "lengths, areas and volumes scale differently"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "Two similar rectangular prisms have heights of 6 inches and 9 inches. The volume of the first is 40 cubic inches. What is the volume of the second, in cubic inches?",
+   "key": {
+    "value": "135",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The scale factor is $\\frac{3}{2}$, so volume scales by $\\frac{3}{2}$³ = $\\frac{27}{8}$.",
+    "trap": "Volume has three dimensions, and each one is scaled.",
+    "full": "40 × $\\frac{27}{8}$ = 135."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled by the power of the ratio, then checked by comparing full measurements."
+   },
+   "family": "t:sat-scale-factor-powers",
+   "variant": "0",
+   "id": "sat-scale-factor-powers-b6d9f98e"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "lengths, areas and volumes scale differently"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "Triangle $ABC$ is similar to triangle $DEF$. A side of $ABC$ is 6 inches long, and the matching side of $DEF$ is 30 inches long. The area of $ABC$ is 32 square inches. What is the area of $DEF$, in square inches?",
+   "key": {
+    "value": "800",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The scale factor is $5$, so area scales by $5$² = $25$.",
+    "trap": "Area has two dimensions, and each one is scaled.",
+    "full": "32 × $25$ = 800."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled by the power of the ratio, then checked by comparing full measurements."
+   },
+   "family": "t:sat-scale-factor-powers",
+   "variant": "1",
+   "id": "sat-scale-factor-powers-e7ce6141"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "area_volume",
+   "skills": [
+    "lengths, areas and volumes scale differently"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "Triangle $ABC$ is similar to triangle $DEF$. A side of $ABC$ is 6 inches long, and the matching side of $DEF$ is 24 inches long. The area of $ABC$ is 8 square inches. What is the area of $DEF$, in square inches?",
+   "key": {
+    "value": "128",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The scale factor is $4$, so area scales by $4$² = $16$.",
+    "trap": "Area has two dimensions, and each one is scaled.",
+    "full": "8 × $16$ = 128."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled by the power of the ratio, then checked by comparing full measurements."
+   },
+   "family": "t:sat-scale-factor-powers",
+   "variant": "2",
+   "id": "sat-scale-factor-powers-fe745114"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "exterior angle of a triangle"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the figure, $Q$ lies on $\\overline{PS}$. What is the value of $x$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "An outside angle of a triangle equals the sum of the two inside angles that are not next to it.",
+    "trap": "Do not mix up the angle inside the triangle at $Q$ with the one outside it.",
+    "full": "$x = 33 + 69 = 102$. The angle inside at $Q$ is 78°, and 78 + 102 = 180.",
+    "per_choice": {
+     "A": "Assumes a right angle.",
+     "C": "Subtracts the wrong angle from 180°.",
+     "D": "Subtracts one angle from 180°."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the outside angle rule, then checked with the 180° in the triangle."
+   },
+   "family": "t:sat-outside-angle",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "90"
+    },
+    {
+     "id": "B",
+     "text": "102"
+    },
+    {
+     "id": "C",
+     "text": "111"
+    },
+    {
+     "id": "D",
+     "text": "147"
+    }
+   ],
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "P": [
+      0,
+      0
+     ],
+     "Q": [
+      6,
+      0
+     ],
+     "R": {
+      "angles": {
+       "P": 33,
+       "Q": 78
+      },
+      "side": "left"
+     },
+     "S": [
+      8.5,
+      0
+     ]
+    },
+    "segments": [
+     [
+      "P",
+      "S"
+     ],
+     [
+      "P",
+      "R"
+     ],
+     [
+      "Q",
+      "R"
+     ]
+    ],
+    "angles": [
+     {
+      "at": "P",
+      "from": "Q",
+      "to": "R",
+      "label": "33°"
+     },
+     {
+      "at": "R",
+      "from": "P",
+      "to": "Q",
+      "label": "69°"
+     },
+     {
+      "at": "Q",
+      "from": "S",
+      "to": "R",
+      "label": "x°"
+     }
+    ]
+   },
+   "id": "sat-outside-angle-802bf120"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "exterior angle of a triangle"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "In the figure, $Q$ lies on $\\overline{PS}$. What is the value of $x$?",
+   "key": {
+    "value": "38",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "An outside angle of a triangle equals the sum of the two inside angles that are not next to it.",
+    "trap": "Do not mix up the angle inside the triangle at $Q$ with the one outside it.",
+    "full": "$70 + x = 108$, so $x = 38$. The angle inside at $Q$ is 72°, and 72 + 108 = 180."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the outside angle rule, then checked with the 180° in the triangle."
+   },
+   "family": "t:sat-outside-angle",
+   "variant": "3",
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "P": [
+      0,
+      0
+     ],
+     "Q": [
+      6,
+      0
+     ],
+     "R": {
+      "angles": {
+       "P": 70,
+       "Q": 72
+      },
+      "side": "left"
+     },
+     "S": [
+      8.5,
+      0
+     ]
+    },
+    "segments": [
+     [
+      "P",
+      "S"
+     ],
+     [
+      "P",
+      "R"
+     ],
+     [
+      "Q",
+      "R"
+     ]
+    ],
+    "angles": [
+     {
+      "at": "P",
+      "from": "Q",
+      "to": "R",
+      "label": "70°"
+     },
+     {
+      "at": "Q",
+      "from": "S",
+      "to": "R",
+      "label": "108°"
+     },
+     {
+      "at": "R",
+      "from": "P",
+      "to": "Q",
+      "label": "x°"
+     }
+    ]
+   },
+   "id": "sat-outside-angle-07777738"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.geometry_trig",
+   "subtype": "lines_angles_triangles",
+   "skills": [
+    "exterior angle of a triangle"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the figure, $Q$ lies on $\\overline{PS}$. What is the value of $x$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "An outside angle of a triangle equals the sum of the two inside angles that are not next to it.",
+    "trap": "Do not mix up the angle inside the triangle at $Q$ with the one outside it.",
+    "full": "$x = 49 + 30 = 79$. The angle inside at $Q$ is 101°, and 101 + 79 = 180.",
+    "per_choice": {
+     "A": "The angle at $R$.",
+     "B": "The angle at $P$.",
+     "D": "Subtracts the wrong angle from 180°."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the outside angle rule, then checked with the 180° in the triangle."
+   },
+   "family": "t:sat-outside-angle",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "30"
+    },
+    {
+     "id": "B",
+     "text": "49"
+    },
+    {
+     "id": "C",
+     "text": "79"
+    },
+    {
+     "id": "D",
+     "text": "150"
+    }
+   ],
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "P": [
+      0,
+      0
+     ],
+     "Q": [
+      6,
+      0
+     ],
+     "R": {
+      "angles": {
+       "P": 49,
+       "Q": 101
+      },
+      "side": "left"
+     },
+     "S": [
+      8.5,
+      0
+     ]
+    },
+    "segments": [
+     [
+      "P",
+      "S"
+     ],
+     [
+      "P",
+      "R"
+     ],
+     [
+      "Q",
+      "R"
+     ]
+    ],
+    "angles": [
+     {
+      "at": "P",
+      "from": "Q",
+      "to": "R",
+      "label": "49°"
+     },
+     {
+      "at": "R",
+      "from": "P",
+      "to": "Q",
+      "label": "30°"
+     },
+     {
+      "at": "Q",
+      "from": "S",
+      "to": "R",
+      "label": "x°"
+     }
+    ]
+   },
+   "id": "sat-outside-angle-3d71cea9"
+  }
+ ]
+}

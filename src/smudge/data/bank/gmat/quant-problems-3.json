@@ -1,0 +1,1662 @@
+{
+ "format": 1,
+ "pack": "gmat-quant-problems-3",
+ "exam": "gmat",
+ "title": "Problem solving, set 3",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "gmat-ps3-approx-root",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "fractions",
+   "skills": [
+    "estimate"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which of the following is closest to $\\dfrac{\\sqrt{0.0398} \\times 6{,}012}{0.298}$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "40"
+    },
+    {
+     "id": "B",
+     "text": "400"
+    },
+    {
+     "id": "C",
+     "text": "4,000"
+    },
+    {
+     "id": "D",
+     "text": "8,000"
+    },
+    {
+     "id": "E",
+     "text": "40,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Round each number to one that is easy: 0.04, 6,000 and 0.3.",
+    "trap": "The square root of a number below 1 is bigger than the number: $\\sqrt{0.04} = 0.2$.",
+    "full": "$\\frac{0.2 \\times 6{,}000}{0.3} = \\frac{1{,}200}{0.3} = 4{,}000$.",
+    "per_choice": {
+     "A": "Off by a factor of 100. $\\sqrt{0.04}$ is 0.2, not 0.002.",
+     "B": "Off by a factor of 10. $\\sqrt{0.04}$ is 0.2, not 0.02.",
+     "D": "Uses 0.4 for the square root. $0.4^2$ is 0.16.",
+     "E": "Off by a factor of 10 in the division by 0.3."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-between-fractions",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "fractions",
+   "skills": [
+    "take reciprocals"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $\\dfrac{5}{12} < \\dfrac{7}{n} < \\dfrac{4}{9}$ and $n$ is an integer, what is $n$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "14"
+    },
+    {
+     "id": "B",
+     "text": "15"
+    },
+    {
+     "id": "C",
+     "text": "16"
+    },
+    {
+     "id": "D",
+     "text": "17"
+    },
+    {
+     "id": "E",
+     "text": "18"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Flip all three fractions. For positive numbers the order turns around.",
+    "trap": "Flipping reverses both signs.",
+    "full": "$\\frac94 < \\frac n7 < \\frac{12}{5}$, so $15.75 < n < 16.8$, and $n = 16$.",
+    "per_choice": {
+     "A": "$\\frac{7}{14} = \\frac12$, which is greater than $\\frac49$.",
+     "B": "$\\frac{7}{15} \\approx 0.467$, which is greater than $\\frac49$.",
+     "D": "$\\frac{7}{17} \\approx 0.412$, which is less than $\\frac{5}{12}$.",
+     "E": "$\\frac{7}{18} \\approx 0.389$, which is less than $\\frac{5}{12}$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-price-digits",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "digits",
+   "skills": [
+    "place value"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the correctly worked addition $AB + BA = 1C2$, $A$, $B$ and $C$ are digits, $A$ and $B$ are not 0, and $AB$, $BA$ and $1C2$ stand for two-digit and three-digit numbers. What is the value of $C$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "6"
+    },
+    {
+     "id": "E",
+     "text": "7"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "$AB + BA = 11(A + B)$, so the sum is a multiple of 11.",
+    "trap": "Do not try pairs of digits one at a time. The sum of the two numbers depends only on $A + B$.",
+    "full": "The sum lies between 102 and 192 and ends in 2. The only multiple of 11 like that is $11 \\times 12 = 132$. So $C = 3$.",
+    "per_choice": {
+     "B": "The sum 142 is not a multiple of 11.",
+     "C": "The sum 152 is not a multiple of 11.",
+     "D": "The sum 162 is not a multiple of 11.",
+     "E": "The sum 172 is not a multiple of 11."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-factor-pairs",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "divisibility",
+   "skills": [
+    "factor pairs"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A gardener has 84 tiles and wants to lay all of them in a rectangle that is at least 3 tiles wide and at least 3 tiles long. How many rectangles with different dimensions are possible, if a rectangle of 4 by 21 is the same as one of 21 by 4?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    },
+    {
+     "id": "E",
+     "text": "12"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "List the factor pairs of 84.",
+    "trap": "Two of the six pairs have a side shorter than 3.",
+    "full": "$84 = 1 \\times 84 = 2 \\times 42 = 3 \\times 28 = 4 \\times 21 = 6 \\times 14 = 7 \\times 12$. The last four fit.",
+    "per_choice": {
+     "B": "Counts 2 by 42 as well, or misses one pair.",
+     "C": "Counts 1 by 84 and 2 by 42, which are too narrow.",
+     "D": "Counts each rectangle twice.",
+     "E": "Counts all the factors of 84."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-lcm-gcf",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "divisibility",
+   "skills": [
+    "split off the common factor"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The greatest common factor of two positive integers is 6 and their least common multiple is 180. If neither integer is a factor of the other, what is the least possible sum of the two integers?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "66"
+    },
+    {
+     "id": "B",
+     "text": "78"
+    },
+    {
+     "id": "C",
+     "text": "96"
+    },
+    {
+     "id": "D",
+     "text": "102"
+    },
+    {
+     "id": "E",
+     "text": "186"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Write the integers as $6a$ and $6b$, where $a$ and $b$ have no common factor.",
+    "trap": "Both numbers must be multiples of 6, and what is left over must share nothing.",
+    "full": "$6ab = 180$, so $ab = 30$. With no common factor and neither equal to 1: 2 and 15, 3 and 10, or 5 and 6. The least sum is $6(5 + 6) = 66$.",
+    "per_choice": {
+     "B": "18 and 60 work, but another pair has a smaller sum.",
+     "C": "6 and 90 have a least common multiple of 90, not 180.",
+     "D": "12 and 90 work, but another pair has a smaller sum.",
+     "E": "6 and 180 do not count: 6 is a factor of 180."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-sign-must",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "number_properties",
+   "skills": [
+    "track signs"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $a$, $b$ and $c$ are nonzero numbers, $a^3b^2c < 0$ and $bc > 0$, which of the following must be negative?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$ab$"
+    },
+    {
+     "id": "B",
+     "text": "$ac^2$"
+    },
+    {
+     "id": "C",
+     "text": "$b$"
+    },
+    {
+     "id": "D",
+     "text": "$c$"
+    },
+    {
+     "id": "E",
+     "text": "$a + b$"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "$b^2$ is positive, so $a$ and $c$ have opposite signs.",
+    "trap": "Even powers tell you nothing about sign. Ignore $b^2$.",
+    "full": "$a$ and $c$ have opposite signs, and $b$ has the same sign as $c$. So $a$ and $b$ have opposite signs, and $ab < 0$.",
+    "per_choice": {
+     "B": "$a$ can be positive, with $b$ and $c$ negative.",
+     "C": "$b$ can be positive, with $c$ positive and $a$ negative.",
+     "D": "$c$ can be positive, with $a$ negative.",
+     "E": "With $a = -1$ and $b = 5$ the sum is positive."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-power-sum",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "exponents",
+   "skills": [
+    "factor out the power"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $3^{x+2} - 3^{x} = 216$, what is the value of $(x + 1)^{x-1}$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "9"
+    },
+    {
+     "id": "B",
+     "text": "16"
+    },
+    {
+     "id": "C",
+     "text": "27"
+    },
+    {
+     "id": "D",
+     "text": "64"
+    },
+    {
+     "id": "E",
+     "text": "81"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Take out $3^x$: $3^x(9 - 1) = 216$.",
+    "trap": "You cannot subtract the exponents. $3^{x+2} - 3^x$ is not $3^2$.",
+    "full": "$3^x = 27$, so $x = 3$ and $(3 + 1)^{3 - 1} = 16$.",
+    "per_choice": {
+     "A": "$3^2$: this uses $x = 2$ for the base and 3 for the exponent.",
+     "C": "The value of $3^x$, not what was asked.",
+     "D": "$4^3$: the exponent is $x - 1$, not $x$.",
+     "E": "$3^4$: base and exponent are off by one each."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-abs-both",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "absolute_value",
+   "skills": [
+    "two cases"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the product of all the values of $x$ for which $|2x - 5| = |x + 2|$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-7$"
+    },
+    {
+     "id": "B",
+     "text": "1"
+    },
+    {
+     "id": "C",
+     "text": "7"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    },
+    {
+     "id": "E",
+     "text": "10"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The two sides are equal or opposite. Solve both cases.",
+    "trap": "Two absolute values still give only two different cases.",
+    "full": "$2x - 5 = x + 2$ gives $x = 7$. $2x - 5 = -(x + 2)$ gives $3x = 3$, so $x = 1$. The product is 7.",
+    "per_choice": {
+     "A": "The sign is wrong: both solutions are positive.",
+     "B": "Only one of the two solutions.",
+     "D": "The sum of the solutions.",
+     "E": "Multiplies 5 and 2."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-abs-count",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "absolute_value",
+   "skills": [
+    "distance on the number line"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "For how many integers $x$ is $|x - 4| + |x + 2| \\le 10$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "9"
+    },
+    {
+     "id": "D",
+     "text": "10"
+    },
+    {
+     "id": "E",
+     "text": "11"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Read each bar as a distance: from 4, and from $-2$.",
+    "trap": "Between $-2$ and 4 the sum is always 6. It grows by 2 for each step outside.",
+    "full": "The sum is 6 between $-2$ and 4. You can go 2 steps past either end before it passes 10. So $x$ runs from $-4$ to 6: 11 integers.",
+    "per_choice": {
+     "A": "Counts only the integers from $-2$ to 4, where the sum is 6.",
+     "B": "Leaves out three of the integers from $-4$ to 6.",
+     "C": "Leaves out both ends, where the sum is exactly 10.",
+     "D": "Ten is the limit on the sum, not the count."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-ineq-min",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "test the ends"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $-3 \\le x \\le 5$ and $-6 \\le y \\le 2$, what is the greatest possible value of $x^2 - xy$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "15"
+    },
+    {
+     "id": "B",
+     "text": "25"
+    },
+    {
+     "id": "C",
+     "text": "27"
+    },
+    {
+     "id": "D",
+     "text": "30"
+    },
+    {
+     "id": "E",
+     "text": "55"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Test the ends of both ranges.",
+    "trap": "The largest $y$ does not give the largest value. $y$ is multiplied by $-x$.",
+    "full": "Write $x(x - y)$. With $x = 5$ and $y = -6$ it is $5 \\times 11 = 55$. With $x = -3$ the most is $-3 \\times (-3 - 2) = 15$.",
+    "per_choice": {
+     "A": "Uses $x = 5$ and $y = 2$.",
+     "B": "Uses $x = 5$ and $y = 0$.",
+     "C": "Uses $x = -3$ and $y = 6$, which is out of range.",
+     "D": "Works out $-xy$ and leaves out $x^2$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-func-ratio",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "functions",
+   "skills": [
+    "inverse square"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "For all positive numbers $x$, $f(x) = \\dfrac{k}{x^2}$, where $k$ is a positive constant. If $f(a) = 4 f(b)$ and $a + b = 12$, what is the value of $b$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    },
+    {
+     "id": "E",
+     "text": "9.6"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "$f(a) = 4f(b)$ means $\\frac{1}{a^2} = \\frac{4}{b^2}$.",
+    "trap": "A value 4 times as large means the input is half, not a quarter, because the input is squared.",
+    "full": "$b^2 = 4a^2$, and both are positive, so $b = 2a$. Then $3a = 12$, $a = 4$ and $b = 8$.",
+    "per_choice": {
+     "A": "The ratio of $a$ to $b$ is 1 to 2, not 1 to 3.",
+     "B": "This is $a$.",
+     "C": "Half of 12: this makes $f(a) = f(b)$.",
+     "E": "Uses 4 to 1. The square makes the ratio 2 to 1."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-quad-parameter",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "complete the square"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The equation $x^2 - 2kx + (k^2 - 9) = 0$ has two solutions, where $k$ is a constant. What is the positive difference between the two solutions?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "9"
+    },
+    {
+     "id": "D",
+     "text": "$2k$"
+    },
+    {
+     "id": "E",
+     "text": "$k^2 - 9$"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "See the square: $(x - k)^2 = 9$.",
+    "trap": "The answer does not depend on $k$, so do not try to find $k$.",
+    "full": "$x - k = 3$ or $x - k = -3$. The solutions are $k + 3$ and $k - 3$, which are 6 apart.",
+    "per_choice": {
+     "A": "Half the difference: the solutions are $k - 3$ and $k + 3$.",
+     "C": "This is the 9 from the equation. Take its square root.",
+     "D": "This is the sum of the solutions.",
+     "E": "This is the product of the solutions."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-system-words",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "equations",
+   "skills": [
+    "only the change matters"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A theater sold 420 tickets for \\$7,560. Adult tickets cost \\$24 each, and student tickets cost \\$12 less than that. If 30 of the adult tickets had been sold at the student price, how much would the theater have taken in?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$7,110"
+    },
+    {
+     "id": "B",
+     "text": "\\$7,200"
+    },
+    {
+     "id": "C",
+     "text": "\\$7,290"
+    },
+    {
+     "id": "D",
+     "text": "\\$7,560"
+    },
+    {
+     "id": "E",
+     "text": "\\$7,920"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Only 30 tickets change, by \\$12 each.",
+    "trap": "You do not need to find how many tickets of each kind were sold.",
+    "full": "$30 \\times 12 = 360$, and $7{,}560 - 360 = 7{,}200$.",
+    "per_choice": {
+     "A": "Takes \\$15 off each of the 30 tickets.",
+     "C": "Takes \\$9 off each of the 30 tickets.",
+     "D": "The total does change: 30 people pay less.",
+     "E": "Adds the difference. The theater takes in less."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-percent-mix",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.word_rates",
+   "subtype": "percents",
+   "skills": [
+    "pick a number"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At a company, 40 percent of the employees work remotely. Of those who work remotely, 25 percent are managers, and of those who do not, 15 percent are managers. What percent of the managers work remotely?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10%"
+    },
+    {
+     "id": "B",
+     "text": "19%"
+    },
+    {
+     "id": "C",
+     "text": "40%"
+    },
+    {
+     "id": "D",
+     "text": "$52\\frac{12}{19}$%"
+    },
+    {
+     "id": "E",
+     "text": "$62\\frac12$%"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Pick 1,000 employees and count the managers in each group.",
+    "trap": "The question is about managers, so managers go on the bottom.",
+    "full": "Of 1,000 employees, 400 are remote, with 100 managers. The other 600 have 90 managers. $\\frac{100}{190} = \\frac{10}{19} = 52\\frac{12}{19}$ percent.",
+    "per_choice": {
+     "A": "This is the percent of all employees who are remote managers.",
+     "B": "This is the percent of all employees who are managers.",
+     "C": "This is the percent of employees who work remotely.",
+     "E": "Compares 25 with 40 (25 + 15). The two groups are not the same size."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-rate-late",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.word_rates",
+   "subtype": "rates",
+   "skills": [
+    "compare two times"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If Dana drives to a meeting at an average speed of 40 miles per hour, she arrives 6 minutes late. If she averages 50 miles per hour, she arrives 6 minutes early. How many miles is the drive?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20"
+    },
+    {
+     "id": "B",
+     "text": "30"
+    },
+    {
+     "id": "C",
+     "text": "40"
+    },
+    {
+     "id": "D",
+     "text": "45"
+    },
+    {
+     "id": "E",
+     "text": "50"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The two trips differ by 12 minutes, which is $\\frac15$ hour.",
+    "trap": "Late and early add up: the gap is 12 minutes, not 0 or 6.",
+    "full": "$\\frac{d}{40} - \\frac{d}{50} = \\frac15$, so $\\frac{d}{200} = \\frac15$ and $d = 40$.",
+    "per_choice": {
+     "A": "This makes the two times differ by only 6 minutes.",
+     "B": "At 40 this takes 45 minutes and at 50 it takes 36: a 9-minute gap.",
+     "D": "At 40 and at 50 this gives a gap of 13.5 minutes.",
+     "E": "This gives a gap of 15 minutes."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-press-stopped",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.word_rates",
+   "subtype": "work",
+   "skills": [
+    "one worker stops early"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Working alone at its own constant rate, press A can print a run of programs in 15 hours, and press B can print the same run in 10 hours. The two presses start the run together, but press A is stopped 5 hours before the run is finished, and press B finishes it alone. How many hours does the whole run take?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "10"
+    },
+    {
+     "id": "D",
+     "text": "11"
+    },
+    {
+     "id": "E",
+     "text": "$12\\frac12$"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Press B works for all $t$ hours. Press A works for $t - 5$ hours.",
+    "trap": "The 5 hours are at the end, when press B works alone. They are not the time that press A works.",
+    "full": "$\\frac{t}{10} + \\frac{t - 5}{15} = 1$. Multiply by 30: $3t + 2t - 10 = 30$, so $t = 8$. Check: press B prints $\\frac{8}{10}$ of the run and press A prints $\\frac{3}{15}$, which make the whole.",
+    "per_choice": {
+     "A": "This is the time if both presses work to the end.",
+     "C": "This is the time for press B alone, with no help.",
+     "D": "Adds the 5 hours to the 6 that both would need together.",
+     "E": "This is the average of the two times."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every twentieth of an hour."
+   }
+  },
+  {
+   "id": "gmat-ps3-interest-quarter",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.word_rates",
+   "subtype": "interest",
+   "skills": [
+    "periods and rate"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An account pays 8 percent annual interest, compounded quarterly. If \\$5,000 is deposited and nothing is added or taken out, which of the following gives the value of the account, in dollars, after 18 months?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$5{,}000(1.08)^{1.5}$"
+    },
+    {
+     "id": "B",
+     "text": "$5{,}000(1.02)^{4}$"
+    },
+    {
+     "id": "C",
+     "text": "$5{,}000(1.02)^{6}$"
+    },
+    {
+     "id": "D",
+     "text": "$5{,}000(1.08)^{6}$"
+    },
+    {
+     "id": "E",
+     "text": "$5{,}000(1.12)$"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Each quarter pays $\\frac{8}{4} = 2$ percent.",
+    "trap": "Divide the yearly rate by 4 and count quarters, not years.",
+    "full": "There are 6 quarters in 18 months, so the value is $5{,}000(1.02)^6$.",
+    "per_choice": {
+     "A": "This compounds once a year, not every quarter.",
+     "B": "This is the value after one year.",
+     "D": "This pays 8 percent every quarter.",
+     "E": "This is simple interest for 18 months."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-ratio-three",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.word_rates",
+   "subtype": "ratios",
+   "skills": [
+    "join the ratios"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bakery's ratio of muffins to scones is 5 to 2, and its ratio of scones to rolls is 3 to 4. If there are fewer than 150 of the three together, what is the greatest possible number of rolls?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8"
+    },
+    {
+     "id": "B",
+     "text": "24"
+    },
+    {
+     "id": "C",
+     "text": "32"
+    },
+    {
+     "id": "D",
+     "text": "40"
+    },
+    {
+     "id": "E",
+     "text": "48"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Join the ratios at scones: 15 to 6 to 8.",
+    "trap": "The counts can only grow in steps of 29.",
+    "full": "There are $15 + 6 + 8 = 29$ in the smallest case. $29 \\times 5 = 145$ is under 150, and $29 \\times 6 = 174$ is not. Rolls: $8 \\times 5 = 40$.",
+    "per_choice": {
+     "A": "This is the number in the smallest case. It can be multiplied by up to 5.",
+     "B": "A larger number of each still fits under 150.",
+     "C": "A larger number of each still fits under 150.",
+     "E": "This makes 174 in all."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-sets-both",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "sets",
+   "skills": [
+    "two-set formula"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Of 90 people at a conference, 60 speak Spanish and 45 speak French. If twice as many people speak both languages as speak neither, how many people speak exactly one of the two languages?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "15"
+    },
+    {
+     "id": "B",
+     "text": "20"
+    },
+    {
+     "id": "C",
+     "text": "25"
+    },
+    {
+     "id": "D",
+     "text": "30"
+    },
+    {
+     "id": "E",
+     "text": "45"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Total = Spanish + French − both + neither.",
+    "trap": "Exactly one is the total minus both and minus neither.",
+    "full": "$90 = 60 + 45 - b + \\frac b2$, so $\\frac b2 = 15$ and $b = 30$. Neither is 15. Exactly one: $90 - 30 - 15 = 45$.",
+    "per_choice": {
+     "A": "This is the number who speak neither.",
+     "B": "With 20 who speak both and 10 who speak neither, the total would be 95, not 90.",
+     "C": "This does not fit: 30 people speak both and 15 speak neither, which leaves 45.",
+     "D": "This is the number who speak both."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-sets-least",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "sets",
+   "skills": [
+    "count what is missing"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a survey of 200 households, 170 own a television, 150 own a computer and 130 own a printer. What is the least possible number of households that own all three?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0"
+    },
+    {
+     "id": "B",
+     "text": "50"
+    },
+    {
+     "id": "C",
+     "text": "80"
+    },
+    {
+     "id": "D",
+     "text": "100"
+    },
+    {
+     "id": "E",
+     "text": "130"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Count the households that lack something: 30, 50 and 70.",
+    "trap": "The overlap is smallest when nobody lacks two things.",
+    "full": "At most $30 + 50 + 70 = 150$ households lack something. So at least $200 - 150 = 50$ own all three.",
+    "per_choice": {
+     "A": "The three groups are too large for that.",
+     "C": "This is the least number that own both a computer and a printer.",
+     "D": "A smaller overlap is possible.",
+     "E": "This is the most, not the least."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-sequence-sum",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "sequences",
+   "skills": [
+    "add the steps"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a sequence, $a_1 = 4$ and $a_n = a_{n-1} + 2n$ for every integer $n > 1$. What is $a_{30}$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "64"
+    },
+    {
+     "id": "B",
+     "text": "872"
+    },
+    {
+     "id": "C",
+     "text": "930"
+    },
+    {
+     "id": "D",
+     "text": "932"
+    },
+    {
+     "id": "E",
+     "text": "934"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Write $a_{30}$ as 4 plus all the steps: $4 + 2(2 + 3 + \\dots + 30)$.",
+    "trap": "The steps start at $n = 2$, not at $n = 1$.",
+    "full": "$2 + 3 + \\dots + 30 = \\frac{30 \\times 31}{2} - 1 = 464$. So $a_{30} = 4 + 928 = 932$.",
+    "per_choice": {
+     "A": "Adds $2 \\times 30$ once.",
+     "B": "Leaves out the last step, $2 \\times 30$.",
+     "C": "This is $30 \\times 31$, which leaves out the first term's extra 2.",
+     "E": "Adds a step for $n = 1$. The first step is at $n = 2$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-sequence-cycle",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "sequences",
+   "skills": [
+    "find the cycle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a sequence, $a_1 = 3$, $a_2 = 5$, and each later term is the term before it minus the term just before that one. What is the sum of the first 100 terms?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    },
+    {
+     "id": "E",
+     "text": "10"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Write terms until they repeat: 3, 5, 2, −3, −5, −2, then 3, 5 again.",
+    "trap": "Do not stop at 96. Four more terms are left.",
+    "full": "Each block of six adds up to 0. The first 96 terms are 16 blocks, so only four terms count: $3 + 5 + 2 - 3 = 7$.",
+    "per_choice": {
+     "A": "This is the sum of any six terms in a row, but 100 is not a multiple of 6.",
+     "B": "This is the third term.",
+     "C": "This is the second term, and also the sum of the first five terms.",
+     "E": "The first three terms."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-sd-which",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "statistics",
+   "skills": [
+    "spread is about gaps"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "List $S$ is 2, 5, 8, 11, 14. Which of the following lists has a standard deviation twice that of $S$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4, 7, 10, 13, 16"
+    },
+    {
+     "id": "B",
+     "text": "1, 7, 13, 19, 25"
+    },
+    {
+     "id": "C",
+     "text": "2, 5, 8, 11, 28"
+    },
+    {
+     "id": "D",
+     "text": "4, 25, 64, 121, 196"
+    },
+    {
+     "id": "E",
+     "text": "2, 2, 5, 5, 8"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Look at the gaps: they must double.",
+    "trap": "Doubling every number doubles the spread, but so does any list with gaps twice as wide.",
+    "full": "$S$ goes up in steps of 3. A list that goes up in steps of 6 is twice as spread out: 1, 7, 13, 19, 25.",
+    "per_choice": {
+     "A": "Adds 2 to each number. The spread stays the same.",
+     "C": "Only one number moves, so the gaps are not all doubled.",
+     "D": "Squares each number. The gaps grow by different amounts.",
+     "E": "These numbers are closer together than those in $S$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-mean-swap",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "statistics",
+   "skills": [
+    "work with the total"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The average (arithmetic mean) of 12 test scores was reported as 78. It was later found that one score had been entered as 61 instead of 16, and another as 58 instead of 85. What was the correct average?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "74.25"
+    },
+    {
+     "id": "B",
+     "text": "76.5"
+    },
+    {
+     "id": "C",
+     "text": "78"
+    },
+    {
+     "id": "D",
+     "text": "79.5"
+    },
+    {
+     "id": "E",
+     "text": "80.25"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Correct the total, not the average.",
+    "trap": "The first change takes 45 away and the second adds 27.",
+    "full": "$-45 + 27 = -18$. Spread over 12 scores that is $-1.5$, so the correct average is 76.5.",
+    "per_choice": {
+     "A": "This corrects only the first score.",
+     "C": "The two errors do not cancel: one is $-45$ and the other is $+27$.",
+     "D": "This moves the average the wrong way.",
+     "E": "This corrects only the second score."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-committee-not",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "counting",
+   "skills": [
+    "take out what is not allowed"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "From 5 lawyers and 4 accountants, a committee of 4 is to be chosen. One lawyer, Ana, refuses to serve with one accountant, Bo. How many committees are possible?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "70"
+    },
+    {
+     "id": "B",
+     "text": "91"
+    },
+    {
+     "id": "C",
+     "text": "105"
+    },
+    {
+     "id": "D",
+     "text": "112"
+    },
+    {
+     "id": "E",
+     "text": "126"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Count all the committees, then take out those with both Ana and Bo.",
+    "trap": "Committees with only one of them, or neither, are fine.",
+    "full": "$\\binom94 = 126$. With both Ana and Bo, two more come from the other 7: $\\binom72 = 21$. $126 - 21 = 105$.",
+    "per_choice": {
+     "A": "Takes out every committee with Ana.",
+     "B": "Check the number with both: it is $\\binom72 = 21$, not 35.",
+     "D": "Takes out too few. Two more people come from the other 7.",
+     "E": "Counts the committees that have both of them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-prob-mult-six",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "probability",
+   "skills": [
+    "count by cases"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two different integers are chosen at random from the integers 1 to 9, inclusive. What is the probability that their product is a multiple of 6?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{1}{6}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{2}{9}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{7}{18}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{4}{9}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{11}{18}$"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The product needs a factor of 2 and a factor of 3.",
+    "trap": "6 brings both on its own. Count its pairs once.",
+    "full": "Pairs with 6: 8. Pairs without 6 need one of 3 and 9 with one of 2, 4 and 8: $2 \\times 3 = 6$. That is 14 of 36, or $\\frac{7}{18}$.",
+    "per_choice": {
+     "A": "Counts only pairs without 6.",
+     "B": "Counts only pairs with 6.",
+     "D": "Counts 6 with 3 and 6 with 9 twice.",
+     "E": "This is the chance that the product is not a multiple of 6."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-dry-out",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.word_rates",
+   "subtype": "mixtures",
+   "skills": [
+    "what stays the same"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Fresh plums are 85 percent water by weight, and dried plums are 25 percent water by weight. How many kilograms of fresh plums are needed to make 12 kilograms of dried plums, if only water is lost?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$15$"
+    },
+    {
+     "id": "B",
+     "text": "$20$"
+    },
+    {
+     "id": "C",
+     "text": "$40.8$"
+    },
+    {
+     "id": "D",
+     "text": "$48$"
+    },
+    {
+     "id": "E",
+     "text": "$60$"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Follow the part that is not water. It stays the same.",
+    "trap": "The two percents are of different weights, so you cannot subtract them.",
+    "full": "The dried plums hold $0.75 \\times 12 = 9$ kilograms that are not water. That is 15 percent of the fresh weight: $9 \\div 0.15 = 60$.",
+    "per_choice": {
+     "A": "Divides by 0.8. Follow what is not water.",
+     "B": "Takes 60 percent, the gap between the two, as what is lost.",
+     "C": "Multiplies 12 by 85 over 25.",
+     "D": "Divides the 9 kilograms by 0.1875. Fresh plums are 15 percent solid."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps3-lamps",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.word_rates",
+   "subtype": "profit",
+   "skills": [
+    "work backward"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A shop bought a number of identical lamps for \\$1,200. It kept 5 for display and sold all the others for \\$20 more each than it had paid, taking in \\$1,500. How many lamps did it buy?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "15"
+    },
+    {
+     "id": "B",
+     "text": "20"
+    },
+    {
+     "id": "C",
+     "text": "25"
+    },
+    {
+     "id": "D",
+     "text": "30"
+    },
+    {
+     "id": "E",
+     "text": "40"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Test a choice: the cost of each lamp is 1,200 over the number bought.",
+    "trap": "Only $n - 5$ lamps were sold.",
+    "full": "Try 30. Each cost \\$40, so 25 lamps sold at \\$60 bring in \\$1,500. That fits.",
+    "per_choice": {
+     "A": "Each lamp would cost \\$80, and 10 sold at \\$100 bring in \\$1,000.",
+     "B": "Each lamp would cost \\$60, and 15 sold at \\$80 bring in \\$1,200.",
+     "C": "Each lamp would cost \\$48, and 20 sold at \\$68 bring in \\$1,360. It is also the number sold.",
+     "E": "Each lamp would cost \\$30, and 35 sold at \\$50 bring in \\$1,750."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "format": 1, "pack": "gate-example-gre", "exam": "gre", "title": "Gate example, GRE", "licence": "CC BY 4.0",
+ "passages": [
+  {"id": "gate-ex-kelp", "exam": "gre", "kind": "prose",
+   "body": "Coastal towns that buy sand to widen their beaches usually judge the work by how much sand is still visible a year later. By that measure the project at Marrow Point failed: two thirds of the new sand was gone by spring. Yet surveys of the seabed found most of it lying in a low bar about two hundred meters offshore. Waves that once broke against the seawall now break on the bar, and the wall, which had needed repair in nine of the previous ten winters, has needed none in the four since. The town nevertheless declined to pay for a second delivery. Its engineers did not dispute the surveys. They noted that the bar had formed over an unusually shallow shelf, and that the stretch of coast where the next delivery was planned has no such shelf.",
+   "source": {"name": "Smudge", "licence": "CC BY 4.0", "origin": "original"}}
+ ],
+ "items": [
+  {"id": "gate-ex-gre-1", "exam": "gre", "section": "verbal", "type": "verbal.tc_multi", "difficulty": 3,
+   "response": {"kind": "blanks", "slots": [
+     {"id": "i", "choices": [{"id": "A", "text": "opaque"}, {"id": "B", "text": "derivative"}, {"id": "C", "text": "candid"}]},
+     {"id": "ii", "choices": [{"id": "D", "text": "vindicate"}, {"id": "E", "text": "belie"}, {"id": "F", "text": "imitate"}]}]},
+   "stem": "Critics who dismissed the composer's late quartets as {{i}} had to explain why no earlier work by anyone else sounds remotely like them; the scores themselves {{ii}} the charge of borrowing.",
+   "key": {"i": "B", "ii": "E"},
+   "explanation": {"key_step": "The charge is borrowing, so blank (i) must mean unoriginal.", "trap": "Vindicate fits only if the scores support the critics.",
+    "full": "The critics' charge is named at the end: borrowing. Derivative means borrowed from others. If nothing earlier sounds like the quartets, the scores contradict that charge, so they belie it."},
+   "source": {"name": "Smudge", "licence": "CC BY 4.0", "origin": "original"}},
+  {"id": "gate-ex-gre-2", "exam": "gre", "section": "verbal", "type": "verbal.se", "difficulty": 2,
+   "response": {"kind": "many", "pick": 2},
+   "stem": "Though the ambassador was famous for long and winding speeches, her private letters were ____, seldom running past a few lines.",
+   "choices": [{"id": "A", "text": "laconic"}, {"id": "B", "text": "courteous"}, {"id": "C", "text": "terse"}, {"id": "D", "text": "polite"}, {"id": "E", "text": "furtive"}, {"id": "F", "text": "ornate"}],
+   "key": ["A", "C"],
+   "explanation": {"key_step": "Though sets the letters against long speeches, so the word means brief.", "trap": "Courteous and polite are a pair too, but nothing in the sentence is about manners.",
+    "full": "The letters seldom run past a few lines and contrast with winding speeches. Laconic and terse both mean using few words."},
+   "source": {"name": "Smudge", "licence": "CC BY 4.0", "origin": "original"}},
+  {"id": "gate-ex-gre-3", "exam": "gre", "section": "verbal", "type": "verbal.rc", "difficulty": 3, "passage": "gate-ex-kelp",
+   "response": {"kind": "many"},
+   "stem": "The passage suggests which of the following about the engineers? Select all that apply.",
+   "choices": [{"id": "A", "text": "They accepted that much of the sand had settled offshore."}, {"id": "B", "text": "They thought the seawall would soon need repair again."}, {"id": "C", "text": "They doubted that sand placed on the next stretch of coast would form a similar bar."}],
+   "key": ["A", "C"],
+   "explanation": {"key_step": "They did not dispute the surveys, and they pointed to a shelf the next site lacks.", "trap": "The wall's repairs are reported by the author, not feared by the engineers.",
+    "full": "The surveys found the sand in the offshore bar and the engineers did not dispute them, so A holds. They tied the bar to a shallow shelf that the next site lacks, which is a reason to expect no bar there, so C holds. Nothing suggests they expected new repairs."},
+   "source": {"name": "Smudge", "licence": "CC BY 4.0", "origin": "original"}},
+  {"id": "gate-ex-gre-4", "exam": "gre", "section": "verbal", "type": "verbal.rc", "difficulty": 2, "passage": "gate-ex-kelp",
+   "response": {"kind": "one", "in_passage": true},
+   "stem": "Select the sentence that gives the town's reason for not repeating the project.",
+   "choices": [{"id": "A", "text": "By that measure the project at Marrow Point failed: two thirds of the new sand was gone by spring."}, {"id": "B", "text": "The town nevertheless declined to pay for a second delivery."}, {"id": "C", "text": "Its engineers did not dispute the surveys."}, {"id": "D", "text": "They noted that the bar had formed over an unusually shallow shelf, and that the stretch of coast where the next delivery was planned has no such shelf."}],
+   "key": "D",
+   "explanation": {"key_step": "Look for why, not what: the refusal is one sentence, its reason is another.", "trap": "The sentence with declined states the decision only.",
+    "full": "The refusal comes first. The last sentence gives the grounds: the benefit depended on a shelf that the next site does not have."},
+   "source": {"name": "Smudge", "licence": "CC BY 4.0", "origin": "original"}}
+ ]
+}

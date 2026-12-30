@@ -1,0 +1,27 @@
+{
+ "format": 1, "pack": "gate-example-lsat", "exam": "lsat", "title": "Gate example, LSAT", "licence": "CC BY 4.0", "passages": [],
+ "items": [
+  {"id": "gate-ex-lsat-1", "exam": "lsat", "section": "lr", "type": "lr.flaw", "difficulty": 3, "response": {"kind": "one"},
+   "stem": "Orchestra manager: Last season we let ticket holders vote on half of our programs, and those concerts sold better than the ones our conductor chose. So our audience prefers choosing the music to having it chosen for them. We should let ticket holders vote on every program.\n\nThe manager's reasoning is most vulnerable to criticism on the grounds that it",
+   "choices": [{"id": "A", "text": "takes for granted that the conductor's programs were of lower musical quality"},
+    {"id": "B", "text": "overlooks the possibility that the winning programs sold well because of the pieces in them, not because they were put to a vote"},
+    {"id": "C", "text": "treats something that is needed for high ticket sales as though it were enough to guarantee them"},
+    {"id": "D", "text": "relies on the opinions of people who have a financial interest in the outcome of the vote"},
+    {"id": "E", "text": "concludes that a practice is popular merely from the fact that other orchestras have adopted it"}],
+   "key": "B",
+   "explanation": {"key_step": "Better sales show people liked those concerts, not why.", "trap": "Choice C describes a mix-up of needed and enough that the manager never makes.",
+    "full": "The manager moves from higher sales to a liking for voting itself. The same sales would appear if audiences simply liked the pieces that won. B names that gap."},
+   "source": {"name": "Smudge", "licence": "CC BY 4.0", "origin": "original"}},
+  {"id": "gate-ex-lsat-2", "exam": "lsat", "section": "lr", "type": "lr.necessary_assumption", "difficulty": 3, "response": {"kind": "one"},
+   "stem": "The clay tablets found at Tel Ashur list deliveries of cedar, a tree that has never grown within three hundred kilometers of the site. The people who lived there must therefore have traded with communities far beyond their own region.\n\nWhich one of the following is an assumption on which the argument depends?",
+   "choices": [{"id": "A", "text": "The people of Tel Ashur valued cedar more highly than any local wood."},
+    {"id": "B", "text": "No other site in the region has yielded tablets that mention cedar."},
+    {"id": "C", "text": "The tablets were written by people who had themselves seen cedar trees growing."},
+    {"id": "D", "text": "The deliveries were not all brought back by expeditions that the people of Tel Ashur sent to cut the cedar themselves."},
+    {"id": "E", "text": "Communities far from the region had no source of wood other than cedar."}],
+   "key": "D",
+   "explanation": {"key_step": "Cedar came from far away; the argument says it came by trade.", "trap": "A explains why they might want cedar, but the argument works without it.",
+    "full": "Distant cedar proves trade only if the wood was not fetched directly. Deny D, so every delivery was cut by their own expeditions, and the evidence no longer supports trade. The other choices can be false with the argument intact."},
+   "source": {"name": "Smudge", "licence": "CC BY 4.0", "origin": "original"}}
+ ]
+}

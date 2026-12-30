@@ -1,0 +1,217 @@
+{
+  "id": "ube",
+  "name": "Bar exam (UBE)",
+  "full_name": "Uniform Bar Examination (MBE, MEE and MPT)",
+  "group": "Law",
+  "family": {
+    "id": "bar-exam",
+    "name": "Bar exam",
+    "order": 1
+  },
+  "aliases": [
+    "bar exam",
+    "bar",
+    "mbe",
+    "mee",
+    "mpt",
+    "uniform bar exam",
+    "legacy ube"
+  ],
+  "status": "starter",
+  "edition": {
+    "year": "2027",
+    "checked": "2026-12-26",
+    "next": "Ten places have already moved to the NextGen exam. Twelve more move in July 2027, four in February 2028 and the rest that have decided by July 2028. Check yours before you study."
+  },
+  "body": {
+    "name": "NCBE",
+    "url": "https://www.ncbex.org"
+  },
+  "knowledge": true,
+  "scale": {
+    "kind": "points",
+    "min": 0,
+    "max": 400,
+    "unit": "UBE total score",
+    "shown": "UBE totals are on a 400-point scale. Each jurisdiction sets its own passing score, 260 to 270 in NCBE's table. This app shows only your own accuracy and never turns it into a bar score.",
+    "scored_questions": 183
+  },
+  "sections": [
+    {
+      "id": "mbe",
+      "name": "Multistate Bar Examination",
+      "short": "MBE",
+      "scored_sections": 2,
+      "questions_per_section": 100,
+      "scored_questions_per_test": 175,
+      "minutes": 180,
+      "seconds_per_question": 108,
+      "blocks": [
+        {
+          "name": "Multistate Bar Examination",
+          "questions": 100,
+          "minutes": 180
+        }
+      ]
+    },
+    {
+      "id": "mee",
+      "name": "Multistate Essay Examination",
+      "short": "MEE",
+      "scored_sections": 1,
+      "questions_per_section": 6,
+      "scored_questions_per_test": 6,
+      "minutes": 180,
+      "seconds_per_question": 1800,
+      "blocks": [
+        {
+          "name": "Multistate Essay Examination",
+          "questions": 6,
+          "minutes": 180
+        }
+      ]
+    },
+    {
+      "id": "mpt",
+      "name": "Multistate Performance Test",
+      "short": "MPT",
+      "scored_sections": 1,
+      "questions_per_section": 2,
+      "scored_questions_per_test": 2,
+      "minutes": 180,
+      "seconds_per_question": 5400,
+      "blocks": [
+        {
+          "name": "Multistate Performance Test",
+          "questions": 2,
+          "minutes": 180
+        }
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Multistate Bar Examination 1",
+      "minutes": 180
+    },
+    {
+      "kind": "section",
+      "label": "Multistate Bar Examination 2",
+      "minutes": 180
+    },
+    {
+      "kind": "section",
+      "label": "Multistate Essay Examination",
+      "minutes": 180
+    },
+    {
+      "kind": "section",
+      "label": "Multistate Performance Test",
+      "minutes": 180
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, one answer",
+      "share": "MBE, 50% of the score",
+      "here": "yes"
+    },
+    {
+      "name": "Essays",
+      "share": "MEE, 30% of the score",
+      "here": "partly",
+      "note": "Six 30-minute essays. There is no graded essay practice here. You can attach an essay NCBE has released, with its analysis, and work through it with the tutor. That is feedback, not a bar grade."
+    },
+    {
+      "name": "Performance tasks",
+      "share": "MPT, 20% of the score",
+      "here": "partly",
+      "note": "Two 90-minute tasks from a case file. The same way: attach a released task and its point sheet."
+    }
+  ],
+  "missing": [
+    "There are 416 questions here, in civil procedure, constitutional law, contracts, criminal law and procedure, evidence and torts. A real MBE has 200. There are none yet in real property.",
+    "No bar tutor or law teacher has checked these questions. Each answer was checked against a rule, statute or court opinion, which is linked in the explanation.",
+    "Half the score is writing, which cannot be practiced here.",
+    "Your state may use the NextGen exam instead, or add its own law test. Check with its bar admission office before you study.",
+    "From July 2026 to February 2028, family law and trusts and estates come up regularly in the performance test, with the law supplied."
+  ],
+  "links": [
+    {
+      "name": "MBE sample questions",
+      "what": "21 official samples with answers",
+      "url": "https://www.ncbex.org/sites/default/files/2025-06/MBE%20Sample%20Test%20Questions.pdf",
+      "free": true
+    },
+    {
+      "name": "MBE subject matter outline",
+      "what": "Everything the seven subjects can test, and how much of each",
+      "url": "https://www.ncbex.org/sites/default/files/2023-01/MBE_Subject_Matter_Outline.pdf",
+      "free": true
+    },
+    {
+      "name": "MEE questions and analyses, July 2020",
+      "what": "Six real essays with NCBE's own analyses",
+      "url": "https://www.ncbex.org/sites/default/files/2026-06/July%202020%20MEEs%20and%20Analyses.pdf",
+      "free": true
+    },
+    {
+      "name": "More MEE questions",
+      "what": "Older essays with analyses, and newer ones without",
+      "url": "https://www.ncbex.org/exams/mee/preparing-mee",
+      "free": true
+    },
+    {
+      "name": "MPT tasks and point sheets, July 2020",
+      "what": "Two real tasks with the graders' point sheets",
+      "url": "https://www.ncbex.org/sites/default/files/2026-06/July%202020%20MPTs%20and%20Point%20Sheets.pdf",
+      "free": true
+    },
+    {
+      "name": "Which exam your state gives",
+      "what": "First NextGen date and passing score for each place",
+      "url": "https://www.ncbex.org/exams/nextgen/nextgen-ube-scores-score-portability/nextgen-ube-decisions-jurisdiction",
+      "free": true
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 90,
+  "know": [
+    {
+      "text": "Check which bar exam your state gives on your date. Most places change to the NextGen exam between July 2026 and July 2028.",
+      "url": "https://www.ncbex.org/exams/nextgen/nextgen-ube-scores-score-portability/nextgen-ube-decisions-jurisdiction",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "The multiple-choice test (MBE) is half the score. Essays are 30% and performance tasks are 20%.",
+      "url": "https://www.ncbex.org/exams/ube/ube-scores",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "Seven subjects have 25 scored questions each, so no subject is worth skipping.",
+      "url": "https://www.ncbex.org/exams/mbe/preparing-mbe",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "From July 2026 the essays no longer test conflict of laws, family law, trusts and estates, or secured transactions.",
+      "url": "https://www.ncbex.org/exams/mee/preparing-mee",
+      "read": "2026-12-26"
+    }
+  ],
+  "start": [
+    "mbe.contracts",
+    "mbe.torts",
+    "mbe.real_property",
+    "mbe.civil_procedure",
+    "mbe.evidence",
+    "mbe.constitutional_law",
+    "mbe.criminal_law_and_procedure"
+  ]
+}

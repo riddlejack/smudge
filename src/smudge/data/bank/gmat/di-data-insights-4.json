@@ -1,0 +1,971 @@
+{
+ "format": 1,
+ "pack": "gmat-di-data-insights-4",
+ "exam": "gmat",
+ "title": "Tables and graphs, set 4",
+ "licence": "CC BY 4.0",
+ "passages": [
+  {
+   "id": "gmat-di4-tutors",
+   "exam": "gmat",
+   "kind": "prose",
+   "title": "Seven tutors",
+   "body": "The table gives figures for the seven tutors at a center last month. Every lesson was given to one student, and each student had only one tutor. Ratings run from 1 to 5.",
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Tutor",
+     "Students",
+     "Years of teaching",
+     "Lessons given",
+     "Average rating"
+    ],
+    "rows": [
+     [
+      "Ito",
+      14,
+      9,
+      126,
+      4.6
+     ],
+     [
+      "Jansen",
+      20,
+      12,
+      198,
+      4.1
+     ],
+     [
+      "Kaur",
+      11,
+      8,
+      88,
+      4.8
+     ],
+     [
+      "Lopez",
+      25,
+      10,
+      240,
+      3.9
+     ],
+     [
+      "Moreau",
+      18,
+      13,
+      189,
+      4.4
+     ],
+     [
+      "Nagy",
+      16,
+      8,
+      136,
+      4.4
+     ],
+     [
+      "Osei",
+      22,
+      11,
+      187,
+      4.0
+     ]
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  },
+  {
+   "id": "gmat-di4-hotels",
+   "exam": "gmat",
+   "kind": "prose",
+   "title": "Six hotels",
+   "body": "The table gives figures for the six hotels of a chain last year. Each guest was travelling either for business or for pleasure.",
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Hotel",
+     "Rooms",
+     "Guests on business (%)",
+     "Guests for pleasure (%)",
+     "Guests who came back (%)"
+    ],
+    "rows": [
+     [
+      "Azul",
+      310,
+      48,
+      52,
+      12
+     ],
+     [
+      "Birch",
+      180,
+      60,
+      40,
+      9
+     ],
+     [
+      "Cove",
+      260,
+      45,
+      55,
+      15
+     ],
+     [
+      "Delta",
+      420,
+      70,
+      30,
+      8
+     ],
+     [
+      "Ember",
+      150,
+      35,
+      65,
+      20
+     ],
+     [
+      "Fjord",
+      240,
+      50,
+      50,
+      11
+     ]
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  },
+  {
+   "id": "gmat-di4-funnel",
+   "exam": "gmat",
+   "kind": "prose",
+   "title": "Five campaigns",
+   "body": "A shop sent five e-mail campaigns. The table shows how many people received each one, opened it, clicked a link in it and then bought something. Only people who opened a message could click, and only those who clicked could buy.",
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Campaign",
+     "Received",
+     "Opened",
+     "Clicked",
+     "Bought"
+    ],
+    "rows": [
+     [
+      "Amber",
+      2400,
+      1500,
+      1200,
+      300
+     ],
+     [
+      "Blaze",
+      1800,
+      1350,
+      900,
+      360
+     ],
+     [
+      "Crest",
+      3000,
+      1200,
+      1000,
+      150
+     ],
+     [
+      "Drift",
+      1500,
+      1200,
+      1080,
+      540
+     ],
+     [
+      "Echo",
+      2000,
+      1600,
+      800,
+      200
+     ]
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  },
+  {
+   "id": "gmat-di4-tank",
+   "exam": "gmat",
+   "kind": "prose",
+   "title": "Water in a tank",
+   "body": "The graph shows the amount of water in a tank at the start of each hour from 8 a.m. to 2 p.m. Water flowed in at a constant rate of 20 liters per hour from 8 a.m. to 2 p.m. Water was drawn off at changing rates.",
+   "figure": {
+    "kind": "chart",
+    "type": "line",
+    "categories": [
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "1",
+     "2"
+    ],
+    "series": [
+     {
+      "name": "Water",
+      "data": [
+       120,
+       140,
+       130,
+       90,
+       90,
+       60,
+       80
+      ]
+     }
+    ],
+    "y": {
+     "min": 0,
+     "max": 160,
+     "step": 10,
+     "label": "Water (liters)"
+    },
+    "x": {
+     "label": "Time"
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  },
+  {
+   "id": "gmat-di4-members",
+   "exam": "gmat",
+   "kind": "prose",
+   "title": "Members of a gym",
+   "body": "The bars show the number of members of a gym in each age group at the end of 2023 and at the end of 2025.",
+   "figure": {
+    "kind": "chart",
+    "type": "bar",
+    "categories": [
+     "Under 25",
+     "25 to 34",
+     "35 to 49",
+     "50 and over"
+    ],
+    "series": [
+     {
+      "name": "2023",
+      "data": [
+       60,
+       120,
+       90,
+       30
+      ]
+     },
+     {
+      "name": "2025",
+      "data": [
+       90,
+       130,
+       120,
+       60
+      ]
+     }
+    ],
+    "y": {
+     "min": 0,
+     "max": 140,
+     "step": 10,
+     "label": "Members"
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "gmat-di4-tutors-1",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.table_analysis",
+   "skills": [
+    "tutors or students"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "r1",
+      "label": "The tutor with the most lessons per student is the tutor with the most years of teaching."
+     },
+     {
+      "id": "r2",
+      "label": "The four tutors with the fewest students had the four highest ratings."
+     },
+     {
+      "id": "r3",
+      "label": "More than half of the students had a tutor with a rating above 4.2."
+     }
+    ]
+   },
+   "stem": "For each of the following statements, select *True* if the table shows that it is true. Otherwise select *False*.",
+   "passage": "gmat-di4-tutors",
+   "choices": [
+    {
+     "id": "T",
+     "text": "True"
+    },
+    {
+     "id": "F",
+     "text": "False"
+    }
+   ],
+   "key": {
+    "r1": "T",
+    "r2": "T",
+    "r3": "F"
+   },
+   "explanation": {
+    "key_step": "The first statement needs a new column: lessons divided by students.",
+    "trap": "Four of the seven tutors is more than half of the tutors, not of the students.",
+    "full": "Statement 1: Moreau gave 189 ÷ 18 = 10.5 lessons per student, the most, and has 13 years. It is true.\n\nStatement 2: Kaur, Ito, Nagy and Moreau have the fewest students, and their ratings, 4.8, 4.6, 4.4 and 4.4, are the highest. It is true.\n\nStatement 3: Those four tutors have 59 of the 126 students. Half is 63. It is false."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out from the table in code."
+   }
+  },
+  {
+   "id": "gmat-di4-tutors-2",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.table_analysis",
+   "skills": [
+    "weighted average"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "r1",
+      "label": "If each student gave one rating, the average rating given by all 126 students was less than the average of the seven tutors' ratings."
+     },
+     {
+      "id": "r2",
+      "label": "The range of the number of lessons given is greater than the number of lessons that Osei gave."
+     },
+     {
+      "id": "r3",
+      "label": "If Lopez had given 10 percent fewer lessons, Lopez would still have given more than any other tutor."
+     }
+    ]
+   },
+   "stem": "For each of the following statements, select *True* if the table shows that it is true. Otherwise select *False*.",
+   "passage": "gmat-di4-tutors",
+   "choices": [
+    {
+     "id": "T",
+     "text": "True"
+    },
+    {
+     "id": "F",
+     "text": "False"
+    }
+   ],
+   "key": {
+    "r1": "T",
+    "r2": "F",
+    "r3": "T"
+   },
+   "explanation": {
+    "key_step": "For the first statement, see where the weight lies. You need not work out the whole average.",
+    "trap": "An average of averages ignores how many people are behind each one.",
+    "full": "Statement 1: The tutors with the most students, Lopez, Osei and Jansen, have the lowest ratings. So the students' average, about 4.24, is below the tutors' average, about 4.31. It is true.\n\nStatement 2: The range is $240 - 88 = 152$. It is false.\n\nStatement 3: $240 \\times 0.9 = 216$, and Jansen is next with 198. It is true."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out from the table in code."
+   }
+  },
+  {
+   "id": "gmat-di4-hotels-1",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.table_analysis",
+   "skills": [
+    "check every pair"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "r1",
+      "label": "The greater the percent of guests on business, the lower the percent of guests who came back, for every pair of hotels in the table."
+     },
+     {
+      "id": "r2",
+      "label": "The hotels in which most guests were on business have more than half of the rooms in the chain."
+     },
+     {
+      "id": "r3",
+      "label": "The median number of rooms is 250."
+     }
+    ]
+   },
+   "stem": "For each of the following statements, select *True* if the table shows that it is true. Otherwise select *False*.",
+   "passage": "gmat-di4-hotels",
+   "choices": [
+    {
+     "id": "T",
+     "text": "True"
+    },
+    {
+     "id": "F",
+     "text": "False"
+    }
+   ],
+   "key": {
+    "r1": "T",
+    "r2": "F",
+    "r3": "T"
+   },
+   "explanation": {
+    "key_step": "Sort by the business column, then read down the last column.",
+    "trap": "At Fjord exactly half of the guests were on business. That is not most.",
+    "full": "Statement 1: Azul has a lower business share than Fjord (48 against 50) and a higher share who came back (12 against 11). Cove, Ember, Birch and Delta fall in line too. It is true.\n\nStatement 2: Only Birch and Delta are above 50 percent. They have 600 of 1,560 rooms. It is false.\n\nStatement 3: In order, the middle two are 240 and 260. It is true."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out from the table in code."
+   }
+  },
+  {
+   "id": "gmat-di4-hotels-2",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.table_analysis",
+   "skills": [
+    "what the table does not say"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "r1",
+      "label": "Cove had more guests for pleasure than Birch did."
+     },
+     {
+      "id": "r2",
+      "label": "At Ember, at least 15 percent of the guests who were travelling for pleasure did not come back."
+     },
+     {
+      "id": "r3",
+      "label": "At Delta, the ratio of business guests to pleasure guests was 7 to 3."
+     }
+    ]
+   },
+   "stem": "For each of the following statements, select *True* if the information given shows that it is true. Otherwise select *False*.",
+   "passage": "gmat-di4-hotels",
+   "choices": [
+    {
+     "id": "T",
+     "text": "True"
+    },
+    {
+     "id": "F",
+     "text": "False"
+    }
+   ],
+   "key": {
+    "r1": "F",
+    "r2": "T",
+    "r3": "T"
+   },
+   "explanation": {
+    "key_step": "Ask first if the table can answer the question at all.",
+    "trap": "The number of rooms is not the number of guests.",
+    "full": "Statement 1: The table gives percents of guests, not numbers of guests. Rooms do not tell you how many guests each hotel had, so the table does not show it. It is false.\n\nStatement 2: Even if all of the 20 percent who came back were travelling for pleasure, that leaves 45 of every 65 pleasure guests. It is true.\n\nStatement 3: 70 percent to 30 percent is 7 to 3. It is true."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out from the table in code."
+   }
+  },
+  {
+   "id": "gmat-di4-funnel-1",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.table_analysis",
+   "skills": [
+    "share of which group"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "r1",
+      "label": "The campaign that the most people received is also the one that the most people opened."
+     },
+     {
+      "id": "r2",
+      "label": "Drift had both the highest percent of buyers among those who clicked and the most buyers."
+     },
+     {
+      "id": "r3",
+      "label": "In every campaign, at least half of those who opened the message clicked a link."
+     }
+    ]
+   },
+   "stem": "For each of the following statements, select *True* if the table shows that it is true. Otherwise select *False*.",
+   "passage": "gmat-di4-funnel",
+   "choices": [
+    {
+     "id": "T",
+     "text": "True"
+    },
+    {
+     "id": "F",
+     "text": "False"
+    }
+   ],
+   "key": {
+    "r1": "F",
+    "r2": "T",
+    "r3": "T"
+   },
+   "explanation": {
+    "key_step": "For each statement, find which column or which fraction it is about.",
+    "trap": "The last statement says \"at least half\", so exactly half still counts.",
+    "full": "Statement 1: Crest went to the most people, 3,000, but Echo was opened by the most, 1,600. It is false.\n\nStatement 2: Half of Drift's clickers bought, and 540 is the greatest number of buyers. It is true.\n\nStatement 3: The lowest share is Echo's, 800 of 1,600, which is exactly half. It is true."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out from the table in code."
+   }
+  },
+  {
+   "id": "gmat-di4-funnel-2",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.table_analysis",
+   "skills": [
+    "chain of percents"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "r1",
+      "label": "Crest had the lowest percent of buyers among those who received it."
+     },
+     {
+      "id": "r2",
+      "label": "If Echo had kept its share of clicks and buyers but been opened by everyone who received it, it would have had 300 buyers."
+     },
+     {
+      "id": "r3",
+      "label": "Of all the people who bought, more than one-third bought after the Drift campaign. (Nobody bought twice.)"
+     }
+    ]
+   },
+   "stem": "For each of the following statements, select *True* if the table shows that it is true. Otherwise select *False*.",
+   "passage": "gmat-di4-funnel",
+   "choices": [
+    {
+     "id": "T",
+     "text": "True"
+    },
+    {
+     "id": "F",
+     "text": "False"
+    }
+   ],
+   "key": {
+    "r1": "T",
+    "r2": "F",
+    "r3": "T"
+   },
+   "explanation": {
+    "key_step": "Follow the chain from received to bought, one step at a time.",
+    "trap": "A higher open rate lifts every later number by the same factor, 1.25 here.",
+    "full": "Statement 1: 150 of 3,000 is 5 percent. Echo is next with 10 percent. It is true.\n\nStatement 2: 200 of 1,600 openers bought, or 12.5 percent. 12.5 percent of 2,000 is 250. It is false.\n\nStatement 3: 540 of 1,550 is about 35 percent. It is true."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out from the table in code."
+   }
+  },
+  {
+   "id": "gmat-di4-tank-1",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.graphics",
+   "subtype": "bars_lines",
+   "skills": [
+    "flow in and out"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "blanks",
+    "slots": [
+     {
+      "id": "i",
+      "choices": [
+       {
+        "id": "A",
+        "text": "0"
+       },
+       {
+        "id": "B",
+        "text": "1"
+       },
+       {
+        "id": "C",
+        "text": "2"
+       },
+       {
+        "id": "D",
+        "text": "3"
+       }
+      ]
+     },
+     {
+      "id": "ii",
+      "choices": [
+       {
+        "id": "A",
+        "text": "20"
+       },
+       {
+        "id": "B",
+        "text": "40"
+       },
+       {
+        "id": "C",
+        "text": "60"
+       },
+       {
+        "id": "D",
+        "text": "90"
+       }
+      ]
+     }
+    ]
+   },
+   "stem": "Complete each statement with the choice that fits the graph.\n\nThe number of one-hour periods in which no water was drawn off was {{i}}.\n\nFrom 10 a.m. to 11 a.m., the amount drawn off was {{ii}} liters.",
+   "passage": "gmat-di4-tank",
+   "key": {
+    "i": "C",
+    "ii": "C"
+   },
+   "explanation": {
+    "key_step": "With 20 liters flowing in, a rise of 20 means that nothing was drawn off.",
+    "trap": "A flat line does not mean that nothing happened. From 11 to 12, 20 liters were drawn off.",
+    "full": "The amount rose by 20 from 8 to 9 and from 1 to 2. From 10 to 11 it fell by 40 while 20 flowed in, so 60 were drawn off."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out from the data behind the graph in code."
+   }
+  },
+  {
+   "id": "gmat-di4-tank-2",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.graphics",
+   "subtype": "bars_lines",
+   "skills": [
+    "balance"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "blanks",
+    "slots": [
+     {
+      "id": "i",
+      "choices": [
+       {
+        "id": "A",
+        "text": "40"
+       },
+       {
+        "id": "B",
+        "text": "120"
+       },
+       {
+        "id": "C",
+        "text": "160"
+       },
+       {
+        "id": "D",
+        "text": "200"
+       }
+      ]
+     },
+     {
+      "id": "ii",
+      "choices": [
+       {
+        "id": "A",
+        "text": "less than"
+       },
+       {
+        "id": "B",
+        "text": "equal to"
+       },
+       {
+        "id": "C",
+        "text": "greater than"
+       }
+      ]
+     }
+    ]
+   },
+   "stem": "Complete each statement with the choice that fits the graph.\n\nFrom 8 a.m. to 2 p.m., the total amount drawn off was {{i}} liters.\n\nIn percent, the fall from 12 noon to 1 p.m. was {{ii}} the fall from 10 a.m. to 11 a.m.",
+   "passage": "gmat-di4-tank",
+   "key": {
+    "i": "C",
+    "ii": "C"
+   },
+   "explanation": {
+    "key_step": "Start amount + inflow − final amount = amount drawn off.",
+    "trap": "The fall of 40 liters is larger than the fall of 30, but it starts from more.",
+    "full": "$120 + 6 \\times 20 - 80 = 160$. $\\frac{30}{90} \\approx 33$ percent, and $\\frac{40}{130} \\approx 31$ percent."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out from the data behind the graph in code."
+   }
+  },
+  {
+   "id": "gmat-di4-members-1",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.graphics",
+   "subtype": "bars_lines",
+   "skills": [
+    "percent increase"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "blanks",
+    "slots": [
+     {
+      "id": "i",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Under 25"
+       },
+       {
+        "id": "B",
+        "text": "25 to 34"
+       },
+       {
+        "id": "C",
+        "text": "35 to 49"
+       },
+       {
+        "id": "D",
+        "text": "50 and over"
+       }
+      ]
+     },
+     {
+      "id": "ii",
+      "choices": [
+       {
+        "id": "A",
+        "text": "30"
+       },
+       {
+        "id": "B",
+        "text": "40"
+       },
+       {
+        "id": "C",
+        "text": "45"
+       },
+       {
+        "id": "D",
+        "text": "60"
+       }
+      ]
+     }
+    ]
+   },
+   "stem": "Complete each statement with the choice that fits the graph.\n\nThe age group with the greatest percent increase was {{i}}.\n\nIn 2025, members aged 35 or over were {{ii}} percent of all members.",
+   "passage": "gmat-di4-members",
+   "key": {
+    "i": "D",
+    "ii": "C"
+   },
+   "explanation": {
+    "key_step": "Divide each rise by the 2023 bar.",
+    "trap": "Three groups grew by 30 members, so amounts alone do not decide it.",
+    "full": "50 and over doubled, from 30 to 60. In 2025 the gym had 400 members, and $120 + 60 = 180$ were 35 or over: 45 percent."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out from the data behind the graph in code."
+   }
+  },
+  {
+   "id": "gmat-di4-members-2",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.graphics",
+   "subtype": "bars_lines",
+   "skills": [
+    "median from a graph"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "blanks",
+    "slots": [
+     {
+      "id": "i",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Under 25"
+       },
+       {
+        "id": "B",
+        "text": "25 to 34"
+       },
+       {
+        "id": "C",
+        "text": "35 to 49"
+       },
+       {
+        "id": "D",
+        "text": "50 and over"
+       }
+      ]
+     },
+     {
+      "id": "ii",
+      "choices": [
+       {
+        "id": "A",
+        "text": "rose by 10 points"
+       },
+       {
+        "id": "B",
+        "text": "stayed the same"
+       },
+       {
+        "id": "C",
+        "text": "fell by 7.5 points"
+       },
+       {
+        "id": "D",
+        "text": "fell by 10 points"
+       }
+      ]
+     }
+    ]
+   },
+   "stem": "Complete each statement with the choice that fits the graph.\n\nThe median age of the members at the end of 2023 fell in the group {{i}}.\n\nFrom 2023 to 2025, the share of members aged 25 to 34 {{ii}}.",
+   "passage": "gmat-di4-members",
+   "key": {
+    "i": "B",
+    "ii": "C"
+   },
+   "explanation": {
+    "key_step": "Count up through the groups to the middle member.",
+    "trap": "The number aged 25 to 34 rose, but the whole grew faster.",
+    "full": "In 2023 there were 300 members, so the middle is between the 150th and 151st. The first 60 are under 25 and the next 120 are 25 to 34. The share went from $\\frac{120}{300} = 40$ percent to $\\frac{130}{400} = 32.5$ percent."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out from the data behind the graph in code."
+   }
+  }
+ ]
+}

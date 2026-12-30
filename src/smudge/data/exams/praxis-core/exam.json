@@ -1,0 +1,175 @@
+{
+  "id": "praxis-core",
+  "name": "Praxis Core",
+  "full_name": "Praxis Core Academic Skills for Educators (5713, 5723, 5733)",
+  "group": "Other",
+  "aliases": [
+    "praxis",
+    "teacher certification",
+    "teaching",
+    "5752",
+    "5713",
+    "5723",
+    "5733",
+    "ets"
+  ],
+  "status": "outline",
+  "edition": {
+    "year": "2026-2027",
+    "checked": "2026-12-22"
+  },
+  "body": {
+    "name": "ETS",
+    "url": "https://praxis.ets.org"
+  },
+  "knowledge": true,
+  "scale": {
+    "kind": "points",
+    "min": 100,
+    "max": 200,
+    "unit": "scaled score for each test, in steps of 2",
+    "shown": "Each of the three tests is scored 100 to 200. Your state or program sets the score you need. This app shows only your own accuracy and never turns it into a Praxis score.",
+    "scored_questions": 154
+  },
+  "sections": [
+    {
+      "id": "reading",
+      "name": "Reading (5713)",
+      "short": "Reading",
+      "scored_sections": 1,
+      "questions_per_section": 56,
+      "scored_questions_per_test": 56,
+      "minutes": 85,
+      "seconds_per_question": 91,
+      "blocks": [
+        {
+          "name": "Reading (5713)",
+          "questions": 56,
+          "minutes": 85
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Writing questions (5723)",
+      "short": "Writing",
+      "scored_sections": 1,
+      "questions_per_section": 40,
+      "scored_questions_per_test": 40,
+      "minutes": 40,
+      "seconds_per_question": 60,
+      "blocks": [
+        {
+          "name": "Writing questions (5723)",
+          "questions": 40,
+          "minutes": 40
+        }
+      ]
+    },
+    {
+      "id": "essays",
+      "name": "Writing essays (5723)",
+      "short": "Essays",
+      "scored_sections": 2,
+      "questions_per_section": 1,
+      "scored_questions_per_test": 2,
+      "minutes": 30,
+      "seconds_per_question": 1800,
+      "blocks": [
+        {
+          "name": "Writing essays (5723)",
+          "questions": 1,
+          "minutes": 30
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "name": "Mathematics (5733)",
+      "short": "Math",
+      "scored_sections": 1,
+      "questions_per_section": 56,
+      "scored_questions_per_test": 56,
+      "minutes": 90,
+      "seconds_per_question": 96,
+      "blocks": [
+        {
+          "name": "Mathematics (5733)",
+          "questions": 56,
+          "minutes": 90
+        }
+      ],
+      "tools": [
+        "calculator"
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Reading (5713)",
+      "minutes": 85
+    },
+    {
+      "kind": "section",
+      "label": "Writing questions (5723)",
+      "minutes": 40
+    },
+    {
+      "kind": "section",
+      "label": "Writing essays (5723) 1",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Writing essays (5723) 2",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Mathematics (5733)",
+      "minutes": 90
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, one answer",
+      "here": "yes"
+    },
+    {
+      "name": "Select one or more",
+      "here": "yes"
+    },
+    {
+      "name": "Type in a number",
+      "here": "yes"
+    },
+    {
+      "name": "Essays",
+      "share": "two 30-minute essays",
+      "here": "no",
+      "note": "This app cannot grade writing."
+    }
+  ],
+  "missing": [
+    "There are no Smudge questions for this exam yet. This is the outline only: log practice you do elsewhere.",
+    "The two writing essays cannot be practiced here.",
+    "The three tests can be taken together (5752) or one at a time, and each has its own score."
+  ],
+  "links": [
+    {
+      "name": "Study companions",
+      "what": "Free official guides with sample questions",
+      "url": "https://www.ets.org/pdfs/praxis/5713.pdf",
+      "free": true
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 90
+}

@@ -1,0 +1,4351 @@
+{
+ "format": 1,
+ "pack": "act-quant-algebra",
+ "exam": "act",
+ "title": "Algebra",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear",
+   "skills": [
+    "slope between two points"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the slope of the line through the points $(-7, 5)$ and $(2, -1)$ in the standard $(x, y)$ coordinate plane?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Change in $y$ over change in $x$: $\\frac{-1 - 5}{2 - (-7)}$.",
+    "trap": "Subtract in the same order in both places.",
+    "full": "$\\frac{-6}{9}$ $= -\\frac{2}{3}$.",
+    "per_choice": {
+     "B": "Puts the change in $x$ on top.",
+     "C": "The change in $y$ only.",
+     "D": "Loses a minus sign in the bottom."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the slope formula, then checked by searching for the fraction that fits."
+   },
+   "family": "t:act-slope-of-two-points",
+   "variant": "14",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-\\frac{2}{3}$"
+    },
+    {
+     "id": "B",
+     "text": "$-\\frac{3}{2}$"
+    },
+    {
+     "id": "C",
+     "text": "$-6$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{6}{5}$"
+    }
+   ],
+   "id": "act-slope-of-two-points-b213e64b"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear",
+   "skills": [
+    "slope between two points"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the slope of the line through the points $(6, -3)$ and $(-3, 9)$ in the standard $(x, y)$ coordinate plane?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Change in $y$ over change in $x$: $\\frac{9 - (-3)}{-3 - 6}$.",
+    "trap": "Subtract in the same order in both places.",
+    "full": "$\\frac{12}{-9}$ $= -\\frac{4}{3}$.",
+    "per_choice": {
+     "A": "The change in $y$ only.",
+     "B": "Loses a minus sign in the bottom.",
+     "D": "The slope of a perpendicular line."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the slope formula, then checked by searching for the fraction that fits."
+   },
+   "family": "t:act-slope-of-two-points",
+   "variant": "16",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$12$"
+    },
+    {
+     "id": "B",
+     "text": "$4$"
+    },
+    {
+     "id": "C",
+     "text": "$-\\frac{4}{3}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{3}{4}$"
+    }
+   ],
+   "id": "act-slope-of-two-points-3f9a0956"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear",
+   "skills": [
+    "slope between two points"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the slope of the line through the points $(-9, -7)$ and $(-6, 6)$ in the standard $(x, y)$ coordinate plane?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Change in $y$ over change in $x$: $\\frac{6 - (-7)}{-6 - (-9)}$.",
+    "trap": "Subtract in the same order in both places.",
+    "full": "$\\frac{13}{3}$.",
+    "per_choice": {
+     "A": "The change in $y$ only.",
+     "B": "Puts the change in $x$ on top.",
+     "C": "Adds the coordinates instead of subtracting."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the slope formula, then checked by searching for the fraction that fits."
+   },
+   "family": "t:act-slope-of-two-points",
+   "variant": "18",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$13$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{3}{13}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{1}{15}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{13}{3}$"
+    }
+   ],
+   "id": "act-slope-of-two-points-07824236"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "when two plans cost the same"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Ace Kayak Rental charges a \\$10 fee plus \\$23 per hour. Bay Kayak Rental charges a \\$70 fee plus \\$8 per hour. For how many hours is the total cost the same?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Set the costs equal: $10 + 23n = 70 + 8n$.",
+    "trap": "Subtract the smaller rate from the larger one. The gap closes by \\$15 each hour.",
+    "full": "The fees differ by \\$60, and that gap closes by \\$15 per hour. 60 ÷ 15 = 4.",
+    "per_choice": {
+     "B": "An arithmetic slip.",
+     "C": "The difference in the price per hour.",
+     "D": "The difference in the fees."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Set the costs equal, then checked by adding one at a time."
+   },
+   "family": "t:act-plans-cost-the-same",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "15"
+    },
+    {
+     "id": "D",
+     "text": "60"
+    }
+   ],
+   "id": "act-plans-cost-the-same-6405b224"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "when two plans cost the same"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Ace Kayak Rental charges a \\$25 fee plus \\$24 per hour. Bay Kayak Rental charges a \\$130 fee plus \\$19 per hour. For how many hours is the total cost the same?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Set the costs equal: $25 + 24n = 130 + 19n$.",
+    "trap": "Subtract the smaller rate from the larger one. The gap closes by \\$5 each hour.",
+    "full": "The fees differ by \\$105, and that gap closes by \\$5 per hour. 105 ÷ 5 = 21.",
+    "per_choice": {
+     "A": "The difference in the price per hour.",
+     "C": "An arithmetic slip of 1.",
+     "D": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Set the costs equal, then checked by adding one at a time."
+   },
+   "family": "t:act-plans-cost-the-same",
+   "variant": "11",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "text": "21"
+    },
+    {
+     "id": "C",
+     "text": "22"
+    },
+    {
+     "id": "D",
+     "text": "23"
+    }
+   ],
+   "id": "act-plans-cost-the-same-137366c0"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "when two plans cost the same"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Riverside Gym charges a \\$25 fee plus \\$20 per month. Summit Gym charges a \\$135 fee plus \\$19 per month. For how many months is the total cost the same?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Set the costs equal: $25 + 20n = 135 + 19n$.",
+    "trap": "Subtract the smaller rate from the larger one. The gap closes by \\$1 each month.",
+    "full": "The fees differ by \\$110, and that gap closes by \\$1 per month. 110 ÷ 1 = 110.",
+    "per_choice": {
+     "A": "An arithmetic slip.",
+     "B": "An arithmetic slip of 1.",
+     "D": "An arithmetic slip of 1."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Set the costs equal, then checked by adding one at a time."
+   },
+   "family": "t:act-plans-cost-the-same",
+   "variant": "14",
+   "choices": [
+    {
+     "id": "A",
+     "text": "108"
+    },
+    {
+     "id": "B",
+     "text": "109"
+    },
+    {
+     "id": "C",
+     "text": "110"
+    },
+    {
+     "id": "D",
+     "text": "111"
+    }
+   ],
+   "id": "act-plans-cost-the-same-d6cea649"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "factor, then read the roots"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the larger of the 2 solutions to $x^2 = 15x - 56$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Move everything to one side: $(x - 7)(x - 8) = 0$.",
+    "trap": "Bring all the terms to one side before you factor, and watch the signs as they cross.",
+    "full": "$x^2 - 15x + 56 = 0$ gives $x = 7$ or $x = 8$.",
+    "per_choice": {
+     "B": "An arithmetic slip of 1.",
+     "C": "An arithmetic slip.",
+     "D": "The sum of the solutions."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored, then checked every integer from -40 to 40."
+   },
+   "family": "t:act-larger-root",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8"
+    },
+    {
+     "id": "B",
+     "text": "9"
+    },
+    {
+     "id": "C",
+     "text": "10"
+    },
+    {
+     "id": "D",
+     "text": "15"
+    }
+   ],
+   "id": "act-larger-root-4c461372"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "factor, then read the roots"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the larger of the 2 solutions to $x^2 = -8x - 12$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Move everything to one side: $(x + 2)(x + 6) = 0$.",
+    "trap": "Bring all the terms to one side before you factor, and watch the signs as they cross.",
+    "full": "$x^2 + 8x + 12 = 0$ gives $x = -2$ or $x = -6$.",
+    "per_choice": {
+     "A": "The sum of the solutions.",
+     "C": "An arithmetic slip of 1.",
+     "D": "Has the wrong sign. A factor of $x - a$ gives a solution of $a$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored, then checked every integer from -40 to 40."
+   },
+   "family": "t:act-larger-root",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-8$"
+    },
+    {
+     "id": "B",
+     "text": "$-2$"
+    },
+    {
+     "id": "C",
+     "text": "$-1$"
+    },
+    {
+     "id": "D",
+     "text": "6"
+    }
+   ],
+   "id": "act-larger-root-4c0942d4"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "factor, then read the roots"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the larger of the 2 solutions to $x^2 = -9x - 20$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Move everything to one side: $(x + 5)(x + 4) = 0$.",
+    "trap": "Bring all the terms to one side before you factor, and watch the signs as they cross.",
+    "full": "$x^2 + 9x + 20 = 0$ gives $x = -5$ or $x = -4$.",
+    "per_choice": {
+     "A": "The sum of the solutions.",
+     "B": "An arithmetic slip.",
+     "C": "The smaller solution."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored, then checked every integer from -40 to 40."
+   },
+   "family": "t:act-larger-root",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-9$"
+    },
+    {
+     "id": "B",
+     "text": "$-6$"
+    },
+    {
+     "id": "C",
+     "text": "$-5$"
+    },
+    {
+     "id": "D",
+     "text": "$-4$"
+    }
+   ],
+   "id": "act-larger-root-f1b8656f"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "solve an inequality"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which of the following describes all solutions of $2x - 2 \\ge 7x + 38$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Collect terms: $-5x \\ge 40$.",
+    "trap": "Dividing both sides by a negative number reverses the inequality sign.",
+    "full": "Divide by $-5$ and flip the sign: $x \\le -8$. Test $x = 0$ in the original to be sure.",
+    "per_choice": {
+     "A": "Forgets to divide by 5.",
+     "B": "Has the wrong direction and the wrong sign.",
+     "C": "Forgets to flip the sign when dividing by a negative number."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved it, then checked every integer from -60 to 60."
+   },
+   "family": "t:act-solve-inequality",
+   "variant": "21",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x \\le -40$"
+    },
+    {
+     "id": "B",
+     "text": "$x \\ge 8$"
+    },
+    {
+     "id": "C",
+     "text": "$x \\ge -8$"
+    },
+    {
+     "id": "D",
+     "text": "$x \\le -8$"
+    }
+   ],
+   "id": "act-solve-inequality-d821b9fc"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "solve an inequality"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which of the following describes all solutions of $3x - 6 \\ge 5x - 22$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Collect terms: $-2x \\ge -16$.",
+    "trap": "Dividing both sides by a negative number reverses the inequality sign.",
+    "full": "Divide by $-2$ and flip the sign: $x \\le 8$. Test $x = 0$ in the original to be sure.",
+    "per_choice": {
+     "B": "Forgets to divide by 2.",
+     "C": "Has the right direction but the wrong sign.",
+     "D": "Forgets to flip the sign when dividing by a negative number."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved it, then checked every integer from -60 to 60."
+   },
+   "family": "t:act-solve-inequality",
+   "variant": "22",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x \\le 8$"
+    },
+    {
+     "id": "B",
+     "text": "$x \\le 16$"
+    },
+    {
+     "id": "C",
+     "text": "$x \\le -8$"
+    },
+    {
+     "id": "D",
+     "text": "$x \\ge 8$"
+    }
+   ],
+   "id": "act-solve-inequality-ce71f5fa"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "solve an inequality"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which of the following describes all solutions of $6x + 12 \\le 8x + 2$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Collect terms: $-2x \\le -10$.",
+    "trap": "Dividing both sides by a negative number reverses the inequality sign.",
+    "full": "Divide by $-2$ and flip the sign: $x \\ge 5$. Test $x = 0$ in the original to be sure.",
+    "per_choice": {
+     "A": "Forgets to flip the sign when dividing by a negative number.",
+     "B": "Has the right direction but the wrong sign.",
+     "C": "Has the wrong direction and the wrong sign."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved it, then checked every integer from -60 to 60."
+   },
+   "family": "t:act-solve-inequality",
+   "variant": "31",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x \\le 5$"
+    },
+    {
+     "id": "B",
+     "text": "$x \\ge -5$"
+    },
+    {
+     "id": "C",
+     "text": "$x \\le -5$"
+    },
+    {
+     "id": "D",
+     "text": "$x \\ge 5$"
+    }
+   ],
+   "id": "act-solve-inequality-f339c075"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear",
+   "skills": [
+    "a sum of consecutive or related parts"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A rope 105 feet long is cut into 3 pieces. The second piece is 2 times as long as the first, and the third is 9 feet longer than the first. How long, in feet, is the shortest piece?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Call the first piece $x$: $x + 2x + (x + 9) = 105$.",
+    "trap": "Solving gives the first piece. Check whether the question wants that one.",
+    "full": "$4x = 96$, so $x = 24$. The pieces are 24, 48 and 33.",
+    "per_choice": {
+     "A": "The length of the second piece.",
+     "B": "Leaves out one of the pieces.",
+     "C": "An arithmetic slip of 1."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for the first piece, then checked every whole-number length."
+   },
+   "family": "t:act-cut-into-pieces",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "48"
+    },
+    {
+     "id": "B",
+     "text": "32"
+    },
+    {
+     "id": "C",
+     "text": "25"
+    },
+    {
+     "id": "D",
+     "text": "24"
+    }
+   ],
+   "id": "act-cut-into-pieces-a366e502"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear",
+   "skills": [
+    "a sum of consecutive or related parts"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A board 53 inches long is cut into 3 pieces. The second piece is 3 times as long as the first, and the third is 8 inches longer than the first. How long, in inches, is the longest piece?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Call the first piece $x$: $x + 3x + (x + 8) = 53$.",
+    "trap": "Solving gives the first piece. Check whether the question wants that one.",
+    "full": "$5x = 45$, so $x = 9$. The pieces are 9, 27 and 17.",
+    "per_choice": {
+     "A": "An arithmetic slip.",
+     "B": "An arithmetic slip of 1.",
+     "D": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for the first piece, then checked every whole-number length."
+   },
+   "family": "t:act-cut-into-pieces",
+   "variant": "10",
+   "choices": [
+    {
+     "id": "A",
+     "text": "25"
+    },
+    {
+     "id": "B",
+     "text": "26"
+    },
+    {
+     "id": "C",
+     "text": "27"
+    },
+    {
+     "id": "D",
+     "text": "29"
+    }
+   ],
+   "id": "act-cut-into-pieces-89162d38"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear",
+   "skills": [
+    "a sum of consecutive or related parts"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A rope 30 feet long is cut into 3 pieces. The second piece is 2 times as long as the first, and the third is 10 feet longer than the first. How long, in feet, is the longest piece?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Call the first piece $x$: $x + 2x + (x + 10) = 30$.",
+    "trap": "Solving gives the first piece. Check whether the question wants that one.",
+    "full": "$4x = 20$, so $x = 5$. The pieces are 5, 10 and 15.",
+    "per_choice": {
+     "B": "An arithmetic slip of 1.",
+     "C": "An arithmetic slip.",
+     "D": "The length of the second piece."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for the first piece, then checked every whole-number length."
+   },
+   "family": "t:act-cut-into-pieces",
+   "variant": "11",
+   "choices": [
+    {
+     "id": "A",
+     "text": "15"
+    },
+    {
+     "id": "B",
+     "text": "14"
+    },
+    {
+     "id": "C",
+     "text": "13"
+    },
+    {
+     "id": "D",
+     "text": "10"
+    }
+   ],
+   "id": "act-cut-into-pieces-490d274c"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear",
+   "skills": [
+    "solve an equation with a fraction"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $\\frac{5}{6}x + 5 = 25$, then $x =$ ?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Subtract 5 first: $\\frac{5}{6}x = 20$.",
+    "trap": "To undo $\\frac{5}{6}$, multiply by $\\frac{6}{5}$.",
+    "full": "$x = 20 \\times \\frac{6}{5} = 24$.",
+    "per_choice": {
+     "A": "Stops before dividing by $\\frac{5}{6}$.",
+     "C": "Moves the 5 with the wrong sign.",
+     "D": "Multiplies by 6 but forgets to divide by 5."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved it, then tried every whole number."
+   },
+   "family": "t:act-fraction-in-front",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20"
+    },
+    {
+     "id": "B",
+     "text": "24"
+    },
+    {
+     "id": "C",
+     "text": "36"
+    },
+    {
+     "id": "D",
+     "text": "120"
+    }
+   ],
+   "id": "act-fraction-in-front-8e8eaefc"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear",
+   "skills": [
+    "solve an equation with a fraction"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $\\frac{5}{6}x + 3 = 43$, then $x =$ ?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Subtract 3 first: $\\frac{5}{6}x = 40$.",
+    "trap": "To undo $\\frac{5}{6}$, multiply by $\\frac{6}{5}$.",
+    "full": "$x = 40 \\times \\frac{6}{5} = 48$.",
+    "per_choice": {
+     "A": "Divides by 5 but forgets to multiply by 6.",
+     "B": "Stops before dividing by $\\frac{5}{6}$.",
+     "D": "Multiplies by 6 but forgets to divide by 5."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved it, then tried every whole number."
+   },
+   "family": "t:act-fraction-in-front",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8"
+    },
+    {
+     "id": "B",
+     "text": "40"
+    },
+    {
+     "id": "C",
+     "text": "48"
+    },
+    {
+     "id": "D",
+     "text": "240"
+    }
+   ],
+   "id": "act-fraction-in-front-20b97508"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear",
+   "skills": [
+    "solve an equation with a fraction"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $\\frac{2}{5}x + 2 = 18$, then $x =$ ?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Subtract 2 first: $\\frac{2}{5}x = 16$.",
+    "trap": "To undo $\\frac{2}{5}$, multiply by $\\frac{5}{2}$.",
+    "full": "$x = 16 \\times \\frac{5}{2} = 40$.",
+    "per_choice": {
+     "A": "Divides by 2 but forgets to multiply by 5.",
+     "C": "Moves the 2 with the wrong sign.",
+     "D": "Multiplies by 5 but forgets to divide by 2."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved it, then tried every whole number."
+   },
+   "family": "t:act-fraction-in-front",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8"
+    },
+    {
+     "id": "B",
+     "text": "40"
+    },
+    {
+     "id": "C",
+     "text": "50"
+    },
+    {
+     "id": "D",
+     "text": "80"
+    }
+   ],
+   "id": "act-fraction-in-front-e6f7c758"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "an absolute value inequality is a distance"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which of the following describes all real values of $x$ for which $|x + 1| < 8$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "$|x + 1|$ is the distance from $x$ to $-1$.",
+    "trap": "Less than a distance gives one interval. Greater than a distance gives two pieces.",
+    "full": "The distance is less than 8. 8 below $-1$ is $-9$, and 8 above is $7$. So the answer is $-9 < x < 7$.",
+    "per_choice": {
+     "A": "Leaves out the 1.",
+     "C": "Solves only the case where the inside is positive.",
+     "D": "Has the wrong sign on the center."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used distance, then tested the whole numbers from −60 to 60."
+   },
+   "family": "t:act-distance-from-a-center",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-8 < x < 8$"
+    },
+    {
+     "id": "B",
+     "text": "$-9 < x < 7$"
+    },
+    {
+     "id": "C",
+     "text": "$x < 7$"
+    },
+    {
+     "id": "D",
+     "text": "$-7 < x < 9$"
+    }
+   ],
+   "id": "act-distance-from-a-center-ee41682a"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "an absolute value inequality is a distance"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which of the following describes all real values of $x$ for which $|x - 4| < 2$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "$|x - 4|$ is the distance from $x$ to $4$.",
+    "trap": "Less than a distance gives one interval. Greater than a distance gives two pieces.",
+    "full": "The distance is less than 2. 2 below $4$ is $2$, and 2 above is $6$. So the answer is $2 < x < 6$.",
+    "per_choice": {
+     "A": "Has the wrong sign on the center.",
+     "B": "Solves only the case where the inside is positive.",
+     "D": "Leaves out the 4."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used distance, then tested the whole numbers from −60 to 60."
+   },
+   "family": "t:act-distance-from-a-center",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-6 < x < -2$"
+    },
+    {
+     "id": "B",
+     "text": "$x < 6$"
+    },
+    {
+     "id": "C",
+     "text": "$2 < x < 6$"
+    },
+    {
+     "id": "D",
+     "text": "$-2 < x < 2$"
+    }
+   ],
+   "id": "act-distance-from-a-center-761e7df3"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "an absolute value inequality is a distance"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which of the following describes all real values of $x$ for which $|x - 3| < 4$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "$|x - 3|$ is the distance from $x$ to $3$.",
+    "trap": "Less than a distance gives one interval. Greater than a distance gives two pieces.",
+    "full": "The distance is less than 4. 4 below $3$ is $-1$, and 4 above is $7$. So the answer is $-1 < x < 7$.",
+    "per_choice": {
+     "A": "Leaves out the 3.",
+     "B": "Has the wrong sign on the center.",
+     "D": "These values are more than 4 from 3."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used distance, then tested the whole numbers from −60 to 60."
+   },
+   "family": "t:act-distance-from-a-center",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-4 < x < 4$"
+    },
+    {
+     "id": "B",
+     "text": "$-7 < x < 1$"
+    },
+    {
+     "id": "C",
+     "text": "$-1 < x < 7$"
+    },
+    {
+     "id": "D",
+     "text": "$x < -1$ or $x > 7$"
+    }
+   ],
+   "id": "act-distance-from-a-center-3eda0186"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "make a fraction as large as possible"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Given that $7 \\le x \\le 23$ and $3 \\le y \\le 7$, what is the greatest possible value of $\\frac{x}{y}$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "A fraction is greatest when its top is as large as possible and its bottom is as small as possible.",
+    "trap": "The top and the bottom pull in opposite directions.",
+    "full": "Use $x = 23$ and $y = 3$: $\\frac{23}{3}$.",
+    "per_choice": {
+     "A": "Divides the lengths of the two intervals.",
+     "B": "Uses the least value of both. A smaller bottom makes the fraction greater.",
+     "C": "Uses the greatest value of both. A greater bottom makes the fraction smaller."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Chose the ends, then checked every pair of whole numbers."
+   },
+   "family": "t:act-largest-possible-quotient",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$4$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{7}{3}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{23}{7}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{23}{3}$"
+    }
+   ],
+   "id": "act-largest-possible-quotient-04c641d2"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "make a fraction as large as possible"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Given that $8 \\le x \\le 20$ and $4 \\le y \\le 9$, what is the greatest possible value of $\\frac{x}{y}$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "A fraction is greatest when its top is as large as possible and its bottom is as small as possible.",
+    "trap": "The top and the bottom pull in opposite directions.",
+    "full": "Use $x = 20$ and $y = 4$: $5$.",
+    "per_choice": {
+     "A": "Uses the greatest value of both. A greater bottom makes the fraction smaller.",
+     "C": "Uses the least value of both. A smaller bottom makes the fraction greater.",
+     "D": "Divides the lengths of the two intervals."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Chose the ends, then checked every pair of whole numbers."
+   },
+   "family": "t:act-largest-possible-quotient",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{20}{9}$"
+    },
+    {
+     "id": "B",
+     "text": "$5$"
+    },
+    {
+     "id": "C",
+     "text": "$2$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{12}{5}$"
+    }
+   ],
+   "id": "act-largest-possible-quotient-8a6112d1"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "make a fraction as large as possible"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Given that $7 \\le x \\le 10$ and $4 \\le y \\le 9$, what is the greatest possible value of $\\frac{x}{y}$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "A fraction is greatest when its top is as large as possible and its bottom is as small as possible.",
+    "trap": "The top and the bottom pull in opposite directions.",
+    "full": "Use $x = 10$ and $y = 4$: $\\frac{5}{2}$.",
+    "per_choice": {
+     "B": "Divides the lengths of the two intervals.",
+     "C": "Uses the greatest value of both. A greater bottom makes the fraction smaller.",
+     "D": "Uses the least value of both. A smaller bottom makes the fraction greater."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Chose the ends, then checked every pair of whole numbers."
+   },
+   "family": "t:act-largest-possible-quotient",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{5}{2}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{3}{5}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{10}{9}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{7}{4}$"
+    }
+   ],
+   "id": "act-largest-possible-quotient-a2b4ae5f"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "where a line and a parabola meet"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graphs of $y = x^2 + 7x + 19$ and $y = -x + 4$ intersect at one of the following $(x, y)$ points. Which one?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Set the two expressions equal: $x^2 + 8x + 15 = 0$.",
+    "trap": "The point has to satisfy both equations. Several choices satisfy only one.",
+    "full": "The solutions are $x = -5$ and $x = -3$. For $x = -5$, the line gives $y = -(-5) + 4 = 9$.",
+    "per_choice": {
+     "A": "Swaps the coordinates.",
+     "B": "Has the right $x$-value, but not the right $y$-value.",
+     "D": "This point is on the line only. It has the wrong sign on $x$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for x, then tested every choice in both equations."
+   },
+   "family": "t:act-meeting-points",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(9, -5)$"
+    },
+    {
+     "id": "B",
+     "text": "$(-5, 19)$"
+    },
+    {
+     "id": "C",
+     "text": "$(-5, 9)$"
+    },
+    {
+     "id": "D",
+     "text": "$(5, -1)$"
+    }
+   ],
+   "id": "act-meeting-points-d440cfb4"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "where a line and a parabola meet"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graphs of $y = x^2 + 11x + 16$ and $y = 4x + 6$ intersect at one of the following $(x, y)$ points. Which one?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Set the two expressions equal: $x^2 + 7x + 10 = 0$.",
+    "trap": "The point has to satisfy both equations. Several choices satisfy only one.",
+    "full": "The solutions are $x = -5$ and $x = -2$. For $x = -2$, the line gives $y = 4(-2) + 6 = -2$.",
+    "per_choice": {
+     "A": "This point is on the line only. It has the wrong sign on $x$.",
+     "C": "This point is on the parabola only.",
+     "D": "This is where the parabola crosses the $y$-axis."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for x, then tested every choice in both equations."
+   },
+   "family": "t:act-meeting-points",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(2, 14)$"
+    },
+    {
+     "id": "B",
+     "text": "$(-2, -2)$"
+    },
+    {
+     "id": "C",
+     "text": "$(5, 96)$"
+    },
+    {
+     "id": "D",
+     "text": "$(0, 16)$"
+    }
+   ],
+   "id": "act-meeting-points-a07da6eb"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "where a line and a parabola meet"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graphs of $y = x^2 - 6x + 1$ and $y = -2x - 2$ intersect at one of the following $(x, y)$ points. Which one?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Set the two expressions equal: $x^2 - 4x + 3 = 0$.",
+    "trap": "The point has to satisfy both equations. Several choices satisfy only one.",
+    "full": "The solutions are $x = 1$ and $x = 3$. For $x = 3$, the line gives $y = -2(3) - 2 = -8$.",
+    "per_choice": {
+     "A": "This point is on the line only. It has the wrong sign on $x$.",
+     "B": "Swaps the coordinates.",
+     "C": "This is where the parabola crosses the $y$-axis."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for x, then tested every choice in both equations."
+   },
+   "family": "t:act-meeting-points",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(-3, 4)$"
+    },
+    {
+     "id": "B",
+     "text": "$(-8, 3)$"
+    },
+    {
+     "id": "C",
+     "text": "$(0, 1)$"
+    },
+    {
+     "id": "D",
+     "text": "$(3, -8)$"
+    }
+   ],
+   "id": "act-meeting-points-8a6d69aa"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "from solutions back to an equation"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which of the following equations has solutions $x = 4$ and $x = -7$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "A solution $x = 4$ comes from the factor $x - 4$.",
+    "trap": "The sign in the factor is the opposite of the sign of the solution.",
+    "full": "$(x - 4)(x + 7) = x^2 + 3x - 28$.",
+    "per_choice": {
+     "B": "Has the wrong sign on the constant.",
+     "C": "Swaps the sum and the product.",
+     "D": "Has the wrong sign on the middle term. Its solutions are the opposites of these."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the factors, then put both solutions into the equation."
+   },
+   "family": "t:act-equation-from-roots",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x^2 + 3x - 28 = 0$"
+    },
+    {
+     "id": "B",
+     "text": "$x^2 + 3x + 28 = 0$"
+    },
+    {
+     "id": "C",
+     "text": "$x^2 - 28x + 3 = 0$"
+    },
+    {
+     "id": "D",
+     "text": "$x^2 - 3x - 28 = 0$"
+    }
+   ],
+   "id": "act-equation-from-roots-08c9ae6e"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "from solutions back to an equation"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which of the following equations has solutions $x = -2$ and $x = 8$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "A solution $x = -2$ comes from the factor $x + 2$.",
+    "trap": "The sign in the factor is the opposite of the sign of the solution.",
+    "full": "$(x + 2)(x - 8) = x^2 - 6x - 16$.",
+    "per_choice": {
+     "A": "Swaps the sum and the product.",
+     "C": "Has the wrong sign on the constant.",
+     "D": "Has the wrong sign on both the middle term and the constant."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the factors, then put both solutions into the equation."
+   },
+   "family": "t:act-equation-from-roots",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x^2 - 16x - 6 = 0$"
+    },
+    {
+     "id": "B",
+     "text": "$x^2 - 6x - 16 = 0$"
+    },
+    {
+     "id": "C",
+     "text": "$x^2 - 6x + 16 = 0$"
+    },
+    {
+     "id": "D",
+     "text": "$x^2 + 6x + 16 = 0$"
+    }
+   ],
+   "id": "act-equation-from-roots-215f2167"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "from solutions back to an equation"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which of the following equations has solutions $x = -7$ and $x = -2$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "A solution $x = -7$ comes from the factor $x + 7$.",
+    "trap": "The sign in the factor is the opposite of the sign of the solution.",
+    "full": "$(x + 7)(x + 2) = x^2 + 9x + 14$.",
+    "per_choice": {
+     "A": "Has the wrong sign on the middle term. Its solutions are the opposites of these.",
+     "B": "Swaps the sum and the product.",
+     "D": "Has the wrong sign on the constant."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the factors, then put both solutions into the equation."
+   },
+   "family": "t:act-equation-from-roots",
+   "variant": "9",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x^2 - 9x + 14 = 0$"
+    },
+    {
+     "id": "B",
+     "text": "$x^2 + 14x + 9 = 0$"
+    },
+    {
+     "id": "C",
+     "text": "$x^2 + 9x + 14 = 0$"
+    },
+    {
+     "id": "D",
+     "text": "$x^2 + 9x - 14 = 0$"
+    }
+   ],
+   "id": "act-equation-from-roots-03c9ed83"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "find all zeros from one factor"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The polynomial function $p(x) = x^3 + 13x^2 + 52x + 60$ has $(x + 5)$ as one of its factors. What are all the zeros of $p$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Divide by $x + 5$ to get $x^2 + 8x + 12$.",
+    "trap": "A factor $x - 3$ gives the zero 3, not −3.",
+    "full": "$x^2 + 8x + 12 = (x + 6)(x + 2)$. With $(x + 5)$, the zeros are $-6$, $-5$, and $-2$.",
+    "per_choice": {
+     "A": "Has the wrong sign on one of the zeros.",
+     "B": "Has the wrong sign on the zero from $(x + 5)$.",
+     "C": "Takes the numbers from the factors without changing their signs."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided and factored, then tested whole numbers in the polynomial."
+   },
+   "family": "t:act-remaining-zeros",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-6$, $-5$, and $2$"
+    },
+    {
+     "id": "B",
+     "text": "$-6$, $-2$, and $5$"
+    },
+    {
+     "id": "C",
+     "text": "$2$, $5$, and $6$"
+    },
+    {
+     "id": "D",
+     "text": "$-6$, $-5$, and $-2$"
+    }
+   ],
+   "id": "act-remaining-zeros-66b80a11"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "find all zeros from one factor"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The polynomial function $p(x) = x^3 - 3x^2 - 18x + 40$ has $(x - 2)$ as one of its factors. What are all the zeros of $p$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Divide by $x - 2$ to get $x^2 - x - 20$.",
+    "trap": "A factor $x - 3$ gives the zero 3, not −3.",
+    "full": "$x^2 - x - 20 = (x + 4)(x - 5)$. With $(x - 2)$, the zeros are $-4$, $2$, and $5$.",
+    "per_choice": {
+     "B": "Has the wrong sign on one of the zeros.",
+     "C": "Has the wrong signs on the two zeros from the quadratic factor.",
+     "D": "Takes the numbers from the factors without changing their signs."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided and factored, then tested whole numbers in the polynomial."
+   },
+   "family": "t:act-remaining-zeros",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-4$, $2$, and $5$"
+    },
+    {
+     "id": "B",
+     "text": "$-5$, $-4$, and $2$"
+    },
+    {
+     "id": "C",
+     "text": "$-5$, $2$, and $4$"
+    },
+    {
+     "id": "D",
+     "text": "$-5$, $-2$, and $4$"
+    }
+   ],
+   "id": "act-remaining-zeros-94431c4b"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "find all zeros from one factor"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The polynomial function $p(x) = x^3 - 5x^2 - 2x + 24$ has $(x - 3)$ as one of its factors. What are all the zeros of $p$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Divide by $x - 3$ to get $x^2 - 2x - 8$.",
+    "trap": "A factor $x - 3$ gives the zero 3, not −3.",
+    "full": "$x^2 - 2x - 8 = (x - 4)(x + 2)$. With $(x - 3)$, the zeros are $-2$, $3$, and $4$.",
+    "per_choice": {
+     "A": "Takes the numbers from the factors without changing their signs.",
+     "B": "Has the wrong sign on the zero from $(x - 3)$.",
+     "C": "Has the wrong signs on the two zeros from the quadratic factor."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided and factored, then tested whole numbers in the polynomial."
+   },
+   "family": "t:act-remaining-zeros",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-4$, $-3$, and $2$"
+    },
+    {
+     "id": "B",
+     "text": "$-3$, $-2$, and $4$"
+    },
+    {
+     "id": "C",
+     "text": "$-4$, $2$, and $3$"
+    },
+    {
+     "id": "D",
+     "text": "$-2$, $3$, and $4$"
+    }
+   ],
+   "id": "act-remaining-zeros-e33736aa"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "remainder of a polynomial division"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the remainder when $x^3 + 3x^2 + 7x - 5$ is divided by $x + 3$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The remainder on division by $x - a$ is the value of the polynomial at $a$. Here $a = -3$.",
+    "trap": "Use the number that makes $x + 3$ equal to 0.",
+    "full": "$(-3)^{3} + 3(-3)^2 + 7(-3) - 5 = -26$.",
+    "per_choice": {
+     "B": "This is the constant term, which is the remainder on division by $x$.",
+     "C": "Has the wrong sign.",
+     "D": "The remainder is 0 only when $x + 3$ is a factor."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Did the long division, then used the remainder theorem."
+   },
+   "family": "t:act-remainder-when-divided",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-26$"
+    },
+    {
+     "id": "B",
+     "text": "$-5$"
+    },
+    {
+     "id": "C",
+     "text": "$26$"
+    },
+    {
+     "id": "D",
+     "text": "$0$"
+    }
+   ],
+   "id": "act-remainder-when-divided-316fee0e"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "remainder of a polynomial division"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the remainder when $x^3 - 3x^2 - 5x + 1$ is divided by $x + 2$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The remainder on division by $x - a$ is the value of the polynomial at $a$. Here $a = -2$.",
+    "trap": "Use the number that makes $x + 2$ equal to 0.",
+    "full": "$(-2)^{3} - 3(-2)^2 - 5(-2) + 1 = -9$.",
+    "per_choice": {
+     "A": "Substitutes $2$. The divisor $x + 2$ is 0 when $x = -2$.",
+     "B": "Has the wrong sign.",
+     "D": "The remainder is 0 only when $x + 2$ is a factor."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Did the long division, then used the remainder theorem."
+   },
+   "family": "t:act-remainder-when-divided",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-13$"
+    },
+    {
+     "id": "B",
+     "text": "$9$"
+    },
+    {
+     "id": "C",
+     "text": "$-9$"
+    },
+    {
+     "id": "D",
+     "text": "$0$"
+    }
+   ],
+   "id": "act-remainder-when-divided-da6ad9a4"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "remainder of a polynomial division"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the remainder when $x^3 - x^2 + 3x - 8$ is divided by $x - 3$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The remainder on division by $x - a$ is the value of the polynomial at $a$. Here $a = 3$.",
+    "trap": "Use the number that makes $x - 3$ equal to 0.",
+    "full": "$3^{3} - 1(3)^2 + 3(3) - 8 = 19$.",
+    "per_choice": {
+     "A": "Substitutes $-3$. The divisor $x - 3$ is 0 when $x = 3$.",
+     "C": "This is the constant term, which is the remainder on division by $x$.",
+     "D": "The remainder is 0 only when $x - 3$ is a factor."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Did the long division, then used the remainder theorem."
+   },
+   "family": "t:act-remainder-when-divided",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-53$"
+    },
+    {
+     "id": "B",
+     "text": "$19$"
+    },
+    {
+     "id": "C",
+     "text": "$-8$"
+    },
+    {
+     "id": "D",
+     "text": "$0$"
+    }
+   ],
+   "id": "act-remainder-when-divided-cb516db5"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "a line touches a parabola when the discriminant is 0"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the $xy$-plane, the line $y = x + k$ and the parabola $y = x^2 - 9x + 32$ meet at exactly one point. What is the value of $k$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Set them equal: $x^2 - 10x + 32 = k$ must have exactly one solution, so its discriminant is 0.",
+    "trap": "One meeting point does not mean the vertex: the line is not flat.",
+    "full": "$(-10)^2 - 4(1)(32 - k) = 0$ gives $32 - k = 25$, so $k = 7$.",
+    "per_choice": {
+     "A": "A sign slip in the discriminant.",
+     "B": "Adds the $x$-coordinate.",
+     "C": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the discriminant, then tried every whole number."
+   },
+   "family": "t:act-touches-once",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "57"
+    },
+    {
+     "id": "B",
+     "text": "12"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    }
+   ],
+   "id": "act-touches-once-3999e0fc"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "a line touches a parabola when the discriminant is 0"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the $xy$-plane, the line $y = -x + k$ and the parabola $y = 2x^2 - 5x + 9$ meet at exactly one point. What is the value of $k$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Set them equal: $2x^2 - 4x + 9 = k$ must have exactly one solution, so its discriminant is 0.",
+    "trap": "One meeting point does not mean the vertex: the line is not flat.",
+    "full": "$(-4)^2 - 4(2)(9 - k) = 0$ gives $9 - k = 2$, so $k = 7$.",
+    "per_choice": {
+     "A": "The $x$-coordinate of the point where they meet.",
+     "B": "The amount to take from 9.",
+     "D": "Adds the $x$-coordinate."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the discriminant, then tried every whole number."
+   },
+   "family": "t:act-touches-once",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "7"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    }
+   ],
+   "id": "act-touches-once-15df30d5"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "a line touches a parabola when the discriminant is 0"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the $xy$-plane, the line $y = 4x + k$ and the parabola $y = 3x^2 - 2x + 19$ meet at exactly one point. What is the value of $k$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Set them equal: $3x^2 - 6x + 19 = k$ must have exactly one solution, so its discriminant is 0.",
+    "trap": "One meeting point does not mean the vertex: the line is not flat.",
+    "full": "$(-6)^2 - 4(3)(19 - k) = 0$ gives $19 - k = 3$, so $k = 16$.",
+    "per_choice": {
+     "A": "The $x$-coordinate of the point where they meet.",
+     "C": "Adds the $x$-coordinate.",
+     "D": "A sign slip in the discriminant."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the discriminant, then tried every whole number."
+   },
+   "family": "t:act-touches-once",
+   "variant": "15",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "16"
+    },
+    {
+     "id": "C",
+     "text": "17"
+    },
+    {
+     "id": "D",
+     "text": "22"
+    }
+   ],
+   "id": "act-touches-once-4dad2a69"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "squaring can add a false solution"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the solution to the equation $\\sqrt{x + 18} = x - 2$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Square both sides, solve, then test each solution in the original.",
+    "trap": "$-2$ solves the squared equation too, but it would make a square root negative.",
+    "full": "Squaring gives $x^2 - 5x - 14 = 0$, so $x = 7$ or $x = -2$. Only 7 works: $\\sqrt{25} = 5$.",
+    "per_choice": {
+     "A": "The value of each side, not of $x$.",
+     "C": "Subtracts without squaring.",
+     "D": "Drops the square root."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the squared equation, then tested every whole number in the original."
+   },
+   "family": "t:act-root-that-fails",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "text": "7"
+    },
+    {
+     "id": "C",
+     "text": "16"
+    },
+    {
+     "id": "D",
+     "text": "20"
+    }
+   ],
+   "id": "act-root-that-fails-dc167c17"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "squaring can add a false solution"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the solution to the equation $\\sqrt{x + 10} = x - 2$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Square both sides, solve, then test each solution in the original.",
+    "trap": "$-1$ solves the squared equation too, but it would make a square root negative.",
+    "full": "Squaring gives $x^2 - 5x - 6 = 0$, so $x = 6$ or $x = -1$. Only 6 works: $\\sqrt{16} = 4$.",
+    "per_choice": {
+     "A": "The value of each side, not of $x$.",
+     "B": "The sum of the two solutions of the squared equation.",
+     "D": "Drops the square root."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the squared equation, then tested every whole number in the original."
+   },
+   "family": "t:act-root-that-fails",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "12"
+    }
+   ],
+   "id": "act-root-that-fails-acc1d1d2"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "squaring can add a false solution"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the solution to the equation $\\sqrt{x + 29} = x - 1$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Square both sides, solve, then test each solution in the original.",
+    "trap": "$-4$ solves the squared equation too, but it would make a square root negative.",
+    "full": "Squaring gives $x^2 - 3x - 28 = 0$, so $x = 7$ or $x = -4$. Only 7 works: $\\sqrt{36} = 6$.",
+    "per_choice": {
+     "B": "An arithmetic slip.",
+     "C": "Subtracts without squaring.",
+     "D": "Drops the square root."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the squared equation, then tested every whole number in the original."
+   },
+   "family": "t:act-root-that-fails",
+   "variant": "10",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "28"
+    },
+    {
+     "id": "D",
+     "text": "30"
+    }
+   ],
+   "id": "act-root-that-fails-cdece492"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "a factor means a zero"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The polynomial $x^3 - 4x^2 + kx + 38$ has $x + 2$ as a factor, and $k$ is a constant. What is the value of $k$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The polynomial must equal 0 at $x = -2$.",
+    "trap": "$x + 2$ is zero at -2, not 2.",
+    "full": "At $x = -2$: $-8 - 16 + (-2)k + 38 = 0$, so $k = 7$.",
+    "per_choice": {
+     "A": "The constant term.",
+     "B": "Leaves out the first two terms.",
+     "C": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Set the polynomial to 0 at the zero of its factor, and rebuilt the constant the other way."
+   },
+   "family": "t:act-factor-fixes-a-constant",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "38"
+    },
+    {
+     "id": "B",
+     "text": "19"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    }
+   ],
+   "id": "act-factor-fixes-a-constant-931f026d"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "a factor means a zero"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The polynomial $x^3 - 6x^2 + kx - 3$ has $x - 3$ as a factor, and $k$ is a constant. What is the value of $k$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The polynomial must equal 0 at $x = 3$.",
+    "trap": "$x - 3$ is zero at 3, not -3.",
+    "full": "At $x = 3$: $27 - 54 + (3)k - 3 = 0$, so $k = 10$.",
+    "per_choice": {
+     "A": "Leaves out the first two terms.",
+     "C": "An arithmetic slip.",
+     "D": "Adds the other coefficient."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Set the polynomial to 0 at the zero of its factor, and rebuilt the constant the other way."
+   },
+   "family": "t:act-factor-fixes-a-constant",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "10"
+    },
+    {
+     "id": "C",
+     "text": "13"
+    },
+    {
+     "id": "D",
+     "text": "16"
+    }
+   ],
+   "id": "act-factor-fixes-a-constant-68c1da19"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "a factor means a zero"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The polynomial $x^3 + 3x^2 + kx - 38$ has $x - 2$ as a factor, and $k$ is a constant. What is the value of $k$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The polynomial must equal 0 at $x = 2$.",
+    "trap": "$x - 2$ is zero at 2, not -2.",
+    "full": "At $x = 2$: $8 + 12 + (2)k - 38 = 0$, so $k = 9$.",
+    "per_choice": {
+     "A": "The constant term.",
+     "B": "Forgets to divide by 2.",
+     "C": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Set the polynomial to 0 at the zero of its factor, and rebuilt the constant the other way."
+   },
+   "family": "t:act-factor-fixes-a-constant",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "38"
+    },
+    {
+     "id": "B",
+     "text": "18"
+    },
+    {
+     "id": "C",
+     "text": "11"
+    },
+    {
+     "id": "D",
+     "text": "9"
+    }
+   ],
+   "id": "act-factor-fixes-a-constant-0dd48538"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "the same line written twice"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$6x + 7y = 8$\n\n$12x + py = q$\n\nIn the system above, $p$ and $q$ are constants, and the system has infinitely many solutions. What is the value of $p + q$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The second equation must be the first one times 2.",
+    "trap": "Every number is multiplied, the right side too.",
+    "full": "$12 = 2 \\times 6$, so $p = 2 \\times 7 = 14$ and $q = 2 \\times 8 = 16$. The sum is 30.",
+    "per_choice": {
+     "A": "Finds $p$ only.",
+     "B": "Adds the numbers in the first equation.",
+     "C": "Scales $p$ but not $q$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the first equation, then searched for the pairs that match."
+   },
+   "family": "t:act-endless-solutions",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "14"
+    },
+    {
+     "id": "B",
+     "text": "15"
+    },
+    {
+     "id": "C",
+     "text": "22"
+    },
+    {
+     "id": "D",
+     "text": "30"
+    }
+   ],
+   "id": "act-endless-solutions-51b10d2e"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "the same line written twice"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$4x + 7y = 9$\n\n$8x + py = q$\n\nIn the system above, $p$ and $q$ are constants, and the system has infinitely many solutions. What is the value of $p + q$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The second equation must be the first one times 2.",
+    "trap": "Every number is multiplied, the right side too.",
+    "full": "$8 = 2 \\times 4$, so $p = 2 \\times 7 = 14$ and $q = 2 \\times 9 = 18$. The sum is 32.",
+    "per_choice": {
+     "A": "Counts the $x$ coefficient too.",
+     "C": "Adds the same amount to each number in place of multiplying.",
+     "D": "Finds $q$ only."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the first equation, then searched for the pairs that match."
+   },
+   "family": "t:act-endless-solutions",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "40"
+    },
+    {
+     "id": "B",
+     "text": "32"
+    },
+    {
+     "id": "C",
+     "text": "24"
+    },
+    {
+     "id": "D",
+     "text": "18"
+    }
+   ],
+   "id": "act-endless-solutions-cbcf23e3"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "the same line written twice"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$2x + 4y = 9$\n\n$8x + py = q$\n\nIn the system above, $p$ and $q$ are constants, and the system has infinitely many solutions. What is the value of $p + q$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The second equation must be the first one times 4.",
+    "trap": "Every number is multiplied, the right side too.",
+    "full": "$8 = 4 \\times 2$, so $p = 4 \\times 4 = 16$ and $q = 4 \\times 9 = 36$. The sum is 52.",
+    "per_choice": {
+     "B": "Finds $q$ only.",
+     "C": "Finds $p$ only.",
+     "D": "Adds the numbers in the first equation."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the first equation, then searched for the pairs that match."
+   },
+   "family": "t:act-endless-solutions",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "52"
+    },
+    {
+     "id": "B",
+     "text": "36"
+    },
+    {
+     "id": "C",
+     "text": "16"
+    },
+    {
+     "id": "D",
+     "text": "13"
+    }
+   ],
+   "id": "act-endless-solutions-2756afe4"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear",
+   "skills": [
+    "an absolute value has two solutions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the positive difference between the two solutions of $|2x - 6| = 8$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Solve $2x - 6 = 8$ and $2x - 6 = -8$.",
+    "trap": "It asks for the distance between the solutions, not for one of them.",
+    "full": "The solutions are 7 and $-1$, which are 8 apart.",
+    "per_choice": {
+     "B": "The larger solution.",
+     "C": "The sum of the solutions.",
+     "D": "Half the gap: the distance from the middle to one solution."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved both cases, then listed every solution."
+   },
+   "family": "t:act-absolute-value-gap",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8"
+    },
+    {
+     "id": "B",
+     "text": "7"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "4"
+    }
+   ],
+   "id": "act-absolute-value-gap-15c7315b"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear",
+   "skills": [
+    "an absolute value has two solutions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the positive difference between the two solutions of $|5x - 30| = 30$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Solve $5x - 30 = 30$ and $5x - 30 = -30$.",
+    "trap": "It asks for the distance between the solutions, not for one of them.",
+    "full": "The solutions are 12 and $0$, which are 12 apart.",
+    "per_choice": {
+     "A": "Forgets to divide by 5.",
+     "B": "The right side of the equation.",
+     "D": "Half the gap: the distance from the middle to one solution."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved both cases, then listed every solution."
+   },
+   "family": "t:act-absolute-value-gap",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "60"
+    },
+    {
+     "id": "B",
+     "text": "30"
+    },
+    {
+     "id": "C",
+     "text": "12"
+    },
+    {
+     "id": "D",
+     "text": "6"
+    }
+   ],
+   "id": "act-absolute-value-gap-c2ae60fd"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear",
+   "skills": [
+    "an absolute value has two solutions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the positive difference between the two solutions of $|5x - 25| = 15$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Solve $5x - 25 = 15$ and $5x - 25 = -15$.",
+    "trap": "It asks for the distance between the solutions, not for one of them.",
+    "full": "The solutions are 8 and $2$, which are 6 apart.",
+    "per_choice": {
+     "A": "Half the gap: the distance from the middle to one solution.",
+     "C": "The right side of the equation.",
+     "D": "Forgets to divide by 5."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved both cases, then listed every solution."
+   },
+   "family": "t:act-absolute-value-gap",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "15"
+    },
+    {
+     "id": "D",
+     "text": "30"
+    }
+   ],
+   "id": "act-absolute-value-gap-e297ea1c"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "no real solutions means a negative discriminant"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$3x^2 - 22x + c = 0$\n\nIn the given equation, $c$ is a constant. The equation has no real solutions. What is the least possible integer value of $c$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "No real solutions means a negative discriminant: $22^2 - 4(3)c < 0$.",
+    "trap": "A discriminant of exactly 0 gives one real solution, so it does not count.",
+    "full": "$484 < 12c$, so $c > \\frac{121}{3}$, which is about 40.33. The least integer greater than that is 41.",
+    "per_choice": {
+     "A": "This is half of the coefficient of $x$.",
+     "B": "The equation still has a real solution for this value.",
+     "D": "Uses $b^2$ alone. The discriminant is $b^2 - 4ac$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the discriminant, then checked the lowest point of the parabola for each integer."
+   },
+   "family": "t:act-smallest-with-no-solution",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "11"
+    },
+    {
+     "id": "B",
+     "text": "40"
+    },
+    {
+     "id": "C",
+     "text": "41"
+    },
+    {
+     "id": "D",
+     "text": "484"
+    }
+   ],
+   "id": "act-smallest-with-no-solution-f5e5d273"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "no real solutions means a negative discriminant"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$3x^2 - 23x + c = 0$\n\nIn the given equation, $c$ is a constant. The equation has no real solutions. What is the least possible integer value of $c$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "No real solutions means a negative discriminant: $23^2 - 4(3)c < 0$.",
+    "trap": "A discriminant of exactly 0 gives one real solution, so it does not count.",
+    "full": "$529 < 12c$, so $c > \\frac{529}{12}$, which is about 44.08. The least integer greater than that is 45.",
+    "per_choice": {
+     "B": "This value works, but a smaller integer works too.",
+     "C": "Leaves out the 4 in the discriminant.",
+     "D": "Uses $b^2$ alone. The discriminant is $b^2 - 4ac$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the discriminant, then checked the lowest point of the parabola for each integer."
+   },
+   "family": "t:act-smallest-with-no-solution",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "45"
+    },
+    {
+     "id": "B",
+     "text": "46"
+    },
+    {
+     "id": "C",
+     "text": "176"
+    },
+    {
+     "id": "D",
+     "text": "529"
+    }
+   ],
+   "id": "act-smallest-with-no-solution-4fec8a52"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "no real solutions means a negative discriminant"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$4x^2 - 6x + c = 0$\n\nIn the given equation, $c$ is a constant. The equation has no real solutions. What is the least possible integer value of $c$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "No real solutions means a negative discriminant: $6^2 - 4(4)c < 0$.",
+    "trap": "A discriminant of exactly 0 gives one real solution, so it does not count.",
+    "full": "$36 < 16c$, so $c > \\frac{9}{4}$, which is about 2.25. The least integer greater than that is 3.",
+    "per_choice": {
+     "B": "This value works, but a smaller integer works too.",
+     "C": "Leaves out the number in front of $x^2$.",
+     "D": "Uses $b^2$ alone. The discriminant is $b^2 - 4ac$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the discriminant, then checked the lowest point of the parabola for each integer."
+   },
+   "family": "t:act-smallest-with-no-solution",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "9"
+    },
+    {
+     "id": "D",
+     "text": "36"
+    }
+   ],
+   "id": "act-smallest-with-no-solution-e67860c9"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear",
+   "skills": [
+    "find a whole expression without solving"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $7x - 3 = 7$, what is the value of $21x - 15$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "$21x - 15$ is 3 times $7x - 3$, minus 6.",
+    "trap": "There is no need to find $x$, which is a fraction here.",
+    "full": "$3(7x - 3) - 6 = 3(7) - 6 = 15$.",
+    "per_choice": {
+     "A": "Leaves out the multiplication by 3.",
+     "B": "Adds the extra number before multiplying by 3.",
+     "C": "Multiplies only the $x$ term and then adds the constant again."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the equation, then solved for $x$ and substituted."
+   },
+   "family": "t:act-multiple-of-what-you-know",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "15"
+    }
+   ],
+   "id": "act-multiple-of-what-you-know-0638a754"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear",
+   "skills": [
+    "find a whole expression without solving"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $4x + 5 = 11$, what is the value of $12x + 20$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "$12x + 20$ is 3 times $4x + 5$, plus 5.",
+    "trap": "There is no need to find $x$, which is a fraction here.",
+    "full": "$3(4x + 5) + 5 = 3(11) + 5 = 38$.",
+    "per_choice": {
+     "A": "Leaves out the multiplication by 3.",
+     "B": "Multiplies by 3 but leaves out the extra 5.",
+     "D": "Multiplies only the $x$ term and then adds the constant again."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the equation, then solved for $x$ and substituted."
+   },
+   "family": "t:act-multiple-of-what-you-know",
+   "variant": "9",
+   "choices": [
+    {
+     "id": "A",
+     "text": "16"
+    },
+    {
+     "id": "B",
+     "text": "33"
+    },
+    {
+     "id": "C",
+     "text": "38"
+    },
+    {
+     "id": "D",
+     "text": "53"
+    }
+   ],
+   "id": "act-multiple-of-what-you-know-39a41aad"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear",
+   "skills": [
+    "find a whole expression without solving"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $4x - 7 = 6$, what is the value of $12x - 13$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "$12x - 13$ is 3 times $4x - 7$, plus 8.",
+    "trap": "There is no need to find $x$, which is a fraction here.",
+    "full": "$3(4x - 7) + 8 = 3(6) + 8 = 26$.",
+    "per_choice": {
+     "A": "Multiplies only the $x$ term and then adds the constant again.",
+     "B": "Multiplies by 3 but leaves out the extra 8.",
+     "D": "Adds the extra number before multiplying by 3."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the equation, then solved for $x$ and substituted."
+   },
+   "family": "t:act-multiple-of-what-you-know",
+   "variant": "11",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "text": "18"
+    },
+    {
+     "id": "C",
+     "text": "26"
+    },
+    {
+     "id": "D",
+     "text": "42"
+    }
+   ],
+   "id": "act-multiple-of-what-you-know-42dae85c"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "a solution is where the graphs cross"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of a system of two linear equations is shown. What is the solution $(x, y)$ to the system?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The solution is the one point that is on both lines.",
+    "trap": "Read the $x$-coordinate first, along the horizontal axis.",
+    "full": "The lines cross at $(-4, 3)$. Both equations are true there.",
+    "per_choice": {
+     "A": "This is where one line crosses the $y$-axis.",
+     "C": "Has the wrong sign on the $y$-coordinate.",
+     "D": "Has the wrong sign on the $x$-coordinate."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Placed the crossing point, then solved the two equations."
+   },
+   "family": "t:act-where-two-lines-cross",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(0, 1)$"
+    },
+    {
+     "id": "B",
+     "text": "$(-4, 3)$"
+    },
+    {
+     "id": "C",
+     "text": "$(-4, -3)$"
+    },
+    {
+     "id": "D",
+     "text": "$(4, 3)$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "-0.5*x + 1"
+     },
+     {
+      "expr": "0.5*x + 5"
+     }
+    ],
+    "x": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "y": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "equal": true
+   },
+   "id": "act-where-two-lines-cross-1be0c14c"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "a solution is where the graphs cross"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of a system of two linear equations is shown. What is the solution $(x, y)$ to the system?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The solution is the one point that is on both lines.",
+    "trap": "Read the $x$-coordinate first, along the horizontal axis.",
+    "full": "The lines cross at $(-3, -2)$. Both equations are true there.",
+    "per_choice": {
+     "A": "Has the wrong sign on the $y$-coordinate.",
+     "B": "This is where one line crosses the $y$-axis.",
+     "C": "This is where one line crosses the $y$-axis."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Placed the crossing point, then solved the two equations."
+   },
+   "family": "t:act-where-two-lines-cross",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(-3, 2)$"
+    },
+    {
+     "id": "B",
+     "text": "$(0, -5)$"
+    },
+    {
+     "id": "C",
+     "text": "$(0, 1)$"
+    },
+    {
+     "id": "D",
+     "text": "$(-3, -2)$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "-1*x - 5"
+     },
+     {
+      "expr": "1*x + 1"
+     }
+    ],
+    "x": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "y": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "equal": true
+   },
+   "id": "act-where-two-lines-cross-86dccb98"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "a solution is where the graphs cross"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of a system of two linear equations is shown. What is the solution $(x, y)$ to the system?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The solution is the one point that is on both lines.",
+    "trap": "Read the $x$-coordinate first, along the horizontal axis.",
+    "full": "The lines cross at $(-2, 2)$. Both equations are true there.",
+    "per_choice": {
+     "B": "This is where one line crosses the $y$-axis.",
+     "C": "Swaps the coordinates.",
+     "D": "Has the wrong sign on the $y$-coordinate."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Placed the crossing point, then solved the two equations."
+   },
+   "family": "t:act-where-two-lines-cross",
+   "variant": "14",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(-2, 2)$"
+    },
+    {
+     "id": "B",
+     "text": "$(0, 1)$"
+    },
+    {
+     "id": "C",
+     "text": "$(2, -2)$"
+    },
+    {
+     "id": "D",
+     "text": "$(-2, -2)$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "-0.5*x + 1"
+     },
+     {
+      "expr": "0.5*x + 3"
+     }
+    ],
+    "x": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "y": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "equal": true
+   },
+   "id": "act-where-two-lines-cross-aa23080f"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "parallel lines have no point in common"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$7x + 5y = 26$\n\n$28x + py = 17$\n\nIn the given system of equations, $p$ is a constant. If the system has no solution, what is the value of $p$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The $x$-coefficient is multiplied by $4$, so the $y$-coefficient must be as well.",
+    "trap": "No solution needs matching coefficients and constants that do not match.",
+    "full": "$p = 4 \\times 5 = 20$. The constants do not match, because $4 \\times 26 \\ne 17$, so the lines are parallel.",
+    "per_choice": {
+     "A": "Leaves out the change in the $x$-coefficient.",
+     "C": "Adds the difference of the $x$-coefficients. Coefficients of parallel lines are multiples of each other.",
+     "D": "Copies the coefficient of $x$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the ratios, then tested every whole number for equal slopes."
+   },
+   "family": "t:act-lines-that-never-meet",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "text": "20"
+    },
+    {
+     "id": "C",
+     "text": "26"
+    },
+    {
+     "id": "D",
+     "text": "28"
+    }
+   ],
+   "id": "act-lines-that-never-meet-de7c66e1"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "parallel lines have no point in common"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$2x - 4y = 25$\n\n$x + py = 44$\n\nIn the given system of equations, $p$ is a constant. If the system has no solution, what is the value of $p$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The $x$-coefficient is multiplied by $\\frac{1}{2}$, so the $y$-coefficient must be as well.",
+    "trap": "No solution needs matching coefficients and constants that do not match.",
+    "full": "$p = \\frac{1}{2} \\times (-4) = -2$. The constants do not match, because $\\frac{1}{2} \\times 25 \\ne 44$, so the lines are parallel.",
+    "per_choice": {
+     "A": "Scales the wrong way.",
+     "B": "Adds the difference of the $x$-coefficients. Coefficients of parallel lines are multiples of each other.",
+     "C": "Leaves out the change in the $x$-coefficient."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the ratios, then tested every whole number for equal slopes."
+   },
+   "family": "t:act-lines-that-never-meet",
+   "variant": "15",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-8$"
+    },
+    {
+     "id": "B",
+     "text": "$-5$"
+    },
+    {
+     "id": "C",
+     "text": "$-4$"
+    },
+    {
+     "id": "D",
+     "text": "$-2$"
+    }
+   ],
+   "id": "act-lines-that-never-meet-e8f25a46"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "parallel lines have no point in common"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$6x - 4y = 27$\n\n$15x + py = 43$\n\nIn the given system of equations, $p$ is a constant. If the system has no solution, what is the value of $p$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The $x$-coefficient is multiplied by $\\frac{5}{2}$, so the $y$-coefficient must be as well.",
+    "trap": "No solution needs matching coefficients and constants that do not match.",
+    "full": "$p = \\frac{5}{2} \\times (-4) = -10$. The constants do not match, because $\\frac{5}{2} \\times 27 \\ne 43$, so the lines are parallel.",
+    "per_choice": {
+     "B": "Leaves out the change in the $x$-coefficient.",
+     "C": "Adds the difference of the $x$-coefficients. Coefficients of parallel lines are multiples of each other.",
+     "D": "Has the wrong sign. These lines would cross."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the ratios, then tested every whole number for equal slopes."
+   },
+   "family": "t:act-lines-that-never-meet",
+   "variant": "20",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-10$"
+    },
+    {
+     "id": "B",
+     "text": "$-4$"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "10"
+    }
+   ],
+   "id": "act-lines-that-never-meet-acc66f85"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "match a shaded region to its inequality"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The shaded region shown represents all the solutions to a linear inequality. Points on the dashed line are not solutions. Which inequality is it?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The line is $y = -x + 3$, and the region above it is shaded.",
+    "trap": "A dashed line means the sign is $<$ or $>$.",
+    "full": "The line crosses the $y$-axis at $3$ with a slope of $-1$. Above the line, $y$ is greater. So the inequality is $y > -x + 3$.",
+    "per_choice": {
+     "A": "Has the wrong side and the wrong kind of line.",
+     "B": "Shades the other side. Test the point $(0, 5)$, which is in the shaded region.",
+     "D": "The line itself is not part of the solutions."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the line and the side, then tested a point in the shaded region."
+   },
+   "family": "t:act-shaded-side",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y \\le -x + 3$"
+    },
+    {
+     "id": "B",
+     "text": "$y < -x + 3$"
+    },
+    {
+     "id": "C",
+     "text": "$y > -x + 3$"
+    },
+    {
+     "id": "D",
+     "text": "$y \\ge -x + 3$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "-1*x + 3",
+      "dash": true
+     }
+    ],
+    "regions": [
+     {
+      "where": "y > -1*x + 3"
+     }
+    ],
+    "x": {
+     "min": -6,
+     "max": 6,
+     "step": 1
+    },
+    "y": {
+     "min": -6,
+     "max": 6,
+     "step": 1
+    },
+    "equal": true
+   },
+   "id": "act-shaded-side-c0c5c56b"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "match a shaded region to its inequality"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The shaded region shown represents all the solutions to a linear inequality. Points on the solid line are also solutions. Which inequality is it?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The line is $y = -2x - 2$, and the region above it is shaded.",
+    "trap": "A solid line means the sign is $\\le$ or $\\ge$.",
+    "full": "The line crosses the $y$-axis at $-2$ with a slope of $-2$. Above the line, $y$ is greater. So the inequality is $y \\ge -2x - 2$.",
+    "per_choice": {
+     "A": "Shades the other side. Test the point $(0, 0)$, which is in the shaded region.",
+     "C": "Has the wrong side and the wrong kind of line.",
+     "D": "The line itself is part of the solutions."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the line and the side, then tested a point in the shaded region."
+   },
+   "family": "t:act-shaded-side",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y \\le -2x - 2$"
+    },
+    {
+     "id": "B",
+     "text": "$y \\ge -2x - 2$"
+    },
+    {
+     "id": "C",
+     "text": "$y < -2x - 2$"
+    },
+    {
+     "id": "D",
+     "text": "$y > -2x - 2$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "-2*x - 2",
+      "dash": false
+     }
+    ],
+    "regions": [
+     {
+      "where": "y > -2*x - 2"
+     }
+    ],
+    "x": {
+     "min": -6,
+     "max": 6,
+     "step": 1
+    },
+    "y": {
+     "min": -6,
+     "max": 6,
+     "step": 1
+    },
+    "equal": true
+   },
+   "id": "act-shaded-side-510ac1db"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "match a shaded region to its inequality"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The shaded region shown represents all the solutions to a linear inequality. Points on the solid line are also solutions. Which inequality is it?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The line is $y = -2x - 2$, and the region below it is shaded.",
+    "trap": "A solid line means the sign is $\\le$ or $\\ge$.",
+    "full": "The line crosses the $y$-axis at $-2$ with a slope of $-2$. Above the line, $y$ is greater. So the inequality is $y \\le -2x - 2$.",
+    "per_choice": {
+     "A": "The line itself is part of the solutions.",
+     "B": "Has the wrong side and the wrong kind of line.",
+     "D": "Shades the other side. Test the point $(0, -4)$, which is in the shaded region."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the line and the side, then tested a point in the shaded region."
+   },
+   "family": "t:act-shaded-side",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y < -2x - 2$"
+    },
+    {
+     "id": "B",
+     "text": "$y > -2x - 2$"
+    },
+    {
+     "id": "C",
+     "text": "$y \\le -2x - 2$"
+    },
+    {
+     "id": "D",
+     "text": "$y \\ge -2x - 2$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "-2*x - 2",
+      "dash": false
+     }
+    ],
+    "regions": [
+     {
+      "where": "y < -2*x - 2"
+     }
+    ],
+    "x": {
+     "min": -6,
+     "max": 6,
+     "step": 1
+    },
+    "y": {
+     "min": -6,
+     "max": 6,
+     "step": 1
+    },
+    "equal": true
+   },
+   "id": "act-shaded-side-b5938d68"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "two limits at once"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Carla earns \\$14 per hour working at a café and \\$16 per hour giving piano lessons. She can work at most 30 hours this week and wants to earn at least \\$450. Which system of inequalities represents this situation, where $x$ is the number of hours spent working at a café and $y$ is the number of hours spent giving piano lessons?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Hours: $x + y \\le 30$. Money: $14x + 16y \\ge 450$.",
+    "trap": "\"At least\" sounds small but means that number or more.",
+    "full": "At most 30 hours gives $\\le$. At least \\$450 gives $\\ge$. Each rate goes with its own job.",
+    "per_choice": {
+     "A": "Matches each hourly rate with the wrong job.",
+     "B": "Says she works 30 hours or more.",
+     "C": "Says she earns no more than \\$450."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Translated each phrase, then matched the signs to the words."
+   },
+   "family": "t:act-two-limits-at-once",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x + y \\le 30$ and $16x + 14y \\ge 450$"
+    },
+    {
+     "id": "B",
+     "text": "$x + y \\ge 30$ and $14x + 16y \\ge 450$"
+    },
+    {
+     "id": "C",
+     "text": "$x + y \\le 30$ and $14x + 16y \\le 450$"
+    },
+    {
+     "id": "D",
+     "text": "$x + y \\le 30$ and $14x + 16y \\ge 450$"
+    }
+   ],
+   "id": "act-two-limits-at-once-52edd142"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "two limits at once"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Carla earns \\$12 per hour working at a café and \\$14 per hour giving piano lessons. She can work at most 18 hours this week and wants to earn at least \\$230. Which system of inequalities represents this situation, where $x$ is the number of hours spent working at a café and $y$ is the number of hours spent giving piano lessons?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Hours: $x + y \\le 18$. Money: $12x + 14y \\ge 230$.",
+    "trap": "\"At least\" sounds small but means that number or more.",
+    "full": "At most 18 hours gives $\\le$. At least \\$230 gives $\\ge$. Each rate goes with its own job.",
+    "per_choice": {
+     "B": "Matches each hourly rate with the wrong job.",
+     "C": "Turns both signs around. \"At most\" means $\\le$, and \"at least\" means $\\ge$.",
+     "D": "Says she works 18 hours or more."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Translated each phrase, then matched the signs to the words."
+   },
+   "family": "t:act-two-limits-at-once",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x + y \\le 18$ and $12x + 14y \\ge 230$"
+    },
+    {
+     "id": "B",
+     "text": "$x + y \\le 18$ and $14x + 12y \\ge 230$"
+    },
+    {
+     "id": "C",
+     "text": "$x + y \\ge 18$ and $12x + 14y \\le 230$"
+    },
+    {
+     "id": "D",
+     "text": "$x + y \\ge 18$ and $12x + 14y \\ge 230$"
+    }
+   ],
+   "id": "act-two-limits-at-once-078a182d"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "two limits at once"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Ingrid earns \\$8 per hour working at a café and \\$15 per hour giving piano lessons. She can work at most 20 hours this week and wants to earn at least \\$230. Which system of inequalities represents this situation, where $x$ is the number of hours spent working at a café and $y$ is the number of hours spent giving piano lessons?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Hours: $x + y \\le 20$. Money: $8x + 15y \\ge 230$.",
+    "trap": "\"At least\" sounds small but means that number or more.",
+    "full": "At most 20 hours gives $\\le$. At least \\$230 gives $\\ge$. Each rate goes with its own job.",
+    "per_choice": {
+     "A": "Turns both signs around. \"At most\" means $\\le$, and \"at least\" means $\\ge$.",
+     "C": "Says she works 20 hours or more.",
+     "D": "Matches each hourly rate with the wrong job."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Translated each phrase, then matched the signs to the words."
+   },
+   "family": "t:act-two-limits-at-once",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x + y \\ge 20$ and $8x + 15y \\le 230$"
+    },
+    {
+     "id": "B",
+     "text": "$x + y \\le 20$ and $8x + 15y \\ge 230$"
+    },
+    {
+     "id": "C",
+     "text": "$x + y \\ge 20$ and $8x + 15y \\ge 230$"
+    },
+    {
+     "id": "D",
+     "text": "$x + y \\le 20$ and $15x + 8y \\ge 230$"
+    }
+   ],
+   "id": "act-two-limits-at-once-469d2431"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "expand and combine"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which expression is equivalent to $4(x^2 - 5) + (x + 8)(x - 6)$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Distribute the 4, multiply the binomials, and then combine like terms.",
+    "trap": "Multiplying two binomials gives four terms, and two of them have an $x$.",
+    "full": "$4x^2 - 20 + x^2 + 2x - 48 = 5x^2 + 2x - 68$.",
+    "per_choice": {
+     "B": "Multiplies only $x^2$ by 4, not the 5.",
+     "C": "Has the wrong sign on one of the middle terms.",
+     "D": "Loses the $x^2$ from the product of the binomials."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied out, then rebuilt the expression from its values at −1, 0 and 1."
+   },
+   "family": "t:act-expand-then-combine",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$5x^2 + 2x - 68$"
+    },
+    {
+     "id": "B",
+     "text": "$5x^2 + 2x - 53$"
+    },
+    {
+     "id": "C",
+     "text": "$5x^2 + 14x - 68$"
+    },
+    {
+     "id": "D",
+     "text": "$4x^2 + 2x - 68$"
+    }
+   ],
+   "id": "act-expand-then-combine-35faddfb"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "expand and combine"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which expression is equivalent to $3(x^2 - 3) + (x + 4)(x + 7)$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Distribute the 3, multiply the binomials, and then combine like terms.",
+    "trap": "Multiplying two binomials gives four terms, and two of them have an $x$.",
+    "full": "$3x^2 - 9 + x^2 + 11x + 28 = 4x^2 + 11x + 19$.",
+    "per_choice": {
+     "A": "Has the wrong sign on one of the middle terms.",
+     "B": "Adds the constants of the binomials instead of multiplying them.",
+     "D": "Leaves out the middle terms when multiplying the two binomials."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied out, then rebuilt the expression from its values at −1, 0 and 1."
+   },
+   "family": "t:act-expand-then-combine",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$4x^2 - 3x + 19$"
+    },
+    {
+     "id": "B",
+     "text": "$4x^2 + 11x + 2$"
+    },
+    {
+     "id": "C",
+     "text": "$4x^2 + 11x + 19$"
+    },
+    {
+     "id": "D",
+     "text": "$4x^2 + 19$"
+    }
+   ],
+   "id": "act-expand-then-combine-44ed0e90"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "expand and combine"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which expression is equivalent to $3(x^2 + 8) + (x + 4)(x + 7)$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Distribute the 3, multiply the binomials, and then combine like terms.",
+    "trap": "Multiplying two binomials gives four terms, and two of them have an $x$.",
+    "full": "$3x^2 + 24 + x^2 + 11x + 28 = 4x^2 + 11x + 52$.",
+    "per_choice": {
+     "A": "Multiplies only $x^2$ by 3, not the 8.",
+     "B": "Loses the $x^2$ from the product of the binomials.",
+     "C": "Has the wrong sign on one of the middle terms."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied out, then rebuilt the expression from its values at −1, 0 and 1."
+   },
+   "family": "t:act-expand-then-combine",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$4x^2 + 11x + 36$"
+    },
+    {
+     "id": "B",
+     "text": "$3x^2 + 11x + 52$"
+    },
+    {
+     "id": "C",
+     "text": "$4x^2 - 3x + 52$"
+    },
+    {
+     "id": "D",
+     "text": "$4x^2 + 11x + 52$"
+    }
+   ],
+   "id": "act-expand-then-combine-04860070"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "solve a quadratic that does not factor"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$x^2 + 4x - 2 = 0$\n\nWhich of the following is a solution to the given equation?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Complete the square: $(x + 2)^2 = 6$.",
+    "trap": "In the quadratic formula, the 2 divides both parts of the top.",
+    "full": "$x + 2 = \\pm \\sqrt{6}$, so $x = -2 \\pm \\sqrt{6}$.",
+    "per_choice": {
+     "A": "Has the wrong sign on the first term. The formula starts with $-b$.",
+     "B": "Divides the radical by 2, but not the first term.",
+     "D": "Does not divide by 2."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Completed the square, then used the quadratic formula."
+   },
+   "family": "t:act-roots-with-a-radical",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$2 - \\sqrt{6}$"
+    },
+    {
+     "id": "B",
+     "text": "$-4 - \\sqrt{6}$"
+    },
+    {
+     "id": "C",
+     "text": "$-2 - \\sqrt{6}$"
+    },
+    {
+     "id": "D",
+     "text": "$-4 - 2\\sqrt{6}$"
+    }
+   ],
+   "id": "act-roots-with-a-radical-4113ab33"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "solve a quadratic that does not factor"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$x^2 - 12x + 26 = 0$\n\nWhich of the following is a solution to the given equation?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Complete the square: $(x - 6)^2 = 10$.",
+    "trap": "In the quadratic formula, the 2 divides both parts of the top.",
+    "full": "$x - 6 = \\pm \\sqrt{10}$, so $x = 6 \\pm \\sqrt{10}$.",
+    "per_choice": {
+     "B": "Has the wrong sign on the first term. The formula starts with $-b$.",
+     "C": "Divides the radical by 2, but not the first term.",
+     "D": "Has a sign error under the radical."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Completed the square, then used the quadratic formula."
+   },
+   "family": "t:act-roots-with-a-radical",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$6 - \\sqrt{10}$"
+    },
+    {
+     "id": "B",
+     "text": "$-6 - \\sqrt{10}$"
+    },
+    {
+     "id": "C",
+     "text": "$12 - \\sqrt{10}$"
+    },
+    {
+     "id": "D",
+     "text": "$6 - \\sqrt{62}$"
+    }
+   ],
+   "id": "act-roots-with-a-radical-dd9ec0b8"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "solve a quadratic that does not factor"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$x^2 + 8x + 14 = 0$\n\nWhich of the following is a solution to the given equation?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Complete the square: $(x + 4)^2 = 2$.",
+    "trap": "In the quadratic formula, the 2 divides both parts of the top.",
+    "full": "$x + 4 = \\pm \\sqrt{2}$, so $x = -4 \\pm \\sqrt{2}$.",
+    "per_choice": {
+     "A": "Divides the first term by 2, but not the radical.",
+     "B": "Does not divide by 2.",
+     "C": "Divides the radical by 2, but not the first term."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Completed the square, then used the quadratic formula."
+   },
+   "family": "t:act-roots-with-a-radical",
+   "variant": "9",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-4 + 2\\sqrt{2}$"
+    },
+    {
+     "id": "B",
+     "text": "$-8 + 2\\sqrt{2}$"
+    },
+    {
+     "id": "C",
+     "text": "$-8 + \\sqrt{2}$"
+    },
+    {
+     "id": "D",
+     "text": "$-4 + \\sqrt{2}$"
+    }
+   ],
+   "id": "act-roots-with-a-radical-fa7ef93b"
+  }
+ ]
+}

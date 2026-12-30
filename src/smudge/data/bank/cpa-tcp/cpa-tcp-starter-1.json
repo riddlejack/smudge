@@ -1,0 +1,2323 @@
+{
+ "format": 1,
+ "pack": "cpa-tcp-starter-1",
+ "exam": "cpa-tcp",
+ "title": "TCP starter set",
+ "licence": "CC BY 4.0",
+ "passages": [
+  {
+   "id": "cpa-tcp-sim-loss-limits-docs",
+   "exam": "cpa-tcp",
+   "kind": "tabs",
+   "title": "Rowan and Tidewater LLC: 2026 file",
+   "parts": [
+    {
+     "id": "t1",
+     "label": "Basis file",
+     "body": "- Basis in the interest on January 1, 2026: \\$46,000. This includes Rowan’s share of all partnership debt on that date.\n- Cash paid in by Rowan on May 1, 2026: \\$12,000\n- No distributions in 2026\n- No loss was suspended from earlier years\n- For the at-risk rules, Tidewater is a single activity, and Rowan’s amount at risk differs from basis only by nonrecourse debt"
+    },
+    {
+     "id": "t2",
+     "label": "Schedule K-1",
+     "body": "| Item | Rowan’s share |\n|---|---|\n| Ordinary business loss | (80,000.0) |\n| Interest income | 2,000.0 |"
+    },
+    {
+     "id": "t3",
+     "label": "Debt schedule",
+     "body": "| Partnership debt | Jan 1, 2026 | Dec 31, 2026 |\n|---|---|---|\n| Bank loan, all members personally liable in their ownership shares | 60,000 | 95,000 |\n| Loan from the seller of equipment, nonrecourse | 30,000 | 30,000 |\n\nRowan’s share of each debt is 40%. The nonrecourse loan is not qualified nonrecourse financing."
+    },
+    {
+     "id": "t4",
+     "label": "Other 2026 items",
+     "body": "- Net income from a different passive activity: \\$9,000\n- Wages: \\$130,000\n- Interest and dividends from Rowan’s own accounts: \\$4,000"
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   }
+  },
+  {
+   "id": "cpa-tcp-sim-dispositions-docs",
+   "exam": "cpa-tcp",
+   "kind": "tabs",
+   "title": "Lark Design: 2026 dispositions",
+   "parts": [
+    {
+     "id": "t1",
+     "label": "Asset list",
+     "body": "| Asset | Bought | Cost | Depreciation taken | Use |\n|---|---|---|---|---|\n| Truck | Mar 2022 | 90,000 | 41,000 | Business |\n| Vacant lot | Jun 2019 | 155,000 | None | Business parking |\n| Studio land | Jan 2016 | 120,000 | None | Business |\n| Oro shares | Feb 2026 | 26,000 | None | Remy’s own investment |"
+    },
+    {
+     "id": "t2",
+     "label": "Sale papers",
+     "body": "- **Truck:** sold May 3, 2026 for \\$68,000 cash to an unrelated buyer.\n- **Vacant lot:** sold July 8, 2026 for \\$140,000 cash to an unrelated buyer.\n- **Studio land:** traded September 1, 2026 for other business land worth \\$200,000, plus \\$15,000 cash. No mortgages.\n- **Oro shares:** sold November 20, 2026 for \\$18,000 on the stock exchange."
+    },
+    {
+     "id": "t3",
+     "label": "Later events",
+     "body": "On December 9, 2026, Remy bought the same number of Oro shares for \\$19,500. Remy has no section 1231 losses from earlier years."
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "cpa-tcp-nonqualified-options",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.individuals",
+   "subtype": "income_deductions_and_estimated_tax",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "In 2024 Ira’s employer gave Ira nonqualified options, with no readily ascertainable value, to buy 1,000 shares at \\$20. In March 2026 Ira exercised them all when the stock was at \\$58. Ira still holds the shares, which were worth \\$65 on December 31, 2026. How much ordinary income does Ira report for 2026?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$0"
+    },
+    {
+     "id": "B",
+     "text": "\\$38,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$45,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$58,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "For nonqualified options, the spread at exercise is pay.",
+    "trap": "Using the rule for incentive stock options.",
+    "full": "1,000 × (\\$58 - \\$20) = \\$38,000. Ira’s basis is \\$58 a share, and later changes are capital.",
+    "per_choice": {
+     "A": "That is the regular tax result for incentive stock options.",
+     "C": "Income is measured at exercise, not at year end.",
+     "D": "The price paid for the shares must come off."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 83",
+      "url": "https://www.law.cornell.edu/uscode/text/26/83",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-iso-amt",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.individuals",
+   "subtype": "income_deductions_and_estimated_tax",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "In 2026 Noor exercised incentive stock options to buy 2,000 shares at \\$15 when they were worth \\$40, and still held the shares at year end. How does the exercise affect Noor’s 2026 taxes?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "It adds nothing to either income until the shares are sold"
+    },
+    {
+     "id": "B",
+     "text": "It adds \\$50,000 to both regular and alternative minimum taxable income"
+    },
+    {
+     "id": "C",
+     "text": "It adds \\$80,000 to alternative minimum taxable income only"
+    },
+    {
+     "id": "D",
+     "text": "It adds \\$50,000 to alternative minimum taxable income only"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The spread on incentive options counts for the alternative minimum tax at exercise.",
+    "trap": "Assuming that no tax effect at all comes from exercise.",
+    "full": "The spread is 2,000 × \\$25 = \\$50,000. Section 56(b)(3) removes the regular tax deferral for alternative minimum tax purposes. A sale in the same year would change this.",
+    "per_choice": {
+     "A": "Regular tax waits for a sale. The alternative minimum tax does not.",
+     "B": "Exercise is not a regular tax event for these options.",
+     "C": "The price paid comes off the value."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 56(b)(3)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/56",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-kiddie-tax",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.individuals",
+   "subtype": "income_deductions_and_estimated_tax",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "For 2026 the first \\$1,350 of a child’s unearned income is covered by the child’s standard deduction, and the next \\$1,350 is taxed at the child’s rate. Mia, age 12, has \\$9,200 of interest, no wages and no itemized deductions. Mia’s parents file jointly. How much of Mia’s income is taxed at the parents’ rate?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$1,350"
+    },
+    {
+     "id": "B",
+     "text": "\\$6,500"
+    },
+    {
+     "id": "C",
+     "text": "\\$7,850"
+    },
+    {
+     "id": "D",
+     "text": "\\$9,200"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Only unearned income above twice the base amount uses the parents’ rate.",
+    "trap": "Taking off only one \\$1,350.",
+    "full": "\\$9,200 - \\$1,350 - \\$1,350 = \\$6,500.",
+    "per_choice": {
+     "A": "This is the part taxed at Mia’s own rate.",
+     "C": "The second \\$1,350 is taxed at Mia’s rate.",
+     "D": "Both amounts come off first."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 1(g)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "IRS Rev. Proc. 2025-32, the unearned income amount for minor children",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-gift-loan",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.individuals",
+   "subtype": "income_deductions_and_estimated_tax",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "On January 1, 2026, Vic lent an adult child \\$80,000 with no interest, to help buy a home. The loan is payable on demand and was outstanding all year. The federal rate that applies for the full year is 4%. The child’s net investment income for 2026 was \\$2,100, and tax avoidance was not a purpose. How much interest income must Vic report?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$0"
+    },
+    {
+     "id": "B",
+     "text": "\\$1,100"
+    },
+    {
+     "id": "C",
+     "text": "\\$2,100"
+    },
+    {
+     "id": "D",
+     "text": "\\$3,200"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "For gift loans up to \\$100,000, imputed interest cannot exceed the borrower’s net investment income.",
+    "trap": "Imputing the full market interest.",
+    "full": "Interest at the federal rate is \\$3,200. The child’s net investment income is \\$2,100, above \\$1,000, so it caps the amount.",
+    "per_choice": {
+     "A": "It is zero only if net investment income is \\$1,000 or less.",
+     "B": "The limit replaces the full amount. It is not subtracted.",
+     "D": "For gift loans of \\$100,000 or less, the amount is limited by the borrower’s net investment income."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 7872(d)(1)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/7872",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-estimated-tax",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.individuals",
+   "subtype": "income_deductions_and_estimated_tax",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "Uma’s 2025 return covered 12 months and showed adjusted gross income of \\$210,000 and tax of \\$42,000. For 2026 Uma expects tax of \\$61,000, with \\$20,000 withheld from pay. What is the smallest total of 2026 estimated payments, made evenly and on time, that avoids an underpayment penalty?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$22,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$26,200"
+    },
+    {
+     "id": "C",
+     "text": "\\$34,900"
+    },
+    {
+     "id": "D",
+     "text": "\\$41,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Take the lesser of 90% of this year’s tax and 110% of last year’s, then subtract withholding.",
+    "trap": "Using 100% of last year’s tax for a high earner.",
+    "full": "110% × \\$42,000 = \\$46,200. 90% × \\$61,000 = \\$54,900. The lesser is \\$46,200, and less \\$20,000 withheld it is \\$26,200.",
+    "per_choice": {
+     "A": "Last year’s income was above \\$150,000, so 100% is not enough.",
+     "C": "The 110% rule gives a lower amount.",
+     "D": "Paying the full tax is safe but more than needed."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 6654(d)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/6654",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-which-stock",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.individuals",
+   "subtype": "income_deductions_and_estimated_tax",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "An investor owns stock worth \\$30,000 with a basis of \\$6,000, held for three years. The investor will give \\$30,000 to a public charity this year, either by giving the stock or by selling it and giving cash. The rates are 35% on ordinary income and 20% on long-term gains. The charitable deduction is the same size either way and is fully used. How much tax does giving the stock save, compared with selling it and giving cash?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$4,800"
+    },
+    {
+     "id": "B",
+     "text": "\\$6,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$8,400"
+    },
+    {
+     "id": "D",
+     "text": "\\$10,500"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Giving the stock avoids tax on its gain. The deduction is the same.",
+    "trap": "Counting the deduction as a saving of only one plan.",
+    "full": "For stock held over a year, the deduction starts from full value and the gain is never taxed. The saving is 20% × \\$24,000 = \\$4,800.",
+    "per_choice": {
+     "B": "Tax applies to the gain, not to the whole value.",
+     "C": "A gain on stock held over a year is taxed at the lower rate.",
+     "D": "This is 35% of the whole gift. Both plans give the same deduction, so it is not a difference."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 170(e)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/170",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-active-rental",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.individuals",
+   "subtype": "passive_activity_and_at_risk_limits",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "Sam actively participates in a rental house, but is not a real estate professional. The 2026 rental loss is \\$31,000. Sam files as single, has modified adjusted gross income of \\$118,000, and has no other passive items. How much of the loss is allowed in 2026?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$0"
+    },
+    {
+     "id": "B",
+     "text": "\\$16,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$22,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$25,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Reduce \\$25,000 by half of the income above \\$100,000.",
+    "trap": "Taking the reduction from the loss.",
+    "full": "\\$25,000 - 50% × \\$18,000 = \\$16,000. The other \\$15,000 is suspended.",
+    "per_choice": {
+     "A": "The allowance is gone only at income of \\$150,000.",
+     "C": "The reduction comes off the \\$25,000, not off the loss.",
+     "D": "The \\$25,000 is reduced once income passes \\$100,000."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 469(i)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/469",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-three-limits",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.individuals",
+   "subtype": "passive_activity_and_at_risk_limits",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "Ty has a limited partner interest with a basis of \\$50,000 before losses. The amount at risk is \\$32,000, because some of the partnership’s debt is nonrecourse and not qualified. Ty’s share of the 2026 loss is \\$45,000. Ty has \\$12,000 of income from another passive activity. How much of the loss is suspended under the passive activity rules?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$0"
+    },
+    {
+     "id": "B",
+     "text": "\\$13,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$20,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$33,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Run the loss through basis, then at risk, then passive.",
+    "trap": "Skipping the at-risk step.",
+    "full": "Basis allows all \\$45,000. The at-risk limit allows \\$32,000 and suspends \\$13,000. Of the \\$32,000, \\$12,000 offsets passive income and \\$20,000 is suspended as passive.",
+    "per_choice": {
+     "A": "Passive income covers only part of what passes the at-risk limit.",
+     "B": "This is the part suspended by the at-risk rules.",
+     "D": "The at-risk limit applies before the passive limit."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 465",
+      "url": "https://www.law.cornell.edu/uscode/text/26/465",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 469",
+      "url": "https://www.law.cornell.edu/uscode/text/26/469",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-passive-disposition",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.individuals",
+   "subtype": "passive_activity_and_at_risk_limits",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "In 2026 Bea sold a whole interest in a passive activity to an unrelated buyer in a taxable sale, for a gain of \\$15,000. The activity had \\$26,000 of suspended passive losses and no income or loss for 2026. Bea has no other passive activities. How much of the loss can offset Bea’s wages?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$0"
+    },
+    {
+     "id": "B",
+     "text": "\\$11,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$15,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$26,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "A full taxable sale releases suspended losses: first against the gain, then against other income.",
+    "trap": "Keeping the losses suspended because there is no other passive income.",
+    "full": "\\$26,000 - \\$15,000 = \\$11,000 is treated as not passive, so it offsets wages.",
+    "per_choice": {
+     "A": "A full taxable sale to an unrelated buyer frees the losses.",
+     "C": "This is the part used against the gain.",
+     "D": "The losses offset the gain on the activity first."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 469(g)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/469",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-taxable-gifts",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.individuals",
+   "subtype": "gift_tax",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "In 2026 Gil, who is unmarried, gave \\$50,000 cash to a niece, paid \\$28,000 directly to a university for a nephew’s tuition, gave \\$12,000 cash to the same nephew, and gave a friend a \\$30,000 interest in a trust that the friend can use only after ten years. The annual exclusion is \\$19,000 per person. What are Gil’s taxable gifts?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$31,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$42,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$61,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$82,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Tuition paid to the school is outside, and future interests get no exclusion.",
+    "trap": "Taking an exclusion for the trust interest.",
+    "full": "Niece: \\$50,000 - \\$19,000 = \\$31,000. Nephew: the tuition does not count, and \\$12,000 is under the exclusion. Friend: a future interest, so all \\$30,000 counts. The total is \\$61,000.",
+    "per_choice": {
+     "A": "This leaves out the trust interest.",
+     "B": "A gift that starts in the future gets no annual exclusion.",
+     "D": "Tuition paid straight to a school is not a gift for this purpose."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 2503",
+      "url": "https://www.law.cornell.edu/uscode/text/26/2503",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "IRS Rev. Proc. 2025-32, the annual exclusion for gifts",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-noncitizen-spouse",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.individuals",
+   "subtype": "gift_tax",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "In 2026 Hana, a U.S. citizen, gives \\$250,000 outright to a spouse who lives in the U.S. and is not a U.S. citizen. The special annual exclusion for gifts to such a spouse is \\$194,000. There were no other gifts. What is the taxable gift?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$0"
+    },
+    {
+     "id": "B",
+     "text": "\\$37,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$56,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$231,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "No marital deduction for a spouse who is not a citizen, but a much larger annual exclusion.",
+    "trap": "Assuming that every gift to a spouse is tax free.",
+    "full": "\\$250,000 - \\$194,000 = \\$56,000. The unified credit can cover the tax, but the gift must be reported.",
+    "per_choice": {
+     "A": "The unlimited marital deduction is only for a spouse who is a citizen.",
+     "B": "The two exclusions are not added together.",
+     "D": "The larger special exclusion applies in place of the regular one."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 2523(i)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/2523",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "IRS Rev. Proc. 2025-32, gifts to a spouse who is not a citizen",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-after-tax-yield",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.individuals",
+   "subtype": "personal_financial_planning",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "An investor will hold \\$50,000 of bonds for a year. The choices are a corporate bond paying 6.2% and an out-of-state city bond paying 4.5%. The investor’s federal rate is 32%. State tax is 5% on both, and the investor gets no federal deduction for it. Compared with the corporate bond, how much more does the better bond pay after tax in one year?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$142"
+    },
+    {
+     "id": "B",
+     "text": "\\$184.50"
+    },
+    {
+     "id": "C",
+     "text": "\\$297"
+    },
+    {
+     "id": "D",
+     "text": "\\$850"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "City bond interest escapes federal tax, but not another state’s tax.",
+    "trap": "Treating the city bond as free of all tax.",
+    "full": "Corporate: 6.2% × (1 - 37%) = 3.906%. City: 4.5% × 95% = 4.275%. The city bond pays 0.369% more, or \\$184.50.",
+    "per_choice": {
+     "A": "This leaves out state tax on both bonds: 4.5% less 4.216%.",
+     "C": "Out-of-state city bonds are still taxed by the investor’s state.",
+     "D": "This compares yields before tax."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 103",
+      "url": "https://www.law.cornell.edu/uscode/text/26/103",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-sec382",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.entities",
+   "subtype": "c_corporations",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "On December 31, 2025, Target Corp. had a net operating loss carryforward of \\$900,000 from 2022 when a new owner bought all of its stock for \\$4,000,000, its fair value. The long-term tax-exempt rate is 3.5%. Target keeps its business going and has 2026 taxable income of \\$500,000 before the loss. How much of the loss can it use in 2026?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$31,500"
+    },
+    {
+     "id": "B",
+     "text": "\\$112,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$140,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$400,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "After an ownership change, yearly use is limited to company value times the tax-exempt rate.",
+    "trap": "Stopping at the 80% of income limit.",
+    "full": "\\$4,000,000 × 3.5% = \\$140,000. That is less than 80% × \\$500,000 = \\$400,000, so it is the limit.",
+    "per_choice": {
+     "A": "The rate applies to the value of the company, not to the loss.",
+     "B": "The 80% test applies to income. It does not reduce this limit.",
+     "D": "The change of owner brings in a lower limit than 80% of income."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 382(b)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/382",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 172",
+      "url": "https://www.law.cornell.edu/uscode/text/26/172",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-corporate-capital-loss",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.entities",
+   "subtype": "c_corporations",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "In 2026 a C corporation had operating income of \\$200,000 and a net capital loss of \\$35,000. It had net capital gains of \\$10,000 in 2022, \\$8,000 in 2023, \\$6,000 in 2024 and \\$4,000 in 2025, and never used a carryback before. How much of the 2026 loss is left to carry forward to 2027?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$7,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$14,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$17,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$35,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Back three years, then forward five, and only against capital gains.",
+    "trap": "Going back to 2022.",
+    "full": "The loss is carried to 2023, 2024 and 2025, which use \\$8,000 + \\$6,000 + \\$4,000 = \\$18,000. The other \\$17,000 goes forward for up to five years.",
+    "per_choice": {
+     "A": "The loss goes back only three years. 2022 is too old.",
+     "B": "Corporations get no \\$3,000 deduction against ordinary income.",
+     "D": "The loss must be carried back first."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 1212(a)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1212",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 1211(a)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1211",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-sec351-boot",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.entities",
+   "subtype": "c_corporations",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "Kit moves land with a basis of \\$60,000 and a value of \\$150,000 to a new corporation. In return Kit gets all of its stock, worth \\$125,000, and \\$25,000 in cash. What are Kit’s recognized gain and stock basis?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Gain \\$25,000, stock basis \\$85,000"
+    },
+    {
+     "id": "B",
+     "text": "Gain \\$90,000, stock basis \\$125,000"
+    },
+    {
+     "id": "C",
+     "text": "Gain \\$0, stock basis \\$35,000"
+    },
+    {
+     "id": "D",
+     "text": "Gain \\$25,000, stock basis \\$60,000"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Gain is the lesser of real gain and cash. Basis is old basis minus cash plus gain.",
+    "trap": "Forgetting to subtract the cash from basis.",
+    "full": "The real gain is \\$90,000, and the cash is \\$25,000, so \\$25,000 is recognized. Stock basis is \\$60,000 - \\$25,000 + \\$25,000 = \\$60,000.",
+    "per_choice": {
+     "A": "The cash received must also be subtracted from basis.",
+     "B": "Kit controls the corporation right after, so only the cash is taxed.",
+     "C": "Gain is recognized up to the cash received."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 351(b)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/351",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 358",
+      "url": "https://www.law.cornell.edu/uscode/text/26/358",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-distribution-tiers",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.entities",
+   "subtype": "c_corporations",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A C corporation with \\$30,000 of current and accumulated earnings and profits paid \\$75,000 in cash to its only shareholder, whose stock basis was \\$20,000. How is the payment taxed to the shareholder?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "All \\$75,000 is a dividend, because the corporation had profits"
+    },
+    {
+     "id": "B",
+     "text": "\\$20,000 return of basis, \\$55,000 capital gain"
+    },
+    {
+     "id": "C",
+     "text": "\\$30,000 dividend, \\$45,000 capital gain"
+    },
+    {
+     "id": "D",
+     "text": "\\$30,000 dividend, \\$20,000 return of basis, \\$25,000 capital gain"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Earnings and profits first, then basis, then capital gain.",
+    "trap": "Leaving out the basis layer.",
+    "full": "\\$30,000 is a dividend. The next \\$20,000 takes basis to zero. The last \\$25,000 is capital gain.",
+    "per_choice": {
+     "A": "It is a dividend only up to earnings and profits.",
+     "B": "Earnings and profits come first.",
+     "C": "Basis is recovered before any capital gain."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 301(c)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/301",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 316",
+      "url": "https://www.law.cornell.edu/uscode/text/26/316",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-consolidated-group",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.entities",
+   "subtype": "c_corporations",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "P, a domestic corporation, owns 85% of the only class of stock of S1. S1 owns 80% of S2, and P owns 70% of S3. All are domestic C corporations with one class of stock. Nobody else in the group owns any of them. Which corporations may join in P’s consolidated return?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "P, S1, S2 and S3"
+    },
+    {
+     "id": "B",
+     "text": "P, S1 and S3"
+    },
+    {
+     "id": "C",
+     "text": "P and S1 only"
+    },
+    {
+     "id": "D",
+     "text": "P, S1 and S2"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Each corporation below the parent needs 80% of vote and value held directly by members of the group.",
+    "trap": "Multiplying the percentages down the chain.",
+    "full": "The test looks at stock owned directly by one or more members. S1 owns 80% of S2, which is enough. The product, 68%, does not matter.",
+    "per_choice": {
+     "A": "P’s 70% of S3 is below the 80% needed.",
+     "B": "S3 falls short, and S2 qualifies.",
+     "C": "S2 counts because S1, a member, owns 80% of it."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 1504(a)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1504",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-debt-basis",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.entities",
+   "subtype": "s_corporations",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "On January 1, 2025, Wes, the only shareholder of an S corporation, had stock basis of \\$10,000 and had lent it \\$25,000. The corporation lost \\$28,000 in 2025 and earned ordinary income of \\$12,000 in 2026. It made no distributions or loan payments. What are Wes’s stock and debt basis at the end of 2026?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Stock \\$0, debt \\$19,000"
+    },
+    {
+     "id": "B",
+     "text": "Stock \\$12,000, debt \\$7,000"
+    },
+    {
+     "id": "C",
+     "text": "Stock \\$5,000, debt \\$14,000"
+    },
+    {
+     "id": "D",
+     "text": "Stock \\$0, debt \\$25,000"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Losses use stock basis, then debt basis. Later income restores debt basis first.",
+    "trap": "Adding the new income to stock basis.",
+    "full": "In 2025 the loss takes stock to zero and debt down by \\$18,000 to \\$7,000. In 2026 the \\$12,000 of income goes to debt basis: \\$19,000. All of it is used there, so stock stays at zero.",
+    "per_choice": {
+     "B": "Income restores debt basis before it raises stock basis.",
+     "C": "Income is not shared between the two.",
+     "D": "Debt basis goes up only by the income earned."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 1367(b)(2)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1367",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-partnership-distribution",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.entities",
+   "subtype": "partnerships",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A partner’s basis in a partnership interest is \\$34,000. In a distribution that does not end the interest, the partner receives \\$10,000 in cash and land with a basis of \\$40,000 to the partnership and a value of \\$62,000. The partner did not contribute the land, and no debt or hot assets are involved. What is the partner’s basis in the land?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$24,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$34,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$40,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$62,000"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Cash reduces basis first. Land then takes the lower of its old basis and what is left.",
+    "trap": "Carrying over the partnership’s basis in full.",
+    "full": "\\$34,000 - \\$10,000 = \\$24,000 is left, less than \\$40,000, so the land takes \\$24,000. No gain or loss is recognized.",
+    "per_choice": {
+     "B": "Cash uses up basis first.",
+     "C": "The partner’s basis left after the cash is lower than this.",
+     "D": "Property does not get a basis equal to value here."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 731",
+      "url": "https://www.law.cornell.edu/uscode/text/26/731",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 732(a)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/732",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-sec754",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.entities",
+   "subtype": "partnerships",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "Dev buys a 25% interest in a partnership from a retiring partner for \\$200,000. The partnership has no debt. Its only assets are cash of \\$80,000 and a building with a basis of \\$320,000 and a value of \\$720,000. A section 754 election is in effect. What adjustment to the basis of partnership property is made for Dev?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$0"
+    },
+    {
+     "id": "B",
+     "text": "\\$100,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$120,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$400,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The step-up is the buyer’s cost minus the buyer’s share of inside basis.",
+    "trap": "Forgetting that cash has basis too.",
+    "full": "Dev’s share of inside basis is 25% × \\$400,000 = \\$100,000. The adjustment is \\$200,000 - \\$100,000 = \\$100,000, all of it for Dev’s share of the building.",
+    "per_choice": {
+     "A": "The election makes an adjustment on a purchase.",
+     "C": "This leaves out Dev’s share of the cash.",
+     "D": "This is the full gain in the building. Dev gets only a 25% share."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 743(b)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/743",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 754",
+      "url": "https://www.law.cornell.edu/uscode/text/26/754",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-trust-dni",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.entities",
+   "subtype": "trusts",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "A simple trust must pay out all of its accounting income each year. In 2026 it had taxable interest of \\$52,000, tax-exempt interest of \\$8,000 and a long-term capital gain of \\$20,000 that belongs to corpus. It paid deductible trustee fees of \\$6,000, all charged to income and all allocable to the taxable interest. What is distributable net income?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$46,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$54,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$60,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$74,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Include tax-exempt interest, and leave out gains that stay in corpus.",
+    "trap": "Including the capital gain.",
+    "full": "\\$52,000 + \\$8,000 - \\$6,000 = \\$54,000.",
+    "per_choice": {
+     "A": "Tax-exempt interest is part of distributable net income.",
+     "C": "Trustee fees reduce it.",
+     "D": "Gains kept in corpus are left out."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 643(a)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/643",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-unrelated-business",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.entities",
+   "subtype": "tax_exempt_organizations",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A charity runs an animal shelter. Its regular activities this year were: parking cars for the public near a stadium with paid staff (profit \\$40,000), a weekly bakery stall run by unpaid volunteers (profit \\$9,000), a shop that sells only donated goods with paid staff (profit \\$22,000), and fees from people who adopt animals (profit \\$15,000). How much of this profit comes from unrelated business?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$40,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$49,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$62,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$71,000"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Look for a regular business, unrelated to the purpose, with no exception.",
+    "trap": "Treating all sales by a charity as taxable.",
+    "full": "Paid parking is carried on regularly and is unrelated to animal care. The bakery and shop fall under exceptions in section 513(a), and adoption is part of the charity’s purpose.",
+    "per_choice": {
+     "B": "Work done almost entirely by unpaid people is excluded.",
+     "C": "Selling donated goods is excluded, even with paid staff.",
+     "D": "The bakery and the shop both fall under exceptions."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 513(a)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/513",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-salary-or-dividend",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.planning",
+   "subtype": "planning_for_c_corporations",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A C corporation has income of \\$300,000 before paying its owner, who works full time. Plan 1 pays the owner nothing and distributes all profit left after tax as a qualified dividend. Plan 2 pays a reasonable salary of \\$300,000 instead. The corporate rate is 21%. The owner pays 20% on dividends and 35% on salary. Ignore payroll and other taxes. How much total tax does Plan 2 save?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$5,400"
+    },
+    {
+     "id": "B",
+     "text": "\\$18,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$45,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$63,000"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Dividends are taxed twice. Salary is taxed once and is deductible.",
+    "trap": "Comparing only the owner’s two rates.",
+    "full": "Plan 1: \\$63,000 + 20% × \\$237,000 = \\$110,400. Plan 2: 35% × \\$300,000 = \\$105,000. The saving is \\$5,400.",
+    "per_choice": {
+     "B": "The dividend can be only what is left after corporate tax.",
+     "C": "This leaves out the corporate tax on Plan 1.",
+     "D": "This leaves out the tax on the owner."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 11",
+      "url": "https://www.law.cornell.edu/uscode/text/26/11",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 162(a)(1)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/162",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-built-in-gains",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.planning",
+   "subtype": "planning_for_s_corporations",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "A calendar-year C corporation became an S corporation on January 1, 2024. On that day the only assets whose value differed from their basis were land (value \\$500,000, basis \\$300,000) and a patent (value \\$90,000, basis \\$150,000). In 2026 it sold the land for \\$560,000. It has no loss carryforwards, and its taxable income as if it were a C corporation is \\$700,000. The rate is 21%. What is the built-in gains tax for 2026?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$0"
+    },
+    {
+     "id": "B",
+     "text": "\\$29,400"
+    },
+    {
+     "id": "C",
+     "text": "\\$42,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$54,600"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Tax the gain that existed at conversion, up to the net gain on all assets that day.",
+    "trap": "Ignoring the built-in loss on the patent.",
+    "full": "Built-in gain on the land is \\$200,000. The net gain on all assets at conversion was \\$200,000 - \\$60,000 = \\$140,000, which is the cap. 21% × \\$140,000 = \\$29,400.",
+    "per_choice": {
+     "A": "The sale falls within five years of the conversion.",
+     "C": "The net gain at conversion caps the gain that is taxed. The patent’s loss counts.",
+     "D": "Growth after the conversion is not a built-in gain."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 1374",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1374",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-corporate-liquidation",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.planning",
+   "subtype": "formation_and_liquidation",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A C corporation’s only asset is a building with a basis of \\$250,000 and a value of \\$400,000. It has no debt. It liquidates by selling the building, paying tax at 21%, and distributing the rest to its one shareholder, whose stock basis is \\$100,000. What is the shareholder’s gain?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$18,500"
+    },
+    {
+     "id": "B",
+     "text": "\\$150,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$268,500"
+    },
+    {
+     "id": "D",
+     "text": "\\$300,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Tax at the corporation first, then compare the cash left with stock basis.",
+    "trap": "Forgetting the corporate tax.",
+    "full": "Corporate tax is 21% × \\$150,000 = \\$31,500. The shareholder gets \\$368,500, less basis of \\$100,000: a gain of \\$268,500.",
+    "per_choice": {
+     "A": "This uses the gain instead of the cash that is paid out.",
+     "B": "This is the corporation’s gain.",
+     "D": "The corporation must pay its own tax first."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 336",
+      "url": "https://www.law.cornell.edu/uscode/text/26/336",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 331",
+      "url": "https://www.law.cornell.edu/uscode/text/26/331",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-precontribution-gain",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.planning",
+   "subtype": "planning_for_partnerships",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "Zed put land with a basis of \\$40,000 and a value of \\$100,000 into an equal partnership with Yan, who put in \\$100,000 cash. Two years later the partnership sold the land for \\$130,000. How much of the taxable gain goes to Zed?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$45,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$60,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$75,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$90,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The gain that existed at contribution goes to the contributor. The rest is shared.",
+    "trap": "Splitting the whole gain equally.",
+    "full": "The gain is \\$90,000. The first \\$60,000 existed at contribution and belongs to Zed under section 704(c). The other \\$30,000 is split, so Zed reports \\$75,000.",
+    "per_choice": {
+     "A": "An equal split of all the gain would move part of Zed’s old gain to Yan.",
+     "B": "This leaves out Zed’s half of the growth after the contribution.",
+     "D": "Yan gets half of the growth after the contribution."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 704(c)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/704",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-entity-real-estate",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.planning",
+   "subtype": "formation_and_liquidation",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "An entity owns land with a basis of \\$300,000 and a value of \\$500,000. It gives the land to one owner in a distribution that does not end that owner’s interest. The owner did not contribute the land, has a basis of \\$350,000 in the interest, and no debt is involved. How much gain does the entity recognize if it is an S corporation, and if it is a partnership?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "S corporation \\$200,000, partnership \\$200,000"
+    },
+    {
+     "id": "B",
+     "text": "S corporation \\$0, partnership \\$0"
+    },
+    {
+     "id": "C",
+     "text": "S corporation \\$150,000, partnership \\$0"
+    },
+    {
+     "id": "D",
+     "text": "S corporation \\$200,000, partnership \\$0"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Partnerships can usually distribute appreciated property without tax. Corporations cannot.",
+    "trap": "Thinking that all pass-through entities work the same way.",
+    "full": "Section 311(b) treats a corporation, including an S corporation, as selling appreciated property at value when it distributes it. Under section 731(b) a partnership recognizes no gain.",
+    "per_choice": {
+     "A": "A partnership generally has no gain when it distributes property.",
+     "B": "Passing income through to owners does not stop this gain from arising.",
+     "C": "The owner’s basis does not enter into the entity’s gain."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 311(b)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/311",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 731(b)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/731",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 1371",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1371",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-like-kind-debt",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.dispositions",
+   "subtype": "nontaxable_dispositions",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "In 2026 Quinn trades a rental building (basis \\$180,000, mortgage \\$90,000) for another rental building worth \\$310,000 with a mortgage of \\$50,000. Quinn also gets \\$30,000 in cash. Each side takes over the other’s mortgage. What gain does Quinn recognize?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$30,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$70,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$120,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$200,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Recognized gain is limited to cash plus net debt relief.",
+    "trap": "Leaving out the mortgage that the other side took over.",
+    "full": "Real gain is \\$310,000 + \\$30,000 + \\$90,000 - \\$50,000 - \\$180,000 = \\$200,000. Cash of \\$30,000 plus net debt relief of \\$40,000 is \\$70,000, which is less, so it is recognized.",
+    "per_choice": {
+     "A": "Net debt relief counts as cash received.",
+     "C": "The mortgage taken on reduces the debt relief.",
+     "D": "This is the full gain. Only the part received as cash or debt relief is taxed now."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 1031",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1031",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-involuntary",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.dispositions",
+   "subtype": "nontaxable_dispositions",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "In 2026 a fire destroyed a warehouse with a basis of \\$210,000. Insurance paid \\$380,000. The owner bought a similar warehouse the next year for \\$350,000 and elected to defer as much gain as possible. What are the recognized gain and the basis of the new warehouse?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Gain \\$30,000, basis \\$350,000"
+    },
+    {
+     "id": "B",
+     "text": "Gain \\$170,000, basis \\$350,000"
+    },
+    {
+     "id": "C",
+     "text": "Gain \\$0, basis \\$210,000"
+    },
+    {
+     "id": "D",
+     "text": "Gain \\$30,000, basis \\$210,000"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Gain is taxed only up to the money not reinvested, and the deferred gain lowers the new basis.",
+    "trap": "Forgetting to reduce the new basis.",
+    "full": "The real gain is \\$170,000. \\$380,000 - \\$350,000 = \\$30,000 is recognized. The new basis is \\$350,000 - \\$140,000 deferred = \\$210,000.",
+    "per_choice": {
+     "A": "The new basis must be lowered by the gain that was deferred.",
+     "B": "The election defers the gain, except for the part not reinvested.",
+     "C": "\\$30,000 of the insurance money was not reinvested."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 1033",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1033",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-depreciation-recapture",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.dispositions",
+   "subtype": "gains_losses_and_netting",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "In 2026 a sole proprietor sold a machine for \\$95,000. It had cost \\$80,000 five years earlier, and \\$56,000 of depreciation had been taken. How is the gain treated?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$56,000 ordinary, \\$15,000 section 1231"
+    },
+    {
+     "id": "B",
+     "text": "\\$71,000 ordinary"
+    },
+    {
+     "id": "C",
+     "text": "\\$71,000 section 1231"
+    },
+    {
+     "id": "D",
+     "text": "\\$15,000 ordinary, \\$56,000 section 1231"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Ordinary income up to depreciation taken. The rest is section 1231 gain.",
+    "trap": "Treating the whole gain as ordinary.",
+    "full": "Basis is \\$24,000, so the gain is \\$71,000. \\$56,000 is recaptured under section 1245. The \\$15,000 above original cost is section 1231 gain.",
+    "per_choice": {
+     "B": "Ordinary income is limited to the depreciation taken.",
+     "C": "Depreciation taken comes back as ordinary income first.",
+     "D": "This has the two parts the wrong way round."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 1245",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1245",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 1231",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1231",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-lookback",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.dispositions",
+   "subtype": "gains_losses_and_netting",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "Ola has a net section 1231 gain of \\$48,000 in 2026, after any depreciation recapture. Ola’s only earlier section 1231 results were a net loss of \\$20,000 in 2023 and a net gain of \\$5,000 in 2025. How much of the 2026 gain is ordinary income?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$0"
+    },
+    {
+     "id": "B",
+     "text": "\\$15,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$20,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$48,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Net 1231 gain is ordinary up to 1231 losses of the past five years not yet recaptured.",
+    "trap": "Ignoring what 2025 already used.",
+    "full": "The 2023 loss was \\$20,000. In 2025, \\$5,000 of gain was treated as ordinary, which leaves \\$15,000. So \\$15,000 of the 2026 gain is ordinary and \\$33,000 is long-term capital gain.",
+    "per_choice": {
+     "A": "Losses in the last five years turn later gain into ordinary income.",
+     "C": "The 2025 gain already recaptured \\$5,000 of the loss.",
+     "D": "Only the amount of unrecaptured loss is treated this way."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 1231(c)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1231",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-related-loss",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.dispositions",
+   "subtype": "related_parties_and_imputed_interest",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "Pia sold stock with a basis of \\$40,000 to a brother for its value of \\$31,000. A year and a half later the brother sold it to a stranger for \\$37,000. What does the brother report?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "No gain or loss"
+    },
+    {
+     "id": "B",
+     "text": "\\$9,000 loss"
+    },
+    {
+     "id": "C",
+     "text": "\\$6,000 gain"
+    },
+    {
+     "id": "D",
+     "text": "\\$3,000 loss"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The seller’s denied loss can wipe out the buyer’s later gain, but no more than that.",
+    "trap": "Letting the unused loss create a deduction.",
+    "full": "Pia’s \\$9,000 loss is denied. The brother’s gain of \\$37,000 - \\$31,000 = \\$6,000 is reduced to zero. The other \\$3,000 of the denied loss is never used.",
+    "per_choice": {
+     "B": "Pia’s loss does not pass to the brother as a loss.",
+     "C": "The gain can be reduced by the loss that Pia could not deduct.",
+     "D": "Pia’s loss can only offset gain. It cannot create a loss."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 267(d)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/267",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-sim-loss-limits",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.individuals",
+   "subtype": "passive_activity_and_at_risk_limits",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "Rowan is a 40% partner in Tidewater LLC, which is taxed as a partnership. Rowan does not materially participate, and Tidewater does not hold real estate. Use the documents to run Rowan’s 2026 loss through each limit. Enter all amounts as positive numbers.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "form",
+    "slots": [
+     {
+      "id": "b",
+      "label": "Basis before the 2026 loss",
+      "before": "$"
+     },
+     {
+      "id": "bs",
+      "label": "Loss suspended for lack of basis",
+      "before": "$"
+     },
+     {
+      "id": "ar",
+      "label": "Amount at risk before the loss",
+      "before": "$"
+     },
+     {
+      "id": "as",
+      "label": "Loss suspended under the at-risk rules",
+      "before": "$"
+     },
+     {
+      "id": "ps",
+      "label": "Loss suspended under the passive activity rules",
+      "before": "$"
+     },
+     {
+      "id": "dd",
+      "label": "Loss deducted in 2026",
+      "before": "$"
+     },
+     {
+      "id": "eb",
+      "label": "Basis on December 31, 2026",
+      "before": "$"
+     }
+    ]
+   },
+   "passage": "cpa-tcp-sim-loss-limits-docs",
+   "key": {
+    "b": {
+     "value": "74000",
+     "tolerance": 1
+    },
+    "bs": {
+     "value": "6000",
+     "tolerance": 1
+    },
+    "ar": {
+     "value": "62000",
+     "tolerance": 1
+    },
+    "as": {
+     "value": "12000",
+     "tolerance": 1
+    },
+    "ps": {
+     "value": "53000",
+     "tolerance": 1
+    },
+    "dd": {
+     "value": "9000",
+     "tolerance": 1
+    },
+    "eb": {
+     "value": "0",
+     "tolerance": 1
+    }
+   },
+   "explanation": {
+    "key_step": "Apply the limits in order: basis, at risk, passive. Basis falls by the loss allowed at the first step.",
+    "trap": "Counting nonrecourse debt as an amount at risk.",
+    "full": "Basis: \\$46,000 + \\$12,000 + 40% × \\$35,000 + \\$2,000 = \\$74,000. The loss is \\$80,000, so \\$6,000 is suspended for lack of basis. At risk: \\$74,000 less Rowan’s \\$12,000 of nonrecourse debt is \\$62,000, which suspends \\$12,000. Of the \\$62,000 left, \\$9,000 offsets other passive income and \\$53,000 is suspended. Interest and dividends are not passive income. Basis ends at \\$0, because it falls even when later rules suspend the loss.",
+    "refs": [
+     {
+      "name": "26 U.S.C. § 704(d)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/704",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 705",
+      "url": "https://www.law.cornell.edu/uscode/text/26/705",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 752",
+      "url": "https://www.law.cornell.edu/uscode/text/26/752",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 465",
+      "url": "https://www.law.cornell.edu/uscode/text/26/465",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 469",
+      "url": "https://www.law.cornell.edu/uscode/text/26/469",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-tcp-sim-dispositions",
+   "exam": "cpa-tcp",
+   "section": "tcp",
+   "type": "tcp.dispositions",
+   "subtype": "gains_losses_and_netting",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "Lark Design is a sole proprietorship owned by Remy. Use the documents to work out the 2026 result of each disposition. Enter losses as positive numbers.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "form",
+    "slots": [
+     {
+      "id": "tg",
+      "label": "Truck: gain recognized",
+      "before": "$"
+     },
+     {
+      "id": "tc",
+      "label": "Truck: character of the gain",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Ordinary income"
+       },
+       {
+        "id": "B",
+        "text": "Section 1231"
+       },
+       {
+        "id": "C",
+        "text": "Capital, long term"
+       },
+       {
+        "id": "D",
+        "text": "Capital, short term"
+       },
+       {
+        "id": "E",
+        "text": "Not recognized"
+       }
+      ]
+     },
+     {
+      "id": "ll",
+      "label": "Vacant lot: loss recognized",
+      "before": "$"
+     },
+     {
+      "id": "lc",
+      "label": "Vacant lot: character of the loss",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Ordinary income"
+       },
+       {
+        "id": "B",
+        "text": "Section 1231"
+       },
+       {
+        "id": "C",
+        "text": "Capital, long term"
+       },
+       {
+        "id": "D",
+        "text": "Capital, short term"
+       },
+       {
+        "id": "E",
+        "text": "Not recognized"
+       }
+      ]
+     },
+     {
+      "id": "sg",
+      "label": "Studio land: gain recognized",
+      "before": "$"
+     },
+     {
+      "id": "sb",
+      "label": "Studio land: basis of the new land",
+      "before": "$"
+     },
+     {
+      "id": "ol",
+      "label": "Oro shares: loss deducted in 2026",
+      "before": "$"
+     },
+     {
+      "id": "ob",
+      "label": "Oro shares: basis of the shares bought in December",
+      "before": "$"
+     }
+    ]
+   },
+   "passage": "cpa-tcp-sim-dispositions-docs",
+   "key": {
+    "tg": {
+     "value": "19000",
+     "tolerance": 1
+    },
+    "tc": "A",
+    "ll": {
+     "value": "15000",
+     "tolerance": 1
+    },
+    "lc": "B",
+    "sg": {
+     "value": "15000",
+     "tolerance": 1
+    },
+    "sb": {
+     "value": "120000",
+     "tolerance": 1
+    },
+    "ol": {
+     "value": "0",
+     "tolerance": 1
+    },
+    "ob": {
+     "value": "27500",
+     "tolerance": 1
+    }
+   },
+   "explanation": {
+    "key_step": "Take the assets one at a time, and check the dates for the wash sale.",
+    "trap": "Deducting the Oro loss even though the same stock was bought 19 days later.",
+    "full": "Truck: basis \\$49,000, gain \\$19,000. That is less than the \\$41,000 of depreciation, so all of it is ordinary under section 1245. Lot: business land held over a year, loss of \\$15,000 under section 1231. Studio land: real gain is \\$95,000, taxed up to the cash of \\$15,000; new basis is \\$120,000 - \\$15,000 + \\$15,000 = \\$120,000. Oro: replacement shares within 30 days make it a wash sale. The \\$8,000 loss is denied and added to the new basis: \\$27,500.",
+    "refs": [
+     {
+      "name": "26 U.S.C. § 1245",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1245",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 1231",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1231",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 1031",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1031",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 1091",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1091",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

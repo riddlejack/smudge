@@ -1,0 +1,4847 @@
+{
+ "format": 1,
+ "ways": {
+  "lr.weaken": [
+   "lesson",
+   "spot",
+   "timed"
+  ],
+  "lr.strengthen": [
+   "lesson",
+   "spot",
+   "tutor"
+  ],
+  "lr.evaluate": [
+   "lesson",
+   "tutor"
+  ],
+  "lr.flaw": [
+   "spot",
+   "cards",
+   "lesson"
+  ],
+  "lr.necessary_assumption": [
+   "lesson",
+   "spot",
+   "tutor"
+  ],
+  "lr.sufficient_assumption": [
+   "spot",
+   "lesson",
+   "cards"
+  ],
+  "lr.must_be_true": [
+   "cards",
+   "spot",
+   "lesson"
+  ],
+  "lr.point_at_issue": [
+   "spot",
+   "lesson"
+  ],
+  "lr.parallel": [
+   "spot",
+   "lesson",
+   "timed"
+  ],
+  "lr.main_conclusion": [
+   "spot",
+   "lesson"
+  ],
+  "lr.principle": [
+   "lesson",
+   "spot"
+  ],
+  "lr.resolve_paradox": [
+   "lesson",
+   "spot"
+  ],
+  "rc.main_point": [
+   "lesson",
+   "tutor"
+  ],
+  "rc.inference": [
+   "lesson",
+   "spot",
+   "timed"
+  ],
+  "rc.detail": [
+   "lesson",
+   "timed"
+  ],
+  "rc.author_attitude": [
+   "cards",
+   "spot",
+   "lesson"
+  ],
+  "rc.function_structure": [
+   "spot",
+   "lesson",
+   "tutor"
+  ],
+  "rc.comparative": [
+   "lesson",
+   "tutor"
+  ],
+  "lr.most_strongly_supported": [
+   "lesson",
+   "tutor"
+  ],
+  "lr.method": [
+   "lesson",
+   "tutor"
+  ],
+  "lr.role": [
+   "spot",
+   "lesson"
+  ],
+  "lr.parallel_flaw": [
+   "lesson",
+   "timed"
+  ],
+  "rc.application": [
+   "lesson",
+   "timed"
+  ]
+ },
+ "cards": [
+  {
+   "id": "lsat-if",
+   "scope": "lr.must_be_true.if_then",
+   "kind": "rule",
+   "front": "“If A, then B.” Which part is enough, and which part is needed?",
+   "back": "A is enough for B. B is needed for A.",
+   "example": "If it is a robin, it is a bird."
+  },
+  {
+   "id": "lsat-only-if",
+   "scope": "lr.must_be_true.if_then",
+   "kind": "rule",
+   "front": "Turn “A only if B” into an if-then.",
+   "back": "If A, then B. The words “only if” come right before what is needed.",
+   "example": "You may vote only if you are registered. If you may vote, you are registered."
+  },
+  {
+   "id": "lsat-the-only",
+   "scope": "lr.must_be_true.if_then",
+   "kind": "rule",
+   "front": "Turn “The only A are B” into an if-then.",
+   "back": "If A, then B. “The only” comes right before the “if” part.",
+   "example": "The only people allowed in are staff. If you are allowed in, you are staff."
+  },
+  {
+   "id": "lsat-only",
+   "scope": "lr.must_be_true.if_then",
+   "kind": "rule",
+   "front": "Turn “Only A are B” into an if-then.",
+   "back": "If B, then A. The word “only” comes right before what is needed.",
+   "example": "Only members can borrow. If you can borrow, you are a member."
+  },
+  {
+   "id": "lsat-unless",
+   "scope": "lr.must_be_true.if_then",
+   "kind": "rule",
+   "front": "Turn “A unless B” into an if-then.",
+   "back": "If not B, then A. Read “unless” as “if not”.",
+   "example": "We will walk unless it rains. If it does not rain, we will walk."
+  },
+  {
+   "id": "lsat-unless-trap",
+   "scope": "lr.must_be_true.if_then",
+   "kind": "trap",
+   "front": "“We will walk unless it rains.” It rains. What follows?",
+   "back": "Nothing. The rule only covers the case where it does not rain."
+  },
+  {
+   "id": "lsat-no-without",
+   "scope": "lr.must_be_true.if_then",
+   "kind": "rule",
+   "front": "Turn “No A without B” into an if-then.",
+   "back": "If A, then B. What comes after “without” is needed.",
+   "example": "No smoke without fire. If there is smoke, there is fire."
+  },
+  {
+   "id": "lsat-no-are",
+   "scope": "lr.must_be_true.if_then",
+   "kind": "rule",
+   "front": "Turn “No A are B” into an if-then.",
+   "back": "If A, then not B. It also runs the other way: if B, then not A.",
+   "example": "No cats are dogs."
+  },
+  {
+   "id": "lsat-contrapositive",
+   "scope": "lr.must_be_true.if_then",
+   "kind": "rule",
+   "front": "What is the contrapositive of “If A, then B”?",
+   "back": "If not B, then not A. Swap the two parts and deny both. It always means the same as the original.",
+   "example": "If it is a robin, it is a bird. If it is not a bird, it is not a robin."
+  },
+  {
+   "id": "lsat-contra-and",
+   "scope": "lr.must_be_true.if_then",
+   "kind": "rule",
+   "front": "What is the contrapositive of “If A, then B and C”?",
+   "back": "If not B or not C, then not A. Missing either one is enough.",
+   "example": "To pass you need the essay and the exam. Miss one and you do not pass."
+  },
+  {
+   "id": "lsat-contra-or",
+   "scope": "lr.must_be_true.if_then",
+   "kind": "rule",
+   "front": "What is the contrapositive of “If A or B, then C”?",
+   "back": "If not C, then not A and not B. The “or” turns into “and”."
+  },
+  {
+   "id": "lsat-reversal",
+   "scope": "lr.must_be_true.if_then",
+   "kind": "trap",
+   "front": "You know “If A, then B”, and B is true. What follows about A?",
+   "back": "Nothing. B can be true for other reasons.",
+   "example": "Robins are birds. This is a bird. It may be an owl."
+  },
+  {
+   "id": "lsat-negation",
+   "scope": "lr.must_be_true.if_then",
+   "kind": "trap",
+   "front": "You know “If A, then B”, and A is false. What follows about B?",
+   "back": "Nothing. The rule is silent when A is false."
+  },
+  {
+   "id": "lsat-chain",
+   "scope": "lr.must_be_true.if_then",
+   "kind": "rule",
+   "front": "If A then B. If B then C. What can you join up?",
+   "back": "If A, then C. Backward: if not C, then not A."
+  },
+  {
+   "id": "lsat-no-chain",
+   "scope": "lr.must_be_true.if_then",
+   "kind": "trap",
+   "front": "If A then B. If A then C. Does B lead to C?",
+   "back": "No. Both rules start at A, so neither links B to C."
+  },
+  {
+   "id": "lsat-if-and-only-if",
+   "scope": "lr.must_be_true.if_then",
+   "kind": "rule",
+   "front": "What does “A if and only if B” tell you?",
+   "back": "A and B always come together. If one is true so is the other, and if one is false so is the other."
+  },
+  {
+   "id": "lsat-either-or",
+   "scope": "lr.must_be_true.if_then",
+   "kind": "rule",
+   "front": "“Either A or B” on the LSAT. Can both be true?",
+   "back": "Yes, unless something rules it out, such as “but not both”. What you know is that at least one is true."
+  },
+  {
+   "id": "lsat-needed-words",
+   "scope": "lr.must_be_true.if_then",
+   "kind": "pattern",
+   "front": "What do “must”, “requires” and “depends on” usually mark: what is enough, or what is needed?",
+   "back": "What is needed. “Necessary” and “essential” do the same.",
+   "example": "This lamp requires a battery. If the lamp is lit, it has a battery."
+  },
+  {
+   "id": "lsat-enough-words",
+   "scope": "lr.must_be_true.if_then",
+   "kind": "pattern",
+   "front": "What do “all”, “every” and “whenever” usually mark: what is enough, or what is needed?",
+   "back": "What is enough. “Any” and “each” do the same.",
+   "example": "Every guest gets a key. If you are a guest, you get a key."
+  },
+  {
+   "id": "lsat-some",
+   "scope": "lr.must_be_true.amounts",
+   "kind": "rule",
+   "front": "What does “some” mean on the LSAT?",
+   "back": "At least one. It could be all of them."
+  },
+  {
+   "id": "lsat-most",
+   "scope": "lr.must_be_true.amounts",
+   "kind": "rule",
+   "front": "What does “most” mean on the LSAT?",
+   "back": "More than half. It could be all of them."
+  },
+  {
+   "id": "lsat-not-all",
+   "scope": "lr.must_be_true.amounts",
+   "kind": "rule",
+   "front": "What does “Not all A are B” tell you for certain?",
+   "back": "At least one A is not B. It leaves open that no A is B."
+  },
+  {
+   "id": "lsat-most-most",
+   "scope": "lr.must_be_true.amounts",
+   "kind": "rule",
+   "front": "Most A are B. Most A are C. What must be true about B and C?",
+   "back": "Some B are C. Two groups that each take more than half of A have to overlap.",
+   "example": "Most guests had soup and most had cake, so someone had both."
+  },
+  {
+   "id": "lsat-some-some",
+   "scope": "lr.must_be_true.amounts",
+   "kind": "trap",
+   "front": "Some A are B. Some A are C. Must some B be C?",
+   "back": "No. They could be different A's.",
+   "example": "Some guests had soup and some had cake. Maybe no one had both."
+  },
+  {
+   "id": "lsat-all-some",
+   "scope": "lr.must_be_true.amounts",
+   "kind": "rule",
+   "front": "All A are B. Some A are C. What must be true about B and C?",
+   "back": "Some B are C. The A's that are C are also B.",
+   "example": "All nurses here speak French. Some nurses here ski. So some French speakers ski."
+  },
+  {
+   "id": "lsat-most-reverse",
+   "scope": "lr.must_be_true.amounts",
+   "kind": "trap",
+   "front": "Most A are B. Must most B be A?",
+   "back": "No. You only know that some B are A.",
+   "example": "Most judges are adults. Most adults are not judges."
+  },
+  {
+   "id": "lsat-some-reverse",
+   "scope": "lr.must_be_true.amounts",
+   "kind": "rule",
+   "front": "Some A are B. Can you turn it around?",
+   "back": "Yes. Some B are A. “Some” works in both directions."
+  },
+  {
+   "id": "lsat-all-most-chain",
+   "scope": "lr.must_be_true.amounts",
+   "kind": "rule",
+   "front": "Most A are B. All B are C. What must be true about A and C?",
+   "back": "Most A are C. The A's that are B come along with the B's."
+  },
+  {
+   "id": "lsat-most-all-trap",
+   "scope": "lr.must_be_true.amounts",
+   "kind": "trap",
+   "front": "All A are B. Most B are C. Must some A be C?",
+   "back": "No. The A's could all sit in the part of B that is not C.",
+   "example": "All penguins are birds. Most birds fly. No penguin flies."
+  },
+  {
+   "id": "lsat-percent-number",
+   "scope": "lr.must_be_true.amounts",
+   "kind": "trap",
+   "front": "A share went up. Must the number have gone up?",
+   "back": "No. The total may have shrunk. A share and a number are different things.",
+   "example": "Half of 10 is less than a third of 60."
+  },
+  {
+   "id": "lsat-correlation",
+   "scope": "lr.flaw.causal",
+   "kind": "pattern",
+   "front": "Flaw: two things happen together, so one is said to cause the other. Name three other stories that would fit.",
+   "back": "Something else causes both, the cause runs the other way, or it is chance."
+  },
+  {
+   "id": "lsat-causal-phrase",
+   "scope": "lr.flaw.causal",
+   "kind": "pattern",
+   "front": "“Mistakes a correlation for a causal relationship.” What did the argument do wrong?",
+   "back": "It saw two things go together and decided that one brings about the other.",
+   "example": "Tall children read better, so height must help reading. Age explains both."
+  },
+  {
+   "id": "lsat-after-so-because",
+   "scope": "lr.flaw.causal",
+   "kind": "pattern",
+   "front": "One thing came first, so it is said to have caused the next. How might the test phrase this flaw?",
+   "back": "“Infers a causal connection merely from the order in which two events occurred.”"
+  },
+  {
+   "id": "lsat-reverse-cause",
+   "scope": "lr.flaw.causal",
+   "kind": "pattern",
+   "front": "“Overlooks the possibility that the supposed effect is really the cause.” What does that mean in plain words?",
+   "back": "The argument may have cause and effect the wrong way around.",
+   "example": "Umbrellas come out on rainy days, so umbrellas bring rain. It is the rain that brings them out."
+  },
+  {
+   "id": "lsat-nec-suf",
+   "scope": "lr.flaw.conditional",
+   "kind": "pattern",
+   "front": "“Treats something necessary for a result as if it were sufficient.” What mistake is that?",
+   "back": "It takes one thing you need and acts as if that alone gets the result.",
+   "example": "You need flour to bake bread. She has flour, so she will bake bread."
+  },
+  {
+   "id": "lsat-suf-nec",
+   "scope": "lr.flaw.conditional",
+   "kind": "pattern",
+   "front": "“Treats a sufficient condition as if it were required.” What mistake is that?",
+   "back": "It takes one way to get the result and acts as if there were no other way.",
+   "example": "A taxi would get you there. You have no taxi, so you cannot get there."
+  },
+  {
+   "id": "lsat-sample",
+   "scope": "lr.flaw.sample",
+   "kind": "pattern",
+   "front": "“Relies on a sample that is unlikely to be representative.” What is wrong?",
+   "back": "The people or things looked at may differ from the group the conclusion is about, in a way that matters.",
+   "example": "Asking gym members how often most people exercise."
+  },
+  {
+   "id": "lsat-small-sample",
+   "scope": "lr.flaw.sample",
+   "kind": "pattern",
+   "front": "How might the test describe a general claim that rests on one or two cases?",
+   "back": "“Draws a general conclusion from too few instances.”"
+  },
+  {
+   "id": "lsat-bad-analogy",
+   "scope": "lr.flaw.analogy",
+   "kind": "pattern",
+   "front": "“Treats two things as alike without showing that they are alike in the relevant respect.” Name the flaw.",
+   "back": "A bad comparison. The two things may differ in just the way that matters."
+  },
+  {
+   "id": "lsat-ad-hominem",
+   "scope": "lr.flaw.ad_hominem",
+   "kind": "pattern",
+   "front": "What is an attack on the person?",
+   "back": "Rejecting a claim because of who makes it, not because of what is wrong with it.",
+   "example": "He is rude, so his forecast must be wrong."
+  },
+  {
+   "id": "lsat-circular",
+   "scope": "lr.flaw.circular",
+   "kind": "pattern",
+   "front": "“Presupposes what it sets out to prove.” Name the flaw in plain words.",
+   "back": "Circular reasoning. The evidence already assumes the conclusion, often by saying it again.",
+   "example": "He can be trusted, because he is trustworthy."
+  },
+  {
+   "id": "lsat-authority",
+   "scope": "lr.flaw.appeal",
+   "kind": "pattern",
+   "front": "When is relying on an expert a flaw?",
+   "back": "When the person is not an expert on this subject. A real expert’s word is support, though not proof.",
+   "example": "A famous chef says that this car is safe."
+  },
+  {
+   "id": "lsat-no-proof",
+   "scope": "lr.flaw.no_evidence",
+   "kind": "pattern",
+   "front": "“Takes a lack of evidence for a claim as evidence that the claim is false.” What did the argument do?",
+   "back": "It said that no one has proved it, so it is not true."
+  },
+  {
+   "id": "lsat-bad-argument-false",
+   "scope": "lr.flaw.no_evidence",
+   "kind": "trap",
+   "front": "An argument for a claim is bad. Does that show that the claim is false?",
+   "back": "No. A true claim can have a bad argument made for it."
+  },
+  {
+   "id": "lsat-equivocation",
+   "scope": "lr.flaw.equivocation",
+   "kind": "pattern",
+   "front": "“Relies on an ambiguous use of a key term.” What should you look for?",
+   "back": "One word used in two meanings.",
+   "example": "The sign said “fine for parking here”. So parking here is fine."
+  },
+  {
+   "id": "lsat-part-whole",
+   "scope": "lr.flaw.part_whole",
+   "kind": "pattern",
+   "front": "“Infers that a whole has a quality merely because each part has it.” Give an example.",
+   "back": "Each page of this book is thin, so the book must be thin."
+  },
+  {
+   "id": "lsat-whole-part",
+   "scope": "lr.flaw.part_whole",
+   "kind": "pattern",
+   "front": "A group has a quality, so each member is said to have it. What is wrong?",
+   "back": "What is true of the whole may not be true of each part.",
+   "example": "The choir is loud, so each singer must be loud."
+  },
+  {
+   "id": "lsat-percent-flaw",
+   "scope": "lr.flaw.numbers",
+   "kind": "pattern",
+   "front": "“Confuses a change in proportion with a change in amount.” What should you ask?",
+   "back": "Did the total change too? A bigger share of a smaller total can be fewer."
+  },
+  {
+   "id": "lsat-false-choice",
+   "scope": "lr.flaw.false_choice",
+   "kind": "pattern",
+   "front": "“Presents two options as if they were the only ones.” Name the flaw.",
+   "back": "A false choice. There may be a third way.",
+   "example": "We must close the road or let people keep getting hurt."
+  },
+  {
+   "id": "lsat-could-will",
+   "scope": "lr.flaw.certainty",
+   "kind": "trap",
+   "front": "The evidence says that something could happen. The conclusion says that it will. What is the flaw?",
+   "back": "It treats what is possible as certain."
+  },
+  {
+   "id": "lsat-one-reason",
+   "scope": "lr.flaw.overlooks",
+   "kind": "pattern",
+   "front": "“Fails to consider that a drawback may be outweighed.” What did the argument do?",
+   "back": "It treated one drawback as the end of the matter and never weighed it against the benefits.",
+   "example": "The train is slow, so it is the worse choice."
+  },
+  {
+   "id": "lsat-flaw-two-tests",
+   "scope": "lr.flaw",
+   "kind": "rule",
+   "front": "Two tests that a flaw answer must pass?",
+   "back": "The argument really does it, and doing it really is a mistake."
+  },
+  {
+   "id": "lsat-flaw-overlooks-wording",
+   "scope": "lr.flaw",
+   "kind": "rule",
+   "front": "A flaw choice says “overlooks the possibility that X”. How do you test it?",
+   "back": "Check that the argument does not already rule X out. Then suppose that X is true. If the argument now looks weak, the choice is good."
+  },
+  {
+   "id": "lsat-sa-direction",
+   "scope": "lr.sufficient_assumption.if_then",
+   "kind": "trap",
+   "front": "Evidence: A. Conclusion: B. Which rule fills the gap, “If A, then B” or “If B, then A”?",
+   "back": "If A, then B. The other one runs backward and proves nothing here."
+  },
+  {
+   "id": "lsat-rc-qualified",
+   "scope": "rc.author_attitude.attitude",
+   "kind": "pattern",
+   "front": "What does “qualified approval” mean?",
+   "back": "Approval with some limits, doubts or conditions."
+  },
+  {
+   "id": "lsat-rc-ambivalent",
+   "scope": "rc.author_attitude.attitude",
+   "kind": "pattern",
+   "front": "What does “ambivalent” mean?",
+   "back": "Having mixed feelings, both for and against. It does not mean having no feelings."
+  },
+  {
+   "id": "lsat-rc-indifferent",
+   "scope": "rc.author_attitude",
+   "kind": "pattern",
+   "front": "What does “indifferent” mean?",
+   "back": "Not caring either way. It is not the same as being fair to both sides."
+  },
+  {
+   "id": "lsat-rc-skeptical",
+   "scope": "rc.author_attitude",
+   "kind": "pattern",
+   "front": "How does “skeptical” differ from “dismissive”?",
+   "back": "Skeptical means doubtful, not convinced. Dismissive means brushing it aside as not worth a look."
+  },
+  {
+   "id": "lsat-flaw-relative",
+   "scope": "lr.flaw.relative",
+   "kind": "pattern",
+   "front": "“Takes the fact that one thing is better than another to show that it is good.” What is wrong?",
+   "back": "It confuses relative with absolute. The best of a bad lot may still be bad.",
+   "example": "This is the safest ladder in the store, so it is safe."
+  },
+  {
+   "id": "lsat-flaw-number-share",
+   "scope": "lr.flaw.numbers",
+   "kind": "pattern",
+   "front": "Most accidents happen close to home. So driving close to home is more dangerous than driving far away. What number is missing?",
+   "back": "How much driving is done close to home. A count means nothing for risk until you know how many chances there were."
+  },
+  {
+   "id": "lsat-flaw-hominem-bias",
+   "scope": "lr.flaw.ad_hominem",
+   "kind": "trap",
+   "front": "“She is paid by the dairy industry, so her case for milk is wrong.” Is a motive enough to reject an argument?",
+   "back": "No. Her motive is a reason to check the case with care. It does not show that the case is wrong."
+  },
+  {
+   "id": "lsat-flaw-popular",
+   "scope": "lr.flaw.appeal",
+   "kind": "pattern",
+   "front": "“Nearly everyone believes it, so it must be so.” Name the flaw.",
+   "back": "An appeal to popular opinion. Many people can be wrong about the same thing."
+  },
+  {
+   "id": "lsat-flaw-straw",
+   "scope": "lr.flaw.straw_man",
+   "kind": "pattern",
+   "front": "A speaker answers a stronger or sillier claim than the one the other side made. Name the flaw.",
+   "back": "A straw man. It distorts the other side’s claim, and then beats the distorted one.",
+   "example": "Ann: Let us eat less sugar. Bo: Life with no sweet food at all is not worth living."
+  },
+  {
+   "id": "lsat-flaw-analogy-ask",
+   "scope": "lr.flaw.analogy",
+   "kind": "rule",
+   "front": "An argument says that what worked in one place will work in another. What do you ask first?",
+   "back": "Are the two alike in what made it work? A difference that has no bearing on that does no harm."
+  },
+  {
+   "id": "lsat-flaw-half-truth",
+   "scope": "lr.flaw",
+   "kind": "trap",
+   "front": "A flaw choice describes a mistake that is real, but that this argument does not make. How do you catch it?",
+   "back": "Ask where in the argument it happens. If you cannot point to the words, drop the choice."
+  }
+ ],
+ "spots": [
+  {
+   "scope": "lr.weaken",
+   "ask": "Where is this argument most open to attack?",
+   "options": [
+    {
+     "id": "other_cause",
+     "name": "Another cause"
+    },
+    {
+     "id": "comparison",
+     "name": "Bad comparison"
+    },
+    {
+     "id": "evidence",
+     "name": "Weak sample or data"
+    },
+    {
+     "id": "plan",
+     "name": "Plan may backfire"
+    }
+   ],
+   "items": [
+    {
+     "id": "lsat-spot-weaken-16",
+     "text": "The cafe is losing money. It should double its prices, and then it will take in twice as much.",
+     "answer": "plan",
+     "why": "Many customers may stop coming if prices double."
+    },
+    {
+     "id": "lsat-spot-weaken-18",
+     "text": "Our pond is full of weeds. Let us add fish that eat weeds, and by summer we will have a lovely pond.",
+     "answer": "plan",
+     "why": "The fish may bring new trouble, such as eating the plants we want."
+    },
+    {
+     "id": "lsat-spot-weaken-09",
+     "text": "Wolves hunt in packs. House cats hunt too, so house cats must also hunt in packs.",
+     "answer": "comparison",
+     "why": "Cats and wolves can both hunt and still live in different ways."
+    },
+    {
+     "id": "lsat-spot-weaken-13",
+     "text": "The boss asked the whole staff to raise a hand if they had ever been late. No one did. So no one has been late.",
+     "answer": "evidence",
+     "why": "People may not tell the truth in front of the boss."
+    },
+    {
+     "id": "lsat-spot-weaken-02",
+     "text": "Ice cream sales and drownings rise in the same weeks. Ice cream must be making swimmers drown.",
+     "answer": "other_cause",
+     "why": "Hot weather brings out both ice cream and swimmers."
+    },
+    {
+     "id": "lsat-spot-weaken-19",
+     "text": "Too many people call the help line. If we stop printing its number, the staff will have less work.",
+     "answer": "plan",
+     "why": "People with problems may write or turn up in person."
+    },
+    {
+     "id": "lsat-spot-weaken-08",
+     "text": "My bread rises in an hour in my warm kitchen. It will rise in an hour in my brother's cold cabin.",
+     "answer": "comparison",
+     "why": "The two kitchens differ in warmth, which is what makes bread rise."
+    },
+    {
+     "id": "lsat-spot-weaken-20",
+     "text": "The bus is often late. If it skips half of its stops, it will run on time and everyone will be better off.",
+     "answer": "plan",
+     "why": "People at the skipped stops would be worse off."
+    },
+    {
+     "id": "lsat-spot-weaken-10",
+     "text": "Lena swam across the hotel pool with ease. She will swim across the sea channel with ease too.",
+     "answer": "comparison",
+     "why": "A sea channel is longer, colder and rougher than a pool."
+    },
+    {
+     "id": "lsat-spot-weaken-07",
+     "text": "Adults can stay up until midnight and still work well the next day. So a six-year-old can do the same.",
+     "answer": "comparison",
+     "why": "Small children need more sleep than adults do."
+    },
+    {
+     "id": "lsat-spot-weaken-12",
+     "text": "Two of my friends disliked the new film. So most people who see it will dislike it.",
+     "answer": "evidence",
+     "why": "Two people are too few to speak for everyone."
+    },
+    {
+     "id": "lsat-spot-weaken-17",
+     "text": "People drop litter around the park's bins. If we take the bins away, the park will be clean.",
+     "answer": "plan",
+     "why": "With no bins, people may drop litter everywhere."
+    },
+    {
+     "id": "lsat-spot-weaken-05",
+     "text": "Burglaries fell in the year the new street lights went up. The lights are what drove the burglars off.",
+     "answer": "other_cause",
+     "why": "Something else that year, such as extra police, could explain the fall."
+    },
+    {
+     "id": "lsat-spot-weaken-01",
+     "text": "Sales at the bakery rose in the month after it put up a new sign. The sign must be bringing people in.",
+     "answer": "other_cause",
+     "why": "Something else that month, such as a holiday, could have raised sales."
+    },
+    {
+     "id": "lsat-spot-weaken-03",
+     "text": "The office has been quieter since the new carpet went down. The carpet is clearly what made it quieter.",
+     "answer": "other_cause",
+     "why": "Something else could have changed at the same time, such as people working from home."
+    },
+    {
+     "id": "lsat-spot-weaken-11",
+     "text": "Nine in ten people asked outside a gym said that they exercise every week. So nine in ten people in town do.",
+     "answer": "evidence",
+     "why": "People at a gym exercise more than most."
+    },
+    {
+     "id": "lsat-spot-weaken-04",
+     "text": "People who own dogs are fitter than people who do not. Owning a dog must make people fit.",
+     "answer": "other_cause",
+     "why": "Fit people may be the ones who choose to get dogs."
+    },
+    {
+     "id": "lsat-spot-weaken-06",
+     "text": "This paint lasted ten years on our bedroom wall. It will last ten years on the garden fence too.",
+     "answer": "comparison",
+     "why": "A fence faces rain and sun, and a bedroom wall does not."
+    },
+    {
+     "id": "lsat-spot-weaken-15",
+     "text": "The hotel had 400 guests. Three of them filled in a comment card, and all three loved the food. So the guests loved the food.",
+     "answer": "evidence",
+     "why": "Three people who chose to write do not stand for 400."
+    },
+    {
+     "id": "lsat-spot-weaken-14",
+     "text": "An old scale that was dropped last week says that the package weighs four kilos. So it weighs four kilos.",
+     "answer": "evidence",
+     "why": "The scale may no longer be right."
+    }
+   ]
+  },
+  {
+   "scope": "lr.strengthen",
+   "ask": "What is the new fact for this argument?",
+   "options": [
+    {
+     "id": "helps",
+     "name": "Good for the argument"
+    },
+    {
+     "id": "hurts",
+     "name": "Bad for the argument"
+    },
+    {
+     "id": "nothing",
+     "name": "Neither"
+    }
+   ],
+   "items": [
+    {
+     "id": "lsat-spot-strengthen-12",
+     "text": "A bus lane cut delays in Orton, so one would cut delays here. **New fact:** Orton's main road has six lanes, and ours has two.",
+     "answer": "hurts",
+     "why": "The two towns differ in a way that matters."
+    },
+    {
+     "id": "lsat-spot-strengthen-20",
+     "text": "The school should start later so that students sleep more. **New fact:** The school was named after a famous poet.",
+     "answer": "nothing",
+     "why": "The name has nothing to do with sleep."
+    },
+    {
+     "id": "lsat-spot-strengthen-11",
+     "text": "The survey shows that most residents want a park. **New fact:** Only members of the park club were asked.",
+     "answer": "hurts",
+     "why": "Club members do not stand for all residents."
+    },
+    {
+     "id": "lsat-spot-strengthen-21",
+     "text": "The old map is genuine, since its paper is 400 years old. **New fact:** The map is now kept in a museum with a cafe.",
+     "answer": "nothing",
+     "why": "A cafe does not bear on whether the map is genuine."
+    },
+    {
+     "id": "lsat-spot-strengthen-07",
+     "text": "The footprints by the gate were left by the gardener. **New fact:** They match the gardener's boots and no one else's.",
+     "answer": "helps",
+     "why": "It ties the prints to the gardener and rules out others."
+    },
+    {
+     "id": "lsat-spot-strengthen-13",
+     "text": "The school should start later so that students sleep more. **New fact:** Where schools started later, students just went to bed later.",
+     "answer": "hurts",
+     "why": "It suggests that the plan would not work."
+    },
+    {
+     "id": "lsat-spot-strengthen-18",
+     "text": "The new cough syrup works, since people who took it got better in two days. **New fact:** The syrup is sold in a brown bottle.",
+     "answer": "nothing",
+     "why": "The color of the bottle does not bear on whether it works."
+    },
+    {
+     "id": "lsat-spot-strengthen-16",
+     "text": "Dan must have eaten the cake, since he was alone in the kitchen. **New fact:** The cake was baked in a round tin.",
+     "answer": "nothing",
+     "why": "The shape of the tin does not bear on who ate the cake."
+    },
+    {
+     "id": "lsat-spot-strengthen-09",
+     "text": "Dan must have eaten the cake, since he was alone in the kitchen. **New fact:** The dog was in the kitchen too.",
+     "answer": "hurts",
+     "why": "The dog could have eaten it."
+    },
+    {
+     "id": "lsat-spot-strengthen-15",
+     "text": "The tomatoes grew bigger this year, so the new soil must be the reason. **New fact:** Tomatoes can be eaten raw or cooked.",
+     "answer": "nothing",
+     "why": "How they are eaten says nothing about why they grew."
+    },
+    {
+     "id": "lsat-spot-strengthen-10",
+     "text": "The new sign brought in more customers. **New fact:** The rise in customers began a month before the sign went up.",
+     "answer": "hurts",
+     "why": "The rise came first, so the sign did not start it."
+    },
+    {
+     "id": "lsat-spot-strengthen-17",
+     "text": "The new sign brought in more customers. **New fact:** The man who painted the sign has two sons.",
+     "answer": "nothing",
+     "why": "The painter's family has nothing to do with sales."
+    },
+    {
+     "id": "lsat-spot-strengthen-06",
+     "text": "A bus lane cut delays in Orton, so one would cut delays here. **New fact:** Our roads and traffic are much like Orton's.",
+     "answer": "helps",
+     "why": "It makes the comparison fair."
+    },
+    {
+     "id": "lsat-spot-strengthen-02",
+     "text": "Mia was not at home at noon, so she cannot have taken the call there. **New fact:** Three people saw Mia at the library at noon.",
+     "answer": "helps",
+     "why": "It backs up the evidence that she was out."
+    },
+    {
+     "id": "lsat-spot-strengthen-08",
+     "text": "The tomatoes grew bigger this year, so the new soil must be the reason. **New fact:** It was the sunniest summer in ten years.",
+     "answer": "hurts",
+     "why": "The sun could be the real reason."
+    },
+    {
+     "id": "lsat-spot-strengthen-05",
+     "text": "The survey shows that most residents want a park. **New fact:** The people asked were picked at random from every street.",
+     "answer": "helps",
+     "why": "It shows that the sample can be trusted."
+    },
+    {
+     "id": "lsat-spot-strengthen-14",
+     "text": "The old map is genuine, since its paper is 400 years old. **New fact:** Forgers often draw on blank old paper.",
+     "answer": "hurts",
+     "why": "Old paper no longer shows that the map is old."
+    },
+    {
+     "id": "lsat-spot-strengthen-19",
+     "text": "The footprints by the gate were left by the gardener. **New fact:** The gate was painted green five years ago.",
+     "answer": "nothing",
+     "why": "The gate's color does not show who walked past it."
+    },
+    {
+     "id": "lsat-spot-strengthen-03",
+     "text": "The new cough syrup works, since people who took it got better in two days. **New fact:** Similar patients who did not take it were ill for a week.",
+     "answer": "helps",
+     "why": "Without the syrup, people stayed ill for longer."
+    },
+    {
+     "id": "lsat-spot-strengthen-01",
+     "text": "The tomatoes grew bigger this year, so the new soil must be the reason. **New fact:** The weather was the same as last year.",
+     "answer": "helps",
+     "why": "It rules out the weather as another cause."
+    },
+    {
+     "id": "lsat-spot-strengthen-04",
+     "text": "The bakery's bread is popular because of its smell. **New fact:** On days when the shop's windows are shut and no one outside can smell it, few people come in.",
+     "answer": "helps",
+     "why": "Without the smell, the customers go away too."
+    }
+   ]
+  },
+  {
+   "scope": "lr.flaw",
+   "ask": "What is wrong with this reasoning?",
+   "items": [
+    {
+     "id": "lsat-spot-flaw-11",
+     "text": "It snowed on my one visit to Leeds. Leeds must be a snowy place.",
+     "answer": "sample",
+     "why": "One visit is too little to judge by."
+    },
+    {
+     "id": "lsat-spot-flaw-12",
+     "text": "At midnight we asked people in a club when they go to bed. Most said after two. So most people go to bed after two.",
+     "answer": "sample",
+     "why": "People out at midnight are not typical."
+    },
+    {
+     "id": "lsat-spot-flaw-13",
+     "text": "The mayor says that the bridge is safe. But the mayor is rude and vain, so the bridge is not safe.",
+     "answer": "ad_hominem",
+     "why": "It attacks the mayor and says nothing about the bridge."
+    },
+    {
+     "id": "lsat-spot-flaw-01",
+     "text": "Every time I wash the car, it rains the next day. Washing the car makes it rain.",
+     "answer": "causal",
+     "why": "Two things that go together need not be cause and effect."
+    },
+    {
+     "id": "lsat-spot-flaw-15",
+     "text": "No one has ever proved that the old house is not haunted. So it is haunted.",
+     "answer": "no_evidence",
+     "why": "A lack of proof against a claim is not proof for it."
+    },
+    {
+     "id": "lsat-spot-flaw-03",
+     "text": "The team started wearing red and then won four games. The red shirts are why they won.",
+     "answer": "causal",
+     "why": "Coming first does not make it the cause."
+    },
+    {
+     "id": "lsat-spot-flaw-22",
+     "text": "You did not say that you loved my soup. So you must have hated it.",
+     "answer": "false_choice",
+     "why": "You could think that the soup was just all right."
+    },
+    {
+     "id": "lsat-spot-flaw-05",
+     "text": "If it is raining, the grass is wet. The grass is wet, so it is raining.",
+     "answer": "conditional",
+     "why": "A sprinkler could have wet the grass."
+    },
+    {
+     "id": "lsat-spot-flaw-07",
+     "text": "If you take the train, you will get there on time. Omar did not take the train, so he was late.",
+     "answer": "conditional",
+     "why": "There may be other ways to get there on time."
+    },
+    {
+     "id": "lsat-spot-flaw-08",
+     "text": "Every rose in this garden is red. This flower from the garden is red, so it is a rose.",
+     "answer": "conditional",
+     "why": "Other red flowers may grow there too."
+    },
+    {
+     "id": "lsat-spot-flaw-04",
+     "text": "People who visit doctors often are ill more than others. Doctors must be making them ill.",
+     "answer": "causal",
+     "why": "Being ill is what sends people to doctors."
+    },
+    {
+     "id": "lsat-spot-flaw-09",
+     "text": "I met two people from Norway, and both were tall. Everyone in Norway must be tall.",
+     "answer": "sample",
+     "why": "Two people cannot stand for a whole country."
+    },
+    {
+     "id": "lsat-spot-flaw-18",
+     "text": "This pie is huge. So each slice of it must be huge.",
+     "answer": "part_whole",
+     "why": "What is true of the whole need not be true of each part."
+    },
+    {
+     "id": "lsat-spot-flaw-21",
+     "text": "Either we build a new school or our children will learn nothing. So we must build a new school.",
+     "answer": "false_choice",
+     "why": "There are other ways to teach children, such as mending the old school."
+    },
+    {
+     "id": "lsat-spot-flaw-23",
+     "text": "The key is not in my left pocket. So it must be in my right pocket.",
+     "answer": "false_choice",
+     "why": "It could be somewhere else."
+    },
+    {
+     "id": "lsat-spot-flaw-10",
+     "text": "We asked shoppers in a pet shop whether they like animals. Almost all said yes, so almost everyone in the city likes animals.",
+     "answer": "sample",
+     "why": "People in a pet shop are not like the city as a whole."
+    },
+    {
+     "id": "lsat-spot-flaw-06",
+     "text": "You cannot enter without a ticket. Ana has a ticket, so she will be let in.",
+     "answer": "conditional",
+     "why": "A ticket is needed, but there may be other rules too."
+    },
+    {
+     "id": "lsat-spot-flaw-02",
+     "text": "Children with bigger shoes read better. Bigger feet must help children read.",
+     "answer": "causal",
+     "why": "Older children have bigger feet and also read better."
+    },
+    {
+     "id": "lsat-spot-flaw-17",
+     "text": "Each brick in this wall is light. So the whole wall is light.",
+     "answer": "part_whole",
+     "why": "What is true of each part need not be true of the whole."
+    },
+    {
+     "id": "lsat-spot-flaw-31",
+     "text": "Lena says that we should drive less. But Lena drives to work every day, so we can ignore her.",
+     "answer": "ad_hominem",
+     "why": "What Lena does has no bearing on whether her advice is good."
+    },
+    {
+     "id": "lsat-spot-flaw-33",
+     "text": "Critics have not shown that the new rule does any harm. So the rule does no harm.",
+     "answer": "no_evidence",
+     "why": "No proof of harm is not proof of no harm."
+    },
+    {
+     "id": "lsat-spot-flaw-36",
+     "text": "The orchestra is one of the oldest in the country. So its players must be among the oldest in the country.",
+     "answer": "part_whole",
+     "why": "The age of the orchestra is not the age of its players."
+    }
+   ],
+   "options": [
+    {
+     "id": "causal",
+     "name": "Correlation taken for cause"
+    },
+    {
+     "id": "conditional",
+     "name": "Necessary and sufficient confused"
+    },
+    {
+     "id": "sample",
+     "name": "Bad sample"
+    },
+    {
+     "id": "part_whole",
+     "name": "Part and whole confused"
+    },
+    {
+     "id": "ad_hominem",
+     "name": "Attacks the source"
+    },
+    {
+     "id": "no_evidence",
+     "name": "Lack of evidence taken as proof"
+    },
+    {
+     "id": "false_choice",
+     "name": "False dichotomy"
+    }
+   ]
+  },
+  {
+   "scope": "lr.necessary_assumption",
+   "ask": "What is this claim to the argument?",
+   "options": [
+    {
+     "id": "needs",
+     "name": "Needed"
+    },
+    {
+     "id": "too_strong",
+     "name": "More than is needed"
+    },
+    {
+     "id": "beside",
+     "name": "Beside the point"
+    }
+   ],
+   "items": [
+    {
+     "id": "lsat-spot-na-20",
+     "text": "The new road will shorten my drive to work. **Claim:** My office is on the third floor.",
+     "answer": "beside",
+     "why": "The floor has nothing to do with the drive."
+    },
+    {
+     "id": "lsat-spot-na-03",
+     "text": "The shop's lights are off, so it must be closed. **Claim:** The shop does not stay open with its lights off.",
+     "answer": "needs",
+     "why": "If it did, dark windows would show nothing."
+    },
+    {
+     "id": "lsat-spot-na-05",
+     "text": "The letter is dated 1890, so it was written in 1890. **Claim:** The date on the letter is not false.",
+     "answer": "needs",
+     "why": "If the date were false, it would prove nothing."
+    },
+    {
+     "id": "lsat-spot-na-01",
+     "text": "Rosa has no car, so she cannot get to the farm. **Claim:** There is no way for Rosa to get to the farm without a car of her own.",
+     "answer": "needs",
+     "why": "If she could get there some other way, the conclusion would not follow."
+    },
+    {
+     "id": "lsat-spot-na-11",
+     "text": "This soup has nuts in it, so Leo should not eat it. **Claim:** Nobody should ever eat nuts.",
+     "answer": "too_strong",
+     "why": "Only Leo needs a reason to stay away from them."
+    },
+    {
+     "id": "lsat-spot-na-19",
+     "text": "This soup has nuts in it, so Leo, who is allergic to nuts, should not eat it. **Claim:** The soup was served in a blue bowl.",
+     "answer": "beside",
+     "why": "The bowl does not matter to the allergy."
+    },
+    {
+     "id": "lsat-spot-na-10",
+     "text": "Tom has read the manual, so he can fix the pump. **Claim:** Anyone who reads any manual can fix any machine.",
+     "answer": "too_strong",
+     "why": "It is enough that this manual helps Tom with this pump."
+    },
+    {
+     "id": "lsat-spot-na-21",
+     "text": "Our dog barks at strangers, so she will warn us about thieves. **Claim:** Our dog was born in spring.",
+     "answer": "beside",
+     "why": "Her birthday does not bear on her barking."
+    },
+    {
+     "id": "lsat-spot-na-15",
+     "text": "Rosa has no car, so she cannot get to the farm. **Claim:** The farm grows apples and pears.",
+     "answer": "beside",
+     "why": "What the farm grows does not matter to getting there."
+    },
+    {
+     "id": "lsat-spot-na-06",
+     "text": "Moving the class to the evening will let Ines come, since she works in the day. **Claim:** Ines is free on at least some evenings.",
+     "answer": "needs",
+     "why": "If she were never free in the evening, the move would not help her."
+    },
+    {
+     "id": "lsat-spot-na-18",
+     "text": "Moving the class to the evening will let Ines come, since she works in the day. **Claim:** The teacher has a red bicycle.",
+     "answer": "beside",
+     "why": "The bicycle has nothing to do with Ines."
+    },
+    {
+     "id": "lsat-spot-na-13",
+     "text": "Our dog barks at strangers, so she will warn us about thieves. **Claim:** All dogs bark at everything that they see.",
+     "answer": "too_strong",
+     "why": "Only this dog and strangers matter here."
+    },
+    {
+     "id": "lsat-spot-na-02",
+     "text": "The lake is frozen, so we can skate on it today. **Claim:** The ice is thick enough to hold us.",
+     "answer": "needs",
+     "why": "If the ice were too thin, we could not skate."
+    },
+    {
+     "id": "lsat-spot-na-08",
+     "text": "Rosa has no car, and there is no bus, train or lift, so she cannot get to the farm. **Claim:** No one without a car can ever get anywhere.",
+     "answer": "too_strong",
+     "why": "The argument is only about Rosa and one farm."
+    },
+    {
+     "id": "lsat-spot-na-07",
+     "text": "The cat is the only animal in the house, so the cat broke the vase. **Claim:** The vase was not broken by a person.",
+     "answer": "needs",
+     "why": "If a person broke it, the cat did not."
+    },
+    {
+     "id": "lsat-spot-na-14",
+     "text": "Practice made Kim a better pianist, so she should keep practicing. **Claim:** Practice is the only thing that ever makes anyone better at anything.",
+     "answer": "too_strong",
+     "why": "Practice only has to go on helping Kim. It need not be the only thing that helps."
+    },
+    {
+     "id": "lsat-spot-na-16",
+     "text": "The shop's lights are off, so it must be closed. **Claim:** The shop sells hats.",
+     "answer": "beside",
+     "why": "What it sells does not bear on whether it is closed."
+    },
+    {
+     "id": "lsat-spot-na-09",
+     "text": "The lake has thick ice, so we can skate on it today. **Claim:** Every frozen lake in the world is safe to skate on.",
+     "answer": "too_strong",
+     "why": "Only this lake has to be safe."
+    },
+    {
+     "id": "lsat-spot-na-12",
+     "text": "The new road will shorten my drive to work. **Claim:** The new road will shorten every drive that anyone makes.",
+     "answer": "too_strong",
+     "why": "The argument is about one person's drive."
+    },
+    {
+     "id": "lsat-spot-na-17",
+     "text": "The letter is dated 1890, so it was written in 1890. **Claim:** The letter is now in a glass case.",
+     "answer": "beside",
+     "why": "Where it is kept now does not bear on when it was written."
+    },
+    {
+     "id": "lsat-spot-na-04",
+     "text": "Tom has read the manual, so he can fix the pump. **Claim:** The manual was not too hard for Tom to follow.",
+     "answer": "needs",
+     "why": "If he could not follow it, reading it would not help him."
+    }
+   ]
+  },
+  {
+   "scope": "lr.sufficient_assumption",
+   "ask": "Does the added claim prove the conclusion?",
+   "options": [
+    {
+     "id": "proves",
+     "name": "Full proof"
+    },
+    {
+     "id": "backward",
+     "name": "A rule that runs backward"
+    },
+    {
+     "id": "gap",
+     "name": "Not quite proof"
+    }
+   ],
+   "items": [
+    {
+     "id": "lsat-spot-sa-08",
+     "text": "The street is wet. So it rained. **Add:** Whenever it rains, the street is wet.",
+     "answer": "backward",
+     "why": "The rule goes from rain to wet. We need wet to rain."
+    },
+    {
+     "id": "lsat-spot-sa-14",
+     "text": "The film is three hours long. So Ava will not watch it. **Add:** Ava often gets bored during long films.",
+     "answer": "gap",
+     "why": "She might watch it and be bored."
+    },
+    {
+     "id": "lsat-spot-sa-02",
+     "text": "The gate is shut. So no one can get in. **Add:** Whenever the gate is shut, no one can get in.",
+     "answer": "proves",
+     "why": "The rule starts from what we know and ends at the conclusion."
+    },
+    {
+     "id": "lsat-spot-sa-17",
+     "text": "The rule treats some workers unfairly. So it should be dropped. **Add:** Many people dislike rules that treat workers unfairly.",
+     "answer": "gap",
+     "why": "Being disliked is not the same as having to go."
+    },
+    {
+     "id": "lsat-spot-sa-15",
+     "text": "Every apple in the box is ripe. So all the fruit in the box is ripe. **Add:** Some of the fruit in the box is apples.",
+     "answer": "gap",
+     "why": "The box may also hold other fruit that is not ripe."
+    },
+    {
+     "id": "lsat-spot-sa-13",
+     "text": "Ivo is a pilot. So Ivo has good eyesight. **Add:** Most pilots have good eyesight.",
+     "answer": "gap",
+     "why": "Ivo could be one of the few who do not."
+    },
+    {
+     "id": "lsat-spot-sa-07",
+     "text": "Ivo has good eyesight. So Ivo is a pilot. **Add:** All pilots have good eyesight.",
+     "answer": "backward",
+     "why": "Others may have good eyesight too. The rule goes from pilot to eyesight."
+    },
+    {
+     "id": "lsat-spot-sa-03",
+     "text": "The film is three hours long. So Ava will not watch it. **Add:** Ava never watches a film longer than two hours.",
+     "answer": "proves",
+     "why": "Three hours is over her limit, and she never makes an exception."
+    },
+    {
+     "id": "lsat-spot-sa-05",
+     "text": "The rule treats some workers unfairly. So it should be dropped. **Add:** Any rule that treats anyone unfairly should be dropped.",
+     "answer": "proves",
+     "why": "It links the evidence to “should be dropped”."
+    },
+    {
+     "id": "lsat-spot-sa-12",
+     "text": "Nia passed the course. So Nia did all of the homework. **Add:** Everyone who does all of the homework passes the course.",
+     "answer": "backward",
+     "why": "The rule goes from homework to passing. We need passing to homework."
+    },
+    {
+     "id": "lsat-spot-sa-11",
+     "text": "The shop is closed today. So today is Sunday. **Add:** The shop is closed every Sunday.",
+     "answer": "backward",
+     "why": "The rule goes from Sunday to closed. We need closed to Sunday."
+    },
+    {
+     "id": "lsat-spot-sa-06",
+     "text": "Jo did not sign the form. So Jo cannot go on the trip. **Add:** No one can go on the trip without signing the form.",
+     "answer": "proves",
+     "why": "Signing is needed, and Jo did not sign."
+    },
+    {
+     "id": "lsat-spot-sa-01",
+     "text": "Ivo is a pilot. So Ivo has good eyesight. **Add:** All pilots have good eyesight.",
+     "answer": "proves",
+     "why": "Ivo is a pilot, so the rule covers him."
+    },
+    {
+     "id": "lsat-spot-sa-10",
+     "text": "The cake is sweet. So it has honey in it. **Add:** Everything with honey in it is sweet.",
+     "answer": "backward",
+     "why": "The rule goes from honey to sweet. We need sweet to honey."
+    },
+    {
+     "id": "lsat-spot-sa-18",
+     "text": "The bus leaves at nine. So Pia will miss it. **Add:** Pia is usually late in the morning.",
+     "answer": "gap",
+     "why": "She may be on time today."
+    },
+    {
+     "id": "lsat-spot-sa-16",
+     "text": "Jo did not sign the form. So Jo cannot go on the trip. **Add:** The teacher asked everyone to sign the form.",
+     "answer": "gap",
+     "why": "Asking is not the same as making it a must."
+    },
+    {
+     "id": "lsat-spot-sa-04",
+     "text": "This plant gets no sun. So it will die. **Add:** Only plants that get sun stay alive.",
+     "answer": "proves",
+     "why": "Without sun it cannot stay alive."
+    },
+    {
+     "id": "lsat-spot-sa-09",
+     "text": "Ben has a key. So Ben is a member. **Add:** Every member has a key.",
+     "answer": "backward",
+     "why": "The rule goes from member to key. We need key to member."
+    }
+   ]
+  },
+  {
+   "scope": "lr.must_be_true",
+   "ask": "Given the facts, how sure is the claim?",
+   "options": [
+    {
+     "id": "must",
+     "name": "Certain"
+    },
+    {
+     "id": "could",
+     "name": "Possible, not certain"
+    },
+    {
+     "id": "cannot",
+     "name": "Impossible"
+    }
+   ],
+   "items": [
+    {
+     "id": "lsat-spot-mbt-19",
+     "text": "None of the singers can dance. Mo is a singer. **Claim:** Mo is a good dancer.",
+     "answer": "cannot",
+     "why": "No singer can dance, so Mo cannot."
+    },
+    {
+     "id": "lsat-spot-mbt-14",
+     "text": "A larger share of our visitors came by train this year than last year. **Claim:** More visitors came by train this year than last year.",
+     "answer": "could",
+     "why": "If there were far fewer visitors, a larger share could be a smaller number."
+    },
+    {
+     "id": "lsat-spot-mbt-12",
+     "text": "Ana is older than Ben. Ana is older than Cara. **Claim:** Ben is older than Cara.",
+     "answer": "could",
+     "why": "We know nothing about Ben compared with Cara."
+    },
+    {
+     "id": "lsat-spot-mbt-09",
+     "text": "Only members can use the pool. Raj is a member. **Claim:** Raj used the pool today.",
+     "answer": "could",
+     "why": "He is allowed to, but we do not know whether he did."
+    },
+    {
+     "id": "lsat-spot-mbt-20",
+     "text": "The train is always slower than the plane and always faster than the bus. **Claim:** The bus is faster than the plane.",
+     "answer": "cannot",
+     "why": "The order runs plane, train, bus."
+    },
+    {
+     "id": "lsat-spot-mbt-05",
+     "text": "Every nurse here speaks French. Some of the nurses here ski. **Claim:** Someone who speaks French skis.",
+     "answer": "must",
+     "why": "The nurses who ski also speak French."
+    },
+    {
+     "id": "lsat-spot-mbt-17",
+     "text": "If the lamp is on, someone is at home. No one is at home. **Claim:** The lamp is on.",
+     "answer": "cannot",
+     "why": "A lamp that was on would mean that someone was at home."
+    },
+    {
+     "id": "lsat-spot-mbt-10",
+     "text": "Some of the guests had soup. Some of the guests had cake. **Claim:** At least one guest had both.",
+     "answer": "could",
+     "why": "They may have been different guests."
+    },
+    {
+     "id": "lsat-spot-mbt-16",
+     "text": "You can enter only if you have a ticket. Lee has no ticket. **Claim:** Lee can enter.",
+     "answer": "cannot",
+     "why": "A ticket is needed, and Lee has none."
+    },
+    {
+     "id": "lsat-spot-mbt-11",
+     "text": "Most of the books on the shelf are old. This book is on the shelf. **Claim:** This book is old.",
+     "answer": "could",
+     "why": "It may be one of the others."
+    },
+    {
+     "id": "lsat-spot-mbt-21",
+     "text": "Either Kit or Sam locked the door, and Kit was away all week. **Claim:** Neither of them locked the door.",
+     "answer": "cannot",
+     "why": "The first fact says that one of them did."
+    },
+    {
+     "id": "lsat-spot-mbt-13",
+     "text": "The shop opens unless it snows. It snowed today. **Claim:** The shop stayed closed today.",
+     "answer": "could",
+     "why": "The rule does not say what happens when it snows."
+    },
+    {
+     "id": "lsat-spot-mbt-18",
+     "text": "More than half of the class voted for the zoo. Each student had one vote. **Claim:** More than half of the class voted for the museum.",
+     "answer": "cannot",
+     "why": "Two choices cannot both get more than half."
+    },
+    {
+     "id": "lsat-spot-mbt-15",
+     "text": "Every coat in the shop costs more than fifty dollars. This coat is on sale in the shop. **Claim:** This coat costs forty dollars.",
+     "answer": "cannot",
+     "why": "Forty is not more than fifty."
+    },
+    {
+     "id": "lsat-spot-mbt-07",
+     "text": "The shop opens unless it snows. It did not snow today. **Claim:** The shop opened today.",
+     "answer": "must",
+     "why": "“Unless it snows” means that if it does not snow, the shop opens."
+    },
+    {
+     "id": "lsat-spot-mbt-02",
+     "text": "The club meets only if five people come. The club met last night. **Claim:** At least five people came last night.",
+     "answer": "must",
+     "why": "Five people were needed, and the meeting took place."
+    },
+    {
+     "id": "lsat-spot-mbt-08",
+     "text": "If the alarm rings, the dog barks. The dog barked last night. **Claim:** The alarm rang last night.",
+     "answer": "could",
+     "why": "The dog may bark for other reasons."
+    },
+    {
+     "id": "lsat-spot-mbt-04",
+     "text": "Most of the guests had soup. Most of the guests had cake. **Claim:** At least one guest had both.",
+     "answer": "must",
+     "why": "Two groups of more than half must overlap."
+    },
+    {
+     "id": "lsat-spot-mbt-06",
+     "text": "Ana is older than Ben. Ben is older than Cara. **Claim:** Cara is younger than Ana.",
+     "answer": "must",
+     "why": "The order runs Ana, Ben, Cara."
+    },
+    {
+     "id": "lsat-spot-mbt-03",
+     "text": "If the alarm rings, the dog barks. The dog did not bark at any time last night. **Claim:** The alarm did not ring last night.",
+     "answer": "must",
+     "why": "If it had rung, the dog would have barked."
+    },
+    {
+     "id": "lsat-spot-mbt-01",
+     "text": "No fish in this tank is red. Bubbles is in this tank and is a fish. **Claim:** Bubbles is not red.",
+     "answer": "must",
+     "why": "The rule covers every fish in the tank."
+    }
+   ]
+  },
+  {
+   "scope": "lr.resolve_paradox",
+   "ask": "What is the new fact for this surprise?",
+   "options": [
+    {
+     "id": "explains",
+     "name": "An explanation"
+    },
+    {
+     "id": "stranger",
+     "name": "A deeper puzzle"
+    },
+    {
+     "id": "nothing",
+     "name": "Neither"
+    }
+   ],
+   "items": [
+    {
+     "id": "lsat-spot-paradox-15",
+     "text": "The play sold out, but half of the seats were empty. **New fact:** The play was written by two sisters.",
+     "answer": "nothing",
+     "why": "Who wrote it does not explain the empty seats."
+    },
+    {
+     "id": "lsat-spot-paradox-11",
+     "text": "Lia studied less for the second test, but she got a better mark. **New fact:** The second test was much harder than the first.",
+     "answer": "stranger",
+     "why": "A harder test and less study should give a worse mark."
+    },
+    {
+     "id": "lsat-spot-paradox-16",
+     "text": "The new road is wider, yet it has more crashes than the old one. **New fact:** The road is named after a general.",
+     "answer": "nothing",
+     "why": "The name does not affect crashes."
+    },
+    {
+     "id": "lsat-spot-paradox-17",
+     "text": "Lia studied less for the second test, but she got a better mark. **New fact:** Both tests were printed on white paper.",
+     "answer": "nothing",
+     "why": "The paper was the same both times."
+    },
+    {
+     "id": "lsat-spot-paradox-13",
+     "text": "The cafe raised its prices, and yet it sold more coffee. **New fact:** The cafe's walls are painted yellow, as they have always been.",
+     "answer": "nothing",
+     "why": "The walls did not change, so they explain nothing."
+    },
+    {
+     "id": "lsat-spot-paradox-12",
+     "text": "The shop put its bread by the door, where all can see it, and sold less bread. **New fact:** More people than usual came to the shop that week.",
+     "answer": "stranger",
+     "why": "More visitors should have meant more bread sold."
+    },
+    {
+     "id": "lsat-spot-paradox-18",
+     "text": "The shop put its bread by the door, where all can see it, and sold less bread. **New fact:** The shop's owner grew up in a small village.",
+     "answer": "nothing",
+     "why": "The owner's childhood does not bear on bread sales."
+    },
+    {
+     "id": "lsat-spot-paradox-01",
+     "text": "The cafe raised its prices, and yet it sold more coffee. **New fact:** The only other cafe in town shut that week.",
+     "answer": "explains",
+     "why": "People had nowhere else to go."
+    },
+    {
+     "id": "lsat-spot-paradox-04",
+     "text": "The new road is wider, yet it has more crashes than the old one. **New fact:** Drivers go much faster on the wider road.",
+     "answer": "explains",
+     "why": "Speed can cause more crashes in spite of the width."
+    },
+    {
+     "id": "lsat-spot-paradox-05",
+     "text": "The play sold out, but half of the seats were empty. **New fact:** A company bought half of the tickets and gave them to staff who did not come.",
+     "answer": "explains",
+     "why": "Seats can be sold and still be empty."
+    },
+    {
+     "id": "lsat-spot-paradox-07",
+     "text": "The cafe raised its prices, and yet it sold more coffee. **New fact:** A cheaper cafe opened next door that week.",
+     "answer": "stranger",
+     "why": "A cheap rival should have cut sales."
+    },
+    {
+     "id": "lsat-spot-paradox-03",
+     "text": "The town has more doctors than before, but it now takes longer to see one. **New fact:** The town's population has tripled.",
+     "answer": "explains",
+     "why": "Many more people now share the doctors."
+    },
+    {
+     "id": "lsat-spot-paradox-14",
+     "text": "Every player on the team got taller, but the team's average height fell. **New fact:** The team plays its games on Fridays.",
+     "answer": "nothing",
+     "why": "The day of the games does not affect height."
+    },
+    {
+     "id": "lsat-spot-paradox-09",
+     "text": "The new road is wider, yet it has more crashes than the old one. **New fact:** Fewer cars use the new road than used the old one.",
+     "answer": "stranger",
+     "why": "Fewer cars should mean fewer crashes."
+    },
+    {
+     "id": "lsat-spot-paradox-10",
+     "text": "The garden got less rain than ever, but its plants grew well. **New fact:** They are plants that need a lot of water, and no one watered them.",
+     "answer": "stranger",
+     "why": "They should have done badly."
+    },
+    {
+     "id": "lsat-spot-paradox-08",
+     "text": "The town has more doctors than before, but it now takes longer to see one. **New fact:** Fewer people live in the town now.",
+     "answer": "stranger",
+     "why": "Fewer people should mean shorter waits."
+    },
+    {
+     "id": "lsat-spot-paradox-02",
+     "text": "Every player on the team got taller, but the team's average height fell. **New fact:** Three short players joined.",
+     "answer": "explains",
+     "why": "New short players pull the average down."
+    },
+    {
+     "id": "lsat-spot-paradox-06",
+     "text": "The garden got less rain than ever, but its plants grew well. **New fact:** The owner began to water it every night.",
+     "answer": "explains",
+     "why": "The plants got water from somewhere else."
+    }
+   ]
+  },
+  {
+   "scope": "lr.role",
+   "ask": "What is the bold part?",
+   "options": [
+    {
+     "id": "conclusion",
+     "name": "The main conclusion"
+    },
+    {
+     "id": "support",
+     "name": "Support for the conclusion"
+    },
+    {
+     "id": "rejected",
+     "name": "A view the speaker rejects"
+    },
+    {
+     "id": "admitted",
+     "name": "A drawback the speaker admits"
+    }
+   ],
+   "items": [
+    {
+     "id": "lsat-spot-role-15",
+     "text": "**It is widely believed that cold weather gives you a cold.** But colds come from a virus, not from the air outside.",
+     "answer": "rejected",
+     "why": "The speaker says that this belief is mistaken."
+    },
+    {
+     "id": "lsat-spot-role-01",
+     "text": "**The library should open on Sundays.** Many people work on the other six days and can never use it.",
+     "answer": "conclusion",
+     "why": "The other sentence is the reason for it."
+    },
+    {
+     "id": "lsat-spot-role-19",
+     "text": "The town should keep its small school. **It does cost more per child than a big one.** But children there learn more.",
+     "answer": "admitted",
+     "why": "The speaker accepts the cost and still wants the school."
+    },
+    {
+     "id": "lsat-spot-role-17",
+     "text": "We should adopt the older dog. **I grant that he will need more care.** But he is calm, and we have small children.",
+     "answer": "admitted",
+     "why": "The speaker accepts this drawback and still argues for the dog."
+    },
+    {
+     "id": "lsat-spot-role-18",
+     "text": "**The new stove is hard to clean, of course.** But it uses half the gas, so it was worth buying.",
+     "answer": "admitted",
+     "why": "The speaker agrees with it but thinks that it is outweighed."
+    },
+    {
+     "id": "lsat-spot-role-11",
+     "text": "**Some say that the old clock is worthless.** But collectors pay large sums for clocks like it.",
+     "answer": "rejected",
+     "why": "The speaker goes on to show that it is wrong."
+    },
+    {
+     "id": "lsat-spot-role-12",
+     "text": "**People often claim that goldfish forget everything in seconds.** Yet tests show that they remember for months.",
+     "answer": "rejected",
+     "why": "The tests are there to show that the claim is false."
+    },
+    {
+     "id": "lsat-spot-role-03",
+     "text": "The path floods every spring, and two people have slipped on it. **It needs to be raised.** No other fix has worked.",
+     "answer": "conclusion",
+     "why": "Everything else is a reason to raise the path."
+    },
+    {
+     "id": "lsat-spot-role-08",
+     "text": "We should take the early train. **The later one is always full.** Nobody wants to stand for three hours.",
+     "answer": "support",
+     "why": "It is a reason to take the early train."
+    },
+    {
+     "id": "lsat-spot-role-20",
+     "text": "**This coat is not pretty, I know.** But it is warm and dry, and that is what you need in the hills.",
+     "answer": "admitted",
+     "why": "The speaker accepts it and recommends the coat anyway."
+    },
+    {
+     "id": "lsat-spot-role-07",
+     "text": "The old clock is far from worthless. **Collectors pay large sums for clocks like it.**",
+     "answer": "support",
+     "why": "It shows why the clock has value."
+    },
+    {
+     "id": "lsat-spot-role-09",
+     "text": "The bridge must be closed. **Engineers found deep cracks in two of its legs.**",
+     "answer": "support",
+     "why": "It is the reason to close the bridge."
+    },
+    {
+     "id": "lsat-spot-role-05",
+     "text": "**Cats make better pets than dogs for busy people.** A cat can be left alone all day, and a dog cannot.",
+     "answer": "conclusion",
+     "why": "The second sentence is the reason for it."
+    },
+    {
+     "id": "lsat-spot-role-14",
+     "text": "**My neighbor insists that the noise comes from our pipes.** In fact it stops whenever her own heater is off.",
+     "answer": "rejected",
+     "why": "The speaker gives evidence against it."
+    },
+    {
+     "id": "lsat-spot-role-16",
+     "text": "**True, the early train costs a little more.** Still, we should take it, because the later one is always full.",
+     "answer": "admitted",
+     "why": "The speaker accepts it but keeps the conclusion."
+    },
+    {
+     "id": "lsat-spot-role-10",
+     "text": "**Bees visit this field every day.** The farmer should not spray it, since the spray kills bees.",
+     "answer": "support",
+     "why": "It is one of the reasons not to spray."
+    },
+    {
+     "id": "lsat-spot-role-06",
+     "text": "**Many people work on the other six days.** The library should open on Sundays.",
+     "answer": "support",
+     "why": "It is a reason to open on Sundays."
+    },
+    {
+     "id": "lsat-spot-role-13",
+     "text": "**The mayor thinks that a new car park will bring in shoppers.** It will not, because the car park we have is never full.",
+     "answer": "rejected",
+     "why": "The speaker says that the mayor is wrong."
+    },
+    {
+     "id": "lsat-spot-role-04",
+     "text": "The soup was hot when we came in, and nobody else has a key. **Your brother must have been here.**",
+     "answer": "conclusion",
+     "why": "The two facts are there to show this."
+    },
+    {
+     "id": "lsat-spot-role-02",
+     "text": "Some say that the old clock is worthless. **They are wrong.** Collectors pay large sums for clocks like it.",
+     "answer": "conclusion",
+     "why": "It is what the speaker wants us to believe, and the last sentence backs it up."
+    }
+   ]
+  },
+  {
+   "scope": "lr.main_conclusion",
+   "ask": "Which sentence is the main conclusion?",
+   "options": [
+    {
+     "id": "first",
+     "name": "The first"
+    },
+    {
+     "id": "second",
+     "name": "The second"
+    },
+    {
+     "id": "third",
+     "name": "The third"
+    }
+   ],
+   "items": [
+    {
+     "id": "lsat-spot-conclusion-12",
+     "text": "A new printer costs ninety dollars. Mending the old one makes no sense. The repair would cost a hundred and twenty.",
+     "answer": "second",
+     "why": "The two prices are the reasons not to mend it."
+    },
+    {
+     "id": "lsat-spot-conclusion-14",
+     "text": "The path is covered in ice. Dad's knee is still weak. He should stay in today.",
+     "answer": "third",
+     "why": "The ice and the knee are the reasons to stay in."
+    },
+    {
+     "id": "lsat-spot-conclusion-08",
+     "text": "The match is at noon. We ought to leave by ten. The drive takes two hours.",
+     "answer": "second",
+     "why": "The other two are the facts that make ten the right time."
+    },
+    {
+     "id": "lsat-spot-conclusion-16",
+     "text": "The museum is free on Mondays. We have very little money left. Monday is the day for us to go.",
+     "answer": "third",
+     "why": "The first two are the reasons to pick Monday."
+    },
+    {
+     "id": "lsat-spot-conclusion-06",
+     "text": "The painting was not finished by the master himself. The hands are clumsy. He was known for his perfect hands.",
+     "answer": "first",
+     "why": "The hands are the evidence."
+    },
+    {
+     "id": "lsat-spot-conclusion-04",
+     "text": "Our choir needs a bigger room. We now have sixty singers. The room holds forty.",
+     "answer": "first",
+     "why": "The numbers are the reasons for a bigger room."
+    },
+    {
+     "id": "lsat-spot-conclusion-02",
+     "text": "This cannot be the original key. The original was made of brass. This one is steel.",
+     "answer": "first",
+     "why": "Brass and steel are the evidence that it is a different key."
+    },
+    {
+     "id": "lsat-spot-conclusion-05",
+     "text": "Learning to cook is worth the trouble. Meals made at home cost less. They are often better for you too.",
+     "answer": "first",
+     "why": "The other two say why it is worth it."
+    },
+    {
+     "id": "lsat-spot-conclusion-17",
+     "text": "The old bridge has stood for a century. Even so, its beams are full of rust. It ought to be tested before the parade.",
+     "answer": "third",
+     "why": "The rust is the reason for the test."
+    },
+    {
+     "id": "lsat-spot-conclusion-15",
+     "text": "Owls hunt at night. Mice come out at night too. A barn with an owl in it should have fewer mice.",
+     "answer": "third",
+     "why": "The first two lead to the third."
+    },
+    {
+     "id": "lsat-spot-conclusion-10",
+     "text": "The lights are off, and the car is gone. The neighbors must be away. They never go to bed this early.",
+     "answer": "second",
+     "why": "The other two are signs that they are away."
+    },
+    {
+     "id": "lsat-spot-conclusion-07",
+     "text": "Most people water their houseplants every day. That is a mistake. Roots that are always wet begin to rot.",
+     "answer": "second",
+     "why": "The first is the habit, and the third is why it is wrong."
+    },
+    {
+     "id": "lsat-spot-conclusion-13",
+     "text": "Flour has gone up in price. Butter has too. The bakery will have to charge more for its bread.",
+     "answer": "third",
+     "why": "The first two are the reasons for the third."
+    },
+    {
+     "id": "lsat-spot-conclusion-01",
+     "text": "The town should plant more trees. Shade keeps streets cool in summer. Birds need places to nest.",
+     "answer": "first",
+     "why": "The other two are reasons to plant trees."
+    },
+    {
+     "id": "lsat-spot-conclusion-11",
+     "text": "Critics say that comics are bad for young readers. The opposite is true. Children who read comics go on to read more books.",
+     "answer": "second",
+     "why": "The third is the evidence for the second."
+    },
+    {
+     "id": "lsat-spot-conclusion-18",
+     "text": "Rina says that she posted the letter on Friday. The postmark says Sunday. She must have the day wrong.",
+     "answer": "third",
+     "why": "The first two clash, and the third is what the speaker makes of it."
+    },
+    {
+     "id": "lsat-spot-conclusion-03",
+     "text": "You would be better off walking to the station. The bus takes twenty minutes. On foot it takes ten.",
+     "answer": "first",
+     "why": "The two times are the reasons to walk."
+    },
+    {
+     "id": "lsat-spot-conclusion-09",
+     "text": "Some call the old theater ugly. It deserves to be saved all the same. It is the last building of its kind in the country.",
+     "answer": "second",
+     "why": "The third sentence says why it should be saved."
+    }
+   ]
+  },
+  {
+   "scope": "lr.parallel",
+   "ask": "How does the argument use its rule?",
+   "options": [
+    {
+     "id": "forward",
+     "name": "From “if” to “then”"
+    },
+    {
+     "id": "contra",
+     "name": "From no “then” to no “if”"
+    },
+    {
+     "id": "reversed",
+     "name": "From “then” back to “if”"
+    },
+    {
+     "id": "denied",
+     "name": "From no “if” to no “then”"
+    }
+   ],
+   "items": [
+    {
+     "id": "lsat-spot-parallel-19",
+     "text": "If the river rises, the road is closed. The river has not risen. So the road is not closed.",
+     "answer": "denied",
+     "why": "The road could be closed for repairs. This is a flaw."
+    },
+    {
+     "id": "lsat-spot-parallel-11",
+     "text": "If the shop is open, the flag is out. The flag is out. So the shop is open.",
+     "answer": "reversed",
+     "why": "The flag could be out for another reason. This is a flaw."
+    },
+    {
+     "id": "lsat-spot-parallel-02",
+     "text": "Whenever Max visits, he brings flowers. Max is visiting today. So he will bring flowers.",
+     "answer": "forward",
+     "why": "A visit is the “if” part, and it happened. This is good reasoning."
+    },
+    {
+     "id": "lsat-spot-parallel-03",
+     "text": "Every ticket holder gets a drink. Una holds a ticket. So Una gets a drink.",
+     "answer": "forward",
+     "why": "Holding a ticket is the “if” part. This is good reasoning."
+    },
+    {
+     "id": "lsat-spot-parallel-04",
+     "text": "If the river rises, the road is closed. The river has risen. So the road is closed.",
+     "answer": "forward",
+     "why": "The river rising is the “if” part. This is good reasoning."
+    },
+    {
+     "id": "lsat-spot-parallel-15",
+     "text": "All of Pat's cakes have nuts in them. This cake has nuts in it. So it is one of Pat's.",
+     "answer": "reversed",
+     "why": "Other people bake with nuts too. This is a flaw."
+    },
+    {
+     "id": "lsat-spot-parallel-14",
+     "text": "If the cat had been in, the milk would be gone. The milk is gone. So the cat has been in.",
+     "answer": "reversed",
+     "why": "Someone else may have drunk the milk. This is a flaw."
+    },
+    {
+     "id": "lsat-spot-parallel-12",
+     "text": "Whenever Max visits, he brings flowers. There are flowers here today. So Max has visited.",
+     "answer": "reversed",
+     "why": "Someone else could have brought them. This is a flaw."
+    },
+    {
+     "id": "lsat-spot-parallel-20",
+     "text": "All of Pat's cakes have nuts in them. This cake is not one of Pat's. So it has no nuts in it.",
+     "answer": "denied",
+     "why": "Another baker may use nuts. This is a flaw."
+    },
+    {
+     "id": "lsat-spot-parallel-05",
+     "text": "All of Pat's cakes have nuts in them. This is one of Pat's cakes. So it has nuts in it.",
+     "answer": "forward",
+     "why": "Being one of Pat's is the “if” part. This is good reasoning."
+    },
+    {
+     "id": "lsat-spot-parallel-17",
+     "text": "Whenever Max visits, he brings flowers. Max is not visiting today. So there will be no flowers today.",
+     "answer": "denied",
+     "why": "Someone else could bring some. This is a flaw."
+    },
+    {
+     "id": "lsat-spot-parallel-09",
+     "text": "If the cat had been in, the milk would be gone. The milk is still here. So the cat has not been in.",
+     "answer": "contra",
+     "why": "If the cat had been in, there would be no milk. This is good reasoning."
+    },
+    {
+     "id": "lsat-spot-parallel-06",
+     "text": "If the shop is open, the flag is out. The flag is not out. So the shop is not open.",
+     "answer": "contra",
+     "why": "An open shop would have its flag out. This is good reasoning."
+    },
+    {
+     "id": "lsat-spot-parallel-10",
+     "text": "All of Pat's cakes have nuts in them. This cake has no nuts in it. So it is not one of Pat's.",
+     "answer": "contra",
+     "why": "No nuts means not Pat's. This is good reasoning."
+    },
+    {
+     "id": "lsat-spot-parallel-01",
+     "text": "If the shop is open, the flag is out. The shop is open. So the flag is out.",
+     "answer": "forward",
+     "why": "It starts from the “if” part, a shop that is open. This is good reasoning."
+    },
+    {
+     "id": "lsat-spot-parallel-18",
+     "text": "Every ticket holder gets a drink. Una holds no ticket. So Una does not get a drink.",
+     "answer": "denied",
+     "why": "People without tickets may get drinks too. This is a flaw."
+    },
+    {
+     "id": "lsat-spot-parallel-13",
+     "text": "Every ticket holder gets a drink. Una got a drink. So Una holds a ticket.",
+     "answer": "reversed",
+     "why": "Others may get drinks too. This is a flaw."
+    },
+    {
+     "id": "lsat-spot-parallel-07",
+     "text": "Whenever Max visits, he brings flowers. There are no flowers today. So Max has not visited today.",
+     "answer": "contra",
+     "why": "A visit would have brought flowers. This is good reasoning."
+    },
+    {
+     "id": "lsat-spot-parallel-08",
+     "text": "Every ticket holder gets a drink. Una did not get a drink. So Una does not hold a ticket.",
+     "answer": "contra",
+     "why": "No drink means no ticket. This is good reasoning."
+    },
+    {
+     "id": "lsat-spot-parallel-16",
+     "text": "If the shop is open, the flag is out. The shop is not open. So the flag is not out.",
+     "answer": "denied",
+     "why": "The flag could be out anyway. This is a flaw."
+    }
+   ]
+  },
+  {
+   "scope": "lr.principle",
+   "ask": "How does the judgment at the end fit the rule?",
+   "options": [
+    {
+     "id": "backs",
+     "name": "Backed by the rule"
+    },
+    {
+     "id": "against",
+     "name": "Against the rule"
+    },
+    {
+     "id": "silent",
+     "name": "Not settled by the rule"
+    }
+   ],
+   "items": [
+    {
+     "id": "lsat-spot-principle-02",
+     "text": "**Rule:** No one should give advice on a subject that they know nothing about. **Case:** Gus knows nothing about boats. He should not tell Ann which boat to buy.",
+     "answer": "backs",
+     "why": "Gus knows nothing about the subject, so he should not advise."
+    },
+    {
+     "id": "lsat-spot-principle-03",
+     "text": "**Rule:** A promise may be broken only to prevent harm. **Case:** Bea broke her promise just to see a film. She was wrong to break it.",
+     "answer": "backs",
+     "why": "No harm was prevented, so the promise should have been kept."
+    },
+    {
+     "id": "lsat-spot-principle-12",
+     "text": "**Rule:** Whoever finishes first chooses the next game. **Case:** Dev finished first. Since Lou is older, Lou should choose the next game.",
+     "answer": "against",
+     "why": "The first to finish chooses. Age does not count."
+    },
+    {
+     "id": "lsat-spot-principle-17",
+     "text": "**Rule:** No one should read another person's letters without asking. **Case:** Finn asked first, and his sister said yes. He should read every one of them.",
+     "answer": "silent",
+     "why": "The rule bars reading without asking. It never says that he should read them."
+    },
+    {
+     "id": "lsat-spot-principle-06",
+     "text": "**Rule:** A shop must take back any item that does not work. **Case:** The radio from Hill's shop does not work. The shop must take it back.",
+     "answer": "backs",
+     "why": "The radio is an item that does not work."
+    },
+    {
+     "id": "lsat-spot-principle-10",
+     "text": "**Rule:** No one should read another person's letters without asking. **Case:** Finn read his sister's letters without asking, since he was worried. He did nothing wrong.",
+     "answer": "against",
+     "why": "The rule has no exception for worry."
+    },
+    {
+     "id": "lsat-spot-principle-04",
+     "text": "**Rule:** A gift should be kept if the giver made it by hand. **Case:** Aunt May knitted Theo a scarf. He should keep it.",
+     "answer": "backs",
+     "why": "She made it by hand, so he should keep it."
+    },
+    {
+     "id": "lsat-spot-principle-16",
+     "text": "**Rule:** Anyone who arrives after the doors close must wait for the break. **Case:** Noor came early. She should get a front seat.",
+     "answer": "silent",
+     "why": "The rule is only about people who come late."
+    },
+    {
+     "id": "lsat-spot-principle-15",
+     "text": "**Rule:** A gift should be kept if the giver made it by hand. **Case:** Theo's scarf came from a shop. He may give it away.",
+     "answer": "silent",
+     "why": "The rule does not say what to do with gifts that were bought."
+    },
+    {
+     "id": "lsat-spot-principle-05",
+     "text": "**Rule:** Anyone who arrives after the doors close must wait for the break. **Case:** Noor came after the doors closed. She must wait for the break.",
+     "answer": "backs",
+     "why": "The rule covers everyone who comes late."
+    },
+    {
+     "id": "lsat-spot-principle-11",
+     "text": "**Rule:** Anyone who arrives after the doors close must wait for the break. **Case:** The mayor came after the doors closed. She may go straight in.",
+     "answer": "against",
+     "why": "The rule covers anyone, even the mayor."
+    },
+    {
+     "id": "lsat-spot-principle-14",
+     "text": "**Rule:** A shop must take back any item that does not work. **Case:** The radio works, but Hana dislikes its color. The shop may keep her money.",
+     "answer": "silent",
+     "why": "The rule says nothing about items that work."
+    },
+    {
+     "id": "lsat-spot-principle-07",
+     "text": "**Rule:** If you break something that you borrowed, you must pay for it. **Case:** Eli borrowed a saw and broke it by accident. He need not pay.",
+     "answer": "against",
+     "why": "The rule makes no exception for accidents."
+    },
+    {
+     "id": "lsat-spot-principle-08",
+     "text": "**Rule:** A shop must take back any item that does not work. **Case:** The radio does not work, but it was cheap. The shop may refuse to take it back.",
+     "answer": "against",
+     "why": "The rule covers any item, cheap or not."
+    },
+    {
+     "id": "lsat-spot-principle-09",
+     "text": "**Rule:** A promise may be broken only to prevent harm. **Case:** Bea broke her promise because she was tired, not to prevent harm. That was fine.",
+     "answer": "against",
+     "why": "Being tired does not meet the one condition."
+    },
+    {
+     "id": "lsat-spot-principle-01",
+     "text": "**Rule:** If you break something that you borrowed, you must pay for it. **Case:** Eli borrowed a saw and broke it. He must pay for it.",
+     "answer": "backs",
+     "why": "He borrowed it and he broke it, so the rule applies."
+    },
+    {
+     "id": "lsat-spot-principle-13",
+     "text": "**Rule:** If you break something that you borrowed, you must pay for it. **Case:** Eli lost a saw that he had borrowed. He must pay for it.",
+     "answer": "silent",
+     "why": "The rule is about breaking, not losing."
+    },
+    {
+     "id": "lsat-spot-principle-18",
+     "text": "**Rule:** Whoever finishes first chooses the next game. **Case:** Dev finished last. He should wash the cups.",
+     "answer": "silent",
+     "why": "The rule says nothing about cups."
+    }
+   ]
+  },
+  {
+   "scope": "lr.point_at_issue",
+   "ask": "Where do the two stand on the claim?",
+   "options": [
+    {
+     "id": "disagree",
+     "name": "A point they dispute"
+    },
+    {
+     "id": "agree",
+     "name": "A point they share"
+    },
+    {
+     "id": "unknown",
+     "name": "Not clear for both"
+    }
+   ],
+   "items": [
+    {
+     "id": "lsat-spot-issue-20",
+     "text": "**Al:** Pupils should not have phones at school. They cheat with them. **Bo:** They need them to call home. **Claim:** Pupils use their phones to cheat.",
+     "answer": "unknown",
+     "why": "Al says so. Bo neither accepts it nor denies it."
+    },
+    {
+     "id": "lsat-spot-issue-08",
+     "text": "**Al:** That film is dull. Nothing happens in it. **Bo:** Nothing happens, and yet it is thrilling. **Claim:** Nothing happens in the film.",
+     "answer": "agree",
+     "why": "Both say so. They differ on whether it is dull."
+    },
+    {
+     "id": "lsat-spot-issue-06",
+     "text": "**Al:** Sam will win the race, as he has trained the most. **Bo:** He has, but he is hurt. He will not win. **Claim:** Sam will win the race.",
+     "answer": "disagree",
+     "why": "Al says that he will, and Bo says that he will not."
+    },
+    {
+     "id": "lsat-spot-issue-02",
+     "text": "**Al:** That film is dull. Nothing happens in it. **Bo:** Nothing happens, and yet it is thrilling. **Claim:** The film is dull.",
+     "answer": "disagree",
+     "why": "Al finds it dull, and Bo finds it thrilling."
+    },
+    {
+     "id": "lsat-spot-issue-13",
+     "text": "**Al:** The meeting was too long. We need fewer speakers. **Bo:** Two hours is too long, yes. But cut the slides, not the speakers. **Claim:** The meeting should have been shorter.",
+     "answer": "agree",
+     "why": "Both think that it was too long."
+    },
+    {
+     "id": "lsat-spot-issue-12",
+     "text": "**Al:** Get a dog. You need company. **Bo:** I do need company, but a dog is too much work. A cat will do. **Claim:** Bo needs company.",
+     "answer": "agree",
+     "why": "Both say so. They differ about the dog."
+    },
+    {
+     "id": "lsat-spot-issue-14",
+     "text": "**Al:** This soup needs salt. **Bo:** It needs something, but salt is not it. Try lemon. **Claim:** The soup could be better.",
+     "answer": "agree",
+     "why": "Both think that something is missing."
+    },
+    {
+     "id": "lsat-spot-issue-03",
+     "text": "**Al:** The old tree fell because of the wind. **Bo:** There was hardly any wind. Its roots were rotten. **Claim:** Wind made the tree fall.",
+     "answer": "disagree",
+     "why": "Al says wind, and Bo says rotten roots."
+    },
+    {
+     "id": "lsat-spot-issue-16",
+     "text": "**Al:** The bridge is ugly, so let us pull it down. **Bo:** But it is the only way over the river. **Claim:** The bridge is ugly.",
+     "answer": "unknown",
+     "why": "Bo never says what the bridge looks like."
+    },
+    {
+     "id": "lsat-spot-issue-15",
+     "text": "**Al:** The park should close at dusk. It is not safe at night. **Bo:** No. Put in lights and let it stay open. **Claim:** The park needs more benches.",
+     "answer": "unknown",
+     "why": "Neither says anything about benches."
+    },
+    {
+     "id": "lsat-spot-issue-10",
+     "text": "**Al:** The bridge is ugly, so let us pull it down. **Bo:** It is ugly. But it is the only way over the river. **Claim:** The bridge is ugly.",
+     "answer": "agree",
+     "why": "Both say that it is ugly."
+    },
+    {
+     "id": "lsat-spot-issue-01",
+     "text": "**Al:** The park should close at dusk. It is not safe at night. **Bo:** No. Put in lights and let it stay open. **Claim:** The park should close at dusk.",
+     "answer": "disagree",
+     "why": "Al says yes, and Bo wants it open."
+    },
+    {
+     "id": "lsat-spot-issue-04",
+     "text": "**Al:** You should always tell a friend the truth. **Bo:** Not when it would only hurt them. **Claim:** There are times when it is all right not to tell a friend the truth.",
+     "answer": "disagree",
+     "why": "Al says never, and Bo says sometimes."
+    },
+    {
+     "id": "lsat-spot-issue-19",
+     "text": "**Al:** The old tree fell because of the wind. **Bo:** There was hardly any wind. Its roots were rotten. **Claim:** A new tree should be planted there.",
+     "answer": "unknown",
+     "why": "Neither says what should happen next."
+    },
+    {
+     "id": "lsat-spot-issue-11",
+     "text": "**Al:** Taxes are too high, so close the pool. **Bo:** They are too high, but the pool costs almost nothing. Cut something else. **Claim:** Taxes are too high.",
+     "answer": "agree",
+     "why": "Both say so. They differ about the pool."
+    },
+    {
+     "id": "lsat-spot-issue-05",
+     "text": "**Al:** We should buy the cheap van. **Bo:** Cheap vans break down. We will pay more in the end. **Claim:** Buying the cheap van is a good idea.",
+     "answer": "disagree",
+     "why": "Al wants it, and Bo thinks that it is a mistake."
+    },
+    {
+     "id": "lsat-spot-issue-21",
+     "text": "**Al:** Get a dog. Dogs are loyal. **Bo:** A dog is too much work for me. **Claim:** Dogs are loyal.",
+     "answer": "unknown",
+     "why": "Al says so. Bo talks only about the work."
+    },
+    {
+     "id": "lsat-spot-issue-17",
+     "text": "**Al:** Taxes are too high, so close the pool. **Bo:** The pool costs almost nothing. Cut something else. **Claim:** The pool is badly run.",
+     "answer": "unknown",
+     "why": "Neither says how the pool is run."
+    },
+    {
+     "id": "lsat-spot-issue-18",
+     "text": "**Al:** We should buy the cheap van. **Bo:** Cheap vans break down. **Claim:** The cheap van is blue.",
+     "answer": "unknown",
+     "why": "Neither mentions its color."
+    },
+    {
+     "id": "lsat-spot-issue-09",
+     "text": "**Al:** Sam will win the race, as he has trained the most. **Bo:** He has, but he is hurt. He will not win. **Claim:** Sam has trained the most.",
+     "answer": "agree",
+     "why": "Bo says “he has”, which accepts the point."
+    },
+    {
+     "id": "lsat-spot-issue-07",
+     "text": "**Al:** Pupils should not have phones at school. **Bo:** They need them to call home. Let them keep them in their bags. **Claim:** Pupils should be allowed to have phones at school.",
+     "answer": "disagree",
+     "why": "Al says no, and Bo says yes."
+    }
+   ]
+  },
+  {
+   "scope": "rc.author_attitude",
+   "ask": "How does the author feel about it?",
+   "options": [
+    {
+     "id": "for",
+     "name": "Approval"
+    },
+    {
+     "id": "limits",
+     "name": "Approval with limits"
+    },
+    {
+     "id": "against",
+     "name": "Disapproval"
+    },
+    {
+     "id": "reports",
+     "name": "No view given"
+    }
+   ],
+   "items": [
+    {
+     "id": "lsat-spot-attitude-18",
+     "text": "**The plan:** Supporters say that the plan will save money. Opponents say that it will not. The vote is in June.",
+     "answer": "reports",
+     "why": "Both sides are given, and the author does not judge."
+    },
+    {
+     "id": "lsat-spot-attitude-15",
+     "text": "**The critics' view:** The critics' view sounds clever, but it falls apart as soon as one looks at the dates.",
+     "answer": "against",
+     "why": "“Falls apart” is the author's real judgment."
+    },
+    {
+     "id": "lsat-spot-attitude-05",
+     "text": "**The law of 1920:** The law of 1920 rightly put children's safety first, and we still owe it our thanks.",
+     "answer": "for",
+     "why": "“Rightly” and “thanks” show approval."
+    },
+    {
+     "id": "lsat-spot-attitude-06",
+     "text": "**The new museum:** The new museum is a real gain for the city, though its last two rooms feel unfinished.",
+     "answer": "limits",
+     "why": "It is praised, and then one fault is named."
+    },
+    {
+     "id": "lsat-spot-attitude-07",
+     "text": "**Rao's theory:** Rao's account is largely convincing, even if it leaves a few of the older finds unexplained.",
+     "answer": "limits",
+     "why": "“Largely convincing” is praise that stops short of full."
+    },
+    {
+     "id": "lsat-spot-attitude-14",
+     "text": "**The ban:** The ban punishes the poor and does nothing about the problem that it was meant to solve.",
+     "answer": "against",
+     "why": "The author names only harm and failure."
+    },
+    {
+     "id": "lsat-spot-attitude-20",
+     "text": "**The biography:** The biography was published in two volumes, the second of which covers her years in Rome.",
+     "answer": "reports",
+     "why": "It describes the book without judging it."
+    },
+    {
+     "id": "lsat-spot-attitude-10",
+     "text": "**The reform:** The reform was a sound step. It did not, however, go as far as it should have.",
+     "answer": "limits",
+     "why": "It is approved, with one complaint."
+    },
+    {
+     "id": "lsat-spot-attitude-13",
+     "text": "**The translation:** Sadly, the translation turns a lively poem into something flat and dull.",
+     "answer": "against",
+     "why": "“Sadly”, “flat” and “dull” show disapproval."
+    },
+    {
+     "id": "lsat-spot-attitude-08",
+     "text": "**The biography:** This is a fine biography on the whole. One only wishes that it said more about her last years.",
+     "answer": "limits",
+     "why": "It is praised, with one regret."
+    },
+    {
+     "id": "lsat-spot-attitude-16",
+     "text": "**The new museum:** The new museum opened in May. It has nine rooms and is closed on Mondays.",
+     "answer": "reports",
+     "why": "These are facts with no judgment."
+    },
+    {
+     "id": "lsat-spot-attitude-04",
+     "text": "**The translation:** This translation is a triumph. It is faithful, lively and a joy to read aloud.",
+     "answer": "for",
+     "why": "Every word of judgment is praise."
+    },
+    {
+     "id": "lsat-spot-attitude-19",
+     "text": "**The ban:** The ban took effect in 1988 and applied to all boats longer than ten meters.",
+     "answer": "reports",
+     "why": "It says when and to what the ban applied, and no more."
+    },
+    {
+     "id": "lsat-spot-attitude-17",
+     "text": "**Rao's theory:** Rao holds that the walls were built for defense. Lind holds that they were built to stop floods.",
+     "answer": "reports",
+     "why": "The author gives two views and picks neither."
+    },
+    {
+     "id": "lsat-spot-attitude-09",
+     "text": "**Solar roofs:** Solar roofs deserve support, but only in places that get enough sun to pay back their cost.",
+     "answer": "limits",
+     "why": "The author supports them in some places and not in all."
+    },
+    {
+     "id": "lsat-spot-attitude-01",
+     "text": "**The new museum:** At last the city has a museum worthy of its painters. Every room is a pleasure.",
+     "answer": "for",
+     "why": "“At last”, “worthy” and “pleasure” are all praise."
+    },
+    {
+     "id": "lsat-spot-attitude-12",
+     "text": "**The plan:** The plan is a costly blunder, and the town will be paying for it for decades.",
+     "answer": "against",
+     "why": "“Costly blunder” is plain blame."
+    },
+    {
+     "id": "lsat-spot-attitude-02",
+     "text": "**Rao's theory:** Rao's elegant account clears up a puzzle that had defeated everyone before her.",
+     "answer": "for",
+     "why": "“Elegant” and “clears up” are praise, with no doubt added."
+    },
+    {
+     "id": "lsat-spot-attitude-11",
+     "text": "**Rao's theory:** Rao's account rests on guesses and ignores the very finds that would sink it.",
+     "answer": "against",
+     "why": "“Guesses” and “ignores” are both blame."
+    },
+    {
+     "id": "lsat-spot-attitude-03",
+     "text": "**Night trains:** The return of night trains is the best news that travelers have had in years.",
+     "answer": "for",
+     "why": "It is called the best news, with no limit added."
+    }
+   ]
+  },
+  {
+   "scope": "rc.function_structure",
+   "ask": "What is the second sentence to the first?",
+   "options": [
+    {
+     "id": "example",
+     "name": "An example of it"
+    },
+    {
+     "id": "cause",
+     "name": "The reason for it"
+    },
+    {
+     "id": "objection",
+     "name": "A case against it"
+    },
+    {
+     "id": "restates",
+     "name": "The same point again"
+    }
+   ],
+   "items": [
+    {
+     "id": "lsat-spot-function-19",
+     "text": "The valley is hard to reach. Getting there, in short, is no easy thing.",
+     "answer": "restates",
+     "why": "Both sentences say that it is hard to get to."
+    },
+    {
+     "id": "lsat-spot-function-09",
+     "text": "Few letters from the poet's youth survive. Her sister burned most of them in 1870.",
+     "answer": "cause",
+     "why": "The burning is why few are left."
+    },
+    {
+     "id": "lsat-spot-function-12",
+     "text": "Some hold that the poem is by Marlow. But it mentions a battle that was fought after he died.",
+     "answer": "objection",
+     "why": "He could not have written about a later battle."
+    },
+    {
+     "id": "lsat-spot-function-15",
+     "text": "One theory says that the villagers left because of war. No weapon or burned house has ever been found there.",
+     "answer": "objection",
+     "why": "War would have left such traces."
+    },
+    {
+     "id": "lsat-spot-function-04",
+     "text": "Old crafts are coming back. In our town, a young couple has just opened a workshop that makes barrels by hand.",
+     "answer": "example",
+     "why": "The barrel makers are one case."
+    },
+    {
+     "id": "lsat-spot-function-18",
+     "text": "She wrote only for herself. Her pages, that is, were not meant for any other reader.",
+     "answer": "restates",
+     "why": "“Only for herself” and “not for any other reader” mean the same."
+    },
+    {
+     "id": "lsat-spot-function-05",
+     "text": "Several foods that we call vegetables are really fruits. The tomato, for one, grows from a flower and holds seeds.",
+     "answer": "example",
+     "why": "The tomato is one of those foods."
+    },
+    {
+     "id": "lsat-spot-function-13",
+     "text": "Many believe that bulls are angered by the color red. Tests show that bulls cannot tell red from green.",
+     "answer": "objection",
+     "why": "If they cannot see red as red, it cannot anger them."
+    },
+    {
+     "id": "lsat-spot-function-06",
+     "text": "Bread goes stale faster in the fridge than on the shelf. Cold makes the starch in it harden more quickly.",
+     "answer": "cause",
+     "why": "The hardening starch is the reason."
+    },
+    {
+     "id": "lsat-spot-function-11",
+     "text": "It is said that the tower was built as a lighthouse. Yet it stands forty miles from the nearest water.",
+     "answer": "objection",
+     "why": "A lighthouse so far from water makes no sense."
+    },
+    {
+     "id": "lsat-spot-function-07",
+     "text": "The harbor town shrank after 1900. Its river had filled with mud, and ships could no longer reach it.",
+     "answer": "cause",
+     "why": "The mud is what made the town shrink."
+    },
+    {
+     "id": "lsat-spot-function-08",
+     "text": "Desert foxes have very large ears. Large ears let heat escape from the body.",
+     "answer": "cause",
+     "why": "Losing heat is the reason for the big ears."
+    },
+    {
+     "id": "lsat-spot-function-02",
+     "text": "Many city names have changed over time. The city now called Istanbul was once Constantinople.",
+     "answer": "example",
+     "why": "It names one city whose name changed."
+    },
+    {
+     "id": "lsat-spot-function-03",
+     "text": "Small errors can be costly. A single missing comma once cost a dairy company millions of dollars.",
+     "answer": "example",
+     "why": "The comma is one case of a small error that cost a lot."
+    },
+    {
+     "id": "lsat-spot-function-01",
+     "text": "Some birds use tools. One kind of crow bends twigs into hooks to pull insects out of bark.",
+     "answer": "example",
+     "why": "The crow is one case of a bird that uses a tool."
+    },
+    {
+     "id": "lsat-spot-function-20",
+     "text": "The question is still open. No one, in other words, has yet settled it.",
+     "answer": "restates",
+     "why": "“Open” and “not settled” mean the same."
+    },
+    {
+     "id": "lsat-spot-function-17",
+     "text": "The law had no effect. Things went on exactly as they would have done without it.",
+     "answer": "restates",
+     "why": "Both sentences say that the law changed nothing."
+    },
+    {
+     "id": "lsat-spot-function-10",
+     "text": "The hall has a poor sound. Its bare stone walls bounce every note around the room.",
+     "answer": "cause",
+     "why": "The stone walls are what spoils the sound."
+    },
+    {
+     "id": "lsat-spot-function-16",
+     "text": "The two brothers were very alike. In almost every way, one was just the same as the other.",
+     "answer": "restates",
+     "why": "Both sentences say that the brothers were alike."
+    },
+    {
+     "id": "lsat-spot-function-14",
+     "text": "The report claims that the new road saved time. Drivers who were timed took longer than they had before.",
+     "answer": "objection",
+     "why": "The times point the other way."
+    }
+   ]
+  },
+  {
+   "scope": "rc.inference",
+   "ask": "Does the text support the claim?",
+   "options": [
+    {
+     "id": "supported",
+     "name": "Supported"
+    },
+    {
+     "id": "too_far",
+     "name": "A step too far"
+    },
+    {
+     "id": "contradicted",
+     "name": "Contradicted"
+    }
+   ],
+   "items": [
+    {
+     "id": "lsat-spot-inference-02",
+     "text": "The old roof, for once, did not leak in the storm. **Claim:** The roof had leaked before.",
+     "answer": "supported",
+     "why": "“For once” tells us that it usually leaks."
+    },
+    {
+     "id": "lsat-spot-inference-11",
+     "text": "Several scholars have questioned the date on the map. **Claim:** Scholars have proved that the date on the map is false.",
+     "answer": "too_far",
+     "why": "To question is not to prove."
+    },
+    {
+     "id": "lsat-spot-inference-14",
+     "text": "The bridge was finished only after the architect had died. **Claim:** The architect saw the finished bridge.",
+     "answer": "contradicted",
+     "why": "The architect was dead by then."
+    },
+    {
+     "id": "lsat-spot-inference-15",
+     "text": "The critics are right to worry about cost, but wrong about safety. **Claim:** The author shares the critics' worry about safety.",
+     "answer": "contradicted",
+     "why": "The author says that they are wrong about safety."
+    },
+    {
+     "id": "lsat-spot-inference-10",
+     "text": "The village had one school and no doctor. **Claim:** No one in the village ever saw a doctor.",
+     "answer": "too_far",
+     "why": "They could have gone to a doctor somewhere else."
+    },
+    {
+     "id": "lsat-spot-inference-12",
+     "text": "Tea reached the island in 1650 and was soon popular there. **Claim:** By 1660 everyone on the island drank tea every day.",
+     "answer": "too_far",
+     "why": "“Popular” does not mean everyone, every day."
+    },
+    {
+     "id": "lsat-spot-inference-01",
+     "text": "Unlike her later novels, Vale's first book sold poorly. **Claim:** At least one of Vale's later novels sold better than her first book.",
+     "answer": "supported",
+     "why": "“Unlike her later novels” tells us that they sold better."
+    },
+    {
+     "id": "lsat-spot-inference-18",
+     "text": "The harp was given up not because it was hard to play but because it was too quiet. **Claim:** The harp was given up because it was hard to play.",
+     "answer": "contradicted",
+     "why": "The text says that this was not the reason."
+    },
+    {
+     "id": "lsat-spot-inference-16",
+     "text": "Few of the painters who came to the valley stayed past the first winter. **Claim:** Most of the painters who came settled in the valley for good.",
+     "answer": "contradicted",
+     "why": "Few stayed even past one winter."
+    },
+    {
+     "id": "lsat-spot-inference-07",
+     "text": "Unlike her later novels, Vale's first book sold poorly. **Claim:** Vale's later novels were the best sellers of their day.",
+     "answer": "too_far",
+     "why": "Selling better than a poor seller is not the same as selling best of all."
+    },
+    {
+     "id": "lsat-spot-inference-09",
+     "text": "Bees in the test found the blue flowers a little faster than the white ones. **Claim:** Bees always find a blue flower before any white one.",
+     "answer": "too_far",
+     "why": "A little faster in one test is not the same as always."
+    },
+    {
+     "id": "lsat-spot-inference-17",
+     "text": "The island had no trees when the first settlers landed. **Claim:** The first settlers found the island covered in forest.",
+     "answer": "contradicted",
+     "why": "With no trees, there was no forest."
+    },
+    {
+     "id": "lsat-spot-inference-13",
+     "text": "Unlike her later novels, Vale's first book sold poorly. **Claim:** Vale's first book sold better than the novels that came after it.",
+     "answer": "contradicted",
+     "why": "The text says that the later ones did better."
+    },
+    {
+     "id": "lsat-spot-inference-06",
+     "text": "The critics are right to worry about cost, but wrong about safety. **Claim:** The author accepts one of the critics' worries.",
+     "answer": "supported",
+     "why": "The author says that they are right about cost."
+    },
+    {
+     "id": "lsat-spot-inference-05",
+     "text": "Few of the painters who came to the valley stayed past the first winter. **Claim:** Some painters left the valley.",
+     "answer": "supported",
+     "why": "If few stayed, others left."
+    },
+    {
+     "id": "lsat-spot-inference-04",
+     "text": "The plucked harp fades quickly, so it could copy the singer's long notes only in part. **Claim:** The harp could not fully copy the singer's long notes.",
+     "answer": "supported",
+     "why": "“Only in part” means not fully."
+    },
+    {
+     "id": "lsat-spot-inference-03",
+     "text": "Even Dr. Osei, the theory's most loyal defender, now has doubts. **Claim:** Dr. Osei once defended the theory.",
+     "answer": "supported",
+     "why": "The text calls the doctor its most loyal defender."
+    },
+    {
+     "id": "lsat-spot-inference-08",
+     "text": "Some of the letters may have been written by the poet's sister. **Claim:** The poet's sister wrote all of the letters.",
+     "answer": "too_far",
+     "why": "“Some” and “may” do not add up to all."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "scope": "lr.weaken",
+   "idea": "An argument steps from evidence to a conclusion. You do not attack the facts. You find a new fact that makes that step less safe.",
+   "steps": [
+    "Find the conclusion",
+    "Find the evidence",
+    "Name the gap",
+    "Pick what hits the gap"
+   ],
+   "worked": {
+    "question": "lsat-lr-a-cafe-outlets",
+    "steps": [
+     "Look for what the owner wants us to believe. The last sentence says that people working on laptops had been keeping other customers away. That is the conclusion.",
+     "Now ask what the owner has to go on. The outlets were covered in March, and April's sales were 20 percent higher. That is all: one change, then another.",
+     "The owner takes the first change to be the reason for the second. But other things may have changed at the same time. So we want another reason why sales would go up in April.",
+     "Go through the choices asking “would this give another reason for the rise?” The only other cafe on the street closed at the end of March, so its customers needed somewhere to go. That could explain the rise without the laptops. A new cafe opening is no help: a new rival gives no reason for sales to go up."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-lr-a-ilm-herons",
+     "steps": [
+      {
+       "ask": "What does the argument conclude?",
+       "options": [
+        "Volunteers counted 300 herons in both years",
+        "The lake is as good a home for herons as it was in 2005",
+        "The number of herons was about the same in both years"
+       ],
+       "answer": 2,
+       "say": "The number of herons was about the same in both years. The word “so” points to it. The two counts are the evidence, not the conclusion."
+      },
+      {
+       "ask": "What is the evidence?",
+       "options": [
+        "A count of every bird at the lake",
+        "A study of how herons live at the lake",
+        "Two counts that both came to 300"
+       ],
+       "answer": 2,
+       "say": "Two counts that both came to 300. Same shore, same date, same number."
+      },
+      {
+       "ask": "What does the argument take for granted?",
+       "options": [
+        "Volunteers never counted a bird twice",
+        "Herons were equally easy to see in both years",
+        "The herons in 2025 were not the ones from 2005"
+       ],
+       "answer": 1,
+       "say": "Herons were equally easy to see in both years. A count shows what people saw. If it was harder to see birds in one year, equal counts would not mean equal numbers."
+      },
+      {
+       "ask": "Which fact hits that gap?",
+       "options": [
+        "Some birds were probably counted twice in both years",
+        "The reeds were tall in 2005 but mostly cut by 2025",
+        "There were more herons at other lakes in 2025"
+       ],
+       "answer": 1,
+       "say": "Tall reeds hide birds, so many herons may have been missed in 2005. Birds counted twice in both years give us no reason to trust one count less than the other."
+      }
+     ]
+    },
+    {
+     "question": "lsat-lr-a-cafe-wage",
+     "steps": [
+      {
+       "ask": "What does the argument conclude?",
+       "options": [
+        "The higher wage led cafes to hire fewer teenagers",
+        "The wage was not what cut teenage hiring",
+        "Teenagers began to leave cafe jobs a year early"
+       ],
+       "answer": 1,
+       "say": "“That cannot be right” rejects what the economists say. The conclusion is that they are wrong."
+      },
+      {
+       "ask": "What is the evidence?",
+       "options": [
+        "Cafes with no wage rise also began to hire fewer teenagers",
+        "The fall began a year before the wage took effect",
+        "Economists disagree about wages"
+       ],
+       "answer": 1,
+       "say": "The whole case rests on the order of events."
+      },
+      {
+       "ask": "What does the argument take for granted?",
+       "options": [
+        "Teenagers like working in cafes",
+        "Cafes pay teenagers less than they pay adults",
+        "A wage rise has no effect before its date"
+       ],
+       "answer": 2,
+       "say": "The fall came first, so the argument says that the wage did not cause it. That works only if a wage rise has no effect until its date."
+      },
+      {
+       "ask": "Which fact hits that gap?",
+       "options": [
+        "Employers knew that the rise was coming and planned for it",
+        "Fewer teenagers have lived in the town since the wage rose",
+        "Some teenagers found better-paid work"
+       ],
+       "answer": 0,
+       "say": "If employers planned ahead, the wage could cut hiring before the date. A drop in the number of teenagers after the wage rose cannot explain a fall that began a year before it. Better-paid work for some says nothing about why hiring fell."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "lr.strengthen",
+   "idea": "Find the step from evidence to conclusion, then look for a new fact that makes it safer. A good one often fits this explanation and does not fit the rival one.",
+   "steps": [
+    "Find the conclusion",
+    "Find the rival story",
+    "Say what would tell them apart",
+    "Pick the fact that does"
+   ],
+   "worked": {
+    "question": "lsat-lr-a-karsk-ferry",
+    "steps": [
+     "We are asked to help Varga, so start with Varga's claim: the rise in shop sales is due mainly to the islanders, who now shop at home more.",
+     "The rival story is what most people think: tourists are buying more. Both stories fit the facts so far, since either one would make sales go up.",
+     "To tell them apart, look at what is being bought. If islanders are behind the rise, we would expect it to show up in things that islanders need and tourists do not.",
+     "One choice says that sales rose most at shops that sell paint and school clothes. Tourists seldom buy those, so this points to the islanders. The choice about maps and postcards is the same idea turned around, and it helps the wrong side."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-lr-a-ister-beads",
+     "steps": [
+      {
+       "ask": "What does the argument conclude?",
+       "options": [
+        "Craftsmen from the coast settled in Ister",
+        "The beads at Ister match those from the coast",
+        "The beads were made on the coast and brought by traders"
+       ],
+       "answer": 2,
+       "say": "The beads were made on the coast and brought by traders. “More likely, though” brings in the author's own view. The match in style is a fact that both sides accept."
+      },
+      {
+       "ask": "What is the rival story?",
+       "options": [
+        "Traders from Ister sold beads on the coast",
+        "Coastal craftsmen made the beads in Ister",
+        "The people of Ister invented the style"
+       ],
+       "answer": 1,
+       "say": "Coastal craftsmen made the beads in Ister. Both stories explain why the beads look like those from the coast."
+      },
+      {
+       "ask": "What would tell the two stories apart?",
+       "options": [
+        "Whether Ister has signs of bead making",
+        "Whether the coast had many bead workshops",
+        "Whether Ister was a large town"
+       ],
+       "answer": 0,
+       "say": "Whether Ister has signs of bead making. If beads were made in the town, the work should have left something behind."
+      },
+      {
+       "ask": "Which fact points to the argument's own story?",
+       "options": [
+        "Furnaces hot enough for glass were in use at Ister",
+        "Spoiled beads mark every known bead site, but not Ister",
+        "Craftsmen from the coast settled in other inland towns"
+       ],
+       "answer": 1,
+       "say": "With no such waste, beads were probably not made there. Furnaces in the town and craftsmen who moved inland make the rival story more likely."
+      }
+     ]
+    },
+    {
+     "question": "lsat-lr-a-sable-bridge",
+     "steps": [
+      {
+       "ask": "What does the argument conclude?",
+       "options": [
+        "The number of cars did not change after the toll went up",
+        "Drivers think the new toll is worth paying",
+        "The toll should not have been doubled"
+       ],
+       "answer": 1,
+       "say": "“Evidently” marks it. The steady number of cars is the evidence."
+      },
+      {
+       "ask": "What is the rival story?",
+       "options": [
+        "Drivers pay only because they have to",
+        "Drivers do not know what the toll is for",
+        "Drivers now cross in larger groups"
+       ],
+       "answer": 0,
+       "say": "The argument names this story itself and says that it is not so."
+      },
+      {
+       "ask": "What would tell the two stories apart?",
+       "options": [
+        "Whether there is another good way across",
+        "Whether the toll money is well spent",
+        "Whether other bridges charge more"
+       ],
+       "answer": 0,
+       "say": "People who have a good choice and still pay probably think that it is worth it."
+      },
+      {
+       "ask": "Which fact points to the argument's own story?",
+       "options": [
+        "A free bridge with room is minutes away",
+        "Most of the drivers are going to or from work",
+        "The toll is now the highest in the region"
+       ],
+       "answer": 0,
+       "say": "They could cross free and do not. People on the way to work may have no choice about crossing, which if anything helps the rival story."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "lr.evaluate",
+   "idea": "You are looking for a question whose answer matters. Answer each one both ways. If one answer helps the argument and the other hurts it, that is the one.",
+   "steps": [
+    "Find the conclusion",
+    "Name the gap",
+    "Try both answers"
+   ],
+   "worked": {
+    "question": "lsat-lr-d-ev-03",
+    "steps": [
+     "The owner's claim is that every cloth bag the market sells means that less water is used.",
+     "The sums look fine: one cloth bag costs as much water as 130 paper bags, but it replaces 200. But they count only the water used to make the bags. A cloth bag that is used 200 times may use water in other ways, and the saving is only about 70 paper bags' worth.",
+     "Now try the choices. How much water do customers use to keep a cloth bag clean? If it is a lot, the saving is gone. If it is very little, the claim looks good. The answer matters, so this is the one. How often the bag is used sounds useful, but we are already told that."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-lr-b-ev-01",
+     "steps": [
+      {
+       "ask": "What does the manager conclude?",
+       "options": [
+        "Fewer glasses have broken since March",
+        "The extra rest saves the works money",
+        "Extra rest made the glassblowers more careful"
+       ],
+       "answer": 2,
+       "say": "Extra rest made the glassblowers more careful. Fewer broken glasses is the evidence. More care is the manager's explanation of it."
+      },
+      {
+       "ask": "What is the gap?",
+       "options": [
+        "The glassblowers may not enjoy the rest",
+        "Another change in March may have cut breakage",
+        "The works may be making fewer glasses"
+       ],
+       "answer": 1,
+       "say": "Another change in March may have cut breakage. One change was followed by another, and the first is said to be the cause. The number of glasses made is no worry, since we are told that it stayed the same."
+      },
+      {
+       "ask": "Which question matters, whichever way it is answered?",
+       "options": [
+        "Had the glassblowers asked for more rest?",
+        "Did the wrapping change in March too?",
+        "Does the rest cost more than it saves?"
+       ],
+       "answer": 1,
+       "say": "If the wrapping changed, it may be the reason. If it did not, the rest looks more likely. What the rest costs has no bearing on whether it made people careful."
+      }
+     ]
+    },
+    {
+     "question": "lsat-lr-d-ev-04",
+     "steps": [
+      {
+       "ask": "What do the officials conclude?",
+       "options": [
+        "The lake holds as much water as it did in 1980",
+        "The lake covers as much ground as it did in 1980",
+        "The new farms draw too much water"
+       ],
+       "answer": 0,
+       "say": "The ground that it covers is the evidence. The amount of water is the conclusion."
+      },
+      {
+       "ask": "What is the gap?",
+       "options": [
+        "The pictures may show another lake",
+        "Farms may use water from elsewhere",
+        "The lake may be less deep than it was"
+       ],
+       "answer": 2,
+       "say": "Pictures from the air show how much ground the lake covers and not how deep it is."
+      },
+      {
+       "ask": "Which question matters, whichever way it is answered?",
+       "options": [
+        "Do the new farms use more water than the old ones did?",
+        "Has mud raised the bed of the lake since 1980?",
+        "Do other lakes cover less ground than they did?"
+       ],
+       "answer": 1,
+       "say": "If the bed has risen, the lake may now hold less water over the same ground. If it has not, the officials look more likely to be right. We already know that the farms draw water. What matters is how much is left."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "lr.flaw",
+   "idea": "The argument has a mistake in it. Say in your own words what it did wrong before you read the choices, because the wrong choices describe other mistakes that it did not make.",
+   "steps": [
+    "Find the conclusion",
+    "Find the evidence",
+    "Say what went wrong",
+    "Match it to a choice"
+   ],
+   "worked": {
+    "question": "lsat-lr-a-lantern-street",
+    "steps": [
+     "The council member concludes that the council must close Lantern Street to cars.",
+     "The reason given is that there have been eleven crashes, so the street cannot be left as it is.",
+     "Not leaving it as it is and closing it are not the same thing. The council could add a crossing, slow the traffic or fix the lights. The argument acts as if there were only two options.",
+     "Look for a choice that says so: the argument ignores ways of making the street safer that would not close it. The choice about residents having something to gain is a real kind of mistake, but the council member never says that about them."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-lr-a-bus-timetable",
+     "steps": [
+      {
+       "ask": "What does the planner conclude?",
+       "options": [
+        "All nine together will shorten the average trip",
+        "Each change shortens the average trip",
+        "These nine changes are the best ones that could be made"
+       ],
+       "answer": 0,
+       "say": "All nine together will shorten the average trip. What each change did alone is the evidence. What all nine will do together is the conclusion."
+      },
+      {
+       "ask": "What is the evidence?",
+       "options": [
+        "Each change worked when tested alone",
+        "The changes were tested as a group",
+        "Riders asked for the changes"
+       ],
+       "answer": 0,
+       "say": "Each change worked when tested alone. The planner says that everything else was left as it was in each test."
+      },
+      {
+       "ask": "What went wrong?",
+       "options": [
+        "What is true of each may not be true of all",
+        "The tests looked at too few trips",
+        "An average can hide trips that have become longer"
+       ],
+       "answer": 0,
+       "say": "What is true of each may not be true of all. The planner goes from the parts to the whole. An average can hide things, but the conclusion is only about the average too."
+      },
+      {
+       "ask": "Which criticism says that?",
+       "options": [
+        "It assumes the changes will not clash",
+        "It forgets that some trips may have become longer",
+        "It assumes that every change helped by the same amount"
+       ],
+       "answer": 0,
+       "say": "Two good changes can spoil each other. The planner never claims that every trip got shorter, or that each change helped equally."
+      }
+     ]
+    },
+    {
+     "question": "lsat-lr-a-paper-calendar",
+     "steps": [
+      {
+       "ask": "What does the manager conclude?",
+       "options": [
+        "People with wall calendars miss fewer visits",
+        "Mailing calendars would cut missed visits sharply",
+        "Patients miss too many visits"
+       ],
+       "answer": 1,
+       "say": "The word “then” points to it. It is a claim about what would happen."
+      },
+      {
+       "ask": "What is the evidence?",
+       "options": [
+        "People who were sent calendars missed fewer visits",
+        "People say that they like wall calendars",
+        "Patients who use wall calendars miss fewer visits"
+       ],
+       "answer": 2,
+       "say": "This compares people who use a calendar with people who do not. We are told nothing about people who were sent one."
+      },
+      {
+       "ask": "What went wrong?",
+       "options": [
+        "It judges all patients by a few",
+        "It treats a pattern as a cause",
+        "It attacks the patients and not the problem"
+       ],
+       "answer": 1,
+       "say": "Calendars and kept visits go together. That does not show that the calendar does the work."
+      },
+      {
+       "ask": "Which criticism says that?",
+       "options": [
+        "Some people with calendars still miss visits",
+        "The group of patients is too small",
+        "People who keep calendars may be careful already"
+       ],
+       "answer": 2,
+       "say": "Being careful could explain both the calendar and the kept visits. The manager says “far fewer”, not none, so a few misses do no harm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "lr.necessary_assumption",
+   "idea": "The argument leans on something that it never says. To check a choice, deny it. If the argument falls apart, it needed that choice.",
+   "steps": [
+    "Find the conclusion",
+    "Name the gap",
+    "Deny the choice"
+   ],
+   "worked": {
+    "question": "lsat-lr-a-ness-seed-vault",
+    "steps": [
+     "The conclusion is that the seeds would stay alive for decades even if the vault were abandoned.",
+     "Go back to the first sentence. It promises long life to seeds that are kept both dry and cold. The argument shows that the vault stays cold with the power off. It says nothing more about staying dry.",
+     "Take the choice that says that the seeds would stay dry in an abandoned vault, and deny it: the seeds would get damp. Then we have no reason to think that they would live, and the argument falls apart. So it needs this. Now deny the choice that says that the vault is likely to be abandoned. The argument is only about what would happen if it were, so nothing breaks."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-lr-c-orla-ending",
+     "steps": [
+      {
+       "ask": "What does the argument conclude?",
+       "options": [
+        "The children made the ending up themselves",
+        "No adult in Orla uses the ending",
+        "The ending marks things that a speaker has not seen"
+       ],
+       "answer": 0,
+       "say": "The children made the ending up themselves. “So” marks it. What the ending means, and who uses it, are facts that we are given."
+      },
+      {
+       "ask": "What is the gap?",
+       "options": [
+        "The children may not know what the ending means",
+        "Other languages may have such an ending",
+        "The children may have picked it up elsewhere"
+       ],
+       "answer": 2,
+       "say": "The children may have picked it up elsewhere. The argument rules out the people in the village and anyone from outside it. But words can reach a child without a person being there."
+      },
+      {
+       "ask": "Which claim, if denied, breaks the argument?",
+       "options": [
+        "One child used the ending before the others did",
+        "The children never heard it in outside broadcasts or recordings",
+        "No other language has an ending that does the work of this one"
+       ],
+       "answer": 1,
+       "say": "Deny it: they did hear it in a broadcast. Then they may have copied it. If another language has such an ending, the children could still have made theirs up."
+      }
+     ]
+    },
+    {
+     "question": "lsat-lr-c-borrowed-tune",
+     "steps": [
+      {
+       "ask": "What does the argument conclude?",
+       "options": [
+        "Songwriters should say where a tune comes from",
+        "Listeners have not been deceived",
+        "Some listeners complain"
+       ],
+       "answer": 1,
+       "say": "“But they have not been” means that they have not been deceived."
+      },
+      {
+       "ask": "What is the gap?",
+       "options": [
+        "It goes from “said nothing” to “did not deceive”",
+        "It goes from what some listeners say to what all of them think",
+        "It goes from “old” to “bad”"
+       ],
+       "answer": 0,
+       "say": "The evidence is about silence. The conclusion is about being deceived. Nothing said so far links the two."
+      },
+      {
+       "ask": "Which claim, if denied, breaks the argument?",
+       "options": [
+        "Using an old tune without saying so is not wrong",
+        "Most listeners do not care how old a tune is",
+        "Not saying where a tune is from deceives no one"
+       ],
+       "answer": 2,
+       "say": "Deny it: silence can deceive. Then saying nothing no longer shows that no one was deceived. Whether it is wrong is a different question from whether it deceives."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "lr.sufficient_assumption",
+   "idea": "You need a claim that finishes the proof. With it added, the conclusion has to be true. Find what is in the conclusion but not in the evidence, and tie the two together.",
+   "steps": [
+    "Find the conclusion",
+    "Line up the evidence",
+    "Say what link is missing",
+    "Check that it proves the conclusion"
+   ],
+   "worked": {
+    "question": "lsat-lr-a-street-music-ban",
+    "steps": [
+     "The conclusion is that the town should repeal the ban on street music.",
+     "Line up the facts. The ban cannot be enforced without patrols, and there is no money for them. So the argument takes it that the ban cannot be enforced. A law that cannot be enforced teaches people to disregard laws. So this ban does that.",
+     "All of the evidence is about what is so. The conclusion is about what the town should do. Nothing links “teaches people to disregard laws” to “should repeal”.",
+     "The link must run from the evidence to the conclusion: the town should repeal any law that teaches people to disregard laws in general. Add it, and the ban has to go. A rule about laws that teach respect does not cover this ban at all."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-lr-c-dry-spring-brewery",
+     "steps": [
+      {
+       "ask": "What does the argument conclude?",
+       "options": [
+        "If the lake is not full, the town rations water",
+        "If the spring is dry, the brewery will be closed all July",
+        "The brewery is closed whenever water is rationed"
+       ],
+       "answer": 1,
+       "say": "If the spring is dry, the brewery will be closed all July. “So” marks it. The conclusion is itself an if-then."
+      },
+      {
+       "ask": "What chain does the evidence give?",
+       "options": [
+        "Lake not full, then rationing in July, then brewery closed",
+        "Brewery closed, then rationing in July, then lake not full",
+        "Dry spring, then lake not full, then brewery closed"
+       ],
+       "answer": 0,
+       "say": "Lake not full, then rationing in July, then brewery closed. Follow each rule from its “if” to its “then”. Nothing in the evidence mentions a dry spring."
+      },
+      {
+       "ask": "What link is missing?",
+       "options": [
+        "One that goes from rationing to a closed brewery",
+        "One that says how much water the brewery uses",
+        "One that brings a dry spring into the chain"
+       ],
+       "answer": 2,
+       "say": "One that brings a dry spring into the chain. The conclusion starts at a dry spring, and no rule in the evidence mentions one."
+      },
+      {
+       "ask": "Which claim proves the conclusion?",
+       "options": [
+        "If the lake is not full by June 1, the spring was dry",
+        "If the spring is dry, the lake will not be full by June 1",
+        "If the spring is not dry, the lake will be full by June 1"
+       ],
+       "answer": 1,
+       "say": "This joins the front of the chain. Going from the lake to the spring would run backward. A rule that starts from a spring that is not dry does not take us from a dry spring to anything."
+      }
+     ]
+    },
+    {
+     "question": "lsat-lr-a-charity-and-guilt",
+     "steps": [
+      {
+       "ask": "What does the argument conclude?",
+       "options": [
+        "Much of what we praise as charity is not generous",
+        "No act that eases guilt is generous",
+        "Much of what is praised as charity does little good"
+       ],
+       "answer": 0,
+       "say": "“So” marks it. Notice the word “much”."
+      },
+      {
+       "ask": "What do the two rules add up to?",
+       "options": [
+        "An act done to ease one's own guilt is not generous",
+        "An act done for someone else is always generous",
+        "An act that is not generous is done out of guilt"
+       ],
+       "answer": 0,
+       "say": "An act done to ease guilt is not done for someone else's sake. And an act that is not done for someone else's sake is not generous."
+      },
+      {
+       "ask": "What link is missing?",
+       "options": [
+        "One that says what generous people feel",
+        "One that says how much good charity does",
+        "One that ties praised charity to the rules"
+       ],
+       "answer": 2,
+       "say": "“Praised as charity” appears only in the conclusion. Neither rule mentions it."
+      },
+      {
+       "ask": "Which claim proves the conclusion?",
+       "options": [
+        "Much of what we praise as charity is done to ease one's guilt",
+        "People without guilt seldom do what is praised as charity",
+        "Whatever is done for someone else's sake is generous"
+       ],
+       "answer": 0,
+       "say": "Those acts are done to ease guilt, so they are not generous. A claim about what people without guilt do does not say why the others act."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "lr.must_be_true",
+   "idea": "Take the statements as true and add nothing. The right choice is one that they force on you. If the question says “must be false” or “cannot be true”, the right choice is the one that they rule out.",
+   "steps": [
+    "List what you know",
+    "Put the facts together",
+    "Test the choices"
+   ],
+   "worked": {
+    "question": "lsat-lr-a-fen-society-budget",
+    "steps": [
+     "Turn each line into a plain rule. If the board reviews a proposal, the treasurer has signed its budget. If the treasurer signs a budget, it is not more than 40,000 crowns. And the board is reviewing the Fen Society's proposal today.",
+     "Start from the solid fact and follow the rules. The board is reviewing it, so the budget was signed. It was signed, so it is not more than 40,000.",
+     "The choice that says that the budget is not more than 40,000 crowns is just where the chain ends. Watch for choices that run a rule backward: the treasurer never signs large budgets, but that does not mean that every small one gets signed."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-lr-a-tarn-county-farms",
+     "steps": [
+      {
+       "ask": "What do we know?",
+       "options": [
+        "There are fewer farms, on less land",
+        "There are fewer farms, and the small ones went first",
+        "There are fewer farms, on the same total land"
+       ],
+       "answer": 2,
+       "say": "There are fewer farms, on the same total land. Farms fell by a third, and the area did not change. We are not told which farms went."
+      },
+      {
+       "ask": "What do the two facts give together?",
+       "options": [
+        "Each farm now grows more food",
+        "The biggest farms have bought up the smallest ones",
+        "Fewer farms share the same amount of land"
+       ],
+       "answer": 2,
+       "say": "Fewer farms share the same amount of land. Think of a cake of the same size cut into fewer slices. We know about the slices as a group, not about any one of them."
+      },
+      {
+       "ask": "Which claim must be true?",
+       "options": [
+        "There are fewer small farms than before",
+        "The average farm has more land than before",
+        "Fewer people work on farms than before"
+       ],
+       "answer": 1,
+       "say": "Same total, fewer farms, so the average goes up. It may be that small farms went, or that fewer people work the land, but the facts do not force it."
+      }
+     ]
+    },
+    {
+     "question": "lsat-lr-a-prize-panel",
+     "steps": [
+      {
+       "ask": "What do we know for certain about one person?",
+       "options": [
+        "Someone on the panel has published a novel",
+        "Someone on the panel speaks Welsh",
+        "Someone on the panel has never lived abroad"
+       ],
+       "answer": 0,
+       "say": "“At least one translator on the panel has published a novel.” It is the only line about a person who must exist. The others are rules. Start from the solid fact."
+      },
+      {
+       "ask": "Follow the rules from that person. What comes next?",
+       "options": [
+        "They speak Welsh, so they do not speak Basque",
+        "They may speak either one",
+        "They do not speak Welsh, so they speak Basque"
+       ],
+       "answer": 2,
+       "say": "No Welsh speaker has published a novel, so this one does not speak Welsh. Everyone speaks Basque or Welsh, so this one speaks Basque."
+      },
+      {
+       "ask": "Which claim must be true?",
+       "options": [
+        "Someone on the panel has published a novel and lived abroad",
+        "No one on the panel speaks both languages",
+        "Everyone who has lived abroad speaks Basque"
+       ],
+       "answer": 0,
+       "say": "Everyone who speaks Basque has lived abroad, so our novelist has. The last choice runs that rule backward. And nothing says that a person cannot speak both."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "lr.point_at_issue",
+   "idea": "Find a claim that one speaker would call true and the other would call false. Both must have a view on it. If the question asks what they agree on, look for a claim that both would call true, or both would call false.",
+   "steps": [
+    "Sum up the first speaker",
+    "Sum up the second speaker",
+    "Ask each about the claim"
+   ],
+   "worked": {
+    "question": "lsat-lr-b-pi-02",
+    "steps": [
+     "Marchetti says that it was wrong to paint over the mural last week without asking the artist, because an artist has a right to a say in what happens to her work.",
+     "Quill agrees that artists have that right. But this artist wrote ten years ago that the city could do as it liked, so she had already had her say. For Quill, then, no one did wrong by not asking her last week.",
+     "Take the claim “it was wrong to paint over the mural without asking the artist last week”. Marchetti says yes, and Quill says no. Now try “an artist has a right to a say”. Both say yes, so that is not the dispute. The letter to the city is something that only Quill mentions."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-lr-d-pi-03",
+     "steps": [
+      {
+       "ask": "What does Ibarra say?",
+       "options": [
+        "The merchant was cruel to the poor",
+        "The merchant did what his own age expected",
+        "The merchant should be judged by our rules"
+       ],
+       "answer": 1,
+       "say": "The merchant did what his own age expected. Ibarra judges people by their own age, and says that the merchant passes."
+      },
+      {
+       "ask": "What does Keene say?",
+       "options": [
+        "We should judge him by what we expect today",
+        "People in 1700 expected more of him",
+        "The merchant did not charge the poor the full price"
+       ],
+       "answer": 1,
+       "say": "People in 1700 expected more of him. Keene uses the pamphlets of 1700 as proof. Keene uses the same test as Ibarra and gets a different result."
+      },
+      {
+       "ask": "Which claim would one accept and the other deny?",
+       "options": [
+        "The merchant did everything that his own age expected",
+        "The merchant charged the poor as much as the rich",
+        "He should be judged by today's rules"
+       ],
+       "answer": 0,
+       "say": "Ibarra says yes, and Keene says no. Both accept that he charged rich and poor alike. Ibarra is against judging him by today's rules, and Keene does not say."
+      }
+     ]
+    },
+    {
+     "question": "lsat-lr-d-pi-05",
+     "steps": [
+      {
+       "ask": "What does Novak say?",
+       "options": [
+        "Leaf blowers are too loud and should be banned",
+        "Leaf blowers should be used only at certain times",
+        "Leaf blowers cost too much"
+       ],
+       "answer": 0,
+       "say": "Novak wants no leaf blowers at all."
+      },
+      {
+       "ask": "What does Osman say?",
+       "options": [
+        "They are not very loud, so leave them alone",
+        "They are too loud, but allow them on Saturday mornings only",
+        "They should be banned, whatever it costs old people"
+       ],
+       "answer": 1,
+       "say": "“It does” accepts the noise problem. Osman then turns down a full ban and offers a smaller limit."
+      },
+      {
+       "ask": "Which claim would both accept?",
+       "options": [
+        "Leaf blowers should be allowed on Saturday mornings",
+        "The city should limit the use of leaf blowers in some way",
+        "A ban would make clearing a yard cost more"
+       ],
+       "answer": 1,
+       "say": "A ban is a limit, and so is Saturday mornings only. Novak would turn down the Saturday plan. Only Osman talks about cost."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "lr.parallel",
+   "idea": "Forget the subject. Strip the argument down to its shape, using letters for the parts, and then find the choice with the same shape. The conclusion has to match in strength too: “must” does not match “probably”.",
+   "steps": [
+    "Strip it to its shape",
+    "Say whether it is good reasoning",
+    "Find the same shape"
+   ],
+   "worked": {
+    "question": "lsat-lr-b-pa-01",
+    "steps": [
+     "Call “the kiln was too hot” A, and “the glaze ran” B. The argument says: if A, then B. Not B. So not A.",
+     "This is good reasoning. If A always brings B, and there is no B, there was no A. Notice too that the conclusion is firm. It does not say “probably”.",
+     "Test each choice against the shape. If by air, then a blue sticker. No blue sticker. So not by air. That matches. The sour milk choice goes “if A, then B. B. So A”, which is a mistake. The bridge choice comes close, but it says “probably”, and our argument does not."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-lr-d-pa-03",
+     "steps": [
+      {
+       "ask": "What is the shape?",
+       "options": [
+        "Most cases go one way, so this one will",
+        "Two cases are alike. What worked in one will probably work in the other",
+        "Only one case had it, and only that one did well"
+       ],
+       "answer": 1,
+       "say": "The two leaks are alike in two ways. Resin stopped one, so it will probably stop the other."
+      },
+      {
+       "ask": "How strong is the conclusion?",
+       "options": [
+        "Certain",
+        "Probable",
+        "Only possible"
+       ],
+       "answer": 1,
+       "say": "It says “probably”. A choice that says “certainly” cannot match."
+      },
+      {
+       "ask": "Which argument has the same shape?",
+       "options": [
+        "The new bridge is like the old one, so it will certainly need the same care",
+        "Eleven of twelve towns did better, so this town probably will",
+        "This dispute is like that one, and a mediator ended that one. So a mediator will probably end this one"
+       ],
+       "answer": 2,
+       "say": "Two cases, alike in two ways, one cure and one “probably”. The bridge is too certain. The towns are a count of many cases, not a likeness between two."
+      }
+     ]
+    },
+    {
+     "question": "lsat-lr-b-pa-04",
+     "steps": [
+      {
+       "ask": "What is the shape?",
+       "options": [
+        "If A then B. Not B. So not A",
+        "If A then B. Not A. So not B",
+        "If A then B. B. So A"
+       ],
+       "answer": 0,
+       "say": "If you can repair a harpsichord, you can repair a piano. Marit cannot repair a piano. So she cannot repair a harpsichord."
+      },
+      {
+       "ask": "Is it good reasoning?",
+       "options": [
+        "Yes, it is the contrapositive",
+        "No, it runs the rule backward",
+        "No, it denies the “if” part"
+       ],
+       "answer": 0,
+       "say": "Deny the “then” part and you may deny the “if” part. So the match has to be good reasoning too."
+      },
+      {
+       "ask": "Which argument has the same shape?",
+       "options": [
+        "Petra can swim the bay, so she can swim the strait",
+        "Olle cannot bake bread, so he cannot bake cookies",
+        "Ada cannot lift the hammer, so she cannot lift the anvil"
+       ],
+       "answer": 2,
+       "say": "The anvil is the harder one. Ada fails at the easier one, so she fails at the harder one. Olle fails at the harder one, which tells us nothing about the easier one."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "lr.main_conclusion",
+   "idea": "The main conclusion is the claim that everything else is there to support. To test a claim, ask “why should I believe that?” and see whether the rest of the argument answers.",
+   "steps": [
+    "Find the claim being argued for",
+    "Ask why",
+    "Match it to a choice"
+   ],
+   "worked": {
+    "question": "lsat-lr-b-mp-01",
+    "steps": [
+     "The first sentence says what grocers do. The second says “But the practice does more harm than good”. That is a judgment that some people might not accept, so it looks like the claim being argued for.",
+     "Ask why. Why does misting do more harm than good? Because water speeds up rot, misted lettuce spoils sooner, and more is thrown away. Everything after the claim answers the question, so it is the main conclusion.",
+     "Now find the choice that says the same thing in other words: on balance, misting is a harmful practice. “Misted lettuce spoils about a day sooner” is true, but it is one of the reasons. “Grocers would sell more lettuce” is never said."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-lr-d-mp-02",
+     "steps": [
+      {
+       "ask": "Which claim is being argued for?",
+       "options": [
+        "The old wording has survived many appeals",
+        "The instructions need plainer language",
+        "Most of those asked got at least half of the instructions wrong"
+       ],
+       "answer": 1,
+       "say": "The instructions need plainer language. It is the one claim about what should be done. The rest tells us how things are."
+      },
+      {
+       "ask": "Why should we believe it?",
+       "options": [
+        "Most jurors who were asked got half or more wrong",
+        "The old wording has been used in court for many decades",
+        "The instructions state the law wrongly"
+       ],
+       "answer": 0,
+       "say": "Most jurors who were asked got half or more wrong. That shows that the wording is hard to follow. The lawyers' point is raised only to be answered."
+      },
+      {
+       "ask": "Which choice says the same as the conclusion?",
+       "options": [
+        "Most jurors do not understand the instructions well",
+        "Appeals do not test whether jurors can follow the instructions",
+        "The instructions ought to be in plain language"
+       ],
+       "answer": 2,
+       "say": "That jurors do not understand well is the reason for the change. What appeals test is there to answer the lawyers."
+      }
+     ]
+    },
+    {
+     "question": "lsat-lr-b-mp-05",
+     "steps": [
+      {
+       "ask": "Which claim is being argued for?",
+       "options": [
+        "The dictionary has hundreds of words that no one uses now",
+        "People do not use such a dictionary to learn to talk",
+        "Having old words in the dictionary is no defect"
+       ],
+       "answer": 2,
+       "say": "“That is so, but it is no defect.” The editor accepts the fact and rejects the complaint."
+      },
+      {
+       "ask": "Why should we believe it?",
+       "options": [
+        "No living sailor uses the words",
+        "Readers cannot ask anyone about dead words",
+        "The reviewer has not read the book"
+       ],
+       "answer": 1,
+       "say": "The rest of the argument says what readers use the dictionary for."
+      },
+      {
+       "ask": "Which choice says the same as the conclusion?",
+       "options": [
+        "The reviewer is wrong that the words have gone out of use",
+        "Including words that are no longer used is not a fault",
+        "People use the dictionary to make sense of old letters and novels"
+       ],
+       "answer": 1,
+       "say": "The editor says “that is so”, so the reviewer is right about the words. How people use the dictionary is a reason."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "lr.principle",
+   "idea": "A principle is a general rule. Match the rule and the case part by part. If one part of the rule does not fit the case, the rule does not do the job.",
+   "steps": [
+    "Find the judgment or the rule",
+    "List the facts that matter",
+    "Match part by part"
+   ],
+   "worked": {
+    "question": "lsat-lr-b-pr-01",
+    "steps": [
+     "The question asks for a rule that supports the manager's decision. The decision was to build the ramp and not to buy the tiles.",
+     "List what matters. More swimmers asked for the tiles. The tiles would only make the pool look better. Without the ramp, some people cannot use the pool at all. The last fact is the manager's reason.",
+     "We need a rule that puts letting people in ahead of making things nicer. One choice says just that: opening a place to people who are shut out comes before improving it for those who already use it. The rule about what the greatest number asked for would tell the manager to buy the tiles."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-lr-b-pr-05",
+     "steps": [
+      {
+       "ask": "What happened, in a few words?",
+       "options": [
+        "The crew spoke more softly, and more people listened",
+        "The crew was more polite, and people obeyed",
+        "The crew said it more often, and people remembered"
+       ],
+       "answer": 0,
+       "say": "The crew spoke more softly, and more people listened. The only change that we are told of is how loud the crew spoke."
+      },
+      {
+       "ask": "Which fact explains why it worked?",
+       "options": [
+        "People had to stop talking in order to hear",
+        "People were worried about their safety",
+        "People had heard it many times before"
+       ],
+       "answer": 0,
+       "say": "People had to stop talking in order to hear. The soft voice made people do something: they had to go quiet and pay attention."
+      },
+      {
+       "ask": "Which general statement does the case show?",
+       "options": [
+        "Making a message harder to hear can get more people to take it in",
+        "People take in safety messages however they are given",
+        "People remember best what they are told often"
+       ],
+       "answer": 0,
+       "say": "Harder to hear, yet more took it in. When the crew shouted, few listened, so how the message was given did matter."
+      }
+     ]
+    },
+    {
+     "question": "lsat-lr-d-pr-04",
+     "steps": [
+      {
+       "ask": "What does the rule say if you cannot tell who the owner is?",
+       "options": [
+        "Treat it as yours at once, unless someone soon asks for it",
+        "You may never treat it as yours",
+        "Keep it safe for a year, and then use it as yours"
+       ],
+       "answer": 2,
+       "say": "The rule has two parts. Which one applies depends on whether you can tell whose it is."
+      },
+      {
+       "ask": "What does the rule say if you can tell who the owner is?",
+       "options": [
+        "Return it, whatever the trouble, unless plainly thrown away",
+        "Return it only if that can be done without much trouble",
+        "Keep it for a year, and return it if the owner comes in that time"
+       ],
+       "answer": 0,
+       "say": "“Whatever the trouble” leaves no room for “it was too far”."
+      },
+      {
+       "ask": "Which judgment fits the rule?",
+       "options": [
+        "Owner known, too costly to go, so waited for them to come: not wrong",
+        "Owner unknown, used after a month: not wrong",
+        "Owner unknown, kept safe for fourteen months, then sold: not wrong"
+       ],
+       "answer": 2,
+       "say": "Fourteen months is more than a year, so the finder was free to sell. The wallet had to be returned, whatever the trouble, since its owner was known and had not thrown it away. And a month is too short a wait."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "lr.resolve_paradox",
+   "idea": "Two facts seem to clash, and both are true. Do not argue with either. Look for a new fact that lets them live together.",
+   "steps": [
+    "State both facts",
+    "Say why they seem to clash",
+    "Pick what lets both be true"
+   ],
+   "worked": {
+    "question": "lsat-lr-d-px-04",
+    "steps": [
+     "Fact one: every seat was sold on nearly every night. Fact two: on most nights, about a fifth of the seats were empty.",
+     "They seem to clash because we expect a sold seat to have someone in it. So ask how a seat could be sold and still be empty.",
+     "One choice says that many seats are sold for the whole season to people who come to only a few plays. Their seats are sold every night and empty on most. Both facts can be true. The choice about people who were told that no seats were left only says again that the seats were sold. It does nothing to explain the empty ones."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-lr-b-px-02",
+     "steps": [
+      {
+       "ask": "What are the two facts?",
+       "options": [
+        "Nurses wash their hands more, and there are more patients",
+        "Nurses wash more, yet more infections spread",
+        "Nurses wash their hands less, and more infections spread"
+       ],
+       "answer": 1,
+       "say": "Nurses wash more, yet more infections spread. The number of patients is the same as a year ago."
+      },
+      {
+       "ask": "Why do they seem to clash?",
+       "options": [
+        "Nurses should not need to wash their hands so often",
+        "The number of patients should have gone down",
+        "Washing hands should cut the number of infections"
+       ],
+       "answer": 2,
+       "say": "Washing hands should cut the number of infections. We are told that washing hands stops many infections. So look for something that may be pushing the other way."
+      },
+      {
+       "ask": "Which new fact lets both be true?",
+       "options": [
+        "Some infections travel by air and are not stopped by washing",
+        "Some visitors do not wash their hands",
+        "The ward began to take patients who catch infections easily"
+       ],
+       "answer": 2,
+       "say": "That is a change, and it pushes infections up. Infections that travel by air and visitors who do not wash may have been there a year ago too, so they do not explain a rise."
+      }
+     ]
+    },
+    {
+     "question": "lsat-lr-d-px-06",
+     "steps": [
+      {
+       "ask": "What are the two facts?",
+       "options": [
+        "The new plant has fewer flaws, yet a larger share sent back",
+        "The new plant's records have more flaws and cost less",
+        "The new plant makes more records and has a larger share sent back"
+       ],
+       "answer": 0,
+       "say": "Notice the word “share”. We are not told whether the number is larger."
+      },
+      {
+       "ask": "Why do they seem to clash?",
+       "options": [
+        "Both plants should press the same music",
+        "A new plant should have more flaws than an old one",
+        "Records with fewer flaws should come back less often"
+       ],
+       "answer": 2,
+       "say": "We expect buyers to return records because of flaws."
+      },
+      {
+       "ask": "Which new fact lets both be true?",
+       "options": [
+        "The new plant presses many more records in a week than the old one",
+        "The new plant sells mainly to shops for fussy collectors",
+        "Workers at the new plant have had less practice"
+       ],
+       "answer": 1,
+       "say": "Fussy buyers send back records that others would keep. More records could raise the number sent back, but that does not explain a larger share. Less practice would lead us to expect more flaws, and there are fewer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "rc.main_point",
+   "idea": "The main point is the one thing that every paragraph helps to say. After reading, put it in one sentence of your own. Then turn down choices that cover only a part or say too much.",
+   "steps": [
+    "Say what each paragraph does",
+    "Put it in one sentence",
+    "Turn down too narrow and too wide"
+   ],
+   "worked": {
+    "question": "lsat-rc-ambrose-1",
+    "steps": [
+     "Paragraph by paragraph: scholars used one story about Ambrose to say that silent reading was almost unknown to the ancients. They added a reason, and the author doubts it. Two plays show silent reading that no one finds strange. Augustine was surprised by something else: that Ambrose read to himself in front of guests. Last, seldom done does not mean that it could not be done.",
+     "In one sentence: the ancients could read silently, and the story of Ambrose does not show otherwise.",
+     "Hold the choices against that. “As common in the ancient world as it is today” says too much, since the last paragraph grants that people then read aloud far more often than we do. “Flatters modern readers” is one remark in the last paragraph, and the choice leaves out what most of the passage is about. The choice that says that the ancients were able to read silently, and that the text records surprise at something else, covers the whole passage."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-rc-transcripts-1",
+     "steps": [
+      {
+       "ask": "What does each passage do?",
+       "options": [
+        "A says to print every word as spoken. B says to tidy the words",
+        "A tells how to interview. B tells how to store tapes",
+        "A defends tidying the words. B says to hear the tape too"
+       ],
+       "answer": 2,
+       "say": "A defends tidying the words. B says to hear the tape too. A removes false starts to be fair to the speaker. B shows what is lost when a pause is left out."
+      },
+      {
+       "ask": "What one question do both deal with?",
+       "options": [
+        "How far can a page stand for speech?",
+        "Who should own the recordings?",
+        "Why do people hesitate when they speak?"
+       ],
+       "answer": 0,
+       "say": "How far can a page stand for speech? Both start from the gap between a voice and a page."
+      },
+      {
+       "ask": "Which topic is neither too narrow nor too wide for both?",
+       "options": [
+        "Whether speakers should be able to revise what they said",
+        "How the indexing of recordings will change historians' work",
+        "How well a page can stand for an interview"
+       ],
+       "answer": 2,
+       "say": "What the speaker may change or approve comes up in both, but only as one point. Indexing is only in passage B."
+      }
+     ]
+    },
+    {
+     "question": "lsat-rc-numbers-1",
+     "steps": [
+      {
+       "ask": "What does the third paragraph do?",
+       "options": [
+        "It says that historians are wrong about how house numbers began",
+        "It says that the first numbers were loved from the start",
+        "It says that historians mistake how house numbers began for what they are"
+       ],
+       "answer": 2,
+       "say": "The author calls the historians' story persuasive as an account of the beginning, and then turns against the rest."
+      },
+      {
+       "ask": "What is the passage in one sentence?",
+       "options": [
+        "The numbers that people liked were not the ones first imposed",
+        "House numbers began as a way to control people and have stayed one",
+        "House numbers have always helped people to find doors"
+       ],
+       "answer": 0,
+       "say": "“House numbers, in short, had to be changed before they could be liked.”"
+      },
+      {
+       "ask": "Which choice fits the whole passage?",
+       "options": [
+        "Numbers began by serving the state, but people found the same numbers useful too",
+        "Numbers first served the state, but the kind people valued met their own needs",
+        "Numbers were an instrument of control, and people's fondness shows how well it worked"
+       ],
+       "answer": 1,
+       "say": "“The same numbers” is the slip: the system had to change first. That people's fondness shows how well control worked is the historians' view, which the author rejects."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "rc.detail",
+   "idea": "The answer is on the page. Go back and find the line before you look hard at the choices. The right choice says the same thing in other words.",
+   "steps": [
+    "Say what you are looking for",
+    "Find the line",
+    "Match the meaning"
+   ],
+   "worked": {
+    "question": "lsat-rc-numbers-2",
+    "steps": [
+     "We want one thing: under the system of 1770, what happened to a house that was built later?",
+     "The third paragraph talks about the numbers of 1770. It says that “a house built later received whatever number came next, wherever it stood, so that in time 212 might stand beside 9”.",
+     "In other words, it got the next unused number, whatever the numbers beside it. That is the match. Odd on one side and even on the other is in the same paragraph, but it belongs to the later system. Mixing up the two is the trap here."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-rc-violin-2",
+     "steps": [
+      {
+       "ask": "What are we looking for?",
+       "options": [
+        "How the violin reached southern India",
+        "How the strings are tuned",
+        "What is said about how the player sits"
+       ],
+       "answer": 2,
+       "say": "What is said about how the player sits. The question stops at “sits”, so look for any statement about that."
+      },
+      {
+       "ask": "Which line has it?",
+       "options": [
+        "The strings are tuned to two notes, each given twice",
+        "The player must follow a singer who is improvising",
+        "The left hand is “relieved of any share in holding it up”"
+       ],
+       "answer": 2,
+       "say": "The left hand is “relieved of any share in holding it up”. It is in the second paragraph, where the author describes how the player sits."
+      },
+      {
+       "ask": "Which choice means the same?",
+       "options": [
+        "The left hand need not help hold it up",
+        "The player can watch the singer more closely",
+        "The strings are easier to tune for each singer"
+       ],
+       "answer": 0,
+       "say": "Following the singer and tuning the strings are both in that paragraph, but neither is said to come from the way of sitting."
+      }
+     ]
+    },
+    {
+     "question": "lsat-rc-ambrose-2",
+     "steps": [
+      {
+       "ask": "What are we looking for?",
+       "options": [
+        "Augustine's own guess at why Ambrose was silent",
+        "The author's reason for doubting the scholars",
+        "A reason that Augustine gave for leaving"
+       ],
+       "answer": 0,
+       "say": "“Augustine suggested” tells you whose idea it has to be."
+      },
+      {
+       "ask": "Which line has it?",
+       "options": [
+        "“Augustine and his friends would sit for a long time without speaking”",
+        "“a listener would ask him to expound some difficult passage”",
+        "“Ambrose was keeping his to himself”"
+       ],
+       "answer": 1,
+       "say": "It comes right after “Augustine guesses at reasons”. That he was “keeping his to himself” is the author's own comment."
+      },
+      {
+       "ask": "Which choice means the same?",
+       "options": [
+        "He did not want to be asked to explain hard passages",
+        "He did not want to disturb his friends",
+        "He wanted to read faster than he could speak"
+       ],
+       "answer": 0,
+       "say": "“Expound” means explain. It was the friends who did not want to disturb Ambrose, not the other way round."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "rc.function_structure",
+   "idea": "The question is why something is there, not what it says. Look at the claim next to it, and ask what the detail does for that claim.",
+   "steps": [
+    "Find the claim it sits beside",
+    "Say what it does for the claim",
+    "Match the job"
+   ],
+   "worked": {
+    "question": "lsat-rc-numbers-3",
+    "steps": [
+     "The army road is in the third paragraph. Just before it, the author says that the historians make “a mistake that would be obvious in other cases”. The road is one of those other cases.",
+     "A road built for an army is later used by peddlers, and no one calls the peddlers soldiers. So what a thing was made for does not settle what it is later on. The road makes the historians' mistake easy to see.",
+     "The match is the choice about a thing's first purpose not deciding what it becomes. The choice about peddlers and soldiers gaining from house numbers mixes the example with the subject. The road is only a comparison."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-rc-ambrose-3",
+     "steps": [
+      {
+       "ask": "Which claim does Thai sit beside?",
+       "options": [
+        "That readers must sound out writing that has no spaces",
+        "That scribes began to separate words in the Middle Ages",
+        "That Augustine was surprised by Ambrose"
+       ],
+       "answer": 0,
+       "say": "That readers must sound out writing that has no spaces. Scholars used this claim to explain why the ancients would have to read aloud."
+      },
+      {
+       "ask": "What does Thai do to that claim?",
+       "options": [
+        "It backs it up",
+        "It counts against it",
+        "It explains where it came from"
+       ],
+       "answer": 1,
+       "say": "It counts against it. Thai has no spaces between words, and its readers do not need to move their lips."
+      },
+      {
+       "ask": "Which choice names that job?",
+       "options": [
+        "To cast doubt on the claim about unspaced writing",
+        "To show that silent reading began earlier outside Europe",
+        "To admit that some scripts are harder to read silently"
+       ],
+       "answer": 0,
+       "say": "The author writes about Thai today, not long ago. And Thai is there to show that lips need not move, not that some scripts are harder than others."
+      }
+     ]
+    },
+    {
+     "question": "lsat-rc-violin-3",
+     "steps": [
+      {
+       "ask": "Which claim do the lessons sit beside?",
+       "options": [
+        "That the players chose to play this way",
+        "That the violin came to India with Europeans",
+        "That glides matter in Carnatic melody"
+       ],
+       "answer": 0,
+       "say": "Read the two sentences right after the lessons: these men “were not failing to master a foreign technique. They were choosing”."
+      },
+      {
+       "ask": "What do the lessons do for that claim?",
+       "options": [
+        "They show that he knew the European way",
+        "They show that he learned very fast",
+        "They show how much he owed his teacher"
+       ],
+       "answer": 0,
+       "say": "“So he knew how the instrument was supposed to be held.” So not knowing it cannot be the reason."
+      },
+      {
+       "ask": "Which choice names that job?",
+       "options": [
+        "To rule out one reason why they played this way",
+        "To back up the claim that Europeans brought the violin",
+        "To suggest that he wanted to do better than his teacher"
+       ],
+       "answer": 0,
+       "say": "The explanation ruled out is that they did not know how. Nothing is said about beating the teacher."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "rc.author_attitude",
+   "idea": "Find the words that judge, and note what they judge. Many authors accept one part of a view and turn down another, so look for both halves.",
+   "steps": [
+    "Find the words that judge",
+    "Split what is accepted from what is not",
+    "Match both halves"
+   ],
+   "worked": {
+    "question": "lsat-rc-numbers-4",
+    "steps": [
+     "The historians come up in the second paragraph, but the author judges them at the start of the third: “As an account of how these numbers began, this is persuasive. As an account of what house numbers are, it makes a mistake that would be obvious in other cases.”",
+     "So there are two halves. Accepted: their story of how the numbers began. Not accepted: what they say it shows about house numbers.",
+     "The match has both halves: ready to accept their account of how the numbers arose, but not the significance that they give it. The choice about Habsburg lands and the rest of Europe also has two halves, but the author never splits the matter by place."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-rc-ambrose-5",
+     "steps": [
+      {
+       "ask": "Which words in the last paragraph judge the doctrine?",
+       "options": [
+        "“The ancients did read aloud far more often than we do”",
+        "“A practice may be rare for want of occasion”",
+        "“It contained a truth that should not be thrown out with the error”"
+       ],
+       "answer": 2,
+       "say": "“It contained a truth that should not be thrown out with the error”. “Truth” and “error” are both judgments, and there is one of each."
+      },
+      {
+       "ask": "What is accepted, and what is not?",
+       "options": [
+        "That they read aloud far more than we do, yes. That they could not read silently, no",
+        "That they could not read silently, yes. That they read aloud more than we do, no",
+        "None of it is accepted"
+       ],
+       "answer": 0,
+       "say": "That they read aloud far more than we do, yes. That they could not read silently, no. The error is to go from “seldom done” to “could not be done”."
+      },
+      {
+       "ask": "Which choice has both halves right?",
+       "options": [
+        "Grants the habit, but not the lack of ability",
+        "Accepts it for the most learned readers, but not for the public",
+        "Amused that it has lasted, but unsure whether it is wrong"
+       ],
+       "answer": 0,
+       "say": "The author accepts the habit and rejects the idea that they could not do otherwise. The author is not unsure."
+      }
+     ]
+    },
+    {
+     "question": "lsat-rc-violin-6",
+     "steps": [
+      {
+       "ask": "Which line best shows what the author thinks of the word “influence”?",
+       "options": [
+        "“in the course of the nineteenth century it became what it remains, the usual companion of the voice”",
+        "“Harmony did not enter with it”",
+        "“We do not ordinarily say that a carpenter has been influenced by a chisel”"
+       ],
+       "answer": 2,
+       "say": "It is the last line of the passage, and it makes the word sound silly."
+      },
+      {
+       "ask": "What does the author accept, and what not?",
+       "options": [
+        "The violin changed the music, but only a little",
+        "The music did not change at all",
+        "There was a change, but the musicians made it"
+       ],
+       "answer": 2,
+       "say": "“That was a change that the musicians made, with a new tool, in a direction of their own.”"
+      },
+      {
+       "ask": "Which choice names the objection?",
+       "options": [
+        "It gives the instrument credit for what people did",
+        "It denies that anything changed after the violin came",
+        "It makes too much of what European teachers did"
+       ],
+       "answer": 0,
+       "say": "The carpenter does the work, not the chisel. The complaint is about who made the change, not about whether there was one."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "rc.inference",
+   "idea": "The passage does not say it outright, but some line supports it. Find that line, then take the smallest step from it. If a choice needs a big step, drop it.",
+   "steps": [
+    "Find the lines that bear on it",
+    "Say what they let you conclude",
+    "Test the size of the step"
+   ],
+   "worked": {
+    "question": "lsat-rc-numbers-5",
+    "steps": [
+     "The phrase is in the third paragraph: house numbers “had to be changed before they could be liked”. The lines before it say that the numbers that citizens grew fond of “were not the ones that had been painted on their walls”.",
+     "The historians say that people came to love the very thing that controlled them. The author’s point is that it was not the same thing. The first numbers served a list. The later ones helped people to find a door.",
+     "The choice that says that what citizens came to like was not what had been imposed on them is a very small step from those lines. The choice that says that citizens would have accepted the first numbers if they had been told the purpose needs a big step. In fact the passage says that they knew the purpose “perfectly well”."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-rc-violin-5",
+     "steps": [
+      {
+       "ask": "Which line bears on the plucked instruments?",
+       "options": [
+        "The harmonium's keys each sound a fixed pitch",
+        "The plucked ones could follow “only in part”",
+        "The violin became the usual companion of the voice"
+       ],
+       "answer": 1,
+       "say": "The plucked ones could follow “only in part”. It is at the end of the third paragraph."
+      },
+      {
+       "ask": "What does the line let you conclude?",
+       "options": [
+        "They could not follow the voice at all",
+        "They did better than nothing, but fell short",
+        "They were no longer played once the violin came"
+       ],
+       "answer": 1,
+       "say": "They did better than nothing, but fell short. The violin could follow the voice through all of the glides. “In part” means that these could do some of it and not all."
+      },
+      {
+       "ask": "Which choice takes the smallest step?",
+       "options": [
+        "They could copy some, but not all, of what a singer did between notes",
+        "They could not sound any pitch between two notes of the scale",
+        "Most Carnatic musicians gave them up"
+       ],
+       "answer": 0,
+       "say": "If they could sound nothing between two notes, they could not follow the glides even in part. The passage never says that they were given up."
+      }
+     ]
+    },
+    {
+     "question": "lsat-rc-codes-5",
+     "steps": [
+      {
+       "ask": "Which lines bear on new editions of codes?",
+       "options": [
+        "The court cases in the second paragraph",
+        "The fourth paragraph, where states pay for what they adopt",
+        "The first paragraph, on who drafts the codes"
+       ],
+       "answer": 1,
+       "say": "It asks what would change if states had to pay for a code at the moment of adopting it."
+      },
+      {
+       "ask": "What do they let you conclude about the present?",
+       "options": [
+        "Legislatures have little reason to ask whether an edition is worth having",
+        "Associations lose money on each edition",
+        "Each edition is less strict than the last"
+       ],
+       "answer": 0,
+       "say": "An edition now costs a legislature nothing, even when it changes little."
+      },
+      {
+       "ask": "Which choice takes the smallest step?",
+       "options": [
+        "New editions would come out more often if states paid",
+        "Some editions adopted now might be turned down if they had a price",
+        "New editions are written mainly to answer complaints"
+       ],
+       "answer": 1,
+       "say": "If a price gives legislatures a reason to ask, some editions may fail the test. The passage does not say how often new ones would come out."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "rc.comparative",
+   "idea": "Sum up each author on the same point before you compare them. Then hold every choice against both passages, not just the one that you remember best.",
+   "steps": [
+    "Say what author A holds",
+    "Say what author B holds",
+    "Check the choice against both"
+   ],
+   "worked": {
+    "question": "lsat-rc-transcripts-4",
+    "steps": [
+     "Author A tidies transcripts. The reason given is that an exact one can make a dignified woman look confused, “though no one who heard her would have thought her so”.",
+     "Author B worries about what tidying hides. When a pause is left out, a reader “will never know that there was a question to ask”. A listener might wonder.",
+     "Now look for ground that both share. Both say that a page can mislead a reader where a voice would not mislead a listener. One choice says that. The choice about a speaker's approval being good evidence does not suit author B, who says that speakers may approve because they prefer a smoother past. The choice about marking every pause has no support in passage A, which never asks for such marks."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-rc-transcripts-2",
+     "steps": [
+      {
+       "ask": "What does author A do at the end of passage A?",
+       "options": [
+        "Sends each speaker the tape and asks for their approval",
+        "Refuses to let speakers change a word",
+        "Sends each speaker the edited text and lets them change it"
+       ],
+       "answer": 2,
+       "say": "Sends each speaker the edited text and lets them change it. “She may change what she likes.”"
+      },
+      {
+       "ask": "What does author B say about the speaker's approval?",
+       "options": [
+        "It is what makes an edited text fair",
+        "It should come before any editing",
+        "It does not settle the matter"
+       ],
+       "answer": 2,
+       "say": "It does not settle the matter. Speakers may prefer a smoother past, and their reasons “may be just what the historian most needs to learn”. This is near the end of passage B."
+      },
+      {
+       "ask": "What would author B say about A's practice?",
+       "options": [
+        "It is enough, as long as the speaker remembers what was said",
+        "It may take out something that a historian would want to know",
+        "It gives speakers a choice that belongs to the editor"
+       ],
+       "answer": 1,
+       "say": "Speakers may smooth over the very thing that matters. Author B never says that the choice belongs to the editor."
+      }
+     ]
+    },
+    {
+     "question": "lsat-rc-transcripts-3",
+     "steps": [
+      {
+       "ask": "What is the dispute in passage A?",
+       "options": [
+        "Whether to record people at all",
+        "Whether to tidy the words or leave them exact",
+        "Whether speakers tell the truth about their own past"
+       ],
+       "answer": 1,
+       "say": "The colleagues call the tidying “tampering”. Author A defends it."
+      },
+      {
+       "ask": "What does author B say about that quarrel?",
+       "options": [
+        "It will grow as more recordings are indexed",
+        "It should be settled in favor of exact transcripts",
+        "It loses its heat once people can go to the recording"
+       ],
+       "answer": 2,
+       "say": "“Much of the old quarrel over how heavily to edit loses its heat.”"
+      },
+      {
+       "ask": "Which choice fits what author B says?",
+       "options": [
+        "The quarrel matters less than whether readers can reach the recordings",
+        "The quarrel should be decided by the people who were interviewed",
+        "The quarrel shows that exact transcripts are safer"
+       ],
+       "answer": 0,
+       "say": "If it is plainly offered as one person's version, with the recording at hand, a transcript “may be as graceful as its editor likes”. Author B says that the speaker's approval does not settle things."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "lr.most_strongly_supported",
+   "idea": "The support runs from the statements to the choice. You are not judging an argument. Pick the choice that the statements make very likely, and turn down any that needs a fact you were not given. A blank at the end of an argument works in the same way: say where the reasoning is heading.",
+   "steps": [
+    "List what you know",
+    "Put the facts together",
+    "Test the choices"
+   ],
+   "worked": {
+    "question": "lsat-lr-a-hand-raised-parrots",
+    "steps": [
+     "Parrots raised where they hear no other parrot still begin to call at the usual age. The rhythm is unlike the wild one. The four notes, and their order, are the same as in every wild flock studied.",
+     "They never heard the call, and yet they have its notes. So the notes do not depend on hearing them. The rhythm is different, so for the rhythm we can say less.",
+     "The choice that says that they can produce the notes without having heard the call only puts those facts side by side. The choice that says that they “could never learn” the rhythm goes too far: we know what they did alone, not what they could do with a teacher."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-lr-a-linden-falls-shops",
+     "steps": [
+      {
+       "ask": "What do we know?",
+       "options": [
+        "Empty shops fell by half, and most owners paid the tax",
+        "Empty shops fell, and then rose again",
+        "Empty shops fell by half, but most new lets are short"
+       ],
+       "answer": 2,
+       "say": "Keep to what is said. Nothing tells us how many owners paid."
+      },
+      {
+       "ask": "What do the facts give together?",
+       "options": [
+        "Many filled shops hold no lasting business",
+        "The tax had no effect on empty shops",
+        "The town has more shoppers than before"
+       ],
+       "answer": 0,
+       "say": "A shop rented for a few weeks counts as filled, though the seller soon moves on."
+      },
+      {
+       "ask": "Which claim is best supported?",
+       "options": [
+        "The fall in empty shops came mostly from something other than the tax",
+        "The number of empty shops will soon be as high as before the tax",
+        "The fall overstates the gain in lasting businesses"
+       ],
+       "answer": 2,
+       "say": "The count treats a short let like a lasting one. Nothing shows that the tax was not the cause, or that the shops will stand empty again soon."
+      }
+     ]
+    },
+    {
+     "question": "lsat-lr-a-marsh-tools",
+     "steps": [
+      {
+       "ask": "When will a court void a sale over a false statement?",
+       "options": [
+        "Whenever the seller made one",
+        "Only if the buyer relied on it",
+        "Only if the buyer had no expert"
+       ],
+       "answer": 1,
+       "say": "“Only if” marks what is needed. No reliance, no voided sale on that ground."
+      },
+      {
+       "ask": "What do the facts say about Adeyemi?",
+       "options": [
+        "She is taken not to have relied on the seller",
+        "She is taken to have relied on the seller",
+        "We cannot tell"
+       ],
+       "answer": 0,
+       "say": "Her expert tested each lathe and reported what the tests showed. The exception is for an expert who only repeats the seller, and hers did not."
+      },
+      {
+       "ask": "Which claim is best supported?",
+       "options": [
+        "A court would not void the sale for any reason",
+        "Marsh Tools made no false statements",
+        "A court will not void the sale because of what Marsh Tools said"
+       ],
+       "answer": 2,
+       "say": "We know about one ground only: what the seller said. There may be other grounds. And the seller may have said something false that she did not rely on."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "lr.method",
+   "idea": "The question asks how the argument works, not whether it is right. Say what happens in your own words first. Then find the choice that says it in general terms, and check that every part of it really happened.",
+   "steps": [
+    "Find the main point",
+    "Say how it is supported",
+    "Check every word of the choice"
+   ],
+   "worked": {
+    "question": "lsat-lr-b-me-05",
+    "steps": [
+     "The pilot’s point is that the new shackle is to blame.",
+     "The support is a list of things that it was not. Not wear, not a ship, not the storm. “That leaves the new shackle.” Then the pilot grants something awkward: no shackle of that make is known to have failed.",
+     "The right choice has both halves: it gets to one cause by excluding others, and it admits something that tells against it. The choice that says that the pilot blames the shackle “simply because” it was new is half right. It was new, but that is not the reason given. The others were ruled out first."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-lr-b-me-01",
+     "steps": [
+      {
+       "ask": "What is Ines's main point?",
+       "options": [
+        "Her watch is accurate",
+        "The town clock keeps poor time",
+        "The clock should be replaced"
+       ],
+       "answer": 1,
+       "say": "The town clock keeps poor time. Her evidence is that the clock is four minutes behind her watch."
+      },
+      {
+       "ask": "What does Bruno do?",
+       "options": [
+        "He proves that her watch is fast",
+        "He says that her watch may be the wrong one",
+        "He says that four minutes do not matter"
+       ],
+       "answer": 1,
+       "say": "He says that her watch may be the wrong one. He asks a question and says “if”. He shows what might be so. He does not claim that it is so."
+      },
+      {
+       "ask": "Which description fits every word?",
+       "options": [
+        "He offers another possible explanation",
+        "He gives evidence that her watch is wrong",
+        "He denies that the clock and the watch differed"
+       ],
+       "answer": 0,
+       "say": "A fast watch would explain the same four minutes. He gives no evidence about the watch, and he accepts that the two differed."
+      }
+     ]
+    },
+    {
+     "question": "lsat-lr-b-me-02",
+     "steps": [
+      {
+       "ask": "What is the guide's main point?",
+       "options": [
+        "The soot is from the fire of 1666",
+        "The soot should stay on the door",
+        "Old letters should be kept safe"
+       ],
+       "answer": 1,
+       "say": "Visitors ask why the soot is not scrubbed off, and the guide explains why it should not be."
+      },
+      {
+       "ask": "What is the old letter doing in the argument?",
+       "options": [
+        "It is proof of how old the door is",
+        "It is a case to compare with the soot",
+        "It is one of many cases that lead to a rule"
+       ],
+       "answer": 1,
+       "say": "No one would erase the note on the letter. The guide says that the soot is like that note."
+      },
+      {
+       "ask": "Which description fits every word?",
+       "options": [
+        "It draws a general rule from a number of cases",
+        "It relies on what experts in old objects think",
+        "It compares this to a case that seems clear"
+       ],
+       "answer": 2,
+       "say": "There is one other case, not a number of them, and no expert is mentioned."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "lr.role",
+   "idea": "The question picks out one claim and asks what job it does. Find the main conclusion first. Then ask what the claim does for it: support it, get support on the way to it, or stand against it.",
+   "steps": [
+    "Find the main conclusion",
+    "Say what the claim does",
+    "Check every word of the choice"
+   ],
+   "worked": {
+    "question": "lsat-lr-b-ro-01",
+    "steps": [
+     "Owners are told to paint their stone walls. The author says that they should not. That is the main point.",
+     "We are asked about the claim that paint traps water inside. Ask why the author says it. Stone walls take in water and need to let it out again, and paint stops that. So it is there to show why painting is a bad idea.",
+     "Now check the words. “A reason given for rejecting a common piece of advice”: is it a reason? Yes. Is there a common piece of advice? Yes, to paint the walls. Does the author reject it? Yes. Every part fits. The choice “an explanation of why stone walls take in water” sounds close, but the claim is about water being kept in, not about how it got there."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-lr-b-ro-02",
+     "steps": [
+      {
+       "ask": "What is the officer’s main conclusion?",
+       "options": [
+        "The catch has doubled",
+        "The long season should not come back",
+        "Crabbers have had to find other work"
+       ],
+       "answer": 1,
+       "say": "The officer never says it in so many words. But everything leads there: bring back the long season, and the catch will fall again."
+      },
+      {
+       "ask": "What does the claim about hardship do?",
+       "options": [
+        "It supports the conclusion",
+        "It grants a point to the other side",
+        "It is what the crabbers give as their reason"
+       ],
+       "answer": 1,
+       "say": "“It is true that...” is a sign of a point granted. The crabbers’ own reason is that there are now crabs enough."
+      },
+      {
+       "ask": "Which description fits every word?",
+       "options": [
+        "A drawback of a policy that the officer still defends",
+        "A cost that the officer says is smaller than people think",
+        "A reason for letting the crabbers work for more of the year"
+       ],
+       "answer": 0,
+       "say": "The officer calls the season hard on them and defends it. Nothing says that the hardship is smaller than they think."
+      }
+     ]
+    },
+    {
+     "question": "lsat-lr-b-ro-03",
+     "steps": [
+      {
+       "ask": "What is the main conclusion?",
+       "options": [
+        "The beads were not made on the island",
+        "The islanders thought a child’s death called for exceptional expense",
+        "Few boats called at the island"
+       ],
+       "answer": 1,
+       "say": "It comes last, after “must have”. All the rest is there to support it."
+      },
+      {
+       "ask": "What does the claim that the beads were not made there do?",
+       "options": [
+        "It only gives support",
+        "It only gets support",
+        "It gets support, and then gives it"
+       ],
+       "answer": 2,
+       "say": "The facts about cobalt support it. Then “since the beads had to be brought from elsewhere” uses it. That makes it an intermediate conclusion."
+      },
+      {
+       "ask": "Which description fits every word?",
+       "options": [
+        "The main conclusion, supported by facts about cobalt",
+        "Inferred from facts about cobalt, and used to support a claim about the islanders",
+        "Taken for granted, so that another question can be asked"
+       ],
+       "answer": 1,
+       "say": "It is argued for, so it is not taken for granted. It supports something further, so it is not the main conclusion."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "lr.parallel_flaw",
+   "idea": "Treat it as a flaw question first. Name the mistake in the argument, and then find the choice that makes the same one. A choice with good reasoning is wrong, and so is a choice with a different mistake.",
+   "steps": [
+    "Strip it to its shape",
+    "Name the flaw",
+    "Find the same flaw"
+   ],
+   "worked": {
+    "question": "lsat-lr-b-pf-04",
+    "steps": [
+     "No one has shown that the water is unsafe. So it is safe. The shape is: no proof of a claim, so the claim is false.",
+     "The flaw is to take a lack of evidence as proof. Perhaps no one has tested the water.",
+     "Now look for “no one has proved it, so it is not so”. No one has proved that the portrait is a forgery, so it is genuine: that matches. The footbridge choice also ends in “safe”, but its mistake is a different one: it turns down a claim because the mayor knows nothing about bridges. And the dam choice is not much of a flaw at all, since inspectors looked at every meter and found nothing."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-lr-b-pf-01",
+     "steps": [
+      {
+       "ask": "What is the shape?",
+       "options": [
+        "Each part is the best. So the whole is the best",
+        "The whole is the best. So each part is the best",
+        "Most parts are good. So the next one will be"
+       ],
+       "answer": 0,
+       "say": "Each part is the best. So the whole is the best. The players are the parts, and the quintet is the whole."
+      },
+      {
+       "ask": "What is wrong with it?",
+       "options": [
+        "Five players are too few to judge by",
+        "The players are only the best in someone's opinion, not in fact",
+        "What is true of parts may not be true of the whole"
+       ],
+       "answer": 2,
+       "say": "What is true of parts may not be true of the whole. Five great players may not play well together."
+      },
+      {
+       "ask": "Which argument makes the same mistake?",
+       "options": [
+        "The choir is the best, so each singer is one of the best",
+        "Each page has been checked, so the whole ledger has been checked",
+        "Each ingredient is good, so the stew is good"
+       ],
+       "answer": 2,
+       "say": "Good parts need not make a good whole. The choir goes from whole to parts. The ledger goes from parts to whole too, but there it is good reasoning: if every page is checked, the ledger is."
+      }
+     ]
+    },
+    {
+     "question": "lsat-lr-b-pf-02",
+     "steps": [
+      {
+       "ask": "What is the shape?",
+       "options": [
+        "B needs A. This one lacks A. So it does not get B",
+        "B needs A. This one has A. So it gets B",
+        "A always brings B. This one has A. So it gets B"
+       ],
+       "answer": 1,
+       "say": "“Only to groups that have been registered for at least a year” makes the year something that is needed."
+      },
+      {
+       "ask": "What is wrong with it?",
+       "options": [
+        "It goes from a few cases to all cases",
+        "It treats a likely thing as certain",
+        "It treats something needed as enough"
+       ],
+       "answer": 2,
+       "say": "The council may ask for other things as well. A year is needed, but it may not be enough."
+      },
+      {
+       "ask": "Which argument makes the same mistake?",
+       "options": [
+        "Galleries need a guard to borrow. This one has no guard, so it cannot borrow",
+        "Most ferries that stop here carry cars. This one stops here, so it carries cars",
+        "Seeds need freezing to sprout. These were frozen, so they will sprout"
+       ],
+       "answer": 2,
+       "say": "Freezing is needed, but seeds may need water too. The gallery argument is good reasoning. The ferry one has a different mistake: it goes from “most” to this one."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "scope": "rc.application",
+   "idea": "These questions take something from the passage and use it outside: a new case, a similar situation, a general principle, or a new fact that helps or hurts a claim. First say in plain words what the passage gives you. Then test each choice against that and nothing else.",
+   "steps": [
+    "Find what the passage gives you",
+    "Say it in general words",
+    "Test each choice"
+   ],
+   "worked": {
+    "question": "lsat-rc-numbers-7",
+    "steps": [
+     "The question points to the test at the end of the passage: “could a stranger with no list find the door?”",
+     "In general words, two things matter. The person does not know the place, and there is nothing to look things up in.",
+     "The name of the lane and the steps from the gate pass: a stranger can find the lane and count. A code that drivers look up in a register fails, since a register is a list. A number that residents pick for themselves and that their neighbors know also fails, since a stranger does not know it."
+    ]
+   },
+   "faded": [
+    {
+     "question": "lsat-rc-violin-8",
+     "steps": [
+      {
+       "ask": "What does the passage say happened with the violin?",
+       "options": [
+        "Musicians copied European music on it",
+        "Musicians took up a foreign tool and made it serve their own music",
+        "A foreign tool replaced the old ones because it was cheaper"
+       ],
+       "answer": 1,
+       "say": "The author says that it was a change that the musicians made, with a new tool, in a direction of their own."
+      },
+      {
+       "ask": "Say it in general words.",
+       "options": [
+        "An outside tool, used in their own way, for their own work",
+        "An outside style, learned and then improved",
+        "An outside tool, used to copy outside work"
+       ],
+       "answer": 0,
+       "say": "Three parts: the tool is from outside, the way of using it is their own, and so is the work."
+      },
+      {
+       "ask": "Which case has all three parts?",
+       "options": [
+        "Weavers buy foreign looms so that they can copy foreign cloth",
+        "Poets translate foreign sonnets and then write their own",
+        "Potters take up a foreign wheel, turn it in their own way, and make their usual jars"
+       ],
+       "answer": 2,
+       "say": "The weavers use the tool to copy foreign work. The poets take over a foreign form, not a tool for their own."
+      }
+     ]
+    },
+    {
+     "question": "lsat-rc-numbers-6",
+     "steps": [
+      {
+       "ask": "What is the author’s case against the historians?",
+       "options": [
+        "Governments never wanted control",
+        "The numbers that people came to like were not the ones that had been imposed",
+        "Residents did not understand the purpose of the numbers"
+       ],
+       "answer": 1,
+       "say": "The first numbers followed a government list. The later ones ran along the street and helped people to find a door."
+      },
+      {
+       "ask": "What would hurt that case?",
+       "options": [
+        "People growing just as fond of the old, unchanged numbers",
+        "People using field names long after numbering",
+        "Soldiers needing help to find the houses"
+       ],
+       "answer": 0,
+       "say": "If people liked the first numbers just as much, then the change was not what won them over."
+      },
+      {
+       "ask": "Which new fact does that?",
+       "options": [
+        "Some merchants had asked for numbers before the order came",
+        "Numbers by street came decades later in some cities",
+        "Where the numbers of 1770 were never changed, citizens grew as fond of them as elsewhere"
+       ],
+       "answer": 2,
+       "say": "It shows the liking without the change. The merchants fit the author’s story, and the late dates do not touch it."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

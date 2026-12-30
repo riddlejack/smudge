@@ -1,0 +1,125 @@
+{
+  "id": "sie",
+  "name": "SIE",
+  "full_name": "Securities Industry Essentials Exam",
+  "group": "Finance",
+  "family": {
+    "id": "finra",
+    "name": "FINRA exams",
+    "order": 1
+  },
+  "aliases": [
+    "securities industry essentials",
+    "sie exam",
+    "finra"
+  ],
+  "status": "ready",
+  "knowledge": true,
+  "edition": {
+    "year": "2027",
+    "checked": "2026-12-26",
+    "next": "FINRA shortens the wait after a failed try on January 19, 2027: 15 days after the first and second, 60 days after the third (now 30 and 180). It has announced no change to the outline or scoring."
+  },
+  "body": {
+    "name": "FINRA",
+    "url": "https://www.finra.org/registration-exams-ce/qualification-exams"
+  },
+  "links": [
+    {
+      "name": "FINRA SIE practice test",
+      "what": "75 multiple-choice questions like those on the exam",
+      "url": "https://www.finra.org/industry/sie-practice-test",
+      "free": true,
+      "sections": 1
+    },
+    {
+      "name": "SIE content outline",
+      "what": "FINRA's full list of topics and rules (PDF)",
+      "url": "https://www.finra.org/sites/default/files/2025-10/SIE_Content_Outline.pdf",
+      "free": true
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, four choices, one answer",
+      "share": "100%",
+      "here": "yes"
+    }
+  ],
+  "missing": [
+    "No teacher or candidate has judged these questions yet. They were checked against the rules and by three AI solvers.",
+    "This is enough for about three and a half full exams. A paid course has many more.",
+    "There are no chapters to read. The lessons and cards cover what is asked most, so a book or course still helps if all of this is new to you.",
+    "The app cannot turn your percent into a FINRA score. Take FINRA's own free practice test before you book."
+  ],
+  "scale": {
+    "kind": "pass_fail",
+    "pass": 70,
+    "shown": "FINRA puts every score on a common scale that adjusts for how hard your set of questions was, and 70 is a pass. This app cannot make that adjustment: it shows your percent right here, which is not a FINRA score and does not say whether you will pass.",
+    "scored_questions": 75
+  },
+  "sections": [
+    {
+      "id": "sie",
+      "name": "SIE",
+      "short": "SIE",
+      "scored_sections": 1,
+      "questions_per_section": 80,
+      "scored_questions_per_test": 75,
+      "minutes": 105,
+      "seconds_per_question": 79,
+      "blocks": [
+        {
+          "name": "SIE",
+          "questions": 80,
+          "minutes": 105
+        }
+      ],
+      "tools": [
+        "calculator"
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "SIE (80 questions)",
+      "minutes": 105
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "know": [
+    {
+      "text": "Anyone 18 or older can take it. You do not need a job at a firm.",
+      "url": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "A pass is good for four years. On its own it does not let you sell securities: you also need an exam such as the Series 7.",
+      "url": "https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "You get 80 questions in 1 hour 45 minutes. Five are unscored trials, and you cannot tell which.",
+      "url": "https://www.finra.org/sites/default/files/2025-10/SIE_Content_Outline.pdf",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "A wrong answer costs nothing extra, so never leave a blank.",
+      "url": "https://www.finra.org/sites/default/files/2025-10/SIE_Content_Outline.pdf",
+      "read": "2026-12-26"
+    }
+  ],
+  "start": [
+    "sie.capital_markets",
+    "sie.products",
+    "sie.trading",
+    "sie.framework"
+  ]
+}

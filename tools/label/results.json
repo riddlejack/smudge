@@ -1,0 +1,6804 @@
+{
+"about": "Votes: Claude Sonnet 5.6, GPT-6.2 Sol, then Gemini 4 Neon where the first two split. An empty list was counted, not judged. bank_first is the scheme as first written; bank_final is after it was sharpened; new is the 89 questions added.",
+"agreement": {
+"bank_first": [
+{
+"exam": "gmat",
+"type": "di.msr",
+"questions": 18,
+"agree": 94,
+"kappa": 0.9
+},
+{
+"exam": "gmat",
+"type": "di.two_part",
+"questions": 5,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "lsat",
+"type": "lr.evaluate",
+"questions": 21,
+"agree": 95,
+"kappa": 0.93
+},
+{
+"exam": "lsat",
+"type": "lr.flaw",
+"questions": 36,
+"agree": 75,
+"kappa": 0.68
+},
+{
+"exam": "lsat",
+"type": "lr.main_conclusion",
+"questions": 21,
+"agree": 95,
+"kappa": 0.92
+},
+{
+"exam": "lsat",
+"type": "lr.method_role",
+"questions": 23,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "lsat",
+"type": "lr.must_be_true",
+"questions": 30,
+"agree": 90,
+"kappa": 0.84
+},
+{
+"exam": "lsat",
+"type": "lr.necessary_assumption",
+"questions": 29,
+"agree": 93,
+"kappa": 0.89
+},
+{
+"exam": "lsat",
+"type": "lr.parallel",
+"questions": 22,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "lsat",
+"type": "lr.point_at_issue",
+"questions": 21,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "lsat",
+"type": "lr.principle",
+"questions": 21,
+"agree": 86,
+"kappa": 0.77
+},
+{
+"exam": "lsat",
+"type": "lr.resolve_paradox",
+"questions": 21,
+"agree": 86,
+"kappa": 0.78
+},
+{
+"exam": "lsat",
+"type": "lr.strengthen",
+"questions": 32,
+"agree": 81,
+"kappa": 0.55
+},
+{
+"exam": "lsat",
+"type": "lr.sufficient_assumption",
+"questions": 28,
+"agree": 86,
+"kappa": 0.77
+},
+{
+"exam": "lsat",
+"type": "lr.weaken",
+"questions": 31,
+"agree": 87,
+"kappa": 0.83
+},
+{
+"exam": "lsat",
+"type": "rc.author_attitude",
+"questions": 15,
+"agree": 73,
+"kappa": 0.19
+},
+{
+"exam": "lsat",
+"type": "rc.comparative",
+"questions": 15,
+"agree": 93,
+"kappa": 0.89
+},
+{
+"exam": "lsat",
+"type": "rc.detail",
+"questions": 16,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "lsat",
+"type": "rc.function_structure",
+"questions": 21,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "lsat",
+"type": "rc.inference",
+"questions": 46,
+"agree": 91,
+"kappa": 0.88
+},
+{
+"exam": "lsat",
+"type": "rc.main_point",
+"questions": 18,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "gre",
+"type": "verbal.rc",
+"questions": 94,
+"agree": 87,
+"kappa": 0.84
+},
+{
+"exam": "gre",
+"type": "verbal.se",
+"questions": 100,
+"agree": 85,
+"kappa": 0.76
+},
+{
+"exam": "gre",
+"type": "verbal.tc_multi",
+"questions": 85,
+"agree": 79,
+"kappa": 0.65
+},
+{
+"exam": "gre",
+"type": "verbal.tc_single",
+"questions": 45,
+"agree": 73,
+"kappa": 0.59
+},
+{
+"exam": "all",
+"type": "all",
+"questions": 814,
+"agree": 87,
+"kappa": 0.8
+}
+],
+"bank_final": [
+{
+"exam": "gmat",
+"type": "di.msr",
+"questions": 18,
+"agree": 94,
+"kappa": 0.9
+},
+{
+"exam": "gmat",
+"type": "di.table_graph",
+"questions": 20,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "gmat",
+"type": "di.two_part",
+"questions": 9,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "gre",
+"type": "verbal.rc",
+"questions": 94,
+"agree": 87,
+"kappa": 0.84
+},
+{
+"exam": "gre",
+"type": "verbal.se",
+"questions": 100,
+"agree": 89,
+"kappa": 0.82
+},
+{
+"exam": "gre",
+"type": "verbal.tc_single",
+"questions": 45,
+"agree": 84,
+"kappa": 0.72
+},
+{
+"exam": "lsat",
+"type": "lr.evaluate",
+"questions": 21,
+"agree": 95,
+"kappa": 0.93
+},
+{
+"exam": "lsat",
+"type": "lr.flaw",
+"questions": 36,
+"agree": 83,
+"kappa": 0.77
+},
+{
+"exam": "lsat",
+"type": "lr.main_conclusion",
+"questions": 21,
+"agree": 95,
+"kappa": 0.92
+},
+{
+"exam": "lsat",
+"type": "lr.method_role",
+"questions": 23,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "lsat",
+"type": "lr.must_be_true",
+"questions": 30,
+"agree": 90,
+"kappa": 0.84
+},
+{
+"exam": "lsat",
+"type": "lr.necessary_assumption",
+"questions": 29,
+"agree": 93,
+"kappa": 0.89
+},
+{
+"exam": "lsat",
+"type": "lr.parallel",
+"questions": 22,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "lsat",
+"type": "lr.point_at_issue",
+"questions": 21,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "lsat",
+"type": "lr.principle",
+"questions": 21,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "lsat",
+"type": "lr.resolve_paradox",
+"questions": 21,
+"agree": 86,
+"kappa": 0.78
+},
+{
+"exam": "lsat",
+"type": "lr.strengthen",
+"questions": 32,
+"agree": 81,
+"kappa": 0.68
+},
+{
+"exam": "lsat",
+"type": "lr.sufficient_assumption",
+"questions": 28,
+"agree": 86,
+"kappa": 0.77
+},
+{
+"exam": "lsat",
+"type": "lr.weaken",
+"questions": 31,
+"agree": 87,
+"kappa": 0.83
+},
+{
+"exam": "lsat",
+"type": "rc.author_attitude",
+"questions": 15,
+"agree": 87,
+"kappa": 0.71
+},
+{
+"exam": "lsat",
+"type": "rc.comparative",
+"questions": 15,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "lsat",
+"type": "rc.detail",
+"questions": 16,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "lsat",
+"type": "rc.function_structure",
+"questions": 21,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "lsat",
+"type": "rc.inference",
+"questions": 46,
+"agree": 93,
+"kappa": 0.91
+},
+{
+"exam": "lsat",
+"type": "rc.main_point",
+"questions": 18,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "all",
+"type": "all",
+"questions": 753,
+"agree": 91,
+"kappa": 0.86
+}
+],
+"new": [
+{
+"exam": "gmat",
+"type": "di.msr",
+"questions": 4,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "gmat",
+"type": "di.two_part",
+"questions": 1,
+"agree": 100,
+"kappa": null
+},
+{
+"exam": "lsat",
+"type": "lr.evaluate",
+"questions": 6,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "lsat",
+"type": "lr.flaw",
+"questions": 14,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "lsat",
+"type": "lr.main_conclusion",
+"questions": 4,
+"agree": 100,
+"kappa": null
+},
+{
+"exam": "lsat",
+"type": "lr.method_role",
+"questions": 2,
+"agree": 100,
+"kappa": null
+},
+{
+"exam": "lsat",
+"type": "lr.necessary_assumption",
+"questions": 2,
+"agree": 50,
+"kappa": 0.33
+},
+{
+"exam": "lsat",
+"type": "lr.point_at_issue",
+"questions": 7,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "lsat",
+"type": "lr.principle",
+"questions": 4,
+"agree": 100,
+"kappa": 1.0
+},
+{
+"exam": "lsat",
+"type": "lr.resolve_paradox",
+"questions": 1,
+"agree": 100,
+"kappa": null
+},
+{
+"exam": "lsat",
+"type": "lr.strengthen",
+"questions": 25,
+"agree": 96,
+"kappa": 0.95
+},
+{
+"exam": "lsat",
+"type": "lr.sufficient_assumption",
+"questions": 2,
+"agree": 100,
+"kappa": null
+},
+{
+"exam": "lsat",
+"type": "lr.weaken",
+"questions": 8,
+"agree": 88,
+"kappa": 0.73
+},
+{
+"exam": "lsat",
+"type": "rc.comparative",
+"questions": 3,
+"agree": 100,
+"kappa": null
+},
+{
+"exam": "lsat",
+"type": "rc.detail",
+"questions": 2,
+"agree": 100,
+"kappa": null
+},
+{
+"exam": "lsat",
+"type": "rc.function_structure",
+"questions": 4,
+"agree": 100,
+"kappa": null
+},
+{
+"exam": "all",
+"type": "all",
+"questions": 89,
+"agree": 97,
+"kappa": 0.93
+}
+]
+},
+"split": {
+"bank_first": 103,
+"bank_final": 66,
+"new": 3
+},
+"labels": {
+"gre-tc2-pocket-calculator": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-fast-start": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-salt-smugglers": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-puppeteer": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-typed-notes": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-tower-sway": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-silk-moth": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-false-street": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-peer-reviewers": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-small-concessions": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-willow-bark": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-mug-fee": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-average-income": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-untouched-forest": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-closed-clinics": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-locked-academy": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-tariff-brokers": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-busy-hermit": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-rescued-clerk": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-open-secret": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-lucky-physicist": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-bronze-ledger": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-quick-verdict": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-sure-witness": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-thunder-judge": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-barbed-obituary": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-banquet-menu": {
+"votes": [],
+"final": "two"
+},
+"gre-tc2-shallow-end": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-bamboo-tower": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-white-streetlights": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-grafted-apple": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-gallery-guard": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-roman-harbor": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-fearless-crew": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-dirt-track": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-shark-legend": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-painted-dinosaurs": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-whistled-speech": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-sonnet-murder": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-honest-placebo": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-solemn-sitters": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-railway-noon": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-premium-notice": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-large-gifts": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-plain-peasants": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-red-tape": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-conquered-peak": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-heeded-forecast": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-long-speech": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-restored-river": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-tenth-sonata": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-slanted-letters": {
+"votes": [],
+"final": "three"
+},
+"gre-tc2-ledger-wives": {
+"votes": [],
+"final": "three"
+},
+"gre-tc-shelf-instructions": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-logbook": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-sleep-drug": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-village-archive": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-overture": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-urban-foxes": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-chandelier": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-ministry-reform": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-dangerous-philosopher": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-industry-label": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-expedition-notes": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-octopus-dens": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-generous-critic": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-gift-exchange": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-apology": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-cork-oak": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-forgotten-theory": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-old-varnish": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-dialect-chain": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-founder": {
+"votes": [],
+"final": "two"
+},
+"gre-tc-telegraph": {
+"votes": [],
+"final": "three"
+},
+"gre-tc-orchard-bees": {
+"votes": [],
+"final": "three"
+},
+"gre-tc-minister-memoir": {
+"votes": [],
+"final": "three"
+},
+"gre-tc-almanacs": {
+"votes": [],
+"final": "three"
+},
+"gre-tc-coral-larvae": {
+"votes": [],
+"final": "three"
+},
+"gre-tc-leaking-library": {
+"votes": [],
+"final": "three"
+},
+"gre-tc-press-release": {
+"votes": [],
+"final": "three"
+},
+"gre-tc-satire": {
+"votes": [],
+"final": "three"
+},
+"gre-tc-island-bakery": {
+"votes": [],
+"final": "three"
+},
+"gre-tc-silent-letters": {
+"votes": [],
+"final": "three"
+},
+"gre-tc-comet": {
+"votes": [],
+"final": "three"
+},
+"gre-tc-mentors": {
+"votes": [],
+"final": "three"
+},
+"gmat-di-libraries-1": {
+"votes": [
+"tables",
+"tables"
+],
+"final": "tables"
+},
+"gmat-di-libraries-2": {
+"votes": [
+"tables",
+"tables"
+],
+"final": "tables"
+},
+"gmat-di-honey-1": {
+"votes": [
+"tables",
+"tables"
+],
+"final": "tables"
+},
+"gmat-di-honey-2": {
+"votes": [
+"tables",
+"tables"
+],
+"final": "tables"
+},
+"gmat-di-ferries-1": {
+"votes": [
+"tables",
+"tables"
+],
+"final": "tables"
+},
+"gmat-di-ferries-2": {
+"votes": [
+"tables",
+"tables"
+],
+"final": "tables"
+},
+"gmat-di-shops-1": {
+"votes": [
+"graphs",
+"graphs"
+],
+"final": "graphs"
+},
+"gmat-di-shops-2": {
+"votes": [
+"graphs",
+"graphs"
+],
+"final": "graphs"
+},
+"gmat-di-trips-1": {
+"votes": [
+"graphs",
+"graphs"
+],
+"final": "graphs"
+},
+"gmat-di-trips-2": {
+"votes": [
+"graphs",
+"graphs"
+],
+"final": "graphs"
+},
+"gmat-di-reservoirs-1": {
+"votes": [
+"graphs",
+"graphs"
+],
+"final": "graphs"
+},
+"gmat-di-reservoirs-2": {
+"votes": [
+"graphs",
+"graphs"
+],
+"final": "graphs"
+},
+"gmat-di-concerts-1": {
+"votes": [
+"tables",
+"tables"
+],
+"final": "tables"
+},
+"gmat-di-concerts-2": {
+"votes": [
+"tables",
+"tables"
+],
+"final": "tables"
+},
+"gmat-di-solar-1": {
+"votes": [
+"tables",
+"tables"
+],
+"final": "tables"
+},
+"gmat-di-solar-2": {
+"votes": [
+"tables",
+"tables"
+],
+"final": "tables"
+},
+"gmat-di-rents-1": {
+"votes": [
+"graphs",
+"graphs"
+],
+"final": "graphs"
+},
+"gmat-di-rents-2": {
+"votes": [
+"graphs",
+"graphs"
+],
+"final": "graphs"
+},
+"gmat-di-complaints-1": {
+"votes": [
+"graphs",
+"graphs"
+],
+"final": "graphs"
+},
+"gmat-di-complaints-2": {
+"votes": [
+"graphs",
+"graphs"
+],
+"final": "graphs"
+},
+"gmat-di-crates": {
+"votes": [
+"algebra",
+"algebra"
+],
+"final": "algebra"
+},
+"gmat-di-printers": {
+"votes": [
+"algebra",
+"algebra"
+],
+"final": "algebra"
+},
+"gmat-di-speakers": {
+"votes": [
+"logic",
+"logic"
+],
+"final": "logic"
+},
+"gmat-di-museum": {
+"votes": [
+"logic",
+"logic"
+],
+"final": "logic"
+},
+"gmat-di-press-value": {
+"votes": [
+"algebra",
+"algebra"
+],
+"final": "algebra"
+},
+"gmat-di-trade-fair": {
+"votes": [
+"logic",
+"logic"
+],
+"final": "logic"
+},
+"gmat-di-envelopes": {
+"votes": [
+"logic",
+"logic"
+],
+"final": "logic"
+},
+"gmat-di-farm-overlap": {
+"votes": [
+"algebra",
+"algebra"
+],
+"final": "algebra"
+},
+"gmat-di-bus-return": {
+"votes": [
+"algebra",
+"algebra"
+],
+"final": "algebra"
+},
+"gmat-di-dinner-1": {
+"votes": [
+"rules",
+"rules"
+],
+"final": "rules"
+},
+"gmat-di-dinner-2": {
+"votes": [
+"rules",
+"rules"
+],
+"final": "rules"
+},
+"gmat-di-dinner-3": {
+"votes": [
+"rules",
+"rules"
+],
+"final": "rules"
+},
+"gmat-di-beaches-1": {
+"votes": [
+"rules",
+"rules"
+],
+"final": "rules"
+},
+"gmat-di-beaches-2": {
+"votes": [
+"rules",
+"rules"
+],
+"final": "rules"
+},
+"gmat-di-beaches-3": {
+"votes": [
+"look_up",
+"look_up"
+],
+"final": "look_up"
+},
+"gmat-di-repairs-1": {
+"votes": [
+"look_up",
+"look_up"
+],
+"final": "look_up"
+},
+"gmat-di-repairs-2": {
+"votes": [
+"look_up",
+"look_up"
+],
+"final": "look_up"
+},
+"gmat-di-repairs-3": {
+"votes": [
+"infer",
+"infer"
+],
+"final": "infer"
+},
+"gmat-di-grants-1": {
+"votes": [
+"rules",
+"rules"
+],
+"final": "rules"
+},
+"gmat-di-grants-2": {
+"votes": [
+"rules",
+"rules"
+],
+"final": "rules"
+},
+"gmat-di-grants-3": {
+"votes": [
+"rules",
+"rules"
+],
+"final": "rules"
+},
+"gmat-di-overtime-1": {
+"votes": [
+"look_up",
+"rules",
+"look_up"
+],
+"final": "look_up"
+},
+"gmat-di-overtime-2": {
+"votes": [
+"look_up",
+"look_up"
+],
+"final": "look_up"
+},
+"gmat-di-overtime-3": {
+"votes": [
+"rules",
+"rules"
+],
+"final": "rules"
+},
+"gmat-di-trees-1": {
+"votes": [
+"look_up",
+"look_up"
+],
+"final": "look_up"
+},
+"gmat-di-trees-2": {
+"votes": [
+"infer",
+"infer"
+],
+"final": "infer"
+},
+"gmat-di-trees-3": {
+"votes": [
+"look_up",
+"look_up"
+],
+"final": "look_up"
+},
+"gre-rc-foxes-purpose": {
+"votes": [
+"main_idea",
+"main_idea"
+],
+"final": "main_idea"
+},
+"gre-rc-foxes-facts": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"gre-rc-foxes-photographs": {
+"votes": [
+"function",
+"function"
+],
+"final": "function"
+},
+"gre-rc-foxes-test": {
+"votes": [
+"argument",
+"argument"
+],
+"final": "argument"
+},
+"gre-rc-foxes-crest": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-plates-main": {
+"votes": [
+"main_idea",
+"main_idea"
+],
+"final": "main_idea"
+},
+"gre-rc-plates-less-accurate": {
+"votes": [
+"inference",
+"detail",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-plates-critics": {
+"votes": [
+"function",
+"function"
+],
+"final": "function"
+},
+"gre-rc-plates-before-cameras": {
+"votes": [
+"inference",
+"detail",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-doors-structure": {
+"votes": [
+"main_idea",
+"main_idea"
+],
+"final": "main_idea"
+},
+"gre-rc-doors-users": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"gre-rc-doors-neighbor": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"gre-rc-doors-paris": {
+"votes": [
+"argument",
+"argument"
+],
+"final": "argument"
+},
+"gre-rc-doors-apply": {
+"votes": [
+"function",
+"function"
+],
+"final": "function"
+},
+"gre-rc-silent-account": {
+"votes": [
+"inference",
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"gre-rc-silent-marvel": {
+"votes": [
+"function",
+"function"
+],
+"final": "function"
+},
+"gre-rc-silent-sentence-comedy": {
+"votes": [
+"sentence",
+"sentence"
+],
+"final": "sentence"
+},
+"gre-rc-silent-spaces": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-scurvy-causes": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"gre-rc-scurvy-age-of-sail": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-scurvy-observers": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-scurvy-sentence-hidden": {
+"votes": [
+"sentence",
+"sentence"
+],
+"final": "sentence"
+},
+"gre-rc-slip-overlooked": {
+"votes": [
+"inference",
+"argument",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-slip-objection": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"gre-rc-slip-facts": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"gre-rc-lime-builders": {
+"votes": [
+"function",
+"function"
+],
+"final": "function"
+},
+"gre-rc-lime-tempting": {
+"votes": [
+"argument",
+"argument"
+],
+"final": "argument"
+},
+"gre-rc-lime-lumps": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"gre-rc-lime-sentence-lab": {
+"votes": [
+"sentence",
+"sentence"
+],
+"final": "sentence"
+},
+"gre-rc-rembrandt-tree-rings": {
+"votes": [
+"inference",
+"detail",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-rembrandt-assumed": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"gre-rc-rembrandt-admission": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-rembrandt-pupils": {
+"votes": [
+"inference",
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"gre-rc-rembrandt-passage-word": {
+"votes": [
+"function",
+"inference",
+"function"
+],
+"final": "function"
+},
+"gre-rc-ballot-purpose": {
+"votes": [
+"main_idea",
+"main_idea"
+],
+"final": "main_idea"
+},
+"gre-rc-ballot-emblem-role": {
+"votes": [
+"function",
+"function"
+],
+"final": "function"
+},
+"gre-rc-ballot-evidence": {
+"votes": [
+"argument",
+"argument"
+],
+"final": "argument"
+},
+"gre-rc-ballot-ticket": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"gre-rc-feather-purpose": {
+"votes": [
+"main_idea",
+"main_idea"
+],
+"final": "main_idea"
+},
+"gre-rc-feather-undermine": {
+"votes": [
+"argument",
+"argument"
+],
+"final": "argument"
+},
+"gre-rc-feather-foods": {
+"votes": [
+"function",
+"function"
+],
+"final": "function"
+},
+"gre-rc-feather-sentence-anyway": {
+"votes": [
+"sentence",
+"sentence"
+],
+"final": "sentence"
+},
+"gre-rc-sloth-established": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"gre-rc-sloth-second-moths": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-sloth-weaken-second": {
+"votes": [
+"argument",
+"argument"
+],
+"final": "argument"
+},
+"gre-rc-sloth-two-toed": {
+"votes": [
+"function",
+"function"
+],
+"final": "function"
+},
+"gre-rc-bear-attitude": {
+"votes": [
+"main_idea",
+"detail",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-bear-words": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-metronome-copyist": {
+"votes": [
+"inference",
+"detail",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-metronome-last": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-rings-measurements": {
+"votes": [
+"function",
+"function"
+],
+"final": "function"
+},
+"gre-rc-rings-young": {
+"votes": [
+"argument",
+"argument"
+],
+"final": "argument"
+},
+"gre-rc-honey-parents": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-honey-vocabulary": {
+"votes": [
+"argument",
+"argument"
+],
+"final": "argument"
+},
+"gre-rc-worms-last": {
+"votes": [
+"function",
+"function"
+],
+"final": "function"
+},
+"gre-rc-worms-forest-facts": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"gre-rc-worms-sentence-history": {
+"votes": [
+"sentence",
+"sentence"
+],
+"final": "sentence"
+},
+"gre-rc-smalt-label": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-smalt-results": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-smalt-why-not": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"gre-rc-lifts-agree": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-lifts-sentence-hotels": {
+"votes": [
+"sentence",
+"sentence"
+],
+"final": "sentence"
+},
+"gre-rc-entries-explain": {
+"votes": [
+"argument",
+"argument"
+],
+"final": "argument"
+},
+"gre-rc-rail-roles": {
+"votes": [
+"function",
+"function"
+],
+"final": "function"
+},
+"gre-rc-crickets-assumption": {
+"votes": [
+"argument",
+"argument"
+],
+"final": "argument"
+},
+"gre-rc-river-weaken": {
+"votes": [
+"argument",
+"argument"
+],
+"final": "argument"
+},
+"gre-rc-stones-strengthen": {
+"votes": [
+"argument",
+"argument"
+],
+"final": "argument"
+},
+"gre-rc-trips-must": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-varnish-purpose": {
+"votes": [
+"main_idea",
+"main_idea"
+],
+"final": "main_idea"
+},
+"gre-rc-varnish-facts": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"gre-rc-varnish-rain-differs": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-varnish-sentence-gap": {
+"votes": [
+"sentence",
+"sentence"
+],
+"final": "sentence"
+},
+"gre-rc-triage-weaken": {
+"votes": [
+"argument",
+"argument"
+],
+"final": "argument"
+},
+"gre-rc-clocks-main-point": {
+"votes": [
+"main_idea",
+"main_idea"
+],
+"final": "main_idea"
+},
+"gre-rc-clocks-cloth-towns": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-clocks-councils": {
+"votes": [
+"function",
+"function"
+],
+"final": "function"
+},
+"gre-rc-clocks-sentence-broken": {
+"votes": [
+"sentence",
+"sentence"
+],
+"final": "sentence"
+},
+"gre-rc-retranslation-purpose": {
+"votes": [
+"main_idea",
+"main_idea"
+],
+"final": "main_idea"
+},
+"gre-rc-retranslation-reasons": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"gre-rc-retranslation-jacket": {
+"votes": [
+"inference",
+"detail",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-retranslation-costume": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-creameries-last-sentence": {
+"votes": [
+"function",
+"function"
+],
+"final": "function"
+},
+"gre-rc-creameries-less-flattering": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-creameries-agree": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-creameries-weaken": {
+"votes": [
+"argument",
+"argument"
+],
+"final": "argument"
+},
+"gre-rc-canopy-light": {
+"votes": [
+"inference",
+"detail",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-canopy-sentence-measured": {
+"votes": [
+"sentence",
+"sentence"
+],
+"final": "sentence"
+},
+"gre-rc-canopy-gap-width": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"gre-rc-songs-silence": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-songs-critics": {
+"votes": [
+"inference",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-songs-notebooks": {
+"votes": [
+"inference",
+"detail",
+"inference"
+],
+"final": "inference"
+},
+"gre-rc-songs-sentence-apart": {
+"votes": [
+"sentence",
+"sentence"
+],
+"final": "sentence"
+},
+"gre-rc-varra-strengthen": {
+"votes": [
+"argument",
+"argument"
+],
+"final": "argument"
+},
+"gre-rc-varra-wood": {
+"votes": [
+"function",
+"function"
+],
+"final": "function"
+},
+"gre-se2-four-ingredients": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-closed-schools": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-se2-dog-sofa": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-quiet-coach": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se2-set-watches": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-se2-own-hook": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-rough-debut": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se2-evening-hours": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-breakfast-diary": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-missed-toll": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se2-dune-beetles": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se2-hedge-feud": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-moss-guide": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-paper-bag": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se2-old-well": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-se2-cheese-mice": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-tailor-prices": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-se2-one-star-understudy": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-se2-local-character": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-crossword-independence": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-carpenters-tail": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-two-interpreters": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-se2-opera-luck": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se2-nearly-musical": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-boiler-matron": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se2-tasting-regret": {
+"votes": [
+"cause",
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-wrong-wall": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-long-frieze": {
+"votes": [
+"same",
+"contrast",
+"same"
+],
+"final": "same"
+},
+"gre-se2-preferred-villains": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se2-constructive-doubt": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se2-austere-speech": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-steered-ant": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-mad-harmonica": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se2-later-sun": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-spared-dam": {
+"votes": [
+"cause",
+"same",
+"cause"
+],
+"final": "cause"
+},
+"gre-se2-newspaper-temple": {
+"votes": [
+"same",
+"contrast",
+"same"
+],
+"final": "same"
+},
+"gre-se2-costly-blue": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-se2-bicycle-path": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-sleepy-lawyer": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-careful-chronicler": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-whistling-envoy": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-botanists-trousers": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-queens-brother": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-prudent-footnotes": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se2-proud-mules": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-quarreling-speakers": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-se2-no-vehicles": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-long-proof": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-exact-guards": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-se2-sunrise-patron": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-dressed-dinner": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-slight-novel": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-first-withdrawal": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se2-unhappy-parties": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-lost-messenger": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-se2-true-modesty": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se2-jesters-license": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-two-seedlings": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-censors-geese": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se2-silent-uncle": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-se-foggy-trail": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-se-jury": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-se-rival-labs": {
+"votes": [
+"same",
+"contrast",
+"cause"
+],
+"final": "same"
+},
+"gre-se-bankrupt-memoir": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se-tortoise-diet": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se-tariff-letters": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se-weary-novelist": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se-governor-legend": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se-short-lecture": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se-deep-pauses": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se-dispatches": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se-no-notes-fossils": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-se-dukes-portraits": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se-contrarian": {
+"votes": [
+"same",
+"contrast",
+"cause"
+],
+"final": "same"
+},
+"gre-se-court-ruling": {
+"votes": [
+"same",
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se-plain-orchid": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se-treaty-wording": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-se-archive-law": {
+"votes": [
+"cause",
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se-late-style": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se-receipts-in-drawers": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se-ancestral-script": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se-shortage-debate": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se-invisible-editor": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se-poor-viceroy": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se-otter-rafts": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se-courteous-reply": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se-reed-craft": {
+"votes": [
+"same",
+"cause",
+"same"
+],
+"final": "same"
+},
+"gre-se-constant-complaints": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-se-modest-winner": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se-lost-city": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se-another-breakthrough": {
+"votes": [
+"cause",
+"same",
+"cause"
+],
+"final": "cause"
+},
+"gre-se-monopoly-law": {
+"votes": [
+"same",
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se-grammar-eulogy": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se-winter-dialect": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-se-dinner-remark": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se-ignored-memos": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se-margin-snails": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-se-unruly-river": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-se-hedged-report": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-se-four-cities": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc2-oven-thermostat": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc2-transit-map": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc2-mill-stream": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-tc2-folding-ladder": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc2-payroll-tenor": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-tc2-cheese-mold": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-tc2-glassblower": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc2-storm-warnings": {
+"votes": [
+"cause",
+"same",
+"cause"
+],
+"final": "cause"
+},
+"gre-tc2-skipped-rings": {
+"votes": [
+"same",
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-tc2-swift-aloft": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc2-court-reporter": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc2-lichen-marriage": {
+"votes": [
+"same",
+"contrast",
+"same"
+],
+"final": "same"
+},
+"gre-tc2-auction-entry": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc2-quiet-fault": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-tc2-coffee-panel": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc2-raw-milk": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc2-measured-rims": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc2-radio-serial": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc2-word-collector": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc2-emergency-clause": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc2-moth-theories": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc2-swayed-umpire": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc2-strike-history": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc2-forged-saint": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc2-named-eels": {
+"votes": [
+"contrast",
+"cause",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-tc2-screened-audition": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-tc2-safe-proverb": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc-rivets": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-tc-tax-forms": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-tc-desert-rain": {
+"votes": [
+"cause",
+"same",
+"cause"
+],
+"final": "cause"
+},
+"gre-tc-two-drafts": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc-amendments": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-tc-glacier": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc-penguin-calls": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-tc-grant-letter": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-tc-biographer": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-tc-valley-wine": {
+"votes": [
+"cause",
+"cause"
+],
+"final": "cause"
+},
+"gre-tc-river-treaty": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"gre-tc-formal-garden": {
+"votes": [
+"same",
+"cause",
+"contrast"
+],
+"final": "same"
+},
+"gre-tc-sandbars": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc-war-silence": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc-lobbyist": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc-etymology": {
+"votes": [
+"same",
+"cause",
+"same"
+],
+"final": "same"
+},
+"gre-tc-dim-gallery": {
+"votes": [
+"same",
+"same"
+],
+"final": "same"
+},
+"gre-tc-careful-lists": {
+"votes": [
+"contrast",
+"contrast"
+],
+"final": "contrast"
+},
+"lsat-lr-a-bus-timetable": {
+"votes": [
+"shift",
+"shift"
+],
+"final": "shift"
+},
+"lsat-lr-a-ferry-complaints": {
+"votes": [
+"shift",
+"shift"
+],
+"final": "shift"
+},
+"lsat-lr-a-larkfield-rent": {
+"votes": [
+"sample",
+"shift",
+"overlooks"
+],
+"final": "shift"
+},
+"lsat-lr-a-night-line-nurses": {
+"votes": [
+"sample",
+"sample"
+],
+"final": "sample"
+},
+"lsat-lr-a-paper-calendar": {
+"votes": [
+"causal",
+"causal"
+],
+"final": "causal"
+},
+"lsat-lr-a-pilot-exam": {
+"votes": [
+"causal",
+"causal"
+],
+"final": "causal"
+},
+"lsat-lr-a-boltrane-taste": {
+"votes": [
+"wrong_support",
+"wrong_support"
+],
+"final": "wrong_support"
+},
+"lsat-lr-a-chairs-cousin": {
+"votes": [
+"shift",
+"causal",
+"causal"
+],
+"final": "causal"
+},
+"lsat-lr-a-college-departments": {
+"votes": [
+"shift",
+"shift"
+],
+"final": "shift"
+},
+"lsat-lr-a-kiln-glaze": {
+"votes": [
+"conditional",
+"conditional"
+],
+"final": "conditional"
+},
+"lsat-lr-a-lantern-street": {
+"votes": [
+"overlooks",
+"overlooks"
+],
+"final": "overlooks"
+},
+"lsat-lr-a-mountain-water": {
+"votes": [
+"conditional",
+"conditional"
+],
+"final": "conditional"
+},
+"lsat-lr-a-okafor-essay": {
+"votes": [
+"shift",
+"shift"
+],
+"final": "shift"
+},
+"lsat-lr-a-pump-or-valve": {
+"votes": [
+"conditional",
+"conditional"
+],
+"final": "conditional"
+},
+"lsat-lr-a-shell-lime": {
+"votes": [
+"wrong_support",
+"wrong_support"
+],
+"final": "wrong_support"
+},
+"lsat-lr-a-significant-shoe": {
+"votes": [
+"shift",
+"shift"
+],
+"final": "shift"
+},
+"lsat-lr-a-whistling-miners": {
+"votes": [
+"wrong_support",
+"wrong_support"
+],
+"final": "wrong_support"
+},
+"lsat-lr-c-ambry-bridge": {
+"votes": [
+"shift",
+"shift"
+],
+"final": "shift"
+},
+"lsat-lr-c-reading-room": {
+"votes": [
+"shift",
+"shift"
+],
+"final": "shift"
+},
+"lsat-lr-c-museum-exit": {
+"votes": [
+"causal",
+"causal"
+],
+"final": "causal"
+},
+"lsat-lr-c-halloran-psalter": {
+"votes": [
+"shift",
+"shift"
+],
+"final": "shift"
+},
+"lsat-lr-c-beekeepers-income": {
+"votes": [
+"overlooks",
+"shift",
+"overlooks"
+],
+"final": "overlooks"
+},
+"lsat-lr-c-truffle-hound": {
+"votes": [
+"conditional",
+"conditional"
+],
+"final": "conditional"
+},
+"lsat-lr-c-fourteenth-sign": {
+"votes": [
+"wrong_support",
+"wrong_support"
+],
+"final": "wrong_support"
+},
+"lsat-lr-c-renner-sleep": {
+"votes": [
+"wrong_support",
+"wrong_support"
+],
+"final": "wrong_support"
+},
+"lsat-lr-c-painted-fence": {
+"votes": [
+"shift",
+"conditional",
+"overlooks"
+],
+"final": "overlooks"
+},
+"lsat-lr-c-marl-street-clinic": {
+"votes": [
+"sample",
+"sample"
+],
+"final": "sample"
+},
+"lsat-lr-c-ridge-berries": {
+"votes": [
+"shift",
+"shift"
+],
+"final": "shift"
+},
+"lsat-lr-c-long-novels": {
+"votes": [
+"sample",
+"shift",
+"shift"
+],
+"final": "shift"
+},
+"lsat-lr-c-water-tower-cracks": {
+"votes": [
+"wrong_support",
+"wrong_support"
+],
+"final": "wrong_support"
+},
+"lsat-lr-c-ferris-greenhouse": {
+"votes": [
+"shift",
+"shift"
+],
+"final": "shift"
+},
+"lsat-lr-c-ostran-anthem": {
+"votes": [
+"shift",
+"shift"
+],
+"final": "shift"
+},
+"lsat-lr-c-penrose-diary": {
+"votes": [
+"wrong_support",
+"wrong_support"
+],
+"final": "wrong_support"
+},
+"lsat-lr-c-landslide-odds": {
+"votes": [
+"shift",
+"shift"
+],
+"final": "shift"
+},
+"lsat-lr-c-treasurer-denial": {
+"votes": [
+"conditional",
+"wrong_support",
+"conditional"
+],
+"final": "conditional"
+},
+"lsat-lr-c-castle-sale": {
+"votes": [
+"shift",
+"shift"
+],
+"final": "shift"
+},
+"lsat-lr-a-corvo-drinks": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-a-scooter-boxes": {
+"votes": [
+"defend",
+"other_cause",
+"defend"
+],
+"final": "defend"
+},
+"lsat-lr-a-varnish-solvent": {
+"votes": [
+"defend",
+"defend"
+],
+"final": "defend"
+},
+"lsat-lr-a-cooperative-fine": {
+"votes": [
+"defend",
+"defend"
+],
+"final": "defend"
+},
+"lsat-lr-a-dock-line-trams": {
+"votes": [
+"link",
+"link"
+],
+"final": "link"
+},
+"lsat-lr-a-marlowe-cookbook": {
+"votes": [
+"defend",
+"other_cause",
+"defend"
+],
+"final": "defend"
+},
+"lsat-lr-a-ness-seed-vault": {
+"votes": [
+"defend",
+"defend"
+],
+"final": "defend"
+},
+"lsat-lr-a-promise-to-the-dead": {
+"votes": [
+"link",
+"link"
+],
+"final": "link"
+},
+"lsat-lr-a-sarn-buyers": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-a-varn-salmon": {
+"votes": [
+"defend",
+"defend"
+],
+"final": "defend"
+},
+"lsat-lr-a-water-price": {
+"votes": [
+"defend",
+"defend"
+],
+"final": "defend"
+},
+"lsat-lr-a-zoo-visits": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-calder-hives": {
+"votes": [
+"defend",
+"defend"
+],
+"final": "defend"
+},
+"lsat-lr-c-borrowed-tune": {
+"votes": [
+"link",
+"link"
+],
+"final": "link"
+},
+"lsat-lr-c-orla-ending": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-tarne-footprints": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-esk-petition": {
+"votes": [
+"defend",
+"defend"
+],
+"final": "defend"
+},
+"lsat-lr-c-sirel-sonnets": {
+"votes": [
+"link",
+"link"
+],
+"final": "link"
+},
+"lsat-lr-c-toad-tunnel": {
+"votes": [
+"defend",
+"defend"
+],
+"final": "defend"
+},
+"lsat-lr-c-noon-meetings": {
+"votes": [
+"defend",
+"defend"
+],
+"final": "defend"
+},
+"lsat-lr-c-quick-tempers": {
+"votes": [
+"defend",
+"defend"
+],
+"final": "defend"
+},
+"lsat-lr-c-tessel-perch": {
+"votes": [
+"link",
+"link"
+],
+"final": "link"
+},
+"lsat-lr-c-kilbrae-fires": {
+"votes": [
+"defend",
+"defend"
+],
+"final": "defend"
+},
+"lsat-lr-c-hythorne-monks": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-pellin-brakes": {
+"votes": [
+"defend",
+"defend"
+],
+"final": "defend"
+},
+"lsat-lr-c-lindgren-heating": {
+"votes": [
+"defend",
+"defend"
+],
+"final": "defend"
+},
+"lsat-lr-c-quillon-sewage": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-kell-oaks": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-jury-leak": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-a-quill-street-roofs": {
+"votes": [
+"amounts",
+"amounts"
+],
+"final": "amounts"
+},
+"lsat-lr-a-sorrel-reviews": {
+"votes": [
+"new_idea",
+"new_idea"
+],
+"final": "new_idea"
+},
+"lsat-lr-a-street-music-ban": {
+"votes": [
+"new_idea",
+"new_idea"
+],
+"final": "new_idea"
+},
+"lsat-lr-a-voss-letters": {
+"votes": [
+"new_idea",
+"new_idea"
+],
+"final": "new_idea"
+},
+"lsat-lr-a-blue-harbor": {
+"votes": [
+"new_idea",
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-a-charity-and-guilt": {
+"votes": [
+"new_idea",
+"new_idea"
+],
+"final": "new_idea"
+},
+"lsat-lr-a-comet-poems": {
+"votes": [
+"new_idea",
+"new_idea"
+],
+"final": "new_idea"
+},
+"lsat-lr-a-dorn-apology": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-a-halden-chess-dues": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-a-harrow-fern": {
+"votes": [
+"new_idea",
+"if_then",
+"amounts"
+],
+"final": "if_then"
+},
+"lsat-lr-a-moss-quilt": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-a-rook-theater": {
+"votes": [
+"new_idea",
+"new_idea"
+],
+"final": "new_idea"
+},
+"lsat-lr-c-timeless-parody": {
+"votes": [
+"new_idea",
+"new_idea"
+],
+"final": "new_idea"
+},
+"lsat-lr-c-dry-spring-brewery": {
+"votes": [
+"new_idea",
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-c-norrin-judges": {
+"votes": [
+"amounts",
+"amounts"
+],
+"final": "amounts"
+},
+"lsat-lr-c-twelve-votes": {
+"votes": [
+"amounts",
+"amounts"
+],
+"final": "amounts"
+},
+"lsat-lr-c-alder-house-rule": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-c-kreel-instruments": {
+"votes": [
+"new_idea",
+"new_idea"
+],
+"final": "new_idea"
+},
+"lsat-lr-c-vault-damp": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-c-brough-atlases": {
+"votes": [
+"amounts",
+"amounts"
+],
+"final": "amounts"
+},
+"lsat-lr-c-osprey-grain": {
+"votes": [
+"new_idea",
+"new_idea"
+],
+"final": "new_idea"
+},
+"lsat-lr-c-thornbury-strike": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-c-skarn-saga": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-c-harwicke-trial": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-c-merrin-boats": {
+"votes": [
+"if_then",
+"amounts",
+"amounts"
+],
+"final": "amounts"
+},
+"lsat-lr-c-crypt-chest": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-c-valley-road": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-c-archive-rooms": {
+"votes": [
+"new_idea",
+"new_idea"
+],
+"final": "new_idea"
+},
+"lsat-lr-a-adela-wreck": {
+"votes": [
+"clue",
+"clue"
+],
+"final": "clue"
+},
+"lsat-lr-a-ister-beads": {
+"votes": [
+"clue",
+"clue"
+],
+"final": "clue"
+},
+"lsat-lr-a-karsk-ferry": {
+"votes": [
+"clue",
+"clue"
+],
+"final": "clue"
+},
+"lsat-lr-a-kesh-troughs": {
+"votes": [
+"clue",
+"clue"
+],
+"final": "clue"
+},
+"lsat-lr-a-sable-bridge": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-a-tamsin-crows": {
+"votes": [
+"clue",
+"clue"
+],
+"final": "clue"
+},
+"lsat-lr-a-arden-wells": {
+"votes": [
+"clue",
+"other_cause",
+"clue"
+],
+"final": "clue"
+},
+"lsat-lr-a-ferry-painting": {
+"votes": [
+"clue",
+"clue"
+],
+"final": "clue"
+},
+"lsat-lr-a-garrow-boulders": {
+"votes": [
+"clue",
+"clue"
+],
+"final": "clue"
+},
+"lsat-lr-a-hollis-bread": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-a-long-tailed-moth": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-a-orm-early-risers": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-a-orrin-chronicle": {
+"votes": [
+"clue",
+"clue"
+],
+"final": "clue"
+},
+"lsat-lr-a-tarn-village-ash": {
+"votes": [
+"clue",
+"clue"
+],
+"final": "clue"
+},
+"lsat-lr-a-tolver-bells": {
+"votes": [
+"other_cause",
+"comparison",
+"comparison"
+],
+"final": "comparison"
+},
+"lsat-lr-c-sarno-reef": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-blue-crag-axes": {
+"votes": [
+"clue",
+"clue"
+],
+"final": "clue"
+},
+"lsat-lr-c-corrigan-pamphlet": {
+"votes": [
+"link",
+"evidence",
+"link"
+],
+"final": "link"
+},
+"lsat-lr-c-ondra-whales": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-lorne-partridges": {
+"votes": [
+"plan",
+"comparison",
+"plan"
+],
+"final": "plan"
+},
+"lsat-lr-c-woken-finches": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-belisar-saffron": {
+"votes": [
+"clue",
+"other_cause",
+"clue"
+],
+"final": "clue"
+},
+"lsat-lr-c-estrel-gates": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-aske-kestrels": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-free-lunches": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-sudry-crater": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-ilara-letters": {
+"votes": [
+"clue",
+"clue"
+],
+"final": "clue"
+},
+"lsat-lr-c-thorn-trees": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-orvane-dialects": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-halvard-loans": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-sandor-treaty": {
+"votes": [
+"other_cause",
+"link",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-ruhl-quartet": {
+"votes": [
+"clue",
+"clue"
+],
+"final": "clue"
+},
+"lsat-lr-a-cafe-outlets": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-a-coombe-letter": {
+"votes": [
+"overlooked",
+"overlooked"
+],
+"final": "overlooked"
+},
+"lsat-lr-a-dahl-vase": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-a-ilm-herons": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-a-selk-mural": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-a-television-words": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-a-ashby-swimming": {
+"votes": [
+"overlooked",
+"overlooked"
+],
+"final": "overlooked"
+},
+"lsat-lr-a-cafe-wage": {
+"votes": [
+"overlooked",
+"overlooked"
+],
+"final": "overlooked"
+},
+"lsat-lr-a-fenn-house": {
+"votes": [
+"overlooked",
+"overlooked"
+],
+"final": "overlooked"
+},
+"lsat-lr-a-halden-letters": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-a-karst-beacons": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-a-orlov-chess-school": {
+"votes": [
+"other_cause",
+"comparison",
+"comparison"
+],
+"final": "comparison"
+},
+"lsat-lr-a-orpheum-reminders": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-a-relvane-dose": {
+"votes": [
+"other_cause",
+"comparison",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-a-valley-knot": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-tamberg-statues": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-time-limits": {
+"votes": [
+"comparison",
+"comparison"
+],
+"final": "comparison"
+},
+"lsat-lr-c-varland-deer": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-c-tansy-lunch": {
+"votes": [
+"overlooked",
+"overlooked"
+],
+"final": "overlooked"
+},
+"lsat-lr-c-corva-statues": {
+"votes": [
+"overlooked",
+"overlooked"
+],
+"final": "overlooked"
+},
+"lsat-lr-c-rowan-gorge": {
+"votes": [
+"plan",
+"plan"
+],
+"final": "plan"
+},
+"lsat-lr-c-farrant-poems": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-c-tull-frogs": {
+"votes": [
+"overlooked",
+"overlooked"
+],
+"final": "overlooked"
+},
+"lsat-lr-c-water-company": {
+"votes": [
+"comparison",
+"comparison"
+],
+"final": "comparison"
+},
+"lsat-lr-c-ossa-temple": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-c-sprayed-rows": {
+"votes": [
+"comparison",
+"evidence",
+"overlooked"
+],
+"final": "comparison"
+},
+"lsat-lr-c-abbot-wymond": {
+"votes": [
+"overlooked",
+"comparison",
+"overlooked"
+],
+"final": "overlooked"
+},
+"lsat-lr-c-compost-scheme": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-c-steady-notes": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-c-morva-ambulances": {
+"votes": [
+"comparison",
+"comparison"
+],
+"final": "comparison"
+},
+"lsat-lr-c-oldest-book": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-a-adair-first-editions": {
+"votes": [
+"amounts",
+"amounts"
+],
+"final": "amounts"
+},
+"lsat-lr-a-danish-shelf": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-a-fen-society-budget": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-a-harbor-line": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-a-tarn-county-farms": {
+"votes": [
+"amounts",
+"amounts"
+],
+"final": "amounts"
+},
+"lsat-lr-a-ansel-piece-pay": {
+"votes": [
+"amounts",
+"amounts"
+],
+"final": "amounts"
+},
+"lsat-lr-a-corran-whales": {
+"votes": [
+"amounts",
+"amounts"
+],
+"final": "amounts"
+},
+"lsat-lr-a-harnau-weavers": {
+"votes": [
+"facts",
+"amounts",
+"facts"
+],
+"final": "facts"
+},
+"lsat-lr-a-linden-falls-shops": {
+"votes": [
+"facts",
+"facts"
+],
+"final": "facts"
+},
+"lsat-lr-a-marsh-tools": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-a-orsk-testing": {
+"votes": [
+"facts",
+"amounts",
+"facts"
+],
+"final": "facts"
+},
+"lsat-lr-a-tallo-stars": {
+"votes": [
+"amounts",
+"amounts"
+],
+"final": "amounts"
+},
+"lsat-lr-a-colm-bay-kelp": {
+"votes": [
+"if_then",
+"facts",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-a-dunmore-wind": {
+"votes": [
+"amounts",
+"amounts"
+],
+"final": "amounts"
+},
+"lsat-lr-a-festival-soprano": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-a-lower-meadow": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-a-oboe-tour": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-a-prize-panel": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-a-rowing-club": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-a-hand-raised-parrots": {
+"votes": [
+"facts",
+"facts"
+],
+"final": "facts"
+},
+"lsat-lr-a-lund-boat": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-a-moreau-tickets": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-a-penhall-pay": {
+"votes": [
+"amounts",
+"amounts"
+],
+"final": "amounts"
+},
+"lsat-lr-a-recipe-readers": {
+"votes": [
+"amounts",
+"amounts"
+],
+"final": "amounts"
+},
+"lsat-lr-a-varda-moth": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-a-winter-concrete": {
+"votes": [
+"facts",
+"facts"
+],
+"final": "facts"
+},
+"lsat-lr-d-in-01": {
+"votes": [
+"amounts",
+"amounts"
+],
+"final": "amounts"
+},
+"lsat-lr-d-in-02": {
+"votes": [
+"facts",
+"facts"
+],
+"final": "facts"
+},
+"lsat-lr-d-in-03": {
+"votes": [
+"if_then",
+"if_then"
+],
+"final": "if_then"
+},
+"lsat-lr-d-in-04": {
+"votes": [
+"amounts",
+"amounts"
+],
+"final": "amounts"
+},
+"lsat-lr-b-mp-01": {
+"votes": [
+"first",
+"first"
+],
+"final": "first"
+},
+"lsat-lr-b-mp-02": {
+"votes": [
+"rebuttal",
+"rebuttal"
+],
+"final": "rebuttal"
+},
+"lsat-lr-b-mp-03": {
+"votes": [
+"rebuttal",
+"rebuttal"
+],
+"final": "rebuttal"
+},
+"lsat-lr-b-mp-04": {
+"votes": [
+"later",
+"later"
+],
+"final": "later"
+},
+"lsat-lr-b-mp-05": {
+"votes": [
+"rebuttal",
+"rebuttal"
+],
+"final": "rebuttal"
+},
+"lsat-lr-b-mp-06": {
+"votes": [
+"rebuttal",
+"rebuttal"
+],
+"final": "rebuttal"
+},
+"lsat-lr-b-mp-07": {
+"votes": [
+"rebuttal",
+"rebuttal"
+],
+"final": "rebuttal"
+},
+"lsat-lr-b-mp-08": {
+"votes": [
+"rebuttal",
+"rebuttal"
+],
+"final": "rebuttal"
+},
+"lsat-lr-d-mp-01": {
+"votes": [
+"first",
+"first"
+],
+"final": "first"
+},
+"lsat-lr-d-mp-02": {
+"votes": [
+"later",
+"later"
+],
+"final": "later"
+},
+"lsat-lr-d-mp-03": {
+"votes": [
+"rebuttal",
+"rebuttal"
+],
+"final": "rebuttal"
+},
+"lsat-lr-d-mp-04": {
+"votes": [
+"rebuttal",
+"rebuttal"
+],
+"final": "rebuttal"
+},
+"lsat-lr-d-mp-05": {
+"votes": [
+"rebuttal",
+"rebuttal"
+],
+"final": "rebuttal"
+},
+"lsat-lr-d-mp-06": {
+"votes": [
+"later",
+"first",
+"later"
+],
+"final": "later"
+},
+"lsat-lr-d-mp-07": {
+"votes": [
+"rebuttal",
+"rebuttal"
+],
+"final": "rebuttal"
+},
+"lsat-lr-d-mp-08": {
+"votes": [
+"later",
+"later"
+],
+"final": "later"
+},
+"lsat-lr-d-mp-09": {
+"votes": [
+"later",
+"later"
+],
+"final": "later"
+},
+"lsat-lr-d-mp-10": {
+"votes": [
+"first",
+"first"
+],
+"final": "first"
+},
+"lsat-lr-d-mp-11": {
+"votes": [
+"later",
+"later"
+],
+"final": "later"
+},
+"lsat-lr-d-mp-12": {
+"votes": [
+"rebuttal",
+"rebuttal"
+],
+"final": "rebuttal"
+},
+"lsat-lr-d-mp-13": {
+"votes": [
+"rebuttal",
+"rebuttal"
+],
+"final": "rebuttal"
+},
+"lsat-lr-b-me-01": {
+"votes": [
+"reply",
+"reply"
+],
+"final": "reply"
+},
+"lsat-lr-b-me-02": {
+"votes": [
+"method",
+"method"
+],
+"final": "method"
+},
+"lsat-lr-b-me-03": {
+"votes": [
+"method",
+"method"
+],
+"final": "method"
+},
+"lsat-lr-b-me-04": {
+"votes": [
+"reply",
+"reply"
+],
+"final": "reply"
+},
+"lsat-lr-b-me-05": {
+"votes": [
+"method",
+"method"
+],
+"final": "method"
+},
+"lsat-lr-b-me-06": {
+"votes": [
+"reply",
+"reply"
+],
+"final": "reply"
+},
+"lsat-lr-b-ro-01": {
+"votes": [
+"role",
+"role"
+],
+"final": "role"
+},
+"lsat-lr-b-ro-02": {
+"votes": [
+"role",
+"role"
+],
+"final": "role"
+},
+"lsat-lr-b-ro-03": {
+"votes": [
+"role",
+"role"
+],
+"final": "role"
+},
+"lsat-lr-b-ro-04": {
+"votes": [
+"role",
+"role"
+],
+"final": "role"
+},
+"lsat-lr-b-ro-05": {
+"votes": [
+"role",
+"role"
+],
+"final": "role"
+},
+"lsat-lr-b-ro-06": {
+"votes": [
+"role",
+"role"
+],
+"final": "role"
+},
+"lsat-lr-b-ro-07": {
+"votes": [
+"role",
+"role"
+],
+"final": "role"
+},
+"lsat-lr-d-me-01": {
+"votes": [
+"reply",
+"reply"
+],
+"final": "reply"
+},
+"lsat-lr-d-me-02": {
+"votes": [
+"method",
+"method"
+],
+"final": "method"
+},
+"lsat-lr-d-me-03": {
+"votes": [
+"reply",
+"reply"
+],
+"final": "reply"
+},
+"lsat-lr-d-me-04": {
+"votes": [
+"method",
+"method"
+],
+"final": "method"
+},
+"lsat-lr-d-me-05": {
+"votes": [
+"reply",
+"reply"
+],
+"final": "reply"
+},
+"lsat-lr-d-ro-01": {
+"votes": [
+"role",
+"role"
+],
+"final": "role"
+},
+"lsat-lr-d-ro-02": {
+"votes": [
+"role",
+"role"
+],
+"final": "role"
+},
+"lsat-lr-d-ro-03": {
+"votes": [
+"role",
+"role"
+],
+"final": "role"
+},
+"lsat-lr-d-ro-04": {
+"votes": [
+"role",
+"role"
+],
+"final": "role"
+},
+"lsat-lr-d-ro-05": {
+"votes": [
+"role",
+"role"
+],
+"final": "role"
+},
+"lsat-lr-b-pa-01": {
+"votes": [
+"reasoning",
+"reasoning"
+],
+"final": "reasoning"
+},
+"lsat-lr-b-pa-02": {
+"votes": [
+"reasoning",
+"reasoning"
+],
+"final": "reasoning"
+},
+"lsat-lr-b-pa-03": {
+"votes": [
+"reasoning",
+"reasoning"
+],
+"final": "reasoning"
+},
+"lsat-lr-b-pa-04": {
+"votes": [
+"reasoning",
+"reasoning"
+],
+"final": "reasoning"
+},
+"lsat-lr-b-pa-05": {
+"votes": [
+"reasoning",
+"reasoning"
+],
+"final": "reasoning"
+},
+"lsat-lr-b-pa-06": {
+"votes": [
+"reasoning",
+"reasoning"
+],
+"final": "reasoning"
+},
+"lsat-lr-b-pf-01": {
+"votes": [
+"flaw",
+"flaw"
+],
+"final": "flaw"
+},
+"lsat-lr-b-pf-02": {
+"votes": [
+"flaw",
+"flaw"
+],
+"final": "flaw"
+},
+"lsat-lr-b-pf-03": {
+"votes": [
+"flaw",
+"flaw"
+],
+"final": "flaw"
+},
+"lsat-lr-b-pf-04": {
+"votes": [
+"flaw",
+"flaw"
+],
+"final": "flaw"
+},
+"lsat-lr-b-pf-05": {
+"votes": [
+"flaw",
+"flaw"
+],
+"final": "flaw"
+},
+"lsat-lr-b-pf-06": {
+"votes": [
+"flaw",
+"flaw"
+],
+"final": "flaw"
+},
+"lsat-lr-d-pa-01": {
+"votes": [
+"reasoning",
+"reasoning"
+],
+"final": "reasoning"
+},
+"lsat-lr-d-pa-02": {
+"votes": [
+"reasoning",
+"reasoning"
+],
+"final": "reasoning"
+},
+"lsat-lr-d-pa-03": {
+"votes": [
+"reasoning",
+"reasoning"
+],
+"final": "reasoning"
+},
+"lsat-lr-d-pa-04": {
+"votes": [
+"reasoning",
+"reasoning"
+],
+"final": "reasoning"
+},
+"lsat-lr-d-pa-05": {
+"votes": [
+"reasoning",
+"reasoning"
+],
+"final": "reasoning"
+},
+"lsat-lr-d-pf-01": {
+"votes": [
+"flaw",
+"flaw"
+],
+"final": "flaw"
+},
+"lsat-lr-d-pf-02": {
+"votes": [
+"flaw",
+"flaw"
+],
+"final": "flaw"
+},
+"lsat-lr-d-pf-03": {
+"votes": [
+"flaw",
+"flaw"
+],
+"final": "flaw"
+},
+"lsat-lr-d-pf-04": {
+"votes": [
+"flaw",
+"flaw"
+],
+"final": "flaw"
+},
+"lsat-lr-d-pf-05": {
+"votes": [
+"flaw",
+"flaw"
+],
+"final": "flaw"
+},
+"lsat-lr-b-pr-01": {
+"votes": [
+"justify",
+"justify"
+],
+"final": "justify"
+},
+"lsat-lr-b-pr-02": {
+"votes": [
+"justify",
+"justify"
+],
+"final": "justify"
+},
+"lsat-lr-b-pr-03": {
+"votes": [
+"justify",
+"justify"
+],
+"final": "justify"
+},
+"lsat-lr-b-pr-04": {
+"votes": [
+"apply",
+"apply"
+],
+"final": "apply"
+},
+"lsat-lr-b-pr-05": {
+"votes": [
+"illustrate",
+"illustrate"
+],
+"final": "illustrate"
+},
+"lsat-lr-b-pr-06": {
+"votes": [
+"illustrate",
+"illustrate"
+],
+"final": "illustrate"
+},
+"lsat-lr-b-pr-07": {
+"votes": [
+"justify",
+"justify"
+],
+"final": "justify"
+},
+"lsat-lr-b-pr-08": {
+"votes": [
+"justify",
+"justify"
+],
+"final": "justify"
+},
+"lsat-lr-b-pr-09": {
+"votes": [
+"illustrate",
+"illustrate"
+],
+"final": "illustrate"
+},
+"lsat-lr-d-pr-01": {
+"votes": [
+"justify",
+"justify"
+],
+"final": "justify"
+},
+"lsat-lr-d-pr-02": {
+"votes": [
+"justify",
+"justify"
+],
+"final": "justify"
+},
+"lsat-lr-d-pr-03": {
+"votes": [
+"apply",
+"apply"
+],
+"final": "apply"
+},
+"lsat-lr-d-pr-04": {
+"votes": [
+"apply",
+"apply"
+],
+"final": "apply"
+},
+"lsat-lr-d-pr-05": {
+"votes": [
+"illustrate",
+"illustrate"
+],
+"final": "illustrate"
+},
+"lsat-lr-d-pr-06": {
+"votes": [
+"justify",
+"justify"
+],
+"final": "justify"
+},
+"lsat-lr-d-pr-07": {
+"votes": [
+"illustrate",
+"illustrate"
+],
+"final": "illustrate"
+},
+"lsat-lr-d-pr-08": {
+"votes": [
+"justify",
+"justify"
+],
+"final": "justify"
+},
+"lsat-lr-d-pr-09": {
+"votes": [
+"justify",
+"justify"
+],
+"final": "justify"
+},
+"lsat-lr-d-pr-10": {
+"votes": [
+"apply",
+"apply"
+],
+"final": "apply"
+},
+"lsat-lr-d-pr-11": {
+"votes": [
+"justify",
+"justify"
+],
+"final": "justify"
+},
+"lsat-lr-d-pr-12": {
+"votes": [
+"apply",
+"apply"
+],
+"final": "apply"
+},
+"lsat-lr-b-px-01": {
+"votes": [
+"other_force",
+"other_force"
+],
+"final": "other_force"
+},
+"lsat-lr-b-px-02": {
+"votes": [
+"other_force",
+"other_force"
+],
+"final": "other_force"
+},
+"lsat-lr-b-px-03": {
+"votes": [
+"other_force",
+"other_force"
+],
+"final": "other_force"
+},
+"lsat-lr-b-px-04": {
+"votes": [
+"difference",
+"difference"
+],
+"final": "difference"
+},
+"lsat-lr-b-px-05": {
+"votes": [
+"measure",
+"difference",
+"difference"
+],
+"final": "difference"
+},
+"lsat-lr-b-px-06": {
+"votes": [
+"other_force",
+"other_force"
+],
+"final": "other_force"
+},
+"lsat-lr-b-px-07": {
+"votes": [
+"difference",
+"difference"
+],
+"final": "difference"
+},
+"lsat-lr-b-px-08": {
+"votes": [
+"other_force",
+"other_force"
+],
+"final": "other_force"
+},
+"lsat-lr-d-px-01": {
+"votes": [
+"other_force",
+"measure",
+"other_force"
+],
+"final": "other_force"
+},
+"lsat-lr-d-px-02": {
+"votes": [
+"difference",
+"difference"
+],
+"final": "difference"
+},
+"lsat-lr-d-px-03": {
+"votes": [
+"other_force",
+"other_force"
+],
+"final": "other_force"
+},
+"lsat-lr-d-px-04": {
+"votes": [
+"measure",
+"measure"
+],
+"final": "measure"
+},
+"lsat-lr-d-px-05": {
+"votes": [
+"other_force",
+"other_force"
+],
+"final": "other_force"
+},
+"lsat-lr-d-px-06": {
+"votes": [
+"difference",
+"difference"
+],
+"final": "difference"
+},
+"lsat-lr-d-px-07": {
+"votes": [
+"measure",
+"measure"
+],
+"final": "measure"
+},
+"lsat-lr-d-px-08": {
+"votes": [
+"other_force",
+"other_force"
+],
+"final": "other_force"
+},
+"lsat-lr-d-px-09": {
+"votes": [
+"difference",
+"difference"
+],
+"final": "difference"
+},
+"lsat-lr-d-px-10": {
+"votes": [
+"other_force",
+"measure",
+"measure"
+],
+"final": "measure"
+},
+"lsat-lr-d-px-11": {
+"votes": [
+"measure",
+"measure"
+],
+"final": "measure"
+},
+"lsat-lr-d-px-12": {
+"votes": [
+"measure",
+"measure"
+],
+"final": "measure"
+},
+"lsat-lr-d-px-13": {
+"votes": [
+"other_force",
+"other_force"
+],
+"final": "other_force"
+},
+"lsat-lr-b-pi-01": {
+"votes": [
+"judgment",
+"judgment"
+],
+"final": "judgment"
+},
+"lsat-lr-b-pi-02": {
+"votes": [
+"judgment",
+"judgment"
+],
+"final": "judgment"
+},
+"lsat-lr-b-pi-03": {
+"votes": [
+"judgment",
+"judgment"
+],
+"final": "judgment"
+},
+"lsat-lr-b-pi-04": {
+"votes": [
+"agree",
+"agree"
+],
+"final": "agree"
+},
+"lsat-lr-b-pi-05": {
+"votes": [
+"judgment",
+"judgment"
+],
+"final": "judgment"
+},
+"lsat-lr-d-pi-01": {
+"votes": [
+"judgment",
+"judgment"
+],
+"final": "judgment"
+},
+"lsat-lr-d-pi-02": {
+"votes": [
+"judgment",
+"judgment"
+],
+"final": "judgment"
+},
+"lsat-lr-d-pi-03": {
+"votes": [
+"fact",
+"fact"
+],
+"final": "fact"
+},
+"lsat-lr-d-pi-04": {
+"votes": [
+"judgment",
+"judgment"
+],
+"final": "judgment"
+},
+"lsat-lr-d-pi-05": {
+"votes": [
+"agree",
+"agree"
+],
+"final": "agree"
+},
+"lsat-lr-d-pi-06": {
+"votes": [
+"judgment",
+"judgment"
+],
+"final": "judgment"
+},
+"lsat-lr-d-pi-07": {
+"votes": [
+"fact",
+"fact"
+],
+"final": "fact"
+},
+"lsat-lr-d-pi-08": {
+"votes": [
+"judgment",
+"judgment"
+],
+"final": "judgment"
+},
+"lsat-lr-d-pi-09": {
+"votes": [
+"judgment",
+"judgment"
+],
+"final": "judgment"
+},
+"lsat-lr-d-pi-10": {
+"votes": [
+"agree",
+"agree"
+],
+"final": "agree"
+},
+"lsat-lr-d-pi-11": {
+"votes": [
+"fact",
+"fact"
+],
+"final": "fact"
+},
+"lsat-lr-d-pi-12": {
+"votes": [
+"judgment",
+"judgment"
+],
+"final": "judgment"
+},
+"lsat-lr-d-pi-13": {
+"votes": [
+"judgment",
+"judgment"
+],
+"final": "judgment"
+},
+"lsat-lr-d-pi-14": {
+"votes": [
+"judgment",
+"judgment"
+],
+"final": "judgment"
+},
+"lsat-lr-d-pi-15": {
+"votes": [
+"judgment",
+"judgment"
+],
+"final": "judgment"
+},
+"lsat-lr-d-pi-16": {
+"votes": [
+"agree",
+"agree"
+],
+"final": "agree"
+},
+"lsat-lr-b-ev-01": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-b-ev-02": {
+"votes": [
+"comparison",
+"comparison"
+],
+"final": "comparison"
+},
+"lsat-lr-b-ev-03": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-b-ev-04": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-b-ev-05": {
+"votes": [
+"plan",
+"plan"
+],
+"final": "plan"
+},
+"lsat-lr-d-ev-01": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-d-ev-02": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-d-ev-03": {
+"votes": [
+"plan",
+"plan"
+],
+"final": "plan"
+},
+"lsat-lr-d-ev-04": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-d-ev-05": {
+"votes": [
+"comparison",
+"comparison"
+],
+"final": "comparison"
+},
+"lsat-lr-d-ev-06": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-d-ev-07": {
+"votes": [
+"other_cause",
+"evidence",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-d-ev-08": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-d-ev-09": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-d-ev-10": {
+"votes": [
+"comparison",
+"comparison"
+],
+"final": "comparison"
+},
+"lsat-lr-d-ev-11": {
+"votes": [
+"plan",
+"plan"
+],
+"final": "plan"
+},
+"lsat-lr-d-ev-12": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-d-ev-13": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-d-ev-14": {
+"votes": [
+"plan",
+"plan"
+],
+"final": "plan"
+},
+"lsat-lr-d-ev-15": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-d-ev-16": {
+"votes": [
+"comparison",
+"comparison"
+],
+"final": "comparison"
+},
+"lsat-rc-codes-1": {
+"votes": [
+"main_point",
+"main_point"
+],
+"final": "main_point"
+},
+"lsat-rc-cooling-1": {
+"votes": [
+"purpose",
+"purpose"
+],
+"final": "purpose"
+},
+"lsat-rc-mpemba-1": {
+"votes": [
+"main_point",
+"main_point"
+],
+"final": "main_point"
+},
+"lsat-rc-cavefish-1": {
+"votes": [
+"main_point",
+"main_point"
+],
+"final": "main_point"
+},
+"lsat-rc-splitting-1": {
+"votes": [
+"purpose",
+"purpose"
+],
+"final": "purpose"
+},
+"lsat-rc-ambrose-1": {
+"votes": [
+"main_point",
+"main_point"
+],
+"final": "main_point"
+},
+"lsat-rc-violin-1": {
+"votes": [
+"main_point",
+"main_point"
+],
+"final": "main_point"
+},
+"lsat-rc-transcripts-1": {
+"votes": [
+"purpose",
+"purpose"
+],
+"final": "purpose"
+},
+"lsat-rc-rotating-1": {
+"votes": [
+"main_point",
+"main_point"
+],
+"final": "main_point"
+},
+"lsat-rc-numbers-1": {
+"votes": [
+"main_point",
+"main_point"
+],
+"final": "main_point"
+},
+"lsat-rc-desuetude-1": {
+"votes": [
+"main_point",
+"main_point"
+],
+"final": "main_point"
+},
+"lsat-rc-apology-1": {
+"votes": [
+"purpose",
+"purpose"
+],
+"final": "purpose"
+},
+"lsat-rc-eclipses-1": {
+"votes": [
+"main_point",
+"main_point"
+],
+"final": "main_point"
+},
+"lsat-rc-masting-1": {
+"votes": [
+"purpose",
+"purpose"
+],
+"final": "purpose"
+},
+"lsat-rc-benshi-1": {
+"votes": [
+"main_point",
+"main_point"
+],
+"final": "main_point"
+},
+"lsat-rc-relay-1": {
+"votes": [
+"main_point",
+"main_point"
+],
+"final": "main_point"
+},
+"lsat-rc-streets-1": {
+"votes": [
+"main_point",
+"main_point"
+],
+"final": "main_point"
+},
+"lsat-rc-ages-1": {
+"votes": [
+"main_point",
+"main_point"
+],
+"final": "main_point"
+},
+"lsat-rc-codes-2": {
+"votes": [
+"fact",
+"fact"
+],
+"final": "fact"
+},
+"lsat-rc-mpemba-2": {
+"votes": [
+"fact",
+"fact"
+],
+"final": "fact"
+},
+"lsat-rc-cavefish-2": {
+"votes": [
+"fact",
+"fact"
+],
+"final": "fact"
+},
+"lsat-rc-splitting-4": {
+"votes": [
+"fact",
+"fact"
+],
+"final": "fact"
+},
+"lsat-rc-ambrose-2": {
+"votes": [
+"reason",
+"reason"
+],
+"final": "reason"
+},
+"lsat-rc-violin-2": {
+"votes": [
+"fact",
+"fact"
+],
+"final": "fact"
+},
+"lsat-rc-rotating-2": {
+"votes": [
+"fact",
+"fact"
+],
+"final": "fact"
+},
+"lsat-rc-numbers-2": {
+"votes": [
+"fact",
+"fact"
+],
+"final": "fact"
+},
+"lsat-rc-desuetude-2": {
+"votes": [
+"fact",
+"fact"
+],
+"final": "fact"
+},
+"lsat-rc-apology-4": {
+"votes": [
+"fact",
+"fact"
+],
+"final": "fact"
+},
+"lsat-rc-eclipses-2": {
+"votes": [
+"reason",
+"reason"
+],
+"final": "reason"
+},
+"lsat-rc-masting-3": {
+"votes": [
+"reason",
+"reason"
+],
+"final": "reason"
+},
+"lsat-rc-benshi-5": {
+"votes": [
+"fact",
+"fact"
+],
+"final": "fact"
+},
+"lsat-rc-relay-2": {
+"votes": [
+"fact",
+"fact"
+],
+"final": "fact"
+},
+"lsat-rc-streets-3": {
+"votes": [
+"reason",
+"reason"
+],
+"final": "reason"
+},
+"lsat-rc-ages-2": {
+"votes": [
+"fact",
+"fact"
+],
+"final": "fact"
+},
+"lsat-rc-codes-3": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"lsat-rc-codes-7": {
+"votes": [
+"structure",
+"structure"
+],
+"final": "structure"
+},
+"lsat-rc-cooling-5": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"lsat-rc-mpemba-3": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"lsat-rc-cavefish-3": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"lsat-rc-splitting-5": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"lsat-rc-ambrose-3": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"lsat-rc-violin-3": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"lsat-rc-violin-7": {
+"votes": [
+"structure",
+"structure"
+],
+"final": "structure"
+},
+"lsat-rc-transcripts-5": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"lsat-rc-rotating-3": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"lsat-rc-numbers-3": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"lsat-rc-desuetude-3": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"lsat-rc-apology-6": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"lsat-rc-eclipses-3": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"lsat-rc-masting-4": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"lsat-rc-benshi-2": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"lsat-rc-benshi-6": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"lsat-rc-relay-4": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"lsat-rc-streets-2": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"lsat-rc-ages-3": {
+"votes": [
+"detail",
+"detail"
+],
+"final": "detail"
+},
+"lsat-rc-codes-4": {
+"votes": [
+"would_agree",
+"would_agree"
+],
+"final": "would_agree"
+},
+"lsat-rc-codes-5": {
+"votes": [
+"implied",
+"implied"
+],
+"final": "implied"
+},
+"lsat-rc-codes-6": {
+"votes": [
+"effect",
+"effect"
+],
+"final": "effect"
+},
+"lsat-rc-codes-8": {
+"votes": [
+"new_case",
+"new_case"
+],
+"final": "new_case"
+},
+"lsat-rc-cooling-4": {
+"votes": [
+"would_agree",
+"would_agree"
+],
+"final": "would_agree"
+},
+"lsat-rc-cooling-8": {
+"votes": [
+"new_case",
+"new_case"
+],
+"final": "new_case"
+},
+"lsat-rc-mpemba-4": {
+"votes": [
+"implied",
+"implied"
+],
+"final": "implied"
+},
+"lsat-rc-mpemba-6": {
+"votes": [
+"effect",
+"effect"
+],
+"final": "effect"
+},
+"lsat-rc-mpemba-7": {
+"votes": [
+"new_case",
+"new_case"
+],
+"final": "new_case"
+},
+"lsat-rc-cavefish-5": {
+"votes": [
+"effect",
+"effect"
+],
+"final": "effect"
+},
+"lsat-rc-cavefish-6": {
+"votes": [
+"implied",
+"new_case",
+"implied"
+],
+"final": "implied"
+},
+"lsat-rc-splitting-6": {
+"votes": [
+"would_agree",
+"implied",
+"would_agree"
+],
+"final": "would_agree"
+},
+"lsat-rc-ambrose-4": {
+"votes": [
+"effect",
+"effect"
+],
+"final": "effect"
+},
+"lsat-rc-ambrose-6": {
+"votes": [
+"new_case",
+"new_case"
+],
+"final": "new_case"
+},
+"lsat-rc-ambrose-7": {
+"votes": [
+"new_case",
+"new_case"
+],
+"final": "new_case"
+},
+"lsat-rc-violin-4": {
+"votes": [
+"effect",
+"effect"
+],
+"final": "effect"
+},
+"lsat-rc-violin-5": {
+"votes": [
+"implied",
+"implied"
+],
+"final": "implied"
+},
+"lsat-rc-violin-8": {
+"votes": [
+"new_case",
+"new_case"
+],
+"final": "new_case"
+},
+"lsat-rc-transcripts-6": {
+"votes": [
+"effect",
+"effect"
+],
+"final": "effect"
+},
+"lsat-rc-transcripts-8": {
+"votes": [
+"new_case",
+"new_case"
+],
+"final": "new_case"
+},
+"lsat-rc-rotating-4": {
+"votes": [
+"implied",
+"implied"
+],
+"final": "implied"
+},
+"lsat-rc-rotating-5": {
+"votes": [
+"effect",
+"effect"
+],
+"final": "effect"
+},
+"lsat-rc-rotating-7": {
+"votes": [
+"would_agree",
+"would_agree"
+],
+"final": "would_agree"
+},
+"lsat-rc-rotating-8": {
+"votes": [
+"new_case",
+"new_case"
+],
+"final": "new_case"
+},
+"lsat-rc-numbers-5": {
+"votes": [
+"implied",
+"implied"
+],
+"final": "implied"
+},
+"lsat-rc-numbers-6": {
+"votes": [
+"effect",
+"effect"
+],
+"final": "effect"
+},
+"lsat-rc-numbers-7": {
+"votes": [
+"new_case",
+"new_case"
+],
+"final": "new_case"
+},
+"lsat-rc-numbers-8": {
+"votes": [
+"would_agree",
+"would_agree"
+],
+"final": "would_agree"
+},
+"lsat-rc-desuetude-4": {
+"votes": [
+"implied",
+"implied"
+],
+"final": "implied"
+},
+"lsat-rc-desuetude-5": {
+"votes": [
+"new_case",
+"new_case"
+],
+"final": "new_case"
+},
+"lsat-rc-desuetude-6": {
+"votes": [
+"effect",
+"effect"
+],
+"final": "effect"
+},
+"lsat-rc-apology-7": {
+"votes": [
+"new_case",
+"new_case"
+],
+"final": "new_case"
+},
+"lsat-rc-eclipses-4": {
+"votes": [
+"implied",
+"implied"
+],
+"final": "implied"
+},
+"lsat-rc-eclipses-5": {
+"votes": [
+"effect",
+"effect"
+],
+"final": "effect"
+},
+"lsat-rc-eclipses-6": {
+"votes": [
+"new_case",
+"new_case"
+],
+"final": "new_case"
+},
+"lsat-rc-masting-7": {
+"votes": [
+"new_case",
+"new_case"
+],
+"final": "new_case"
+},
+"lsat-rc-benshi-4": {
+"votes": [
+"effect",
+"effect"
+],
+"final": "effect"
+},
+"lsat-rc-benshi-7": {
+"votes": [
+"would_agree",
+"would_agree"
+],
+"final": "would_agree"
+},
+"lsat-rc-relay-5": {
+"votes": [
+"implied",
+"implied"
+],
+"final": "implied"
+},
+"lsat-rc-relay-6": {
+"votes": [
+"new_case",
+"new_case"
+],
+"final": "new_case"
+},
+"lsat-rc-relay-7": {
+"votes": [
+"would_agree",
+"would_agree"
+],
+"final": "would_agree"
+},
+"lsat-rc-streets-5": {
+"votes": [
+"implied",
+"implied"
+],
+"final": "implied"
+},
+"lsat-rc-streets-7": {
+"votes": [
+"new_case",
+"new_case"
+],
+"final": "new_case"
+},
+"lsat-rc-ages-4": {
+"votes": [
+"would_agree",
+"implied",
+"would_agree"
+],
+"final": "would_agree"
+},
+"lsat-rc-ages-5": {
+"votes": [
+"effect",
+"effect"
+],
+"final": "effect"
+},
+"lsat-rc-ages-7": {
+"votes": [
+"would_agree",
+"would_agree"
+],
+"final": "would_agree"
+},
+"lsat-rc-cooling-2": {
+"votes": [
+"differ",
+"differ"
+],
+"final": "differ"
+},
+"lsat-rc-cooling-3": {
+"votes": [
+"differ",
+"differ"
+],
+"final": "differ"
+},
+"lsat-rc-cooling-6": {
+"votes": [
+"apply",
+"apply"
+],
+"final": "apply"
+},
+"lsat-rc-splitting-2": {
+"votes": [
+"differ",
+"differ"
+],
+"final": "differ"
+},
+"lsat-rc-splitting-3": {
+"votes": [
+"apply",
+"apply"
+],
+"final": "apply"
+},
+"lsat-rc-splitting-7": {
+"votes": [
+"apply",
+"apply"
+],
+"final": "apply"
+},
+"lsat-rc-transcripts-2": {
+"votes": [
+"apply",
+"apply"
+],
+"final": "apply"
+},
+"lsat-rc-transcripts-3": {
+"votes": [
+"apply",
+"apply"
+],
+"final": "apply"
+},
+"lsat-rc-transcripts-4": {
+"votes": [
+"agree",
+"agree"
+],
+"final": "agree"
+},
+"lsat-rc-apology-2": {
+"votes": [
+"differ",
+"differ"
+],
+"final": "differ"
+},
+"lsat-rc-apology-3": {
+"votes": [
+"differ",
+"differ"
+],
+"final": "differ"
+},
+"lsat-rc-apology-5": {
+"votes": [
+"apply",
+"apply"
+],
+"final": "apply"
+},
+"lsat-rc-masting-2": {
+"votes": [
+"differ",
+"differ"
+],
+"final": "differ"
+},
+"lsat-rc-masting-5": {
+"votes": [
+"apply",
+"apply"
+],
+"final": "apply"
+},
+"lsat-rc-masting-6": {
+"votes": [
+"agree",
+"agree"
+],
+"final": "agree"
+},
+"lsat-rc-cooling-7": {
+"votes": [
+"one_side",
+"mixed",
+"one_side"
+],
+"final": "one_side"
+},
+"lsat-rc-mpemba-5": {
+"votes": [
+"one_side",
+"one_side"
+],
+"final": "one_side"
+},
+"lsat-rc-cavefish-7": {
+"votes": [
+"one_side",
+"one_side"
+],
+"final": "one_side"
+},
+"lsat-rc-splitting-8": {
+"votes": [
+"mixed",
+"mixed"
+],
+"final": "mixed"
+},
+"lsat-rc-ambrose-5": {
+"votes": [
+"mixed",
+"mixed"
+],
+"final": "mixed"
+},
+"lsat-rc-violin-6": {
+"votes": [
+"one_side",
+"one_side"
+],
+"final": "one_side"
+},
+"lsat-rc-transcripts-7": {
+"votes": [
+"mixed",
+"mixed"
+],
+"final": "mixed"
+},
+"lsat-rc-rotating-6": {
+"votes": [
+"mixed",
+"mixed"
+],
+"final": "mixed"
+},
+"lsat-rc-numbers-4": {
+"votes": [
+"mixed",
+"mixed"
+],
+"final": "mixed"
+},
+"lsat-rc-desuetude-7": {
+"votes": [
+"mixed",
+"mixed"
+],
+"final": "mixed"
+},
+"lsat-rc-eclipses-7": {
+"votes": [
+"one_side",
+"one_side"
+],
+"final": "one_side"
+},
+"lsat-rc-benshi-3": {
+"votes": [
+"mixed",
+"mixed"
+],
+"final": "mixed"
+},
+"lsat-rc-relay-3": {
+"votes": [
+"mixed",
+"mixed"
+],
+"final": "mixed"
+},
+"lsat-rc-streets-4": {
+"votes": [
+"mixed",
+"mixed"
+],
+"final": "mixed"
+},
+"lsat-rc-ages-6": {
+"votes": [
+"one_side",
+"mixed",
+"one_side"
+],
+"final": "one_side"
+},
+"lsat-lr-s-history-series": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-s-hail-diary": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-s-rough-asphalt": {
+"votes": [
+"comparison",
+"comparison"
+],
+"final": "comparison"
+},
+"lsat-lr-s-lake-quota": {
+"votes": [
+"comparison",
+"comparison"
+],
+"final": "comparison"
+},
+"lsat-lr-s-museum-fee": {
+"votes": [
+"comparison",
+"comparison"
+],
+"final": "comparison"
+},
+"lsat-lr-s-van-additive": {
+"votes": [
+"comparison",
+"comparison"
+],
+"final": "comparison"
+},
+"lsat-lr-s-sorrel-reeds": {
+"votes": [
+"plan",
+"plan"
+],
+"final": "plan"
+},
+"lsat-lr-s-same-day-seats": {
+"votes": [
+"plan",
+"plan"
+],
+"final": "plan"
+},
+"lsat-lr-s-fox-baits": {
+"votes": [
+"plan",
+"plan"
+],
+"final": "plan"
+},
+"lsat-lr-s-faithful-chair": {
+"votes": [
+"link",
+"link"
+],
+"final": "link"
+},
+"lsat-lr-s-large-eyes": {
+"votes": [
+"link",
+"link"
+],
+"final": "link"
+},
+"lsat-lr-s-lemon-poem": {
+"votes": [
+"link",
+"link"
+],
+"final": "link"
+},
+"lsat-lr-s-silent-directors": {
+"votes": [
+"link",
+"link"
+],
+"final": "link"
+},
+"lsat-lr-s-cave-seeds": {
+"votes": [
+"link",
+"link"
+],
+"final": "link"
+},
+"lsat-lr-s-humming-cables": {
+"votes": [
+"link",
+"link"
+],
+"final": "link"
+},
+"lsat-lr-s-tide-gauge": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-s-bus-questionnaire": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-s-daunis-walls": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-s-night-nurses": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-s-fen-moths": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-s-group-lessons": {
+"votes": [
+"comparison",
+"comparison"
+],
+"final": "comparison"
+},
+"lsat-lr-s-apple-cellars": {
+"votes": [
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-s-lidded-bins": {
+"votes": [
+"plan",
+"plan"
+],
+"final": "plan"
+},
+"lsat-lr-s-night-deliveries": {
+"votes": [
+"plan",
+"clue",
+"clue"
+],
+"final": "clue"
+},
+"lsat-lr-s-yard-welders": {
+"votes": [
+"plan",
+"plan"
+],
+"final": "plan"
+},
+"lsat-lr-s-lamps-off": {
+"votes": [
+"plan",
+"plan"
+],
+"final": "plan"
+},
+"lsat-lr-s-cherry-nets": {
+"votes": [
+"plan",
+"plan"
+],
+"final": "plan"
+},
+"lsat-lr-s-fines-forgiven": {
+"votes": [
+"plan",
+"other_cause",
+"plan"
+],
+"final": "plan"
+},
+"lsat-lr-s-bridge-toll": {
+"votes": [
+"plan",
+"plan"
+],
+"final": "plan"
+},
+"lsat-lr-s-early-bakery": {
+"votes": [
+"plan",
+"plan"
+],
+"final": "plan"
+},
+"lsat-lr-s-goats-thistles": {
+"votes": [
+"plan",
+"plan"
+],
+"final": "plan"
+},
+"lsat-lr-s-entry-charge": {
+"votes": [
+"comparison",
+"comparison"
+],
+"final": "comparison"
+},
+"lsat-lr-s-two-walls": {
+"votes": [
+"comparison",
+"comparison"
+],
+"final": "comparison"
+},
+"lsat-lr-s-two-classes": {
+"votes": [
+"comparison",
+"comparison"
+],
+"final": "comparison"
+},
+"lsat-lr-s-two-hospitals": {
+"votes": [
+"comparison",
+"comparison"
+],
+"final": "comparison"
+},
+"lsat-lr-s-owl-night": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-s-comment-cards": {
+"votes": [
+"evidence",
+"evidence"
+],
+"final": "evidence"
+},
+"lsat-lr-s-refill-bottles": {
+"votes": [
+"plan",
+"plan"
+],
+"final": "plan"
+},
+"lsat-lr-s-later-start": {
+"votes": [
+"plan",
+"plan"
+],
+"final": "plan"
+},
+"lsat-lr-s-curtain-letters": {
+"votes": [
+"sample",
+"sample"
+],
+"final": "sample"
+},
+"lsat-lr-s-old-watches": {
+"votes": [
+"sample",
+"sample"
+],
+"final": "sample"
+},
+"lsat-lr-s-ant-company": {
+"votes": [
+"sample",
+"sample"
+],
+"final": "sample"
+},
+"lsat-lr-s-top-apples": {
+"votes": [
+"sample",
+"sample"
+],
+"final": "sample"
+},
+"lsat-lr-s-early-train": {
+"votes": [
+"sample",
+"sample"
+],
+"final": "sample"
+},
+"lsat-lr-s-desk-plants": {
+"votes": [
+"causal",
+"causal"
+],
+"final": "causal"
+},
+"lsat-lr-s-new-conductor": {
+"votes": [
+"causal",
+"causal"
+],
+"final": "causal"
+},
+"lsat-lr-s-shaded-roses": {
+"votes": [
+"causal",
+"causal"
+],
+"final": "causal"
+},
+"lsat-lr-s-archive-pass": {
+"votes": [
+"conditional",
+"conditional"
+],
+"final": "conditional"
+},
+"lsat-lr-s-valve-alarm": {
+"votes": [
+"conditional",
+"conditional"
+],
+"final": "conditional"
+},
+"lsat-lr-s-mill-choice": {
+"votes": [
+"overlooks",
+"overlooks"
+],
+"final": "overlooks"
+},
+"lsat-lr-s-missed-train": {
+"votes": [
+"overlooks",
+"overlooks"
+],
+"final": "overlooks"
+},
+"lsat-lr-s-dearer-tickets": {
+"votes": [
+"overlooks",
+"overlooks"
+],
+"final": "overlooks"
+},
+"lsat-lr-s-poll-remainder": {
+"votes": [
+"overlooks",
+"overlooks"
+],
+"final": "overlooks"
+},
+"lsat-lr-s-cider-orchards": {
+"votes": [
+"first",
+"first"
+],
+"final": "first"
+},
+"lsat-lr-s-hikers-maps": {
+"votes": [
+"first",
+"first"
+],
+"final": "first"
+},
+"lsat-lr-s-fast-clock": {
+"votes": [
+"first",
+"first"
+],
+"final": "first"
+},
+"lsat-lr-s-tune-by-ear": {
+"votes": [
+"first",
+"first"
+],
+"final": "first"
+},
+"lsat-lr-s-unsalted-dish": {
+"votes": [
+"method",
+"method"
+],
+"final": "method"
+},
+"lsat-lr-s-three-rooms": {
+"votes": [
+"method",
+"method"
+],
+"final": "method"
+},
+"lsat-lr-s-windowless-tower": {
+"votes": [
+"link",
+"link"
+],
+"final": "link"
+},
+"lsat-lr-s-tin-glaze": {
+"votes": [
+"defend",
+"other_cause",
+"other_cause"
+],
+"final": "other_cause"
+},
+"lsat-lr-s-library-hours": {
+"votes": [
+"agree",
+"agree"
+],
+"final": "agree"
+},
+"lsat-lr-s-far-prints": {
+"votes": [
+"agree",
+"agree"
+],
+"final": "agree"
+},
+"lsat-lr-s-uniform-cost": {
+"votes": [
+"agree",
+"agree"
+],
+"final": "agree"
+},
+"lsat-lr-s-square-sparrows": {
+"votes": [
+"fact",
+"fact"
+],
+"final": "fact"
+},
+"lsat-lr-s-island-ferry": {
+"votes": [
+"fact",
+"fact"
+],
+"final": "fact"
+},
+"lsat-lr-s-bare-hand": {
+"votes": [
+"fact",
+"fact"
+],
+"final": "fact"
+},
+"lsat-lr-s-valley-winters": {
+"votes": [
+"fact",
+"fact"
+],
+"final": "fact"
+},
+"lsat-lr-s-guide-omits": {
+"votes": [
+"apply",
+"apply"
+],
+"final": "apply"
+},
+"lsat-lr-s-duty-waits": {
+"votes": [
+"apply",
+"apply"
+],
+"final": "apply"
+},
+"lsat-lr-s-gull-notice": {
+"votes": [
+"illustrate",
+"illustrate"
+],
+"final": "illustrate"
+},
+"lsat-lr-s-village-well": {
+"votes": [
+"illustrate",
+"illustrate"
+],
+"final": "illustrate"
+},
+"lsat-lr-s-dog-register": {
+"votes": [
+"measure",
+"measure"
+],
+"final": "measure"
+},
+"lsat-lr-s-sail-and-fish": {
+"votes": [
+"amounts",
+"amounts"
+],
+"final": "amounts"
+},
+"lsat-lr-s-eight-votes": {
+"votes": [
+"amounts",
+"amounts"
+],
+"final": "amounts"
+},
+"lsat-rc-mending-1": {
+"votes": [
+"agree",
+"agree"
+],
+"final": "agree"
+},
+"lsat-rc-mending-2": {
+"votes": [
+"agree",
+"agree"
+],
+"final": "agree"
+},
+"lsat-rc-mending-4": {
+"votes": [
+"agree",
+"agree"
+],
+"final": "agree"
+},
+"lsat-rc-mending-5": {
+"votes": [
+"structure",
+"structure"
+],
+"final": "structure"
+},
+"lsat-rc-end-dates-1": {
+"votes": [
+"structure",
+"structure"
+],
+"final": "structure"
+},
+"lsat-rc-end-dates-2": {
+"votes": [
+"structure",
+"structure"
+],
+"final": "structure"
+},
+"lsat-rc-end-dates-3": {
+"votes": [
+"structure",
+"structure"
+],
+"final": "structure"
+},
+"lsat-rc-end-dates-4": {
+"votes": [
+"reason",
+"reason"
+],
+"final": "reason"
+},
+"lsat-rc-end-dates-5": {
+"votes": [
+"reason",
+"reason"
+],
+"final": "reason"
+},
+"gmat-di-early-hour-1": {
+"votes": [
+"infer",
+"infer"
+],
+"final": "infer"
+},
+"gmat-di-early-hour-2": {
+"votes": [
+"look_up",
+"look_up"
+],
+"final": "look_up"
+},
+"gmat-di-early-hour-3": {
+"votes": [
+"infer",
+"infer"
+],
+"final": "infer"
+},
+"gmat-di-early-hour-4": {
+"votes": [
+"infer",
+"infer"
+],
+"final": "infer"
+},
+"gmat-di-five-talks": {
+"votes": [
+"logic",
+"logic"
+],
+"final": "logic"
+}
+}
+}

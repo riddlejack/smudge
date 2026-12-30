@@ -1,0 +1,133 @@
+{
+  "id": "series-7",
+  "name": "Series 7",
+  "full_name": "General Securities Representative Exam (Series 7)",
+  "group": "Finance",
+  "family": {
+    "id": "finra",
+    "name": "FINRA exams",
+    "order": 2
+  },
+  "aliases": [
+    "series 7",
+    "series7",
+    "general securities representative",
+    "finra",
+    "stockbroker"
+  ],
+  "status": "starter",
+  "knowledge": true,
+  "edition": {
+    "year": "2027",
+    "checked": "2026-12-22",
+    "next": "FINRA shortens the wait after a failed try on January 19, 2027: 15 days after the first and second, 60 days after the third (now 30 and 180). It has announced no change to the outline or scoring."
+  },
+  "body": {
+    "name": "FINRA",
+    "url": "https://www.finra.org/registration-exams-ce/qualification-exams"
+  },
+  "links": [
+    {
+      "name": "Series 7 content outline",
+      "what": "FINRA's full list of topics and rules (PDF). FINRA's page shows no free Series 7 practice test",
+      "url": "https://www.finra.org/sites/default/files/2025-10/Series_7_Content_Outline.pdf",
+      "free": true
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, four choices, one answer",
+      "share": "100%",
+      "here": "yes"
+    }
+  ],
+  "missing": [
+    "There are enough questions for one full practice exam. A second one would repeat many of them.",
+    "Some topics have only two or three questions, such as complaints, account types and approvals. FINRA does not publish how many of its questions fall in each topic inside the four functions, so that mix is ours.",
+    "Long client cases and exhibits, such as a full balance sheet or an options table, are not here yet.",
+    "There are 6 short lessons and 205 cards, but no chapters. You need a textbook or course as well.",
+    "No teacher or candidate has judged these questions yet. They were checked at their sources and by three AI solvers, and an AI playing a tutor reviewed most of them.",
+    "Questions follow the rules in force now. FINRA does not say how soon its exam takes up a changed rule. Its outline still lists pattern day trading accounts, although that margin rule was replaced in June 2026.",
+    "The app cannot turn your percent into a FINRA score."
+  ],
+  "scale": {
+    "kind": "pass_fail",
+    "pass": 72,
+    "shown": "FINRA puts every score on a common scale that adjusts for how hard your set of questions was, and 72 is a pass. This app cannot make that adjustment: it shows your percent right here, which is not a FINRA score and does not say whether you will pass.",
+    "scored_questions": 125
+  },
+  "sections": [
+    {
+      "id": "series-7",
+      "name": "Series 7",
+      "short": "Series 7",
+      "scored_sections": 1,
+      "questions_per_section": 130,
+      "scored_questions_per_test": 125,
+      "minutes": 225,
+      "seconds_per_question": 104,
+      "blocks": [
+        {
+          "name": "Series 7",
+          "questions": 130,
+          "minutes": 225
+        }
+      ],
+      "tools": [
+        "calculator"
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Series 7 (130 questions)",
+      "minutes": 225
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "know": [
+    {
+      "text": "You cannot book this exam on your own. A FINRA member firm, or another qualifying firm, must sponsor you.",
+      "url": "https://www.finra.org/registration-exams-ce/qualification-exams/series7",
+      "read": "2026-12-27"
+    },
+    {
+      "text": "You must also pass the SIE to register.",
+      "url": "https://www.finra.org/registration-exams-ce/qualification-exams/series7",
+      "read": "2026-12-27"
+    },
+    {
+      "text": "You get 130 questions in 3 hours 45 minutes. Five are unscored, and you cannot tell which.",
+      "url": "https://www.finra.org/sites/default/files/2025-10/Series_7_Content_Outline.pdf",
+      "read": "2026-12-22"
+    },
+    {
+      "text": "A wrong answer costs nothing extra, so never leave a blank.",
+      "url": "https://www.finra.org/sites/default/files/2025-10/Series_7_Content_Outline.pdf",
+      "read": "2026-12-22"
+    }
+  ],
+  "start": [
+    "series-7.f3",
+    "series-7.f4",
+    "series-7.f2",
+    "series-7.f1"
+  ],
+  "full_test": {
+    "order": "fixed",
+    "parts": [
+      {
+        "section": "series-7"
+      }
+    ],
+    "breaks": [],
+    "says": "This has the real exam's length, time and split across the four functions. The mix of topics inside each function and the difficulty are ours. Questions you have already seen will raise your score. It does not predict a pass."
+  }
+}

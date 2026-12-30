@@ -1,0 +1,154 @@
+{
+  "id": "oat",
+  "name": "OAT",
+  "full_name": "Optometry Admission Test",
+  "group": "Medicine and health",
+  "aliases": [
+    "optometry",
+    "optometrist",
+    "optometry school"
+  ],
+  "status": "outline",
+  "edition": {
+    "year": "2027",
+    "checked": "2026-12-22",
+    "from": "2027-01-01"
+  },
+  "body": {
+    "name": "Optometry Testing Program",
+    "url": "https://oat.ada.org/"
+  },
+  "knowledge": true,
+  "scale": {
+    "kind": "points",
+    "min": 200,
+    "max": 400,
+    "unit": "scale score in steps of 10",
+    "shown": "Scores run from 200 to 400. There is no national pass mark: each program decides. This app shows only your own accuracy and never turns it into a OAT score.",
+    "scored_questions": 230
+  },
+  "sections": [
+    {
+      "id": "sns",
+      "name": "Survey of the Natural Sciences",
+      "short": "Science",
+      "scored_sections": 1,
+      "questions_per_section": 100,
+      "scored_questions_per_test": 100,
+      "minutes": 90,
+      "seconds_per_question": 54,
+      "blocks": [
+        {
+          "name": "Survey of the Natural Sciences",
+          "questions": 100,
+          "minutes": 90
+        }
+      ]
+    },
+    {
+      "id": "rc",
+      "name": "Reading Comprehension",
+      "short": "Reading",
+      "scored_sections": 1,
+      "questions_per_section": 50,
+      "scored_questions_per_test": 50,
+      "minutes": 60,
+      "seconds_per_question": 72,
+      "blocks": [
+        {
+          "name": "Reading Comprehension",
+          "questions": 50,
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "id": "phys",
+      "name": "Physics",
+      "short": "Physics",
+      "scored_sections": 1,
+      "questions_per_section": 40,
+      "scored_questions_per_test": 40,
+      "minutes": 50,
+      "seconds_per_question": 75,
+      "blocks": [
+        {
+          "name": "Physics",
+          "questions": 40,
+          "minutes": 50
+        }
+      ]
+    },
+    {
+      "id": "qr",
+      "name": "Quantitative Reasoning",
+      "short": "Math",
+      "scored_sections": 1,
+      "questions_per_section": 40,
+      "scored_questions_per_test": 40,
+      "minutes": 45,
+      "seconds_per_question": 68,
+      "blocks": [
+        {
+          "name": "Quantitative Reasoning",
+          "questions": 40,
+          "minutes": 45
+        }
+      ],
+      "tools": [
+        "calculator"
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Natural Sciences",
+      "minutes": 90
+    },
+    {
+      "kind": "section",
+      "label": "Reading Comprehension",
+      "minutes": 60
+    },
+    {
+      "kind": "break",
+      "label": "Break (optional)",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Physics",
+      "minutes": 50
+    },
+    {
+      "kind": "section",
+      "label": "Quantitative Reasoning",
+      "minutes": 45
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, one answer",
+      "here": "yes"
+    }
+  ],
+  "missing": [
+    "There are no Smudge questions for this exam yet. This is the outline only: log practice you do elsewhere."
+  ],
+  "links": [
+    {
+      "name": "OAT page",
+      "what": "The candidate guide and test specifications",
+      "url": "https://oat.ada.org/"
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 90
+}

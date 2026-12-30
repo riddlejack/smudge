@@ -1,0 +1,3786 @@
+{
+ "format": 1,
+ "pack": "gmat-verbal-critical-reasoning-2",
+ "exam": "gmat",
+ "title": "Critical Reasoning 2",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "gmat-cr-garden-roofs",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_inference",
+   "subtype": "boldface",
+   "skills": [
+    "a point granted, then outweighed"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The city of Rovik wants all large new buildings to have gardens on their roofs. Builders object that this will make housing more expensive. **A roof that can carry a garden does cost more to build.** But a garden protects the roof below it from sun and frost, so that it lasts twice as long, and it also lowers the cost of heating. **Over forty years, a building with a garden on its roof costs its owners less than one without.** The builders' objection should not stop the city.\n\nIn the argument above, what are the roles of the two parts in bold?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The first is the objection that the writer wants to answer, and the second is a further point that makes the objection harder to answer."
+    },
+    {
+     "id": "B",
+     "text": "The first grants a point to those the writer disagrees with, and the second is a reason for setting their objection aside."
+    },
+    {
+     "id": "C",
+     "text": "The first is a claim that the writer shows to be false, and the second is the evidence that shows it to be false."
+    },
+    {
+     "id": "D",
+     "text": "The first is a reason that the writer gives for the city's plan, and the second is a second reason for the same plan."
+    },
+    {
+     "id": "E",
+     "text": "The first grants a point to those the writer disagrees with, and the second is the main conclusion that the writer draws."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Find the main conclusion first, and then see how each part in bold relates to it.",
+    "trap": "E is half right, but the main conclusion is the last sentence, and the second part supports it.",
+    "full": "The writer admits that the roof costs more to build. The figure for forty years then shows why this does not matter, which supports the conclusion that the objection should not stop the city.",
+    "per_choice": {
+     "A": "The second part makes the objection easier to answer.",
+     "C": "The writer accepts the first claim with the words \"does cost more.\"",
+     "D": "A higher cost is no reason in favor of the plan.",
+     "E": "The main conclusion is that the objection should not stop the city."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-cave-cheese",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "strengthen",
+   "skills": [
+    "which of two differences did it?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A cheese that is aged in the Morlan caves tastes milder than the same cheese aged in the dairy's cellar. The caves differ from the cellar in two ways: they are colder, and a gray mold that the cellar lacks grows on their walls. The dairy's owner claims that it is the mold, not the cold, that makes the cheese mild.\n\nWhich of the following, if true, most strengthens the owner's claim?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Cheese that is kept in the caves for a full year is milder than cheese kept there for six months."
+    },
+    {
+     "id": "B",
+     "text": "Gray mold from the walls has been found on the rind of every cheese that was aged in the caves."
+    },
+    {
+     "id": "C",
+     "text": "Many people who buy cheese from the dairy say that they prefer the milder cheese from the caves to the sharper one from the cellar."
+    },
+    {
+     "id": "D",
+     "text": "During a winter when the cellar was as cold as the caves, the cheese aged there was no milder than usual."
+    },
+    {
+     "id": "E",
+     "text": "The cheeses in the caves and in the cellar are turned and washed by the same workers."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "There are two possible causes, so show that one of them does not do it alone.",
+    "trap": "B shows that the mold reaches the cheese, but the cold reaches it too.",
+    "full": "A cellar as cold as the caves tests the cold without the mold. If the cheese was no milder, the cold alone is not the cause, and that points to the mold.",
+    "per_choice": {
+     "A": "A longer stay means more cold as well as more mold.",
+     "B": "The mold was there, but so was the cold, so this does not say which one matters.",
+     "C": "What buyers like does not show what makes the cheese mild.",
+     "E": "This rules out a third cause, but the dispute is between the mold and the cold."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-three-proposals",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_inference",
+   "subtype": "inference",
+   "skills": [
+    "count votes, then people"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The nine members of a town council voted on three proposals. Each proposal was approved, which means that at least five of the nine members voted for it. No member voted for all three.\n\nIf the statements above are true, which of the following must also be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "At least six of the members voted for exactly two of the proposals."
+    },
+    {
+     "id": "B",
+     "text": "At least one of the proposals received more than five votes."
+    },
+    {
+     "id": "C",
+     "text": "At least one of the members voted for none of the proposals."
+    },
+    {
+     "id": "D",
+     "text": "At most seven of the members voted for exactly two of the proposals."
+    },
+    {
+     "id": "E",
+     "text": "At least one of the members voted for exactly one of the proposals."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Three proposals with at least five votes each make at least fifteen votes, shared by nine people with at most two each.",
+    "trap": "E fits many ways of voting, but all nine members could have voted for two proposals each.",
+    "full": "If every member voted once, there would be nine votes. At least fifteen are needed, so at least six members must have voted a second time.",
+    "per_choice": {
+     "B": "Each proposal could have received exactly five votes.",
+     "C": "All nine could have voted for something.",
+     "D": "Eight or nine members could have voted for two.",
+     "E": "All nine could have voted for two proposals, with six votes for each."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-closed-shops",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "evaluate",
+   "skills": [
+    "did the others really grow?"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Last year the clothing chain Brio closed 10 of its 60 shops, all of them in small towns. Average sales per shop have since been 15 percent higher than before. The head of the company says that this shows that customers of the closed shops have taken their business to Brio's other shops.\n\nWhich of the following would it be most useful to know in order to evaluate the claim made by the head of the company?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Whether rent at each of the 10 closed shops had been higher than at most other shops"
+    },
+    {
+     "id": "B",
+     "text": "Whether each of the 10 closed shops had fewer employees than most other shops"
+    },
+    {
+     "id": "C",
+     "text": "Whether prices at each of the 10 closed shops had been lower than at most other shops"
+    },
+    {
+     "id": "D",
+     "text": "Whether each of the 10 closed shops had been open for longer than most other shops"
+    },
+    {
+     "id": "E",
+     "text": "Whether sales at each of the 10 closed shops had been lower than at most other shops"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Taking the smallest numbers out of a list raises its average even if nothing else changes.",
+    "trap": "C has some link to sales, but a shop with low prices may sell a great deal.",
+    "full": "If the 10 shops had low sales, the average would rise once they were gone, even if no customer went to another shop. If they had sold as much as the others, the average could rise only because the others sold more.",
+    "per_choice": {
+     "A": "Rent does not enter into sales per shop.",
+     "B": "The number of employees does not enter into sales per shop.",
+     "C": "Prices alone do not show how much a shop sold.",
+     "D": "The age of a shop does not enter into the average."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-parcel-promise",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "flaw",
+   "skills": [
+    "an average is not a limit"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Spokesperson: We promised that no parcel would take more than three days to arrive. Our records for December show that parcels took an average of two days. So in December we kept our promise.\n\nThe spokesperson's reasoning is most open to criticism because it",
+   "choices": [
+    {
+     "id": "A",
+     "text": "overlooks the possibility that some parcels took much longer than the average"
+    },
+    {
+     "id": "B",
+     "text": "overlooks the possibility that parcels take longer in December than in other months"
+    },
+    {
+     "id": "C",
+     "text": "overlooks the possibility that some parcels were damaged before they arrived"
+    },
+    {
+     "id": "D",
+     "text": "overlooks the possibility that other companies deliver parcels in under two days"
+    },
+    {
+     "id": "E",
+     "text": "overlooks the possibility that some customers did not know about the promise"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The promise covers every parcel, while the figure covers parcels on average.",
+    "trap": "B would be an excuse for slow parcels, not a fault in the reasoning about December.",
+    "full": "With an average of two days, many parcels could have taken one day and some of them five. Each of those would break the promise.",
+    "per_choice": {
+     "B": "The claim is about December only.",
+     "C": "The promise is about time, not about damage.",
+     "D": "How fast others are does not show whether this promise was kept.",
+     "E": "A promise can be broken or kept whether or not customers know of it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-bus-lane",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "assumption",
+   "skills": [
+    "compare the totals"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "One lane of Grove Road is now kept for buses. As a result, a bus trip along the road takes 6 minutes less than before, although a car trip takes longer. Twice as many people travel along the road by bus as by car, and neither number has changed. In all, therefore, people now spend less time traveling along the road.\n\nWhich of the following is an assumption on which the argument depends?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Some of the people who now travel along the road by bus used to travel by car."
+    },
+    {
+     "id": "B",
+     "text": "Car trips along the road still take, on average, less time than bus trips do."
+    },
+    {
+     "id": "C",
+     "text": "The time that people spend waiting for a bus has fallen since the lane was set aside."
+    },
+    {
+     "id": "D",
+     "text": "Car trips along the road take, on average, less than 12 minutes longer than before."
+    },
+    {
+     "id": "E",
+     "text": "Car trips along the road take, on average, less than 6 minutes longer than before."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Two bus riders save 12 minutes in all for each person in a car, so a car trip must lose less than that.",
+    "trap": "E would make the conclusion true, but it is more than the argument needs: a loss of 8 minutes would do as well.",
+    "full": "For every person in a car there are two on buses, who together save 12 minutes. The total falls only if the person in the car loses less than that.",
+    "per_choice": {
+     "A": "The number of people using each has not changed, so nobody need have switched.",
+     "B": "The argument is about changes in time, not about which trip is faster.",
+     "C": "The conclusion is about time spent traveling, and it holds without any change in waiting.",
+     "E": "A loss of 8 minutes by car would still leave a saving, so this need not be true."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-theater-seats",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "strengthen",
+   "skills": [
+    "will full-price buyers switch?"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "On most evenings the Alder Theater sells only 60 percent of its seats. Beginning next season, it will offer any unsold seats at half price one hour before each play. Because a survey found many people who would come at that price but never at the full one, the manager expects the theater's income from tickets to rise.\n\nWhich of the following, if true, gives the most support to the manager's expectation?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Nearly everyone who pays full price has bought tickets for a whole season in advance and does so every year."
+    },
+    {
+     "id": "B",
+     "text": "It costs the theater no more to put on a play for a full house than for one that is half empty."
+    },
+    {
+     "id": "C",
+     "text": "On a few evenings each season, the theater sells every one of its seats."
+    },
+    {
+     "id": "D",
+     "text": "People who pay half price for a seat at the last minute spend as much on food and drinks at the theater as others do."
+    },
+    {
+     "id": "E",
+     "text": "Another theater in the city began last year to sell its unsold seats at half price."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The new buyers are given, so the danger is that present buyers will wait for the lower price.",
+    "trap": "D is good news for the theater, but the manager's claim is about income from tickets.",
+    "full": "If those who pay full price buy months ahead and keep doing so, few of them will wait for the half-price seats. The new buyers then add to the income and little is lost.",
+    "per_choice": {
+     "B": "Costs do not affect income from tickets.",
+     "C": "On such evenings there is nothing to sell at half price.",
+     "D": "Food and drinks are not tickets.",
+     "E": "We are not told whether the other theater's income rose."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-losing-books",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "assumption",
+   "skills": [
+    "can you know beforehand?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Four of every ten books that Harrow House published last year lost money, and none of these will ever earn it back. Without them, last year's profit would have been a third higher. Harrow House can therefore raise its profit next year by leaving out books of the kind that will lose money.\n\nWhich of the following is an assumption on which the argument depends?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Harrow House can often tell which books will lose money before it publishes them."
+    },
+    {
+     "id": "B",
+     "text": "The books that lost money last year cost more to produce than those that made money."
+    },
+    {
+     "id": "C",
+     "text": "Other publishers of the same size lose money on a smaller share of their books."
+    },
+    {
+     "id": "D",
+     "text": "Readers who bought the books that lost money would have bought other books from Harrow House."
+    },
+    {
+     "id": "E",
+     "text": "Harrow House will publish fewer books next year than it did last year."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "It is easy to name the losing books after the year is over, so ask what the plan needs before then.",
+    "trap": "E describes what might follow from the plan, but the plan needs a way to choose, not a smaller total.",
+    "full": "The plan is to leave out books that will lose money. If nobody can tell which they are until they have been sold, the plan cannot be carried out.",
+    "per_choice": {
+     "B": "Why the books lost money is not important, as long as they did.",
+     "C": "What other publishers manage is not needed for the claim.",
+     "D": "The claim holds even if those readers would have bought nothing else.",
+     "E": "It could replace the losing books with better ones and publish as many as before."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-pothole-app",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "weaken",
+   "skills": [
+    "has the mix changed?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A year ago the city of Dunmere began to let residents report potholes with a phone app. Since then the average time between the report of a pothole and its repair has fallen from 19 days to 8. The app has evidently made the city's repair crews quicker.\n\nWhich of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Reports made with the app often give the wrong street, so that a crew must spend time searching for the pothole."
+    },
+    {
+     "id": "B",
+     "text": "The crews now receive almost twice as many reports in a month as they did before the app was introduced."
+    },
+    {
+     "id": "C",
+     "text": "The app is used mostly to report potholes on main roads, which the crews have always filled within a week or so."
+    },
+    {
+     "id": "D",
+     "text": "Some of the potholes that the crews fill open up again within a year."
+    },
+    {
+     "id": "E",
+     "text": "Fewer than half of the residents of Dunmere have put the app on their phones."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "An average can fall because the cases have changed, not because anyone works faster.",
+    "trap": "A looks like a fault in the app, but it would make repairs slower, so it does not explain why the average fell.",
+    "full": "If the app has brought in many more reports about roads that were always repaired within a week, the average falls even when the crews work exactly as before.",
+    "per_choice": {
+     "A": "Wrong streets would make repairs slower, and yet the average fell.",
+     "B": "More reports with the same crews should slow repairs down, so this helps the argument.",
+     "D": "How long a repair lasts is a different matter from how soon it is made.",
+     "E": "The figures are about potholes that are reported, however many people have the app."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-museum-storage",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_inference",
+   "subtype": "inference",
+   "skills": [
+    "turn two shares into a ratio"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At any time the Arlen Museum shows 10 percent of the paintings that it owns. These make up 60 percent of all the paintings that are on show there. The rest of the paintings on show are borrowed from other museums.\n\nWhich of the following can properly be concluded about the Arlen Museum from the statements above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It would show more of its own paintings if it did not borrow paintings from others."
+    },
+    {
+     "id": "B",
+     "text": "It owns more than five times as many paintings as are on show there."
+    },
+    {
+     "id": "C",
+     "text": "It keeps some of its paintings in storage because they are in poor condition."
+    },
+    {
+     "id": "D",
+     "text": "It has more borrowed paintings on show than it has paintings of its own in storage."
+    },
+    {
+     "id": "E",
+     "text": "It borrows more paintings from other museums than it lends to them."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Pick a number for the paintings on show and work out the number owned.",
+    "trap": "A treats borrowed paintings as if they took places from the museum's own, which the statements do not say.",
+    "full": "Suppose that 100 paintings are on show. The museum owns 60 of them, and these are 10 percent of what it owns, so it owns 600. That is six times the number on show.",
+    "per_choice": {
+     "A": "The statements do not say what would happen if it stopped borrowing.",
+     "C": "No reason is given for keeping paintings off the walls.",
+     "D": "With 100 on show, 40 are borrowed, while 540 of its own are not on show.",
+     "E": "Nothing is said about lending."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-seabird-islands",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_inference",
+   "subtype": "explain",
+   "skills": [
+    "how long before it shows?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Rats that ate the eggs of seabirds were removed from the Skerrin Islands in 2010. Since then nearly all of the eggs have hatched and most of the young birds have flown safely out to sea. Yet the number of seabirds nesting on the islands was no higher in 2016 than it had been in 2010.\n\nWhich of the following, if true, most helps to explain the facts described above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Seabirds of these kinds do not nest until they are at least eight years old."
+    },
+    {
+     "id": "B",
+     "text": "Seabirds of these kinds lay only one egg in each year in which they nest."
+    },
+    {
+     "id": "C",
+     "text": "Rats on the islands had eaten seeds and insects as well as the eggs of seabirds."
+    },
+    {
+     "id": "D",
+     "text": "Most of the seabirds on the islands nest in holes in the ground and not in trees."
+    },
+    {
+     "id": "E",
+     "text": "Rats had reached the islands on ships more than a hundred years before 2010."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The young birds left the islands alive, so ask when they would be counted as nesting there.",
+    "trap": "B would make any growth slow, but with nearly every egg hatching there should still have been some.",
+    "full": "A bird that hatched in 2010 would not nest before 2018. In 2016 the birds saved by the change were all too young to be counted.",
+    "per_choice": {
+     "B": "One egg a year means slow growth, not none.",
+     "C": "What else the rats ate does not explain why birds have not increased.",
+     "D": "Where the birds nest does not explain why there are no more of them.",
+     "E": "How long the rats had been there does not matter once they are gone."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-century-firms",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "weaken",
+   "skills": [
+    "what was the share at the start?"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Of the firms in the Karst region that are more than a hundred years old, 70 percent are owned by a family. Of the firms founded there in the past twenty years, only 40 percent are. It seems, then, that being owned by a family helps a firm in Karst to last.\n\nWhich of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most of the firms founded in Karst in the past twenty years are still in business."
+    },
+    {
+     "id": "B",
+     "text": "When the oldest firms in Karst were founded, almost every firm there belonged to a family."
+    },
+    {
+     "id": "C",
+     "text": "Firms in Karst that are owned by a family have fewer employees, on average, than other firms there."
+    },
+    {
+     "id": "D",
+     "text": "Several of the oldest firms in Karst have been managed for long periods by people from outside the family."
+    },
+    {
+     "id": "E",
+     "text": "The Karst region has fewer firms over a hundred years old than the regions around it."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "To see whether family firms last better, compare their share among the survivors with their share among the firms that started at the same time.",
+    "trap": "A suggests that new firms last well too, but it does not say which kind of firm lasts better.",
+    "full": "If nearly all firms were family firms a century ago and only 70 percent of the survivors are, family firms do not seem to have lasted better than the few others. Today's 40 percent is the wrong thing to compare with.",
+    "per_choice": {
+     "A": "This says nothing about whether family ownership made a difference.",
+     "C": "Size is not said to have anything to do with lasting.",
+     "D": "The argument is about who owns the firm, not who manages it.",
+     "E": "The number of old firms does not show which kind lasts."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-open-salaries",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "strengthen",
+   "skills": [
+    "find a place with only one of the two causes"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In 2019 Norland raised its minimum wage and also made all companies let employees see one another's salaries. Since then, the difference in pay between people who do the same job in the same company has become smaller. The labor minister claims that this is because salaries are no longer secret and not because of the higher minimum wage.\n\nWhich of the following, if true, most strengthens the minister's claim?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Before 2019 a few companies in Norland already let their employees see one another's salaries."
+    },
+    {
+     "id": "B",
+     "text": "In 2019 Sudria raised its minimum wage by as much as Norland did, and such differences in pay there did not change."
+    },
+    {
+     "id": "C",
+     "text": "Differences in pay between people who do different jobs in the same company have also become smaller in Norland since 2019."
+    },
+    {
+     "id": "D",
+     "text": "In 2019 Westria raised its minimum wage and ended the secrecy of salaries, and such differences in pay there became smaller."
+    },
+    {
+     "id": "E",
+     "text": "Many companies in Norland say that they find it harder to keep their best employees than they did before 2019."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Two things changed at once, so look for a place where only one of them did.",
+    "trap": "D looks like a second success for the minister, but Westria changed both things too.",
+    "full": "As far as we are told, Sudria changed only its minimum wage, and pay there did not become more equal. This suggests that the higher minimum wage was not what did it in Norland.",
+    "per_choice": {
+     "A": "We are not told how equal pay was in those companies.",
+     "C": "This fits a higher minimum wage at least as well as open salaries.",
+     "D": "Both changes were made in Westria, so either could be the cause there.",
+     "E": "Trouble in keeping employees does not show why pay became more equal."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-no-plague-record",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "flaw",
+   "skills": [
+    "would it have been written down?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Historian: Some writers claim that a plague struck the port of Ostrea in the 1340s. But I have read every document that survives from the town in that decade, all of them lists of the taxes owed on houses and land, and not one of them mentions a plague. The writers are therefore mistaken.\n\nThe historian's reasoning is most open to criticism because it fails to consider",
+   "choices": [
+    {
+     "id": "A",
+     "text": "whether documents of the kind that survive would have mentioned a plague if there had been one"
+    },
+    {
+     "id": "B",
+     "text": "whether more documents survive from the town from that decade than survive from the one before it or the one after it"
+    },
+    {
+     "id": "C",
+     "text": "whether some of the houses and land in the town were free of taxes"
+    },
+    {
+     "id": "D",
+     "text": "whether the writers had read some of the documents from the town that survive"
+    },
+    {
+     "id": "E",
+     "text": "whether a plague struck other ports in the same region during the 1340s"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Silence is evidence only when you would expect to hear something.",
+    "trap": "E might make a plague in Ostrea more likely, but the weak point is what the historian draws from the lists.",
+    "full": "Lists of taxes owed name owners and amounts. They might say nothing of a plague even if half the town had died, so their silence proves little.",
+    "per_choice": {
+     "B": "The number of documents from other years does not matter here.",
+     "C": "Property without taxes has no bearing on whether a list would mention a plague.",
+     "D": "The writers' reading does not affect whether the historian's evidence is good.",
+     "E": "Other ports are not part of the historian's reasoning."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-vetria-glass",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "strengthen",
+   "skills": [
+    "too few buyers or too little fuel?"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The glassworks at Vetria closed in 1640. By then the forests that fed its furnaces were nearly gone, and a war had shut some of its foreign markets. Historians usually blame the war. But the works probably closed because it could not get enough wood.\n\nWhich of the following, if true, most strengthens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The furnaces at Vetria were kept burning day and night, even when little glass was being made."
+    },
+    {
+     "id": "B",
+     "text": "In the last ten years before it closed, the works lowered the price of its glass twice."
+    },
+    {
+     "id": "C",
+     "text": "The shipyards near Vetria used more wood from the forests than the glassworks did."
+    },
+    {
+     "id": "D",
+     "text": "In the war of 1610, which also shut some foreign markets, the works sold less glass than usual."
+    },
+    {
+     "id": "E",
+     "text": "In the last ten years before it closed, the works turned down orders from foreign buyers."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "If buyers were the problem, the works would have wanted orders, so ask what it did when it got them.",
+    "trap": "C explains why the wood ran out, but the argument already says that it did.",
+    "full": "A works that turns buyers away does not lack buyers. It lacks the means to make the glass, which points to the wood.",
+    "per_choice": {
+     "A": "This shows that the works needed much wood but not that the lack of it mattered more than the war.",
+     "B": "Lower prices suggest that the works was short of buyers.",
+     "C": "Who used up the wood does not show that the lack of it closed the works.",
+     "D": "This shows that war could hurt sales, which helps the usual view."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-storm-payments",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_inference",
+   "subtype": "inference",
+   "skills": [
+    "who can be paid?"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The airline Westair pays passengers for a delay only if their flight arrived more than three hours late and the airline itself caused the delay. All the delays to its flights last Tuesday before noon were caused by a storm. Westair has paid 200 passengers whose flights last Tuesday were delayed.\n\nIf the statements above are true, which of the following must also be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "At least one Westair flight that was delayed by the storm last Tuesday arrived less than three hours late at the end of its trip."
+    },
+    {
+     "id": "B",
+     "text": "More Westair passengers arrived late last Tuesday after noon than before noon."
+    },
+    {
+     "id": "C",
+     "text": "Every passenger whose Westair flight arrived more than three hours late last Tuesday was paid."
+    },
+    {
+     "id": "D",
+     "text": "Westair caused every delay to its flights last Tuesday that did not happen before noon."
+    },
+    {
+     "id": "E",
+     "text": "At least one Westair flight last Tuesday arrived more than three hours late for a reason other than the storm."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Use the rule to describe the flights of the 200 passengers.",
+    "trap": "D goes too far, because only the delays for which passengers were paid must have been the airline's fault.",
+    "full": "These 200 passengers were paid, so their flights arrived more than three hours late and Westair caused the delay. The delays were therefore not caused by the storm.",
+    "per_choice": {
+     "A": "How long the storm's delays lasted is not stated.",
+     "B": "The number of late passengers is not given for either part of the day.",
+     "C": "Passengers delayed by the storm could not be paid, however late they were.",
+     "D": "Other delays after noon could have had other causes."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-senior-drivers",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "weaken",
+   "skills": [
+    "who chooses what?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "All drivers for the Ostrava bus company receive the same training, work the same hours and drive buses of the same age. Some of its routes run through quiet suburbs and others through the crowded center of the city. Drivers with more than ten years at the company have half as many accidents as newer drivers. Clearly, long experience makes a bus driver safer.\n\nWhich of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Drivers who have been with the company longest do more of the driving on icy winter mornings than others do."
+    },
+    {
+     "id": "B",
+     "text": "Most of the accidents happen to buses that are standing still at a stop."
+    },
+    {
+     "id": "C",
+     "text": "Few of the company's drivers had driven a bus before they were hired."
+    },
+    {
+     "id": "D",
+     "text": "Each year drivers choose their routes in turn, starting with those who have been with the company longest."
+    },
+    {
+     "id": "E",
+     "text": "Each year drivers who have had no accident receive a small sum of money from the company."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Look for another difference between the two groups that could change the number of accidents.",
+    "trap": "A is a difference between the groups, but it would make the record of the senior drivers all the more impressive.",
+    "full": "Drivers who choose first can take the quiet routes, where there is less to run into. That alone could halve their accidents.",
+    "per_choice": {
+     "A": "Harder conditions should give senior drivers more accidents, so this helps the argument.",
+     "B": "Where accidents happen does not explain why senior drivers have fewer.",
+     "C": "This makes the two groups more alike at the start, which helps the argument.",
+     "E": "The money is offered to all drivers alike."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-steel-press",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "assumption",
+   "skills": [
+    "was anything else different?"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The oil from the Cassia olive press has won prizes for many years. This year the press replaced its stone wheels with steel ones. Expert tasters who did not know whose oil they were tasting then gave it a lower score than in any earlier year. The steel wheels have evidently harmed the taste of the oil.\n\nWhich of the following is an assumption on which the argument depends?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The olives that Cassia pressed this year were not much worse than those of earlier years."
+    },
+    {
+     "id": "B",
+     "text": "No press that uses steel wheels has ever won a prize for the taste of its oil."
+    },
+    {
+     "id": "C",
+     "text": "The people who buy Cassia's oil notice small differences in how it tastes."
+    },
+    {
+     "id": "D",
+     "text": "The tasters could have told Cassia's oil from the other oils that they tasted if they had been asked to."
+    },
+    {
+     "id": "E",
+     "text": "The stone wheels could have been used for at least one more year."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Say that the assumption is false and see whether the conclusion still stands.",
+    "trap": "B would help the argument, but the argument needs only a change for the worse at Cassia.",
+    "full": "If this year's olives were much worse, they and not the wheels could explain the lower score. The argument has to assume that they were not.",
+    "per_choice": {
+     "B": "Other presses may do well with steel, and the change could still have harmed this oil.",
+     "C": "The conclusion is about taste, not about whether buyers notice it.",
+     "D": "The scores count, whether or not the tasters knew the oil.",
+     "E": "Whether the stone wheels could have been kept does not bear on what the steel ones did."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-harbor-pilots",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_inference",
+   "subtype": "inference",
+   "skills": [
+    "join the rules"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In Corrin, only people who hold a harbor license may steer a ship into port. No one can receive a harbor license without passing an examination, and only people who have worked at sea for at least five years may take the examination. Some of the people who hold a harbor license are also captains.\n\nIf the statements above are true, which of the following must also be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No one who has failed the examination has ever received a harbor license."
+    },
+    {
+     "id": "B",
+     "text": "Some captains have worked at sea for less than five years."
+    },
+    {
+     "id": "C",
+     "text": "Some captains have worked at sea for at least five years."
+    },
+    {
+     "id": "D",
+     "text": "All captains who have passed the examination hold a harbor license."
+    },
+    {
+     "id": "E",
+     "text": "Most people who have worked at sea for five years may steer a ship into port."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Follow the captains who hold a license back through each rule.",
+    "trap": "A sounds close to the rules, but a person might fail once and pass later.",
+    "full": "Some captains hold a license. To have it, they passed the examination, and to take the examination, they had worked at sea for at least five years.",
+    "per_choice": {
+     "A": "Someone may have failed at first and passed the next time.",
+     "B": "Nothing is said about captains without a license.",
+     "D": "Passing is needed for a license, but other things may be needed as well.",
+     "E": "Five years at sea is needed for the examination, but it does not give anyone a license."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-whistled-names",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_inference",
+   "subtype": "boldface",
+   "skills": [
+    "evidence that both sides use"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Dolphins in Marr Bay each have a whistle of their own. **When a recording of one dolphin's whistle is played, that dolphin answers and the others mostly do not.** Some researchers say that the dolphins therefore use the whistles as names. But a dog that comes when it hears its own bowl being filled does not think of the sound as its name. **To show that the whistles are names, we would need to see one dolphin use another's whistle to call it.** So far no one has.\n\nIn the argument above, what are the roles of the two parts in bold?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The first is an observation that the writer doubts, and the second describes how it could be tested again."
+    },
+    {
+     "id": "B",
+     "text": "The first is an observation that the writer accepts but thinks others have made too much of, and the second is their reason for doing so."
+    },
+    {
+     "id": "C",
+     "text": "The first is an observation that the writer accepts but thinks others have made too much of, and the second says what would be better evidence."
+    },
+    {
+     "id": "D",
+     "text": "The first is an observation from which the writer draws a conclusion, and the second is the conclusion."
+    },
+    {
+     "id": "E",
+     "text": "The first is an observation that the writer sets out to explain, and the second is the explanation that the writer prefers."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The writer does not dispute what the dolphins did, only what it shows.",
+    "trap": "A mistakes doubt about the meaning of the finding for doubt about the finding itself.",
+    "full": "The writer accepts that each dolphin answers its own whistle but says that this could be a learned response. The second part says what would have to be seen before the whistles could be called names.",
+    "per_choice": {
+     "A": "The writer never says that the dolphins did not answer.",
+     "B": "The second part is the writer's demand, not the researchers' reason.",
+     "D": "The finding is what the researchers use for their conclusion, which the writer doubts.",
+     "E": "The second part states a test and does not explain anything."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-blood-message",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "strengthen",
+   "skills": [
+    "remove the reason they stay away"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The blood bank in Ibsley sends each new donor a letter of thanks, yet only a third of new donors give blood again within a year. The bank now plans to send each donor a message on the day when his or her blood is given to a patient. It expects that more new donors will then return.\n\nWhich of the following, if true, gives the best reason to think that the plan will work?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "New donors who live near the bank are more likely than others to return within a year."
+    },
+    {
+     "id": "B",
+     "text": "People who give blood twice in one year usually go on giving it for many years."
+    },
+    {
+     "id": "C",
+     "text": "Blood is usually given to a patient within five weeks of the day it was donated."
+    },
+    {
+     "id": "D",
+     "text": "New donors who do not return often say that they doubt that their blood was needed."
+    },
+    {
+     "id": "E",
+     "text": "It would cost the bank less to send the messages than it does to send the letters."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Match what the message says to the reason why donors stay away.",
+    "trap": "B shows why a second visit is worth having, not why the message would bring one about.",
+    "full": "The message tells donors that their blood went to a patient. If doubt about that is what keeps them away, the message removes it.",
+    "per_choice": {
+     "A": "The message does not change where donors live.",
+     "B": "This is about what happens after the second visit.",
+     "C": "When the message arrives does not show that it will move anyone.",
+     "E": "A low cost does not make the message work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-cider-tax",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_inference",
+   "subtype": "inference",
+   "skills": [
+    "same sum, more items"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In Drevonia the tax on a liter of cider is \\$2 if the cider is strong and \\$1 if it is not. The rates were the same in 2024 as in 2023, and so was the total amount of tax collected on cider. But more liters of cider were sold in 2024 than in 2023.\n\nIf the statements above are true, which of the following must also be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Some people who used to buy strong cider bought weaker cider in 2024."
+    },
+    {
+     "id": "B",
+     "text": "People spent the same amount on cider in 2024 as in 2023."
+    },
+    {
+     "id": "C",
+     "text": "The price of strong cider rose by more than the price of other cider in 2024."
+    },
+    {
+     "id": "D",
+     "text": "Fewer liters of strong cider were sold in 2024 than in 2023."
+    },
+    {
+     "id": "E",
+     "text": "Most of the cider sold in 2024 was not strong."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "If more liters brought in the same tax, the average tax on a liter must have fallen.",
+    "trap": "A is a natural guess, but the same figures could come from different buyers.",
+    "full": "Suppose that the liters of strong cider had stayed the same or grown. With more liters in all, the tax would then have risen. It did not, so the liters of strong cider fell.",
+    "per_choice": {
+     "A": "The people who bought cider in 2024 could be different people.",
+     "B": "The same tax does not mean the same spending.",
+     "C": "Prices are not mentioned.",
+     "E": "Strong cider could have fallen from 90 percent of sales to 80 percent."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-orange-smell",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "strengthen",
+   "skills": [
+    "cross the two conditions"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In an experiment, everyone learned a list of words in a room that smelled of oranges. The next day, half of them were tested in the same room and half in a room without the smell. Those tested with the smell recalled more words. The researchers concluded that people recall more when the smell at the test is the same as when they learned, and not that the smell of oranges makes people more alert.\n\nWhich of the following, if true, most supports the researchers' conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "None of the words on the list had anything to do with oranges, with other fruit or with smells."
+    },
+    {
+     "id": "B",
+     "text": "People who were tested a week later recalled fewer words than people who were tested the next day."
+    },
+    {
+     "id": "C",
+     "text": "People who were tested in the room with the smell said that they felt more awake than the others did."
+    },
+    {
+     "id": "D",
+     "text": "People who learned a list of numbers instead of words also recalled more of it when tested with the smell."
+    },
+    {
+     "id": "E",
+     "text": "People who learned the list in a room without the smell recalled fewer words when they were tested with it than without it."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "If the smell itself helped, it would help people who had learned without it too.",
+    "trap": "D shows that the effect is not only about words, but it fits both explanations.",
+    "full": "For people who learned without the smell, a test without it is the matching one. They did better there, so the match counts and the smell alone does not help.",
+    "per_choice": {
+     "A": "This rules out hints from the smell, but it does not decide between a match and alertness.",
+     "B": "Forgetting over time has nothing to do with the smell.",
+     "C": "This supports the other explanation.",
+     "D": "Greater alertness would help with numbers as well."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-copper-mines",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_inference",
+   "subtype": "explain",
+   "skills": [
+    "what must the owners reach?"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "When the price of a good falls, those who make it usually make less of it. The copper mines of Tarsa do the opposite: in years when the world price of copper falls, they dig up and sell more. The owners are not acting against their own interest, however, because ____.\n\nWhich of the following most logically completes the passage?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "they lose the right to run a mine in any year in which it does not bring in a fixed sum"
+    },
+    {
+     "id": "B",
+     "text": "the cost of digging up each ton of copper in Tarsa rises as more copper is dug up"
+    },
+    {
+     "id": "C",
+     "text": "copper that has been dug up can be stored for many years without losing any of its value"
+    },
+    {
+     "id": "D",
+     "text": "the world price of copper has always risen again within a few years of a fall"
+    },
+    {
+     "id": "E",
+     "text": "mines in most other countries dig up less copper in years when the world price falls"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Look for something that makes the owners need more tons when each ton brings in less.",
+    "trap": "E may leave room in the market, but it does not say why selling more at a low price would serve the owners.",
+    "full": "If a mine must bring in a fixed sum to stay open, a lower price means that it has to sell more tons to reach the sum. Selling more is then in the owners' interest.",
+    "per_choice": {
+     "B": "Rising costs would be a reason to dig up less when the price is low.",
+     "C": "If copper can be stored, the owners could wait for a better price.",
+     "D": "If the price will rise again, it would be better to wait.",
+     "E": "What other mines do gives the owners no reason to sell more at a low price."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-ringed-swifts",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_inference",
+   "subtype": "inference",
+   "skills": [
+    "not seen is not the same as dead"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Each summer, biologists at Lorne put numbered rings on the legs of young swifts and adult swifts. Of the adults, 80 percent are seen at Lorne again, but of the young birds only 20 percent are. Adult swifts return to the same nesting place year after year, while most young swifts that survive settle far from the place where they hatched.\n\nThe statements above most strongly support which of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Fewer swifts nest at Lorne now than when the biologists began to ring them."
+    },
+    {
+     "id": "B",
+     "text": "Most of the adult swifts that nest at Lorne hatched in other places."
+    },
+    {
+     "id": "C",
+     "text": "More than 20 percent of the young swifts ringed at Lorne survive to settle somewhere."
+    },
+    {
+     "id": "D",
+     "text": "Of the adult swifts ringed at Lorne, 20 percent settle in another nesting place."
+    },
+    {
+     "id": "E",
+     "text": "Young swifts are as likely as adult swifts to survive from one summer to the next."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Count the survivors who come back and then add those who settle elsewhere.",
+    "trap": "E goes too far: more young birds survive than are seen, but perhaps not as many as adults.",
+    "full": "The 20 percent seen at Lorne have survived, and most survivors settle elsewhere. So the survivors must be more than the 20 percent who are seen.",
+    "per_choice": {
+     "A": "No numbers from earlier years are given.",
+     "B": "Where the adults at Lorne hatched is not stated.",
+     "D": "Adults return to the same place, so those not seen have more likely died.",
+     "E": "Nothing shows that young birds and adults survive equally well."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-paid-courses",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "weaken",
+   "skills": [
+    "what are people now finishing?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The Lumen company used to pay for any course that an employee signed up for, and only 30 percent of the courses were finished. Two years ago it began to pay only for courses that are finished, and the share rose to 85 percent. As employees sign up for as many courses as before, the change must have led them to learn more from courses than they used to.\n\nWhich of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most of Lumen's rivals pay for courses whether or not their employees finish them."
+    },
+    {
+     "id": "B",
+     "text": "Under the new rule, employees must pay for a course themselves and then wait several weeks to be paid back."
+    },
+    {
+     "id": "C",
+     "text": "Some employees finish a course and never ask the company for the money."
+    },
+    {
+     "id": "D",
+     "text": "Since the change, employees have mostly chosen courses that take a few hours instead of several weeks."
+    },
+    {
+     "id": "E",
+     "text": "The company spends about as much on courses now as it did before the change."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "More courses finished means more learned only if the courses are of the same kind.",
+    "trap": "B sounds like a drawback, but employees sign up as often as before in spite of it.",
+    "full": "If people now pick courses of a few hours, they may finish nearly all of them and still learn less than they did from part of a long one.",
+    "per_choice": {
+     "A": "What rivals do has no effect on what Lumen's employees learn.",
+     "B": "The number of courses that employees sign up for has not changed, so this has not held them back.",
+     "C": "The courses are finished either way.",
+     "E": "What the company spends does not show how much people learn."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-lost-catalog",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "strengthen",
+   "skills": [
+    "what should a list of holdings show?"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A catalog that was written in 1402 for the abbey library at Osmund lists 300 books. Only 40 of them are in the library today, and no record says what became of the others. One scholar argues that most of the others were never there: the catalog was a list of the books that the abbey wanted and not of those that it had.\n\nWhich of the following, if true, most strengthens the scholar's position?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "In 1450 the abbey sold some of its land and some of its books in order to repair the roof of its church."
+    },
+    {
+     "id": "B",
+     "text": "The monk who wrote the catalog had himself copied several of the books that are in the library today."
+    },
+    {
+     "id": "C",
+     "text": "The catalog does not say on which shelf any of the books stood, although every later catalog of the library does."
+    },
+    {
+     "id": "D",
+     "text": "The next catalog of the library, written in 1520, lists more than twice as many books as the catalog of 1402."
+    },
+    {
+     "id": "E",
+     "text": "Half of the books listed in the catalog cannot be found today in the library of any other abbey."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Ask what a list of books on the shelves would have that a list of wishes would not.",
+    "trap": "E suggests that many of the books are lost, but books that the abbey owned can be lost too.",
+    "full": "A catalog of books that are in a library helps people find them. The lack of any shelf, which later catalogs give, suggests that these books were not on the shelves.",
+    "per_choice": {
+     "A": "A sale would explain how the abbey lost books that it did own, which weakens the scholar's position.",
+     "B": "This is about books that the library did have.",
+     "D": "The library may have grown, whatever kind of list the first catalog was.",
+     "E": "Books may vanish everywhere, whether or not Osmund once had them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-deleted-reviews",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "assumption",
+   "skills": [
+    "did anything else move the average?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In May a travel website deleted all reviews by people who could not show that they had stayed at the hotel they reviewed. That month the average rating of the Hotel Brine fell from 4.6 to 3.9. Clearly, many of the deleted reviews had been written to make the hotel look better than it is.\n\nWhich of the following is an assumption on which the argument depends?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "People who read reviews on the website can seldom tell which ones are false."
+    },
+    {
+     "id": "B",
+     "text": "The average ratings of the other hotels on the website did not fall by as much in May as that of the Hotel Brine."
+    },
+    {
+     "id": "C",
+     "text": "Most of the deleted reviews of the hotel had been written by people who work there."
+    },
+    {
+     "id": "D",
+     "text": "The fall was not caused mainly by poor ratings that guests gave the hotel during May."
+    },
+    {
+     "id": "E",
+     "text": "More people had reviewed the hotel without staying there than after staying there."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The average depends on which reviews were taken away and on which were added.",
+    "trap": "C names likely culprits, but friends or paid writers could have done it just as well.",
+    "full": "If new and poor ratings from guests in May brought the average down, the deleted reviews may have been fair. The argument needs that not to be the main cause.",
+    "per_choice": {
+     "A": "Whether readers were fooled does not matter to why the reviews were written.",
+     "B": "Other hotels may have had even more false praise without changing the case against this one.",
+     "C": "The writers need not have been employees.",
+     "E": "A smaller number of very high ratings could still raise an average."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-kestrel-boxes",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "weaken",
+   "skills": [
+    "true of some, not of all at once"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Starlings eat ripening grapes. Some vineyards in the Aube valley have put up nest boxes for kestrels, which frighten starlings away, and lose about 3 percent of their grapes to starlings. The valley's other vineyards, which are otherwise similar, lose about 8 percent. If every vineyard in the valley put up boxes, therefore, the valley as a whole would lose only about 3 percent of its grapes to starlings.\n\nWhich of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Starlings that are driven away from one vineyard in the valley usually feed at another nearby."
+    },
+    {
+     "id": "B",
+     "text": "Kestrels also hunt mice, which do as much harm to the vines in the valley as starlings do."
+    },
+    {
+     "id": "C",
+     "text": "A nest box costs a vineyard about as much as the grapes that starlings eat there in one year."
+    },
+    {
+     "id": "D",
+     "text": "In most years kestrels nest in fewer than half of the boxes that have been put up."
+    },
+    {
+     "id": "E",
+     "text": "Some vineyards in the valley without boxes hang up strips of shiny foil to keep starlings away."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Ask where the starlings go when only some of the vineyards have boxes.",
+    "trap": "D makes the boxes look less useful, but the 3 percent was reached with that many of them empty.",
+    "full": "If the birds only move next door, the boxes shift much of the loss and do not prevent it. Part of the 8 percent is then caused by the boxes themselves, and with boxes everywhere the birds would have no better place to go.",
+    "per_choice": {
+     "B": "Help with mice does not affect the losses to starlings.",
+     "C": "The argument is about how many grapes are lost, not about whether the boxes are worth their price.",
+     "D": "The vineyards with boxes lost only 3 percent even though many boxes were empty.",
+     "E": "The other vineyards still lose 8 percent, with foil or without."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-same-prices",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_inference",
+   "subtype": "inference",
+   "skills": [
+    "an average can move by itself"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The Hadley store sold the same goods in 2024 as in 2023, and it did not change the price of any of them. Yet the average amount of money that it took in for each item sold was higher in 2024 than in 2023.\n\nIf the statements above are true, which of the following must also be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The store sold more items in 2024 than in 2023."
+    },
+    {
+     "id": "B",
+     "text": "The store took in more money in all in 2024 than in 2023."
+    },
+    {
+     "id": "C",
+     "text": "The average customer of the store spent more in 2024 than in 2023."
+    },
+    {
+     "id": "D",
+     "text": "The store sold more of its most expensive item in 2024 than in 2023."
+    },
+    {
+     "id": "E",
+     "text": "Some of the store's goods made up a larger share of the items sold in 2024 than in 2023."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "No price changed, so ask what else goes into an average price per item.",
+    "trap": "D is one way to raise the average, but selling fewer of the cheapest items would do it too.",
+    "full": "With fixed prices, the average for each item can change only if the mix changes. So some goods must have gained a larger share and others a smaller one.",
+    "per_choice": {
+     "A": "Fewer items could have been sold at a higher average.",
+     "B": "If far fewer items were sold, the total could have fallen.",
+     "C": "Customers could have bought fewer items each.",
+     "D": "The mix could have changed among the cheaper goods only."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-saving-default",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "evaluate",
+   "skills": [
+    "who saves less than before?"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Employees of the Ulmer company used to have to sign up if they wanted to put part of their pay into its savings plan, and 45 percent did so. Since last year new employees have been signed up when they are hired, at 3 percent of their pay, unless they object. Of those hired since then, 90 percent are in the plan. The change will clearly lead new employees to put more money into the plan, in all, than they would have under the old rule.\n\nWhich of the following would it be most useful to know in order to evaluate the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "What reason was given by the employees who objected to being signed up under the new rule"
+    },
+    {
+     "id": "B",
+     "text": "What the company does with the money that employees put into the plan"
+    },
+    {
+     "id": "C",
+     "text": "What part of the pay of employees at other companies goes into savings plans"
+    },
+    {
+     "id": "D",
+     "text": "What part of their pay people who signed up under the old rule put into the plan"
+    },
+    {
+     "id": "E",
+     "text": "What the average pay of the company's employees was in the year before the change"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The total is the number of savers times what each one saves, and for the old rule the argument gives only the first.",
+    "trap": "E sounds useful for the sum, but the pay of new employees is the same under either rule.",
+    "full": "If people who chose to join put in 10 percent, then, with similar pay, 45 percent of employees saving 10 percent put in more than 90 percent saving 3. If they chose 3 percent too, the new rule doubles the total.",
+    "per_choice": {
+     "A": "Their reasons do not change how much money goes in.",
+     "B": "What happens to the money later does not affect how much goes in.",
+     "C": "Other companies do not show what the new rule does at Ulmer.",
+     "E": "Pay would be the same with either rule, so it does not decide which rule brings in more."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-drought-wheat",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_inference",
+   "subtype": "explain",
+   "skills": [
+    "where did the wheat come from?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Because of a drought, wheat farmers in Orlan harvested 20 percent less wheat last year than in the year before. The average price that they received for a ton of wheat was the same in both years. Yet they took in more money from selling wheat last year than in the year before.\n\nWhich of the following, if true, most helps to explain the facts described above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "In the year of the drought, the wheat harvest was also poor in neighboring countries."
+    },
+    {
+     "id": "B",
+     "text": "In the year of the drought, the wheat harvested in Orlan was of unusually good quality."
+    },
+    {
+     "id": "C",
+     "text": "In the year of the drought, farmers in Orlan spent less than usual on fertilizer."
+    },
+    {
+     "id": "D",
+     "text": "In the year before the drought, farmers in Orlan had planted less wheat than usual."
+    },
+    {
+     "id": "E",
+     "text": "In the year before the drought, much of the harvest was stored and not sold."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "At the same price, more income means that more tons were sold, even though fewer were grown.",
+    "trap": "B would normally mean a better price, but the price per ton did not change.",
+    "full": "Wheat stored after one harvest can be sold after the next. Farmers could then sell more than they harvested last year.",
+    "per_choice": {
+     "A": "A shortage abroad might have raised the price, but the price was the same.",
+     "B": "Better wheat did not bring a better price.",
+     "C": "Lower costs raise profit but not the money taken in.",
+     "D": "The harvest before the drought was still larger, however much was planted."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-fog-nets",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "evaluate",
+   "skills": [
+    "is the new place like the old one?"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the hills of Taral, fog gathers only at heights of 700 to 900 meters. The village of Chala, at 800 meters, collects water from the fog with large nets, and each square meter of net yields 5 liters of water a day on average. Another village in the hills, Alto, wants 3,000 liters of water a day from nets like these. To get it, Alto needs to put up only 600 square meters of net in the village.\n\nWhich of the following would it be most useful to know in order to evaluate the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "How many square meters of net there are in Chala"
+    },
+    {
+     "id": "B",
+     "text": "How much rain falls in Alto in a year"
+    },
+    {
+     "id": "C",
+     "text": "How many people live in Chala"
+    },
+    {
+     "id": "D",
+     "text": "How high above the sea Alto lies"
+    },
+    {
+     "id": "E",
+     "text": "How long the nets in Chala have been in use"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The figure of 5 liters comes from a village inside the band of fog, so ask whether Alto is inside it too.",
+    "trap": "A sounds useful for the sum, but the yield is already given for one square meter.",
+    "full": "If Alto lies at about 800 meters, it may well get the same yield as Chala. If it lies at 500 meters, it has no fog, and the nets would collect nothing.",
+    "per_choice": {
+     "A": "The yield is given for each square meter, so the size of Chala's nets does not matter.",
+     "B": "The village needs 3,000 liters from the nets, whatever rain brings.",
+     "C": "The number of people in Chala does not affect what a net collects.",
+     "E": "How long Chala's nets have been in use does not show what nets would yield in Alto."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-taxi-fares",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_inference",
+   "subtype": "inference",
+   "skills": [
+    "what connects the two averages?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the city of Moreno, the average amount that passengers paid for each taxi trip was lower in 2024 than in 2023. The average amount that they paid for each kilometer of these trips, however, was higher in 2024 than in 2023.\n\nWhich of the following can properly be concluded from the statements above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Taxis in Moreno charge a fixed amount at the start of each trip."
+    },
+    {
+     "id": "B",
+     "text": "Passengers in Moreno chose taxis for short trips because the price per kilometer had risen."
+    },
+    {
+     "id": "C",
+     "text": "Passengers in Moreno made fewer taxi trips in 2024 than in 2023."
+    },
+    {
+     "id": "D",
+     "text": "Taxi drivers in Moreno earned less from fares in 2024 than in 2023."
+    },
+    {
+     "id": "E",
+     "text": "On average, a taxi trip in Moreno covered fewer kilometers in 2024 than in 2023."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "The average price of a trip is the average price of a kilometer times the average number of kilometers in a trip.",
+    "trap": "B offers a likely story, but the statements do not say why trips changed.",
+    "full": "If the average kilometer cost more and the average trip still cost less, the average trip must have had fewer kilometers.",
+    "per_choice": {
+     "A": "A fixed charge might explain the figures, but shorter trips could come with other price changes too.",
+     "B": "The cause of the change is not given.",
+     "C": "Averages per trip do not show how many trips there were.",
+     "D": "Total income depends on the number of trips, which is not given."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-price-trial",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "evaluate",
+   "skills": [
+    "does the effect last?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "For one week an online shop that sells coffee showed a price of \\$20 a bag to half of its visitors, chosen at random, and a price of \\$25 to the other half. The two groups bought the same number of bags. The owner concludes that if she charges everyone \\$25, the shop will earn more over the coming year than it would at \\$20.\n\nWhich of the following would it be most useful to know in order to evaluate the owner's conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Whether visitors to the shop buy more coffee in winter than they do in summer"
+    },
+    {
+     "id": "B",
+     "text": "Whether those who paid \\$25 came back to buy again as often as those who paid \\$20"
+    },
+    {
+     "id": "C",
+     "text": "Whether the owner had chosen \\$20 as the price before the week of the trial"
+    },
+    {
+     "id": "D",
+     "text": "Whether more people than usual visited the shop during the week of the trial"
+    },
+    {
+     "id": "E",
+     "text": "Whether some of the visitors in each group looked at the price and left without buying"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The trial lasted a week and the conclusion is about a year, so ask what a week cannot show.",
+    "trap": "E is surely true of any shop, and the number of bags already shows how much was sold at each price.",
+    "full": "A single purchase does not show whether buyers were content with the price. If those who paid \\$25 do not return, the shop would lose sales over a year.",
+    "per_choice": {
+     "A": "The seasons would affect sales at either price.",
+     "C": "What the price was before does not affect how buyers respond to \\$25.",
+     "D": "More visitors would have added to both groups alike.",
+     "E": "The two groups bought equally, whoever left."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-desk-interpreter",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "assumption",
+   "skills": [
+    "same rate, same result?"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At the front desk of Halle Hospital, interpreters now help patients who do not speak the local language. The hospital plans to use a phone app in their place. In a test with patients of the hospital, the app translated 95 percent of sentences correctly, the same share as the interpreters. With the app, therefore, misunderstandings at the desk will be no more common than they are now.\n\nWhich of the following is an assumption on which the argument depends?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The interpreters at the desk have no duties other than translating for patients."
+    },
+    {
+     "id": "B",
+     "text": "The app will translate more than 95 percent of sentences correctly as it is improved."
+    },
+    {
+     "id": "C",
+     "text": "The interpreters are not much better than the app at noticing and correcting their own mistakes."
+    },
+    {
+     "id": "D",
+     "text": "The app will cost the hospital less than it now pays the interpreters at the desk."
+    },
+    {
+     "id": "E",
+     "text": "Patients who use the app at the desk will not mind that there is no longer an interpreter there to help them."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The rate of wrong sentences is the same, so ask when a wrong sentence turns into a misunderstanding.",
+    "trap": "A would matter to whether the plan is wise, but the conclusion is only about misunderstandings.",
+    "full": "A mistake that is noticed and put right does not leave a misunderstanding. If interpreters catch most of their mistakes and the app does not, the same rate of mistakes would leave more misunderstandings.",
+    "per_choice": {
+     "A": "Other duties do not affect how well patients are understood.",
+     "B": "The conclusion needs the app to be as good as now, not better later.",
+     "D": "Cost has nothing to do with misunderstandings.",
+     "E": "Patients may miss the interpreter and still be understood."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-turbine-bats",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "weaken",
+   "skills": [
+    "are they still being counted?"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Each morning, workers count the dead bats beneath the turbines of the Gorse Hill wind farm. They now find only half as many as they did five years ago, although the farm has the same number of turbines and as many bats fly over it as before. The turbines must be killing fewer bats.\n\nWhich of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The turbines now run for more hours each night than they did five years ago."
+    },
+    {
+     "id": "B",
+     "text": "Foxes have lately begun to search the ground beneath the turbines at dawn."
+    },
+    {
+     "id": "C",
+     "text": "The workers walk the same paths at the same time of day as they did five years ago."
+    },
+    {
+     "id": "D",
+     "text": "At other wind farms, turbines kill more birds than bats."
+    },
+    {
+     "id": "E",
+     "text": "Nearly all the dead bats that are found belong to only two kinds."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The count shows bats found, not bats killed.",
+    "trap": "A is about danger to bats, but longer hours should mean more dead bats, so it leaves the fall unexplained.",
+    "full": "Foxes that come at dawn can carry off dead bats before the workers arrive. The count would then fall even if as many bats were killed.",
+    "per_choice": {
+     "A": "Longer hours should mean more dead bats, so the fall would remain unexplained.",
+     "C": "This makes the two counts easier to compare, which helps the argument.",
+     "D": "Other farms and birds have no bearing on the change at Gorse Hill.",
+     "E": "Which kinds are killed does not affect the total."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-canal-tolls",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_inference",
+   "subtype": "boldface",
+   "skills": [
+    "who says it, and does the writer agree?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Historians have long held that the Lenne canal failed because the railway took its cargo. **By the time the railway opened, in 1846, the canal had already been losing cargo for ten years.** What changed in 1836 was the toll, which the canal's owners doubled in that year. **The owners, then, did more harm to the canal than the railway did.** The railway merely finished what they had begun.\n\nIn the argument above, what are the roles of the two parts in bold?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The first is evidence against a common view, and the second is the writer's own view."
+    },
+    {
+     "id": "B",
+     "text": "The first is the writer's own view, and the second is evidence in favor of it."
+    },
+    {
+     "id": "C",
+     "text": "The first is evidence for a common view, and the second is a result of accepting it."
+    },
+    {
+     "id": "D",
+     "text": "The first is evidence against a common view, and the second is a view that the writer rejects."
+    },
+    {
+     "id": "E",
+     "text": "The first is a view that the writer rejects, and the second is evidence against it."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Ask of each part whether it is a fact or a conclusion, and whose side it is on.",
+    "trap": "D gets the first part right, but the last sentence shows that the writer agrees with the second.",
+    "full": "Cargo was falling before the railway came, which counts against the historians' explanation. From that and the toll, the writer concludes that the owners did more harm.",
+    "per_choice": {
+     "B": "The order is the other way round: the fact comes first and the view second.",
+     "C": "The first part speaks against the historians' view, not for it.",
+     "D": "The writer's last sentence repeats the second part in other words, so it is not rejected.",
+     "E": "The first part is a fact that the writer uses, and the second is a conclusion."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-merchant-letters",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "weaken",
+   "skills": [
+    "another reason for the same trace"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Hundreds of letters survive from the merchants of Port Astor to their partners abroad. The number falls sharply after 1780, although nothing suggests that letters from later years were more likely to be lost. The town's foreign trade must therefore have shrunk after 1780.\n\nWhich of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "After 1780 the merchants usually sent two copies of each letter, in case one was lost at sea."
+    },
+    {
+     "id": "B",
+     "text": "Merchants in the rival port of Lisle wrote more letters to partners abroad after 1780 than they had in the years before."
+    },
+    {
+     "id": "C",
+     "text": "A fire in 1790 destroyed a house in which many of the letters written before 1780 had been kept."
+    },
+    {
+     "id": "D",
+     "text": "Harbor records show that fewer foreign ships called at Port Astor in the 1790s than in the 1770s."
+    },
+    {
+     "id": "E",
+     "text": "In 1780 most of the merchants' foreign partners sent agents to live in Port Astor."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Letters stand for trade only if the merchants still needed letters in order to trade.",
+    "trap": "D is about the same town and the same years, but it supports the claim that trade shrank.",
+    "full": "Merchants who could speak to their partners' agents in the town had less need to write abroad. Letters could then fall while trade stayed the same or grew.",
+    "per_choice": {
+     "A": "Two copies of each letter would raise the number after 1780, so the fall becomes more striking.",
+     "B": "What happened in Lisle does not show that trade held up in Port Astor. It may even have moved to Lisle.",
+     "C": "If many early letters were lost, there were even more of them at first, so the real fall was larger still.",
+     "D": "Fewer foreign ships would fit a fall in trade."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-lighthouse-wrecks",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_inference",
+   "subtype": "explain",
+   "skills": [
+    "how do people respond to safety?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In 1860 a lighthouse was built on the rocky Fell coast. In the twenty years that followed, more ships were wrecked there at night than in the twenty years before, although no more ships passed the coast than before and the light never failed.\n\nWhich of the following, if true, most helps to explain the facts described above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "After 1860, about as many ships were wrecked on the Fell coast by day as had been before."
+    },
+    {
+     "id": "B",
+     "text": "Until 1860, there had been no lighthouse within 100 kilometers of the Fell coast."
+    },
+    {
+     "id": "C",
+     "text": "After 1860, most of the ships that were wrecked on the Fell coast had been driven onto the rocks by storms."
+    },
+    {
+     "id": "D",
+     "text": "Until 1860, most captains had kept at least 20 kilometers away from the Fell coast at night."
+    },
+    {
+     "id": "E",
+     "text": "After 1860, most of the ships that passed the Fell coast carried more cargo than earlier ships had."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "More wrecks among the same number of ships means that something made the ships' behavior or the sea more dangerous.",
+    "trap": "C gives a cause for the later wrecks, but it does not say why there were more of them than before.",
+    "full": "If captains had once stayed far from the rocks at night, the light may have led them to sail close to the coast. The new danger could outweigh the help that the light gave.",
+    "per_choice": {
+     "A": "Wrecks by day do not explain a change at night.",
+     "B": "This makes the new light more valuable, so more wrecks are even harder to understand.",
+     "C": "Storms explain the wrecks after 1860 but not why there were more than before.",
+     "E": "What ships carry does not explain why more of them were wrecked."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-rug-exports",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "weaken",
+   "skills": [
+    "check the unit of measure"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Belmar's rugs are sold abroad at prices set in dollars, which have not changed for years. Last year the amount that Belmar earned from rugs sold abroad, measured in its own currency, the lira, rose by 30 percent. Foreign demand for the rugs must therefore be growing.\n\nWhich of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The price of wool, most of which Belmar imports, rose by more than 30 percent last year."
+    },
+    {
+     "id": "B",
+     "text": "Nearly all of the rugs that Belmar sells abroad go to only three countries."
+    },
+    {
+     "id": "C",
+     "text": "The lira lost a third of its value against the dollar last year."
+    },
+    {
+     "id": "D",
+     "text": "Rug sales within Belmar rose by less than 10 percent last year, measured in lira."
+    },
+    {
+     "id": "E",
+     "text": "Rugs made up a smaller share of all that Belmar sold abroad last year than in the year before."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The dollar price is fixed, so lira earnings can rise because of more rugs or because of a cheaper lira.",
+    "trap": "E makes rugs look less important, but other goods may simply have grown faster.",
+    "full": "If a dollar buys half as many lira again, the same number of rugs brings in half as many lira again. A rise of only 30 percent would then mean that fewer rugs were sold.",
+    "per_choice": {
+     "A": "Dearer wool affects what the makers keep, not how many rugs foreigners buy.",
+     "B": "Demand can grow in three countries as well as in thirty.",
+     "D": "Sales at home are not foreign demand.",
+     "E": "A smaller share is possible even if rug sales grew, as long as other sales grew more."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-quay-parking",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "strengthen",
+   "skills": [
+    "who is in the spaces?"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Parking on Quay Street is free, and the spaces are nearly always full. The shops there oppose a plan to charge for parking, because they fear that they will lose customers. But the charge would probably bring the shops more customers.\n\nWhich of the following, if true, most strengthens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most of the cars on Quay Street by day belong to people who work in nearby offices."
+    },
+    {
+     "id": "B",
+     "text": "A garage two streets away charges for parking and is seldom more than half full."
+    },
+    {
+     "id": "C",
+     "text": "Money from the charge would be used to repair the sidewalks on Quay Street."
+    },
+    {
+     "id": "D",
+     "text": "Drivers in other parts of the city already pay to park on the street."
+    },
+    {
+     "id": "E",
+     "text": "Many of the shops' customers come to Quay Street by bus or on foot, even in winter."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "A charge can bring in more customers if it frees spaces that they would use.",
+    "trap": "E suggests that the charge would do little harm, but it gives no reason to expect more customers.",
+    "full": "If office workers fill the spaces all day, a charge would push many of them elsewhere. Shoppers who now find no space could then park.",
+    "per_choice": {
+     "B": "Drivers seem to avoid paying, which supports the shops' fear.",
+     "C": "Repairs may be welcome, but nothing says that sidewalks keep customers away.",
+     "D": "That others pay does not show what a charge would do for these shops.",
+     "E": "Customers who do not drive would be neither lost nor gained."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-marsh-dam",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "assumption",
+   "skills": [
+    "will the cause still reach the place?"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The salt marsh in Teal Bay has shrunk ever since a dam was built on the river that flows into the bay. The marsh used to be built up by mud from the river, and the dam now holds the mud back. The dam will be taken down next year, and the river will then carry as much mud as it once did. So the marsh will soon stop shrinking.\n\nWhich of the following is an assumption on which the argument depends?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The dam is no longer needed to make electricity or to store water."
+    },
+    {
+     "id": "B",
+     "text": "Taking down the dam costs less than bringing mud to the marsh by truck."
+    },
+    {
+     "id": "C",
+     "text": "The marsh had never shrunk in any year before the dam was built."
+    },
+    {
+     "id": "D",
+     "text": "Nothing but mud from the river can keep a salt marsh from shrinking."
+    },
+    {
+     "id": "E",
+     "text": "The river's mouth has not moved so far from the marsh that its mud would no longer settle there."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Follow the mud from the river to the marsh and ask what has to be true at each step.",
+    "trap": "D is stronger than the argument needs: other things could help a marsh too, and the river's mud would still save this one.",
+    "full": "If the river now meets the bay far from the marsh, its mud will settle somewhere else and the marsh will go on shrinking. The argument must assume that this has not happened.",
+    "per_choice": {
+     "A": "The dam will be taken down, whether or not it is still needed.",
+     "B": "The argument does not compare costs.",
+     "C": "The marsh may have shrunk in a bad year now and then and still have grown over time.",
+     "D": "Mud has to be enough to save the marsh, but it need not be the only thing that could."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-reed-blades",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "strengthen",
+   "skills": [
+    "read what both causes share"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Small stone blades found in the Orrin cave have a gloss along one edge and nowhere else. The gloss contains silica, a mineral that is found in reeds. It is also found in sand, which the people of the cave rubbed into hides before they cut them. The gloss could therefore have come from cutting reeds or from cutting hides. One archaeologist argues that it came from cutting reeds.\n\nWhich of the following, if true, most strengthens the archaeologist's position?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Pieces of basket were found in more parts of the cave than pieces of leather."
+    },
+    {
+     "id": "B",
+     "text": "Hides are tougher than reeds and make a stone blade blunt after a much smaller number of cuts."
+    },
+    {
+     "id": "C",
+     "text": "The reeds in the baskets that were found in the cave were all cut to the same length with something sharp."
+    },
+    {
+     "id": "D",
+     "text": "Reeds of the kind that grow near the cave contain silica, while hides without sand on them contain none."
+    },
+    {
+     "id": "E",
+     "text": "A blade that is used on hides rubbed with sand becomes smooth on its sides as well as along its edge."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Silica fits both causes, so use the other fact about the gloss: where it is.",
+    "trap": "D seems to point to reeds, but these hides did have sand on them, so silica could have come from either.",
+    "full": "The gloss is only along the edge. If work on hides would have made the sides smooth too, these blades were probably not used on hides, and that leaves reeds.",
+    "per_choice": {
+     "A": "How common baskets were does not show how these blades were used.",
+     "B": "A blunt edge is not a glossy one, so this does not say what made the gloss.",
+     "C": "Reeds were certainly cut, but perhaps with other tools.",
+     "D": "The hides were rubbed with sand, so silica does not decide the matter."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-hail-nets",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "weaken",
+   "skills": [
+    "look for a cost that was left out"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Apple growers in Penhale lose on average 6 percent of the value of their crop to hail each year. A net over the trees prevents the loss entirely, and its price, spread over the years that it lasts, comes to 4 percent of the value of the crop a year. A Penhale grower who buys nets can therefore expect to come out ahead.\n\nWhich of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Apples grown under a net ripen later than others and reach the market after prices have begun to fall."
+    },
+    {
+     "id": "B",
+     "text": "In some years no hail falls anywhere in Penhale."
+    },
+    {
+     "id": "C",
+     "text": "A net wears out and has to be replaced after about ten years."
+    },
+    {
+     "id": "D",
+     "text": "Spring frost, against which nets give no protection, costs growers in Penhale more than hail does in most years."
+    },
+    {
+     "id": "E",
+     "text": "Growers who insure their crop against hail pay more for the insurance than they would for nets."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The argument sets one gain against one cost, so look for a second cost that the 4 percent does not include.",
+    "trap": "C sounds like an extra cost, but the 4 percent already spreads the price over the life of the net.",
+    "full": "The grower gains 6 percent and pays 4. If fruit under a net also sells for less, the 2 percent that is left may disappear.",
+    "per_choice": {
+     "B": "The 6 percent is an average, so years without hail are already counted.",
+     "C": "The yearly figure of 4 percent already allows for replacing the net.",
+     "D": "Frost does the same harm with nets or without them, so it does not change the comparison.",
+     "E": "This makes insurance look worse, not nets."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-bookstore-closing",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_inference",
+   "subtype": "explain",
+   "skills": [
+    "what else did the store bring?"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The town of Pell had one bookstore and one public library. When the bookstore closed, many people expected the library to lend more books. Instead, the number of books that it lent fell by a tenth, although it had the same hours and as many new books as before.\n\nWhich of the following, if true, most helps to explain the facts described above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The store had sold as many magazines and cards as it had books."
+    },
+    {
+     "id": "B",
+     "text": "The store had sold many books of a kind that the library does not lend, such as schoolbooks."
+    },
+    {
+     "id": "C",
+     "text": "The library is next door to where the store was, a long walk from the rest of the town."
+    },
+    {
+     "id": "D",
+     "text": "The library is open for more hours each week than the store had been."
+    },
+    {
+     "id": "E",
+     "text": "The library had always bought its new books from a firm in another town and not from the store."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The fall suggests that the store had somehow been sending people to the library.",
+    "trap": "B explains why the library did not gain much, but not why it lost.",
+    "full": "People who walked out to the store could stop at the library next door. With the store gone, there was less reason to make the long walk, so fewer people came to borrow books.",
+    "per_choice": {
+     "A": "What else the store sold does not explain why the library lent less.",
+     "B": "Buyers of schoolbooks were never likely to borrow them, so losing the store would not make the library lend less.",
+     "D": "The library's hours did not change.",
+     "E": "This shows that the library's supply was not affected, which leaves the fall unexplained."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-bottle-returns",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_inference",
+   "subtype": "inference",
+   "skills": [
+    "two parts of one total"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the country of Tessel, every glass bottle that is sold is either returned to a shop or thrown away in the same year. In every year, millions of bottles are returned and millions are thrown away. From 2020 to 2024 the number of bottles sold rose by 10 percent, and the number returned rose by 5 percent.\n\nIf the statements above are true, which of the following must also be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The number of bottles thrown away rose by exactly 5 percent from 2020 to 2024."
+    },
+    {
+     "id": "B",
+     "text": "A larger share of bottles was returned in 2024 than in 2020."
+    },
+    {
+     "id": "C",
+     "text": "More bottles were thrown away than were returned in 2024."
+    },
+    {
+     "id": "D",
+     "text": "The number of bottles thrown away rose by more than 10 percent from 2020 to 2024."
+    },
+    {
+     "id": "E",
+     "text": "The number of bottles returned to shops began to fall at some time after 2020."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "If one part of a total grows more slowly than the total, the other part must grow faster than the total.",
+    "trap": "A subtracts one percent from the other, but the two percents are taken of different numbers.",
+    "full": "Try 100 bottles sold in 2020, of which 60 are returned and 40 thrown away. In 2024, 110 are sold and 63 returned, so 47 are thrown away, a rise of 17.5 percent. With any other split the rise is still more than 10 percent.",
+    "per_choice": {
+     "A": "With 60 returned of 100, the rise is 17.5 percent.",
+     "B": "Returns grew more slowly than sales, so their share fell.",
+     "C": "In the example, 63 are returned and only 47 thrown away.",
+     "E": "The number returned rose over the period, and nothing says that it fell in any year."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-five-year-warranty",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "weaken",
+   "skills": [
+    "will the rate stay the same?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The Corvid company repairs any washing machine free of charge during the first year after it is sold. These repairs cost the company an average of \\$4 for each machine sold. Corvid is now considering free repairs for five years. Since that is five times as long, the company can expect the new promise to cost it no more than about \\$20 for each machine sold.\n\nWhich of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Fewer than one in ten of Corvid's machines need a repair during the first year."
+    },
+    {
+     "id": "B",
+     "text": "Many buyers say that they would pay \\$20 more for a machine that came with five years of free repairs."
+    },
+    {
+     "id": "C",
+     "text": "Another maker's promise of five years of free repairs covers parts but not labor."
+    },
+    {
+     "id": "D",
+     "text": "Most repairs in the first year are to machines that were damaged on the way to the buyer."
+    },
+    {
+     "id": "E",
+     "text": "The pumps in Corvid's machines usually begin to fail after about three years of use."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Multiplying by five gives an upper limit only if the later years are no worse than the first.",
+    "trap": "D also shows that the first year is unlike the others, but in a way that would help to keep the cost below \\$20.",
+    "full": "If pumps begin to fail in the third year, years three to five will bring repairs that the first year never saw. The cost could then be well above \\$20.",
+    "per_choice": {
+     "A": "This is part of how the \\$4 came about. It does not say what happens later.",
+     "B": "Extra income is not part of the cost.",
+     "C": "What another maker covers does not change Corvid's costs.",
+     "D": "Damage on the way shows up in the first year, so later years would probably cost less, not more."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-fare-dodgers",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "flaw",
+   "skills": [
+    "a share needs a base"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Last month inspectors checked every passenger on the trams of Vell. Of the passengers without a ticket, 60 percent were under the age of 25. This shows that in Vell people under 25 are more likely than older people to ride a tram without a ticket.\n\nThe reasoning in the argument is most open to criticism because the argument",
+   "choices": [
+    {
+     "id": "A",
+     "text": "does not say whether passengers over 25 ride the trams more often in other months"
+    },
+    {
+     "id": "B",
+     "text": "does not say whether some passengers had lost a ticket they had bought"
+    },
+    {
+     "id": "C",
+     "text": "does not say why the passengers without a ticket had not bought one"
+    },
+    {
+     "id": "D",
+     "text": "does not say how many passengers without a ticket were found"
+    },
+    {
+     "id": "E",
+     "text": "does not say what share of all the passengers were under 25"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "A large share of the offenders means little until you know the group's share of everyone.",
+    "trap": "D would tell you how serious the problem is, but not which group is more likely to cause it.",
+    "full": "If 60 percent of all passengers were under 25, the two groups would be equally likely to ride without a ticket. If 80 percent were, the young would be less likely.",
+    "per_choice": {
+     "A": "The claim rests on last month's figures, and other months would not repair it.",
+     "B": "Lost tickets could occur at any age.",
+     "C": "The claim is about how often, not about why.",
+     "D": "The number of cases does not decide between the two groups."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-kiln-shift",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "assumption",
+   "skills": [
+    "output is not sales"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The kilns at the Kest pottery are in use for one shift of eight hours a day. The owner plans to add a second shift of eight hours, with as many workers as the first. That will double the number of pots that the pottery makes in a day, although it will buy no new kilns.\n\nWhich of the following is an assumption on which the argument depends?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The pottery will be able to sell twice as many pots as it does now without lowering its price."
+    },
+    {
+     "id": "B",
+     "text": "It would cost more to buy new kilns than to run the present ones for longer."
+    },
+    {
+     "id": "C",
+     "text": "The kilns do not need most of the hours outside the present shift to cool down."
+    },
+    {
+     "id": "D",
+     "text": "Workers on the second shift will accept the same pay as workers on the first."
+    },
+    {
+     "id": "E",
+     "text": "During the present shift every one of the kilns is in use the whole time."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The conclusion is about how many pots are made, so ignore sales and cost.",
+    "trap": "A matters to the owner's profit, but the argument says only that twice as many pots will be made.",
+    "full": "If the kilns had to cool for most of the other sixteen hours, they could not be used for a second full shift. The argument must assume that they are free for it.",
+    "per_choice": {
+     "A": "Selling the pots is a separate problem.",
+     "B": "The argument does not claim that the plan is the cheapest one.",
+     "D": "Pay affects cost, not the number of pots.",
+     "E": "A second shift could match the first even if a kiln stands idle for part of each shift."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-courtyard-red",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "strengthen",
+   "skills": [
+    "why is it still bright?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Red paint made from cinnabar turns black after a few years in the sun. In a ruined villa at Stella, the red walls of the rooms are still bright, and so are the red walls of the courtyard, which has never had a roof. This does not show that the painters of the courtyard used something other than cinnabar, however, because ____.\n\nWhich of the following most logically completes the passage?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the walls of the courtyard were painted several years before the walls of the rooms were"
+    },
+    {
+     "id": "B",
+     "text": "the painters of the villa are known to have used cinnabar on the walls of all of its rooms"
+    },
+    {
+     "id": "C",
+     "text": "some red paints that contain no cinnabar also turn black after a few years in the sun"
+    },
+    {
+     "id": "D",
+     "text": "the villa was buried in ash soon after the courtyard was painted and was dug out only last year"
+    },
+    {
+     "id": "E",
+     "text": "cinnabar cost more than any of the other red paints that were in use when the villa was built"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "If the courtyard was painted with cinnabar, something must have kept the sun off it.",
+    "trap": "B is about cinnabar in this very villa, but it does not say why the red of the open courtyard is still bright.",
+    "full": "Under the ash, the walls of the courtyard were in the dark. They have been in the sun for too short a time to turn black, so they may well be cinnabar.",
+    "per_choice": {
+     "A": "More years in the open would make it harder to believe that the paint was cinnabar.",
+     "B": "Cinnabar in the rooms does not explain why the red of the courtyard has stayed bright in the open.",
+     "C": "Other paints that turn black would not explain a red that is still bright.",
+     "E": "A high price would be a reason to think that the painters used something else."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-insulation-grants",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "assumption",
+   "skills": [
+    "would it have happened anyway?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Last year the government of Hestia paid part of the cost of insulating 8,000 homes. Each of these homes now uses 30 percent less fuel for heating than before. The payments have therefore cut the fuel used in these homes by 30 percent.\n\nWhich of the following is an assumption on which the argument depends?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Homes that were not insulated last year used as much fuel as the year before."
+    },
+    {
+     "id": "B",
+     "text": "The payment covered more than half of the cost of insulating a home."
+    },
+    {
+     "id": "C",
+     "text": "Few of the 8,000 owners would have insulated their homes last year without the payment."
+    },
+    {
+     "id": "D",
+     "text": "Most homes in Hestia could cut their use of fuel by at least 30 percent if they were insulated."
+    },
+    {
+     "id": "E",
+     "text": "The fuel saved in these homes is worth more than the government paid."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The insulation saved the fuel, so ask what links the payments to the insulation.",
+    "trap": "E is about whether the payments were worth making, not about whether they saved the fuel.",
+    "full": "If many of the owners would have insulated their homes anyway, the savings there are not the work of the payments.",
+    "per_choice": {
+     "A": "The 30 percent is measured in the insulated homes, and what others did is not part of the claim.",
+     "B": "A small payment could be enough to persuade an owner.",
+     "D": "The argument is about homes that were insulated, not about what others could save.",
+     "E": "The argument makes no claim about value for money."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-raised-levee",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "weaken",
+   "skills": [
+    "is there more to lose now?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In 2005 the town of Marlow raised the levee that keeps the river out. Yet since then its losses from floods, measured in constant dollars, have been higher per year than they were before. Raising the levee has clearly failed to make the river any less likely to flood the town's land.\n\nWhich of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Insurance paid for a smaller share of the losses after 2005 than of those before."
+    },
+    {
+     "id": "B",
+     "text": "Towns farther down the river, where there is no levee, had lower losses last year than Marlow."
+    },
+    {
+     "id": "C",
+     "text": "Since 2005 several hundred houses have been built on low ground that used to be pasture."
+    },
+    {
+     "id": "D",
+     "text": "Raising the levee cost the town almost twice as much as its engineers had said it would."
+    },
+    {
+     "id": "E",
+     "text": "The amount of rain that falls upstream of Marlow has not changed much since the 1980s."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Losses depend on how often the land floods and on what stands on it.",
+    "trap": "E is about floods, but it rules out one other reason for the losses and so helps the argument.",
+    "full": "If houses now stand where cows used to graze, a single flood costs far more than it once did. Losses can rise even if floods have become rarer.",
+    "per_choice": {
+     "A": "Who paid for the losses does not change their size.",
+     "B": "One year in other towns says little about how the levee has changed things in Marlow.",
+     "D": "What the levee cost says nothing about whether it works.",
+     "E": "With the same rain, higher losses are harder to excuse, so this supports the argument."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-borrowed-words",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "assumption",
+   "skills": [
+    "could the old words have been lost?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The language of the Tovi islanders has fourteen words of its own for currents in the sea. Its words for the plow, the hoe and every other farming tool, however, all come from the language of the mainland. It follows that the islanders did not farm until they met people from the mainland.\n\nWhich of the following is an assumption on which the argument depends?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The islanders could not have lived by fishing alone after they met people from the mainland."
+    },
+    {
+     "id": "B",
+     "text": "The islanders did not once have farming words of their own that the mainland words replaced."
+    },
+    {
+     "id": "C",
+     "text": "The language of the mainland has no words for currents that came from the islanders."
+    },
+    {
+     "id": "D",
+     "text": "The people of the mainland had farmed for a long time before they met the islanders."
+    },
+    {
+     "id": "E",
+     "text": "A people that lives by fishing always has several words for the currents in the sea."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The evidence is about today's words, so ask how else today's words could have come about.",
+    "trap": "D seems to be needed, but the mainlanders need only have had farming tools and words for them, not a long history of farming.",
+    "full": "If the islanders had farmed with tools and words of their own and later took up the mainland's words, the borrowed words would not show that farming was new to them.",
+    "per_choice": {
+     "A": "Why they took up farming later does not matter.",
+     "C": "What the mainland borrowed does not affect the claim about farming on the islands.",
+     "D": "A short history of farming on the mainland would do as well.",
+     "E": "The words for currents show an interest in the sea, but the conclusion rests on the farming words."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-airline-mechanics",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "weaken",
+   "skills": [
+    "compare with before"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Garnet Air pays for its mechanics to take courses that lead to a certificate, which every other airline accepts. In the year after they receive the certificate, 20 percent of these mechanics leave Garnet, while only 8 percent of its other mechanics leave in a year. If Garnet wants to lose fewer mechanics, it should therefore stop paying for the courses.\n\nWhich of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Finding and training a new mechanic costs Garnet more than a course does."
+    },
+    {
+     "id": "B",
+     "text": "Before Garnet paid for courses, 25 percent of its mechanics left each year."
+    },
+    {
+     "id": "C",
+     "text": "Some mechanics who leave Garnet with the certificate go to work outside the airline business."
+    },
+    {
+     "id": "D",
+     "text": "At airlines that do not pay for courses, few mechanics hold the certificate."
+    },
+    {
+     "id": "E",
+     "text": "Mechanics who hold the certificate earn more at Garnet than those who do not."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The question is what would happen without the courses, so look at a time when there were none.",
+    "trap": "A makes the losses look more serious, but it does not say whether ending the courses would reduce them.",
+    "full": "Both of the rates given for the time with courses, 20 and 8 percent, are below 25 percent. If a quarter left each year when there were no courses, the offer probably keeps people at Garnet, and ending it could make things worse.",
+    "per_choice": {
+     "A": "This is about what each loss costs, not about how many there would be.",
+     "C": "Where they go does not matter to Garnet, which loses them in any case.",
+     "D": "Nothing is said about how many mechanics those airlines lose.",
+     "E": "Higher pay has not kept them from leaving at a higher rate, and the point does not touch the advice."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-hall-roof",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_inference",
+   "subtype": "inference",
+   "skills": [
+    "work back from the deadline"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The contract for the new concert hall in Emmer promised the builder a bonus if the hall was finished before June 1 and set a fine if it was finished after August 31. The builder received no bonus and paid no fine. Putting on the roof was the last stage of the work. It began on the day the walls were finished and took exactly two months.\n\nIf the statements above are true, which of the following must also be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The walls were finished before the first of June."
+    },
+    {
+     "id": "B",
+     "text": "The walls were not yet finished at the end of March."
+    },
+    {
+     "id": "C",
+     "text": "The walls took longer to build than the roof did."
+    },
+    {
+     "id": "D",
+     "text": "The builder began to put on the roof later than planned."
+    },
+    {
+     "id": "E",
+     "text": "The hall would have been finished before June 1 if the roof had taken less than two months."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "First find the earliest and the latest day on which the hall could have been finished.",
+    "trap": "A is likely but not certain, since a hall finished on August 31 would have had its walls finished on June 30.",
+    "full": "With no bonus and no fine, the hall was finished from June 1 to August 31. The walls were finished two months earlier, so from April 1 to June 30. They were therefore not finished by the end of March.",
+    "per_choice": {
+     "A": "The walls could have been finished as late as the end of June.",
+     "C": "We are not told how long the walls took.",
+     "D": "Nothing is said about the plan.",
+     "E": "If the walls were finished in June, even a very quick roof would have been too late."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-water-taste",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "weaken",
+   "skills": [
+    "has the test come yet?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In each of the past five years, more than 200 people complained to the Doon waterworks about the taste of their tap water. In January the waterworks began to use a new filter. It is now the end of May, and there has not been a single complaint about the taste this year. The filter has evidently solved the problem.\n\nWhich of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "More people in Doon drink tap water in the summer than in the winter."
+    },
+    {
+     "id": "B",
+     "text": "The filter also removes sand, about which some people had complained in past years."
+    },
+    {
+     "id": "C",
+     "text": "The filter has to be cleaned every six months and replaced every four years."
+    },
+    {
+     "id": "D",
+     "text": "In past years nearly all of these complaints were made in August and September."
+    },
+    {
+     "id": "E",
+     "text": "In past years many people who disliked the taste bought bottled water and never complained."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "No complaints in five months means something only if some would normally have come by then.",
+    "trap": "E shows that the taste troubled more people than complained, but that was as true in past years as it is now.",
+    "full": "If nearly all complaints come in late summer, few or none would be expected by the end of May, with or without a filter. The real test is still to come.",
+    "per_choice": {
+     "A": "People also drink tap water from January to May, and nothing says that they usually kept silent then.",
+     "B": "Success with sand does not count against success with the taste.",
+     "C": "How the filter is looked after does not show whether it works.",
+     "E": "People who never complained do not explain why those who did complain have stopped."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-crows-mussels",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "strengthen",
+   "skills": [
+    "pull two causes apart"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Crows on the Skarn coast break mussels open by dropping them on rocks. They choose large mussels far more often than small ones, although both are easy to find. Large mussels hold more meat, but they also break at the first drop, while small ones often need several. Biologists believe that the crows prefer large mussels because they break easily and not because they hold more meat.\n\nWhich of the following, if true, most strengthens the biologists' position?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Crows fly higher before they drop a small mussel than before they drop a large one."
+    },
+    {
+     "id": "B",
+     "text": "Gulls on the same coast, which swallow mussels whole, take more small ones than large ones."
+    },
+    {
+     "id": "C",
+     "text": "When small mussels with shells filed thin were laid out, crows took them as often as large ones."
+    },
+    {
+     "id": "D",
+     "text": "Large mussels hold about three times as much meat as small ones do."
+    },
+    {
+     "id": "E",
+     "text": "Crows leave behind some of the meat in the large mussels that they break open."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Large mussels have both advantages, so look for a case where a mussel has only one.",
+    "trap": "A shows that crows know that small mussels are hard to break, but not that this is why they avoid them.",
+    "full": "Thin shells make small mussels easy to break but do not add meat. If crows then take them as often as large ones, ease of breaking accounts for the choice.",
+    "per_choice": {
+     "A": "Crows may go to this trouble with small mussels and still prefer large ones for their meat.",
+     "B": "Gulls do not break mussels, so their choice says nothing about crows.",
+     "D": "This makes the other explanation, more meat, more attractive.",
+     "E": "Crows could leave some meat and still get more from a large mussel than from a small one."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-salmon-ladder",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "evaluate",
+   "skills": [
+    "what else differed between the years?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A series of pools, called a fish ladder, lets salmon climb past the dam at Birk on their way up the river. When the river is low, the pools are shallow and few salmon can climb them. The ladder was rebuilt last winter. About 10,000 salmon reached the dam both last year and this year, but 3,000 climbed the ladder last year and 9,000 this year. The new ladder must be easier for salmon to climb than the old one.\n\nWhich of the following would it be most useful to know in order to evaluate the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Whether the river was as high last year as this year"
+    },
+    {
+     "id": "B",
+     "text": "Whether fish other than salmon were seen in the ladder this year"
+    },
+    {
+     "id": "C",
+     "text": "Whether salmon at Birk climb more often by day than by night"
+    },
+    {
+     "id": "D",
+     "text": "Whether the old ladder had cost more to build than the new one"
+    },
+    {
+     "id": "E",
+     "text": "Whether salmon at other dams climb ladders with deeper pools"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Two things may have changed at once, the ladder and the river.",
+    "trap": "E is about pools and climbing, but the argument compares two years at Birk.",
+    "full": "If the river was much lower last year, that may be why so few salmon climbed, and the new ladder may be no better. If it was as high last year, the ladder is the likely reason for the difference.",
+    "per_choice": {
+     "B": "The argument is about salmon.",
+     "C": "The time of day does not explain a difference between two years.",
+     "D": "Cost does not show how easy a ladder is to climb.",
+     "E": "What other dams have does not show what changed at Birk."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-island-horses",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "assumption",
+   "skills": [
+    "where else could it come from?"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "All agree that a few horses swam ashore on Sable Cay from a ship that was wrecked there in 1705. The horses on the island today differ from one another in their genes far more than the offspring of so few animals could have at the start. Horses must therefore have reached the island on at least one other occasion.\n\nWhich of the following is an assumption on which the argument depends?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "There were no horses on the island before the shipwreck of 1705."
+    },
+    {
+     "id": "B",
+     "text": "The horses' genes have not changed enough since 1705 to account for the present differences."
+    },
+    {
+     "id": "C",
+     "text": "The horses that swam ashore in 1705 were not closely related to one another."
+    },
+    {
+     "id": "D",
+     "text": "The horses that arrived on another occasion also came from a wrecked ship."
+    },
+    {
+     "id": "E",
+     "text": "The horses on the island today are more numerous than those that swam ashore in 1705."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The differences are too large for the start, so ask whether they could have grown later without new horses.",
+    "trap": "A seems to be needed, but horses that were there before 1705 would also have come on another occasion.",
+    "full": "Genes change a little with each generation. If three centuries of such changes were enough to produce today's differences, no second arrival would be needed.",
+    "per_choice": {
+     "A": "Earlier horses would make the conclusion true, not false.",
+     "C": "Even unrelated animals, if few, could carry only so much variety, and the argument already says that it was too little.",
+     "D": "They could have come in any way at all.",
+     "E": "The size of the herd does not say where its variety came from."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-late-flights",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_inference",
+   "subtype": "explain",
+   "skills": [
+    "flights are not passengers"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The share of Corona Air's flights that arrived late fell from 25 percent in 2023 to 15 percent in 2024. The airline had the same number of flights and the same number of passengers in both years. Yet more of its passengers arrived late in 2024 than in 2023.\n\nWhich of the following, if true, most helps to explain the facts described above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "In 2023 most late flights were less than an hour late, and in 2024 most were more than an hour late."
+    },
+    {
+     "id": "B",
+     "text": "In 2023 most late flights were on the airline's smallest planes, and in 2024 most were on its largest."
+    },
+    {
+     "id": "C",
+     "text": "The airline allowed more time for each of its flights in 2024 than in 2023."
+    },
+    {
+     "id": "D",
+     "text": "In 2023 most passengers on late flights did not complain, and in 2024 most of them did."
+    },
+    {
+     "id": "E",
+     "text": "In 2023 most late flights were in the winter, and in 2024 most were in the summer."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Move from the number of flights to the number of people on each flight.",
+    "trap": "A makes the delays worse for those who suffered them, but it does not make those people more numerous.",
+    "full": "A late flight on a large plane makes many more passengers late than one on a small plane. Fewer late flights could then mean more late passengers.",
+    "per_choice": {
+     "A": "How late a flight is does not change how many passengers are on it.",
+     "C": "This explains why fewer flights were late.",
+     "D": "Complaints follow from late passengers and do not explain them.",
+     "E": "The season does not tell us how many passengers were on the late flights."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-cheap-milk",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "weaken",
+   "skills": [
+    "how will rivals respond?"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The three grocers in the town of Ferrol each serve about a third of its shoppers. One of them, Tamsin Foods, plans to sell milk for less than it pays for it. The manager reasons that shoppers will come to Tamsin from the other two for the milk, and that what they spend there on other goods will more than make up for the loss on the milk.\n\nWhich of the following, if true, casts the most doubt on the manager's reasoning?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Shoppers at Tamsin have to walk past most of the other goods that it sells in order to reach the milk."
+    },
+    {
+     "id": "B",
+     "text": "Tamsin would lose more on milk in a week when it had more shoppers."
+    },
+    {
+     "id": "C",
+     "text": "The three grocers in Ferrol all buy their milk at about the same price."
+    },
+    {
+     "id": "D",
+     "text": "When one of the grocers in Ferrol lowers the price of a common food, the others usually do so within a day."
+    },
+    {
+     "id": "E",
+     "text": "Milk makes up a smaller part of what Tamsin sells than bread does."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The plan works only if Tamsin's milk is cheaper than milk elsewhere.",
+    "trap": "B is true of the plan, but the manager has already allowed for a loss on the milk.",
+    "full": "If the other two match the price within a day, shoppers have no reason to change stores. Tamsin would then lose money on milk and gain few shoppers, if any.",
+    "per_choice": {
+     "A": "This would help the plan, because shoppers would see other goods.",
+     "B": "The manager expects this loss and thinks that other sales will cover it.",
+     "C": "What the others pay does not matter unless they also cut their price.",
+     "E": "The plan depends on who comes for milk, not on how much of the business milk is."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-own-hives",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "evaluate",
+   "skills": [
+    "what does the rent leave out?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "For three weeks each spring, an almond grower in Terrana rents beehives so that bees will visit the blossoms. The rent comes to \\$12,000 a year. To buy as many hives and look after them would cost about \\$9,000 a year. If she buys hives and keeps them in her orchard, therefore, the grower will save about \\$3,000 a year.\n\nWhich of the following would it be most useful to know in order to evaluate the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "What the weather is like while the almond trees are in blossom"
+    },
+    {
+     "id": "B",
+     "text": "What the rent for hives in Terrana was ten years ago"
+    },
+    {
+     "id": "C",
+     "text": "What kinds of plants grow on the land around the orchard"
+    },
+    {
+     "id": "D",
+     "text": "What the other almond growers in Terrana pay to rent hives"
+    },
+    {
+     "id": "E",
+     "text": "What kinds of almond trees grow in the orchard"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The rented bees stay for three weeks and her own would stay all year, so ask what they need for the rest of the time.",
+    "trap": "D is about money, but we already know what this grower pays.",
+    "full": "If nothing else flowers nearby after the almonds, bees kept there would starve unless she fed them or moved them. That could cost more than the \\$9,000 covers. If other plants flower through the summer, the saving is more likely to stand.",
+    "per_choice": {
+     "A": "The weather affects rented bees and her own alike.",
+     "B": "The comparison depends on the rent she would pay from now on.",
+     "D": "The grower's own rent is given, and it is the only one that affects her saving.",
+     "E": "The kind of almond tree matters equally to both plans."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-cr-ten-dishes",
+   "exam": "gmat",
+   "section": "verbal",
+   "type": "verbal.cr_assumption",
+   "subtype": "flaw",
+   "skills": [
+    "each is not all"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Manager: Our kitchen can prepare any one of the twelve dishes on our menu in under fifteen minutes. A party that orders all twelve dishes can therefore be sure to have them all on the table within fifteen minutes.\n\nThe manager's reasoning is most open to criticism because it",
+   "choices": [
+    {
+     "id": "A",
+     "text": "gives no reason why a party would want to order all of the dishes on the menu at the same time"
+    },
+    {
+     "id": "B",
+     "text": "treats what is true of each dish alone as if it had to be true of all of them together"
+    },
+    {
+     "id": "C",
+     "text": "takes for granted that what has been true in the past will be true in the future"
+    },
+    {
+     "id": "D",
+     "text": "confuses the time that is needed to prepare a dish with the time that is needed to eat it"
+    },
+    {
+     "id": "E",
+     "text": "relies on what a few customers have said to draw a conclusion about all customers"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Compare what is said of one dish with what is said of twelve.",
+    "trap": "C names a common mistake, but the trouble would remain even if the kitchen worked just as it always has.",
+    "full": "One dish may take under fifteen minutes when the whole kitchen works on it. Twelve at once share the same cooks and stoves, so they may take much longer.",
+    "per_choice": {
+     "A": "The manager speaks of a party that does order them all, so its reasons do not matter.",
+     "C": "The trouble would remain even if the kitchen worked just as it always has.",
+     "D": "The manager speaks only of preparing and serving.",
+     "E": "No customers are quoted."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

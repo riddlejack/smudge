@@ -1,0 +1,1721 @@
+{
+ "format": 1,
+ "pack": "lsat-lr-d3",
+ "exam": "lsat",
+ "title": "Logical reasoning D3: paradoxes and points at issue",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "lsat-lr-d-px-01",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "conflict",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "When the town of Elstow gave every household a recycling bin twice the size of the old one, the weight of what was collected for recycling rose by a third. The recycling plant had room for all of it and staff to handle it. Yet the plant ended up making less new material from Elstow's bins than it had before.\n\nWhich one of the following, if true, most helps to resolve the apparent discrepancy?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The price that the plant gets for the new material that it makes has fallen since the new bins were given out."
+    },
+    {
+     "id": "B",
+     "text": "Many households had been putting out more than one of the old bins, and the town took those bins back when it gave out the new ones."
+    },
+    {
+     "id": "C",
+     "text": "Before the new bins were given out, households had been burning some of the paper that would not fit into the old ones."
+    },
+    {
+     "id": "D",
+     "text": "With room to spare in the new bins, many households began to put in greasy food boxes, which ruin the clean paper around them."
+    },
+    {
+     "id": "E",
+     "text": "The new bins are emptied by a machine, so the town now needs only half as many workers to collect what is in them."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "More came in and less came out, so look for something that made the larger load less fit to use.",
+    "trap": "C explains the easy half, the rise in weight, and leaves the other half harder to explain.",
+    "full": "If greasy boxes spoil the clean paper around them, a heavier load can hold less that is fit to use. D explains both the rise in weight and the fall in new material.",
+    "per_choice": {
+     "A": "The plant had room and staff and handled everything. The price does not change how much could be made.",
+     "B": "This might limit the rise in what was collected. It does not explain why less was made from more.",
+     "C": "This helps to explain the rise in weight. It makes the fall in new material more puzzling.",
+     "E": "This is about the cost of collecting, not about what the plant could make."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-px-02",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "explain",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In 2018 the clinic at Kiro, the only one in the district, got its first supply of a medicine that is highly effective against snakebite. It has used the medicine properly ever since, and the snakes of the district are no more dangerous than they were. But the share of the clinic's snakebite patients who die has gone up since 2018.\n\nWhich one of the following, if true, most helps to explain the rise?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "People in the district are bitten by snakes more often now than they were before 2018."
+    },
+    {
+     "id": "B",
+     "text": "Until the clinic had the medicine, people who had been badly bitten seldom made the journey to it."
+    },
+    {
+     "id": "C",
+     "text": "The medicine works best on patients who are given it within an hour of being bitten."
+    },
+    {
+     "id": "D",
+     "text": "Many people in the district did not hear until long after 2018 that the clinic had a medicine for snakebite."
+    },
+    {
+     "id": "E",
+     "text": "Since 2018 the clinic has had to send away for a new supply of the medicine several times a year."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "A share can rise because the group has changed: ask who comes to the clinic now.",
+    "trap": "C sounds like the cause of deaths, but nothing suggests that a late dose is worse than no medicine at all.",
+    "full": "Before 2018 the clinic saw mostly mild bites, because the worst cases stayed away. Once it had the medicine, the worst cases came too. The medicine may save many of them, but some still die, and so the share of the clinic's own patients who die goes up. B explains this.",
+    "per_choice": {
+     "A": "More bites would mean more patients, not a larger share who die.",
+     "C": "Late patients may do worse than early ones, but this does not say that they do worse than patients did without the medicine.",
+     "D": "This might slow the arrival of new patients. It does not explain why a larger share die.",
+     "E": "We are told that the medicine has been used properly. Nothing here says that it ran out."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-px-03",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "conflict",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Fields that are left unplowed keep more rain in the ground than plowed fields do, and more earthworms live in them. Both of these are good for crops, and in the long run unplowed fields do give the larger harvests. But in the first few years after farmers give up plowing, their harvests are nearly always smaller than before, even though they sow the same seed and keep their fields just as free of weeds.\n\nWhich one of the following, if true, contributes most to an explanation of the smaller harvests?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Seeds that are sown in unplowed ground come up several days later than seeds in plowed ground, both in the first year and in all the years after that."
+    },
+    {
+     "id": "B",
+     "text": "The number of earthworms in a field goes on rising for several years after the farmer has given up plowing it."
+    },
+    {
+     "id": "C",
+     "text": "Weeds whose seeds would have been buried by a plow come up among the crops and use a great deal of the food and water that the crops need."
+    },
+    {
+     "id": "D",
+     "text": "Farmers who give up plowing often do so in order to spend less on fuel and on the repair of their plows."
+    },
+    {
+     "id": "E",
+     "text": "Until enough microbes that break down straw have built up, straw that is no longer plowed under ties up much of the food that crops need."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Look for something that does harm in the first years and then goes away.",
+    "trap": "B explains a delay in the benefit, but the harvests do not merely stay the same. They fall.",
+    "full": "The harvest drops below its old level and later rises above it, so look for a cost that fades. In E the straw locks up food for the crops until the microbes catch up, which is a cost of just this kind.",
+    "per_choice": {
+     "A": "This drawback is the same in every year. It gives no reason why the first few years should be the bad ones.",
+     "B": "This explains why the gain comes slowly. It names nothing that would push the harvest below its old level.",
+     "C": "The fields are kept just as free of weeds as before.",
+     "D": "Why they stopped does not explain what happened to the harvest."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-px-04",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "conflict",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The Alder Theater sold every seat for nearly every night of its season. Even so, the actors say that on most nights about a fifth of the seats in front of them were empty.\n\nWhich one of the following, if true, most helps to resolve the apparent conflict?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The theater sold far fewer of its seats last season than it has sold in the season that is now ending."
+    },
+    {
+     "id": "B",
+     "text": "The actors on the stage can see the seats at the front of the theater much better than they can see those at the back."
+    },
+    {
+     "id": "C",
+     "text": "Many of the theater's seats are sold for the whole season to people who come to only a few of the plays."
+    },
+    {
+     "id": "D",
+     "text": "Many of the people who wanted to buy a seat this season were told that there were none left to buy."
+    },
+    {
+     "id": "E",
+     "text": "The theater has more seats than any other theater in town, and its tickets cost less than theirs do."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Sold is not the same as filled.",
+    "trap": "D supports one side of the conflict only.",
+    "full": "A seat can be paid for and empty if its owner stays at home. C says that many seats belong to people who come to only a few plays.",
+    "per_choice": {
+     "A": "Last season's sales do not affect who came this season.",
+     "B": "This would make their count less exact. It does not explain so many empty seats.",
+     "D": "This fits the sales. It makes the empty seats stranger still.",
+     "E": "Size and price do not explain why seats that were sold stood empty."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-px-05",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "explain",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Perch eat tadpoles. Where perch have been added to a pond that had no fish, their stomachs are found to be full of tadpoles. Yet in most of these ponds, though no more eggs are laid than before, more tadpoles than before live long enough to become frogs.\n\nWhich one of the following, if true, most helps to explain the facts described above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Perch also eat the young of the dragonfly, which kill tadpoles in large numbers in ponds that have no fish."
+    },
+    {
+     "id": "B",
+     "text": "Frogs that live beside a pond with perch lay more eggs in it, which makes up for the tadpoles that the perch eat."
+    },
+    {
+     "id": "C",
+     "text": "Perch that have plenty of tadpoles to eat leave the insects in a pond alone, among them the insects that kill tadpoles."
+    },
+    {
+     "id": "D",
+     "text": "Tadpoles in a pond with perch keep to the weeds near the bank, where the perch can catch only a few of them."
+    },
+    {
+     "id": "E",
+     "text": "The tadpoles that perch eat are mostly small and weak ones, many of which would have died before long in any case."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The perch must do the tadpoles some good that outweighs the ones they eat.",
+    "trap": "D would explain why the perch do little harm. The passage says that they do good.",
+    "full": "More tadpoles survive although there is a new animal eating them. If the perch also eat the young dragonflies that used to kill tadpoles in large numbers, the pond may lose a worse enemy than it gains. That is A. None of the others gives the tadpoles any gain.",
+    "per_choice": {
+     "B": "The passage says that no more eggs are laid than before.",
+     "C": "This would leave the tadpoles with an old enemy and a new one. It makes the facts harder to explain.",
+     "D": "This makes the losses to perch smaller. It does not explain why more survive than when there were no such losses.",
+     "E": "This too makes the harm smaller, but the ponds are better off than when the harm did not exist."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-px-06",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "explain",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Records that are pressed at the Dorn company's new plant have only half as many flaws as those pressed at its old plant. The two plants press the same music, and the records sell for the same price. But buyers send back a larger share of the records from the new plant than of those from the old one.\n\nWhich one of the following, if true, most helps to explain why a larger share of the new plant's records are sent back?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The new plant presses many more records in a week than the old plant has ever pressed in a week."
+    },
+    {
+     "id": "B",
+     "text": "Most of the flaws in records from either plant are too small to be heard by the people who buy them."
+    },
+    {
+     "id": "C",
+     "text": "Most of the new plant's records go to shops for collectors, who return a record for even the faintest crackle."
+    },
+    {
+     "id": "D",
+     "text": "The workers at the new plant have had less practice at pressing records than those at the old plant have had."
+    },
+    {
+     "id": "E",
+     "text": "Buyers who return a record to the Dorn company must pay the cost of posting it, whichever plant it is from."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The records are better, so look for a difference in who is buying them.",
+    "trap": "D would explain more flaws, and the new plant's records have fewer.",
+    "full": "Whether a record comes back depends on the flaw and on the buyer. If the new plant's records go mostly to people who return them for the faintest crackle, a larger share can come back even though the flaws are fewer. C says this.",
+    "per_choice": {
+     "A": "The puzzle is about the share that comes back, not the number.",
+     "B": "This is said of both plants. It points to no difference between them.",
+     "D": "We are told that the new plant's records have fewer flaws. This only adds to the puzzle.",
+     "E": "This is the same for both plants."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-px-07",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "explain",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The number of trout in Lake Sevrin has fallen by half since 2010. The number of people who fish there has not changed, and neither have their skill, their boats, their rods or the hours that they spend on the lake. But they catch as many trout in an hour as they did in 2010.\n\nWhich one of the following, if true, most helps to explain why the hourly catch has not fallen?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Those who fish in other lakes in the region, where the number of trout has not fallen, catch no more in an hour than those who fish in Lake Sevrin."
+    },
+    {
+     "id": "B",
+     "text": "The trout of Lake Sevrin feed in a few deep pools, which the people who fish there have always known and which are still crowded with trout."
+    },
+    {
+     "id": "C",
+     "text": "The trout that are caught in Lake Sevrin today are on average a good deal smaller than the trout that were caught there in 2010."
+    },
+    {
+     "id": "D",
+     "text": "Many of the people who fish in Lake Sevrin put back most of the trout that they catch, and they did so in 2010 as well."
+    },
+    {
+     "id": "E",
+     "text": "The number of pike, which are caught with the same rods, has risen in Lake Sevrin by about as much as the number of trout has fallen."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The catch depends on how thick the trout are where people fish, not on how many are in the whole lake.",
+    "trap": "E says that something else fills the lake, but the passage counts trout caught, not fish caught.",
+    "full": "If trout gather in a few known pools, the pools can stay full while the rest of the lake empties. People who fish in the pools then notice no change. B explains how the lake can lose half of its trout and the catch stay the same.",
+    "per_choice": {
+     "A": "A comparison with other lakes does not say what keeps the catch up in this one.",
+     "C": "Size does not explain why as many are caught.",
+     "D": "This has not changed, and it bears on how many trout are left, not on how easily they are caught.",
+     "E": "The hourly figure is for trout, so more pike would not keep it up."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-px-08",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "explain",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Engineers worked out that if the walls of the old houses on Tanner Row were insulated, 40 percent less gas would be needed to heat the houses. The insulation was put in properly, and tests show that the walls now hold in heat just as well as the engineers expected. The winters since then have been no colder than before. But the houses are burning only 10 percent less gas for heating.\n\nWhich one of the following, if true, most helps to explain the difference between the two figures?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The boilers in the houses on Tanner Row are old, and they waste about a third of the gas that they burn."
+    },
+    {
+     "id": "B",
+     "text": "The houses on Tanner Row lost more heat through their walls than most other houses in the town did."
+    },
+    {
+     "id": "C",
+     "text": "The people on Tanner Row have always paid less for a unit of gas than people in other parts of the town."
+    },
+    {
+     "id": "D",
+     "text": "The people on Tanner Row used to heat one room, and now they can afford to keep the whole house warm."
+    },
+    {
+     "id": "E",
+     "text": "The heat that escapes through a wall depends on how much colder it is outside the house than inside."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The walls do what was promised, so look for something else that changed when they were insulated.",
+    "trap": "A names a real waste of gas, but a waste that was there all along cannot explain a change.",
+    "full": "If less heat escapes but more rooms are heated, much of the saving is spent on comfort. D supplies that change in how people live. None of the others describes a change that came with the insulation.",
+    "per_choice": {
+     "A": "The boilers wasted a third of the gas before as well, so they would leave the 40 percent saving as it was.",
+     "B": "This makes insulation a good idea there. It does not explain why so little gas was saved.",
+     "C": "The price was low before the insulation went in too, so it cannot explain a change.",
+     "E": "True of any house, before and after. It points to nothing that has changed."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-px-09",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "conflict",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In ancient Karsa, a fine red bowl made of clay cost ten times as much as a plain one. Apart from bowls, the graves of the rich in Karsa hold far more goods of every kind than the graves of the poor do, and goods were put into a grave to show the standing of the family. But red bowls are found more often in the graves of the poor than in the graves of the rich.\n\nWhich one of the following, if true, most helps to resolve the apparent paradox?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Red bowls broke more easily than plain bowls did, so that many of those that were put into graves are now found in pieces."
+    },
+    {
+     "id": "B",
+     "text": "The poor of Karsa used plain bowls at home and seldom owned more than one red bowl in a lifetime."
+    },
+    {
+     "id": "C",
+     "text": "Red bowls were made in workshops outside the city, near the villages in which most of the poor lived."
+    },
+    {
+     "id": "D",
+     "text": "Robbers who broke into the graves of Karsa in ancient times took red bowls from rich and poor graves alike."
+    },
+    {
+     "id": "E",
+     "text": "Karsans who could afford to do so put silver bowls into the graves of their dead in place of bowls made of clay."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "What would a rich family use in place of a red bowl if it wanted to show its standing?",
+    "trap": "D mentions a way in which red bowls went missing, but \"alike\" means that it cannot explain the difference.",
+    "full": "A poor family could show its standing with a red bowl. A rich family could do better. If the rich used silver bowls, their graves would hold few clay ones, although they hold more of everything else. E explains the pattern.",
+    "per_choice": {
+     "A": "This holds for the graves of rich and poor alike.",
+     "B": "This makes it more surprising that red bowls are found in their graves so often.",
+     "C": "Living near the workshops does not make a bowl cheap, and the rich could still have bought more of them.",
+     "D": "If they took them from both alike, this does not explain a difference between the two."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-px-10",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "conflict",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The people who answer the telephone at Corley Bank deal with each call as quickly as they ever did. Last month the bank doubled their number, and the number of people who try to telephone the bank has not changed. Even so, callers whose calls are answered now wait on the line longer, on average, than such callers did before.\n\nWhich one of the following, if true, most helps to resolve the apparent conflict?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The bank also put in more telephone lines, so that people who would once have heard a busy signal are now able to wait."
+    },
+    {
+     "id": "B",
+     "text": "The bank also began to play music to people who are waiting, so that they are less likely to feel that the wait is long."
+    },
+    {
+     "id": "C",
+     "text": "Most of the people who telephone the bank do so in the first hour of the morning, just as they did before last month."
+    },
+    {
+     "id": "D",
+     "text": "Many of the people who telephone the bank say that they would sooner wait on the line than call again later."
+    },
+    {
+     "id": "E",
+     "text": "The people whom the bank took on last month had never before had a job in which they had to answer the telephone."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Waiting is counted only for callers whose calls are answered, so ask who gets through now.",
+    "trap": "E might mean that each call takes longer to deal with, but the first sentence rules that out.",
+    "full": "Before, many callers met a busy signal and never joined the line, so the wait looked short. With more lines, far more people are waiting at once, and even twice the staff may not keep up. A explains how more staff and a longer wait can go together.",
+    "per_choice": {
+     "B": "The passage is about how long callers wait, not how long it feels.",
+     "C": "This has not changed, so it cannot explain a change in the waiting.",
+     "D": "What callers prefer was presumably the same before. Nothing here makes the line longer.",
+     "E": "We are told that calls are dealt with as quickly as ever."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-px-11",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "explain",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Customers of Pell Bank complain to it about its service three times as often as customers of Orme Bank complain to theirs. The two banks charge the same, are the same size and are found in the same towns. Still, in any year a smaller share of customers leave Pell than leave Orme.\n\nEach of the following, if true, helps to explain the facts described above EXCEPT:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Pell puts right nearly everything that its customers complain of, while Orme puts right only a few of the things that it is told of."
+    },
+    {
+     "id": "B",
+     "text": "A customer of either bank who has complained about its service is more likely to leave it than one who has not."
+    },
+    {
+     "id": "C",
+     "text": "Customers of Orme have to write a letter in order to complain, while those of Pell need only press a button."
+    },
+    {
+     "id": "D",
+     "text": "Customers of Orme who are unhappy with its service tend to take their money elsewhere without saying why."
+    },
+    {
+     "id": "E",
+     "text": "Pell asks its customers every month whether anything has gone wrong, while Orme never asks."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Four choices separate complaining from leaving; the odd one out ties them together.",
+    "trap": "In an EXCEPT question the right answer is the one that does not help. It may even make things worse.",
+    "full": "The puzzle is that the bank with more complaints loses fewer customers. If those who complain are the likeliest to leave, we would expect Pell, with three times the complaints, to lose more customers and not fewer. B deepens the puzzle, and each of the others eases it.",
+    "per_choice": {
+     "A": "This gives Pell's customers a reason both to complain and to stay.",
+     "C": "This makes complaints rarer at Orme for a reason that has nothing to do with good service.",
+     "D": "This explains both the few complaints and the many who leave.",
+     "E": "This makes complaints more common at Pell without making its service worse."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-px-12",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "explain",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two years ago the town of Marle began to pay a small sum for every rat's tail that was brought to the town hall. The number of tails brought in has risen in every month since then. But counts made with care show that there are as many rats in Marle as there were two years ago.\n\nEach of the following, if true, helps to explain why the number of rats has not fallen EXCEPT:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Some of those who bring in tails catch the rats in the fields outside Marle."
+    },
+    {
+     "id": "B",
+     "text": "Some of those who bring in tails cut them off living rats, which they then let go."
+    },
+    {
+     "id": "C",
+     "text": "Some of those who bring in tails breed rats at home in order to have more tails to sell."
+    },
+    {
+     "id": "D",
+     "text": "The sum that the town pays for each tail has been cut by half since the payments began."
+    },
+    {
+     "id": "E",
+     "text": "When there are fewer grown rats in a town, more of the young ones find enough food to live."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The town is getting more tails every month, so an answer that would mean fewer tails explains nothing.",
+    "trap": "D would make people less keen to catch rats, and so it looks like an explanation. But the passage says that the tails kept coming in, faster than ever.",
+    "full": "The puzzle is why a growing pile of tails has not meant fewer rats. Tails from living, outside or home-bred rats each explain it, and so does quick replacement. A lower payment might have meant fewer tails, but there were more. So D is the exception.",
+    "per_choice": {
+     "A": "Then the rats that die are not among those counted in the town.",
+     "B": "Then a tail does not mean a dead rat.",
+     "C": "Then the dead rats are extra ones, which would never have been born without the payments.",
+     "E": "Then the rats that are killed are soon replaced."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-px-13",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "conflict",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The ice of the Arn Glacier slides down its valley toward the sea faster than at any time since measurements began. Yet each year the front edge of the glacier is found farther up the valley than the year before.\n\nWhich one of the following, if true, most helps to resolve the apparent paradox?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "More snow has fallen on the upper part of the glacier in recent years than fell there in earlier years."
+    },
+    {
+     "id": "B",
+     "text": "The glacier's speed is measured near its front edge, where it has always moved faster than farther up."
+    },
+    {
+     "id": "C",
+     "text": "The ice at the front edge is melting away more quickly than new ice slides down to take its place."
+    },
+    {
+     "id": "D",
+     "text": "The ice in the middle of the glacier slides down the valley more quickly than the ice at its sides does."
+    },
+    {
+     "id": "E",
+     "text": "The water that runs beneath the glacier in summer makes it easier for the ice to slide over the rock."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Where the edge lies depends on how fast ice arrives there and on how fast it melts there.",
+    "trap": "E explains why the glacier is faster, which is only half of the puzzle.",
+    "full": "Ice can move down the valley while the edge moves up, provided that the edge melts faster than ice arrives. C says that this is what is happening.",
+    "per_choice": {
+     "A": "More snow should push the front edge down the valley, not up.",
+     "B": "The speed has risen since measurements began, however it compares with the speed higher up.",
+     "D": "This is about differences within the glacier, not about where it ends.",
+     "E": "This explains the speed. It leaves the retreat unexplained."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pi-01",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "disagree",
+   "skills": [
+    "point at issue"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Ahmed: We ought to let people bring their dogs to the office. A dog under the desk calms everyone down, and calm people work better.\n\nBea: A dog does calm most of us. But Priya cannot breathe in a room with a dog in it, and she has no choice about where she works. The dogs should stay at home.\n\nAhmed and Bea disagree with each other about whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "having a dog in the office makes most people calmer"
+    },
+    {
+     "id": "B",
+     "text": "people should have a choice about where they do their work"
+    },
+    {
+     "id": "C",
+     "text": "Priya is made ill by being in a room that has a dog in it"
+    },
+    {
+     "id": "D",
+     "text": "calm people do better work than people who are not calm"
+    },
+    {
+     "id": "E",
+     "text": "people should be allowed to bring their dogs to the office"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Ahmed says \"ought to let\"; Bea says \"should stay at home\".",
+    "trap": "A is discussed by both, but Bea grants it.",
+    "full": "For each choice, ask what each of them would say. Only for E do we get a yes from Ahmed and a no from Bea.",
+    "per_choice": {
+     "A": "Bea says that it does. They agree.",
+     "B": "Bea mentions that Priya has none. Neither says that people should have one.",
+     "C": "Bea says so. Ahmed does not say.",
+     "D": "Ahmed says so. Bea does not say."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pi-02",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "disagree",
+   "skills": [
+    "point at issue"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Tan: A driving test is a bad one if people can pass it after practicing only the route that the examiner takes. Every year, some people pass ours in just that way.\n\nRuiz: They do. But the test is there to keep people off the road who cannot control a car, and no one who cannot control a car gets around that route. For that purpose, I could not ask for a better one.\n\nTan's and Ruiz's statements commit them to disagreeing about whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "a driving test may be a good one even if people can pass it after practicing only the examiner's route"
+    },
+    {
+     "id": "B",
+     "text": "someone who has practiced only the examiner's route will be a safe driver on other roads"
+    },
+    {
+     "id": "C",
+     "text": "the purpose of the driving test should be to keep people who cannot control a car off the road"
+    },
+    {
+     "id": "D",
+     "text": "there are people who have passed the driving test after practicing only the examiner's route"
+    },
+    {
+     "id": "E",
+     "text": "the driving test keeps off the road all of those who are not able to control a car"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Put Ruiz's two claims together: the test can be passed in that way, and it is as good as she could ask for.",
+    "trap": "E is the heart of Ruiz's reply, but Tan has said nothing against it.",
+    "full": "Tan states a rule: any driving test that can be passed in this way is bad. Ruiz grants that this one can be passed in this way and says that she could not ask for a better one. So she must reject the rule, and A is what they disagree about.",
+    "per_choice": {
+     "B": "Tan may doubt it. Ruiz says only that those who get around the route can control a car.",
+     "C": "Ruiz says that this is what it is for. Tan does not speak of its purpose.",
+     "D": "Ruiz says \"they do\". They agree.",
+     "E": "Ruiz says so. Tan does not deny it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pi-03",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "disagree",
+   "skills": [
+    "point at issue"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Ibarra: We should ask of people in the past only what their own age expected of them. In 1700, a grain merchant who charged the poor as much as the rich was doing everything that was expected.\n\nKeene: It was not everything that was expected. The pamphlets of 1700 are full of pleas to merchants to let the poor pay less. If we go by what his own age expected, the merchant does not come out of it well.\n\nIbarra's and Keene's statements commit them to disagreeing about whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the merchant charged the poor as much as he charged the rich"
+    },
+    {
+     "id": "B",
+     "text": "the merchant did all that his own age expected of him"
+    },
+    {
+     "id": "C",
+     "text": "the merchant should be held to what is expected of merchants today"
+    },
+    {
+     "id": "D",
+     "text": "the merchant should be held only to what his own age expected of him"
+    },
+    {
+     "id": "E",
+     "text": "the merchant could have afforded to let the poor pay less"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Keene does not attack the rule. She applies it and gets the opposite result.",
+    "trap": "D is the most striking claim in the exchange, but only Ibarra takes a side on it.",
+    "full": "Ibarra says that the merchant did everything that was expected in 1700. Keene says that more was expected and that he did not do it. They clash over B, and Keene never says whether Ibarra's rule is the right one to use.",
+    "per_choice": {
+     "A": "Both take this to be what he did.",
+     "C": "Ibarra would say no. Keene does not say.",
+     "D": "Keene says \"if we go by\" it. She takes up Ibarra's rule to see where it leads and does not say whether she accepts it.",
+     "E": "Neither speaks of what he could afford."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pi-04",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "disagree",
+   "skills": [
+    "point at issue"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Leto: The government should apologize to the families whose farms it seized in 1921. It is still the same government, whoever happens to be serving in it.\n\nMarsh: What was done in 1921 was a disgrace, and I would gladly see the families paid. But only a person who has done wrong can apologize for it, and all of those who did this wrong are long dead.\n\nLeto and Marsh disagree with each other about whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the government did wrong when it seized the families' farms in 1921"
+    },
+    {
+     "id": "B",
+     "text": "the people who seized the farms in 1921 knew that what they were doing was wrong"
+    },
+    {
+     "id": "C",
+     "text": "the families whose farms were seized should be given money by the government"
+    },
+    {
+     "id": "D",
+     "text": "all of the people who had a part in seizing the farms have since died"
+    },
+    {
+     "id": "E",
+     "text": "an apology for the seizures can be made by people who had no part in them"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Marsh's reason is about who is able to apologize.",
+    "trap": "C looks like a difference because only one of them mentions money, but silence is not disagreement.",
+    "full": "Leto thinks that today's officials can apologize in the government's name. Marsh thinks that only those who did the wrong could apologize for it. E is the point on which they divide.",
+    "per_choice": {
+     "A": "Marsh calls it a disgrace, and Leto wants an apology for it. They agree.",
+     "B": "Neither speaks of what they knew.",
+     "C": "Marsh is for it. Leto does not say.",
+     "D": "Marsh says so. Leto does not deny it: \"whoever happens to be serving\"."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pi-05",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "agree",
+   "skills": [
+    "point of agreement"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Novak: The city should ban leaf blowers. Their noise can be heard three streets away, and it makes it impossible to work or rest at home.\n\nOsman: It does. But a ban would double what old people pay to have their yards cleared, and many of them could not manage it. Let the blowers be used on Saturday mornings and at no other time.\n\nThe statements above provide the most support for the claim that Novak and Osman agree about whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the noise of leaf blowers is harder on old people than on others"
+    },
+    {
+     "id": "B",
+     "text": "people who work at home should be better protected from noise of all kinds"
+    },
+    {
+     "id": "C",
+     "text": "the city should put some limit on the use of leaf blowers"
+    },
+    {
+     "id": "D",
+     "text": "the city should allow leaf blowers to be used on Saturday mornings"
+    },
+    {
+     "id": "E",
+     "text": "a ban on leaf blowers would raise the cost of having a yard cleared"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "This one asks for agreement: find what both of them would say yes to.",
+    "trap": "D is the thing that they disagree about.",
+    "full": "Novak wants no leaf blowers at all, and Osman wants them on one morning a week. Either way, the city would limit their use, so both would say yes to C.",
+    "per_choice": {
+     "A": "Osman speaks of what old people pay, not of how the noise affects them.",
+     "B": "Both speak of one kind of noise only.",
+     "D": "Osman would allow this. Novak wants a ban.",
+     "E": "Osman says so. Novak does not say."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pi-06",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "disagree",
+   "skills": [
+    "point at issue"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Pryce: The people who live in Keswell say \"Kezzle\". A visitor who says \"Kes-well\" is getting the name wrong.\n\nQuan: The village has two hundred people in it, and every year thousands of others speak of it. Nearly all of them say \"Kes-well\". A name is said rightly if it is said as most of those who use it say it.\n\nPryce and Quan disagree with each other about whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the number of people who speak of the village each year is very large"
+    },
+    {
+     "id": "B",
+     "text": "the people who live in the village should say its name as others do"
+    },
+    {
+     "id": "C",
+     "text": "there is more than one way in which people say the name of the village"
+    },
+    {
+     "id": "D",
+     "text": "a visitor who says \"Kes-well\" is saying the name of the village wrongly"
+    },
+    {
+     "id": "E",
+     "text": "most of the people who live in the village say its name as \"Kezzle\""
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Pryce says that the visitor is wrong; Quan's rule makes the visitor right.",
+    "trap": "B goes further than Quan does.",
+    "full": "Pryce measures by those who live there, and Quan by all who use the name. The result is a direct clash over the visitor who says \"Kes-well\", which is D.",
+    "per_choice": {
+     "A": "Quan says so. Pryce does not say.",
+     "B": "Quan's rule might suggest it, but Pryce and Quan argue about visitors, and Quan does not say that anyone should change.",
+     "C": "Both know this. It is why the question comes up.",
+     "E": "Pryce says so, and Quan does not deny it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pi-07",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "disagree",
+   "skills": [
+    "point at issue"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Rao: The dyers of Belin kept the recipe for their red a secret, and so no one else could make red cloth like theirs. That is what made the town rich.\n\nSato: Cloth of the very same red was made in Tam for forty years and sold at half the price. Few buyers ever heard of it. They paid Belin what it asked because Belin's secret was famous, and they took it that no one else could make the cloth.\n\nRao's and Sato's statements most support the claim that they disagree about whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the secrecy of the recipe kept others from making cloth of the same red"
+    },
+    {
+     "id": "B",
+     "text": "the dyers of Tam had learned the recipe from someone who came from Belin"
+    },
+    {
+     "id": "C",
+     "text": "the red cloth that was made in Tam was worth as much as Belin's cloth"
+    },
+    {
+     "id": "D",
+     "text": "the buyers of red cloth believed that only Belin was able to make it"
+    },
+    {
+     "id": "E",
+     "text": "the fact that Belin kept its recipe a secret helped to make the town rich"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Both say that the secret paid; they differ on how it paid.",
+    "trap": "E looks like the quarrel, but Sato agrees that the secret made Belin rich. She gives a different reason.",
+    "full": "Rao says that because of the secret no one else could make such cloth. Sato says that Tam made it for forty years. So they disagree about A. That the secret was worth a great deal to Belin is common ground.",
+    "per_choice": {
+     "B": "Neither says how the dyers of Tam came to make the red.",
+     "C": "Sato says that it was the same red and cost half as much. Rao does not speak of Tam.",
+     "D": "Sato says so. Rao says nothing about what buyers believed.",
+     "E": "Both think so. For Rao the secret stopped rivals, and for Sato it impressed buyers."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pi-08",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "disagree",
+   "skills": [
+    "point at issue"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Vance: A person may be honest even though there are lies that she would tell if things went badly enough. To be honest is to have the habit of telling the truth. It is not to have sworn an oath.\n\nWray: Think of a man who has always told the truth only because he has never had anything to gain by lying, and who would lie tomorrow for a dollar. He has the habit. No one would call him honest.\n\nVance's and Wray's statements commit them to disagreeing about whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "most people who tell the truth do so because lying gains them nothing"
+    },
+    {
+     "id": "B",
+     "text": "a person who has always told the truth may be willing to lie"
+    },
+    {
+     "id": "C",
+     "text": "anyone who has the habit of telling the truth is an honest person"
+    },
+    {
+     "id": "D",
+     "text": "an honest person is one who would not tell a lie for any reason"
+    },
+    {
+     "id": "E",
+     "text": "it is sometimes right to tell a lie when things have gone badly"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Vance says what honesty is, and Wray offers a man who fits the definition but is not honest.",
+    "trap": "D takes Wray to hold the strictest view, but Wray objects only to a man who would lie for almost nothing.",
+    "full": "For Vance, to be honest is to have the habit. Wray's man has the habit, and Wray says that he is not honest. So Vance must say yes to C, and Wray must say no.",
+    "per_choice": {
+     "A": "Wray imagines one such man and says nothing about most people.",
+     "B": "Both think that this is possible.",
+     "D": "Vance denies this. Wray speaks of lying for a dollar, not for any reason at all.",
+     "E": "Neither says when lying is right."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pi-09",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "disagree",
+   "skills": [
+    "point at issue"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Xu: The fish ladder at the Brandt dam has been a failure. Of every five salmon that reach the dam, only one makes it up the ladder.\n\nYoder: Before the ladder was built, not one of them got past. One in five has been enough to fill the upper river with young salmon again, and that is what the ladder was built to do.\n\nThe dialogue provides the most support for the claim that Xu and Yoder disagree about whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the fish ladder at the Brandt dam has been a success"
+    },
+    {
+     "id": "B",
+     "text": "salmon were able to get past the dam before the ladder was built"
+    },
+    {
+     "id": "C",
+     "text": "only a fifth of the salmon that reach the dam get up the ladder"
+    },
+    {
+     "id": "D",
+     "text": "the upper river should be filled with young salmon again"
+    },
+    {
+     "id": "E",
+     "text": "a better ladder could be built than the one that is there now"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "They share the number and differ on the verdict.",
+    "trap": "C is what Xu's case rests on, and Yoder repeats it.",
+    "full": "Xu measures the ladder by the fish that fail to get up it, and Yoder by what it was built to do. So Xu calls it a failure, and Yoder's reply amounts to calling it a success. That is A.",
+    "per_choice": {
+     "B": "Yoder says that they were not. Xu does not say.",
+     "C": "Both accept the figure.",
+     "D": "Yoder says that this was the aim. Xu does not object to it.",
+     "E": "Neither of them speaks of another ladder."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pi-10",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "agree",
+   "skills": [
+    "point of agreement"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Zane: The last chapter of \"The Salt Road\" was written by the publisher after the author had died. New editions should leave it out. Someone who opens an author's book should be able to trust that the words are hers.\n\nAbara: The contract shows that the publisher did write it. But readers have known the book with that chapter for a hundred years, and it is a part of the book's history. Print it, with a note that says whose work it is.\n\nZane's and Abara's statements most support the claim that they agree about whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "new editions of the book should be printed without the chapter that the author did not write"
+    },
+    {
+     "id": "B",
+     "text": "the contract is the best evidence that there is of who wrote the last chapter of the book"
+    },
+    {
+     "id": "C",
+     "text": "the publisher did the author a wrong by adding a chapter to her book after her death"
+    },
+    {
+     "id": "D",
+     "text": "the book is better known to readers with its last chapter than it would be without it"
+    },
+    {
+     "id": "E",
+     "text": "readers of a new edition should not be led to think that the author wrote the last chapter"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "One would leave the chapter out, the other would label it; either way, no one is misled.",
+    "trap": "C is a feeling that both might share, but neither of them says that the author was wronged.",
+    "full": "Zane wants readers to be able to trust that the words are the author's. Abara wants a note saying whose work the chapter is. Under both plans, readers would not take the chapter for the author's. That is E.",
+    "per_choice": {
+     "A": "Zane says yes. Abara says that the chapter should be printed.",
+     "B": "Abara mentions the contract. Zane does not.",
+     "C": "Zane may think so. Abara does not say.",
+     "D": "Abara says only that readers have known it in that form. Zane says nothing of this."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pi-11",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "disagree",
+   "skills": [
+    "point at issue"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Bello: The city cut the Tarrant company's taxes, and the company opened a warehouse here with three hundred jobs. The wages paid there bring in more than the tax cut costs. It has been money well spent.\n\nCruz: The company had bought the land and hired its builders half a year before anyone at the city spoke of a tax cut. We paid for something that we would have had for nothing.\n\nBello's and Cruz's statements most support the claim that they disagree about whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the city should offer tax cuts to other companies from now on"
+    },
+    {
+     "id": "B",
+     "text": "the warehouse has brought three hundred jobs to the city"
+    },
+    {
+     "id": "C",
+     "text": "the company bought the land for its warehouse before the city cut its taxes"
+    },
+    {
+     "id": "D",
+     "text": "the tax cut has gained the city anything that is worth what it cost"
+    },
+    {
+     "id": "E",
+     "text": "the wages paid at the warehouse bring the city more than the tax cut costs"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Cruz grants what the warehouse brings and denies that the tax cut brought the warehouse.",
+    "trap": "E is Bello's sum, and Cruz leaves it alone. Her point is that it is the wrong sum.",
+    "full": "Bello credits the tax cut with the warehouse and calls it money well spent. Cruz says that the city got nothing for its money. D is what they differ about.",
+    "per_choice": {
+     "A": "Neither speaks of other companies.",
+     "B": "Cruz does not dispute the jobs, only what brought them.",
+     "C": "Cruz says so. Bello does not say.",
+     "E": "Bello says so. Cruz does not deny it. She says that the wages would have come anyway."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pi-12",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "disagree",
+   "skills": [
+    "point at issue"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Dorsey: Every one of the referee's calls should be checked on film. It slows the game down, I know. But nothing is more important in a game than that the calls be right.\n\nEklund: If nothing were more important than that, we would gladly watch a game that took nine hours. No one would. Let each team ask for three calls to be checked, and let the rest stand, mistakes and all.\n\nDorsey and Eklund disagree with each other about whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "it matters at all to those who watch a game whether the referee's calls are right"
+    },
+    {
+     "id": "B",
+     "text": "it is ever better to leave a wrong call as it is than to slow the game down"
+    },
+    {
+     "id": "C",
+     "text": "referees make so many mistakes that their calls cannot be trusted"
+    },
+    {
+     "id": "D",
+     "text": "checking every one of the referee's calls on film would make games longer"
+    },
+    {
+     "id": "E",
+     "text": "it should be left to the referee to say which of the calls are checked on film"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Eklund would let some calls stand, \"mistakes and all\"; Dorsey puts nothing above getting them right.",
+    "trap": "A makes Eklund's view too extreme. She ranks right calls below something else, which is not to say that they do not matter.",
+    "full": "Dorsey would accept any slowing of the game for the sake of right calls. Eklund would accept some wrong calls for the sake of the game's pace. B puts the question that divides them.",
+    "per_choice": {
+     "A": "Eklund would have some calls checked, so she does not deny that it matters.",
+     "C": "Neither says how many mistakes referees make.",
+     "D": "Both say that it would slow the game.",
+     "E": "Neither would leave it to the referee. Dorsey would check every call, and Eklund would let the teams ask."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pi-13",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "disagree",
+   "skills": [
+    "point at issue"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Hale: The floor of the Morrow crater is perfectly flat, as the bed of a lake is. It is reasonable to conclude that the crater once held a lake.\n\nIto: Lava makes a flat floor too, and every sample that has been taken from this one is lava.\n\nHale: Every sample has come from the top meter. The lava could be a thin sheet over the bed of a lake.\n\nIto: It could be. That is a reason to dig, and it is not a reason to conclude anything.\n\nHale and Ito disagree with each other about whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "all of the samples that have been taken from the floor of the crater are samples of lava"
+    },
+    {
+     "id": "B",
+     "text": "samples should be taken from deeper in the floor of the crater than they have been so far"
+    },
+    {
+     "id": "C",
+     "text": "a crater whose floor is perfectly flat must at one time have held either a lake or a sheet of lava"
+    },
+    {
+     "id": "D",
+     "text": "what is now known about the crater makes it reasonable to conclude that it once held a lake"
+    },
+    {
+     "id": "E",
+     "text": "the crater may once have held a lake whose bed now lies beneath a thin sheet of lava"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Both think that there might have been a lake; only Hale thinks that we may conclude it.",
+    "trap": "E is the possibility, which Ito grants. The quarrel is about what the evidence is good enough for.",
+    "full": "Hale begins with \"it is reasonable to conclude\". Ito ends with \"not a reason to conclude anything\". What might be true is not in dispute. What may now be concluded is, and that is D.",
+    "per_choice": {
+     "A": "Hale does not deny it. She says where the samples came from.",
+     "B": "Ito wants digging, and Hale says nothing against it.",
+     "C": "Neither says that these are the only two ways to get a flat floor.",
+     "E": "Ito says \"it could be\". They agree that it is possible."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pi-14",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "disagree",
+   "skills": [
+    "point at issue"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Jansen: The police stop teenagers for breaking the curfew in the poor parts of town and nowhere else. The council should do away with the curfew.\n\nKovac: That is how they use it, and it is shameful. But there is no law that cannot be used unfairly. When one is, the thing to correct is the way in which it is used.\n\nJansen's and Kovac's statements commit them to disagreeing about whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the council is able to change the way in which the police use the curfew"
+    },
+    {
+     "id": "B",
+     "text": "the unfair use of the curfew is a good enough reason to do away with it"
+    },
+    {
+     "id": "C",
+     "text": "there are laws that the police could not use unfairly even if they wanted to"
+    },
+    {
+     "id": "D",
+     "text": "the police have been unfair in the way that they have used the curfew"
+    },
+    {
+     "id": "E",
+     "text": "the curfew would do some good if the police used it in every part of town"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "They share the complaint and draw different lessons from it.",
+    "trap": "D is the heart of Jansen's case, but Kovac accepts it in full.",
+    "full": "Jansen goes straight from \"it is used unfairly\" to \"do away with it\". Kovac says that unfair use calls for a change in the use and not in the law. The step from one to the other is what they dispute, as B says.",
+    "per_choice": {
+     "A": "Kovac wants it changed but does not say who can change it.",
+     "C": "Kovac says that there are none. Jansen does not say.",
+     "D": "Kovac calls it shameful. They agree.",
+     "E": "Neither says what good the curfew would do."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pi-15",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "disagree",
+   "skills": [
+    "point at issue"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Lund: The label on Orla cheese says \"traditional\". That is untrue. The makers threw out their wooden vats in 1950, and for three hundred years before that the cheese had been made in nothing else.\n\nMbeki: They threw them out because mold grew in the wood. The recipe is three hundred years old, and so is the herd that gives the milk. That is what the tradition consists of.\n\nLund and Mbeki disagree with each other about whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "a cheese that is not made in wooden vats can rightly be called traditional Orla cheese"
+    },
+    {
+     "id": "B",
+     "text": "Orla cheese is still made by the same recipe as it was three hundred years ago"
+    },
+    {
+     "id": "C",
+     "text": "the makers of Orla cheese put the word \"traditional\" on the label to mislead buyers"
+    },
+    {
+     "id": "D",
+     "text": "the makers of Orla cheese had a good reason to throw out their wooden vats"
+    },
+    {
+     "id": "E",
+     "text": "Orla cheese tasted better when it was made in wooden vats than it does today"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "They agree about what changed in 1950 and differ about whether the vats are needed for the name.",
+    "trap": "D looks like a dispute, because Mbeki defends the makers, but Lund never blames them for the change itself.",
+    "full": "For Lund, giving up the vats made the word \"traditional\" untrue. For Mbeki, the tradition is the recipe and the herd, which are still there. So they divide over A.",
+    "per_choice": {
+     "B": "Mbeki says so. Lund does not deny it.",
+     "C": "Lund says that the word is untrue, not that anyone meant to mislead.",
+     "D": "Mbeki gives a reason. Lund does not say whether it was a good one.",
+     "E": "Neither speaks of the taste."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-pi-16",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "agree",
+   "skills": [
+    "point of agreement"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Nagy: A court should never hear a confession that was made under a threat. If courts heard them, the police would have every reason to threaten people.\n\nOlsen: They should indeed be kept out, but that is not why. The police could be kept from threatening people in other ways, such as by dismissing those who do it. Such a confession should be kept out because no one can tell whether it is true.\n\nThe statements above provide the most support for the claim that Nagy and Olsen agree about whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "a confession made under a threat should be kept out of court because it is less likely to be true than other confessions are"
+    },
+    {
+     "id": "B",
+     "text": "the police would threaten people more often than they do now if courts were to hear confessions made under a threat"
+    },
+    {
+     "id": "C",
+     "text": "a confession made under a threat should be kept out of court because of what the police would do if it were heard"
+    },
+    {
+     "id": "D",
+     "text": "members of the police who have made threats in order to get a confession should be dismissed"
+    },
+    {
+     "id": "E",
+     "text": "a confession made under a threat should be kept out of court even if there are other ways to keep the police from making threats"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "They share a rule and quarrel about the reason for it, so look for the rule without a reason attached.",
+    "trap": "C begins with the rule that they share and then adds the reason that only one of them accepts.",
+    "full": "Nagy says \"never\". Olsen thinks that there are other ways to control the police and would still keep the confessions out. So both would say yes to E, which gives the rule and leaves the reason open.",
+    "per_choice": {
+     "A": "Nagy says nothing about whether such confessions are true.",
+     "B": "Nagy says that they would have reason to. Olsen offers other ways to stop them, but does not say whether Nagy is right about this.",
+     "C": "This is Nagy's reason, and Olsen says \"that is not why\".",
+     "D": "Olsen mentions this as a possible way. Nagy does not speak of it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

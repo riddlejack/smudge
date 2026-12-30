@@ -1,0 +1,1932 @@
+{
+ "format": 1,
+ "pack": "gre-quant-algebra",
+ "exam": "gre",
+ "title": "Algebra & Inequalities",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "absolute_value",
+   "skills": [
+    "absolute value as a distance"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "many"
+   },
+   "stem": "If $|x - 8| < 9$, which of the following could be the value of $x$?\n\nIndicate all such values.",
+   "key": [
+    "D",
+    "E"
+   ],
+   "explanation": {
+    "key_step": "Split it: $-9 < x - 8 < 9$.",
+    "trap": "An absolute value gives two boundaries, one on each side. Solving only the positive case loses half the answer.",
+    "full": "$-9 < x - 8 < 9$ gives $-1 < x < 17$. The boundary values themselves do not count. From the list that leaves $0$, $16$.",
+    "per_choice": {
+     "A": "$|-16| = 16$, which is more than 9.",
+     "B": "$|-10| = 10$, which is more than 9.",
+     "C": "$|-9| = 9$, which is exactly 9.",
+     "D": "$|-8| = 8$, which is less than 9.",
+     "E": "$|8| = 8$, which is less than 9.",
+     "F": "$|9| = 9$, which is exactly 9."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the inequality, then checked by putting in each value."
+   },
+   "family": "t:gre-distance-from-a-point",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-8$"
+    },
+    {
+     "id": "B",
+     "text": "$-2$"
+    },
+    {
+     "id": "C",
+     "text": "$-1$"
+    },
+    {
+     "id": "D",
+     "text": "$0$"
+    },
+    {
+     "id": "E",
+     "text": "$16$"
+    },
+    {
+     "id": "F",
+     "text": "$17$"
+    }
+   ],
+   "id": "gre-distance-from-a-point-4125fab4"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "absolute_value",
+   "skills": [
+    "absolute value as a distance"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "many"
+   },
+   "stem": "If $|3x - 21| < 5$, which of the following could be the value of $x$?\n\nIndicate all such values.",
+   "key": [
+    "D",
+    "E"
+   ],
+   "explanation": {
+    "key_step": "Split it: $-5 < 3x - 21 < 5$.",
+    "trap": "An absolute value gives two boundaries, one on each side. Solving only the positive case loses half the answer.",
+    "full": "$-5 < 3x - 21 < 5$ gives $\\frac{16}{3} < x < \\frac{26}{3}$. The boundary values themselves do not count. From the list that leaves $6$, $7$.",
+    "per_choice": {
+     "A": "$|-42| = 42$, which is more than 5.",
+     "B": "$|-21| = 21$, which is more than 5.",
+     "C": "$|-6| = 6$, which is more than 5.",
+     "D": "$|-3| = 3$, which is less than 5.",
+     "E": "$|0| = 0$, which is less than 5.",
+     "F": "$|6| = 6$, which is more than 5."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the inequality, then checked by putting in each value."
+   },
+   "family": "t:gre-distance-from-a-point",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-7$"
+    },
+    {
+     "id": "B",
+     "text": "$0$"
+    },
+    {
+     "id": "C",
+     "text": "$5$"
+    },
+    {
+     "id": "D",
+     "text": "$6$"
+    },
+    {
+     "id": "E",
+     "text": "$7$"
+    },
+    {
+     "id": "F",
+     "text": "$9$"
+    }
+   ],
+   "id": "gre-distance-from-a-point-237d861f"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "absolute_value",
+   "skills": [
+    "absolute value as a distance"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "many"
+   },
+   "stem": "If $|2x - 10| > 7$, which of the following could be the value of $x$?\n\nIndicate all such values.",
+   "key": [
+    "A",
+    "B",
+    "C",
+    "F"
+   ],
+   "explanation": {
+    "key_step": "Split it: $2x - 10 > 7$ or $2x - 10 < -7$.",
+    "trap": "An absolute value gives two boundaries, one on each side. Solving only the positive case loses half the answer.",
+    "full": "Either $x > \\frac{17}{2}$ or $x < \\frac{3}{2}$. The boundary values themselves do not count. From the list that leaves $-5$, $0$, $1$, $9$.",
+    "per_choice": {
+     "A": "$|-20| = 20$, which is more than 7.",
+     "B": "$|-10| = 10$, which is more than 7.",
+     "C": "$|-8| = 8$, which is more than 7.",
+     "D": "$|0| = 0$, which is less than 7.",
+     "E": "$|6| = 6$, which is less than 7.",
+     "F": "$|8| = 8$, which is more than 7."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the inequality, then checked by putting in each value."
+   },
+   "family": "t:gre-distance-from-a-point",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-5$"
+    },
+    {
+     "id": "B",
+     "text": "$0$"
+    },
+    {
+     "id": "C",
+     "text": "$1$"
+    },
+    {
+     "id": "D",
+     "text": "$5$"
+    },
+    {
+     "id": "E",
+     "text": "$8$"
+    },
+    {
+     "id": "F",
+     "text": "$9$"
+    }
+   ],
+   "id": "gre-distance-from-a-point-ec556881"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "linear_equations",
+   "skills": [
+    "add equations to get what is asked"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $3x + 8y = 20$ and $8x + 3y = 35$, what is the value of $x + y$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Add the equations: $11x + 11y = 55$.",
+    "trap": "You can solve for $x$ and $y$ one at a time, but it takes three times as long and the question asks only for the sum.",
+    "full": "Adding gives $11(x + y) = 55$, so $x + y = 5$. (Solving fully gives $x = 4$ and $y = 1$.)",
+    "per_choice": {
+     "A": "Adds the equations but forgets to divide by 11.",
+     "C": "The value of $x$ alone.",
+     "D": "The value of $x - y$.",
+     "E": "The value of $y$ alone."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the equations, then checked by solving for each letter."
+   },
+   "family": "t:gre-add-the-equations",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "55"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "3"
+    },
+    {
+     "id": "E",
+     "text": "1"
+    }
+   ],
+   "id": "gre-add-the-equations-8b65c532"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "linear_equations",
+   "skills": [
+    "add equations to get what is asked"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $9x + 5y = 144$ and $5x + 9y = 136$, what is the value of $x + y$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Add the equations: $14x + 14y = 280$.",
+    "trap": "You can solve for $x$ and $y$ one at a time, but it takes three times as long and the question asks only for the sum.",
+    "full": "Adding gives $14(x + y) = 280$, so $x + y = 20$. (Solving fully gives $x = 11$ and $y = 9$.)",
+    "per_choice": {
+     "A": "The value of $x$ alone.",
+     "B": "Close, but put it back into the question and it does not work.",
+     "D": "Close, but put it back into the question and it does not work.",
+     "E": "The product $xy$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the equations, then checked by solving for each letter."
+   },
+   "family": "t:gre-add-the-equations",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "11"
+    },
+    {
+     "id": "B",
+     "text": "19"
+    },
+    {
+     "id": "C",
+     "text": "20"
+    },
+    {
+     "id": "D",
+     "text": "21"
+    },
+    {
+     "id": "E",
+     "text": "99"
+    }
+   ],
+   "id": "gre-add-the-equations-a5e39568"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "linear_equations",
+   "skills": [
+    "add equations to get what is asked"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $9x + 8y = 36$ and $8x + 9y = 49$, what is the value of $x + y$?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Add the equations: $17x + 17y = 85$.",
+    "trap": "You can solve for $x$ and $y$ one at a time, but it takes three times as long and the question asks only for the sum.",
+    "full": "Adding gives $17(x + y) = 85$, so $x + y = 5$. (Solving fully gives $x = -4$ and $y = 9$.)",
+    "per_choice": {
+     "A": "Adds the equations but forgets to divide by 17.",
+     "B": "Divides the sum by 2.",
+     "C": "The value of $y$ alone.",
+     "D": "Close, but put it back into the question and it does not work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the equations, then checked by solving for each letter."
+   },
+   "family": "t:gre-add-the-equations",
+   "variant": "9",
+   "choices": [
+    {
+     "id": "A",
+     "text": "85"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{85}{2}$"
+    },
+    {
+     "id": "C",
+     "text": "9"
+    },
+    {
+     "id": "D",
+     "text": "6"
+    },
+    {
+     "id": "E",
+     "text": "5"
+    }
+   ],
+   "id": "gre-add-the-equations-0e5a97cd"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "both roots count"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$x^2 + 14x + 45 = 0$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $x$ | $-9$ |",
+   "key": "D",
+   "explanation": {
+    "key_step": "Factor: $(x + 9)(x + 5) = 0$, so $x = -9$ or $x = -5$.",
+    "trap": "Two possible values do not automatically mean the answer is D. Compare both before you decide.",
+    "full": "The equation factors to give $x = -9$ or $x = -5$. Compare each with $-9$: they do not give the same result, so the relationship cannot be determined.",
+    "per_choice": {
+     "A": "True for $x = -5$, but check $x = -9$ as well.",
+     "B": "True for $x = -9$, but check $x = -5$ as well.",
+     "C": "At most one of the two roots can equal Quantity B."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored, then checked by trying every integer from -60 to 60."
+   },
+   "family": "t:gre-both-roots",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-both-roots-598ce692"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "both roots count"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$x^2 - 9x + 14 = 0$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $x$ | $-1$ |",
+   "key": "A",
+   "explanation": {
+    "key_step": "Factor: $(x - 2)(x - 7) = 0$, so $x = 2$ or $x = 7$.",
+    "trap": "Two possible values do not automatically mean the answer is D. Compare both before you decide.",
+    "full": "The equation factors to give $x = 2$ or $x = 7$. Compare each with $-1$: both are greater, so Quantity A is greater.",
+    "per_choice": {
+     "B": "The roots are $2$ and $7$. Compare each with $-1$.",
+     "C": "$-1$ is not a root.",
+     "D": "There are two values of $x$, but both fall on the same side of Quantity B."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored, then checked by trying every integer from -60 to 60."
+   },
+   "family": "t:gre-both-roots",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-both-roots-f5fad7d1"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "both roots count"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$x^2 - 9x + 8 = 0$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $x$ | $11$ |",
+   "key": "B",
+   "explanation": {
+    "key_step": "Factor: $(x - 1)(x - 8) = 0$, so $x = 1$ or $x = 8$.",
+    "trap": "Two possible values do not automatically mean the answer is D. Compare both before you decide.",
+    "full": "The equation factors to give $x = 1$ or $x = 8$. Compare each with $11$: both are less, so Quantity B is greater.",
+    "per_choice": {
+     "A": "The roots are $1$ and $8$. Compare each with $11$.",
+     "C": "$11$ is not a root.",
+     "D": "There are two values of $x$, but both fall on the same side of Quantity B."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored, then checked by trying every integer from -60 to 60."
+   },
+   "family": "t:gre-both-roots",
+   "variant": "11",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-both-roots-856868ae"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "functions",
+   "skills": [
+    "follow a made-up rule"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "For all numbers $x$ and $y$, let $x \\star y = x^2 - xy$. If $4 \\star k = 36$, what is the value of $k$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Replace $x$ with 4 and $y$ with $k$: $16 - 4k = 36$.",
+    "trap": "The symbol means nothing on its own. Only the rule matters, and the first number goes in for $x$.",
+    "full": "The rule gives $16 - 4k = 36$. Solving, $k = -5$. Check: $4 \\star (-5) = 36$.",
+    "per_choice": {
+     "A": "Repeats the result without solving.",
+     "B": "Divides by 4 and stops.",
+     "C": "Close, but put it back into the question and it does not work.",
+     "E": "Close, but put it back into the question and it does not work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the equation, then checked by trying every integer from -80 to 80."
+   },
+   "family": "t:gre-new-symbol",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "36"
+    },
+    {
+     "id": "B",
+     "text": "9"
+    },
+    {
+     "id": "C",
+     "text": "$-4$"
+    },
+    {
+     "id": "D",
+     "text": "$-5$"
+    },
+    {
+     "id": "E",
+     "text": "$-7$"
+    }
+   ],
+   "id": "gre-new-symbol-bea25bf0"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "functions",
+   "skills": [
+    "follow a made-up rule"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "For all numbers $x$ and $y$, let $x \\star y = x^2 - xy$. If $5 \\star k = 20$, what is the value of $k$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Replace $x$ with 5 and $y$ with $k$: $25 - 5k = 20$.",
+    "trap": "The symbol means nothing on its own. Only the rule matters, and the first number goes in for $x$.",
+    "full": "The rule gives $25 - 5k = 20$. Solving, $k = 1$. Check: $5 \\star 1 = 20$.",
+    "per_choice": {
+     "B": "Close, but put it back into the question and it does not work.",
+     "C": "Adds the first number back at the end.",
+     "D": "Subtracts instead of following the rule.",
+     "E": "Repeats the result without solving."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the equation, then checked by trying every integer from -80 to 80."
+   },
+   "family": "t:gre-new-symbol",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "15"
+    },
+    {
+     "id": "E",
+     "text": "20"
+    }
+   ],
+   "id": "gre-new-symbol-f3fe8b78"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "functions",
+   "skills": [
+    "follow a made-up rule"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "For all numbers $x$ and $y$, let $x \\star y = x^2 - xy$. If $3 \\star k = 21$, what is the value of $k$?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Replace $x$ with 3 and $y$ with $k$: $9 - 3k = 21$.",
+    "trap": "The symbol means nothing on its own. Only the rule matters, and the first number goes in for $x$.",
+    "full": "The rule gives $9 - 3k = 21$. Solving, $k = -4$. Check: $3 \\star (-4) = 21$.",
+    "per_choice": {
+     "A": "Repeats the result without solving.",
+     "B": "Loses a sign.",
+     "C": "Adds the first number back at the end.",
+     "D": "Close, but put it back into the question and it does not work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the equation, then checked by trying every integer from -80 to 80."
+   },
+   "family": "t:gre-new-symbol",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "21"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "$-1$"
+    },
+    {
+     "id": "D",
+     "text": "$-3$"
+    },
+    {
+     "id": "E",
+     "text": "$-4$"
+    }
+   ],
+   "id": "gre-new-symbol-8245a3d7"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "use the square of a sum"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "If $x + y = 12$ and $xy = 32$, what is the value of $(x - y)^2$?",
+   "key": {
+    "value": "16",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "$(x - y)^2 = (x + y)^2 - 4xy = 144 - (128)$.",
+    "trap": "$(x - y)^2$ differs from $(x + y)^2$ by $4xy$, not $2xy$.",
+    "full": "Start from $(x + y)^2 = x^2 + 2xy + y^2$. So $(x - y)^2 = (x + y)^2 - 4xy = 144 - (128) = 16$. (Here $x$ and $y$ are $4$ and $8$, which gives the same value.)"
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the identity, then checked with the two numbers themselves."
+   },
+   "family": "t:gre-sum-and-product",
+   "variant": "0",
+   "id": "gre-sum-and-product-e514aca1"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "use the square of a sum"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "If $x + y = 1$ and $xy = -56$, what is the value of $x^2 + y^2$?",
+   "key": {
+    "value": "113",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "$x^2 + y^2 = (x + y)^2 - 2xy = 1 - (-112)$.",
+    "trap": "$(x + y)^2$ is not $x^2 + y^2$. The middle term $2xy$ has to come out.",
+    "full": "Start from $(x + y)^2 = x^2 + 2xy + y^2$. So $x^2 + y^2 = (x + y)^2 - 2xy = 1 - (-112) = 113$. (Here $x$ and $y$ are $-7$ and $8$, which gives the same value.)"
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the identity, then checked with the two numbers themselves."
+   },
+   "family": "t:gre-sum-and-product",
+   "variant": "1",
+   "id": "gre-sum-and-product-17b9864b"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "use the square of a sum"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "If $x + y = 14$ and $xy = 48$, what is the value of $x^2 + y^2$?",
+   "key": {
+    "value": "100",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "$x^2 + y^2 = (x + y)^2 - 2xy = 196 - (96)$.",
+    "trap": "$(x + y)^2$ is not $x^2 + y^2$. The middle term $2xy$ has to come out.",
+    "full": "Start from $(x + y)^2 = x^2 + 2xy + y^2$. So $x^2 + y^2 = (x + y)^2 - 2xy = 196 - (96) = 100$. (Here $x$ and $y$ are $6$ and $8$, which gives the same value.)"
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the identity, then checked with the two numbers themselves."
+   },
+   "family": "t:gre-sum-and-product",
+   "variant": "2",
+   "id": "gre-sum-and-product-db68f560"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "test the corners of a range"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $-4 \\le x \\le 2$ and $-5 \\le y \\le 1$, what is the least possible value of $xy$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The extreme values of a product are at the ends of the ranges, so multiply all four pairs of ends.",
+    "trap": "The least product needs one negative and one positive number, not the two smallest numbers.",
+    "full": "The four products are $-4 \\times -5 = 20$, $-4 \\times 1 = -4$, $2 \\times -5 = -10$ and $2 \\times 1 = 2$. The least is $-10$.",
+    "per_choice": {
+     "A": "Forgets that two negatives make a positive.",
+     "B": "Adds the products of the ends.",
+     "D": "Adds the lower ends.",
+     "E": "Adds the upper ends."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the ends, then checked every half step in both ranges."
+   },
+   "family": "t:gre-greatest-product",
+   "variant": "121",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-20$"
+    },
+    {
+     "id": "B",
+     "text": "$-18$"
+    },
+    {
+     "id": "C",
+     "text": "$-10$"
+    },
+    {
+     "id": "D",
+     "text": "$-9$"
+    },
+    {
+     "id": "E",
+     "text": "3"
+    }
+   ],
+   "id": "gre-greatest-product-ff24384f"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "test the corners of a range"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $-5 \\le x \\le 1$ and $-4 \\le y \\le 6$, what is the greatest possible value of $xy$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The extreme values of a product are at the ends of the ranges, so multiply all four pairs of ends.",
+    "trap": "Two negative ends multiply to a positive number, which can beat the product of the two largest values.",
+    "full": "The four products are $-5 \\times -4 = 20$, $-5 \\times 6 = -30$, $1 \\times -4 = -4$ and $1 \\times 6 = 6$. The greatest is $20$.",
+    "per_choice": {
+     "A": "Drops the minus sign.",
+     "B": "The product of the two upper ends, which misses the case where both numbers are negative.",
+     "C": "Adds the upper ends.",
+     "E": "Drops the minus sign."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the ends, then checked every half step in both ranges."
+   },
+   "family": "t:gre-greatest-product",
+   "variant": "125",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "7"
+    },
+    {
+     "id": "D",
+     "text": "20"
+    },
+    {
+     "id": "E",
+     "text": "30"
+    }
+   ],
+   "id": "gre-greatest-product-011ae22f"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "test the corners of a range"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $-5 \\le x \\le 3$ and $-6 \\le y \\le 4$, what is the greatest possible value of $xy$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The extreme values of a product are at the ends of the ranges, so multiply all four pairs of ends.",
+    "trap": "Two negative ends multiply to a positive number, which can beat the product of the two largest values.",
+    "full": "The four products are $-5 \\times -6 = 30$, $-5 \\times 4 = -20$, $3 \\times -6 = -18$ and $3 \\times 4 = 12$. The greatest is $30$.",
+    "per_choice": {
+     "B": "Drops the minus sign.",
+     "C": "Drops the minus sign.",
+     "D": "The product of the two upper ends, which misses the case where both numbers are negative.",
+     "E": "Adds the upper ends."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the ends, then checked every half step in both ranges."
+   },
+   "family": "t:gre-greatest-product",
+   "variant": "128",
+   "choices": [
+    {
+     "id": "A",
+     "text": "30"
+    },
+    {
+     "id": "B",
+     "text": "20"
+    },
+    {
+     "id": "C",
+     "text": "18"
+    },
+    {
+     "id": "D",
+     "text": "12"
+    },
+    {
+     "id": "E",
+     "text": "7"
+    }
+   ],
+   "id": "gre-greatest-product-aa6a9db5"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "sequences",
+   "skills": [
+    "find the step from two terms"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a certain sequence, each term after the first is found by adding the same number to the term before it. The 4th term is $-21$ and the 10th term is $-45$. What is the 29th term?",
+   "key": "B",
+   "explanation": {
+    "key_step": "From the 4th term to the 10th there are 6 steps, so each step is $-24 \\div 6 = -4$.",
+    "trap": "Count steps, not terms. There is always one fewer.",
+    "full": "The common difference is $-4$. From the 10th term to the 29th is 19 more steps: $-45 + 19 \\times (-4) = -121$.",
+    "per_choice": {
+     "A": "Adds 29 steps to the 10th term.",
+     "C": "One step too few.",
+     "D": "Two steps too few.",
+     "E": "Doubles the gap between the two known terms."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the step size, then checked by writing out the sequence."
+   },
+   "family": "t:gre-two-known-terms",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-161$"
+    },
+    {
+     "id": "B",
+     "text": "$-121$"
+    },
+    {
+     "id": "C",
+     "text": "$-117$"
+    },
+    {
+     "id": "D",
+     "text": "$-113$"
+    },
+    {
+     "id": "E",
+     "text": "$-69$"
+    }
+   ],
+   "id": "gre-two-known-terms-935d0e16"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "sequences",
+   "skills": [
+    "find the step from two terms"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a certain sequence, each term after the first is found by adding the same number to the term before it. The 6th term is $60$ and the 15th term is $87$. What is the 26th term?",
+   "key": "E",
+   "explanation": {
+    "key_step": "From the 6th term to the 15th there are 9 steps, so each step is $27 \\div 9 = 3$.",
+    "trap": "Count steps, not terms. There is always one fewer.",
+    "full": "The common difference is $3$. From the 15th term to the 26th is 11 more steps: $87 + 11 \\times 3 = 120$.",
+    "per_choice": {
+     "A": "Adds 26 steps to the 15th term.",
+     "B": "Adds 26 steps to the 6th term. Only 20 steps are needed.",
+     "C": "Two steps too many.",
+     "D": "One step too many."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the step size, then checked by writing out the sequence."
+   },
+   "family": "t:gre-two-known-terms",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "165"
+    },
+    {
+     "id": "B",
+     "text": "138"
+    },
+    {
+     "id": "C",
+     "text": "126"
+    },
+    {
+     "id": "D",
+     "text": "123"
+    },
+    {
+     "id": "E",
+     "text": "120"
+    }
+   ],
+   "id": "gre-two-known-terms-5f0f3055"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "sequences",
+   "skills": [
+    "find the step from two terms"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a certain sequence, each term after the first is found by adding the same number to the term before it. The 5th term is $50$ and the 13th term is $106$. What is the 26th term?",
+   "key": "C",
+   "explanation": {
+    "key_step": "From the 5th term to the 13th there are 8 steps, so each step is $56 \\div 8 = 7$.",
+    "trap": "Count steps, not terms. There is always one fewer.",
+    "full": "The common difference is $7$. From the 13th term to the 26th is 13 more steps: $106 + 13 \\times 7 = 197$.",
+    "per_choice": {
+     "A": "Two steps too few.",
+     "B": "One step too few.",
+     "D": "One step too many.",
+     "E": "Adds 26 steps to the 5th term. Only 21 steps are needed."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the step size, then checked by writing out the sequence."
+   },
+   "family": "t:gre-two-known-terms",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "183"
+    },
+    {
+     "id": "B",
+     "text": "190"
+    },
+    {
+     "id": "C",
+     "text": "197"
+    },
+    {
+     "id": "D",
+     "text": "204"
+    },
+    {
+     "id": "E",
+     "text": "232"
+    }
+   ],
+   "id": "gre-two-known-terms-ad7c71a4"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "ratios",
+   "skills": [
+    "turn an equation into a ratio"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $\\frac{9p}{5} = \\frac{q}{3}$ and $q \\ne 0$, what is the value of $\\frac{p}{q}$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Multiply both sides by $\\frac{5}{9}$, then divide by $q$.",
+    "trap": "The question asks for $\\frac{p}{q}$, not $\\frac{q}{p}$. Check with easy numbers.",
+    "full": "Multiplying both sides by $\\frac{5}{9}$ gives $p = \\frac{5}{9} \\times \\frac{q}{3} = \\frac{5q}{27}$. Dividing by $q$, $\\frac{p}{q} = \\frac{5}{27}$.",
+    "per_choice": {
+     "A": "Multiplies by 9 and divides by 5. It should be the reverse.",
+     "B": "Leaves out the 3.",
+     "C": "Adds 9 and 3 instead of multiplying.",
+     "E": "Moves every number to the wrong side."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Rearranged, then checked by picking a value for one letter and working out the other."
+   },
+   "family": "t:gre-ratio-from-equation",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{3}{5}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{5}{9}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{5}{12}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{5}{27}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{1}{15}$"
+    }
+   ],
+   "id": "gre-ratio-from-equation-048c2ade"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "ratios",
+   "skills": [
+    "turn an equation into a ratio"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $\\frac{8p}{3} = \\frac{q}{3}$ and $q \\ne 0$, what is the value of $\\frac{p}{q}$?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Multiply both sides by $\\frac{3}{8}$, then divide by $q$.",
+    "trap": "The question asks for $\\frac{p}{q}$, not $\\frac{q}{p}$. Check with easy numbers.",
+    "full": "Multiplying both sides by $\\frac{3}{8}$ gives $p = \\frac{3}{8} \\times \\frac{q}{3} = \\frac{3q}{24}$. Dividing by $q$, $\\frac{p}{q} = \\frac{1}{8}$.",
+    "per_choice": {
+     "A": "Multiplies by 3 instead of dividing.",
+     "B": "Multiplies by 8 and divides by 3. It should be the reverse.",
+     "C": "Reads only the right side.",
+     "D": "Adds 8 and 3 instead of multiplying."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Rearranged, then checked by picking a value for one letter and working out the other."
+   },
+   "family": "t:gre-ratio-from-equation",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{9}{8}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{8}{9}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{1}{3}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{3}{11}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{1}{8}$"
+    }
+   ],
+   "id": "gre-ratio-from-equation-75b0134d"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "ratios",
+   "skills": [
+    "turn an equation into a ratio"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $\\frac{8x}{9} = \\frac{y}{5}$ and $y \\ne 0$, what is the value of $\\frac{x}{y}$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Multiply both sides by $\\frac{9}{8}$, then divide by $y$.",
+    "trap": "The question asks for $\\frac{x}{y}$, not $\\frac{y}{x}$. Check with easy numbers.",
+    "full": "Multiplying both sides by $\\frac{9}{8}$ gives $x = \\frac{9}{8} \\times \\frac{y}{5} = \\frac{9y}{40}$. Dividing by $y$, $\\frac{x}{y} = \\frac{9}{40}$.",
+    "per_choice": {
+     "A": "Multiplies by 8 and divides by 9. It should be the reverse.",
+     "B": "Reads only the right side.",
+     "D": "Adds 8 and 5 instead of multiplying.",
+     "E": "Upside down: this is $\\frac{y}{x}$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Rearranged, then checked by picking a value for one letter and working out the other."
+   },
+   "family": "t:gre-ratio-from-equation",
+   "variant": "11",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{8}{45}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{1}{5}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{9}{40}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{9}{13}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{40}{9}$"
+    }
+   ],
+   "id": "gre-ratio-from-equation-5e2b3e1c"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "flip the sign when dividing by a negative"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$-6x - 15 > -57$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $x$ | $8$ |",
+   "key": "B",
+   "explanation": {
+    "key_step": "Subtract, then divide by $-6$ and flip the sign: $x < 7$.",
+    "trap": "Dividing by a negative number reverses the inequality.",
+    "full": "$-6x - 15 > -57$ becomes $-6x > -42$, so $x < 7$. Every such value is less than $8$, so Quantity B is greater.",
+    "per_choice": {
+     "A": "This needs every possible $x$ to be above $8$. The solution is $x < 7$.",
+     "C": "$x$ takes many values, so it cannot always equal $8$.",
+     "D": "The solution is $x < 7$, and all of it lies on one side of $8$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the inequality, then checked quarter steps from -50 to 50."
+   },
+   "family": "t:gre-flip-the-sign",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-flip-the-sign-cf6d2525"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "flip the sign when dividing by a negative"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$-3x - 11 < -11$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $x$ | $-1$ |",
+   "key": "A",
+   "explanation": {
+    "key_step": "Subtract, then divide by $-3$ and flip the sign: $x > 0$.",
+    "trap": "Dividing by a negative number reverses the inequality.",
+    "full": "$-3x - 11 < -11$ becomes $-3x < 0$, so $x > 0$. Every such value is greater than $-1$, so Quantity A is greater.",
+    "per_choice": {
+     "B": "This needs every possible $x$ to be below $-1$. The solution is $x > 0$.",
+     "C": "$x$ takes many values, so it cannot always equal $-1$.",
+     "D": "The solution is $x > 0$, and all of it lies on one side of $-1$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the inequality, then checked quarter steps from -50 to 50."
+   },
+   "family": "t:gre-flip-the-sign",
+   "variant": "16",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-flip-the-sign-c1149b29"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "flip the sign when dividing by a negative"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$-5x + 3 < 38$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $x$ | $-7$ |",
+   "key": "A",
+   "explanation": {
+    "key_step": "Subtract, then divide by $-5$ and flip the sign: $x > -7$.",
+    "trap": "Dividing by a negative number reverses the inequality.",
+    "full": "$-5x + 3 < 38$ becomes $-5x < 35$, so $x > -7$. Every such value is greater than $-7$, so Quantity A is greater.",
+    "per_choice": {
+     "B": "This needs every possible $x$ to be below $-7$. The solution is $x > -7$.",
+     "C": "$x$ takes many values, so it cannot always equal $-7$.",
+     "D": "The solution is $x > -7$, and all of it lies on one side of $-7$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the inequality, then checked quarter steps from -50 to 50."
+   },
+   "family": "t:gre-flip-the-sign",
+   "variant": "17",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-flip-the-sign-bd03cb4b"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "sum and product of roots"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the equation $x^2 - 15x + k = 0$, $k$ is a constant and one solution is four times the other. What is the value of $k$?",
+   "key": "E",
+   "explanation": {
+    "key_step": "The solutions add up to 15 and multiply to $k$.",
+    "trap": "$k$ is the product of the solutions, not one of them.",
+    "full": "The solutions are $p$ and $4p$, so $5p = 15$ and $p = 3$. The other is 12, and $k = 3 \\times 12 = 36$.",
+    "per_choice": {
+     "A": "Squares the larger solution.",
+     "B": "Multiplies the middle number by the ratio.",
+     "C": "Adds the sum of the solutions.",
+     "D": "Close, but put it back into the question and it does not work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the sum and product of the roots, then tried every pair with that sum."
+   },
+   "family": "t:gre-one-root-a-multiple",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "144"
+    },
+    {
+     "id": "B",
+     "text": "60"
+    },
+    {
+     "id": "C",
+     "text": "51"
+    },
+    {
+     "id": "D",
+     "text": "40"
+    },
+    {
+     "id": "E",
+     "text": "36"
+    }
+   ],
+   "id": "gre-one-root-a-multiple-3118ab7c"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "sum and product of roots"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the equation $x^2 - 6x + k = 0$, $k$ is a constant and one solution is twice the other. What is the value of $k$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The solutions add up to 6 and multiply to $k$.",
+    "trap": "$k$ is the product of the solutions, not one of them.",
+    "full": "The solutions are $p$ and $2p$, so $3p = 6$ and $p = 2$. The other is 4, and $k = 2 \\times 4 = 8$.",
+    "per_choice": {
+     "A": "The smaller solution.",
+     "C": "Close, but put it back into the question and it does not work.",
+     "D": "Multiplies the middle number by the ratio.",
+     "E": "Squares the larger solution."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the sum and product of the roots, then tried every pair with that sum."
+   },
+   "family": "t:gre-one-root-a-multiple",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "10"
+    },
+    {
+     "id": "D",
+     "text": "12"
+    },
+    {
+     "id": "E",
+     "text": "16"
+    }
+   ],
+   "id": "gre-one-root-a-multiple-644d47d3"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "sum and product of roots"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the equation $x^2 - 35x + k = 0$, $k$ is a constant and one solution is four times the other. What is the value of $k$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The solutions add up to 35 and multiply to $k$.",
+    "trap": "$k$ is the product of the solutions, not one of them.",
+    "full": "The solutions are $p$ and $4p$, so $5p = 35$ and $p = 7$. The other is 28, and $k = 7 \\times 28 = 196$.",
+    "per_choice": {
+     "A": "The larger solution.",
+     "B": "Multiplies the middle number by the ratio.",
+     "D": "Close, but put it back into the question and it does not work.",
+     "E": "Squares the larger solution."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the sum and product of the roots, then tried every pair with that sum."
+   },
+   "family": "t:gre-one-root-a-multiple",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "28"
+    },
+    {
+     "id": "B",
+     "text": "140"
+    },
+    {
+     "id": "C",
+     "text": "196"
+    },
+    {
+     "id": "D",
+     "text": "200"
+    },
+    {
+     "id": "E",
+     "text": "784"
+    }
+   ],
+   "id": "gre-one-root-a-multiple-bd4abf21"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "test numbers above and below 1"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$a > 0 \\text{ and } b > 0$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $ab$ | $a + b$ |",
+   "key": "D",
+   "explanation": {
+    "key_step": "Try small numbers, then fractions, then larger ones.",
+    "trap": "Multiplying does not always make a number bigger. It does not when a factor is below 1.",
+    "full": "With 1 and 1 the sum is larger. With 5 and 5 the product is.",
+    "per_choice": {
+     "A": "True in some cases the question allows, not in all.",
+     "B": "True in some cases the question allows, not in all.",
+     "C": "They are equal in one case at most."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-product-or-sum",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-product-or-sum-4411f90f"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "test numbers above and below 1"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$m > 4 \\text{ and } n > 4$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $mn$ | $m + n$ |",
+   "key": "A",
+   "explanation": {
+    "key_step": "Try small numbers, then fractions, then larger ones.",
+    "trap": "Multiplying does not always make a number bigger. It does not when a factor is below 1.",
+    "full": "Say $m$ is the larger of the two. Then $mn > 4m$, which is at least $2m$, and $2m$ is at least $m + n$.",
+    "per_choice": {
+     "B": "Quantity B is not larger here. Multiplying does not always make a number bigger. It does not when a factor is below 1.",
+     "C": "One is larger. Multiplying does not always make a number bigger. It does not when a factor is below 1.",
+     "D": "What is given settles it: every allowed case comes out the same way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-product-or-sum",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-product-or-sum-c4032de8"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "test numbers above and below 1"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$0 < a < 1 \\text{ and } 0 < b < 1$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $ab$ | $a + b$ |",
+   "key": "B",
+   "explanation": {
+    "key_step": "Try small numbers, then fractions, then larger ones.",
+    "trap": "Multiplying does not always make a number bigger. It does not when a factor is below 1.",
+    "full": "The product is smaller than each number, so it is smaller than their sum.",
+    "per_choice": {
+     "A": "Quantity A is not larger here. Multiplying does not always make a number bigger. It does not when a factor is below 1.",
+     "C": "One is larger. Multiplying does not always make a number bigger. It does not when a factor is below 1.",
+     "D": "What is given settles it: every allowed case comes out the same way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-product-or-sum",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-product-or-sum-7e0dc581"
+  }
+ ]
+}

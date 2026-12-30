@@ -1,0 +1,66 @@
+{
+  "stages": [
+    "reading",
+    "understanding",
+    "setup",
+    "working",
+    "evaluating_choices",
+    "pacing"
+  ],
+  "causes": [
+    {
+      "id": "RULE",
+      "label": "Wrong rule or test",
+      "stage": "understanding",
+      "sections": [
+        "mpre"
+      ],
+      "description": "Used a rule that does not govern these facts, or left out an element."
+    },
+    {
+      "id": "EXCEPTION",
+      "label": "Forgot an exception",
+      "stage": "understanding",
+      "sections": [
+        "mpre"
+      ],
+      "description": "Knew the main rule and missed the exception these facts raise."
+    },
+    {
+      "id": "FACT",
+      "label": "Missed a fact in the question",
+      "stage": "reading",
+      "sections": [
+        "mpre"
+      ],
+      "description": "A detail that changes the answer was read past."
+    },
+    {
+      "id": "ASK",
+      "label": "Missed what was asked",
+      "stage": "reading",
+      "sections": [
+        "mpre"
+      ],
+      "description": "Skipped a word such as first, best, most likely, not or except."
+    },
+    {
+      "id": "HALF",
+      "label": "Picked a half-right choice",
+      "stage": "evaluating_choices",
+      "sections": [
+        "mpre"
+      ],
+      "description": "The choice was true, but did not answer this question or was only partly right."
+    },
+    {
+      "id": "RUSHED",
+      "label": "Ran short of time",
+      "stage": "pacing",
+      "sections": [
+        "mpre"
+      ],
+      "description": "Guessed or hurried because the clock was low."
+    }
+  ]
+}

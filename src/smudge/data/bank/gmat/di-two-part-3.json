@@ -1,0 +1,706 @@
+{
+ "format": 1,
+ "pack": "gmat-di-two-part-3",
+ "exam": "gmat",
+ "title": "Two-part analysis, set 3",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "gmat-tp3-tanks",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.two_part",
+   "subtype": "algebra",
+   "skills": [
+    "rates and a ratio"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "w",
+      "label": "$W$"
+     },
+     {
+      "id": "n",
+      "label": "$N$"
+     }
+    ]
+   },
+   "stem": "A tank has two pipes. The wide pipe fills the empty tank in $W$ hours, and the narrow pipe fills it in $N$ hours, each at a constant rate. The narrow pipe takes 50 percent longer than the wide one. Together they fill the tank in 3.6 hours.\n\nSelect a value for $W$ and a value for $N$ that fit this information.\n\nMake only two selections, one in each row.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "9"
+    },
+    {
+     "id": "E",
+     "text": "12"
+    },
+    {
+     "id": "F",
+     "text": "15"
+    }
+   ],
+   "key": {
+    "w": "B",
+    "n": "D"
+   },
+   "explanation": {
+    "key_step": "$N = 1.5W$, so together they fill $\\frac{1}{W} + \\frac{2}{3W} = \\frac{5}{3W}$ of the tank an hour.",
+    "trap": "8 and 12 also differ by 50 percent, but together they take 4.8 hours.",
+    "full": "$\\frac{3W}{5} = 3.6$, so $W = 6$ and $N = 9$. Check: $\\frac16 + \\frac19 = \\frac{5}{18}$, and $\\frac{18}{5} = 3.6$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of choices. Only one pair works."
+   }
+  },
+  {
+   "id": "gmat-tp3-fares",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.two_part",
+   "subtype": "algebra",
+   "skills": [
+    "two totals"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "f",
+      "label": "Full fare"
+     },
+     {
+      "id": "r",
+      "label": "Reduced fare"
+     }
+    ]
+   },
+   "stem": "A ferry carried 600 passengers one day and took in \\$5,360. Each paid either the full fare of \\$10 or the reduced fare of \\$8.\n\nSelect the number who paid the full fare and the number who paid the reduced fare.\n\nMake only two selections, one in each row.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "240"
+    },
+    {
+     "id": "B",
+     "text": "280"
+    },
+    {
+     "id": "C",
+     "text": "300"
+    },
+    {
+     "id": "D",
+     "text": "320"
+    },
+    {
+     "id": "E",
+     "text": "360"
+    },
+    {
+     "id": "F",
+     "text": "400"
+    }
+   ],
+   "key": {
+    "f": "B",
+    "r": "D"
+   },
+   "explanation": {
+    "key_step": "If all 600 had paid \\$8, the ferry would have taken in \\$4,800.",
+    "trap": "240 and 360 also add up to 600. Check the money too.",
+    "full": "The other \\$560 comes from the \\$2 more that each full fare brings. $560 \\div 2 = 280$ full fares, and 320 reduced."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of choices. Only one pair works."
+   }
+  },
+  {
+   "id": "gmat-tp3-markups",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.two_part",
+   "subtype": "algebra",
+   "skills": [
+    "multiply the changes"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "x",
+      "label": "$x$"
+     },
+     {
+      "id": "y",
+      "label": "$y$"
+     }
+    ]
+   },
+   "stem": "A shop raises the price of a chair by $x$ percent and then lowers the new price by $y$ percent. The final price is 4 percent above the first price.\n\nSelect a value for $x$ and a value for $y$ that together give this result.\n\nMake only two selections, one in each row.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10"
+    },
+    {
+     "id": "B",
+     "text": "15"
+    },
+    {
+     "id": "C",
+     "text": "20"
+    },
+    {
+     "id": "D",
+     "text": "25"
+    },
+    {
+     "id": "E",
+     "text": "30"
+    },
+    {
+     "id": "F",
+     "text": "40"
+    }
+   ],
+   "key": {
+    "x": "E",
+    "y": "C"
+   },
+   "explanation": {
+    "key_step": "The final price is $(1 + \\frac{x}{100})(1 - \\frac{y}{100})$ times the first.",
+    "trap": "The answer is not a pair that differs by 4. The cut is taken from the higher price.",
+    "full": "$1.3 \\times 0.8 = 1.04$. No other pair of choices gives 1.04."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of choices. Only one pair works."
+   }
+  },
+  {
+   "id": "gmat-tp3-crates",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.two_part",
+   "subtype": "algebra",
+   "skills": [
+    "whole-number solutions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "a",
+      "label": "Boxes that hold 4"
+     },
+     {
+      "id": "b",
+      "label": "Boxes that hold 9"
+     }
+    ]
+   },
+   "stem": "A worker packs 58 jars into boxes that hold 4 jars and boxes that hold 9 jars. Every box is full, no jar is left over, and at least one box of each kind is used.\n\nSelect the number of boxes that hold 4 and the number of boxes that hold 9.\n\nMake only two selections, one in each row.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "5"
+    },
+    {
+     "id": "E",
+     "text": "8"
+    },
+    {
+     "id": "F",
+     "text": "10"
+    }
+   ],
+   "key": {
+    "a": "F",
+    "b": "A"
+   },
+   "explanation": {
+    "key_step": "$4a + 9b = 58$. Both $4a$ and 58 are even, so $b$ is even.",
+    "trap": "5 boxes of 9 leave 13 jars, which do not fill boxes of 4.",
+    "full": "If $b = 2$, then $4a = 40$ and $a = 10$. If $b = 4$, then $4a = 22$, which does not work. If $b = 6$, then $a = 1$, and neither is a choice."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of choices. Only one pair works."
+   }
+  },
+  {
+   "id": "gmat-tp3-in-terms",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.two_part",
+   "subtype": "algebra",
+   "skills": [
+    "overlap in letters"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "e",
+      "label": "Run, cycle or both"
+     },
+     {
+      "id": "x",
+      "label": "Neither"
+     }
+    ]
+   },
+   "stem": "In a survey of $n$ adults, 40 percent said that they cycle. Of those who cycle, one in four also run. The number of adults who run is twice the number who do both.\n\nIn terms of $n$, how many of the adults run or cycle or do both, and how many do neither?\n\nMake only two selections, one in each row.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$0.4n$"
+    },
+    {
+     "id": "B",
+     "text": "$0.5n$"
+    },
+    {
+     "id": "C",
+     "text": "$0.6n$"
+    },
+    {
+     "id": "D",
+     "text": "$0.75n$"
+    },
+    {
+     "id": "E",
+     "text": "$1.25n$"
+    },
+    {
+     "id": "F",
+     "text": "$1.5n$"
+    }
+   ],
+   "key": {
+    "e": "B",
+    "x": "B"
+   },
+   "explanation": {
+    "key_step": "Turn each statement into a share of $n$: cycle $0.4n$, both $0.1n$, run $0.2n$.",
+    "trap": "The two answers can be the same choice.",
+    "full": "At least one: $0.4n + 0.2n - 0.1n = 0.5n$. Neither: $n - 0.5n = 0.5n$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of choices. Only one pair works."
+   }
+  },
+  {
+   "id": "gmat-tp3-speakers",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.two_part",
+   "subtype": "logic",
+   "skills": [
+    "treat a pair as a block"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "f",
+      "label": "Could be first, not last"
+     },
+     {
+      "id": "l",
+      "label": "Could be last, not first"
+     }
+    ]
+   },
+   "stem": "Six people, Farid, Grace, Hana, Jonas, Kemal and Lucia, will each give one talk, one after another.\n\n- Kemal speaks third.\n- Farid speaks before Hana, and Hana speaks before Lucia.\n- Grace and Jonas speak one right after the other, in either order.\n\nSelect a person who could speak first but could not speak last, and a person who could speak last but could not speak first.\n\nMake only two selections, one in each row.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Farid"
+    },
+    {
+     "id": "B",
+     "text": "Grace"
+    },
+    {
+     "id": "C",
+     "text": "Hana"
+    },
+    {
+     "id": "D",
+     "text": "Jonas"
+    },
+    {
+     "id": "E",
+     "text": "Kemal"
+    },
+    {
+     "id": "F",
+     "text": "Lucia"
+    }
+   ],
+   "key": {
+    "f": "A",
+    "l": "F"
+   },
+   "explanation": {
+    "key_step": "Grace and Jonas are a block of two. With Kemal third, it must take places 1 and 2, 4 and 5, or 5 and 6.",
+    "trap": "Grace and Jonas can each be first and can each be last, so neither fits either row.",
+    "full": "If the block takes 1 and 2, the order ends Farid, Hana, Lucia. If it takes 4 and 5, Farid and Hana come first and Lucia is last. If it takes 5 and 6, Lucia is fourth. So Farid can be first but never last, and Lucia can be last but never first."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of choices. Only one pair works."
+   }
+  },
+  {
+   "id": "gmat-tp3-projects",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.two_part",
+   "subtype": "logic",
+   "skills": [
+    "two limits at once"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "m",
+      "label": "More expensive"
+     },
+     {
+      "id": "l",
+      "label": "Less expensive"
+     }
+    ]
+   },
+   "stem": "A town will fund exactly two of six projects. Together they may cost at most \\$18 million, and together they must serve at least 80,000 people. The costs, in millions of dollars, and the number of people served are:\n\n| Project | Cost | People served |\n|:---|:---:|:---:|\n| Archive | 7 | 30,000 |\n| Bridge | 12 | 55,000 |\n| Clinic | 9 | 45,000 |\n| Dock | 5 | 18,000 |\n| Energy | 14 | 62,000 |\n| Forest | 6 | 28,000 |\n\nSelect the more expensive and the less expensive of the two projects that the town will fund.\n\nMake only two selections, one in each row.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Archive"
+    },
+    {
+     "id": "B",
+     "text": "Bridge"
+    },
+    {
+     "id": "C",
+     "text": "Clinic"
+    },
+    {
+     "id": "D",
+     "text": "Dock"
+    },
+    {
+     "id": "E",
+     "text": "Energy"
+    },
+    {
+     "id": "F",
+     "text": "Forest"
+    }
+   ],
+   "key": {
+    "m": "B",
+    "l": "F"
+   },
+   "explanation": {
+    "key_step": "Start with the cost limit. It rules out most pairs.",
+    "trap": "Bridge and Clinic serve 100,000 people, but they cost \\$21 million.",
+    "full": "Energy at 14 needs a partner at 4 or less, and there is none. Bridge at 12 can go only with Dock (73,000 people) or Forest (83,000). Without Bridge, the most is Clinic and Archive, with 75,000. Only Bridge and Forest reach 80,000."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of choices. Only one pair works."
+   }
+  },
+  {
+   "id": "gmat-tp3-shifts",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.two_part",
+   "subtype": "logic",
+   "skills": [
+    "who can fill the last place"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "b",
+      "label": "Boris"
+     },
+     {
+      "id": "d",
+      "label": "Dev"
+     }
+    ]
+   },
+   "stem": "Alma, Boris, Clara, Dev and Esra each work one evening from Monday to Friday, one person each evening.\n\n- Boris works exactly two days after Clara.\n- Dev works later in the week than Boris.\n- Alma does not work on Monday.\n- Esra does not work on Friday, and neither does Alma.\n\nIf Clara works on Monday, select the evening on which Boris must work and the evening on which Dev must work.\n\nMake only two selections, one in each row.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Monday"
+    },
+    {
+     "id": "B",
+     "text": "Tuesday"
+    },
+    {
+     "id": "C",
+     "text": "Wednesday"
+    },
+    {
+     "id": "D",
+     "text": "Thursday"
+    },
+    {
+     "id": "E",
+     "text": "Friday"
+    }
+   ],
+   "key": {
+    "b": "C",
+    "d": "E"
+   },
+   "explanation": {
+    "key_step": "Clara on Monday puts Boris on Wednesday.",
+    "trap": "Thursday also comes after Boris, but look at who is left for Friday.",
+    "full": "Boris works on Wednesday. Friday cannot go to Alma or to Esra, so it must go to Dev. Alma and Esra share Tuesday and Thursday."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of choices. Only one pair works."
+   }
+  },
+  {
+   "id": "gmat-tp3-average-speed",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.two_part",
+   "subtype": "algebra",
+   "skills": [
+    "average speed"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "u",
+      "label": "$u$"
+     },
+     {
+      "id": "v",
+      "label": "$v$"
+     }
+    ]
+   },
+   "stem": "Jo cycles from home to a lake at $u$ kilometers per hour and returns by the same road at $v$ kilometers per hour, where $u > v$. Her average speed for the whole trip is 20 kilometers per hour.\n\nSelect a value for $u$ and a value for $v$ that fit this information.\n\nMake only two selections, one in each row.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12"
+    },
+    {
+     "id": "B",
+     "text": "15"
+    },
+    {
+     "id": "C",
+     "text": "16"
+    },
+    {
+     "id": "D",
+     "text": "20"
+    },
+    {
+     "id": "E",
+     "text": "24"
+    },
+    {
+     "id": "F",
+     "text": "30"
+    }
+   ],
+   "key": {
+    "u": "F",
+    "v": "B"
+   },
+   "explanation": {
+    "key_step": "For equal distances the average speed is $\\frac{2uv}{u + v}$.",
+    "trap": "24 and 16 average 20, but she rides longer at the slower speed, so her average speed would be 19.2.",
+    "full": "$\\frac{2 \\times 30 \\times 15}{45} = 20$. No other pair of choices with $u > v$ gives 20."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of choices. Only one pair works."
+   }
+  },
+  {
+   "id": "gmat-tp3-digits",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.two_part",
+   "subtype": "algebra",
+   "skills": [
+    "place value"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "t",
+      "label": "$t$"
+     },
+     {
+      "id": "u",
+      "label": "$u$"
+     }
+    ]
+   },
+   "stem": "In the two-digit integer $n$, the tens digit is $t$ and the units digit is $u$. When the digits are reversed, the new integer is 27 less than $n$. The sum of the digits is 11.\n\nSelect the value of $t$ and the value of $u$.\n\nMake only two selections, one in each row.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "5"
+    },
+    {
+     "id": "E",
+     "text": "6"
+    },
+    {
+     "id": "F",
+     "text": "7"
+    }
+   ],
+   "key": {
+    "t": "F",
+    "u": "C"
+   },
+   "explanation": {
+    "key_step": "Reversing the digits changes the integer by $9(t - u)$.",
+    "trap": "4 and 7 in the wrong rows give an integer that gets larger.",
+    "full": "$9(t - u) = 27$, so $t - u = 3$. With $t + u = 11$, $t = 7$ and $u = 4$. Check: $74 - 47 = 27$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of choices. Only one pair works."
+   }
+  }
+ ]
+}

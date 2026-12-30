@@ -1,0 +1,161 @@
+{
+  "id": "dat",
+  "name": "DAT",
+  "full_name": "Dental Admission Test",
+  "group": "Medicine and health",
+  "aliases": [
+    "dental",
+    "dentist",
+    "dental school"
+  ],
+  "status": "outline",
+  "edition": {
+    "year": "2027",
+    "checked": "2026-12-22",
+    "from": "2027-01-01"
+  },
+  "body": {
+    "name": "American Dental Association",
+    "url": "https://www.ada.org/education/testing/exams/dental-admission-test-dat"
+  },
+  "knowledge": true,
+  "scale": {
+    "kind": "points",
+    "min": 200,
+    "max": 600,
+    "unit": "scale score in steps of 10",
+    "shown": "Scores have run from 200 to 600 since March 1, 2025. The ADA sets no pass mark: each school decides. This app shows only your own accuracy and never turns it into a DAT score.",
+    "scored_questions": 280
+  },
+  "sections": [
+    {
+      "id": "sns",
+      "name": "Survey of the Natural Sciences",
+      "short": "Science",
+      "scored_sections": 1,
+      "questions_per_section": 100,
+      "scored_questions_per_test": 100,
+      "minutes": 90,
+      "seconds_per_question": 54,
+      "blocks": [
+        {
+          "name": "Survey of the Natural Sciences",
+          "questions": 100,
+          "minutes": 90
+        }
+      ]
+    },
+    {
+      "id": "pat",
+      "name": "Perceptual Ability",
+      "short": "Perceptual",
+      "scored_sections": 1,
+      "questions_per_section": 90,
+      "scored_questions_per_test": 90,
+      "minutes": 60,
+      "seconds_per_question": 40,
+      "blocks": [
+        {
+          "name": "Perceptual Ability",
+          "questions": 90,
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "id": "rc",
+      "name": "Reading Comprehension",
+      "short": "Reading",
+      "scored_sections": 1,
+      "questions_per_section": 50,
+      "scored_questions_per_test": 50,
+      "minutes": 60,
+      "seconds_per_question": 72,
+      "blocks": [
+        {
+          "name": "Reading Comprehension",
+          "questions": 50,
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "id": "qr",
+      "name": "Quantitative Reasoning",
+      "short": "Math",
+      "scored_sections": 1,
+      "questions_per_section": 40,
+      "scored_questions_per_test": 40,
+      "minutes": 45,
+      "seconds_per_question": 68,
+      "blocks": [
+        {
+          "name": "Quantitative Reasoning",
+          "questions": 40,
+          "minutes": 45
+        }
+      ],
+      "tools": [
+        "calculator"
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Natural Sciences",
+      "minutes": 90
+    },
+    {
+      "kind": "section",
+      "label": "Perceptual Ability",
+      "minutes": 60
+    },
+    {
+      "kind": "break",
+      "label": "Break (optional)",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Reading Comprehension",
+      "minutes": 60
+    },
+    {
+      "kind": "section",
+      "label": "Quantitative Reasoning",
+      "minutes": 45
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, one answer",
+      "here": "yes"
+    },
+    {
+      "name": "Perceptual ability figures",
+      "share": "90 of 280 questions",
+      "here": "no",
+      "note": "Keyholes, folded paper, cubes and angles need special drawings this app does not have."
+    }
+  ],
+  "missing": [
+    "There are no Smudge questions for this exam yet. This is the outline only: log practice you do elsewhere.",
+    "Perceptual ability, about a third of the questions, cannot be practiced here."
+  ],
+  "links": [
+    {
+      "name": "DAT page",
+      "what": "The tutorial, the candidate guide and the perceptual ability instructions",
+      "url": "https://www.ada.org/education/testing/exams/dental-admission-test-dat"
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 90
+}

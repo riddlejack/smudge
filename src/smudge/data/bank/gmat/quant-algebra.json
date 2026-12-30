@@ -1,0 +1,1840 @@
+{
+ "format": 1,
+ "pack": "gmat-quant-algebra",
+ "exam": "gmat",
+ "title": "Algebra & Functions",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "clear the fraction to find a quadratic"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $x - \\frac{40}{x} = 3$, what is the greatest possible value of $x$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Multiply through by $x$: $x^2 - 3x - 40 = 0$.",
+    "trap": "Multiplying by $x$ turns this into a quadratic, so expect two solutions. Both are allowed here because neither is 0.",
+    "full": "$x^2 - 3x - 40 = (x + 5)(x - 8) = 0$, so $x = -5$ or $x = 8$. The answer is $8$.",
+    "per_choice": {
+     "A": "The sum of the two solutions.",
+     "B": "Close, but put it back into the question and it does not work.",
+     "D": "The number in the numerator.",
+     "E": "Adds the two numbers in the equation."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored, then checked by trying every integer from -99 to 99."
+   },
+   "family": "t:gmat-quadratic-in-disguise",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "40"
+    },
+    {
+     "id": "E",
+     "text": "43"
+    }
+   ],
+   "id": "gmat-quadratic-in-disguise-43695c29"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "clear the fraction to find a quadratic"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $x - \\frac{28}{x} = 3$, what is the product of all possible values of $x$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Multiply through by $x$: $x^2 - 3x - 28 = 0$.",
+    "trap": "Multiplying by $x$ turns this into a quadratic, so expect two solutions. Both are allowed here because neither is 0.",
+    "full": "$x^2 - 3x - 28 = (x + 4)(x - 7) = 0$, so $x = -4$ or $x = 7$. The answer is $-28$.",
+    "per_choice": {
+     "A": "The distance between the solutions.",
+     "B": "The sum of the two solutions.",
+     "C": "Loses a sign.",
+     "E": "Close, but put it back into the question and it does not work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored, then checked by trying every integer from -99 to 99."
+   },
+   "family": "t:gmat-quadratic-in-disguise",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "11"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "$-3$"
+    },
+    {
+     "id": "D",
+     "text": "$-28$"
+    },
+    {
+     "id": "E",
+     "text": "$-30$"
+    }
+   ],
+   "id": "gmat-quadratic-in-disguise-a31539a4"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "clear the fraction to find a quadratic"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $x - \\frac{6}{x} = -5$, what is the product of all possible values of $x$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Multiply through by $x$: $x^2 + 5x - 6 = 0$.",
+    "trap": "Multiplying by $x$ turns this into a quadratic, so expect two solutions. Both are allowed here because neither is 0.",
+    "full": "$x^2 + 5x - 6 = (x - 1)(x + 6) = 0$, so $x = 1$ or $x = -6$. The answer is $-6$.",
+    "per_choice": {
+     "A": "Close, but put it back into the question and it does not work.",
+     "C": "Loses a sign in the factoring.",
+     "D": "The greater solution.",
+     "E": "The distance between the solutions."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored, then checked by trying every integer from -99 to 99."
+   },
+   "family": "t:gmat-quadratic-in-disguise",
+   "variant": "15",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-8$"
+    },
+    {
+     "id": "B",
+     "text": "$-6$"
+    },
+    {
+     "id": "C",
+     "text": "$-1$"
+    },
+    {
+     "id": "D",
+     "text": "1"
+    },
+    {
+     "id": "E",
+     "text": "7"
+    }
+   ],
+   "id": "gmat-quadratic-in-disguise-34bf6d6e"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "functions",
+   "skills": [
+    "apply a function twice"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The function $f$ is defined by $f(x) = 4x + 9$. If $f(f(k)) = 77$, what is the value of $k$?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Undo the outer $f$ first: $4f(k) + 9 = 77$, so $f(k) = 17$.",
+    "trap": "$f(f(k))$ is not $2f(k)$ or $f(k)^2$. Work from the outside in.",
+    "full": "$f(k) = 17$. Then $4k + 9 = 17$, so $k = 2$.",
+    "per_choice": {
+     "A": "Applies the function forward instead of undoing it.",
+     "B": "The value of $f(k)$. Undo the function once more.",
+     "C": "Close, but put it back into the question and it does not work.",
+     "D": "Close, but put it back into the question and it does not work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Undid the function twice, then checked by trying integers."
+   },
+   "family": "t:gmat-function-twice",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "317"
+    },
+    {
+     "id": "B",
+     "text": "17"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "3"
+    },
+    {
+     "id": "E",
+     "text": "2"
+    }
+   ],
+   "id": "gmat-function-twice-f34293df"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "functions",
+   "skills": [
+    "apply a function twice"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The function $f$ is defined by $f(x) = 2x + 1$. If $f(f(k)) = 31$, what is the value of $k$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Undo the outer $f$ first: $2f(k) + 1 = 31$, so $f(k) = 15$.",
+    "trap": "$f(f(k))$ is not $2f(k)$ or $f(k)^2$. Work from the outside in.",
+    "full": "$f(k) = 15$. Then $2k + 1 = 15$, so $k = 7$.",
+    "per_choice": {
+     "B": "Close, but put it back into the question and it does not work.",
+     "C": "Close, but put it back into the question and it does not work.",
+     "D": "The value of $f(k)$. Undo the function once more.",
+     "E": "Applies the function forward instead of undoing it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Undid the function twice, then checked by trying integers."
+   },
+   "family": "t:gmat-function-twice",
+   "variant": "22",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "9"
+    },
+    {
+     "id": "D",
+     "text": "15"
+    },
+    {
+     "id": "E",
+     "text": "63"
+    }
+   ],
+   "id": "gmat-function-twice-37eba817"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "functions",
+   "skills": [
+    "apply a function twice"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The function $f$ is defined by $f(x) = 4x - 2$. If $f(f(k)) = 86$, what is the value of $k$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Undo the outer $f$ first: $4f(k) - 2 = 86$, so $f(k) = 22$.",
+    "trap": "$f(f(k))$ is not $2f(k)$ or $f(k)^2$. Work from the outside in.",
+    "full": "$f(k) = 22$. Then $4k - 2 = 22$, so $k = 6$.",
+    "per_choice": {
+     "A": "Applies the function forward instead of undoing it.",
+     "B": "The value of $f(k)$. Undo the function once more.",
+     "C": "Close, but put it back into the question and it does not work.",
+     "E": "Close, but put it back into the question and it does not work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Undid the function twice, then checked by trying integers."
+   },
+   "family": "t:gmat-function-twice",
+   "variant": "23",
+   "choices": [
+    {
+     "id": "A",
+     "text": "342"
+    },
+    {
+     "id": "B",
+     "text": "22"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "6"
+    },
+    {
+     "id": "E",
+     "text": "5"
+    }
+   ],
+   "id": "gmat-function-twice-9d15c54c"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "sequences",
+   "skills": [
+    "run a rule backward"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the sequence $a_1, a_2, a_3, \\ldots$, each term after the first is given by $a_n = 3a_{n-1} - 3$. If $a_4 = 69$, what is the value of $a_1$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Undo each step in reverse: add 3, then divide by 3.",
+    "trap": "The order flips when you go backward. Add 3 before you divide.",
+    "full": "Going back from $a_4$: $a_3 = (69 + 3) \\div 3 = 24$, $a_2 = (24 + 3) \\div 3 = 9$, $a_1 = (9 + 3) \\div 3 = 4$.",
+    "per_choice": {
+     "A": "Close, but put it back into the question and it does not work.",
+     "C": "Divides once by the total number of steps.",
+     "D": "This is $a_2$.",
+     "E": "This is $a_3$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Ran the rule backward, then checked by running it forward from each integer."
+   },
+   "family": "t:gmat-rule-backward",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "9"
+    },
+    {
+     "id": "E",
+     "text": "24"
+    }
+   ],
+   "id": "gmat-rule-backward-82a54c4b"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "sequences",
+   "skills": [
+    "run a rule backward"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the sequence $a_1, a_2, a_3, \\ldots$, each term after the first is given by $a_n = 3a_{n-1} - 5$. If $a_4 = 232$, what is the value of $a_1$?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Undo each step in reverse: add 5, then divide by 3.",
+    "trap": "The order flips when you go backward. Add 5 before you divide.",
+    "full": "Going back from $a_4$: $a_3 = (232 + 5) \\div 3 = 79$, $a_2 = (79 + 5) \\div 3 = 28$, $a_1 = (28 + 5) \\div 3 = 11$.",
+    "per_choice": {
+     "A": "This is $a_3$.",
+     "B": "This is $a_2$.",
+     "C": "Doubles the answer.",
+     "D": "Adds 5 once too often."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Ran the rule backward, then checked by running it forward from each integer."
+   },
+   "family": "t:gmat-rule-backward",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "79"
+    },
+    {
+     "id": "B",
+     "text": "28"
+    },
+    {
+     "id": "C",
+     "text": "22"
+    },
+    {
+     "id": "D",
+     "text": "16"
+    },
+    {
+     "id": "E",
+     "text": "11"
+    }
+   ],
+   "id": "gmat-rule-backward-7f9d39eb"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "sequences",
+   "skills": [
+    "run a rule backward"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the sequence $a_1, a_2, a_3, \\ldots$, each term after the first is given by $a_n = 3a_{n-1} - 1$. If $a_5 = 527$, what is the value of $a_1$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Undo each step in reverse: add 1, then divide by 3.",
+    "trap": "The order flips when you go backward. Add 1 before you divide.",
+    "full": "Going back from $a_5$: $a_4 = (527 + 1) \\div 3 = 176$, $a_3 = (176 + 1) \\div 3 = 59$, $a_2 = (59 + 1) \\div 3 = 20$, $a_1 = (20 + 1) \\div 3 = 7$.",
+    "per_choice": {
+     "B": "Close, but put it back into the question and it does not work.",
+     "C": "This is $a_2$.",
+     "D": "Divides once by the total number of steps.",
+     "E": "This is $a_3$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Ran the rule backward, then checked by running it forward from each integer."
+   },
+   "family": "t:gmat-rule-backward",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7"
+    },
+    {
+     "id": "B",
+     "text": "9"
+    },
+    {
+     "id": "C",
+     "text": "20"
+    },
+    {
+     "id": "D",
+     "text": "44"
+    },
+    {
+     "id": "E",
+     "text": "59"
+    }
+   ],
+   "id": "gmat-rule-backward-a868202b"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "a product is negative between its zeros"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many integers $x$ satisfy $(2x - 19)(x + 3) \\le 0$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The product is zero at $x = -3$ and $x = \\frac{19}{2}$, and negative between them.",
+    "trap": "The zeros count here, because the product may equal 0. And 0 is an integer.",
+    "full": "The factors have opposite signs only when $-3 \\le x \\le \\frac{19}{2}$. The integers there run from $-3$ to 9, which is 9 − (-3) + 1 = 13.",
+    "per_choice": {
+     "A": "Counts only the positive ones.",
+     "B": "Forgets 0, or drops an end.",
+     "D": "Counts one too many at the end.",
+     "E": "Close, but no right step leads to it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the interval, then checked every integer from -60 to 60."
+   },
+   "family": "t:gmat-integers-between-zeros",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "9"
+    },
+    {
+     "id": "B",
+     "text": "12"
+    },
+    {
+     "id": "C",
+     "text": "13"
+    },
+    {
+     "id": "D",
+     "text": "14"
+    },
+    {
+     "id": "E",
+     "text": "16"
+    }
+   ],
+   "id": "gmat-integers-between-zeros-33832d05"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "a product is negative between its zeros"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many integers $x$ satisfy $(2x - 11)(x + 8) < 0$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The product is zero at $x = -8$ and $x = \\frac{11}{2}$, and negative between them.",
+    "trap": "The inequality is strict, so the zeros themselves do not count. And 0 is an integer.",
+    "full": "The factors have opposite signs only when $-8 < x < \\frac{11}{2}$. The integers there run from $-7$ to 5, which is 5 − (-7) + 1 = 13.",
+    "per_choice": {
+     "A": "Counts only the negative ones.",
+     "B": "Leaves out both ends.",
+     "D": "Counts one end that does not belong.",
+     "E": "Close, but no right step leads to it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the interval, then checked every integer from -60 to 60."
+   },
+   "family": "t:gmat-integers-between-zeros",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7"
+    },
+    {
+     "id": "B",
+     "text": "11"
+    },
+    {
+     "id": "C",
+     "text": "13"
+    },
+    {
+     "id": "D",
+     "text": "14"
+    },
+    {
+     "id": "E",
+     "text": "16"
+    }
+   ],
+   "id": "gmat-integers-between-zeros-2a6f30fa"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "a product is negative between its zeros"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many integers $x$ satisfy $(x - 9)(x + 1) < 0$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The product is zero at $x = -1$ and $x = 9$, and negative between them.",
+    "trap": "The inequality is strict, so the zeros themselves do not count. And 0 is an integer.",
+    "full": "The factors have opposite signs only when $-1 < x < 9$. The integers there run from $0$ to 8, which is 8 − (0) + 1 = 9.",
+    "per_choice": {
+     "A": "Solves the equation instead of the inequality.",
+     "B": "Leaves out both ends.",
+     "C": "Forgets 0, or drops an end.",
+     "E": "Counts both ends that do not belong."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the interval, then checked every integer from -60 to 60."
+   },
+   "family": "t:gmat-integers-between-zeros",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "7"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "9"
+    },
+    {
+     "id": "E",
+     "text": "11"
+    }
+   ],
+   "id": "gmat-integers-between-zeros-c753512c"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "absolute_value",
+   "skills": [
+    "both cases of an absolute value"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $|5x - 50| = 20$, what is the product of all possible values of $x$?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Write both cases: $5x - 50 = 20$ and $5x - 50 = -20$.",
+    "trap": "Solving only the positive case gives one value. The word \"all\" is a hint that there are two.",
+    "full": "The first case gives $x = 14$ and the second gives $x = 6$. Their product is $84$.",
+    "per_choice": {
+     "A": "The midpoint of the solutions.",
+     "B": "One solution only.",
+     "C": "The sum, not the product.",
+     "D": "Close, but no right step leads to it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved both cases, then checked by searching in steps of one sixtieth."
+   },
+   "family": "t:gmat-absolute-value-solutions",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10"
+    },
+    {
+     "id": "B",
+     "text": "14"
+    },
+    {
+     "id": "C",
+     "text": "20"
+    },
+    {
+     "id": "D",
+     "text": "83"
+    },
+    {
+     "id": "E",
+     "text": "84"
+    }
+   ],
+   "id": "gmat-absolute-value-solutions-3f70f499"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "absolute_value",
+   "skills": [
+    "both cases of an absolute value"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $|2x - 24| = 8$, what is the product of all possible values of $x$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Write both cases: $2x - 24 = 8$ and $2x - 24 = -8$.",
+    "trap": "Solving only the positive case gives one value. The word \"all\" is a hint that there are two.",
+    "full": "The first case gives $x = 16$ and the second gives $x = 8$. Their product is $128$.",
+    "per_choice": {
+     "A": "Close, but no right step leads to it.",
+     "C": "The sum, not the product.",
+     "D": "One solution only.",
+     "E": "The midpoint of the solutions."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved both cases, then checked by searching in steps of one sixtieth."
+   },
+   "family": "t:gmat-absolute-value-solutions",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "129"
+    },
+    {
+     "id": "B",
+     "text": "128"
+    },
+    {
+     "id": "C",
+     "text": "24"
+    },
+    {
+     "id": "D",
+     "text": "16"
+    },
+    {
+     "id": "E",
+     "text": "12"
+    }
+   ],
+   "id": "gmat-absolute-value-solutions-8aceddef"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "absolute_value",
+   "skills": [
+    "both cases of an absolute value"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $|5x - 50| = 25$, what is the product of all possible values of $x$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Write both cases: $5x - 50 = 25$ and $5x - 50 = -25$.",
+    "trap": "Solving only the positive case gives one value. The word \"all\" is a hint that there are two.",
+    "full": "The first case gives $x = 15$ and the second gives $x = 5$. Their product is $75$.",
+    "per_choice": {
+     "B": "The number inside the bars, not divided by 5.",
+     "C": "The sum, not the product.",
+     "D": "One solution only.",
+     "E": "One solution only."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved both cases, then checked by searching in steps of one sixtieth."
+   },
+   "family": "t:gmat-absolute-value-solutions",
+   "variant": "21",
+   "choices": [
+    {
+     "id": "A",
+     "text": "75"
+    },
+    {
+     "id": "B",
+     "text": "50"
+    },
+    {
+     "id": "C",
+     "text": "20"
+    },
+    {
+     "id": "D",
+     "text": "15"
+    },
+    {
+     "id": "E",
+     "text": "5"
+    }
+   ],
+   "id": "gmat-absolute-value-solutions-991912c3"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "equations",
+   "skills": [
+    "whole-number solutions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A builder laid a single row of tiles exactly 87 inches long, using blue tiles 2 inches long and gray tiles 5 inches long, with at least one of each. How many different combinations of blue tiles and gray tiles are possible?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Solve $2x + 5y = 87$ in positive integers. Find one solution, then trade 5 blue tiles for 2 gray tiles each time.",
+    "trap": "Once you have one solution, the rest follow at a fixed step. Testing every value wastes time.",
+    "full": "The pairs $(x, y)$ are (1, 17), (6, 15), (11, 13), (16, 11), (21, 9), (26, 7), (31, 5), (36, 3), (41, 1). That is 9.",
+    "per_choice": {
+     "A": "Stops two cases early.",
+     "B": "Stops one case early.",
+     "D": "Counts two cases too many.",
+     "E": "Counts every possible number of blue tiles, whether or not the rest divides evenly."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Stepped from the first solution, then checked every value of x."
+   },
+   "family": "t:gmat-whole-number-solutions",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "9"
+    },
+    {
+     "id": "D",
+     "text": "11"
+    },
+    {
+     "id": "E",
+     "text": "43"
+    }
+   ],
+   "id": "gmat-whole-number-solutions-08e65f2c"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "equations",
+   "skills": [
+    "whole-number solutions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A magazine printed exactly 72 pages of poetry. Each short poem took 2 pages and each long poem took 7 pages, and there was at least one of each. How many different combinations of short poems and long poems are possible?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Solve $2x + 7y = 72$ in positive integers. Find one solution, then trade 7 short poems for 2 long poems each time.",
+    "trap": "Once you have one solution, the rest follow at a fixed step. Testing every value wastes time.",
+    "full": "The pairs $(x, y)$ are (1, 10), (8, 8), (15, 6), (22, 4), (29, 2). That is 5.",
+    "per_choice": {
+     "A": "Counts every possible number of short poems, whether or not the rest divides evenly.",
+     "B": "Assumes equal numbers of each.",
+     "C": "Counts two cases too many.",
+     "D": "Counts the cases that use only one kind."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Stepped from the first solution, then checked every value of x."
+   },
+   "family": "t:gmat-whole-number-solutions",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "36"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "7"
+    },
+    {
+     "id": "D",
+     "text": "6"
+    },
+    {
+     "id": "E",
+     "text": "5"
+    }
+   ],
+   "id": "gmat-whole-number-solutions-b9d51207"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "equations",
+   "skills": [
+    "whole-number solutions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A magazine printed exactly 74 pages of poetry. Each short poem took 2 pages and each long poem took 5 pages, and there was at least one of each. How many different combinations of short poems and long poems are possible?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Solve $2x + 5y = 74$ in positive integers. Find one solution, then trade 5 short poems for 2 long poems each time.",
+    "trap": "Once you have one solution, the rest follow at a fixed step. Testing every value wastes time.",
+    "full": "The pairs $(x, y)$ are (2, 14), (7, 12), (12, 10), (17, 8), (22, 6), (27, 4), (32, 2). That is 7.",
+    "per_choice": {
+     "A": "Counts every possible number of short poems, whether or not the rest divides evenly.",
+     "B": "Assumes equal numbers of each.",
+     "C": "Counts the cases that use only one kind.",
+     "E": "Stops two cases early."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Stepped from the first solution, then checked every value of x."
+   },
+   "family": "t:gmat-whole-number-solutions",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "37"
+    },
+    {
+     "id": "B",
+     "text": "10"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    },
+    {
+     "id": "E",
+     "text": "5"
+    }
+   ],
+   "id": "gmat-whole-number-solutions-0e9dcd99"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "sum and product of roots"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $x = -1$ is one solution of the equation $3x^2 + 12x + k = 0$, where $k$ is a constant, what is the other solution?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The two solutions add to $-4$.",
+    "trap": "You can find $k$ first, but you do not need it. The question asks for the other solution.",
+    "full": "For $ax^2 + bx + c = 0$ the solutions add to $-\\frac{b}{a}$, here $-4$. So the other is $-4 - (-1) = -3$. (Here $k = 9$.)",
+    "per_choice": {
+     "B": "Close, but put it back into the question and it does not work.",
+     "C": "Loses a sign.",
+     "D": "The sum of the solutions with the wrong sign.",
+     "E": "The value of $k$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the sum or product of the roots, then checked by trying integers in the full equation."
+   },
+   "family": "t:gmat-the-other-root",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-3$"
+    },
+    {
+     "id": "B",
+     "text": "$-2$"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "4"
+    },
+    {
+     "id": "E",
+     "text": "9"
+    }
+   ],
+   "id": "gmat-the-other-root-44cadd39"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "sum and product of roots"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $x = -5$ is one solution of the equation $2x^2 + kx - 30 = 0$, where $k$ is a constant, what is the other solution?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The two solutions multiply to $-15$.",
+    "trap": "You can find $k$ first, but you do not need it. The question asks for the other solution.",
+    "full": "For $ax^2 + bx + c = 0$ the solutions multiply to $\\frac{c}{a}$, here $-15$. So the other is $-15 \\div (-5) = 3$. (Here $k = 4$.)",
+    "per_choice": {
+     "A": "Close, but put it back into the question and it does not work.",
+     "C": "The value of $k$.",
+     "D": "The opposite of the solution given.",
+     "E": "Doubles the answer."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the sum or product of the roots, then checked by trying integers in the full equation."
+   },
+   "family": "t:gmat-the-other-root",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "5"
+    },
+    {
+     "id": "E",
+     "text": "6"
+    }
+   ],
+   "id": "gmat-the-other-root-3c7953da"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "sum and product of roots"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $x = -9$ is one solution of the equation $x^2 + kx - 36 = 0$, where $k$ is a constant, what is the other solution?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The two solutions multiply to $-36$.",
+    "trap": "You can find $k$ first, but you do not need it. The question asks for the other solution.",
+    "full": "For $ax^2 + bx + c = 0$ the solutions multiply to $\\frac{c}{a}$, here $-36$. So the other is $-36 \\div (-9) = 4$. (Here $k = 5$.)",
+    "per_choice": {
+     "A": "Close, but put it back into the question and it does not work.",
+     "B": "Close, but put it back into the question and it does not work.",
+     "D": "The value of $k$.",
+     "E": "Doubles the answer."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the sum or product of the roots, then checked by trying integers in the full equation."
+   },
+   "family": "t:gmat-the-other-root",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "5"
+    },
+    {
+     "id": "E",
+     "text": "8"
+    }
+   ],
+   "id": "gmat-the-other-root-6aa00fe8"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "equations",
+   "skills": [
+    "check roots after squaring"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What value of $x$ satisfies $\\sqrt{x + 54} = x - 2$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Square both sides and solve, giving $x = 10$ or $x = -5$. Then put each back in.",
+    "trap": "Squaring can create a false solution. The right side has to be zero or more.",
+    "full": "Squaring gives $x^2 - 5x - 50 = 0$, so $x = 10$ or $x = -5$. With $x = 10$ both sides are 8. With $x = -5$ the right side is $-7$, but the root is 7, so it fails. The answer is $10$.",
+    "per_choice": {
+     "A": "The value of the square root, not of $x$.",
+     "C": "Close, but put it back into the question and it does not work.",
+     "D": "The number inside the root.",
+     "E": "The number under the root, not $x$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the squared equation and tested both values, then checked integers from -200 to 199."
+   },
+   "family": "t:gmat-square-root-equation",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8"
+    },
+    {
+     "id": "B",
+     "text": "10"
+    },
+    {
+     "id": "C",
+     "text": "12"
+    },
+    {
+     "id": "D",
+     "text": "54"
+    },
+    {
+     "id": "E",
+     "text": "64"
+    }
+   ],
+   "id": "gmat-square-root-equation-551c9d29"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "equations",
+   "skills": [
+    "check roots after squaring"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the sum of all values of $x$ that satisfy $\\sqrt{x + 34} = x - 8$?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Square both sides and solve, giving $x = 15$ or $x = 2$. Then put each back in.",
+    "trap": "Squaring can create a false solution. The right side has to be zero or more.",
+    "full": "Squaring gives $x^2 - 17x + 30 = 0$, so $x = 15$ or $x = 2$. With $x = 15$ both sides are 7. With $x = 2$ the right side is $-6$, but the root is 6, so it fails. The answer is $15$.",
+    "per_choice": {
+     "A": "Fails when put back in: a square root is never negative.",
+     "B": "The value of the square root, not of $x$.",
+     "C": "Close, but put it back into the question and it does not work.",
+     "D": "Close, but put it back into the question and it does not work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the squared equation and tested both values, then checked integers from -200 to 199."
+   },
+   "family": "t:gmat-square-root-equation",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "7"
+    },
+    {
+     "id": "C",
+     "text": "13"
+    },
+    {
+     "id": "D",
+     "text": "14"
+    },
+    {
+     "id": "E",
+     "text": "15"
+    }
+   ],
+   "id": "gmat-square-root-equation-5d47b5cb"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "equations",
+   "skills": [
+    "check roots after squaring"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the sum of all values of $x$ that satisfy $\\sqrt{x + 48} = x - 8$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Square both sides and solve, giving $x = 16$ or $x = 1$. Then put each back in.",
+    "trap": "Squaring can create a false solution. The right side has to be zero or more.",
+    "full": "Squaring gives $x^2 - 17x + 16 = 0$, so $x = 16$ or $x = 1$. With $x = 16$ both sides are 8. With $x = 1$ the right side is $-7$, but the root is 7, so it fails. The answer is $16$.",
+    "per_choice": {
+     "B": "Adds in a value that fails when put back in.",
+     "C": "Close, but put it back into the question and it does not work.",
+     "D": "The number inside the root.",
+     "E": "The number under the root, not $x$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the squared equation and tested both values, then checked integers from -200 to 199."
+   },
+   "family": "t:gmat-square-root-equation",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "16"
+    },
+    {
+     "id": "B",
+     "text": "17"
+    },
+    {
+     "id": "C",
+     "text": "18"
+    },
+    {
+     "id": "D",
+     "text": "48"
+    },
+    {
+     "id": "E",
+     "text": "64"
+    }
+   ],
+   "id": "gmat-square-root-equation-91de3edb"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "equations",
+   "skills": [
+    "set up two equations"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At a stationer, four notebooks and three folders cost \\$85, and five notebooks and five folders cost \\$130. What is the total cost of three notebooks and one folder?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Write $4p + 3q = 85$ and $5p + 5q = 130$, then remove one letter.",
+    "trap": "Keep track of which price is which before you add them up.",
+    "full": "Solving the pair gives \\$7 for a notebook and \\$19 for a folder. Then 3 × 7 + 1 × 19 = 40.",
+    "per_choice": {
+     "A": "The price of one folder.",
+     "B": "One folder too few.",
+     "C": "One notebook too few.",
+     "E": "One notebook too many."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the pair of equations, then checked every pair of whole-dollar prices."
+   },
+   "family": "t:gmat-two-prices",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$19"
+    },
+    {
+     "id": "B",
+     "text": "\\$21"
+    },
+    {
+     "id": "C",
+     "text": "\\$33"
+    },
+    {
+     "id": "D",
+     "text": "\\$40"
+    },
+    {
+     "id": "E",
+     "text": "\\$47"
+    }
+   ],
+   "id": "gmat-two-prices-f4ba17f9"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "equations",
+   "skills": [
+    "set up two equations"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At a café, five sandwiches and four salads cost \\$120, and four sandwiches and three salads cost \\$92. What is the total cost of two sandwiches and three salads?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Write $5p + 4q = 120$ and $4p + 3q = 92$, then remove one letter.",
+    "trap": "Keep track of which price is which before you add them up.",
+    "full": "Solving the pair gives \\$8 for a sandwich and \\$20 for a salad. Then 2 × 8 + 3 × 20 = 76.",
+    "per_choice": {
+     "A": "The price of one sandwich.",
+     "B": "One salad too few.",
+     "C": "One sandwich too few.",
+     "E": "One sandwich too many."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the pair of equations, then checked every pair of whole-dollar prices."
+   },
+   "family": "t:gmat-two-prices",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$8"
+    },
+    {
+     "id": "B",
+     "text": "\\$56"
+    },
+    {
+     "id": "C",
+     "text": "\\$68"
+    },
+    {
+     "id": "D",
+     "text": "\\$76"
+    },
+    {
+     "id": "E",
+     "text": "\\$84"
+    }
+   ],
+   "id": "gmat-two-prices-5619fba5"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "equations",
+   "skills": [
+    "set up two equations"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At a stationer, three notebooks and six folders cost \\$57, and five notebooks and three folders cost \\$46. What is the total cost of three notebooks and two folders?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Write $3p + 6q = 57$ and $5p + 3q = 46$, then remove one letter.",
+    "trap": "Keep track of which price is which before you add them up.",
+    "full": "Solving the pair gives \\$5 for a notebook and \\$7 for a folder. Then 3 × 5 + 2 × 7 = 29.",
+    "per_choice": {
+     "A": "The price of one folder.",
+     "B": "One of each.",
+     "D": "Swaps the two prices.",
+     "E": "One notebook too many."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the pair of equations, then checked every pair of whole-dollar prices."
+   },
+   "family": "t:gmat-two-prices",
+   "variant": "12",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$7"
+    },
+    {
+     "id": "B",
+     "text": "\\$12"
+    },
+    {
+     "id": "C",
+     "text": "\\$29"
+    },
+    {
+     "id": "D",
+     "text": "\\$31"
+    },
+    {
+     "id": "E",
+     "text": "\\$34"
+    }
+   ],
+   "id": "gmat-two-prices-03436787"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "sum and product of roots"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the equation $x^2 - 20x + k = 0$, $k$ is a constant and one solution is four times the other. What is the value of $k$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The solutions add up to 20 and multiply to $k$.",
+    "trap": "$k$ is the product of the solutions, not one of them.",
+    "full": "The solutions are $p$ and $4p$, so $5p = 20$ and $p = 4$. The other is 16, and $k = 4 \\times 16 = 64$.",
+    "per_choice": {
+     "A": "The smaller solution.",
+     "C": "Close, but put it back into the question and it does not work.",
+     "D": "Treats the two solutions as equal.",
+     "E": "Squares the larger solution."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the sum and product of the roots, then tried every pair with that sum."
+   },
+   "family": "t:gmat-one-root-a-multiple",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "64"
+    },
+    {
+     "id": "C",
+     "text": "68"
+    },
+    {
+     "id": "D",
+     "text": "100"
+    },
+    {
+     "id": "E",
+     "text": "256"
+    }
+   ],
+   "id": "gmat-one-root-a-multiple-335d82e9"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "sum and product of roots"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the equation $x^2 - 36x + k = 0$, $k$ is a constant and one solution is five times the other. What is the value of $k$?",
+   "key": "E",
+   "explanation": {
+    "key_step": "The solutions add up to 36 and multiply to $k$.",
+    "trap": "$k$ is the product of the solutions, not one of them.",
+    "full": "The solutions are $p$ and $5p$, so $6p = 36$ and $p = 6$. The other is 30, and $k = 6 \\times 30 = 180$.",
+    "per_choice": {
+     "A": "Squares the larger solution.",
+     "B": "Treats the two solutions as equal.",
+     "C": "Adds the sum of the solutions.",
+     "D": "Close, but put it back into the question and it does not work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the sum and product of the roots, then tried every pair with that sum."
+   },
+   "family": "t:gmat-one-root-a-multiple",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "900"
+    },
+    {
+     "id": "B",
+     "text": "324"
+    },
+    {
+     "id": "C",
+     "text": "216"
+    },
+    {
+     "id": "D",
+     "text": "185"
+    },
+    {
+     "id": "E",
+     "text": "180"
+    }
+   ],
+   "id": "gmat-one-root-a-multiple-11a2a9d3"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "sum and product of roots"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the equation $x^2 - 18x + k = 0$, $k$ is a constant and one solution is twice the other. What is the value of $k$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The solutions add up to 18 and multiply to $k$.",
+    "trap": "$k$ is the product of the solutions, not one of them.",
+    "full": "The solutions are $p$ and $2p$, so $3p = 18$ and $p = 6$. The other is 12, and $k = 6 \\times 12 = 72$.",
+    "per_choice": {
+     "B": "Close, but put it back into the question and it does not work.",
+     "C": "Treats the two solutions as equal.",
+     "D": "Adds the sum of the solutions.",
+     "E": "Squares the larger solution."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the sum and product of the roots, then tried every pair with that sum."
+   },
+   "family": "t:gmat-one-root-a-multiple",
+   "variant": "10",
+   "choices": [
+    {
+     "id": "A",
+     "text": "72"
+    },
+    {
+     "id": "B",
+     "text": "74"
+    },
+    {
+     "id": "C",
+     "text": "81"
+    },
+    {
+     "id": "D",
+     "text": "90"
+    },
+    {
+     "id": "E",
+     "text": "144"
+    }
+   ],
+   "id": "gmat-one-root-a-multiple-7eed88d1"
+  }
+ ]
+}

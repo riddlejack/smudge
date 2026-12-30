@@ -1,0 +1,3584 @@
+{
+ "format": 1,
+ "pack": "series-7-starter-1",
+ "exam": "series-7",
+ "title": "Series 7 starter set",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "series-7-options-ad",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f1",
+   "subtype": "communications",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A firm wants to run a public advertisement on options, aimed at people who have not received the options disclosure document. What may the advertisement include?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "A way to get the options disclosure document"
+    },
+    {
+     "id": "B",
+     "text": "The names of three stocks with attractive options"
+    },
+    {
+     "id": "C",
+     "text": "An annualized return for a sample option spread"
+    },
+    {
+     "id": "D",
+     "text": "The past returns of the firm's covered call picks"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Before the disclosure document, keep to general facts with no names, no returns and no advice.",
+    "trap": "Thinking that a true past return is allowed.",
+    "full": "Rule 2220 limits what may be said before the disclosure document is delivered. General descriptions and contact details for the document are allowed. Recommendations, performance figures and names of specific securities are not.",
+    "per_choice": {
+     "B": "Naming specific securities is barred at this stage.",
+     "C": "Annualized rates of return are barred at this stage.",
+     "D": "Past performance is barred before the document is delivered."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 2220, Options communications",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2220",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-reg-d-506c",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f1",
+   "subtype": "new_issues",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A private company advertises its stock offering on social media and relies on Rule 506(c) of Regulation D. Who may buy?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Any investor who lives in the state where the issuer does business"
+    },
+    {
+     "id": "B",
+     "text": "Accredited investors plus up to 35 others who understand the risks"
+    },
+    {
+     "id": "C",
+     "text": "Any investor, as long as nobody buys more than 10% of the issue"
+    },
+    {
+     "id": "D",
+     "text": "Accredited investors whose status the issuer took steps to verify"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Public advertising means accredited buyers only, with verification.",
+    "trap": "Applying the 35-purchaser allowance from Rule 506(b).",
+    "full": "Rule 506(c) allows general solicitation if every purchaser is accredited and the issuer takes reasonable steps to verify it. Rule 506(b) allows up to 35 purchasers who are not accredited, but no general solicitation.",
+    "per_choice": {
+     "A": "That describes an offering within one state.",
+     "B": "That is Rule 506(b), which does not allow general advertising.",
+     "C": "No such limit appears in Rule 506(c)."
+    },
+    "refs": [
+     {
+      "name": "17 CFR 230.506, Exemption for limited offers and sales",
+      "url": "https://www.ecfr.gov/current/title-17/section-230.506",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-muni-concession",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f1",
+   "subtype": "new_issues",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a municipal bond underwriting, the total takedown is \\$6 a bond and the concession is \\$4 a bond. A dealer that is not in the syndicate sells 200 bonds to its customers. How much does this dealer earn?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$400"
+    },
+    {
+     "id": "B",
+     "text": "\\$800"
+    },
+    {
+     "id": "C",
+     "text": "\\$1,200"
+    },
+    {
+     "id": "D",
+     "text": "\\$2,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Dealers outside the syndicate earn the concession only.",
+    "trap": "Giving an outside dealer the full takedown.",
+    "full": "The takedown of \\$6 has two parts: the \\$4 concession for whoever sells the bond, and \\$2 that stays with the syndicate when the seller is an outside dealer. 200 x \\$4 = \\$800.",
+    "per_choice": {
+     "A": "This is the additional takedown, which the syndicate keeps.",
+     "C": "Only a syndicate member earns the full takedown.",
+     "D": "The concession is part of the takedown, so the two are not added."
+    },
+    "refs": [
+     {
+      "name": "MSRB Glossary of Municipal Securities Terms",
+      "url": "https://www.msrb.org/sites/default/files/2022-08/MSRB-Glossary-of-Municipal-Securities-Terms-Third_Edition-August-2013.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-rule-147",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f1",
+   "subtype": "new_issues",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company sells stock only to residents of its home state under Rule 147. For how long after the issuer's sale may those shares be resold only to residents of that state?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Three months"
+    },
+    {
+     "id": "B",
+     "text": "Six months"
+    },
+    {
+     "id": "C",
+     "text": "Nine months"
+    },
+    {
+     "id": "D",
+     "text": "Twelve months"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Resales stay within the state for six months from the issuer's sale.",
+    "trap": "Using the old nine-month limit.",
+    "full": "Rule 147(e) limits resales to residents of the same state for six months from the date the issuer sold the security.",
+    "per_choice": {
+     "A": "The rule sets a longer period.",
+     "C": "This was the period in the older version of the rule.",
+     "D": "The rule sets a shorter period."
+    },
+    "refs": [
+     {
+      "name": "17 CFR 230.147, Offers and sales within one state",
+      "url": "https://www.ecfr.gov/current/title-17/section-230.147",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-reg-a-limit",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f1",
+   "subtype": "new_issues",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An investor who is not accredited has a yearly income of \\$80,000 and a net worth of \\$150,000, worked out as the rule requires. The investor wants to buy unlisted stock in a Tier 2 Regulation A offering. What is the most the investor may put in?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$7,500"
+    },
+    {
+     "id": "B",
+     "text": "\\$8,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$15,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$23,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Ten percent of the greater of income or net worth.",
+    "trap": "Using the lesser figure.",
+    "full": "For unlisted Tier 2 offerings, Rule 251 limits a natural person who is not accredited to 10% of the greater of annual income or net worth. 10% of \\$150,000 is \\$15,000.",
+    "per_choice": {
+     "A": "The limit is 10%, not 5%.",
+     "B": "This uses the smaller figure. The rule uses the greater.",
+     "D": "The two figures are not added together."
+    },
+    "refs": [
+     {
+      "name": "17 CFR 230.251, Scope of exemption (Regulation A)",
+      "url": "https://www.ecfr.gov/current/title-17/section-230.251",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-stabilizing-bid",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f1",
+   "subtype": "new_issues",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A managing underwriter enters a stabilizing bid during a stock offering. Which limit always applies to the price of that bid?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "It may not be above the public offering price"
+    },
+    {
+     "id": "B",
+     "text": "It may not be below the last sale price"
+    },
+    {
+     "id": "C",
+     "text": "It may not be above the underwriters' purchase price"
+    },
+    {
+     "id": "D",
+     "text": "It may not be below the public offering price"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Stabilizing can slow a fall but cannot push the price above the offering price.",
+    "trap": "Reading the rule as a floor and not a ceiling.",
+    "full": "Under Rule 104 of Regulation M, no stabilizing bid may be higher than the lower of the offering price or the stabilizing bid in the principal market.",
+    "per_choice": {
+     "B": "The rule caps the bid. It does not set a floor.",
+     "C": "The rule does not use what the underwriters paid.",
+     "D": "A stabilizing bid may be lower than the offering price."
+    },
+    "refs": [
+     {
+      "name": "17 CFR 242.104, Stabilizing and other activities",
+      "url": "https://www.ecfr.gov/current/title-17/section-242.104",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-research-quiet",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f1",
+   "subtype": "communications",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A firm was an underwriter in the IPO of a large company that is not an emerging growth company. There has been no significant news. How long after the IPO must the firm wait to publish research on it?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "3 days"
+    },
+    {
+     "id": "B",
+     "text": "10 days"
+    },
+    {
+     "id": "C",
+     "text": "25 days"
+    },
+    {
+     "id": "D",
+     "text": "40 days"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Ten days after an IPO, three after a secondary offering.",
+    "trap": "Mixing up the IPO wait and the secondary offering wait.",
+    "full": "Rule 2241 sets a quiet period of at least 10 days after an IPO for firms that took part as underwriter or dealer. Managers of a secondary offering generally wait at least three days, with an exception for some actively traded stocks. Offerings by emerging growth companies are exempt.",
+    "per_choice": {
+     "A": "This is the wait after a secondary offering, for its managers.",
+     "C": "This is a prospectus delivery period, not the research rule.",
+     "D": "FINRA's rule sets a shorter wait."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 2241, Research analysts and research reports",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2241",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-notice-of-sale",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f1",
+   "subtype": "new_issues",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A city wants underwriters to bid against one another for its new bond issue. In which document does it set out the terms for bidding?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "The agreement among underwriters"
+    },
+    {
+     "id": "B",
+     "text": "The official statement"
+    },
+    {
+     "id": "C",
+     "text": "The bond resolution"
+    },
+    {
+     "id": "D",
+     "text": "The notice of sale"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Notice of sale goes with a competitive sale.",
+    "trap": "Choosing the official statement because it is the best-known municipal document.",
+    "full": "A notice of sale gives the terms of a competitive sale: date and time, amount, maturity schedule, good faith deposit and the basis for choosing the winner.",
+    "per_choice": {
+     "A": "This is a contract among syndicate members.",
+     "B": "This describes the bonds to investors.",
+     "C": "This authorizes the bonds and sets the issuer's promises."
+    },
+    "refs": [
+     {
+      "name": "MSRB Glossary of Municipal Securities Terms",
+      "url": "https://www.msrb.org/sites/default/files/2022-08/MSRB-Glossary-of-Municipal-Securities-Terms-Third_Edition-August-2013.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-options-agreement",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f2",
+   "subtype": "approvals",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A principal approves a new customer's account for options trading on June 1. By when must the firm have the customer's signed options agreement?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Within 15 days after June 1"
+    },
+    {
+     "id": "B",
+     "text": "Before the first exercise"
+    },
+    {
+     "id": "C",
+     "text": "Within 30 days after June 1"
+    },
+    {
+     "id": "D",
+     "text": "Before June 1"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Disclosure document at or before approval; signed agreement within 15 days after.",
+    "trap": "Thinking that the signed agreement must come before approval.",
+    "full": "Rule 2360(b)(16) requires the firm to get the customer's written agreement within 15 days after the account is approved. In it the customer agrees to follow the rules and the position and exercise limits.",
+    "per_choice": {
+     "B": "The deadline runs from approval, not from an exercise.",
+     "C": "The rule sets a shorter period.",
+     "D": "The disclosure document comes first. The signed agreement may follow approval."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 2360, Options",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2360",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-cip-data",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f2",
+   "subtype": "documents",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A person opens a brokerage account. Which item must the firm collect, before the account is opened, under the customer identification program rule?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Marital status"
+    },
+    {
+     "id": "B",
+     "text": "Occupation"
+    },
+    {
+     "id": "C",
+     "text": "Annual income"
+    },
+    {
+     "id": "D",
+     "text": "Date of birth"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Name, date of birth, address and identification number.",
+    "trap": "Mixing up identity data and investment profile data.",
+    "full": "The rule lists four items for an individual: name, date of birth, address and an identification number, such as a Social Security number for a U.S. person.",
+    "per_choice": {
+     "A": "This helps with a customer's profile, not with identity.",
+     "B": "Firms ask for this under other rules. It is not part of the identification rule.",
+     "C": "This helps to judge suitability, not identity."
+    },
+    "refs": [
+     {
+      "name": "31 CFR 1023.220, Customer identification programs for broker-dealers",
+      "url": "https://www.ecfr.gov/current/title-31/section-1023.220",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-ira-2027",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f2",
+   "subtype": "retirement",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A single person aged 52 earns \\$60,000 in 2027 and has put \\$3,000 into a Roth IRA for that year. What is the most this person can still put into a traditional IRA for 2027?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$4,500"
+    },
+    {
+     "id": "B",
+     "text": "\\$5,600"
+    },
+    {
+     "id": "C",
+     "text": "\\$7,500"
+    },
+    {
+     "id": "D",
+     "text": "\\$8,600"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "One limit for all IRAs together, with a catch-up from age 50.",
+    "trap": "Treating Roth and traditional IRAs as having separate limits.",
+    "full": "For 2027 the limit is \\$7,500 plus a \\$1,100 catch-up at 50 or older: \\$8,600. The \\$3,000 already in the Roth IRA counts, which leaves \\$5,600.",
+    "per_choice": {
+     "A": "This leaves out the extra amount for people aged 50 and over.",
+     "C": "This ignores both the Roth contribution and the catch-up amount.",
+     "D": "The limit covers all of a person's IRAs together."
+    },
+    "refs": [
+     {
+      "name": "IRS, 2027 retirement plan limits",
+      "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "IRS, IRA contribution limits",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2027"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-tenants-in-common",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f2",
+   "subtype": "account_types",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Three friends own an account as tenants in common, in equal shares. One of them dies. What happens to that person's share?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "It passes to the estate of the person who died"
+    },
+    {
+     "id": "B",
+     "text": "It passes to the surviving owner who joined first"
+    },
+    {
+     "id": "C",
+     "text": "It passes to the two surviving owners in equal parts"
+    },
+    {
+     "id": "D",
+     "text": "It is sold at once, and the cash goes to the state"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "In common: to the estate. With survivorship: to the other owners.",
+    "trap": "Assuming that every joint account passes to the survivors.",
+    "full": "Each tenant in common owns a separate share, which can be left by will. With rights of survivorship, the share would go to the surviving owners.",
+    "per_choice": {
+     "B": "No form of ownership works by who joined first.",
+     "C": "That is a joint account with rights of survivorship.",
+     "D": "The share goes to the owner's estate, not to the state."
+    },
+    "refs": [
+     {
+      "name": "Legal Information Institute, Tenancy in common",
+      "url": "https://www.law.cornell.edu/wex/tenancy_in_common",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-plan-457",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f2",
+   "subtype": "retirement",
+   "skills": [],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Four people, each aged 50, leave their jobs and take cash from the plan shown. None was in public safety work, none is disabled and none has made a rollover. Whose withdrawal escapes the 10% additional tax?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "A hospital nurse with a 403(b) plan"
+    },
+    {
+     "id": "B",
+     "text": "A shop owner with a SEP IRA"
+    },
+    {
+     "id": "C",
+     "text": "A store manager with a 401(k) plan"
+    },
+    {
+     "id": "D",
+     "text": "A city clerk with a 457(b) plan"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Governmental 457(b) withdrawals are not subject to the 10% additional tax.",
+    "trap": "Applying the age 55 exception at age 50.",
+    "full": "The 10% additional tax does not apply to a governmental 457(b) plan, apart from money rolled in from other kinds of plan. Ordinary income tax is still due.",
+    "per_choice": {
+     "A": "The same age 55 exception applies here.",
+     "B": "IRAs have no exception for leaving work.",
+     "C": "The exception for leaving a job starts at 55."
+    },
+    "refs": [
+     {
+      "name": "IRS, Exceptions to tax on early distributions",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-exceptions-to-tax-on-early-distributions",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-quantitative-care",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f2",
+   "subtype": "profile",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A representative recommends one trade a week to a retail customer. Each trade, viewed alone, suits the customer, but commissions now eat up most of the account's gains. Which part of Regulation Best Interest is most directly at issue?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "The duty that a series of trades not be excessive"
+    },
+    {
+     "id": "B",
+     "text": "The duty that each trade fit the customer"
+    },
+    {
+     "id": "C",
+     "text": "The duty to know the product being recommended"
+    },
+    {
+     "id": "D",
+     "text": "The duty to deliver Form CRS every quarter"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "A series of trades must also be in the customer's best interest.",
+    "trap": "Stopping once each trade passes alone.",
+    "full": "The care obligation has three parts: understand the product, have a reasonable basis to believe that each trade is in this customer's best interest, and have a reasonable basis to believe that a series of trades is not excessive and is in the customer's best interest when taken together.",
+    "per_choice": {
+     "B": "The question says that each trade is suitable by itself.",
+     "C": "Nothing suggests that the representative misunderstood the products.",
+     "D": "Form CRS is a separate rule with no quarterly delivery."
+    },
+    "refs": [
+     {
+      "name": "17 CFR 240.15l-1, Regulation best interest",
+      "url": "https://www.ecfr.gov/current/title-17/section-240.15l-1",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-rollover-withholding",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f2",
+   "subtype": "retirement",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A worker aged 45 leaves a job and has the 401(k) plan pay out the \\$50,000 balance by check made out to the worker. The plan withholds 20%. How much must go into an IRA within 60 days so that none of the payout is taxed this year?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$10,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$40,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$45,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$50,000"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Roll over the full payout, not only the check.",
+    "trap": "Rolling over just the check and forgetting the 20% withheld.",
+    "full": "The check is for \\$40,000. To roll over the full \\$50,000, the worker must add \\$10,000 from other money, then claim the withheld tax on the year's return. A direct rollover avoids the problem.",
+    "per_choice": {
+     "A": "This is only the amount withheld.",
+     "B": "This is the amount of the check. The \\$10,000 withheld would then count as a taxable withdrawal.",
+     "C": "This mixes up the withholding with the 10% additional tax."
+    },
+    "refs": [
+     {
+      "name": "IRS, Rollovers of retirement plan and IRA distributions",
+      "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/rollovers-of-retirement-plan-and-ira-distributions",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-first-rmd",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f2",
+   "subtype": "retirement",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A retired person turns 73 in August 2027 and has a traditional IRA. What is the latest date for taking the first required minimum distribution without a penalty?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "August 31, 2027"
+    },
+    {
+     "id": "B",
+     "text": "December 31, 2027"
+    },
+    {
+     "id": "C",
+     "text": "April 1, 2028"
+    },
+    {
+     "id": "D",
+     "text": "December 31, 2028"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The first one may wait until April 1 of the next year.",
+    "trap": "Forgetting that waiting puts two payments into one year.",
+    "full": "For people born from 1951 through 1959, the first distribution is for the year they reach 73. For later births the age is 75. It can be put off until April 1 of the following year. The second is still due by December 31, 2028.",
+    "per_choice": {
+     "A": "The deadline does not depend on the birthday.",
+     "B": "This is the end of the first required year, but the first payment alone may wait longer.",
+     "D": "This is the deadline for the second required year."
+    },
+    "refs": [
+     {
+      "name": "IRS, Required minimum distributions FAQs",
+      "url": "https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2027"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-inherited-ira-10",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f2",
+   "subtype": "retirement",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The owner of a traditional IRA dies in 2026 at age 68. The only beneficiary is the owner's child, who is 40 and is not disabled or chronically ill. By when must the inherited IRA be emptied?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "The end of the fifth year after the year of death"
+    },
+    {
+     "id": "B",
+     "text": "Over the rest of the child's life expectancy"
+    },
+    {
+     "id": "C",
+     "text": "The year in which the child reaches age 73"
+    },
+    {
+     "id": "D",
+     "text": "The end of the tenth year after the year of death"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Most beneficiaries who are not spouses have ten years.",
+    "trap": "Using the older lifetime payout.",
+    "full": "For owners who die after 2019, most named beneficiaries must take everything by the end of the tenth year after death. Exceptions cover spouses, minor children of the owner, disabled or chronically ill people, and those not more than ten years younger than the owner. This child is 28 years younger.",
+    "per_choice": {
+     "A": "This applies to some cases with no named individual as beneficiary.",
+     "B": "That stretch ended for most beneficiaries of owners who die after 2019.",
+     "C": "The child's own retirement age does not matter here."
+    },
+    "refs": [
+     {
+      "name": "IRS Publication 590-B",
+      "url": "https://www.irs.gov/publications/p590b",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-bull-call-spread",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "option_strategies",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer buys 1 XYZ July 50 call at 6 and sells 1 XYZ July 60 call at 2. What are the greatest gain and the breakeven at expiration?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Greatest gain \\$600, breakeven 56"
+    },
+    {
+     "id": "B",
+     "text": "Greatest gain \\$1,000, breakeven 54"
+    },
+    {
+     "id": "C",
+     "text": "Greatest gain \\$400, breakeven 54"
+    },
+    {
+     "id": "D",
+     "text": "Greatest gain \\$600, breakeven 54"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Debit spread: gain is the strike difference less the cost.",
+    "trap": "Swapping the greatest gain and the greatest loss.",
+    "full": "The net cost is 6 - 2 = 4. The spread can be worth at most 60 - 50 = 10, so the greatest gain is 6 points, or \\$600. Breakeven is 50 + 4 = 54.",
+    "per_choice": {
+     "A": "56 ignores the premium received for the 60 call.",
+     "B": "\\$1,000 is the distance between strikes, before the cost.",
+     "C": "\\$400 is the net cost, which is the greatest loss."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-short-straddle",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "option_strategies",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer sells 1 ABC August 40 call at 3 and sells 1 ABC August 40 put at 2.50. Between which two stock prices does the customer make a profit at expiration?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "37.00 and 42.50"
+    },
+    {
+     "id": "B",
+     "text": "39.50 and 40.50"
+    },
+    {
+     "id": "C",
+     "text": "37.50 and 43.00"
+    },
+    {
+     "id": "D",
+     "text": "34.50 and 45.50"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Add both premiums, then go that far each way from the strike.",
+    "trap": "Using the call premium on one side and the put premium on the other.",
+    "full": "Total premium is 5.50. The seller breaks even at 40 + 5.50 = 45.50 and at 40 - 5.50 = 34.50, and profits in between.",
+    "per_choice": {
+     "A": "These use the premiums one at a time, on the wrong sides.",
+     "B": "This uses the difference between the premiums and not the total.",
+     "C": "These use each premium by itself. Both premiums protect both sides."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-credit-put-spread",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "option_strategies",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer sells 1 DEF May 70 put at 5 and buys 1 DEF May 65 put at 3. What is the customer's greatest possible loss?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$200"
+    },
+    {
+     "id": "B",
+     "text": "\\$300"
+    },
+    {
+     "id": "C",
+     "text": "\\$500"
+    },
+    {
+     "id": "D",
+     "text": "\\$6,500"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Credit spread: loss is the strike difference less the credit.",
+    "trap": "Giving the credit, which is the most the customer can make.",
+    "full": "The credit is 5 - 3 = 2. At or below 65 at expiration, the spread costs 5 points to close, so the most the customer can lose is 5 - 2 = 3 points, or \\$300.",
+    "per_choice": {
+     "A": "This is the net premium received, which is the greatest gain.",
+     "C": "This is the distance between strikes, before the premium received.",
+     "D": "The put bought at 65 stops the loss far earlier."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-protective-put",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "option_strategies",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer buys 100 shares of GHI at 62 and buys 1 GHI 60 put at 2.50. What is the greatest possible loss at expiration?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$200"
+    },
+    {
+     "id": "B",
+     "text": "\\$250"
+    },
+    {
+     "id": "C",
+     "text": "\\$450"
+    },
+    {
+     "id": "D",
+     "text": "\\$6,450"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Loss is the drop to the strike plus the premium.",
+    "trap": "Counting only the premium or only the drop.",
+    "full": "The customer can always sell at 60. That is a 2-point loss on the stock plus 2.50 for the put: 4.50 points, or \\$450.",
+    "per_choice": {
+     "A": "This leaves out the cost of the put.",
+     "B": "This leaves out the fall from 62 to 60.",
+     "D": "The put lets the customer sell at 60, however far the stock falls."
+    },
+    "refs": [
+     {
+      "name": "FINRA, Options",
+      "url": "https://www.finra.org/investors/investing/investment-products/options",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-covered-call-assigned",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "option_strategies",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer buys 100 shares of JKL at 48 and sells 1 JKL 50 call at 3. The stock rises to 57 and the call is exercised. What is the customer's gain?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$200"
+    },
+    {
+     "id": "B",
+     "text": "\\$300"
+    },
+    {
+     "id": "C",
+     "text": "\\$500"
+    },
+    {
+     "id": "D",
+     "text": "\\$1,200"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Sale at the strike, less the cost, plus the premium.",
+    "trap": "Using the market price and not the strike price.",
+    "full": "The shares are sold at 50 for a 2-point gain, and the premium adds 3 points: 5 points, or \\$500.",
+    "per_choice": {
+     "A": "This leaves out the premium received.",
+     "B": "This is only the premium. The stock also rose from 48 to 50.",
+     "D": "This counts the full rise to 57. The shares were sold at 50."
+    },
+    "refs": [
+     {
+      "name": "FINRA, Options",
+      "url": "https://www.finra.org/investors/investing/investment-products/options",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-put-assignment-basis",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "options",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer sells 1 MNO 35 put at 4. The put is exercised, and the customer buys the shares. For tax purposes, what is the customer's basis in each share?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$4"
+    },
+    {
+     "id": "B",
+     "text": "\\$31"
+    },
+    {
+     "id": "C",
+     "text": "\\$35"
+    },
+    {
+     "id": "D",
+     "text": "\\$39"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Strike less premium received.",
+    "trap": "Treating the premium as separate income when the put is exercised.",
+    "full": "IRS rules say that when a put you wrote is exercised, you reduce your basis in the stock by the premium you received: 35 - 4 = \\$31. The premium is not taxed separately.",
+    "per_choice": {
+     "A": "This is the premium only.",
+     "C": "The premium received lowers the basis.",
+     "D": "The premium is subtracted, not added."
+    },
+    "refs": [
+     {
+      "name": "IRS Publication 550",
+      "url": "https://www.irs.gov/publications/p550",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-index-option-tax",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "index_options",
+   "skills": [],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer who is not a dealer buys a broad-based index option and sells it two months later for a \\$5,000 gain. The option is a section 1256 contract. How is the gain taxed?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$3,000 long-term and \\$2,000 short-term"
+    },
+    {
+     "id": "B",
+     "text": "\\$5,000 long-term"
+    },
+    {
+     "id": "C",
+     "text": "\\$5,000 short-term"
+    },
+    {
+     "id": "D",
+     "text": "\\$2,000 long-term and \\$3,000 short-term"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Section 1256: 60% long-term, 40% short-term, whatever the holding period.",
+    "trap": "Applying the one-year rule used for stock options.",
+    "full": "Listed broad-based index options are nonequity options under section 1256. Gains and losses are 60% long-term and 40% short-term. 60% of \\$5,000 is \\$3,000.",
+    "per_choice": {
+     "B": "Only 60% is treated as long-term.",
+     "C": "The holding period does not decide this. Section 1256 sets a fixed split.",
+     "D": "The split is the other way around."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. 1256, Section 1256 contracts marked to market",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1256",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "IRS Publication 550",
+      "url": "https://www.irs.gov/publications/p550",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-wash-sale-basis",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "security_taxes",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer buys 100 shares at \\$55, sells them at \\$40, and buys 100 shares of the same stock at \\$42 twenty days later. What is the tax basis of each new share?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$27"
+    },
+    {
+     "id": "B",
+     "text": "\\$42"
+    },
+    {
+     "id": "C",
+     "text": "\\$55"
+    },
+    {
+     "id": "D",
+     "text": "\\$57"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Add the disallowed loss to the price of the new shares.",
+    "trap": "Forgetting that the loss is postponed, not wiped out.",
+    "full": "Buying the same stock within 30 days before or after the sale makes it a wash sale. The \\$15 loss cannot be claimed now. It is added to the new cost: 42 + 15 = \\$57.",
+    "per_choice": {
+     "A": "The disallowed loss is added, not subtracted.",
+     "B": "This ignores the disallowed loss, which is added to the basis.",
+     "C": "This is the old basis, not the new one."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. 1091, Loss from wash sales of stock or securities",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1091",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "IRS Publication 550",
+      "url": "https://www.irs.gov/publications/p550",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-gift-basis",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "security_taxes",
+   "skills": [],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A parent bought stock at \\$30 a share and gave it to a child when it was worth \\$22. No gift tax was paid. The child later sells it at \\$26. What gain or loss per share does the child report?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "A gain of \\$4"
+    },
+    {
+     "id": "B",
+     "text": "A loss of \\$4"
+    },
+    {
+     "id": "C",
+     "text": "A gain of \\$26"
+    },
+    {
+     "id": "D",
+     "text": "No gain or loss"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "When a gift is worth less than its cost, there are two bases: one for gains, one for losses.",
+    "trap": "Using one basis for both tests.",
+    "full": "To test for a gain, use the donor's \\$30: 26 is lower, so there is no gain. To test for a loss, use the \\$22 value at the gift: 26 is higher, so there is no loss. Between the two figures there is neither a gain nor a loss.",
+    "per_choice": {
+     "A": "This uses \\$22 as the basis for a gain. For a gain, the parent's \\$30 applies.",
+     "B": "This uses \\$30 as the basis for a loss. For a loss, the lower \\$22 applies.",
+     "C": "A gift of stock has a basis. It is not zero."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. 1015, Basis of property acquired by gifts",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1015",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-current-ratio",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "analysis",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company has current assets of \\$900,000 and current liabilities of \\$600,000. It uses \\$300,000 of cash to pay off accounts payable. What happens to its working capital and its current ratio?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Working capital is unchanged, and the ratio rises"
+    },
+    {
+     "id": "B",
+     "text": "Working capital falls, and the ratio is unchanged"
+    },
+    {
+     "id": "C",
+     "text": "Working capital and the ratio both rise"
+    },
+    {
+     "id": "D",
+     "text": "Working capital and the ratio both fall"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Subtracting the same sum from both leaves the difference alone but changes the ratio.",
+    "trap": "Assuming that spending cash must weaken every measure.",
+    "full": "Before: \\$900,000 - \\$600,000 = \\$300,000, and 900 / 600 = 1.5. After: \\$600,000 - \\$300,000 = \\$300,000, and 600 / 300 = 2.0.",
+    "per_choice": {
+     "B": "Both sides fall by the same amount, so the difference stays the same.",
+     "C": "The difference between the two does not change.",
+     "D": "Paying a bill cuts the liability as well as the cash."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-capm",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "analysis",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The risk-free rate is 4%, the expected return on the market is 10%, and a stock has a beta of 1.5. What return does the Capital Asset Pricing Model give for the stock?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "9%"
+    },
+    {
+     "id": "B",
+     "text": "13%"
+    },
+    {
+     "id": "C",
+     "text": "15%"
+    },
+    {
+     "id": "D",
+     "text": "19%"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Risk-free rate plus beta times the market's extra return.",
+    "trap": "Multiplying beta by the whole market return.",
+    "full": "The market pays 10% - 4% = 6% above the risk-free rate. 4% + 1.5 x 6% = 13%.",
+    "per_choice": {
+     "A": "This leaves out the risk-free rate.",
+     "C": "This multiplies the full market return by beta.",
+     "D": "This multiplies the market return by beta and then adds the risk-free rate."
+    },
+    "refs": [
+     {
+      "name": "Federal Reserve Bank of Atlanta, Financial Asset Pricing Theory",
+      "url": "https://fraser.stlouisfed.org/files/docs/publications/frbatlreview/pages/67199_1985-1989.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "Federal Reserve Board, A robust capital asset pricing model",
+      "url": "https://www.federalreserve.gov/pubs/feds/2014/201401/",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-dollar-cost",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "packaged",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer invests \\$600 in a fund each month for three months, at prices of \\$20, \\$30 and \\$24 a share. What is the customer's average cost per share?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$23.33"
+    },
+    {
+     "id": "B",
+     "text": "\\$24.00"
+    },
+    {
+     "id": "C",
+     "text": "\\$24.67"
+    },
+    {
+     "id": "D",
+     "text": "\\$25.00"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Total dollars divided by total shares.",
+    "trap": "Averaging the prices.",
+    "full": "The customer buys 30, 20 and 25 shares, or 75 in all, for \\$1,800. \\$1,800 / 75 = \\$24.00. Equal dollar amounts buy more shares when the price is low.",
+    "per_choice": {
+     "A": "This does not follow from the shares bought.",
+     "C": "This is the average of the three prices, not the average cost.",
+     "D": "This is the midpoint of the highest and lowest prices."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-no-load",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "packaged",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A mutual fund has no front-end or deferred sales charge. It takes a yearly 12b-1 fee of 0.40% of net assets. May a firm call it a no-load fund?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because the yearly fee is below 0.75%"
+    },
+    {
+     "id": "B",
+     "text": "No, because the yearly fee is above 0.25%"
+    },
+    {
+     "id": "C",
+     "text": "Yes, because it has no charge to buy or sell"
+    },
+    {
+     "id": "D",
+     "text": "No, because any 12b-1 fee at all rules the name out"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "No load means no sales charge and no more than 0.25% a year in such fees.",
+    "trap": "Looking only at front-end and back-end charges.",
+    "full": "Under Rule 2341, a fund may not be described as no load if it has a front-end or deferred charge, or if its asset-based sales charges and service fees together are above 0.25% of average net assets a year.",
+    "per_choice": {
+     "A": "0.75% is the cap on asset-based sales charges, not the no-load test.",
+     "C": "Yearly sales and service fees count too.",
+     "D": "A fee of up to 0.25% is allowed."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 2341, Investment company securities",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2341",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-fund-gain-distribution",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "packaged",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer bought mutual fund shares four months ago and now receives a capital gain distribution from the fund. How is the distribution taxed?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "As a short-term capital gain"
+    },
+    {
+     "id": "B",
+     "text": "Not until the shares are sold"
+    },
+    {
+     "id": "C",
+     "text": "As a return of capital"
+    },
+    {
+     "id": "D",
+     "text": "As a long-term capital gain"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The fund's holding period counts, not the customer's.",
+    "trap": "Applying the customer's own holding period.",
+    "full": "IRS Publication 550 says to report capital gain distributions as long-term gains however long you have owned the fund shares.",
+    "per_choice": {
+     "A": "The customer's own four months do not matter for this distribution.",
+     "B": "Distributions are generally taxed in the year paid, even if reinvested. Some paid in January count for the year before.",
+     "C": "That applies to distributions that are not paid from earnings or gains."
+    },
+    "refs": [
+     {
+      "name": "IRS Publication 550",
+      "url": "https://www.irs.gov/publications/p550",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-passive-loss",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "partnerships",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A limited partner in a real estate program receives a \\$12,000 share of its loss for the year. The partner also has \\$9,000 of dividend income and \\$7,000 of passive income from a different limited partnership that is not publicly traded. How much of the loss can be used this year?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$0"
+    },
+    {
+     "id": "B",
+     "text": "\\$7,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$9,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$12,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Passive losses offset passive income only.",
+    "trap": "Setting the loss against dividends.",
+    "full": "A limited partner's share of a business's income or loss is generally passive. The loss can offset the \\$7,000 of passive income. The other \\$5,000 carries forward.",
+    "per_choice": {
+     "A": "The other partnership's income is passive, so part of the loss is usable.",
+     "C": "Dividends are portfolio income, not passive income.",
+     "D": "Only passive income can take in a passive loss."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. 469, Passive activity losses and credits limited",
+      "url": "https://www.law.cornell.edu/uscode/text/26/469",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-convertible-parity",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "corporate_debt",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A \\$1,000 par bond is convertible into common stock at \\$40 a share. The bond trades at 112. At what stock price are the bond and the stock at parity?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$28.00"
+    },
+    {
+     "id": "B",
+     "text": "\\$35.71"
+    },
+    {
+     "id": "C",
+     "text": "\\$40.00"
+    },
+    {
+     "id": "D",
+     "text": "\\$44.80"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Bond price divided by the conversion ratio.",
+    "trap": "Dividing the bond price by the conversion price.",
+    "full": "The conversion ratio is \\$1,000 / \\$40 = 25 shares. The bond costs \\$1,120. \\$1,120 / 25 = \\$44.80.",
+    "per_choice": {
+     "A": "This divides \\$1,120 by 40, the conversion price, and not by the number of shares.",
+     "B": "This divides where it should multiply.",
+     "C": "This is the conversion price. Parity moves with the price of the bond."
+    },
+    "refs": [
+     {
+      "name": "SEC filing, priceline.com convertible notes prospectus (example)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1075531/000091205704000435/a2135043z424b3.htm",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-zero-coupon-tax",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "corporate_debt",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer buys a newly issued 20-year corporate zero-coupon bond at a deep discount in a taxable account and plans to hold it to maturity. When is the discount taxed?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "A part each year, as ordinary interest income"
+    },
+    {
+     "id": "B",
+     "text": "All of it at maturity, as ordinary interest income"
+    },
+    {
+     "id": "C",
+     "text": "All of it at maturity, as a long-term capital gain"
+    },
+    {
+     "id": "D",
+     "text": "A part each year, as a long-term capital gain"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Original issue discount is interest and is taxed as it builds up.",
+    "trap": "Expecting no tax until money is received.",
+    "full": "The IRS treats original issue discount as interest, included in income as it accrues even though no cash is paid. This is why such bonds are often held in retirement accounts.",
+    "per_choice": {
+     "B": "The tax does not wait for the cash.",
+     "C": "Original issue discount is interest, not a capital gain.",
+     "D": "The timing is right, but it is taxed as interest."
+    },
+    "refs": [
+     {
+      "name": "IRS Publication 550",
+      "url": "https://www.irs.gov/publications/p550",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-taxable-equivalent",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "municipal_math",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer in the 24% federal tax bracket is looking at a municipal bond that yields 3.60%. Ignoring state tax, which yield on a taxable bond gives the same income after tax?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "2.74%"
+    },
+    {
+     "id": "B",
+     "text": "4.46%"
+    },
+    {
+     "id": "C",
+     "text": "4.74%"
+    },
+    {
+     "id": "D",
+     "text": "15.00%"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Divide the municipal yield by 1 minus the tax rate.",
+    "trap": "Multiplying by 1 plus the tax rate.",
+    "full": "3.60% / (1 - 0.24) = 3.60% / 0.76 = 4.74%.",
+    "per_choice": {
+     "A": "This takes tax off a yield that is already free of federal tax.",
+     "B": "This multiplies by 1.24. Dividing by 0.76 is correct.",
+     "D": "This divides by the tax rate and not by 1 minus the rate."
+    },
+    "refs": [
+     {
+      "name": "MSRB Glossary of Municipal Securities Terms",
+      "url": "https://www.msrb.org/sites/default/files/2022-08/MSRB-Glossary-of-Municipal-Securities-Terms-Third_Edition-August-2013.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-net-revenue-coverage",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "municipal",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A water system backs its bonds with a net revenue pledge. This year it took in \\$12 million, spent \\$4 million on operations and maintenance, and owed \\$5 million in debt service. What is its debt service coverage?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "0.6 times"
+    },
+    {
+     "id": "B",
+     "text": "1.3 times"
+    },
+    {
+     "id": "C",
+     "text": "1.6 times"
+    },
+    {
+     "id": "D",
+     "text": "2.4 times"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Net pledge: take operating costs out first.",
+    "trap": "Dividing gross revenue by debt service.",
+    "full": "Net revenue is \\$12 million - \\$4 million = \\$8 million. \\$8 million / \\$5 million = 1.6.",
+    "per_choice": {
+     "A": "This subtracts debt service from net revenue before dividing.",
+     "B": "This divides gross revenue by operating costs plus debt service.",
+     "D": "This uses gross revenue. A net pledge pays operating costs first."
+    },
+    "refs": [
+     {
+      "name": "MSRB Glossary of Municipal Securities Terms",
+      "url": "https://www.msrb.org/sites/default/files/2022-08/MSRB-Glossary-of-Municipal-Securities-Terms-Third_Edition-August-2013.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-accrued-interest",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "municipal_math",
+   "skills": [],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer buys \\$10,000 par of a 5% municipal bond in a regular-way trade on Wednesday, March 10, 2027. Interest is paid each January 1 and July 1. There are no holidays that week. How much accrued interest does the buyer pay?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$94.52"
+    },
+    {
+     "id": "B",
+     "text": "\\$95.83"
+    },
+    {
+     "id": "C",
+     "text": "\\$97.22"
+    },
+    {
+     "id": "D",
+     "text": "\\$98.61"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "30-day months, a 360-day year, up to but not including settlement.",
+    "trap": "Stopping at the trade date or counting the settlement day.",
+    "full": "The trade settles on March 11. January and February count as 60 days and March 1 to 10 as 10 days: 70 days. \\$10,000 x 5% x 70 / 360 = \\$97.22.",
+    "per_choice": {
+     "A": "This uses real days and a 365-day year. Municipal bonds use 30-day months and a 360-day year.",
+     "B": "This counts to the trade date. Interest runs up to the settlement date.",
+     "D": "This counts the settlement date, or uses the old two-day settlement."
+    },
+    "refs": [
+     {
+      "name": "MSRB Rules G-33 and G-15 (rule book, October 1, 2026)",
+      "url": "https://www.msrb.org/sites/default/files/MSRB-Rule-Book-Current-Version.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-muni-premium",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "municipal_math",
+   "skills": [],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer buys a new tax-exempt municipal bond at 108 and holds it until it matures at par. What is the result for federal income tax?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "No capital loss, as the basis has fallen to par by then"
+    },
+    {
+     "id": "B",
+     "text": "A capital loss of 8 points in the year that the bond matures"
+    },
+    {
+     "id": "C",
+     "text": "A deduction for part of the 8 points in each year it is held"
+    },
+    {
+     "id": "D",
+     "text": "A capital gain of 8 points in the year that the bond matures"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Write the premium down each year, with no deduction and no loss at the end.",
+    "trap": "Claiming a loss of the premium at maturity.",
+    "full": "The premium on a tax-exempt bond has to be amortized. Each year's part lowers the basis but cannot be deducted. At maturity the basis is 100, the same as the payment.",
+    "per_choice": {
+     "B": "The premium was written down each year, so nothing is left to lose.",
+     "C": "The premium must be written down, but it is not deductible.",
+     "D": "The customer receives less than the price paid, not more."
+    },
+    "refs": [
+     {
+      "name": "IRS Publication 550",
+      "url": "https://www.irs.gov/publications/p550",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. 171, Amortizable bond premium",
+      "url": "https://www.law.cornell.edu/uscode/text/26/171",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-double-barreled",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "municipal",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A county bond is paid first from airport fees. If the fees fall short, the county must pay from its general taxes. What is this bond called?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "A limited tax bond"
+    },
+    {
+     "id": "B",
+     "text": "A double-barreled bond"
+    },
+    {
+     "id": "C",
+     "text": "A moral obligation bond"
+    },
+    {
+     "id": "D",
+     "text": "A special assessment bond"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Two sources: a project's income and then taxing power.",
+    "trap": "Choosing moral obligation, where the backup is only a promise of intent.",
+    "full": "A double-barreled bond is secured by a defined source of revenue other than property taxes and also by the full faith and credit of an issuer that can tax.",
+    "per_choice": {
+     "A": "This is backed by a tax whose rate or amount is capped. The question describes no cap.",
+     "C": "There the government states an intent to help but is not legally bound.",
+     "D": "This is paid by charges on the properties that benefit."
+    },
+    "refs": [
+     {
+      "name": "MSRB Glossary of Municipal Securities Terms",
+      "url": "https://www.msrb.org/sites/default/files/2022-08/MSRB-Glossary-of-Municipal-Securities-Terms-Third_Edition-August-2013.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-treasury-quote",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "government_abs",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A Treasury note is quoted at 101-08. What is the price of a note with \\$1,000 of face value?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$1,002.50"
+    },
+    {
+     "id": "B",
+     "text": "\\$1,010.80"
+    },
+    {
+     "id": "C",
+     "text": "\\$1,012.50"
+    },
+    {
+     "id": "D",
+     "text": "\\$1,018.00"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The number after the dash is in 32nds of a point.",
+    "trap": "Reading 32nds as hundredths.",
+    "full": "8/32 is 0.25, so the price is 101.25% of face value: \\$1,012.50.",
+    "per_choice": {
+     "A": "This drops the 1 point above par.",
+     "B": "This reads the 08 as a decimal.",
+     "D": "This adds \\$8 to \\$1,010, reading the 08 as dollars instead of 32nds of a point."
+    },
+    "refs": [
+     {
+      "name": "Federal Reserve Bank of New York, How does tick size affect Treasury market quality?",
+      "url": "https://libertystreeteconomics.newyorkfed.org/2020/01/how-does-tick-size-affect-treasury-market-quality/",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-ginnie-mae",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "government_abs",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which mortgage-backed security carries a guarantee backed by the full faith and credit of the United States?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "One issued by a bank as a private label"
+    },
+    {
+     "id": "B",
+     "text": "One guaranteed by Fannie Mae"
+    },
+    {
+     "id": "C",
+     "text": "One guaranteed by Freddie Mac"
+    },
+    {
+     "id": "D",
+     "text": "One guaranteed by Ginnie Mae"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Ginnie Mae is part of the government; the other two are sponsored companies.",
+    "trap": "Treating all three agencies alike.",
+    "full": "By law the full faith and credit of the United States stands behind Ginnie Mae's guarantee of timely principal and interest. Prices can still fall when rates rise.",
+    "per_choice": {
+     "A": "This has no government agency behind it.",
+     "B": "Fannie Mae is a government-sponsored company. Its own promise backs the security.",
+     "C": "Freddie Mac is also a government-sponsored company."
+    },
+    "refs": [
+     {
+      "name": "12 U.S.C. 1721, Management and liquidation functions of Ginnie Mae",
+      "url": "https://www.law.cornell.edu/uscode/text/12/1721",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-treasury-state-tax",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "government_abs",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer holds a Treasury note in a taxable account and lives in a state with an income tax. How is the interest taxed?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "By the federal government but not by the state"
+    },
+    {
+     "id": "B",
+     "text": "By the state but not by the federal government"
+    },
+    {
+     "id": "C",
+     "text": "By both the federal government and the state"
+    },
+    {
+     "id": "D",
+     "text": "By neither the federal government nor the state"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Treasury interest is exempt from state and local income tax, not from federal.",
+    "trap": "Swapping the rules for Treasury and municipal bonds.",
+    "full": "Federal law exempts Treasury obligations from state and local income tax. The interest is still taxable on the federal return.",
+    "per_choice": {
+     "B": "This is backward. It resembles an out-of-state municipal bond.",
+     "C": "This is how corporate bond interest is taxed.",
+     "D": "This is how an in-state municipal bond is often taxed."
+    },
+    "refs": [
+     {
+      "name": "31 U.S.C. 3124, Exemption from taxation",
+      "url": "https://www.law.cornell.edu/uscode/text/31/3124",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-account-transfer",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "records",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer moves an account to a new firm through the automated transfer system. Once the old firm has validated the instruction, how long does it have to complete the transfer?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "One business day"
+    },
+    {
+     "id": "B",
+     "text": "Three business days"
+    },
+    {
+     "id": "C",
+     "text": "Five business days"
+    },
+    {
+     "id": "D",
+     "text": "Ten business days"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "One business day to validate, then three to deliver.",
+    "trap": "Giving the time for the first step.",
+    "full": "Rule 11870 gives the carrying firm one business day to validate or take exception, and three business days after validation to complete the transfer.",
+    "per_choice": {
+     "A": "This is the time to validate the instruction or object to it.",
+     "C": "FINRA's rule sets a shorter period.",
+     "D": "FINRA's rule sets a shorter period."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 11870, Customer account transfer contracts",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/11870",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-qualified-dividend-date",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "security_taxes",
+   "skills": [],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer buys common stock on June 1. It goes ex-dividend on June 10, and the customer has no hedge on the shares. Which is the earliest of these sale dates that lets the dividend be taxed as qualified?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "July 1"
+    },
+    {
+     "id": "B",
+     "text": "July 31"
+    },
+    {
+     "id": "C",
+     "text": "August 1"
+    },
+    {
+     "id": "D",
+     "text": "June 2 of the next year"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Hold for more than 60 days within the 121-day period around the ex-dividend date.",
+    "trap": "Stopping at exactly 60 days.",
+    "full": "The period begins 60 days before the ex-dividend date. Count the day of sale but not the day of purchase. From June 2 to July 31 is 60 days, so August 1 is the 61st day.",
+    "per_choice": {
+     "A": "This is 30 days of holding, a figure from the wash sale rule.",
+     "B": "This is exactly 60 days. The test is more than 60.",
+     "D": "A year and a day is the test for a long-term capital gain."
+    },
+    "refs": [
+     {
+      "name": "IRS Publication 550",
+      "url": "https://www.irs.gov/publications/p550",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-air-payment-amount",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "variable_annuities",
+   "skills": [],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A variable annuity in its payout phase has an assumed interest rate of 4%, and its monthly payment is reset once a year. The payment is \\$1,000. Over the past year the separate account earned 6.08% after all charges. What is the new payment?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$980.00"
+    },
+    {
+     "id": "B",
+     "text": "\\$1,000.00"
+    },
+    {
+     "id": "C",
+     "text": "\\$1,020.00"
+    },
+    {
+     "id": "D",
+     "text": "\\$1,060.80"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Payment x (1 + return) / (1 + assumed rate).",
+    "trap": "Raising the payment by the full return.",
+    "full": "The assumed rate is built into the first payment, so only the return beyond it counts. \\$1,000 x 1.0608 / 1.04 = \\$1,020.",
+    "per_choice": {
+     "A": "The payment falls only when the return is below the assumed rate.",
+     "B": "The payment stays level only when the return equals the assumed rate.",
+     "D": "This applies the whole return. The 4% was already built into the payment."
+    },
+    "refs": [
+     {
+      "name": "SEC filing, Keyport Advisor Variable Annuity prospectus (example)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1054782/000105478200000022/0001054782-00-000022-d1.html",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-gift-exclusions",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f3",
+   "subtype": "disclosures",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In 2027 the annual gift tax exclusion is \\$20,000. That year an unmarried person gives \\$25,000 in cash to each of three grandchildren. How much of the total is above the exclusion?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$5,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$15,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$55,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$75,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "One exclusion for each recipient, each year.",
+    "trap": "Applying a single exclusion to all the gifts together.",
+    "full": "Each gift is \\$5,000 above the exclusion, and 3 x \\$5,000 = \\$15,000. That amount is reported and normally uses up part of the lifetime exemption, so no tax is due until that runs out.",
+    "per_choice": {
+     "A": "This is the excess for one grandchild. There are three.",
+     "C": "This subtracts one exclusion from the total. The exclusion applies to each person who receives a gift.",
+     "D": "This allows no exclusion at all."
+    },
+    "refs": [
+     {
+      "name": "IRS, Inflation adjustments for tax year 2027",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2027"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-minimum-equity",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f4",
+   "subtype": "margin",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer opens a margin account and, as the first trade, buys \\$3,200 of a listed stock. How much must the customer deposit?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$800"
+    },
+    {
+     "id": "B",
+     "text": "\\$1,600"
+    },
+    {
+     "id": "C",
+     "text": "\\$2,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$3,200"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The greater of 50% or \\$2,000, but never more than the full cost.",
+    "trap": "Stopping at the 50% figure.",
+    "full": "Regulation T asks for half, or \\$1,600. FINRA Rule 4210 also requires at least \\$2,000 of equity, though not more than the cost of the securities. So the deposit is \\$2,000.",
+    "per_choice": {
+     "A": "This is 25% of the purchase, the maintenance level.",
+     "B": "This is 50% of the purchase, which is under the \\$2,000 minimum.",
+     "D": "The full price is required only when the purchase costs \\$2,000 or less."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 4210, Margin requirements",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4210",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "12 CFR 220.12, Supplement: margin requirements",
+      "url": "https://www.ecfr.gov/current/title-12/section-220.12",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-long-maintenance",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f4",
+   "subtype": "margin",
+   "skills": [],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer buys 1,000 shares at \\$40 on margin and deposits 50%. Ignoring interest, at about what share price does the account reach FINRA's minimum maintenance level?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$20.00"
+    },
+    {
+     "id": "B",
+     "text": "\\$25.00"
+    },
+    {
+     "id": "C",
+     "text": "\\$26.67"
+    },
+    {
+     "id": "D",
+     "text": "\\$30.00"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Loan divided by 0.75 gives the lowest market value.",
+    "trap": "Taking 25% off the starting price.",
+    "full": "The loan is \\$20,000. At the minimum, equity is 25% of market value, so the loan is 75% of it. \\$20,000 / 0.75 = \\$26,667, or about \\$26.67 a share.",
+    "per_choice": {
+     "A": "At this price the customer has no equity left.",
+     "B": "This adds 25% to the loan. Dividing by 0.75 is correct.",
+     "D": "This takes 25% off the purchase price."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 4210, Margin requirements",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4210",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-short-maintenance",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f4",
+   "subtype": "margin",
+   "skills": [],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer sells short 1,000 shares at \\$50 in a margin account and deposits 50%. At about what share price does the account fall to FINRA's minimum maintenance level?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$57.69"
+    },
+    {
+     "id": "B",
+     "text": "\\$60.00"
+    },
+    {
+     "id": "C",
+     "text": "\\$65.00"
+    },
+    {
+     "id": "D",
+     "text": "\\$75.00"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Credit balance divided by 1.30.",
+    "trap": "Using the 25% figure that belongs to long positions.",
+    "full": "The credit balance is \\$50,000 from the sale plus a \\$25,000 deposit: \\$75,000. Short stock at \\$5 or more needs equity of 30%, or \\$5 a share if that is more. Here 30% is more, so \\$75,000 / 1.30 = \\$57,692, or about \\$57.69 a share.",
+    "per_choice": {
+     "B": "This divides by 1.25, the figure for a long account.",
+     "C": "This adds 30% to the sale price and ignores the deposit.",
+     "D": "At this price the customer has no equity left."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 4210, Margin requirements",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4210",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-buying-power",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f4",
+   "subtype": "margin",
+   "skills": [],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A margin account holds \\$60,000 of listed stock and has a debit balance of \\$20,000. Nothing is left over in its special memorandum account from earlier. With the Regulation T requirement at 50%, how much more stock could the customer buy without a new deposit?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$10,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$20,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$30,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$40,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Excess equity times two.",
+    "trap": "Stopping at the excess equity.",
+    "full": "Equity is \\$60,000 - \\$20,000 = \\$40,000. The requirement on \\$60,000 is \\$30,000, so the excess is \\$10,000. At 50%, that supports \\$20,000 of new stock.",
+    "per_choice": {
+     "A": "This is the excess equity. It supports twice as much stock.",
+     "C": "This is the requirement on the stock already held.",
+     "D": "This is the account's equity, most of which is already in use."
+    },
+    "refs": [
+     {
+      "name": "12 CFR 220.12, Supplement: margin requirements",
+      "url": "https://www.ecfr.gov/current/title-12/section-220.12",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-intraday-margin",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f4",
+   "subtype": "margin",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer with \\$9,000 of equity makes six day trades in one week in a margin account. The firm has fully adopted the FINRA margin rule that took effect in June 2026. What applies to the customer?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "The account must hold at least \\$25,000 of equity"
+    },
+    {
+     "id": "B",
+     "text": "The account is limited to three day trades a week"
+    },
+    {
+     "id": "C",
+     "text": "The account must cover any intraday margin deficit"
+    },
+    {
+     "id": "D",
+     "text": "The account must be changed to a cash account"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The test is now the margin deficit during the day, not the number of trades.",
+    "trap": "Using the \\$25,000 pattern day trader minimum.",
+    "full": "FINRA dropped the pattern day trader label and its \\$25,000 minimum as of June 4, 2026. Firms now look at whether equity covers maintenance margin during the day. They may phase the change in until October 20, 2027, so some still use the old rule.",
+    "per_choice": {
+     "A": "This was the pattern day trader rule, which has been removed.",
+     "B": "The count of day trades no longer matters under the new rule.",
+     "D": "No rule forces this."
+    },
+    "refs": [
+     {
+      "name": "FINRA Regulatory Notice 26-10",
+      "url": "https://www.finra.org/rules-guidance/notices/26-10",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "FINRA Rule 4210, Margin requirements",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4210",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-ioc-order",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f4",
+   "subtype": "orders",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer enters a limit order to buy 1,000 shares, marked immediate-or-cancel. Only 600 shares are on offer at the limit price. What happens?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "600 are bought and the rest stays open"
+    },
+    {
+     "id": "B",
+     "text": "None is bought and the order is canceled"
+    },
+    {
+     "id": "C",
+     "text": "None is bought and the order stays open"
+    },
+    {
+     "id": "D",
+     "text": "600 are bought and the rest is canceled"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Immediate-or-cancel accepts a partial fill at once.",
+    "trap": "Mixing it up with fill-or-kill.",
+    "full": "An immediate-or-cancel order takes what it can get right away and cancels the rest. Fill-or-kill must be filled in full right away or it is canceled.",
+    "per_choice": {
+     "A": "This is an ordinary limit order.",
+     "B": "This is fill-or-kill, which needs the whole amount at once.",
+     "C": "This is all-or-none, which waits for the whole amount."
+    },
+    "refs": [
+     {
+      "name": "Cboe Exchange rule book",
+      "url": "https://cdn.cboe.com/resources/regulation/rule_book/C1_Exchange_Rule_Book.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-circuit-breaker",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f4",
+   "subtype": "orders",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At 1:30 p.m. the S&P 500 falls 13% below the previous day's close. An earlier fall that day had already set off a Level 1 halt. What happens to trading in U.S. stocks?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "It continues, as one halt a day is the limit"
+    },
+    {
+     "id": "B",
+     "text": "It stops for the rest of the day"
+    },
+    {
+     "id": "C",
+     "text": "It continues, as halts end at noon"
+    },
+    {
+     "id": "D",
+     "text": "It halts for at least 15 minutes"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "7% and 13% pause trading; 20% ends the day.",
+    "trap": "Thinking that a second halt cannot follow the first.",
+    "full": "A 13% fall is Level 2. Before 3:25 p.m. it halts trading for at least 15 minutes, even after a Level 1 halt that day. A 20% fall closes the market for the day at any hour.",
+    "per_choice": {
+     "A": "Level 1 can happen once a day, but Level 2 can still follow it.",
+     "B": "This is Level 3, a fall of 20%.",
+     "C": "Level 1 and 2 halts can occur until 3:25 p.m."
+    },
+    "refs": [
+     {
+      "name": "NYSE, Market-wide circuit breaker FAQ",
+      "url": "https://www.nyse.com/publicdocs/nyse/NYSE_MWCB_FAQ.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-reg-t-payment",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f4",
+   "subtype": "settlement",
+   "skills": [],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer buys stock in a cash account on Monday, March 1, 2027. There are no holidays that week. Under Regulation T, what is the last day the customer can pay before the firm must cancel the trade, liquidate or get an extension?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Tuesday, March 2"
+    },
+    {
+     "id": "B",
+     "text": "Wednesday, March 3"
+    },
+    {
+     "id": "C",
+     "text": "Thursday, March 4"
+    },
+    {
+     "id": "D",
+     "text": "Friday, March 5"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Payment is due within the settlement cycle plus two business days.",
+    "trap": "Treating settlement and the payment deadline as the same day.",
+    "full": "Regulation T defines the payment period as the standard settlement cycle, now one business day, plus two business days. Three business days after Monday is Thursday. A firm may overlook an unpaid \\$1,000 or less.",
+    "per_choice": {
+     "A": "This is the settlement date. Regulation T allows more time.",
+     "B": "This is only one business day after settlement.",
+     "D": "This was right when settlement took two business days."
+    },
+    "refs": [
+     {
+      "name": "12 CFR 220.2, Definitions (payment period)",
+      "url": "https://www.ecfr.gov/current/title-12/section-220.2",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "12 CFR 220.8, Cash account",
+      "url": "https://www.ecfr.gov/current/title-12/section-220.8",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-threshold-closeout",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f4",
+   "subtype": "orders",
+   "skills": [],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A clearing firm has failed to deliver shares of a threshold security at the clearing agency, and no exception applies. Under Rule 203 of Regulation SHO, after how many consecutive settlement days must it buy in the shares?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "text": "10"
+    },
+    {
+     "id": "C",
+     "text": "13"
+    },
+    {
+     "id": "D",
+     "text": "35"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Threshold security, 13 settlement days, then close out.",
+    "trap": "Using the 35-day figure meant for special cases.",
+    "full": "Rule 203(b)(3) says that a fail to deliver in a threshold security that lasts 13 consecutive settlement days must be closed out immediately by buying shares of like kind and quantity.",
+    "per_choice": {
+     "A": "Regulation SHO sets a longer period.",
+     "B": "Regulation SHO sets a longer period.",
+     "D": "This longer period is for certain sales, such as some restricted stock."
+    },
+    "refs": [
+     {
+      "name": "17 CFR 242.203, Borrowing and delivery requirements",
+      "url": "https://www.ecfr.gov/current/title-17/section-242.203",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-freeriding-period",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f4",
+   "subtype": "settlement",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a cash account, a customer buys stock and sells it two days later without ever paying for it. No exception applies. For how many calendar days does Regulation T take away the customer's right to pay after the trade date?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "30"
+    },
+    {
+     "id": "B",
+     "text": "60"
+    },
+    {
+     "id": "C",
+     "text": "90"
+    },
+    {
+     "id": "D",
+     "text": "180"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Freeriding brings a 90-day freeze.",
+    "trap": "Thinking that the account is closed. Trading can go on if each purchase is paid for in full on the trade date.",
+    "full": "Selling a security before paying for it in full is freeriding. Under Regulation T the privilege of delaying payment is withdrawn for 90 calendar days after the sale. During that time purchases must be paid for in full on the trade date.",
+    "per_choice": {
+     "A": "Regulation T sets a longer period.",
+     "B": "Regulation T sets a longer period.",
+     "D": "Regulation T sets a shorter period."
+    },
+    "refs": [
+     {
+      "name": "12 CFR 220.8, Cash account",
+      "url": "https://www.ecfr.gov/current/title-12/section-220.8",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "series-7-complaint-records",
+   "exam": "series-7",
+   "section": "series-7",
+   "type": "series-7.f4",
+   "subtype": "complaints",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer complains in an email that a representative bought a corporate stock without permission. The firm settles the matter that week. For at least how long must the firm keep the complaint on file?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "One year"
+    },
+    {
+     "id": "B",
+     "text": "Three years"
+    },
+    {
+     "id": "C",
+     "text": "Four years"
+    },
+    {
+     "id": "D",
+     "text": "Six years"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "FINRA Rule 4513: written complaints for four years, settled or not.",
+    "trap": "Using the three-year period that applies to many other records.",
+    "full": "An email counts as a written complaint. FINRA Rule 4513 requires firms to keep written complaints, with a record of any action taken, for at least four years.",
+    "per_choice": {
+     "A": "FINRA's rule sets a longer period.",
+     "B": "Many other records have a three-year period, but not complaints.",
+     "D": "Six years is the MSRB's period for complaints about municipal securities. This one is about a stock."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 4513, Records of written customer complaints",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4513",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

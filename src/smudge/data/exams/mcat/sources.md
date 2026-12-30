@@ -1,0 +1,1298 @@
+# MCAT sources
+
+Everything here was read on 2026-12-22 unless a line says otherwise.
+
+## Format, timing and weights
+
+- **Outline in force:** "What's on the MCAT Exam?", the AAMC's PDF outline. The file is dated October 2020 and is the one the AAMC links today.
+  https://students-residents.aamc.org/prepare-mcat-exam/whats-mcat-exam-pdf-outline (PDF: https://students-residents.aamc.org/media/9261/download)
+- **Questions and minutes:** Chem/Phys 59 in 95, CARS 53 in 90, Bio/Biochem 59 in 95, Psych/Soc 59 in 95. From the PDF outline.
+- **Order, breaks, passages:** Chem/Phys, CARS, Bio/Biochem, Psych/Soc. Optional breaks of 10, 30 and 10 minutes. Each science section has 10 passage sets of 4 to 6 questions and 15 stand-alone questions. CARS has 9 passages of 5 to 7 questions. In all, 230 questions and 6 hours 15 minutes of testing.
+  https://students-residents.aamc.org/whats-mcat-exam/publication-chapters/whats-mcat-exam
+  The two 10-minute breaks and the 30-minute break are also on https://students-residents.aamc.org/taking-mcat-exam/mcat-test-day
+- **CARS passages** are typically 500 to 600 words.
+  https://students-residents.aamc.org/whats-mcat-exam/critical-analysis-and-reasoning-skills-section-overview
+- **Seconds per question:** minutes over all questions shown: 97, 102, 97 and 97.
+
+| Section | Published share (AAMC, to the nearest 5%) |
+|---|---|
+| Chem/Phys | Concept 4: 40%. Concept 5: 60% |
+| CARS | Comprehension 30%, within the text 30%, beyond the text 40%. Humanities 50%, social sciences 50% |
+| Bio/Biochem | Concept 1: 55%. Concept 2: 20%. Concept 3: 25% |
+| Psych/Soc | Concept 6: 25%. Concept 7: 35%. Concept 8: 20%. Concept 9: 15%. Concept 10: 5% |
+| Skills, in each science section | Skill 1: 35%. Skill 2: 45%. Skill 3: 10%. Skill 4: 10% |
+
+`test_weight` is that share of the section's questions. The names of the ten concepts are shortened here. The AAMC's are full sentences.
+
+**Unscored questions:** each section includes some "field-test" questions that do not count (The MCAT Essentials for Testing Year 2027, https://students-residents.aamc.org/media/11711/download). No page read says how many, so `scored_questions_per_test` uses all the questions shown.
+
+## Scores
+
+- Sections 118 to 132, total 472 to 528, with percentile ranks. No penalty for a wrong answer.
+  https://students-residents.aamc.org/register-mcat-exam/publication-chapters/mcat-exam-scoring
+- Raw scores are turned into scaled scores by equating test forms, and scores come 30 to 35 days after the test.
+  https://students-residents.aamc.org/mcat-scores/how-mcat-exam-scored
+- The scoring pages read mention no passing score.
+
+## Registration, 2027
+
+- Standard registration is $360, or $145 with the Fee Assistance Program. Testing outside the U.S., Canada and U.S. territories adds $130. Limits are three attempts in a testing year, four over two consecutive years and seven in a lifetime. From The MCAT Essentials for Testing Year 2027, linked above.
+
+## Not confirmed
+
+- **A coming change to the exam:** a search of aamc.org on 2026-12-22 found no announcement, so `edition.next` is left out. This does not prove that none is planned.
+- **Calculator rule:** the pages opened did not state it.
+- **Periodic table:** the AAMC says it is available during the exam (Chem/Phys section page and the PDF outline).
+
+## Facts inside the questions
+
+Each question that rests on a fact links to the page it was checked against: OpenStax textbooks, LibreTexts, NIDDK (NIH) and CDC/NCHS. NCBI Bookshelf could not be opened by our tools, so nothing cites it.
+
+- **Real data:** the infant mortality table is from Table 2 of "Infant Mortality in the United States, 2023: Data From the Period Linked Birth/Infant Death File", National Vital Statistics Reports 74(7). https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-07.pdf All five rows were compared with the CDC's archived copy on 2026-12-26: https://stacks.cdc.gov/view/cdc/174592
+- **Boiling points** of propane, dimethyl ether and ethanol: OpenStax Chemistry 2e, 10.1. **pKa of p-nitrophenol:** OpenStax Organic Chemistry, 17.2.
+- **Invented data:** the other experiments, patients and populations were made up for practice. Their numbers were computed from the equations in the passage where there is one, or chosen to show a known effect.
+- **Mozart's letter from Paris** (3 July 1778), used in a CARS passage: King's College London, Mozart & Material Culture. https://mmc.kdl.kcl.ac.uk/entities/musical-work/mozart-wolfgang-amadeus-k297-symphony-d-major-paris/
+
+## Official practice tests (`links`), read 2026-12-26
+
+- **Seven full-length tests, 28 timed sections.** Free: Practice Exam 1 (scored) and the Unscored Sample Test (no scaled score), 230 questions each, so 8 sections. https://students-residents.aamc.org/prepare-mcat-exam/free-planning-and-study-resources
+- **Paid:** Practice Exams 2 to 6, $35 each for 365 days, so 20 sections. https://store.aamc.org/mcat-prep/aamc-mcat-official-prep-product-comparison.html
+- The outline course has "120 free practice questions from the retired Official Guide to the MCAT Exam". Same free page.
+- Question packs and section banks are not timed sections, so `sections` leaves them out.
+
+## Timed sections and full tests (`shape`, `full_test`), read 2026-12-26
+
+- **Sections, order, breaks:** Chem/Phys, 10 minutes, CARS, 30 minutes, Bio/Biochem, 10 minutes, Psych/Soc. The breaks are optional. https://students-residents.aamc.org/whats-mcat-exam/publication-chapters/whats-mcat-exam
+- **Science sections:** "10 passage-based sets of questions (4-6 questions per set) & 15 independent questions." Same page. Where the 15 sit is not said, so ours are mixed in.
+- **CARS:** "9 passage-based sets of questions (5-7 questions per set)". Same page.
+- **Unscored:** "Each section includes some 'field-test' questions", number not given. https://students-residents.aamc.org/media/11711/download
+- **Time a question:** the AAMC gives none.
+
+## Questions, lessons and cards added on 2026-12-26
+
+**How the questions were checked.** Each question passed the gate (`tools/gate`): three AI models from three companies solved it alone and agreed on the key, and it was read for a second right answer. No student has tried them.
+
+**Can they be answered without the passage?** `tools/gate/choices_only.py` shows three AI models the question and its choices, and never the passage. The score is how many of 40 they still get right. Each of our samples is a fresh random draw. The limit, fixed beforehand, is the official score plus 4.
+
+| Set | Answered without the passage |
+|---|---|
+| AAMC sample questions | 32 of 40 |
+| AAMC sample questions, CARS only | 12 of 22 |
+| Chem/Phys | 36 of 40 |
+| Psych/Soc, first try | 39 of 40, over the limit. 24 questions were rebuilt |
+| Psych/Soc, second sample after the rebuild | 36 of 40 |
+| Chem/Phys, after the outside review | 31 of 40 |
+| Psych/Soc, after the outside review | 32 of 40 |
+| Bio/Biochem | 32 of 39 |
+| CARS | 58 rebuilt: 25 of 40. 17 rewritten later: 15 of 17. The AAMC's own: 12 of 22 |
+
+The AAMC sample is from its 2012 preview guide for this test. It is old and public, so the AI models may know some of its questions. That would make the official score look higher than it is, and our limit easier.
+
+**Made-up data.** These passages describe studies that never took place: inhib, enh, resp, Weighing the body under water, Testing a defibrillator, A model eye for testing lens implants, Making one hand of an amino acid, When a kidney stone starts to form, Why oils are liquid, Three residues of an esterase, readers, infusion, twin-risk, visits. Their numbers were computed from the equations in the passage or chosen to show a known effect. The twin-risk passage is modeled on the pattern found by Kendler and others (1995), and the readers passage on the "invisible gorilla" study of radiologists by Drew and others (2013). The numbers are ours.
+
+**Published studies.** The other science passages say in their last line which open-access paper (Creative Commons Attribution) they are adapted from. The numbers were compared with the paper.
+
+**CARS.** All passages are ours except three shortened from books in the public domain, read at Project Gutenberg: Jane Addams, *Democracy and Social Ethics* (1902, no. 15487); William James, "On a Certain Blindness in Human Beings" (1899, no. 16287); Vernon Lee, *The Beautiful* (1913, no. 26942). Facts in our own passages:
+
+- Beckett and the 1984 *Endgame* in Cambridge, Massachusetts: https://en.wikipedia.org/wiki/Endgame_(play)
+- Broad Street, 1854: https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak
+- Marshallese stick charts: https://en.wikipedia.org/wiki/Marshall_Islands_stick_chart
+- Australian turnout in 1922 and 1925: https://www.aec.gov.au/About_AEC/Publications/voting/index.htm
+
+**CARS advice** in the lessons and cards follows the AAMC's description of the three skills (pages 102 to 109 of the PDF outline), or follows from what the question asks. No claim is made about how often a kind of wrong answer appears, because no source for that was found.
+
+### Pages behind the questions
+- APA Dictionary of Psychology, bipolar disorder. https://dictionary.apa.org/bipolar-disorder (d-hypomania-1)
+- APA Dictionary of Psychology, change blindness. https://dictionary.apa.org/change-blindness (readers-3)
+- APA Dictionary of Psychology, cognitive dissonance. https://dictionary.apa.org/cognitive-dissonance (d-dissonance-1)
+- APA Dictionary of Psychology, cohort effect. https://dictionary.apa.org/cohort-effect (d-cohort-1)
+- APA Dictionary of Psychology, compliance. https://dictionary.apa.org/compliance (line-judgment-5)
+- APA Dictionary of Psychology, contact hypothesis. https://dictionary.apa.org/contact-hypothesis (teams-4)
+- APA Dictionary of Psychology, cross sectional design. https://dictionary.apa.org/cross-sectional-design (d-cohort-1)
+- APA Dictionary of Psychology, dishabituation. https://dictionary.apa.org/dishabituation (d-looking-time-1)
+- APA Dictionary of Psychology, gate control theory. https://dictionary.apa.org/gate-control-theory (d-gate-1)
+- APA Dictionary of Psychology, habituation. https://dictionary.apa.org/habituation (d-looking-time-1)
+- APA Dictionary of Psychology, identity foreclosure. https://dictionary.apa.org/identity-foreclosure (d-foreclosure-1)
+- APA Dictionary of Psychology, incidence. https://dictionary.apa.org/incidence (d-prevalence-1)
+- APA Dictionary of Psychology, inclusive fitness. https://dictionary.apa.org/inclusive-fitness (foragers-2, foragers-5)
+- APA Dictionary of Psychology, internalization. https://dictionary.apa.org/internalization (line-judgment-5)
+- APA Dictionary of Psychology, latent inhibition. https://dictionary.apa.org/latent-inhibition (infusion-6, infusion-7)
+- APA Dictionary of Psychology, manic episode. https://dictionary.apa.org/manic-episode (d-hypomania-1)
+- APA Dictionary of Psychology, overshadowing. https://dictionary.apa.org/overshadowing (infusion-2)
+- APA Dictionary of Psychology, perceptual constancy. https://dictionary.apa.org/perceptual-constancy (d-constancy-1)
+- APA Dictionary of Psychology, prevalence. https://dictionary.apa.org/prevalence (d-prevalence-1)
+- APA Dictionary of Psychology, realistic group conflict theory. https://dictionary.apa.org/realistic-group-conflict-theory (teams-1)
+- APA Dictionary of Psychology, reciprocal altruism. https://dictionary.apa.org/reciprocal-altruism (foragers-4)
+- APA Dictionary of Psychology, relative deprivation. https://dictionary.apa.org/relative-deprivation (d-deprived-1)
+- APA Dictionary of Psychology, representativeness heuristic. https://dictionary.apa.org/representativeness-heuristic (d-heuristic-1)
+- APA Dictionary of Psychology, signal detection theory. https://dictionary.apa.org/signal-detection-theory (readers-1, readers-6)
+- APA Dictionary of Psychology, social support. https://dictionary.apa.org/social-support (street-heat-3)
+- APA Dictionary of Psychology, split brain. https://dictionary.apa.org/split-brain (d-callosum-1)
+- APA Dictionary of Psychology, spontaneous recovery. https://dictionary.apa.org/spontaneous-recovery (infusion-3)
+- APA Dictionary of Psychology, stereotype threat. https://dictionary.apa.org/stereotype-threat (answer-sheet-1, answer-sheet-4)
+- Chemguide, Gas-liquid chromatography. https://www.chemguide.co.uk/analysis/chromatography/gas.html (d-gc)
+- Chemguide, Thin layer chromatography. https://www.chemguide.co.uk/analysis/chromatography/thinlayer.html (d-tlc)
+- D. A. Carlin et al., "Kinetic Characterization of 100 Glycoside Hydrolase Mutants Enables the Discovery of Structural Features Correlated with Kinetic Constants," PLoS ONE (2016), with S1 Table. https://doi.org/10.1371/journal.pone.0147596 (bglb-1, bglb-2, bglb-3, bglb-4, bglb-5)
+- Deist & Fourie, "(Not) part of the team: Racial empathy bias in a South African minimal group study," PLOS ONE (2023). https://doi.org/10.1371/journal.pone.0283902 (teams-1, teams-4, teams-5)
+- Delattre et al., J. Chem. Educ. (2025). https://pmc.ncbi.nlm.nih.gov/articles/PMC11823444/ (aspirin-3, aspirin-5, aspirin-6, aspirin-7)
+- Diekelmann et al., "Sleep Loss Produces False Memories," PLOS ONE (2008). https://doi.org/10.1371/journal.pone.0003512 (lure-2, lure-4, lure-5, lure-6, lure-7)
+- F. Alaa el Din et al., "Functional and splicing defect analysis of 23 ACVRL1 mutations in a cohort of patients affected by Hereditary Hemorrhagic Telangiectasia," PLOS ONE (2015). https://doi.org/10.1371/journal.pone.0132111 (alk1-1, alk1-2, alk1-3, alk1-4, alk1-5)
+- Franzen & Mader, "The power of social influence: A replication and extension of the Asch experiment," PLOS ONE (2023). https://doi.org/10.1371/journal.pone.0294325 (line-judgment-1, line-judgment-3, line-judgment-6)
+- Glutamate dehydrogenase from Pantoea ananatis: A new bacterial enzyme with dual coenzyme specificity (2025). https://pmc.ncbi.nlm.nih.gov/articles/PMC12364357/ (farnesal-6)
+- Hoffman et al., "The Effects of Historical Housing Policies on Resident Exposure to Intra-Urban Heat," Climate (2020). https://www.mdpi.com/2225-1154/8/1/12 (street-heat-2)
+- Inglis & O’Hagan, "Stereotype threat, gender and mathematics attainment: A conceptual replication of Stricker & Ward," PLOS ONE (2022). https://doi.org/10.1371/journal.pone.0267699 (answer-sheet-1, answer-sheet-2, answer-sheet-3)
+- L. Ségurel et al., "Why and when was lactase persistence selected for? Insights from Central Asian herders and ancient DNA," PLoS Biology (2020). https://doi.org/10.1371/journal.pbio.3000742 (lct-1, lct-2, lct-3, lct-4, lct-5)
+- LibreTexts, Biochemistry Free For All 6.1 Metabolism: Sugars. https://bio.libretexts.org/Bookshelves/Biochemistry/Book%3A_Biochemistry_Free_For_All_(Ahern_Rajagopal_and_Tan)/06%3A_Metabolism/6.01%3A_Metabolism_-_Sugars (fabp-1)
+- LibreTexts, Fundamentals of Biochemistry 13.3 Gluconeogenesis. https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/13%3A_Glycolysis_Gluconeogenesis_and_the_Pentose_Phosphate_Pathway/13.03%3A_Gluconeogenesis (fabp-2)
+- LibreTexts, Fundamentals of Biochemistry 16.1 Production of Acetyl-CoA. https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/16%3A_The_Citric_Acid_Cycle/16.01%3A_Production_of_Acetyl-CoA_(Activated_Acetate) (thiamine-1)
+- LibreTexts, Fundamentals of Biochemistry 17.1 Digestion, Mobilization and Transport of Fats. https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/17%3A_Fatty_Acid_Catabolism/17.01%3A_Digestion_Mobilization_and_Transport_of_Fats (fabp-3, fabp-5)
+- LibreTexts, Fundamentals of Biochemistry 17.3 Ketone Bodies. https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/17%3A_Fatty_Acid_Catabolism/17.03%3A_Ketone_Bodies (fabp-1)
+- LibreTexts, Fundamentals of Biochemistry 19.1 Electron-Transfer Reactions in Mitochondria. https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/19%3A_Oxidative_Phosphorylation/19.01%3A_Electron-Transfer_Reactions_in_Mitochondria (resp-5)
+- LibreTexts, Fundamentals of Biochemistry 19.3 Regulation of Oxidative Phosphorylation. https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/19%3A_Oxidative_Phosphorylation/19.03%3A_Regulation_of_Oxidative_Phosphorylation (resp-1, resp-2, resp-3, resp-4)
+- LibreTexts, Fundamentals of Biochemistry 3.1 Amino Acids and Peptides. https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/03%3A_Amino_Acids_Peptides_and_Proteins/3.01%3A_Amino_Acids_and_Peptides (bglb-3, pep-charge-1)
+- LibreTexts, Fundamentals of Biochemistry 6.3 Kinetics with Enzymes. https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.03%3A_Kinetics_with_Enzymes (bglb-2)
+- LibreTexts, Fundamentals of Biochemistry 6.4 Enzyme Inhibition. https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.04%3A_Enzyme_Inhibition (inhib-1, inhib-2, inhib-3, inhib-4, inhib-5)
+- LibreTexts, Fundamentals of Biochemistry 6.7 Enzymes and Protein Regulation. https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.07%3A_Enzymes_and_Protein_Regulation (inhib-3, zymogen-1)
+- LibreTexts, Fundamentals of Biochemistry 6.9 Cofactors and Catalysis. https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.09%3A_Cofactors_and_Catalysis_-_A_Little_Help_From_My_Friends (thiamine-1)
+- LibreTexts, Fundamentals of Biochemistry, 6.4 Enzyme Inhibition. https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(LibreTexts)/01:_Unit_I-_Structure_and_Catalysis/06:_Enzyme_Activity/6.04:_Enzyme_Inhibition (esterase-1, esterase-2)
+- LibreTexts, Michaelis-Menten Kinetics. https://chem.libretexts.org/Bookshelves/Biological_Chemistry/Supplemental_Modules_(Biological_Chemistry)/Enzymes/Enzymatic_Kinetics/Michaelis-Menten_Kinetics (esterase-2, esterase-3, d-saturated)
+- LibreTexts, Organic Chemistry with a Biological Emphasis, 11.5. https://chem.libretexts.org/Courses/Oregon_Institute_of_Technology/OIT_(Lund):_Organic_Chemistry_with_a_Biological_Emphasis_(Soderberg)/11:_Nucleophilic_Acyl_Substitution_Reactions/11.05:_Acyl_Phosphates (fatty-7)
+- M. R. A. A. Syamsunarno et al., "A Critical Role of Fatty Acid Binding Protein 4 and 5 (FABP4/5) in the Systemic Response to Fasting," PLoS ONE (2013). https://doi.org/10.1371/journal.pone.0079386 (fabp-1, fabp-2, fabp-3, fabp-4, fabp-5)
+- Master Organic Chemistry, The Strecker Synthesis of Amino Acids. https://www.masterorganicchemistry.com/2018/11/12/the-strecker-synthesis-of-amino-acids/ (strecker-1)
+- MedlinePlus Genetics, What are the different ways a genetic condition can be inherited?. https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/ (alk1-4, mito-inherit-1)
+- Murre & Dros, "Replication and Analysis of Ebbinghaus’ Forgetting Curve," PLOS ONE (2015). https://doi.org/10.1371/journal.pone.0120644 (savings-3, savings-4, savings-5, savings-6)
+- NIH, National Heart, Lung, and Blood Institute, Sleep Phases and Stages. https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep (d-rem-1)
+- Noba, Helping and prosocial behavior. https://nobaproject.com/modules/helping-and-prosocial-behavior (foragers-6)
+- Novel Dual-Coenzyme Specificity and Thermostability of Malate Dehydrogenase from Microcystis aeruginosa (2025). https://pmc.ncbi.nlm.nih.gov/articles/PMC12609799/ (esterase-5)
+- OpenStax Anatomy and Physiology 2e, 14.1 Sensory perception. https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception (d-tract-1, d-tuning-1)
+- OpenStax Anatomy and Physiology 2e, 14.2 Central processing. https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing (d-tract-1)
+- OpenStax Anatomy and Physiology 2e, 15.1 Divisions of the autonomic nervous system. https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system (virtual-learner-2)
+- OpenStax Anatomy and Physiology 2e, 17.6 The adrenal glands. https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands (twin-risk-4, d-cortisol-1)
+- OpenStax Biology 2e, 12.3 Laws of Inheritance. https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance (epistasis-1)
+- OpenStax Biology 2e, 13.2 Chromosomal Basis of Inherited Disorders. https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders (xxy-1)
+- OpenStax Biology 2e, 14.4 DNA Replication in Prokaryotes. https://openstax.org/books/biology-2e/pages/14-4-dna-replication-in-prokaryotes (ligase-1)
+- OpenStax Biology 2e, 14.5 DNA Replication in Eukaryotes. https://openstax.org/books/biology-2e/pages/14-5-dna-replication-in-eukaryotes (ligase-1)
+- OpenStax Biology 2e, 15.1 The Genetic Code. https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code (suppressor-1)
+- OpenStax Biology 2e, 15.4 RNA Processing in Eukaryotes. https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes (alk1-1, alk1-5)
+- OpenStax Biology 2e, 15.5 Ribosomes and Protein Synthesis. https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis (suppressor-1)
+- OpenStax Biology 2e, 16.3 Eukaryotic Epigenetic Gene Regulation. https://openstax.org/books/biology-2e/pages/16-3-eukaryotic-epigenetic-gene-regulation (enh-4)
+- OpenStax Biology 2e, 16.4 Eukaryotic Transcriptional Gene Regulation. https://openstax.org/books/biology-2e/pages/16-4-eukaryotic-transcription-gene-regulation (enh-1, enh-2, enh-3, enh-4, enh-5, lct-5)
+- OpenStax Biology 2e, 17.1 Biotechnology. https://openstax.org/books/biology-2e/pages/17-1-biotechnology (alk1-2, enh-3, farnesal-1, farnesal-3, esterase-5, d-gel)
+- OpenStax Biology 2e, 19.2 Population Genetics. https://openstax.org/books/biology-2e/pages/19-2-population-genetics (lct-1, hw-village-1)
+- OpenStax Biology 2e, 19.3 Adaptive Evolution. https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution (lct-2, lct-3)
+- OpenStax Biology 2e, 3.2 Carbohydrates. https://openstax.org/books/biology-2e/pages/3-2-carbohydrates (bglb-5)
+- OpenStax Biology 2e, 3.4 Proteins. https://openstax.org/books/biology-2e/pages/3-4-proteins (bglb-4, alk1-3, pep-charge-1)
+- OpenStax Biology 2e, 4.3 Eukaryotic Cells. https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells (mito-inherit-1)
+- OpenStax Biology 2e, 4.4 The Endomembrane System and Proteins. https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins (alk1-3)
+- OpenStax Biology 2e, 6.5 Enzymes. https://openstax.org/books/biology-2e/pages/6-5-enzymes (bglb-1, inhib-1, inhib-4, zymogen-1, d-saturated)
+- OpenStax Biology 2e, 7.4 Oxidative Phosphorylation. https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation (resp-1, resp-2, resp-3, resp-4, resp-5)
+- OpenStax Introduction to Sociology 3e, 1.3 Theoretical perspectives in sociology. https://openstax.org/books/introduction-sociology-3e/pages/1-3-theoretical-perspectives-in-sociology (visits-3, visits-5)
+- OpenStax Introduction to Sociology 3e, 11.3 Prejudice discrimination and racism. https://openstax.org/books/introduction-sociology-3e/pages/11-3-prejudice-discrimination-and-racism (teams-3, street-heat-1)
+- OpenStax Introduction to Sociology 3e, 16.2 Theoretical perspectives on education. https://openstax.org/books/introduction-sociology-3e/pages/16-2-theoretical-perspectives-on-education (d-interview-1)
+- OpenStax Introduction to Sociology 3e, 17.1 Power and authority. https://openstax.org/books/introduction-sociology-3e/pages/17-1-power-and-authority (d-authority-1)
+- OpenStax Introduction to Sociology 3e, 18.3 Work in the united states. https://openstax.org/books/introduction-sociology-3e/pages/18-3-work-in-the-united-states (street-heat-3)
+- OpenStax Introduction to Sociology 3e, 19.1 The social construction of health. https://openstax.org/books/introduction-sociology-3e/pages/19-1-the-social-construction-of-health (visits-6)
+- OpenStax Introduction to Sociology 3e, 19.3 Health in the United States. https://openstax.org/books/introduction-sociology-3e/pages/19-3-health-in-the-united-states (visits-6, d-ladder-1, d-interpreter-1)
+- OpenStax Introduction to Sociology 3e, 19.5 Theoretical perspectives on health and medicine. https://openstax.org/books/introduction-sociology-3e/pages/19-5-theoretical-perspectives-on-health-and-medicine (visits-4, visits-6)
+- OpenStax Introduction to Sociology 3e, 20.1 Demography and population. https://openstax.org/books/introduction-sociology-3e/pages/20-1-demography-and-population (d-crude-1, d-pyramid-1)
+- OpenStax Introduction to Sociology 3e, 20.2 Urbanization. https://openstax.org/books/introduction-sociology-3e/pages/20-2-urbanization (street-heat-4)
+- OpenStax Introduction to Sociology 3e, 21.2 Social movements. https://openstax.org/books/introduction-sociology-3e/pages/21-2-social-movements (d-weak-ties-1, d-deprived-1)
+- OpenStax Introduction to Sociology 3e, 3.3 High low pop sub counter culture and cultural change. https://openstax.org/books/introduction-sociology-3e/pages/3-3-high-low-pop-sub-counter-culture-and-cultural-change (d-lag-1)
+- OpenStax Introduction to Sociology 3e, 4.3 Social constructions of reality. https://openstax.org/books/introduction-sociology-3e/pages/4-3-social-constructions-of-reality (visits-2, visits-6)
+- OpenStax Introduction to Sociology 3e, 5.1 Theories of self development. https://openstax.org/books/introduction-sociology-3e/pages/5-1-theories-of-self-development (d-mirror-1, d-moral-1)
+- OpenStax Introduction to Sociology 3e, 5.4 Socialization across the life course. https://openstax.org/books/introduction-sociology-3e/pages/5-4-socialization-across-the-life-course (d-internship-1)
+- OpenStax Introduction to Sociology 3e, 6.1 Types of groups. https://openstax.org/books/introduction-sociology-3e/pages/6-1-types-of-groups (d-reference-1)
+- OpenStax Introduction to Sociology 3e, 6.3 Formal organizations. https://openstax.org/books/introduction-sociology-3e/pages/6-3-formal-organizations (visits-1)
+- OpenStax Introduction to Sociology 3e, 7.2 Theoretical perspectives on deviance and crime. https://openstax.org/books/introduction-sociology-3e/pages/7-2-theoretical-perspectives-on-deviance-and-crime (d-strain-1)
+- OpenStax Psychology 2e, 10.1 Motivation. https://openstax.org/books/psychology-2e/pages/10-1-motivation (d-arousal-1, d-efficacy-1)
+- OpenStax Psychology 2e, 10.4 Emotion. https://openstax.org/books/psychology-2e/pages/10-4-emotion (virtual-learner-6, d-two-factor-1, d-display-1)
+- OpenStax Psychology 2e, 11.4 Learning approaches. https://openstax.org/books/psychology-2e/pages/11-4-learning-approaches (d-reciprocal-1, d-efficacy-1)
+- OpenStax Psychology 2e, 12.3 Attitudes and persuasion. https://openstax.org/books/psychology-2e/pages/12-3-attitudes-and-persuasion (d-dissonance-1, d-route-1)
+- OpenStax Psychology 2e, 12.4 Conformity compliance and obedience. https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience (virtual-learner-4, virtual-learner-7, line-judgment-1, line-judgment-4, line-judgment-6, d-audience-1, d-polar-1)
+- OpenStax Psychology 2e, 12.5 Prejudice and discrimination. https://openstax.org/books/psychology-2e/pages/12-5-prejudice-and-discrimination (answer-sheet-4, teams-3, teams-5)
+- OpenStax Psychology 2e, 14.1 What is stress. https://openstax.org/books/psychology-2e/pages/14-1-what-is-stress (d-appraisal-1, d-cortisol-1)
+- OpenStax Psychology 2e, 14.4 Regulation of stress. https://openstax.org/books/psychology-2e/pages/14-4-regulation-of-stress (d-coping-1)
+- OpenStax Psychology 2e, 15.3 Perspectives on psychological disorders. https://openstax.org/books/psychology-2e/pages/15-3-perspectives-on-psychological-disorders (twin-risk-6, twin-risk-7)
+- OpenStax Psychology 2e, 15.7 Depressive bipolar and related disorders. https://openstax.org/books/psychology-2e/pages/15-7-depressive-bipolar-and-related-disorders (twin-risk-3, twin-risk-4, twin-risk-5)
+- OpenStax Psychology 2e, 2.2 Approaches to research. https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research (street-heat-2)
+- OpenStax Psychology 2e, 2.3 Analyzing findings. https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings (answer-sheet-2, answer-sheet-3)
+- OpenStax Psychology 2e, 2.4 Ethics. https://openstax.org/books/psychology-2e/pages/2-4-ethics (virtual-learner-5)
+- OpenStax Psychology 2e, 3.2 Cells of the nervous system. https://openstax.org/books/psychology-2e/pages/3-2-cells-of-the-nervous-system (twin-risk-5)
+- OpenStax Psychology 2e, 3.3 Parts of the nervous system. https://openstax.org/books/psychology-2e/pages/3-3-parts-of-the-nervous-system (virtual-learner-2)
+- OpenStax Psychology 2e, 3.4 The brain and spinal cord. https://openstax.org/books/psychology-2e/pages/3-4-the-brain-and-spinal-cord (d-aphasia-1, d-callosum-1)
+- OpenStax Psychology 2e, 4.2 Sleep and why we sleep. https://openstax.org/books/psychology-2e/pages/4-2-sleep-and-why-we-sleep (savings-3, savings-5)
+- OpenStax Psychology 2e, 4.3 Stages of sleep. https://openstax.org/books/psychology-2e/pages/4-3-stages-of-sleep (d-rem-1)
+- OpenStax Psychology 2e, 5.1 Sensation versus perception. https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception (lure-2, readers-1, readers-2, readers-3, readers-5, readers-6)
+- OpenStax Psychology 2e, 5.3 Vision. https://openstax.org/books/psychology-2e/pages/5-3-vision (readers-5)
+- OpenStax Psychology 2e, 5.4 Hearing. https://openstax.org/books/psychology-2e/pages/5-4-hearing (d-tuning-1)
+- OpenStax Psychology 2e, 6.2 Classical conditioning. https://openstax.org/books/psychology-2e/pages/6-2-classical-conditioning (infusion-2, infusion-3, infusion-6, infusion-7)
+- OpenStax Psychology 2e, 6.3 Operant conditioning. https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning (infusion-4, d-scallop-1)
+- OpenStax Psychology 2e, 6.4 Observational learning modeling. https://openstax.org/books/psychology-2e/pages/6-4-observational-learning-modeling (d-vicarious-1)
+- OpenStax Psychology 2e, 8.1 How memory functions. https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions (lure-4, lure-7)
+- OpenStax Psychology 2e, 8.3 Problems with memory. https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory (savings-5, savings-6, lure-5, lure-7)
+- OpenStax Psychology 2e, 9.2 Lifespan theories. https://openstax.org/books/psychology-2e/pages/9-2-lifespan-theories (d-erikson-1)
+- OpenStax Psychology 2e, 9.3 Stages of development. https://openstax.org/books/psychology-2e/pages/9-3-stages-of-development (d-attachment-1)
+- OpenStax, Anatomy and Physiology 2e, 12 4 the action potential. https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential (d-field)
+- OpenStax, Anatomy and Physiology 2e, 20 2 blood flow blood pressure and resistance. https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance (d-exercise)
+- OpenStax, Biology 2e, 39 4 transport of gases in human bodily fluids. https://openstax.org/books/biology-2e/pages/39-4-transport-of-gases-in-human-bodily-fluids (d-myoglobin)
+- OpenStax, Chemistry 2e, 10.1 Intermolecular Forces. https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces (fatty-6, fatty-8, d-gc)
+- OpenStax, Chemistry 2e, 12 3 rate laws. https://openstax.org/books/chemistry-2e/pages/12-3-rate-laws (d-ratelaw)
+- OpenStax, Chemistry 2e, 12.4 Integrated Rate Laws. https://openstax.org/books/chemistry-2e/pages/12-4-integrated-rate-laws (aspirin-7)
+- OpenStax, Chemistry 2e, 12.5 Collision Theory. https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory (aspirin-6)
+- OpenStax, Chemistry 2e, 12.7 Catalysis. https://openstax.org/books/chemistry-2e/pages/12-7-catalysis (aspirin-6)
+- OpenStax, Chemistry 2e, 13 3 shifting equilibria le chateliers principle. https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle (d-methanol)
+- OpenStax, Chemistry 2e, 14 6 buffers. https://openstax.org/books/chemistry-2e/pages/14-6-buffers (gega-5, stones-6, hvd-1)
+- OpenStax, Chemistry 2e, 14 7 acid base titrations. https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations (d-indicator)
+- OpenStax, Chemistry 2e, 15 1 precipitation and dissolution. https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution (stones-2, stones-3, stones-6)
+- OpenStax, Chemistry 2e, 15 2 lewis acids and bases. https://openstax.org/books/chemistry-2e/pages/15-2-lewis-acids-and-bases (stones-3)
+- OpenStax, Chemistry 2e, 16.4 Free Energy. https://openstax.org/books/chemistry-2e/pages/16-4-free-energy (d-disulfide)
+- OpenStax, Chemistry 2e, 17 3 electrode and cell potentials. https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials (omcf-3, omcf-6)
+- OpenStax, Chemistry 2e, 17 7 electrolysis. https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis (d-plating)
+- OpenStax, Chemistry 2e, 21 3 radioactive decay. https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay (gega-1, gega-6, gega-7)
+- OpenStax, Chemistry 2e, 4.2 Classifying Chemical Reactions. https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions (stones-7)
+- OpenStax, Chemistry 2e, 6 4 electronic structure of atoms electron configurations. https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations (gega-4, d-strontium)
+- OpenStax, Chemistry 2e, 6 5 periodic variations in element properties. https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties (gega-4, d-ionization, d-strontium)
+- OpenStax, Chemistry 2e, 7 6 molecular structure and polarity. https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity (d-polarity)
+- OpenStax, Chemistry 2e, 9 2 relating pressure volume amount and temperature the ideal gas law. https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law (density-5)
+- OpenStax, Chemistry 2e, 9 3 stoichiometry of gaseous substances mixtures and reactions. https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions (density-2, density-6, density-7)
+- OpenStax, College Physics 2e, 11 2 density. https://openstax.org/books/college-physics-2e/pages/11-2-density (density-3)
+- OpenStax, College Physics 2e, 11 4 variation of pressure with depth in a fluid. https://openstax.org/books/college-physics-2e/pages/11-4-variation-of-pressure-with-depth-in-a-fluid (density-5)
+- OpenStax, College Physics 2e, 11 7 archimedes principle. https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle (density-5, density-6)
+- OpenStax, College Physics 2e, 12 4 viscosity and laminar flow poiseuilles law. https://openstax.org/books/college-physics-2e/pages/12-4-viscosity-and-laminar-flow-poiseuilles-law (d-exercise)
+- OpenStax, College Physics 2e, 16 3 simple harmonic motion a special periodic motion. https://openstax.org/books/college-physics-2e/pages/16-3-simple-harmonic-motion-a-special-periodic-motion (hvd-3)
+- OpenStax, College Physics 2e, 17 3 sound intensity and sound level. https://openstax.org/books/college-physics-2e/pages/17-3-sound-intensity-and-sound-level (d-decibel)
+- OpenStax, College Physics 2e, 17 5 sound interference and resonance standing waves in air columns. https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns (d-earcanal)
+- OpenStax, College Physics 2e, 19 5 capacitors and dielectrics. https://openstax.org/books/college-physics-2e/pages/19-5-capacitors-and-dielectrics (defib-5, defib-7, d-field)
+- OpenStax, College Physics 2e, 19 7 energy stored in capacitors. https://openstax.org/books/college-physics-2e/pages/19-7-energy-stored-in-capacitors (defib-1, defib-2)
+- OpenStax, College Physics 2e, 21 6 dc circuits containing resistors and capacitors. https://openstax.org/books/college-physics-2e/pages/21-6-dc-circuits-containing-resistors-and-capacitors (defib-2, defib-6, defib-7)
+- OpenStax, College Physics 2e, 22 4 magnetic field strength force on a moving charge in a magnetic field. https://openstax.org/books/college-physics-2e/pages/22-4-magnetic-field-strength-force-on-a-moving-charge-in-a-magnetic-field (d-magnet)
+- OpenStax, College Physics 2e, 22 5 force on a moving charge in a magnetic field examples and applications. https://openstax.org/books/college-physics-2e/pages/22-5-force-on-a-moving-charge-in-a-magnetic-field-examples-and-applications (d-magnet)
+- OpenStax, College Physics 2e, 25 5 dispersion the rainbow and prisms. https://openstax.org/books/college-physics-2e/pages/25-5-dispersion-the-rainbow-and-prisms (model-eye-4, model-eye-6)
+- OpenStax, College Physics 2e, 25 6 image formation by lenses. https://openstax.org/books/college-physics-2e/pages/25-6-image-formation-by-lenses (model-eye-1, model-eye-6, model-eye-7, model-eye-8)
+- OpenStax, College Physics 2e, 25.3 The Law of Refraction. https://openstax.org/books/college-physics-2e/pages/25-3-the-law-of-refraction (model-eye-7)
+- OpenStax, College Physics 2e, 26 1 physics of the eye. https://openstax.org/books/college-physics-2e/pages/26-1-physics-of-the-eye (model-eye-1)
+- OpenStax, College Physics 2e, 26.2 Vision Correction. https://openstax.org/books/college-physics-2e/pages/26-2-vision-correction (model-eye-8)
+- OpenStax, College Physics 2e, 27 8 polarization. https://openstax.org/books/college-physics-2e/pages/27-8-polarization (d-polarizer)
+- OpenStax, College Physics 2e, 30 3 bohrs theory of the hydrogen atom. https://openstax.org/books/college-physics-2e/pages/30-3-bohrs-theory-of-the-hydrogen-atom (d-hydrogen)
+- OpenStax, College Physics 2e, 4 5 normal tension and other examples of forces. https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces (d-ramp, d-sling)
+- OpenStax, College Physics 2e, 5 1 friction. https://openstax.org/books/college-physics-2e/pages/5-1-friction (d-ramp)
+- OpenStax, College Physics 2e, 7 4 conservative forces and potential energy. https://openstax.org/books/college-physics-2e/pages/7-4-conservative-forces-and-potential-energy (locust-2, locust-4, locust-6, locust-7)
+- OpenStax, College Physics 2e, 9 2 the second condition for equilibrium. https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium (d-sling)
+- OpenStax, Organic Chemistry, 11 2 the sn2 reaction. https://openstax.org/books/organic-chemistry/pages/11-2-the-sn2-reaction (d-tosylate)
+- OpenStax, Organic Chemistry, 12 7 interpreting infrared spectra. https://openstax.org/books/organic-chemistry/pages/12-7-interpreting-infrared-spectra (strecker-2)
+- OpenStax, Organic Chemistry, 12 8 infrared spectra of some common functional groups. https://openstax.org/books/organic-chemistry/pages/12-8-infrared-spectra-of-some-common-functional-groups (strecker-2)
+- OpenStax, Organic Chemistry, 13 4 chemical shifts in 1h nmr spectroscopy. https://openstax.org/books/organic-chemistry/pages/13-4-chemical-shifts-in-1h-nmr-spectroscopy (omcf-5, hvd-5)
+- OpenStax, Organic Chemistry, 14 7 ultraviolet spectroscopy. https://openstax.org/books/organic-chemistry/pages/14-7-ultraviolet-spectroscopy (aspirin-3)
+- OpenStax, Organic Chemistry, 17 10 reactions of phenols. https://openstax.org/books/organic-chemistry/pages/17-10-reactions-of-phenols (aspirin-5)
+- OpenStax, Organic Chemistry, 17 4 alcohols from carbonyl compounds reduction. https://openstax.org/books/organic-chemistry/pages/17-4-alcohols-from-carbonyl-compounds-reduction (farnesal-5)
+- OpenStax, Organic Chemistry, 17 6 reactions of alcohols. https://openstax.org/books/organic-chemistry/pages/17-6-reactions-of-alcohols (d-tosylate)
+- OpenStax, Organic Chemistry, 19 8 nucleophilic addition of amines imine and enamine formation. https://openstax.org/books/organic-chemistry/pages/19-8-nucleophilic-addition-of-amines-imine-and-enamine-formation (strecker-1, strecker-5, d-nabh4)
+- OpenStax, Organic Chemistry, 20 3 biological acids and the henderson hasselbalch equation. https://openstax.org/books/organic-chemistry/pages/20-3-biological-acids-and-the-henderson-hasselbalch-equation (strecker-4, d-extract)
+- OpenStax, Organic Chemistry, 20 7 chemistry of nitriles. https://openstax.org/books/organic-chemistry/pages/20-7-chemistry-of-nitriles (strecker-1)
+- OpenStax, Organic Chemistry, 21 2 nucleophilic acyl substitution reactions. https://openstax.org/books/organic-chemistry/pages/21-2-nucleophilic-acyl-substitution-reactions (aspirin-4)
+- OpenStax, Organic Chemistry, 21 6 chemistry of esters. https://openstax.org/books/organic-chemistry/pages/21-6-chemistry-of-esters (aspirin-4, fatty-7)
+- OpenStax, Organic Chemistry, 22 7 alkylation of enolate ions. https://openstax.org/books/organic-chemistry/pages/22-7-alkylation-of-enolate-ions (d-decarb)
+- OpenStax, Organic Chemistry, 22.1 Keto-Enol Tautomerism. https://openstax.org/books/organic-chemistry/pages/22-1-keto-enol-tautomerism (d-racemize)
+- OpenStax, Organic Chemistry, 24 3 basicity of amines. https://openstax.org/books/organic-chemistry/pages/24-3-basicity-of-amines (d-extract)
+- OpenStax, Organic Chemistry, 25 5 cyclic structures of monosaccharides anomers. https://openstax.org/books/organic-chemistry/pages/25-5-cyclic-structures-of-monosaccharides-anomers (d-sucrose)
+- OpenStax, Organic Chemistry, 25 8 disaccharides. https://openstax.org/books/organic-chemistry/pages/25-8-disaccharides (d-sucrose)
+- OpenStax, Organic Chemistry, 26 1 structures of amino acids. https://openstax.org/books/organic-chemistry/pages/26-1-structures-of-amino-acids (omcf-4, omcf-7, farnesal-6, hvd-6, esterase-4, d-rs, d-surface)
+- OpenStax, Organic Chemistry, 26 2 amino acids and the henderson hasselbalch equation isoelectric points. https://openstax.org/books/organic-chemistry/pages/26-2-amino-acids-and-the-henderson-hasselbalch-equation-isoelectric-points (farnesal-2, strecker-4, d-surface)
+- OpenStax, Organic Chemistry, 26 3 synthesis of amino acids. https://openstax.org/books/organic-chemistry/pages/26-3-synthesis-of-amino-acids (strecker-5)
+- OpenStax, Organic Chemistry, 26 4 peptides and proteins. https://openstax.org/books/organic-chemistry/pages/26-4-peptides-and-proteins (d-amide)
+- OpenStax, Organic Chemistry, 26 9 protein structure. https://openstax.org/books/organic-chemistry/pages/26-9-protein-structure (d-amide)
+- OpenStax, Organic Chemistry, 27 1 waxes fats and oils. https://openstax.org/books/organic-chemistry/pages/27-1-waxes-fats-and-oils (fatty-2, fatty-6, fatty-8)
+- OpenStax, Organic Chemistry, 28 2 base pairing in dna. https://openstax.org/books/organic-chemistry/pages/28-2-base-pairing-in-dna (d-dna-melt)
+- OpenStax, Organic Chemistry, 5 5 sequence rules for specifying configuration. https://openstax.org/books/organic-chemistry/pages/5-5-sequence-rules-for-specifying-configuration (d-rs)
+- OpenStax, Organic Chemistry, 5 6 diastereomers. https://openstax.org/books/organic-chemistry/pages/5-6-diastereomers (fatty-3)
+- OpenStax, Organic Chemistry, 5.3 Optical Activity. https://openstax.org/books/organic-chemistry/pages/5-3-optical-activity (strecker-6)
+- OpenStax, Organic Chemistry, 5.8 Racemic Mixtures and the Resolution of Enantiomers. https://openstax.org/books/organic-chemistry/pages/5-8-racemic-mixtures-and-the-resolution-of-enantiomers (strecker-6)
+- OpenStax, Organic Chemistry, 7 5 alkene stereochemistry and the e z designation. https://openstax.org/books/organic-chemistry/pages/7-5-alkene-stereochemistry-and-the-e-z-designation (fatty-3)
+- Our World in Data, How does age standardization make health metrics comparable?. https://ourworldindata.org/age-standardization (d-crude-1)
+- Our World in Data, Population momentum. https://ourworldindata.org/population-momentum (d-pyramid-1)
+- Pogostin et al., Molecules (2019). https://pmc.ncbi.nlm.nih.gov/articles/PMC6385126/ (hvd-1, hvd-2, hvd-3, hvd-5, hvd-6)
+- Principles of Social Psychology, 6.2 Inferring Dispositions Using Causal Attribution. https://opentextbc.ca/socialpsychology/chapter/inferring-dispositions-using-causal-attribution/ (d-covariation-1)
+- PubChem, Elaidic acid. https://pubchem.ncbi.nlm.nih.gov/compound/637517 (fatty-2)
+- Roberts and Caserio, Basic Principles of Organic Chemistry, 19.11 Racemization (LibreTexts). https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Basic_Principles_of_Organic_Chemistry_(Roberts_and_Caserio)/19:_More_on_Stereochemistry/19.11:_Racemization (d-racemize)
+- Sahu & Prasuna, "Twin Studies: A Unique Epidemiological Tool," Indian Journal of Community Medicine (2016). https://pmc.ncbi.nlm.nih.gov/articles/PMC4919929/ (twin-risk-7)
+- Seman-Kamarulzaman et al., PLoS ONE (2016). https://pmc.ncbi.nlm.nih.gov/articles/PMC4999093/ (farnesal-1, farnesal-2, farnesal-3, farnesal-5, farnesal-6)
+- Slater et al., "A Virtual Reprise of the Stanley Milgram Obedience Experiments," PLOS ONE (2006). https://doi.org/10.1371/journal.pone.0000039 (virtual-learner-4, virtual-learner-5, virtual-learner-6, virtual-learner-7)
+- Stability and functional consequences of disulfide bond engineering in Aspergillus flavus uricase (2025). https://pmc.ncbi.nlm.nih.gov/articles/PMC12106716/ (d-disulfide)
+- Taylor et al., J. Exp. Biol. (2024). https://pmc.ncbi.nlm.nih.gov/articles/PMC11698038/ (locust-2, locust-4, locust-5, locust-6, locust-7)
+- Teixeira et al., Front. Microbiol. (2020). https://pmc.ncbi.nlm.nih.gov/articles/PMC6971198/ (omcf-3, omcf-4, omcf-5, omcf-6, omcf-7)
+- University of Wisconsin-Eau Claire, Chem 352, Lecture 6: Enzymes. https://www.chem.uwec.edu/Chem352_Resources/pages/lecture_materials/unit_II/lecture-6/overheads/Chem352-Lecture_6-print.pdf (esterase-3, esterase-4)
+- Waibel et al., "A Quantitative Test of Hamilton’s Rule for the Evolution of Altruism," PLOS Biology (2011). https://doi.org/10.1371/journal.pbio.1000615 (foragers-2, foragers-4, foragers-5, foragers-6)
+- Waterhouse et al., EJNMMI Radiopharm. Chem. (2020). https://pmc.ncbi.nlm.nih.gov/articles/PMC6997319/ (gega-1, gega-5, gega-6, gega-7)
+- World Health Organization, Social determinants of health (fact sheet). https://www.who.int/news-room/fact-sheets/detail/social-determinants-of-health (d-ladder-1)
+
+### Pages behind the cards
+
+Each of the 710 science cards was compared with a page that states it, by a checker that did not write the cards.
+
+- LibreTexts, 17.9: Bernoulli's Equation. https://geo.libretexts.org/Bookshelves/Meteorology_and_Climate_Science/Practical_Meteorology_(Stull)/17:_Regional_Winds/17.9:_Bernoulli's_Equation (4b-venturi)
+- LibreTexts, Culture and Community Psychology 16.3, Berry's Model of Acculturation. https://socialsci.libretexts.org/Courses/Laney_College/PSYCH_26%3A_Culture_and_Community_Psychology_(King)/16%3A_Living_in_a_Multicultural_World/16.03%3A_Berrys_Model_of_Acculturation (9a-acculturation)
+- NIMH, I'm So Stressed Out! fact sheet. https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet (6c-stress-behavior)
+- Open-access paper: How Does a Family Caregiver's Sense of Role Loss Impact the Caregiving Experience? Healthcare (Basel) 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC8544366/ (8c-role-exit)
+- Open-access paper: Sensing emotion in voices: Negativity bias and gender differences in a validation study of the Oxford Vocal ('OxVoc') sounds database. https://pmc.ncbi.nlm.nih.gov/articles/PMC5362357/ (8c-gender-emotion)
+- Open-access paper: The Compensatory Role of Diverse Workplaces: Parental Workplace Educational Composition and Children's Higher Education Enrolment. https://pmc.ncbi.nlm.nih.gov/articles/PMC12668250/ (8c-networks)
+- Waibel et al., PLOS Biology 2011, A Quantitative Test of Hamilton's Rule. https://doi.org/10.1371/journal.pbio.1000615 (8c-hamilton)
+- AAMC, What’s on the MCAT Exam? content outline. https://www.aamc.org/media/9261/download (6c-universal)
+- APA Dictionary of Psychology, acetylcholine. https://dictionary.apa.org/acetylcholine (7a-ach)
+- APA Dictionary of Psychology, acute stress disorder. https://dictionary.apa.org/acute-stress-disorder (7a-ptsd)
+- APA Dictionary of Psychology, approach approach conflict. https://dictionary.apa.org/approach-approach-conflict (6c-conflicts)
+- APA Dictionary of Psychology, approach avoidance conflict. https://dictionary.apa.org/approach-avoidance-conflict (6c-conflicts)
+- APA Dictionary of Psychology, assortative mating. https://dictionary.apa.org/assortative-mating (8c-mating)
+- APA Dictionary of Psychology, availability heuristic. https://dictionary.apa.org/availability-heuristic (6b-availability)
+- APA Dictionary of Psychology, avoidance conditioning. https://dictionary.apa.org/avoidance-conditioning (7c-escape)
+- APA Dictionary of Psychology, babinski reflex. https://dictionary.apa.org/babinski-reflex (7a-infant-reflexes)
+- APA Dictionary of Psychology, belief perseverance. https://dictionary.apa.org/belief-perseverance (6b-confirm)
+- APA Dictionary of Psychology, biomedical model. https://dictionary.apa.org/biomedical-model (7a-biopsychosocial)
+- APA Dictionary of Psychology, brocas aphasia. https://dictionary.apa.org/brocas-aphasia (6b-broca)
+- APA Dictionary of Psychology, cattell horn theory of intelligence. https://dictionary.apa.org/cattell-horn-theory-of-intelligence (6b-fluid)
+- APA Dictionary of Psychology, central executive. https://dictionary.apa.org/central-executive (6b-working)
+- APA Dictionary of Psychology, centration. https://dictionary.apa.org/centration (6b-preop)
+- APA Dictionary of Psychology, cephalocaudal. https://dictionary.apa.org/cephalocaudal (7a-motor)
+- APA Dictionary of Psychology, change blindness. https://dictionary.apa.org/change-blindness (6b-blindness)
+- APA Dictionary of Psychology, cohort effect. https://dictionary.apa.org/cohort-effect (9b-cohort)
+- APA Dictionary of Psychology, collective hysteria. https://dictionary.apa.org/collective-hysteria (7b-collective)
+- APA Dictionary of Psychology, common fate. https://dictionary.apa.org/common-fate (6a-gestalt)
+- APA Dictionary of Psychology, conduction aphasia. https://dictionary.apa.org/conduction-aphasia (6b-conduction)
+- APA Dictionary of Psychology, confabulation. https://dictionary.apa.org/confabulation (6b-korsakoff)
+- APA Dictionary of Psychology, contact hypothesis. https://dictionary.apa.org/contact-hypothesis (8b-contact)
+- APA Dictionary of Psychology, convergence theory. https://dictionary.apa.org/convergence-theory (7b-crowd)
+- APA Dictionary of Psychology, convergence. https://dictionary.apa.org/convergence (6a-depth-cues)
+- APA Dictionary of Psychology, conversion disorder. https://dictionary.apa.org/conversion-disorder (7a-somatic)
+- APA Dictionary of Psychology, cross fostering. https://dictionary.apa.org/cross-fostering (7a-natural-pop)
+- APA Dictionary of Psychology, deindividuation. https://dictionary.apa.org/deindividuation (7b-deindividuation)
+- APA Dictionary of Psychology, dishabituation. https://dictionary.apa.org/dishabituation (7c-habituation)
+- APA Dictionary of Psychology, display rule. https://dictionary.apa.org/display-rule (8c-display)
+- APA Dictionary of Psychology, door in the face technique. https://dictionary.apa.org/door-in-the-face-technique (7a-foot)
+- APA Dictionary of Psychology, down syndrome. https://dictionary.apa.org/down-syndrome (6b-heredity-dev)
+- APA Dictionary of Psychology, dyssomnia. https://dictionary.apa.org/dyssomnia (6b-sleep-disorders)
+- APA Dictionary of Psychology, emergent norm theory. https://dictionary.apa.org/emergent-norm-theory (7b-crowd)
+- APA Dictionary of Psychology, emotion focused coping. https://dictionary.apa.org/emotion-focused-coping (6c-coping)
+- APA Dictionary of Psychology, empathy altruism hypothesis. https://dictionary.apa.org/empathy-altruism-hypothesis (8c-altruism)
+- APA Dictionary of Psychology, episodic buffer. https://dictionary.apa.org/episodic-buffer (6b-working)
+- APA Dictionary of Psychology, escape conditioning. https://dictionary.apa.org/escape-conditioning (7c-escape)
+- APA Dictionary of Psychology, expectancy value model. https://dictionary.apa.org/expectancy-value-model (7a-expectancy)
+- APA Dictionary of Psychology, fad. https://dictionary.apa.org/fad (7b-collective)
+- APA Dictionary of Psychology, false consensus effect. https://dictionary.apa.org/false-consensus-effect (8b-self-others)
+- APA Dictionary of Psychology, feature detector. https://dictionary.apa.org/feature-detector (6a-feature-detect)
+- APA Dictionary of Psychology, frustration aggression hypothesis. https://dictionary.apa.org/frustration-aggression-hypothesis (8c-frustration)
+- APA Dictionary of Psychology, gender constancy. https://dictionary.apa.org/gender-constancy (8a-gender-id)
+- APA Dictionary of Psychology, gender schema. https://dictionary.apa.org/gender-schema (8a-gender-id)
+- APA Dictionary of Psychology, glycine. https://dictionary.apa.org/glycine (7a-gaba)
+- APA Dictionary of Psychology, grasp reflex. https://dictionary.apa.org/grasp-reflex (7a-infant-reflexes)
+- APA Dictionary of Psychology, habituation. https://dictionary.apa.org/habituation (6a-adaptation, 7c-habituation)
+- APA Dictionary of Psychology, halo effect. https://dictionary.apa.org/halo-effect (8b-halo)
+- APA Dictionary of Psychology, health disparity. https://dictionary.apa.org/health-disparity (10a-disparity)
+- APA Dictionary of Psychology, heritability. https://dictionary.apa.org/heritability (6b-iq-genes)
+- APA Dictionary of Psychology, hindsight bias. https://dictionary.apa.org/hindsight-bias (6b-overconfidence)
+- APA Dictionary of Psychology, iconic memory. https://dictionary.apa.org/iconic-memory (6b-sensory-memory)
+- APA Dictionary of Psychology, illness anxiety disorder. https://dictionary.apa.org/illness-anxiety-disorder (7a-somatic)
+- APA Dictionary of Psychology, incidence. https://dictionary.apa.org/incidence (9a-epidemiology, 9a-prevalence)
+- APA Dictionary of Psychology, inclusive fitness. https://dictionary.apa.org/inclusive-fitness (8c-inclusive)
+- APA Dictionary of Psychology, ingratiation. https://dictionary.apa.org/ingratiation (8c-impression)
+- APA Dictionary of Psychology, insight. https://dictionary.apa.org/insight (6b-solving, 7c-insight)
+- APA Dictionary of Psychology, instinctive drift. https://dictionary.apa.org/instinctive-drift (7c-drift)
+- APA Dictionary of Psychology, intellectual disability. https://dictionary.apa.org/intellectual-disability (6b-intellect-var)
+- APA Dictionary of Psychology, korsakoffs syndrome. https://dictionary.apa.org/korsakoffs-syndrome (6b-korsakoff)
+- APA Dictionary of Psychology, lateral hypothalamus. https://dictionary.apa.org/lateral-hypothalamus (7a-hunger)
+- APA Dictionary of Psychology, linguistic determinism. https://dictionary.apa.org/linguistic-determinism (6b-whorf)
+- APA Dictionary of Psychology, means ends analysis. https://dictionary.apa.org/means-ends-analysis (6b-solving)
+- APA Dictionary of Psychology, mere exposure effect. https://dictionary.apa.org/mere-exposure-effect (8c-attraction)
+- APA Dictionary of Psychology, mesolimbic system. https://dictionary.apa.org/mesolimbic-system (6b-reward)
+- APA Dictionary of Psychology, monoamine hypothesis. https://dictionary.apa.org/monoamine-hypothesis (7a-monoamine)
+- APA Dictionary of Psychology, monosynaptic stretch reflex. https://dictionary.apa.org/monosynaptic-stretch-reflex (7a-reflex)
+- APA Dictionary of Psychology, moro reflex. https://dictionary.apa.org/moro-reflex (7a-infant-reflexes)
+- APA Dictionary of Psychology, motion parallax. https://dictionary.apa.org/motion-parallax (6a-depth-cues)
+- APA Dictionary of Psychology, neodissociation theory. https://dictionary.apa.org/neodissociation-theory (6b-hypnosis)
+- APA Dictionary of Psychology, neural plasticity. https://dictionary.apa.org/neural-plasticity (6b-plasticity)
+- APA Dictionary of Psychology, nonverbal communication. https://dictionary.apa.org/nonverbal-communication (8c-nonverbal)
+- APA Dictionary of Psychology, optimal foraging theory. https://dictionary.apa.org/optimal-foraging-theory (8c-foraging)
+- APA Dictionary of Psychology, outgroup homogeneity bias. https://dictionary.apa.org/outgroup-homogeneity-bias (8b-prej-cognition)
+- APA Dictionary of Psychology, overconfidence. https://dictionary.apa.org/overconfidence (6b-overconfidence)
+- APA Dictionary of Psychology, paralanguage. https://dictionary.apa.org/paralanguage (8c-nonverbal)
+- APA Dictionary of Psychology, peer pressure. https://dictionary.apa.org/peer-pressure (7b-peer)
+- APA Dictionary of Psychology, perceptual constancy. https://dictionary.apa.org/perceptual-constancy (6a-constancy)
+- APA Dictionary of Psychology, phi phenomenon. https://dictionary.apa.org/phi-phenomenon (6a-apparent-motion)
+- APA Dictionary of Psychology, preparedness. https://dictionary.apa.org/preparedness (7c-drift)
+- APA Dictionary of Psychology, prevalence. https://dictionary.apa.org/prevalence (9a-epidemiology, 9a-prevalence)
+- APA Dictionary of Psychology, proximodistal. https://dictionary.apa.org/proximodistal (7a-motor)
+- APA Dictionary of Psychology, psychophysics. https://dictionary.apa.org/psychophysics (6a-psychophysics)
+- APA Dictionary of Psychology, random mating. https://dictionary.apa.org/random-mating (8c-mating)
+- APA Dictionary of Psychology, reciprocal altruism. https://dictionary.apa.org/reciprocal-altruism (8c-reciprocal)
+- APA Dictionary of Psychology, reference group. https://dictionary.apa.org/reference-group (8a-reference)
+- APA Dictionary of Psychology, relative deprivation. https://dictionary.apa.org/relative-deprivation (9b-deprivation)
+- APA Dictionary of Psychology, religiosity. https://dictionary.apa.org/religiosity (9a-religiosity)
+- APA Dictionary of Psychology, representativeness heuristic. https://dictionary.apa.org/representativeness-heuristic (6b-availability)
+- APA Dictionary of Psychology, rooting reflex. https://dictionary.apa.org/rooting-reflex (7a-infant-reflexes)
+- APA Dictionary of Psychology, scapegoat theory. https://dictionary.apa.org/scapegoat-theory (8b-prej-emotion)
+- APA Dictionary of Psychology, schizophrenia. https://dictionary.apa.org/schizophrenia (7a-schizo-time)
+- APA Dictionary of Psychology, schizophreniform disorder. https://dictionary.apa.org/schizophreniform-disorder (7a-schizo-time)
+- APA Dictionary of Psychology, self promotion. https://dictionary.apa.org/self-promotion (8c-impression)
+- APA Dictionary of Psychology, self schema. https://dictionary.apa.org/self-schema (8a-schema)
+- APA Dictionary of Psychology, sensitization. https://dictionary.apa.org/sensitization (7c-habituation)
+- APA Dictionary of Psychology, sex drive. https://dictionary.apa.org/sex-drive (7a-sex-drive)
+- APA Dictionary of Psychology, social contagion. https://dictionary.apa.org/social-contagion (7b-crowd)
+- APA Dictionary of Psychology, social identity theory. https://dictionary.apa.org/social-identity-theory (8a-sit)
+- APA Dictionary of Psychology, social identity. https://dictionary.apa.org/social-identity (8a-identity-types)
+- APA Dictionary of Psychology, socioeconomic status. https://dictionary.apa.org/socioeconomic-status (10a-ses)
+- APA Dictionary of Psychology, somatic symptom disorder. https://dictionary.apa.org/somatic-symptom-disorder (7a-somatic)
+- APA Dictionary of Psychology, source monitoring. https://dictionary.apa.org/source-monitoring (6b-source-error)
+- APA Dictionary of Psychology, spreading activation. https://dictionary.apa.org/spreading-activation (6b-spreading)
+- APA Dictionary of Psychology, state dependent memory. https://dictionary.apa.org/state-dependent-memory (6b-cues)
+- APA Dictionary of Psychology, stereotype threat. https://dictionary.apa.org/stereotype-threat (8b-prophecy)
+- APA Dictionary of Psychology, synaptic pruning. https://dictionary.apa.org/synaptic-pruning (6b-plasticity)
+- APA Dictionary of Psychology, taboo. https://dictionary.apa.org/taboo (7b-norms)
+- APA Dictionary of Psychology, tend and befriend response. https://dictionary.apa.org/tend-and-befriend-response (6c-tend)
+- APA Dictionary of Psychology, testing effect. https://dictionary.apa.org/testing-effect (6b-testing)
+- APA Dictionary of Psychology, theory of planned behavior. https://dictionary.apa.org/theory-of-planned-behavior (7a-planned)
+- APA Dictionary of Psychology, ventromedial hypothalamic syndrome. https://dictionary.apa.org/ventromedial-hypothalamic-syndrome (7a-hunger)
+- APA Dictionary of Psychology, wernickes aphasia. https://dictionary.apa.org/wernickes-aphasia (6b-broca)
+- APA Dictionary of Psychology, zone of proximal development. https://dictionary.apa.org/zone-of-proximal-development (6b-vygotsky, 8a-zpd-other)
+- Europe PMC, open-access article PMC5520338. https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5520338/fullTextXML (4d-doppler-echo)
+- Kenyon College Biology 63, Watson textbook Chapter 6: The Structures of DNA and RNA (PDF). https://biology.kenyon.edu/courses/biol63/watson_06.pdf (5d-dna-rna-base)
+- LibreTexts, 04: Performance in Straight and Level Flight. https://eng.libretexts.org/Bookshelves/Aerospace_Engineering/Aerodynamics_and_Aircraft_Performance_3e_(Marchman)/04:_Performance_in_Straight_and_Level_Flight (4b-pitot)
+- LibreTexts, 06 Gas Chromatographic Separation Methods. https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Supplemental_Modules_(Analytical_Chemistry)/Analytical_Sciences_Digital_Library/Courseware/Separation_Science/02_Text/06_Gas_Chromatographic_Separation_Methods (5c-gc)
+- LibreTexts, 1.5.04: Electrophoresis. https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_(Roosevelt_University)/01:_Unit_1_-_Proteins/1.05:_Protein_Purification/1.5.04:_Electrophoresis (5c-native)
+- LibreTexts, 10.01: Introduction to lipids. https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01:_Unit_I-_Structure_and_Catalysis/10:_Lipids/10.01:_Introduction_to_lipids (5d-lipid-types)
+- LibreTexts, 10.02: Newtons Third Law. https://phys.libretexts.org/Bookshelves/University_Physics/Radically_Modern_Introductory_Physics_Text_I_(Raymond)/10%3A_Dynamics_of_Multiple_Particles/10.02%3A_Newtons_Third_Law (4a-newton-3-trap)
+- LibreTexts, 10B: Common Ion Effect and Buffers (Worksheet). https://chem.libretexts.org/Bookshelves/Ancillary_Materials/Worksheets/Worksheets:_General_Chemistry/Worksheets:_General_Chemistry_(Guided_Inquiry)/10B:_Common_Ion_Effect_and_Buffers_(Worksheet) (5a-buffer-range)
+- LibreTexts, 11.05: Acyl Phosphates. https://chem.libretexts.org/Courses/Oregon_Institute_of_Technology/OIT_(Lund):_Organic_Chemistry_with_a_Biological_Emphasis_(Soderberg)/11:_Nucleophilic_Acyl_Substitution_Reactions/11.05:_Acyl_Phosphates (5d-lactam)
+- LibreTexts, 11.05: Enzyme Regulation. https://bio.libretexts.org/Workbench/Bio_11A_-_Introduction_to_Biology_I/11:_Metabolism/11.05:_Enzyme_Regulation (5e-regulation)
+- LibreTexts, 11.07: Hydrolysis of Thioesters Esters and Amides. https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Book:_Organic_Chemistry_with_a_Biological_Emphasis_v2.0_(Soderberg)/11:_Nucleophilic_Acyl_Substitution_Reactions/11.07:_Hydrolysis_of_Thioesters_Esters_and_Amides (5d-peptide-bond)
+- LibreTexts, 12.04: Solubility and pH. https://chem.libretexts.org/Courses/Manchester_University/CHEM_111_and_CHEM_113_(General_Chemistry_I_and_II)/12:_Ionic_Compounds_Have_Common_Properties_and_Reactions/12.04:_Solubility_and_pH (5a-solubility-ph)
+- LibreTexts, 12.05: Metal Lewis Acids. https://chem.libretexts.org/Courses/East_Tennessee_State_University/CHEM_3110:_Descriptive_Inorganic_Chemistry/12:_Bioinorganic_Chemistry/12.05:_Metal_Lewis_Acids (5b-lewis-acid)
+- LibreTexts, 13.08: Electrolysis. https://chem.libretexts.org/Courses/Manchester_University/CHEM_111_and_CHEM_113_(General_Chemistry_I_and_II)/13:_Redox_Reactions_Describe_The_Movement_of_Electrons/13.08:_Electrolysis (4c-anode, 4c-cell-signs)
+- LibreTexts, 13.16: Enzyme Regulation. https://med.libretexts.org/Courses/Virginia_Tech/Foundations_of_Organic_Chemistry/13:_Proteins_and_Enzymes/13.16:_Enzyme_Regulation (5e-regulation, 5e-zymogen)
+- LibreTexts, 17.04:  Solubility of Salts. https://chem.libretexts.org/Courses/University_of_Arkansas_Little_Rock/Chem_1403:_General_Chemistry_2/Text/17:_Aqueous_Equilibria/17.04:__Solubility_of_Salts (5a-ksp-trap)
+- LibreTexts, 17.05: Solubility and pH. https://chem.libretexts.org/Bookshelves/General_Chemistry/Book:_General_Chemistry:_Principles_Patterns_and_Applications_(Averill)/17:_Solubility_and_Complexation_Equilibria/17.05:_Solubility_and_pH (5a-solubility-ph)
+- LibreTexts, 17.07: Oxidation of Alcohols. https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_(Morsch_et_al.)/17:_Alcohols_and_Phenols/17.07:_Oxidation_of_Alcohols (5d-alcohol-ox)
+- LibreTexts, 19.04: Enantiomeric Purity. https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Basic_Principles_of_Organic_Chemistry_(Roberts_and_Caserio)/19:_More_on_Stereochemistry/19.04:_Enantiomeric_Purity (5b-enantiomer-props)
+- LibreTexts, 19.11: Racemization. https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Basic_Principles_of_Organic_Chemistry_(Roberts_and_Caserio)/19:_More_on_Stereochemistry/19.11:_Racemization (5d-alpha-h)
+- LibreTexts, 2.03: Intermolecular Forces. https://chem.libretexts.org/Courses/can/CHEM_231:_Organic_Chemistry_I_Textbook/02:_Polar_Covalent_Bonds_Acids_and_Bases/2.03:_Intermolecular_Forces (5b-imf-order)
+- LibreTexts, 2.03: Protein InteractionsThe Molecular Machinery of Life. https://bio.libretexts.org/Workbench/Human_Physiology:_A_Students_Open_Path_to_Understanding_the_Body/02:_Molecular_Interactions_in_Physiology/2.03:_Protein_InteractionsThe_Molecular_Machinery_of_Life (5e-zymogen)
+- LibreTexts, 2.03: Resonance. https://chem.libretexts.org/Courses/Oregon_Institute_of_Technology/OIT_(Lund):_Organic_Chemistry_with_a_Biological_Emphasis_(Soderberg)/02:_Introduction_to_Organic_Structure_and_Bonding_II/2.03:_Resonance (5b-hybrid-trap)
+- LibreTexts, 2.1.02: Enzyme Commission Number. https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_(Roosevelt_University)/02:_Unit_2_-_Enzymes/2.01:_Enzyme_Thermodynamics/2.1.02:_Enzyme_Commission_Number (5e-enzyme-classes)
+- LibreTexts, 2.4.02: Hemoglobin and Allosteric Regulation. https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_(Roosevelt_University)/02:_Unit_2_-_Enzymes/2.04:_Enzyme_Allostery/2.4.02:_Hemoglobin_and_Allosteric_Regulation (5b-lewis-acid)
+- LibreTexts, 2.5C: Separation Theory. https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/02:_Chromatography/2.05:_Gas_Chromatography_(GC)/2.5C:_Separation_Theory (5c-gc)
+- LibreTexts, 20.07: Batteries and Fuel Cells. https://chem.libretexts.org/Bookshelves/General_Chemistry/Map:_Chemistry_-_The_Central_Science_(Brown_et_al.)/20:_Electrochemistry/20.07:_Batteries_and_Fuel_Cells (4c-batteries)
+- LibreTexts, 21.02: B-Dicarbonyl Compounds as Synthetic Intermediates. https://chem.libretexts.org/Courses/Kenyon_College/Chemistry_231_and_232_-_Kenyon_College_(Getzler_Hofferberth_and_Hunsen)/21:_Ester_Enolates_and_the_Claisen_Condensation/21.02:_B-Dicarbonyl_Compounds_as_Synthetic_Intermediates (5d-enolate)
+- LibreTexts, 22.07: Alkylation of Enolate Ions. https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_(Morsch_et_al.)/22:_Carbonyl_Alpha-Substitution_Reactions/22.07:_Alkylation_of_Enolate_Ions (5d-enolate)
+- LibreTexts, 26.04: Synthesis of Amino Acids. https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_(Morsch_et_al.)/26:_Biomolecules-_Amino_Acids_Peptides_and_Proteins/26.04:_Synthesis_of_Amino_Acids (5d-strecker, 5d-gabriel)
+- LibreTexts, 26.05: Synthesis of Amino Acids. https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Map:_Organic_Chemistry_(McMurry)/26:_Biomolecules-_Amino_Acids_Peptides_and_Proteins/26.05:_Synthesis_of_Amino_Acids (5d-strecker)
+- LibreTexts, 3. Proteins as Enzymes. https://chem.libretexts.org/Bookshelves/Biological_Chemistry/Supplemental_Modules_(Biological_Chemistry)/Enzymes/3._Proteins_as_Enzymes (5b-lewis-acid)
+- LibreTexts, 3.02: Protein Purification. https://bio.libretexts.org/Workbench/Biochem_Remix_Acevedo/03:_Amino_Acids_Peptides_and_Proteins/3.02:_Protein_Purification (5c-size-exclusion, 5c-ion-exchange, 5c-sds, 5c-native, 5c-ief, 5c-electro-direction, 5c-specific-activity)
+- LibreTexts, 3.03: Working with Proteins. https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(LibreTexts)/01:_Unit_I-_Structure_and_Catalysis/03:_Amino_Acids_Peptides_and_Proteins/3.03:_Working_with_Proteins (5c-ion-exchange, 5c-affinity)
+- LibreTexts, 3.06: Optical activity. https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_-Part_1_Fundamentals_(Malik)/03:_Steriochemistry/3.06:_Optical_activity (4d-circular-pol)
+- LibreTexts, 3.07: Polarization. https://phys.libretexts.org/Courses/University_of_California_Davis/UCD:_Physics_9B__Waves_Sound_Optics_Thermodynamics_and_Fluids/03:_Physical_Optics/3.07:_Polarization (4d-polarization)
+- LibreTexts, 3.1.02: Monosaccharides. https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_(Roosevelt_University)/03:_Unit_3_-_Macromolecules/3.01:_Carbohydrates/3.1.02:_Monosaccharides (5d-epimer-anomer)
+- LibreTexts, 3.3: Polymerase Chain Reaction (PCR) and Cloning of PCR Products. https://bio.libretexts.org/Bookshelves/Biochemistry/Supplemental_Modules_(Biochemistry)/3._Biotechnology_1/3.3:_Polymerase_Chain_Reaction_(PCR)_and_Cloning_of_PCR_Products (5d-dna-bonds)
+- LibreTexts, 4.05: Extraction Theory. https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/04:_Extraction/4.05:_Extraction_Theory (5c-partition)
+- LibreTexts, 4.08: Acid-Base Extraction. https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/04%3A_Extraction/4.08%3A_Acid-Base_Extraction (5c-extraction, 5c-bicarb-naoh)
+- LibreTexts, 5.05: Alkylation of Enolate Ions. https://chem.libretexts.org/Courses/University_of_Alberta_Augustana_Campus/AUCHE_252_-_Organic_Chemistry_II/05:_Aldehydes_and_Ketones/5.05:_Alkylation_of_Enolate_Ions (5d-enolate)
+- LibreTexts, 5.05: The Basis for Differences in Chemical Shift. https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Book:_Organic_Chemistry_with_a_Biological_Emphasis_v2.0_(Soderberg)/05:_Structure_Determination_Part_II_-_Nuclear_Magnetic_Resonance_Spectroscopy/5.05:_The_Basis_for_Differences_in_Chemical_Shift (4d-nmr-shift)
+- LibreTexts, 5.14: Optical Resolution. https://chem.libretexts.org/Bookshelves/General_Chemistry/Book:_Structure_and_Reactivity_in_Organic_Biological_and_Inorganic_Chemistry_(Schaller)/I:__Chemical_Structure_and_Properties/05:_Stereochemistry/5.14:_Optical_Resolution (5c-resolution)
+- LibreTexts, 5.16:  Inserting a Dielectric into a Capacitor. https://phys.libretexts.org/Bookshelves/Electricity_and_Magnetism/Electricity_and_Magnetism_(Tatum)/05%3A_Capacitors/5.16%3A__Inserting_a_Dielectric_into_a_Capacitor (4c-dielectric)
+- LibreTexts, 5.2B: Separation Theory. https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/05:_Distillation/5.02:_Simple_Distillation/5.2B:_Separation_Theory (5c-distill)
+- LibreTexts, 5.4A: Overview of Vacuum Distillation. https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/05:_Distillation/5.04:_Vacuum_Distillation/5.4A:_Overview_of_Vacuum_Distillation (5c-distill)
+- LibreTexts, 5.8: Resolution: Separation of Enantiomers. https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Map:_Organic_Chemistry_(Vollhardt_and_Schore)/05._Stereoisomers/5.8:_Resolution:_Separation_of_Enantiomers (5c-resolution)
+- LibreTexts, 6.01: Biological Redox Components. https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Book3A_Bioinorganic_Chemistry_(Bertini_et_al.)/06:_Electron_Transfer/6.01:_Biological_Redox_Components (5d-heterocycles)
+- LibreTexts, 6.03: IR Spectrum and Characteristic Absorption Bands. https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_I_(Liu)/06:_Structural_Identification_of_Organic_Compounds-_IR_and_NMR_Spectroscopy/6.03:_IR_Spectrum_and_Characteristic_Absorption_Bands (4d-ir-peaks)
+- LibreTexts, 6.04: Enzyme Inhibition. https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(LibreTexts)/01:_Unit_I-_Structure_and_Catalysis/06:_Enzyme_Activity/6.04:_Enzyme_Inhibition (5e-inhibitors)
+- LibreTexts, 6.04: Enzyme Inhibition. https://bio.libretexts.org/Workbench/Biochem_Remix_Acevedo/06:_Enzyme_Activity/6.04:_Enzyme_Inhibition (5e-mm, 5e-kcat, 5e-lineweaver)
+- LibreTexts, 7.18: Titration Experiment. https://chem.libretexts.org/Courses/Brevard_College/CHE_104:_Principles_of_Chemistry_II/07:_Acid_and_Base_Equilibria/7.18:_Titration_Experiment (5a-titration-calc)
+- LibreTexts, 7.19: Titration Calculations. https://chem.libretexts.org/Courses/Brevard_College/CHE_104:_Principles_of_Chemistry_II/07:_Acid_and_Base_Equilibria/7.19:_Titration_Calculations (5a-titration-calc)
+- LibreTexts, 8.01: Nucleic Acids - Structure and Function. https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01:_Unit_I-_Structure_and_Catalysis/08:_Nucleotides_and_Nucleic_Acids/8.01:_Nucleic_Acids_-_Structure_and_Function (5d-dna-bonds)
+- LibreTexts, 8.02: Neurons and Glial Cells. https://bio.libretexts.org/Workbench/Human_Physiology:_A_Students_Open_Path_to_Understanding_the_Body/08:_Nervous_Tissue_Properties_and_Functions/8.02:_Neurons_and_Glial_Cells (4c-myelin, 5d-motor)
+- LibreTexts, 8.03: Nucleic Acids - Comparison of DNA and RNA. https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01:_Unit_I-_Structure_and_Catalysis/08:_Nucleotides_and_Nucleic_Acids/8.03:_Nucleic_Acids_-_Comparison_of_DNA_and_RNA (5d-dna-rna-base)
+- LibreTexts, 8.09: Distillation. https://chem.libretexts.org/Bookshelves/General_Chemistry/Chem1_(Lower)/08:_Solutions/8.09:_Distillation (5c-distill)
+- LibreTexts, 8.10.9B: 8.10.9B: The nature of ions in aqueous solution. https://chem.libretexts.org/Bookshelves/General_Chemistry/Chem1_(Lower)/08:_Solutions/8.10:_Ions_and_Electrolytes/8.10.9B:_8.10.9B:_The_nature_of_ions_in_aqueous_solution (4c-conductivity)
+- LibreTexts, 9.04: Redox Titrations. https://chem.libretexts.org/Courses/Shasta_College/Analytical/09:_Titrimetric_Methods/9.04:_Redox_Titrations (5a-redox-titration)
+- LibreTexts, 9.11: Exceptions to the Octet Rule. https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(CK-12)/09:_Covalent_Bonding/9.11:_Exceptions_to_the_Octet_Rule (5b-lewis-octet)
+- LibreTexts, 9.7: Phosphate Diesters in DNA and RNA. https://chem.libretexts.org/Courses/Oregon_Institute_of_Technology/OIT:_CHE_332_--_Organic_Chemistry_II_(Lund)/9:_Phosphate_Transfer_Reactions/9.7:_Phosphate_Diesters_in_DNA_and_RNA (5d-dna-rna-base)
+- LibreTexts, A History of the United States 10.3, Civil Rights and Social Justice. https://human.libretexts.org/Bookshelves/History/National_History/A_History_of_the_United_States_(1870-Present)/10%3A_Vietnam_and_Civil_Disobedience_19631969/10.03%3A_More_than_a_Hamburger-_Civil_Rights_and_Social_Justice (9b-suburban)
+- LibreTexts, A Short Introduction to World Politics 8.4, Disease and Pollution. https://socialsci.libretexts.org/Bookshelves/Political_Science_and_Civics/Book%3A_A_Short_Introduciton_to_World_Politics_(Meacham)/08%3A_Globalization/8.04%3A_Disease_and_Pollution (9b-globalization, 9b-global-unrest)
+- LibreTexts, Basics of Electrochemistry. https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Supplemental_Modules_(Analytical_Chemistry)/Electrochemistry/Basics_of_Electrochemistry (4c-ecell)
+- LibreTexts, Being Human 6.2, Contemporary Issues. https://socialsci.libretexts.org/Courses/Moraine_Park_Technical_College/Being_Human:_An_Introduction_to_Four-field_Anthropology/06:_Applied_Anthropology/6.02:_Contemporary_Issues (9b-migration-patterns)
+- LibreTexts, Cognitive Psychology 4.9, Serial Position Curve. https://socialsci.libretexts.org/Bookshelves/Psychology/Cognitive_Psychology/Cognitive_Psychology_(Andrade_and_Walker)/04:_Memory/4.09:_Serial_Position_Curve (6b-serial)
+- LibreTexts, Cultural Geography 10.12, FHA, Redlining and Urban Renewal. https://socialsci.libretexts.org/Courses/Coalinga_College/Cultural_Geography__(C-ID_GEOG_120)/10%3A_Urbanization/10.12%3A_FHA_Redlining_and_Urban_Renewal (9b-renewal)
+- LibreTexts, Daily Readings on Geography 1.8, Population Geography. https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/The_Western_World_-_Daily_Readings_on_Geography_(Quam_and_Campbell)/01:_Introduction_to_the_Western_World/1.08:_Population_Geography (9b-tfr, 9b-growth, 9b-push)
+- LibreTexts, Fischer Esterification. https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_(Organic_Chemistry)/Carboxylic_Acids/Reactivity_of_Carboxylic_Acids/Fischer_Esterification (5d-esterification)
+- LibreTexts, Foundations of Educational Technology 4.4, Self-Determination Theory. https://socialsci.libretexts.org/Bookshelves/Education_and_Professional_Development/Foundations_of_Educational_Technology_(Thompson)/04:_Motivation/4.04:_Self-Determination_Theory (7a-sdt)
+- LibreTexts, Foundations of Educational Technology 4.5, Expectancy-Value Theory. https://socialsci.libretexts.org/Bookshelves/Education_and_Professional_Development/Foundations_of_Educational_Technology_(Thompson)/04:_Motivation/4.05:_Expectancy-Value_Theory (7a-expectancy)
+- LibreTexts, Globalization in Everyday Life 5.1, The Political Dimension of Globalization. https://socialsci.libretexts.org/Workbench/Closer_Than_We_Think:_Globalization_in_Everyday_Life/05:_Political_Economic_and_Cultural_Aspects_of_Globalization/5.01:_The_Political_Dimension_of_Globalization (9b-global-views)
+- LibreTexts, Human Relations 3.3, Symptoms of Stress. https://socialsci.libretexts.org/Bookshelves/Communication/Book:_Human_Relations_(Dias)/03:_Manage_Your_Stress/3.03:_Symptoms_of_Stress (6c-stress-behavior)
+- LibreTexts, Infant and Toddler Care and Development 12.5, Interactionist/Social Theory. https://socialsci.libretexts.org/Bookshelves/Early_Childhood_Education/Infant_and_Toddler_Care_and_Development_(Taintor_and_LaMarr)/12:_Theories_of_Language_Acquisition/12.05:_Interactionist_Social_Theory (6b-language-theories)
+- LibreTexts, Introduction to Gender Studies 6.1, Sex, Gender, and Emotions. https://socialsci.libretexts.org/Bookshelves/Gender_Studies/Introduction_to_Gender_Studies_(Coleman)/06:_Gender_Emotions_and_Relationships/6.01:_Sex_Gender_and_Emotions (8c-gender-emotion)
+- LibreTexts, Introduction to Global Studies 3.2, Five Decades of Economic Globalization. https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Global_Studies_(OERI)/03:_Economic_Globalization/3.02:_Background_-_Five_Decades_of_Economic_Globalization (9b-globalization)
+- LibreTexts, Introduction to Human Geography 11.4, City Life. https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Human_Geography%3A_A_Disciplinary_Approach_3e_(Gaves)/11%3A_Urban_Geography/11.04%3A_City_Life (9b-renewal)
+- LibreTexts, Introduction to Human Geography 3.2, Migration: Definitions and Data. https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Human_Geography_(Dorrell_and_Henderson)/03%3A_Migration/3.02%3A_Definitions_and_Data (9b-migration-patterns)
+- LibreTexts, Introduction to Psychology 11.2, The Origins of Personality. https://socialsci.libretexts.org/Bookshelves/Psychology/Book:_Introduction_to_Psychology/11:_Personality/11.02:_The_Origins_of_Personality (8a-higgins)
+- LibreTexts, Introduction to Psychology 6.5, Tasting, Smelling, and Touching. https://socialsci.libretexts.org/Bookshelves/Psychology/Introductory_Psychology/Introduction_to_Psychology_(Jorden_A._Cummings_and_Lee_Sanders)/06%3A_Sensing_and_Perceiving/6.05%3A_Tasting_Smelling_and_Touching (6a-gate-control)
+- LibreTexts, Introduction to Psychology 8.1, Memories as Types and Stages. https://socialsci.libretexts.org/Bookshelves/Psychology/Introductory_Psychology/Introduction_to_Psychology_(LibreTexts)/08:_Remembering_and_Judging/8.01:_Memories_as_Types_and_Stages (6b-sensory-memory)
+- LibreTexts, Introduction to Sociology (Lumen) 14.14, U.S. Trends in Religion. https://socialsci.libretexts.org/Courses/Lumen_Learning/Introduction_to_Sociology_(Lumen)/14:_Module_11-_Religion/14.14:_U.S._Trends_in_Religion (9a-secular)
+- LibreTexts, Michaelis-Menten Kinetics. https://chem.libretexts.org/Bookshelves/Biological_Chemistry/Supplemental_Modules_(Biological_Chemistry)/Enzymes/Enzymatic_Kinetics/Michaelis-Menten_Kinetics (5e-mm, 5e-lineweaver)
+- LibreTexts, Minority Studies 2.1, Dominant and Minority Groups. https://socialsci.libretexts.org/Bookshelves/Sociology/Book:_Minority_Studies_(Dunn)/02:_Dominant_and_Minority_Groups/2.01:_Dominant_and_Minority_Groups (10a-weber-strat)
+- LibreTexts, Module 4.1: Protein Structure. https://bio.libretexts.org/Under_Construction/OLI/Biochemistry/Unit_2:_Biochemistry/Module_4:_Protein_Structure/Module_4.1:_Protein_Structure (5d-aa-odd, 5d-aa-280)
+- LibreTexts, Module 4.4: Tertiary Structure and Protein Stability. https://bio.libretexts.org/Under_Construction/OLI/Biochemistry/Unit_2:_Biochemistry/Module_4:_Protein_Structure/Module_4.4:_Tertiary_Structure_and_Protein_Stability (5d-hydrophobic)
+- LibreTexts, Organic Chemistry with a Biological Emphasis, 11.5. https://chem.libretexts.org/Courses/Oregon_Institute_of_Technology/OIT_(Lund):_Organic_Chemistry_with_a_Biological_Emphasis_(Soderberg)/11:_Nucleophilic_Acyl_Substitution_Reactions/11.05:_Acyl_Phosphates (5d-transesterification)
+- LibreTexts, Our Lives: An Ethnic Studies Primer 7, Our Divisions. https://socialsci.libretexts.org/Bookshelves/Ethnic_Studies/Our_Lives_-_An_Ethnic_Studies_Primer_(Kennedy_and_Bermio)/7:_Our_Divisions (8b-power)
+- LibreTexts, Oxidation States of Transition Metals. https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Supplemental_Modules_and_Websites_(Inorganic_Chemistry)/Descriptive_Chemistry/Elements_Organized_by_Block/3_d-Block_Elements/1b_Properties_of_Transition_Metals/Oxidation_States_of_Transition_Metals (4e-transition)
+- LibreTexts, Perspectives: Cultural Anthropology 1.8, Family and Marriage. https://socialsci.libretexts.org/Bookshelves/Anthropology/Cultural_Anthropology/Perspectives_-_An_Open_Invitation_to_Cultural_Anthropology_2e_(Brown_McIlwraith_and_Gonzalez)/01:_Part_1/1.08:_Family_and_Marriage (9a-kinship, 9a-marriage)
+- LibreTexts, Principles of Social Psychology 10.2, Biological and Emotional Causes of Aggression. https://socialsci.libretexts.org/Bookshelves/Psychology/Social_Psychology_and_Personality/Principles_of_Social_Psychology_(LibreTexts)/10:_Aggression/10.02:_The_Biological_and_Emotional_Causes_of_Aggression (8c-aggression)
+- LibreTexts, Principles of Social Psychology 3.3, Emotions, Stress, and Well-Being. https://socialsci.libretexts.org/Bookshelves/Psychology/Book:_Principles_of_Social_Psychology/03:_Social_Affect/3.03:_Emotions_Stress_and_Well-Being (8a-higgins)
+- LibreTexts, Principles of Social Psychology 4.1, The Self-Concept. https://socialsci.libretexts.org/Bookshelves/Psychology/Social_Psychology_and_Personality/Principles_of_Social_Psychology/04:_The_Self/4.01:_The_Cognitive_Self-_The_Self-Concept (8a-schema)
+- LibreTexts, Principles of Social Psychology 5.1, Exploring Attitudes. https://socialsci.libretexts.org/Bookshelves/Psychology/Social_Psychology_and_Personality/Principles_of_Social_Psychology/05:_Attitudes_Behavior_and_Persuasion/5.01:_Exploring_Attitudes (7a-attitude-behavior)
+- LibreTexts, Principles of Social Psychology 5.3, Changing Attitudes by Changing Behavior. https://socialsci.libretexts.org/Bookshelves/Psychology/Social_Psychology_and_Personality/Principles_of_Social_Psychology/05:_Attitudes_Behavior_and_Persuasion/5.03:_Changing_Attitudes_by_Changing_Behavior (7a-role-play, 7a-dissonance-pay)
+- LibreTexts, Sigmoid Kinetics. https://chem.libretexts.org/Bookshelves/Biological_Chemistry/Supplemental_Modules_(Biological_Chemistry)/Enzymes/Enzymatic_Kinetics/Sigmoid_Kinetics (5e-hill)
+- LibreTexts, Social Issues and Problems 17.5, Urban Problems and Policy. https://socialsci.libretexts.org/Courses/Solano_Community_College/SOC_002:_Social_Issues_and_Problems/17:_Population_and_Urbanization/17.05:_Urban_Problems_and_Policy (9b-suburban)
+- LibreTexts, Social Issues and Problems 9.4, Social Mobility. https://socialsci.libretexts.org/Courses/Solano_Community_College/SOC_002:_Social_Issues_and_Problems/09:_Stratification_Inequality_and_Social_Class_in_the_U.S./9.04:_Social_Mobility (10a-vertical)
+- LibreTexts, Social and Cultural Anthropology 5.7, Forms of Marriage. https://socialsci.libretexts.org/Courses/Chabot_College/Anthropology/ANTH_03:_Social_and_Cultural_Anthropology/05:_Family_Marriage_and_Kinship/5.07:_Forms_of_Marriage (9a-family-forms)
+- LibreTexts, Sociology (Barkan) 4.3, Group Dynamics and Behavior. https://socialsci.libretexts.org/Bookshelves/Sociology/Book:_Sociology_(Barkan)/04:_Groups_and_Organizations/4.03:_Group_Dynamics_and_Behavior (8c-size)
+- LibreTexts, Sociology (Boundless) 4.2B, Sociological Theories of the Self. https://socialsci.libretexts.org/Bookshelves/Sociology/Introduction_to_Sociology/Sociology_(Boundless)/04:_The_Role_of_Socialization/4.02:_The_Self_and_Socialization/4.2B:_Sociological_Theories_of_the_Self (8a-mead)
+- LibreTexts, Sociology (Boundless) 4.7B, The Life Course. https://socialsci.libretexts.org/Bookshelves/Sociology/Introduction_to_Sociology/Sociology_(Boundless)/04:_The_Role_of_Socialization/4.07:_Socialization_Throughout_the_Life_Span/4.7B:_The_Life_Course (9b-life-course)
+- LibreTexts, Sociology (Boundless) 9.6D, Social Exclusion. https://socialsci.libretexts.org/Bookshelves/Sociology/Introduction_to_Sociology/Sociology_(Boundless)/09%3A_Stratification_Inequality_and_Social_Class_in_the_U.S./9.06%3A_Poverty/9.6D%3A_Social_Exclusion (10a-exclusion)
+- LibreTexts, Sociology of Race and Ethnicity 2.1, Defining Race. https://socialsci.libretexts.org/Courses/Contra_Costa_College/Sociology_of_Race_and_Ethnicity/02:_Key_Theoretical_Concepts/2.01:_Defining_Race (8b-power)
+- LibreTexts, Sociology of Race and Ethnicity 2.1, Defining Race. https://socialsci.libretexts.org/Courses/Madera_Community_College/Sociology_of_Race_and_Ethnicity/02%3A_Key_Concepts_for_Analyzing_Race_and_Ethnicity/2.01%3A_Defining_Race (9b-racialization)
+- LibreTexts, Turnover Number. https://chem.libretexts.org/Bookshelves/Biological_Chemistry/Supplemental_Modules_(Biological_Chemistry)/Enzymes/Enzymatic_Kinetics/Turnover_Number (5e-kcat)
+- LibreTexts, Visual Processing (James Madison University). https://med.libretexts.org/Courses/James_Madison_University/A_and_P_for_STEM_Educators/11%3A_Special_Senses/11.01%3A_The_Vertebrate_Visual_System/11.1C%3A_Visual_Processing (6a-parallel)
+- LibreTexts, Vitamins as coenzymes. https://med.libretexts.org/Bookshelves/Basic_Science/Cell_Biology_Genetics_and_Biochemistry_for_Pre-Clinical_Students/02:_Basic_laboratory_measurements/2.02:_Vitamins_as_coenzymes (5e-flavoprotein)
+- Lumen Learning, Adolescent Development: Peer Relationships. https://courses.lumenlearning.com/adolescent/chapter/peer-relationships/ (7b-peer)
+- Lumen Learning, Cognitive Psychology: Attention. https://courses.lumenlearning.com/suny-hvcc-cogonitivepsychology/chapter/module-3-attention-and-memory/ (6b-divided)
+- Lumen Learning, Inferring Dispositions Using Causal Attribution. https://courses.lumenlearning.com/atd-herkimer-socialpsychology/chapter/inferring-dispositions-using-causal-attribution/ (8b-kelley, 8b-kelley-use)
+- Lumen Learning, Lifespan Development: Cognitive Development in Late Adulthood. https://courses.lumenlearning.com/suny-hvcc-lifespandevelopment4/chapter/cognitive-development-in-late-adulthood/ (6b-aging)
+- Lumen Learning, Social Problems 3.4, Discrimination. https://courses.lumenlearning.com/suny-socialproblems/chapter/3-4-discrimination/ (8c-prejudice-disc)
+- Lumen Learning, The Construction of Race and Racialization. https://courses.lumenlearning.com/suny-geneseo-culturalanthropology/chapter/the-construction-of-race-and-racialization/ (9b-racialization)
+- Lumen Learning, US History II: The Increase in Immigration. https://courses.lumenlearning.com/wm-ushistory2/chapter/the-increase-in-immigration/ (9b-migration-patterns)
+- Lumen Learning, What is Conformity?. https://courses.lumenlearning.com/suny-esc-introtocollegereadingandwriting/chapter/conformity/ (7b-conformity-types)
+- Lumen Learning, World History: Reactions against Globalization. https://courses.lumenlearning.com/suny-worldhistory/chapter/38-6-5-reactions-against-globalization/ (9b-global-unrest)
+- NIH, NHLBI, Sleep Phases and Stages. https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep (6b-sleep-cycle)
+- NIMH, Any Anxiety Disorder statistics. https://www.nimh.nih.gov/health/statistics/any-anxiety-disorder (7a-rates)
+- NIMH, Mental Illness statistics. https://www.nimh.nih.gov/health/statistics/mental-illness (7a-rates)
+- NIMH, Post-Traumatic Stress Disorder. https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd (7a-ptsd)
+- National Institute of Justice, Neighborhood Collective Efficacy. https://nij.ojp.gov/library/publications/neighborhood-collective-efficacy-does-it-help-reduce-violence (10a-neighborhood)
+- New York University (David Heeger), Signal Detection Theory. https://www.cns.nyu.edu/~david/handouts/sdt/sdt.html (6a-sdt-bias)
+- Noba, Adolescent development. https://nobaproject.com/modules/adolescent-development (7a-adolescence, 8a-marcia)
+- Noba, Aging. https://nobaproject.com/modules/aging (6b-aging, 9b-cohort)
+- Noba, Anxiety and related disorders. https://nobaproject.com/modules/anxiety-and-related-disorders (7a-anxiety)
+- Noba, Attention. https://nobaproject.com/modules/attention (6b-selective, 6b-filter, 6b-divided)
+- Noba, Biochemistry of love. https://nobaproject.com/modules/biochemistry-of-love (7a-endocrine)
+- Noba, Conditioning and learning. https://nobaproject.com/modules/conditioning-and-learning (7c-acquisition, 7c-extinction, 7c-taste, 7c-operant)
+- Noba, Conformity and obedience. https://nobaproject.com/modules/conformity-and-obedience (7b-milgram)
+- Noba, Culture and emotion. https://nobaproject.com/modules/culture-and-emotion (8a-culture-self)
+- Noba, Culture. https://nobaproject.com/modules/culture (8a-culture-self)
+- Noba, Epigenetics in psychology. https://nobaproject.com/modules/epigenetics-in-psychology (7a-gxe, 7a-regulatory)
+- Noba, Functions of emotions. https://nobaproject.com/modules/functions-of-emotions (6c-adaptive)
+- Noba, Gender. https://nobaproject.com/modules/gender (8a-gender-id)
+- Noba, Helping and prosocial behavior. https://nobaproject.com/modules/helping-and-prosocial-behavior (7b-bystander)
+- Noba, Hormones behavior. https://nobaproject.com/modules/hormones-behavior (7a-endocrine, 8c-aggression)
+- Noba, Judgment and decision making. https://nobaproject.com/modules/judgment-and-decision-making (6b-anchoring)
+- Noba, Memory encoding storage retrieval. https://nobaproject.com/modules/memory-encoding-storage-retrieval (6b-cues, 6b-flashbulb)
+- Noba, Mood disorders. https://nobaproject.com/modules/mood-disorders (7a-bipolar, 7a-depression, 7a-persistent, 10a-ses)
+- Noba, Personality traits. https://nobaproject.com/modules/personality-traits (7a-eysenck, 7a-situation)
+- Noba, Prejudice discrimination and stereotyping. https://nobaproject.com/modules/prejudice-discrimination-and-stereotyping (8b-prej-cognition, 8b-implicit, 8b-scm)
+- Noba, Psychophysiological methods in neuroscience. https://nobaproject.com/modules/psychophysiological-methods-in-neuroscience (6c-markers, 7a-methods)
+- Noba, Self and identity. https://nobaproject.com/modules/self-and-identity (8a-self-concept, 8a-efficacy)
+- Noba, Sensation and perception. https://nobaproject.com/modules/sensation-and-perception (6a-jnd, 6a-sdt-four)
+- Noba, Social cognition and attitudes. https://nobaproject.com/modules/social-cognition-and-attitudes (8b-implicit)
+- Noba, Social neuroscience. https://nobaproject.com/modules/social-neuroscience (7c-mirror)
+- Noba, The healthy life. https://nobaproject.com/modules/the-healthy-life (7a-biopsychosocial, 8c-support)
+- Noba, The nature nurture question. https://nobaproject.com/modules/the-nature-nurture-question (7a-twins, 7a-adoption)
+- Noba, The psychology of groups. https://nobaproject.com/modules/the-psychology-of-groups (7b-facilitation)
+- Noba, The vestibular system. https://nobaproject.com/modules/the-vestibular-system (6a-vestibular-parts)
+- Noba, Touch and pain. https://nobaproject.com/modules/touch-and-pain (7c-vicarious-brain)
+- Open-access paper PMC6687870, Perceived and Received Dimensional Support. https://pmc.ncbi.nlm.nih.gov/articles/PMC6687870/ (8c-support)
+- Open-access paper: A Bibliometric Analysis on Research Regarding Residential Segregation and Health. https://pmc.ncbi.nlm.nih.gov/articles/PMC9408714/ (10a-segregation)
+- Open-access paper: Accelerated biological aging: the role of chronic inflammation, weathering and novel therapeutic strategies. https://pmc.ncbi.nlm.nih.gov/articles/PMC13433523/ (10a-weathering)
+- Open-access paper: Adaptation of the Exercise Identity Measurement Scale to Turkish: a study of validity and reliability. https://pmc.ncbi.nlm.nih.gov/articles/PMC13041323/ (8a-salience)
+- Open-access paper: Associations Among the Gradient Refractive Index of the Lens, Axial Length, and Refractive State in the Developing Murine Eye. https://pmc.ncbi.nlm.nih.gov/articles/PMC13284956/ (6a-eye-path)
+- Open-access paper: Birth Equity and Maternal Health Among Immigrant Communities in the United States: A Narrative Review. https://pmc.ncbi.nlm.nih.gov/articles/PMC13299789/ (9b-immigration)
+- Open-access paper: Calm Contact Technique Based on the Endocrinological Mechanism of Hypnosis-A Theoretical Proposal. https://pmc.ncbi.nlm.nih.gov/articles/PMC10813965/ (6c-tend)
+- Open-access paper: Close is clever! Spatial proximity shapes expertise attribution. https://pmc.ncbi.nlm.nih.gov/articles/PMC13547489/ (8b-environment)
+- Open-access paper: Correlates of early child development among children with stunting: A cross-sectional study in Uganda. https://pmc.ncbi.nlm.nih.gov/articles/PMC10981482/ (6b-heredity-dev)
+- Open-access paper: Effect of an educational intervention using the extended parallel process model on preventive lifestyle for metabolic syndrome among Iranian. https://pmc.ncbi.nlm.nih.gov/articles/PMC12647569/ (7c-fear-appeal)
+- Open-access paper: Everyday Discrimination and Health Care Utilization Among US Adults. https://pmc.ncbi.nlm.nih.gov/articles/PMC13416909/ (10a-care-barriers)
+- Open-access paper: Evolutionarily stable payoff matrix in hawk-dove games. https://pmc.ncbi.nlm.nih.gov/articles/PMC11107024/ (8c-game)
+- Open-access paper: Exercise, addiction and motivation: the development of a motivation scale in extreme sports as a sport of challenge with nature. https://pmc.ncbi.nlm.nih.gov/articles/PMC12801058/ (7a-opponent)
+- Open-access paper: Extending Fundamental Cause Theory to Holistic Health. https://pmc.ncbi.nlm.nih.gov/articles/PMC11681744/ (10a-fundamental)
+- Open-access paper: Foraging distance distributions reveal how honeybee waggle dance recruitment varies with landscape. https://pmc.ncbi.nlm.nih.gov/articles/PMC11470012/ (8c-animal)
+- Open-access paper: From Disease to Illness: Reframing Periodontitis Through an Anthropological Lens. https://pmc.ncbi.nlm.nih.gov/articles/PMC12961375/ (9a-illness)
+- Open-access paper: Increasing and inequitable US pregnancy-related mortality ratios among non-Hispanic Black and White women, 2000-2019. https://pmc.ncbi.nlm.nih.gov/articles/PMC13148991/ (10a-weathering)
+- Open-access paper: Latin American Asylum Seekers in Spain: Acculturation Preferences and Related Psychosocial Variables. https://pmc.ncbi.nlm.nih.gov/articles/PMC13178599/ (9a-acculturation)
+- Open-access paper: Lead (Pb)-Induced Neuroinflammation in the Developing and Aging Brain. https://pmc.ncbi.nlm.nih.gov/articles/PMC13808503/ (6b-heredity-dev)
+- Open-access paper: Life course socioeconomic determinants of multimorbidity in later life: longitudinal evidence from the Health and Retirement Study. https://pmc.ncbi.nlm.nih.gov/articles/PMC13248433/ (9b-life-course)
+- Open-access paper: Not by Selection Alone: Expanding the Scope of Gene-Culture Coevolution. https://pmc.ncbi.nlm.nih.gov/articles/PMC12275967/ (9a-evolution)
+- Open-access paper: Orthorexia in obsessive-compulsive personality disorder: the impact of perfectionism and metacognition. https://pmc.ncbi.nlm.nih.gov/articles/PMC12049054/ (7a-ocpd)
+- Open-access paper: Pathways from Neighborhood Factors to Adult Criminality: Intervening Roles of Neighborhood Disorder, Juvenile Delinquency, And Violence Expo. https://pmc.ncbi.nlm.nih.gov/articles/PMC13121307/ (10a-neighborhood)
+- Open-access paper: Racial residential segregation and child mortality in the southern United States at the turn of the 20th century. https://pmc.ncbi.nlm.nih.gov/articles/PMC11566120/ (10a-segregation)
+- Open-access paper: Religion, spirituality, and health: the research and clinical implications. https://pmc.ncbi.nlm.nih.gov/articles/PMC3671693/ (6c-manage)
+- Open-access paper: Self-Stigma, Social Stigma, and Attitudes Toward Seeking Psychological Help Among University Students: A Cross-Sectional Study. https://pmc.ncbi.nlm.nih.gov/articles/PMC13603361/ (8b-stigma)
+- Open-access paper: Sex differences in facial emotion recognition across varying expression intensity levels from videos. https://pmc.ncbi.nlm.nih.gov/articles/PMC5749848/ (8c-gender-emotion)
+- Open-access paper: Spatiotemporal trends in food deserts, food swamps and food environments around schools in Wallonia, Belgium (2008-2024). https://pmc.ncbi.nlm.nih.gov/articles/PMC13540805/ (10a-food)
+- Open-access paper: The Adolescent Brain Cognitive Development (ABCD) Study: Ten years of statistical and methodological contributions. https://pmc.ncbi.nlm.nih.gov/articles/PMC13401018/ (6b-iq-genes)
+- Open-access paper: The Incentive-Sensitization Theory of Addiction 30 Years On. https://pmc.ncbi.nlm.nih.gov/articles/PMC11773642/ (7a-opponent)
+- Open-access paper: The Racialization of “Illegality”. https://pmc.ncbi.nlm.nih.gov/articles/PMC10168667/ (9b-immigration)
+- Open-access paper: The different faces of mental illness stigma: Systematic variation of stereotypes, prejudice and discrimination by type of illness. https://pmc.ncbi.nlm.nih.gov/articles/PMC9796495/ (8b-scm)
+- Open-access paper: The impact of social exclusion on life satisfaction and psychological well-being in the elderly: a cross-sectional study. https://pmc.ncbi.nlm.nih.gov/articles/PMC13374337/ (10a-exclusion)
+- Open-access paper: Then, Now, Next: Unpacking the Shifting Trajectory of Social Determinants of Health. https://pmc.ncbi.nlm.nih.gov/articles/PMC12563139/ (10a-gradient)
+- Open-access paper: Toward understanding the functions of peer influence. https://pmc.ncbi.nlm.nih.gov/articles/PMC8630732/ (7b-peer)
+- OpenStax Anatomy And Physiology 2E, 23.6. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder (5e-zymogen)
+- OpenStax Anatomy And Physiology 2E, 23.7. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look (5d-signals-lipid)
+- OpenStax Anatomy and Physiology 2e, 12.1. https://openstax.org/books/anatomy-and-physiology-2e/pages/12-1-basic-structure-and-function-of-the-nervous-system (7a-afferent)
+- OpenStax Anatomy and Physiology 2e, 12.2. https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue (4c-myelin)
+- OpenStax Anatomy and Physiology 2e, 13.2. https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system (7a-hindbrain, 7a-midbrain, 7a-basal)
+- OpenStax Anatomy and Physiology 2e, 13.4. https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system (7a-afferent)
+- OpenStax Anatomy and Physiology 2e, 14.1. https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception (6a-receptors, 6a-eye-path, 6a-ear-path, 6a-taste)
+- OpenStax Anatomy and Physiology 2e, 14.2. https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing (6a-visual-path, 6a-chiasm, 6a-what-where, 6a-auditory-path, 6a-geniculates, 6a-smell-path)
+- OpenStax Anatomy and Physiology 2e, 15.1. https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system (6c-ans)
+- OpenStax Anatomy and Physiology 2e, 17.6. https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands (6c-chronic)
+- OpenStax Anatomy and Physiology 2e, 20.1. https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels (4b-circuit-blood)
+- OpenStax Anatomy and Physiology 2e, 20.2. https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance (4b-circuit-blood)
+- OpenStax Anatomy and Physiology 2e, 28.2. https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development (7a-prenatal)
+- OpenStax Biology 2e, 17.1. https://openstax.org/books/biology-2e/pages/17-1-biotechnology (5c-size-exclusion, 5c-electro-direction)
+- OpenStax Biology 2e, 19.3. https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution (8c-mating)
+- OpenStax Biology 2e, 2.1. https://openstax.org/books/biology-2e/pages/2-1-atoms-isotopes-ions-and-molecules-the-building-blocks (4e-halogens)
+- OpenStax Biology 2e, 3.2. https://openstax.org/books/biology-2e/pages/3-2-carbohydrates (5d-glycosidic)
+- OpenStax Biology 2e, 3.4. https://openstax.org/books/biology-2e/pages/3-4-proteins (5d-aa-charged, 5d-aa-polar, 5d-aa-nonpolar, 5d-peptide-bond, 5d-motor)
+- OpenStax Biology 2e, 3.5. https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids (5d-nucleotide)
+- OpenStax Biology 2e, 35.5. https://openstax.org/books/biology-2e/pages/35-5-nervous-system-disorders (7a-basal, 7a-alzheimer)
+- OpenStax Biology 2e, 36.3. https://openstax.org/books/biology-2e/pages/36-3-taste-and-smell (6a-smell-path, 6a-pheromones, 8c-animal)
+- OpenStax Biology 2e, 36.5. https://openstax.org/books/biology-2e/pages/36-5-vision (6a-retina-cells)
+- OpenStax Biology 2e, 39.4. https://openstax.org/books/biology-2e/pages/39-4-transport-of-gases-in-human-bodily-fluids (5e-hill)
+- OpenStax Biology 2e, 4.5. https://openstax.org/books/biology-2e/pages/4-5-the-cytoskeleton (5d-motor)
+- OpenStax Biology 2e, 45.5. https://openstax.org/books/biology-2e/pages/45-5-human-population-growth (9b-pyramid)
+- OpenStax Biology 2e, 45.7. https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior (8c-animal, 8c-reciprocal)
+- OpenStax Biology 2e, 6.4. https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate (5e-coupling, 5e-regulation)
+- OpenStax Biology 2e, 6.5. https://openstax.org/books/biology-2e/pages/6-5-enzymes (5e-induced-fit, 5e-regulation, 5e-env-enzyme)
+- OpenStax Biology 2e, 7.1. https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems (4e-oil-rig)
+- OpenStax Biology 2e, 7.4. https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation (5e-cofactors, 5e-redox-carriers)
+- OpenStax Chemistry 2E, 2.2. https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory (4e-isotope)
+- OpenStax Chemistry 2e, 10.1. https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces (5b-imf-order, 5b-h-bond, 5b-branching)
+- OpenStax Chemistry 2e, 10.4. https://openstax.org/books/chemistry-2e/pages/10-4-phase-diagrams (5e-phase-diagram)
+- OpenStax Chemistry 2e, 11.2. https://openstax.org/books/chemistry-2e/pages/11-2-electrolytes (4c-conductivity, 5a-hydration)
+- OpenStax Chemistry 2e, 11.3. https://openstax.org/books/chemistry-2e/pages/11-3-solubility (4b-henry)
+- OpenStax Chemistry 2e, 11.4. https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties (5a-molarity)
+- OpenStax Chemistry 2e, 12.3. https://openstax.org/books/chemistry-2e/pages/12-3-rate-laws (5e-rate-law)
+- OpenStax Chemistry 2e, 12.4. https://openstax.org/books/chemistry-2e/pages/12-4-integrated-rate-laws (5e-rate-law, 5e-first-order)
+- OpenStax Chemistry 2e, 12.5. https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory (5e-arrhenius)
+- OpenStax Chemistry 2e, 12.6. https://openstax.org/books/chemistry-2e/pages/12-6-reaction-mechanisms (5e-rds)
+- OpenStax Chemistry 2e, 12.7. https://openstax.org/books/chemistry-2e/pages/12-7-catalysis (5e-catalyst, 5e-induced-fit)
+- OpenStax Chemistry 2e, 13.2. https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants (5a-ksp)
+- OpenStax Chemistry 2e, 13.3. https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle (5e-catalyst, 5e-le-chatelier)
+- OpenStax Chemistry 2e, 14.1. https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases (5a-ph, 5a-bronsted, 5a-hydration)
+- OpenStax Chemistry 2e, 14.2. https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh (5a-ph, 5a-ph-factor)
+- OpenStax Chemistry 2e, 14.3. https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases (5a-strong, 5a-ka-kb, 5a-weak-ph, 5a-strong-base)
+- OpenStax Chemistry 2e, 14.4. https://openstax.org/books/chemistry-2e/pages/14-4-hydrolysis-of-salts (5a-salts)
+- OpenStax Chemistry 2e, 14.5. https://openstax.org/books/chemistry-2e/pages/14-5-polyprotic-acids (5a-polyprotic)
+- OpenStax Chemistry 2e, 14.6. https://openstax.org/books/chemistry-2e/pages/14-6-buffers (5a-buffer-range)
+- OpenStax Chemistry 2e, 14.7. https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations (5a-hh, 5a-half-eq, 5a-eq-point, 5a-indicator)
+- OpenStax Chemistry 2e, 15.1. https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution (5a-ksp, 5a-ksp-trap, 5a-ion-product, 5a-common-ion)
+- OpenStax Chemistry 2e, 15.2. https://openstax.org/books/chemistry-2e/pages/15-2-lewis-acids-and-bases (5a-bronsted, 5a-complex-ion, 5b-lewis-acid)
+- OpenStax Chemistry 2e, 15.3. https://openstax.org/books/chemistry-2e/pages/15-3-coupled-equilibria (5a-solubility-ph, 5a-complex-ion)
+- OpenStax Chemistry 2e, 16.2. https://openstax.org/books/chemistry-2e/pages/16-2-entropy (5e-entropy)
+- OpenStax Chemistry 2e, 16.3. https://openstax.org/books/chemistry-2e/pages/16-3-the-second-and-third-laws-of-thermodynamics (5e-laws)
+- OpenStax Chemistry 2e, 16.4. https://openstax.org/books/chemistry-2e/pages/16-4-free-energy (5e-gibbs, 5e-gibbs-signs, 5e-dg-k, 5e-dg-q)
+- OpenStax Chemistry 2e, 17.1. https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry (4e-balance-redox)
+- OpenStax Chemistry 2e, 17.2. https://openstax.org/books/chemistry-2e/pages/17-2-galvanic-cells (4c-anode, 4c-cell-signs)
+- OpenStax Chemistry 2e, 17.3. https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials (4c-ecell, 5e-redox-carriers)
+- OpenStax Chemistry 2e, 17.4. https://openstax.org/books/chemistry-2e/pages/17-4-potential-free-energy-and-equilibrium (4c-dg-ecell, 4c-nernst, 4c-concentration-cell, 4c-faraday, 5e-redox-carriers)
+- OpenStax Chemistry 2e, 17.5. https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells (4c-batteries)
+- OpenStax Chemistry 2e, 17.7. https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis (4c-anode, 4c-faraday)
+- OpenStax Chemistry 2e, 18.1. https://openstax.org/books/chemistry-2e/pages/18-1-periodicity (4e-halogens)
+- OpenStax Chemistry 2e, 18.11. https://openstax.org/books/chemistry-2e/pages/18-11-occurrence-preparation-and-properties-of-halogens (4e-halogens)
+- OpenStax Chemistry 2e, 18.12. https://openstax.org/books/chemistry-2e/pages/18-12-occurrence-preparation-and-properties-of-the-noble-gases (4e-groups)
+- OpenStax Chemistry 2e, 19.1. https://openstax.org/books/chemistry-2e/pages/19-1-occurrence-preparation-and-properties-of-transition-metals-and-their-compounds (4e-transition, 4e-oil-rig)
+- OpenStax Chemistry 2e, 19.2. https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals (4e-transition)
+- OpenStax Chemistry 2e, 2.3. https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism (4e-isotope)
+- OpenStax Chemistry 2e, 2.6. https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds (4e-ie2, 4e-groups, 5a-ions)
+- OpenStax Chemistry 2e, 21.1. https://openstax.org/books/chemistry-2e/pages/21-1-nuclear-structure-and-stability (4e-binding)
+- OpenStax Chemistry 2e, 21.3. https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay (4e-decays, 4e-half-life, 4e-semilog)
+- OpenStax Chemistry 2e, 3.1. https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept (4e-moles)
+- OpenStax Chemistry 2e, 3.2. https://openstax.org/books/chemistry-2e/pages/3-2-determining-empirical-and-molecular-formulas (4e-empirical)
+- OpenStax Chemistry 2e, 3.3. https://openstax.org/books/chemistry-2e/pages/3-3-molarity (5a-molarity)
+- OpenStax Chemistry 2e, 4.2. https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions (4e-ox-numbers, 4e-oil-rig, 4e-disproportionation)
+- OpenStax Chemistry 2e, 4.4. https://openstax.org/books/chemistry-2e/pages/4-4-reaction-yields (4e-limiting)
+- OpenStax Chemistry 2e, 4.5. https://openstax.org/books/chemistry-2e/pages/4-5-quantitative-chemical-analysis (5a-titration-calc, 5a-redox-titration)
+- OpenStax Chemistry 2e, 5.3. https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy (5e-hess, 5e-state-function)
+- OpenStax Chemistry 2e, 6.1. https://openstax.org/books/chemistry-2e/pages/6-1-electromagnetic-energy (4e-photoelectric)
+- OpenStax Chemistry 2e, 6.2. https://openstax.org/books/chemistry-2e/pages/6-2-the-bohr-model (4e-ground-excited)
+- OpenStax Chemistry 2e, 6.3. https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory (4e-quantum, 4e-electrons-shell, 4e-heisenberg)
+- OpenStax Chemistry 2e, 6.4. https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations (4e-config-ions, 4e-config-odd)
+- OpenStax Chemistry 2e, 6.5. https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties (4e-zeff, 4e-trends, 4e-ie-dips, 4e-ie2, 4e-ion-size, 4e-electron-affinity)
+- OpenStax Chemistry 2e, 7.2. https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding (4e-trends, 5b-bond-polar)
+- OpenStax Chemistry 2e, 7.3. https://openstax.org/books/chemistry-2e/pages/7-3-lewis-symbols-and-structures (5b-lewis-octet)
+- OpenStax Chemistry 2e, 7.4. https://openstax.org/books/chemistry-2e/pages/7-4-formal-charges-and-resonance (5b-formal-charge, 5b-resonance)
+- OpenStax Chemistry 2e, 7.5. https://openstax.org/books/chemistry-2e/pages/7-5-strengths-of-ionic-and-covalent-bonds (5b-sigma-pi, 5e-hess)
+- OpenStax Chemistry 2e, 7.6. https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity (5b-vsepr, 5b-dipole)
+- OpenStax Chemistry 2e, 8.2. https://openstax.org/books/chemistry-2e/pages/8-2-hybrid-atomic-orbitals (5b-hybrid)
+- OpenStax Chemistry 2e, 8.3. https://openstax.org/books/chemistry-2e/pages/8-3-multiple-bonds (5b-sigma-pi)
+- OpenStax Chemistry 2e, 8.4. https://openstax.org/books/chemistry-2e/pages/8-4-molecular-orbital-theory (4e-paramagnetic)
+- OpenStax Chemistry 2e, 9.2. https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law (4b-ideal-gas, 4b-kelvin-trap, 4b-molar-volume)
+- OpenStax Chemistry 2e, 9.3. https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions (4b-dalton)
+- OpenStax Chemistry 2e, 9.5. https://openstax.org/books/chemistry-2e/pages/9-5-the-kinetic-molecular-theory (4b-kmt)
+- OpenStax Chemistry 2e, 9.6. https://openstax.org/books/chemistry-2e/pages/9-6-non-ideal-gas-behavior (4b-real-gas, 4b-vdw)
+- OpenStax College Physics 2E, 26.2. https://openstax.org/books/college-physics-2e/pages/26-2-vision-correction (4d-diopter)
+- OpenStax College Physics 2e, 11.2. https://openstax.org/books/college-physics-2e/pages/11-2-density (4b-density)
+- OpenStax College Physics 2e, 11.3. https://openstax.org/books/college-physics-2e/pages/11-3-pressure (4b-hydrostatic)
+- OpenStax College Physics 2e, 11.5. https://openstax.org/books/college-physics-2e/pages/11-5-pascals-principle (4b-pascal)
+- OpenStax College Physics 2e, 11.6. https://openstax.org/books/college-physics-2e/pages/11-6-gauge-pressure-absolute-pressure-and-pressure-measurement (4b-gauge)
+- OpenStax College Physics 2e, 11.7. https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle (4b-density, 4b-buoyancy, 4b-floating)
+- OpenStax College Physics 2e, 11.8. https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action (4b-surface-tension)
+- OpenStax College Physics 2e, 12.1. https://openstax.org/books/college-physics-2e/pages/12-1-flow-rate-and-its-relation-to-velocity (4b-continuity, 4b-blood-speed)
+- OpenStax College Physics 2e, 12.2. https://openstax.org/books/college-physics-2e/pages/12-2-bernoullis-equation (4b-bernoulli, 4b-venturi)
+- OpenStax College Physics 2e, 12.4. https://openstax.org/books/college-physics-2e/pages/12-4-viscosity-and-laminar-flow-poiseuilles-law (4b-poiseuille, 4b-turbulence)
+- OpenStax College Physics 2e, 12.5. https://openstax.org/books/college-physics-2e/pages/12-5-the-onset-of-turbulence (4b-turbulence)
+- OpenStax College Physics 2e, 13.1. https://openstax.org/books/college-physics-2e/pages/13-1-temperature (5e-laws)
+- OpenStax College Physics 2e, 13.2. https://openstax.org/books/college-physics-2e/pages/13-2-thermal-expansion-of-solids-and-liquids (5e-expansion)
+- OpenStax College Physics 2e, 13.4. https://openstax.org/books/college-physics-2e/pages/13-4-kinetic-theory-atomic-and-molecular-explanation-of-pressure-and-temperature (4b-kmt)
+- OpenStax College Physics 2e, 14.2. https://openstax.org/books/college-physics-2e/pages/14-2-temperature-change-and-heat-capacity (5e-calorimetry)
+- OpenStax College Physics 2e, 14.3. https://openstax.org/books/college-physics-2e/pages/14-3-phase-change-and-latent-heat (5e-calorimetry)
+- OpenStax College Physics 2e, 14.4. https://openstax.org/books/college-physics-2e/pages/14-4-heat-transfer-methods (5e-heat-transfer)
+- OpenStax College Physics 2e, 15.1. https://openstax.org/books/college-physics-2e/pages/15-1-the-first-law-of-thermodynamics (5e-first-law)
+- OpenStax College Physics 2e, 15.2. https://openstax.org/books/college-physics-2e/pages/15-2-the-first-law-of-thermodynamics-and-some-simple-processes (5e-first-law)
+- OpenStax College Physics 2e, 16.1. https://openstax.org/books/college-physics-2e/pages/16-1-hookes-law-stress-and-strain-revisited (4a-spring)
+- OpenStax College Physics 2e, 16.3. https://openstax.org/books/college-physics-2e/pages/16-3-simple-harmonic-motion-a-special-periodic-motion (4a-wave-speed, 4a-shm)
+- OpenStax College Physics 2e, 16.4. https://openstax.org/books/college-physics-2e/pages/16-4-the-simple-pendulum (4a-shm)
+- OpenStax College Physics 2e, 16.9. https://openstax.org/books/college-physics-2e/pages/16-9-waves (4a-wave-speed)
+- OpenStax College Physics 2e, 17.1. https://openstax.org/books/college-physics-2e/pages/17-1-sound (4a-trans-long)
+- OpenStax College Physics 2e, 17.2. https://openstax.org/books/college-physics-2e/pages/17-2-speed-of-sound-frequency-and-wavelength (4d-sound-speed)
+- OpenStax College Physics 2e, 17.3. https://openstax.org/books/college-physics-2e/pages/17-3-sound-intensity-and-sound-level (4d-decibel, 4d-pitch)
+- OpenStax College Physics 2e, 17.4. https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms (4d-doppler, 4d-shock)
+- OpenStax College Physics 2e, 17.5. https://openstax.org/books/college-physics-2e/pages/17-5-sound-interference-and-resonance-standing-waves-in-air-columns (4d-pipes)
+- OpenStax College Physics 2e, 17.6. https://openstax.org/books/college-physics-2e/pages/17-6-hearing (4d-pitch)
+- OpenStax College Physics 2e, 17.7. https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound (4d-doppler-echo, 4d-echo-depth, 4d-attenuation)
+- OpenStax College Physics 2e, 18.3. https://openstax.org/books/college-physics-2e/pages/18-3-coulombs-law (4c-coulomb)
+- OpenStax College Physics 2e, 18.4. https://openstax.org/books/college-physics-2e/pages/18-4-electric-field-concept-of-a-field-revisited (4c-field)
+- OpenStax College Physics 2e, 18.5. https://openstax.org/books/college-physics-2e/pages/18-5-electric-field-lines-multiple-charges (4c-field-lines)
+- OpenStax College Physics 2e, 18.7. https://openstax.org/books/college-physics-2e/pages/18-7-conductors-and-electric-fields-in-static-equilibrium (4c-field-lines)
+- OpenStax College Physics 2e, 19.1. https://openstax.org/books/college-physics-2e/pages/19-1-electric-potential-energy-potential-difference (4a-conservative, 4c-potential)
+- OpenStax College Physics 2e, 19.2. https://openstax.org/books/college-physics-2e/pages/19-2-electric-potential-in-a-uniform-electric-field (4c-field, 4c-uniform-field)
+- OpenStax College Physics 2e, 19.3. https://openstax.org/books/college-physics-2e/pages/19-3-electrical-potential-due-to-a-point-charge (4c-potential)
+- OpenStax College Physics 2e, 19.5. https://openstax.org/books/college-physics-2e/pages/19-5-capacitors-and-dielectrics (4c-uniform-field, 4c-capacitor)
+- OpenStax College Physics 2e, 19.6. https://openstax.org/books/college-physics-2e/pages/19-6-capacitors-in-series-and-parallel (4c-c-series)
+- OpenStax College Physics 2e, 19.7. https://openstax.org/books/college-physics-2e/pages/19-7-energy-stored-in-capacitors (4c-cap-energy)
+- OpenStax College Physics 2e, 2.3. https://openstax.org/books/college-physics-2e/pages/2-3-time-velocity-and-speed (4a-avg-velocity)
+- OpenStax College Physics 2e, 2.5. https://openstax.org/books/college-physics-2e/pages/2-5-motion-equations-for-constant-acceleration-in-one-dimension (4a-kinematics, 4a-v-squared)
+- OpenStax College Physics 2e, 20.1. https://openstax.org/books/college-physics-2e/pages/20-1-current (4c-current)
+- OpenStax College Physics 2e, 20.2. https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits (4c-ohm)
+- OpenStax College Physics 2e, 20.3. https://openstax.org/books/college-physics-2e/pages/20-3-resistance-and-resistivity (4c-resistivity)
+- OpenStax College Physics 2e, 20.4. https://openstax.org/books/college-physics-2e/pages/20-4-electric-power-and-energy (4c-ohm)
+- OpenStax College Physics 2e, 21.1. https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel (4c-r-series)
+- OpenStax College Physics 2e, 21.2. https://openstax.org/books/college-physics-2e/pages/21-2-electromotive-force-terminal-voltage (4c-emf)
+- OpenStax College Physics 2e, 21.4. https://openstax.org/books/college-physics-2e/pages/21-4-dc-voltmeters-and-ammeters (4c-meters)
+- OpenStax College Physics 2e, 22.4. https://openstax.org/books/college-physics-2e/pages/22-4-magnetic-field-strength-force-on-a-moving-charge-in-a-magnetic-field (4c-lorentz)
+- OpenStax College Physics 2e, 22.5. https://openstax.org/books/college-physics-2e/pages/22-5-force-on-a-moving-charge-in-a-magnetic-field-examples-and-applications (4c-lorentz, 4e-mass-spec, 4c-magnetic-path)
+- OpenStax College Physics 2e, 24.3. https://openstax.org/books/college-physics-2e/pages/24-3-the-electromagnetic-spectrum (4d-em-order, 4d-em-wave)
+- OpenStax College Physics 2e, 25.3. https://openstax.org/books/college-physics-2e/pages/25-3-the-law-of-refraction (4d-snell)
+- OpenStax College Physics 2e, 25.4. https://openstax.org/books/college-physics-2e/pages/25-4-total-internal-reflection (4d-tir)
+- OpenStax College Physics 2e, 25.6. https://openstax.org/books/college-physics-2e/pages/25-6-image-formation-by-lenses (4d-thin-lens, 4d-lens-signs, 4d-diopter)
+- OpenStax College Physics 2e, 25.7. https://openstax.org/books/college-physics-2e/pages/25-7-image-formation-by-mirrors (4d-thin-lens, 4d-mirrors)
+- OpenStax College Physics 2e, 26.1. https://openstax.org/books/college-physics-2e/pages/26-1-physics-of-the-eye (4d-eye)
+- OpenStax College Physics 2e, 26.2. https://openstax.org/books/college-physics-2e/pages/26-2-vision-correction (4d-eye)
+- OpenStax College Physics 2e, 26.4. https://openstax.org/books/college-physics-2e/pages/26-4-microscopes (4d-two-lenses)
+- OpenStax College Physics 2e, 26.6. https://openstax.org/books/college-physics-2e/pages/26-6-aberrations (4d-aberration)
+- OpenStax College Physics 2e, 27.1. https://openstax.org/books/college-physics-2e/pages/27-1-the-wave-aspect-of-light-interference (4d-medium-change)
+- OpenStax College Physics 2e, 27.3. https://openstax.org/books/college-physics-2e/pages/27-3-youngs-double-slit-experiment (4d-double-slit)
+- OpenStax College Physics 2e, 27.4. https://openstax.org/books/college-physics-2e/pages/27-4-multiple-slit-diffraction (4d-double-slit)
+- OpenStax College Physics 2e, 27.5. https://openstax.org/books/college-physics-2e/pages/27-5-single-slit-diffraction (4d-single-slit)
+- OpenStax College Physics 2e, 27.7. https://openstax.org/books/college-physics-2e/pages/27-7-thin-film-interference (4d-thin-film)
+- OpenStax College Physics 2e, 27.8. https://openstax.org/books/college-physics-2e/pages/27-8-polarization (4a-trans-long, 4d-polarization, 4d-em-wave)
+- OpenStax College Physics 2e, 29.2. https://openstax.org/books/college-physics-2e/pages/29-2-the-photoelectric-effect (4e-photoelectric)
+- OpenStax College Physics 2e, 29.3. https://openstax.org/books/college-physics-2e/pages/29-3-photon-energies-and-the-electromagnetic-spectrum (4d-photon)
+- OpenStax College Physics 2e, 3.3. https://openstax.org/books/college-physics-2e/pages/3-3-vector-addition-and-subtraction-analytical-methods (4a-components, 4a-vector-add)
+- OpenStax College Physics 2e, 30.3. https://openstax.org/books/college-physics-2e/pages/30-3-bohrs-theory-of-the-hydrogen-atom (4e-bohr)
+- OpenStax College Physics 2e, 31.5. https://openstax.org/books/college-physics-2e/pages/31-5-half-life-and-activity (4e-half-life)
+- OpenStax College Physics 2e, 4.2. https://openstax.org/books/college-physics-2e/pages/4-2-newtons-first-law-of-motion-inertia (4a-inertia)
+- OpenStax College Physics 2e, 4.3. https://openstax.org/books/college-physics-2e/pages/4-3-newtons-second-law-of-motion-concept-of-a-system (4a-newton-2)
+- OpenStax College Physics 2e, 4.4. https://openstax.org/books/college-physics-2e/pages/4-4-newtons-third-law-of-motion-symmetry-in-forces (4a-newton-3-trap)
+- OpenStax College Physics 2e, 4.5. https://openstax.org/books/college-physics-2e/pages/4-5-normal-tension-and-other-examples-of-forces (4a-incline)
+- OpenStax College Physics 2e, 5.1. https://openstax.org/books/college-physics-2e/pages/5-1-friction (4a-friction)
+- OpenStax College Physics 2e, 7.1. https://openstax.org/books/college-physics-2e/pages/7-1-work-the-scientific-definition (4a-work)
+- OpenStax College Physics 2e, 7.2. https://openstax.org/books/college-physics-2e/pages/7-2-kinetic-energy-and-the-work-energy-theorem (4a-work-ke, 4a-ke-double)
+- OpenStax College Physics 2e, 7.4. https://openstax.org/books/college-physics-2e/pages/7-4-conservative-forces-and-potential-energy (4a-spring, 4a-conservative)
+- OpenStax College Physics 2e, 7.5. https://openstax.org/books/college-physics-2e/pages/7-5-nonconservative-forces (4a-conservative)
+- OpenStax College Physics 2e, 7.7. https://openstax.org/books/college-physics-2e/pages/7-7-power (4a-power)
+- OpenStax College Physics 2e, 8.1. https://openstax.org/books/college-physics-2e/pages/8-1-linear-momentum-and-force (4a-ke-double)
+- OpenStax College Physics 2e, 9.1. https://openstax.org/books/college-physics-2e/pages/9-1-the-first-condition-for-equilibrium (4a-equilibrium)
+- OpenStax College Physics 2e, 9.2. https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium (4a-torque, 4a-equilibrium)
+- OpenStax College Physics 2e, 9.5. https://openstax.org/books/college-physics-2e/pages/9-5-simple-machines (4a-mech-adv)
+- OpenStax Fundamentals of Nursing 3.3, Barriers to Healthcare Access. https://openstax.org/books/fundamentals-nursing/pages/3-3-barriers-to-healthcare-access (10a-care-barriers)
+- OpenStax Fundamentals of Nursing, 3.1. https://openstax.org/books/fundamentals-nursing/pages/3-1-levels-of-care (9a-delivery)
+- OpenStax Introduction to Behavioral Neuroscience, 10.3. https://openstax.org/books/introduction-behavioral-neuroscience/pages/10-3-our-brain-gets-involved-responsibilities-of-upper-motor-systems (7a-stem)
+- OpenStax Introduction to Behavioral Neuroscience, 12.2. https://openstax.org/books/introduction-behavioral-neuroscience/pages/12-2-neural-mechanisms-and-circuitry-of-the-stress-response (6c-hpa, 6c-fast-slow, 6c-chronic)
+- OpenStax Introduction to Behavioral Neuroscience, 13.3. https://openstax.org/books/introduction-behavioral-neuroscience/pages/13-3-what-is-the-contribution-of-brain-structures-in-emotional-states (6c-prefrontal)
+- OpenStax Introduction to Behavioral Neuroscience, 13.4. https://openstax.org/books/introduction-behavioral-neuroscience/pages/13-4-mood-and-emotional-disorders-associated-with-depression (7a-monoamine)
+- OpenStax Introduction to Behavioral Neuroscience, 18.4. https://openstax.org/books/introduction-behavioral-neuroscience/pages/18-4-synaptic-mechanisms-of-long-term-memory (6b-ltp)
+- OpenStax Introduction to Behavioral Neuroscience, 6.4. https://openstax.org/books/introduction-behavioral-neuroscience/pages/6-4-the-thalamus-and-primary-visual-cortex (6a-chiasm)
+- OpenStax Introduction to Behavioral Neuroscience, 6.6. https://openstax.org/books/introduction-behavioral-neuroscience/pages/6-6-unsolved-questions-in-visual-perception (6a-parallel)
+- OpenStax Introduction to Behavioral Neuroscience, 7.2. https://openstax.org/books/introduction-behavioral-neuroscience/pages/7-2-how-does-acoustic-information-enter-the-brain (6a-hair-cells)
+- OpenStax Introduction to Behavioral Neuroscience, 8.2. https://openstax.org/books/introduction-behavioral-neuroscience/pages/8-2-the-gustatory-system (6a-taste)
+- OpenStax Introduction to Sociology 3e, 1.1. https://openstax.org/books/introduction-sociology-3e/pages/1-1-what-is-sociology (9a-institution)
+- OpenStax Introduction to Sociology 3e, 1.3. https://openstax.org/books/introduction-sociology-3e/pages/1-3-theoretical-perspectives-in-sociology (9a-micro, 9a-functionalism, 9a-manifest, 9a-conflict, 9a-interactionism, 9a-constructionism, 9a-feminist)
+- OpenStax Introduction to Sociology 3e, 10.1. https://openstax.org/books/introduction-sociology-3e/pages/10-1-global-stratification-and-classification (9b-world-systems, 9b-global-unrest, 10a-global-ineq)
+- OpenStax Introduction to Sociology 3e, 10.3. https://openstax.org/books/introduction-sociology-3e/pages/10-3-theoretical-perspectives-on-global-stratification (9b-world-systems)
+- OpenStax Introduction to Sociology 3e, 11.1. https://openstax.org/books/introduction-sociology-3e/pages/11-1-racial-ethnic-and-minority-groups (9b-race)
+- OpenStax Introduction to Sociology 3e, 11.2. https://openstax.org/books/introduction-sociology-3e/pages/11-2-theoretical-perspectives-on-race-and-ethnicity (8b-power, 10a-intersection)
+- OpenStax Introduction to Sociology 3e, 11.3. https://openstax.org/books/introduction-sociology-3e/pages/11-3-prejudice-discrimination-and-racism (8c-individual-inst, 8c-prejudice-disc, 8c-disc-power, 10a-segregation, 10a-ppp)
+- OpenStax Introduction to Sociology 3e, 11.4. https://openstax.org/books/introduction-sociology-3e/pages/11-4-intergroup-relationships (9a-assimilation)
+- OpenStax Introduction to Sociology 3e, 11.5. https://openstax.org/books/introduction-sociology-3e/pages/11-5-race-and-ethnicity-in-the-united-states (9b-immigration)
+- OpenStax Introduction to Sociology 3e, 12.1. https://openstax.org/books/introduction-sociology-3e/pages/12-1-sex-gender-identity-and-expression (9b-sex-gender, 9b-gender-construct, 9b-orientation)
+- OpenStax Introduction to Sociology 3e, 12.2. https://openstax.org/books/introduction-sociology-3e/pages/12-2-gender-and-gender-inequality (9b-gender-seg)
+- OpenStax Introduction to Sociology 3e, 13.1. https://openstax.org/books/introduction-sociology-3e/pages/13-1-who-are-the-elderly-aging-in-society (10a-gender-health)
+- OpenStax Introduction to Sociology 3e, 13.2. https://openstax.org/books/introduction-sociology-3e/pages/13-2-the-process-of-aging (9b-life-course)
+- OpenStax Introduction to Sociology 3e, 13.3. https://openstax.org/books/introduction-sociology-3e/pages/13-3-challenges-facing-the-elderly (9a-violence, 9b-ageism)
+- OpenStax Introduction to Sociology 3e, 13.4. https://openstax.org/books/introduction-sociology-3e/pages/13-4-theoretical-perspectives-on-aging (9a-exchange, 9b-aging-theories)
+- OpenStax Introduction to Sociology 3e, 14.3. https://openstax.org/books/introduction-sociology-3e/pages/14-3-challenges-families-face (9a-violence)
+- OpenStax Introduction to Sociology 3e, 15.1. https://openstax.org/books/introduction-sociology-3e/pages/15-1-the-sociological-approach-to-religion (9a-religion-types)
+- OpenStax Introduction to Sociology 3e, 15.3. https://openstax.org/books/introduction-sociology-3e/pages/15-3-religion-in-the-united-states (9a-secular)
+- OpenStax Introduction to Sociology 3e, 16.1. https://openstax.org/books/introduction-sociology-3e/pages/16-1-education-around-the-world (9a-diffusion)
+- OpenStax Introduction to Sociology 3e, 16.2. https://openstax.org/books/introduction-sociology-3e/pages/16-2-theoretical-perspectives-on-education (9a-hidden, 9a-expectancy, 9a-ed-strat, 10a-capital, 10a-reproduction)
+- OpenStax Introduction to Sociology 3e, 17.1. https://openstax.org/books/introduction-sociology-3e/pages/17-1-power-and-authority (9a-authority, 10a-ppp)
+- OpenStax Introduction to Sociology 3e, 17.3. https://openstax.org/books/introduction-sociology-3e/pages/17-3-politics-in-the-united-states (9a-politics)
+- OpenStax Introduction to Sociology 3e, 18.1. https://openstax.org/books/introduction-sociology-3e/pages/18-1-economic-systems (9a-economy, 9b-globalization)
+- OpenStax Introduction to Sociology 3e, 18.2. https://openstax.org/books/introduction-sociology-3e/pages/18-2-globalization-and-the-economy (9b-globalization, 9b-global-unrest)
+- OpenStax Introduction to Sociology 3e, 18.3. https://openstax.org/books/introduction-sociology-3e/pages/18-3-work-in-the-united-states (10a-capital)
+- OpenStax Introduction to Sociology 3e, 19.2. https://openstax.org/books/introduction-sociology-3e/pages/19-2-global-health (10a-global-ineq, 10a-care-barriers)
+- OpenStax Introduction to Sociology 3e, 19.3. https://openstax.org/books/introduction-sociology-3e/pages/19-3-health-in-the-united-states (10a-disparity, 10a-gender-health)
+- OpenStax Introduction to Sociology 3e, 19.5. https://openstax.org/books/introduction-sociology-3e/pages/19-5-theoretical-perspectives-on-health-and-medicine (9a-medicalization, 9a-sick-role)
+- OpenStax Introduction to Sociology 3e, 20.1. https://openstax.org/books/introduction-sociology-3e/pages/20-1-demography-and-population (9b-malthus, 9b-transition, 9b-transition-stages, 9b-pyramid)
+- OpenStax Introduction to Sociology 3e, 20.2. https://openstax.org/books/introduction-sociology-3e/pages/20-2-urbanization (9b-urbanization, 9b-suburban)
+- OpenStax Introduction to Sociology 3e, 20.3. https://openstax.org/books/introduction-sociology-3e/pages/20-3-the-environment-and-society (10a-environment)
+- OpenStax Introduction to Sociology 3e, 21.1. https://openstax.org/books/introduction-sociology-3e/pages/21-1-collective-behavior (7b-collective)
+- OpenStax Introduction to Sociology 3e, 21.2. https://openstax.org/books/introduction-sociology-3e/pages/21-2-social-movements (9b-resource, 9b-movements)
+- OpenStax Introduction to Sociology 3e, 3.1. https://openstax.org/books/introduction-sociology-3e/pages/3-1-what-is-culture (8b-ethno, 9a-material, 9a-lag)
+- OpenStax Introduction to Sociology 3e, 3.2. https://openstax.org/books/introduction-sociology-3e/pages/3-2-elements-of-culture (7b-norms, 9a-culture-elements, 9a-values)
+- OpenStax Introduction to Sociology 3e, 3.3. https://openstax.org/books/introduction-sociology-3e/pages/3-3-high-low-pop-sub-counter-culture-and-cultural-change (9a-lag, 9a-subculture, 9a-mass-media, 9a-diffusion)
+- OpenStax Introduction to Sociology 3e, 4.2. https://openstax.org/books/introduction-sociology-3e/pages/4-2-theoretical-perspectives-on-society (7b-anomie, 9a-labor, 10a-conscious)
+- OpenStax Introduction to Sociology 3e, 4.3. https://openstax.org/books/introduction-sociology-3e/pages/4-3-social-constructions-of-reality (8a-looking-glass, 8c-role-conflict, 8c-impression, 8c-stage, 9a-constructionism)
+- OpenStax Introduction to Sociology 3e, 5.1. https://openstax.org/books/introduction-sociology-3e/pages/5-1-theories-of-self-development (8a-kohlberg, 8a-gilligan, 8a-looking-glass, 8a-mead-stages)
+- OpenStax Introduction to Sociology 3e, 5.2. https://openstax.org/books/introduction-sociology-3e/pages/5-2-why-socialization-matters (7b-socialization)
+- OpenStax Introduction to Sociology 3e, 5.3. https://openstax.org/books/introduction-sociology-3e/pages/5-3-agents-of-socialization (7b-agents)
+- OpenStax Introduction to Sociology 3e, 5.4. https://openstax.org/books/introduction-sociology-3e/pages/5-4-socialization-across-the-life-course (7b-resocialization)
+- OpenStax Introduction to Sociology 3e, 6.1. https://openstax.org/books/introduction-sociology-3e/pages/6-1-types-of-groups (8a-reference, 8c-groups, 8c-ingroup)
+- OpenStax Introduction to Sociology 3e, 6.2. https://openstax.org/books/introduction-sociology-3e/pages/6-2-group-size-and-structure (8c-size)
+- OpenStax Introduction to Sociology 3e, 6.3. https://openstax.org/books/introduction-sociology-3e/pages/6-3-formal-organizations (8c-organizations, 8c-bureaucracy, 8c-oligarchy, 8c-mcdonald)
+- OpenStax Introduction to Sociology 3e, 7.1. https://openstax.org/books/introduction-sociology-3e/pages/7-1-deviance-and-control (7b-social-control, 7b-sanctions, 7b-deviance-relative)
+- OpenStax Introduction to Sociology 3e, 7.2. https://openstax.org/books/introduction-sociology-3e/pages/7-2-theoretical-perspectives-on-deviance-and-crime (7b-strain, 7b-differential, 7b-lemert)
+- OpenStax Introduction to Sociology 3e, 9.1. https://openstax.org/books/introduction-sociology-3e/pages/9-1-what-is-social-stratification (10a-merit, 10a-caste)
+- OpenStax Introduction to Sociology 3e, 9.2. https://openstax.org/books/introduction-sociology-3e/pages/9-2-social-stratification-and-mobility-in-the-united-states (10a-mobility, 10a-poverty)
+- OpenStax Introduction to Sociology 3e, chapter 1 key terms. https://openstax.org/books/introduction-sociology-3e/pages/1-key-terms (9a-institution)
+- OpenStax Introduction to Sociology 3e, chapter 12 key terms. https://openstax.org/books/introduction-sociology-3e/pages/12-key-terms (9b-gender-construct)
+- OpenStax Introduction to Sociology 3e, chapter 14 key terms. https://openstax.org/books/introduction-sociology-3e/pages/14-key-terms (9a-family-forms, 9a-marriage)
+- OpenStax Introduction to Sociology 3e, chapter 17 key terms. https://openstax.org/books/introduction-sociology-3e/pages/17-key-terms (9a-politics)
+- OpenStax Introduction to Sociology 3e, chapter 18 key terms. https://openstax.org/books/introduction-sociology-3e/pages/18-key-terms (9a-economy)
+- OpenStax Introduction to Sociology 3e, chapter 19 key terms. https://openstax.org/books/introduction-sociology-3e/pages/19-key-terms (9a-medicalization, 9a-epidemiology)
+- OpenStax Introduction to Sociology 3e, chapter 21 key terms. https://openstax.org/books/introduction-sociology-3e/pages/21-key-terms (9a-secular)
+- OpenStax Introduction to Sociology 3e, chapter 4 key terms. https://openstax.org/books/introduction-sociology-3e/pages/4-key-terms (7b-anomie, 8c-status, 8c-role-conflict)
+- OpenStax Introduction to Sociology 3e, chapter 5 key terms. https://openstax.org/books/introduction-sociology-3e/pages/5-key-terms (7b-socialization, 7b-resocialization)
+- OpenStax Introduction to Sociology 3e, chapter 6 key terms. https://openstax.org/books/introduction-sociology-3e/pages/6-key-terms (8c-ingroup)
+- OpenStax Introduction to Sociology 3e, chapter 7 key terms. https://openstax.org/books/introduction-sociology-3e/pages/7-key-terms (8c-status)
+- OpenStax Introduction to Sociology 3e, chapter 9 key terms. https://openstax.org/books/introduction-sociology-3e/pages/9-key-terms (10a-mobility, 10a-poverty)
+- OpenStax Medical-Surgical Nursing 8.5, Psychological Response (LibreTexts copy). https://med.libretexts.org/Bookshelves/Nursing/Medical-Surgical_Nursing_(OpenStax)/08:_Stress_and_Stress-Related_Disorders/8.05:_Psychological_Response (6c-stress-behavior)
+- OpenStax Microbiology, 9.2. https://openstax.org/books/microbiology/pages/9-2-oxygen-requirements-for-microbial-growth (4e-disproportionation)
+- OpenStax Organic Chemistry, 11.2. https://openstax.org/books/organic-chemistry/pages/11-2-the-sn2-reaction (5d-sn1-sn2)
+- OpenStax Organic Chemistry, 11.3. https://openstax.org/books/organic-chemistry/pages/11-3-characteristics-of-the-sn2-reaction (5d-sn1-sn2)
+- OpenStax Organic Chemistry, 11.4. https://openstax.org/books/organic-chemistry/pages/11-4-the-sn1-reaction (5d-sn1-sn2)
+- OpenStax Organic Chemistry, 11.5. https://openstax.org/books/organic-chemistry/pages/11-5-characteristics-of-the-sn1-reaction (5d-sn1-sn2)
+- OpenStax Organic Chemistry, 12.1. https://openstax.org/books/organic-chemistry/pages/12-1-mass-spectrometry-of-small-molecules-magnetic-sector-instruments (4e-mass-spec)
+- OpenStax Organic Chemistry, 12.7. https://openstax.org/books/organic-chemistry/pages/12-7-interpreting-infrared-spectra (4d-ir-peaks)
+- OpenStax Organic Chemistry, 13.4. https://openstax.org/books/organic-chemistry/pages/13-4-chemical-shifts-in-1h-nmr-spectroscopy (4d-nmr-shift)
+- OpenStax Organic Chemistry, 13.5. https://openstax.org/books/organic-chemistry/pages/13-5-integration-of-1h-nmr-absorptions-proton-counting (4d-nmr-signals)
+- OpenStax Organic Chemistry, 13.6. https://openstax.org/books/organic-chemistry/pages/13-6-spin-spin-splitting-in-1h-nmr-spectra (4d-nmr-signals)
+- OpenStax Organic Chemistry, 14.3. https://openstax.org/books/organic-chemistry/pages/14-3-kinetic-versus-thermodynamic-control-of-reactions (5e-kin-thermo)
+- OpenStax Organic Chemistry, 14.7. https://openstax.org/books/organic-chemistry/pages/14-7-ultraviolet-spectroscopy (4d-beer)
+- OpenStax Organic Chemistry, 14.8. https://openstax.org/books/organic-chemistry/pages/14-8-interpreting-ultraviolet-spectra-the-effect-of-conjugation (4d-uv-vis)
+- OpenStax Organic Chemistry, 14.9. https://openstax.org/books/organic-chemistry/pages/14-9-conjugation-color-and-the-chemistry-of-vision (4d-uv-vis, 4d-complement)
+- OpenStax Organic Chemistry, 17.10. https://openstax.org/books/organic-chemistry/pages/17-10-reactions-of-phenols (5d-phenol)
+- OpenStax Organic Chemistry, 17.2. https://openstax.org/books/organic-chemistry/pages/17-2-properties-of-alcohols-and-phenols (5d-phenol)
+- OpenStax Organic Chemistry, 17.4. https://openstax.org/books/organic-chemistry/pages/17-4-alcohols-from-carbonyl-compounds-reduction (5d-hydrides)
+- OpenStax Organic Chemistry, 17.6. https://openstax.org/books/organic-chemistry/pages/17-6-reactions-of-alcohols (5d-tosylate)
+- OpenStax Organic Chemistry, 17.7. https://openstax.org/books/organic-chemistry/pages/17-7-oxidation-of-alcohols (5d-alcohol-ox)
+- OpenStax Organic Chemistry, 17.8. https://openstax.org/books/organic-chemistry/pages/17-8-protection-of-alcohols (5d-protect-alcohol)
+- OpenStax Organic Chemistry, 18.7. https://openstax.org/books/organic-chemistry/pages/18-7-thiols-and-sulfides (5d-disulfide)
+- OpenStax Organic Chemistry, 19.10. https://openstax.org/books/organic-chemistry/pages/19-10-nucleophilic-addition-of-alcohols-acetal-formation (5d-acetal)
+- OpenStax Organic Chemistry, 19.4. https://openstax.org/books/organic-chemistry/pages/19-4-nucleophilic-addition-reactions-of-aldehydes-and-ketones (5d-co-reactivity)
+- OpenStax Organic Chemistry, 19.6. https://openstax.org/books/organic-chemistry/pages/19-6-nucleophilic-addition-of-hcn-cyanohydrin-formation (5d-cyanohydrin)
+- OpenStax Organic Chemistry, 19.8. https://openstax.org/books/organic-chemistry/pages/19-8-nucleophilic-addition-of-amines-imine-and-enamine-formation (5d-imine)
+- OpenStax Organic Chemistry, 2.11. https://openstax.org/books/organic-chemistry/pages/2-11-acids-and-bases-the-lewis-definition (5b-lewis-acid)
+- OpenStax Organic Chemistry, 2.12. https://openstax.org/books/organic-chemistry/pages/2-12-noncovalent-interactions-between-molecules (5b-imf-order, 5b-h-bond)
+- OpenStax Organic Chemistry, 20.2. https://openstax.org/books/organic-chemistry/pages/20-2-structure-and-properties-of-carboxylic-acids (5b-resonance)
+- OpenStax Organic Chemistry, 20.3. https://openstax.org/books/organic-chemistry/pages/20-3-biological-acids-and-the-henderson-hasselbalch-equation (5a-hh, 5a-charge-form)
+- OpenStax Organic Chemistry, 21.2. https://openstax.org/books/organic-chemistry/pages/21-2-nucleophilic-acyl-substitution-reactions (5d-acid-derivs, 5d-acyl-sub, 5d-acyl-steric)
+- OpenStax Organic Chemistry, 21.3. https://openstax.org/books/organic-chemistry/pages/21-3-reactions-of-carboxylic-acids (5d-esterification, 5e-cofactors)
+- OpenStax Organic Chemistry, 21.6. https://openstax.org/books/organic-chemistry/pages/21-6-chemistry-of-esters (5d-saponification, 5d-esterification)
+- OpenStax Organic Chemistry, 21.7. https://openstax.org/books/organic-chemistry/pages/21-7-chemistry-of-amides (5d-hydrides, 5d-amide-hydrolysis)
+- OpenStax Organic Chemistry, 22.1. https://openstax.org/books/organic-chemistry/pages/22-1-keto-enol-tautomerism (5d-keto-enol)
+- OpenStax Organic Chemistry, 22.4. https://openstax.org/books/organic-chemistry/pages/22-4-alpha-bromination-of-carboxylic-acids (5d-alpha-bromo)
+- OpenStax Organic Chemistry, 22.5. https://openstax.org/books/organic-chemistry/pages/22-5-acidity-of-alpha-hydrogen-atoms-enolate-ion-formation (5d-alpha-h)
+- OpenStax Organic Chemistry, 22.7. https://openstax.org/books/organic-chemistry/pages/22-7-alkylation-of-enolate-ions (5d-decarboxylation)
+- OpenStax Organic Chemistry, 23.1. https://openstax.org/books/organic-chemistry/pages/23-1-carbonyl-condensations-the-aldol-reaction (5d-aldol)
+- OpenStax Organic Chemistry, 23.3. https://openstax.org/books/organic-chemistry/pages/23-3-dehydration-of-aldol-products-synthesis-of-enones (5d-aldol)
+- OpenStax Organic Chemistry, 24.3. https://openstax.org/books/organic-chemistry/pages/24-3-basicity-of-amines (5b-hybrid-trap)
+- OpenStax Organic Chemistry, 24.9. https://openstax.org/books/organic-chemistry/pages/24-9-heterocyclic-amines (5d-heterocycles)
+- OpenStax Organic Chemistry, 25.3. https://openstax.org/books/organic-chemistry/pages/25-3-d-l-sugars (5b-rotation-trap, 5d-d-sugar)
+- OpenStax Organic Chemistry, 25.5. https://openstax.org/books/organic-chemistry/pages/25-5-cyclic-structures-of-monosaccharides-anomers (5d-epimer-anomer, 5d-mutarotation)
+- OpenStax Organic Chemistry, 25.6. https://openstax.org/books/organic-chemistry/pages/25-6-reactions-of-monosaccharides (5d-sugar-tautomer)
+- OpenStax Organic Chemistry, 25.8. https://openstax.org/books/organic-chemistry/pages/25-8-disaccharides (5d-reducing-sugar)
+- OpenStax Organic Chemistry, 25.9. https://openstax.org/books/organic-chemistry/pages/25-9-polysaccharides-and-their-synthesis (5d-glycosidic)
+- OpenStax Organic Chemistry, 26.1. https://openstax.org/books/organic-chemistry/pages/26-1-structures-of-amino-acids (5d-aa-charged, 5d-aa-odd, 5d-aa-pka, 5d-zwitterion)
+- OpenStax Organic Chemistry, 26.10. https://openstax.org/books/organic-chemistry/pages/26-10-enzymes-and-coenzymes (5e-enzyme-classes, 5e-induced-fit, 5e-cofactors)
+- OpenStax Organic Chemistry, 26.2. https://openstax.org/books/organic-chemistry/pages/26-2-amino-acids-and-the-henderson-hasselbalch-equation-isoelectric-points (5d-pi)
+- OpenStax Organic Chemistry, 26.4. https://openstax.org/books/organic-chemistry/pages/26-4-peptides-and-proteins (5b-hybrid-trap, 5d-peptide-bond, 5d-disulfide)
+- OpenStax Organic Chemistry, 26.9. https://openstax.org/books/organic-chemistry/pages/26-9-protein-structure (5d-levels, 5d-denaturation)
+- OpenStax Organic Chemistry, 27.1. https://openstax.org/books/organic-chemistry/pages/27-1-waxes-fats-and-oils (5d-lipid-types)
+- OpenStax Organic Chemistry, 27.2. https://openstax.org/books/organic-chemistry/pages/27-2-soap (5d-saponification)
+- OpenStax Organic Chemistry, 27.3. https://openstax.org/books/organic-chemistry/pages/27-3-phospholipids (5d-lipid-types)
+- OpenStax Organic Chemistry, 27.4. https://openstax.org/books/organic-chemistry/pages/27-4-prostaglandins-and-other-eicosanoids (5d-signals-lipid)
+- OpenStax Organic Chemistry, 27.6. https://openstax.org/books/organic-chemistry/pages/27-6-steroids (5d-signals-lipid)
+- OpenStax Organic Chemistry, 28.2. https://openstax.org/books/organic-chemistry/pages/28-2-base-pairing-in-dna (5d-dna-bonds)
+- OpenStax Organic Chemistry, 29.9. https://openstax.org/books/organic-chemistry/pages/29-9-catabolism-of-proteins-deamination (5e-cofactors)
+- OpenStax Organic Chemistry, 3.5. https://openstax.org/books/organic-chemistry/pages/3-5-properties-of-alkanes (5b-branching)
+- OpenStax Organic Chemistry, 3.7. https://openstax.org/books/organic-chemistry/pages/3-7-conformations-of-other-alkanes (5b-conformers)
+- OpenStax Organic Chemistry, 4.7. https://openstax.org/books/organic-chemistry/pages/4-7-conformations-of-monosubstituted-cyclohexanes (5b-conformers)
+- OpenStax Organic Chemistry, 5.3. https://openstax.org/books/organic-chemistry/pages/5-3-optical-activity (5b-enantiomer-props, 5b-specific-rotation)
+- OpenStax Organic Chemistry, 5.5. https://openstax.org/books/organic-chemistry/pages/5-5-sequence-rules-for-specifying-configuration (5b-rs, 5b-rotation-trap)
+- OpenStax Organic Chemistry, 5.6. https://openstax.org/books/organic-chemistry/pages/5-6-diastereomers (5b-stereo-count)
+- OpenStax Organic Chemistry, 5.7. https://openstax.org/books/organic-chemistry/pages/5-7-meso-compounds (5b-enantiomer-props, 5b-stereo-count, 5b-racemic)
+- OpenStax Organic Chemistry, 5.8. https://openstax.org/books/organic-chemistry/pages/5-8-racemic-mixtures-and-the-resolution-of-enantiomers (5b-enantiomer-props, 5b-racemic, 5c-resolution)
+- OpenStax Organic Chemistry, 5.9. https://openstax.org/books/organic-chemistry/pages/5-9-a-review-of-isomerism (5b-isomer-tree)
+- OpenStax Organic Chemistry, 6.10. https://openstax.org/books/organic-chemistry/pages/6-10-describing-a-reaction-intermediates (5e-transition)
+- OpenStax Organic Chemistry, 6.9. https://openstax.org/books/organic-chemistry/pages/6-9-describing-a-reaction-energy-diagrams-and-transition-states (5e-transition)
+- OpenStax Organic Chemistry, 7.5. https://openstax.org/books/organic-chemistry/pages/7-5-alkene-stereochemistry-and-the-e-z-designation (5b-ez)
+- OpenStax Physics, 15.1. https://openstax.org/books/physics/pages/15-1-the-electromagnetic-spectrum (4d-em-order, 4d-em-wave)
+- OpenStax Physics, 9.3. https://openstax.org/books/physics/pages/9-3-simple-machines (4a-mech-adv)
+- OpenStax Psychology 2e, 1.2. https://openstax.org/books/psychology-2e/pages/1-2-history-of-psychology (7a-adaptive-trait)
+- OpenStax Psychology 2e, 10.1. https://openstax.org/books/psychology-2e/pages/10-1-motivation (6c-yerkes, 7a-arousal, 7a-drive, 7a-instinct, 7a-incentive, 7a-maslow)
+- OpenStax Psychology 2e, 10.3. https://openstax.org/books/psychology-2e/pages/10-3-sexual-behavior-sexuality-and-gender-identity (7a-sex-drive)
+- OpenStax Psychology 2e, 10.4. https://openstax.org/books/psychology-2e/pages/10-4-emotion (6c-components, 6c-universal, 6c-james-lange, 6c-cannon-bard, 6c-schachter, 6c-misattribution, 6c-limbic, 6c-markers, 8c-display)
+- OpenStax Psychology 2e, 11.2. https://openstax.org/books/psychology-2e/pages/11-2-freud-and-the-psychodynamic-perspective (7a-freud, 8a-freud-stages)
+- OpenStax Psychology 2e, 11.3. https://openstax.org/books/psychology-2e/pages/11-3-neo-freudians-adler-erikson-jung-and-horney (7a-jung)
+- OpenStax Psychology 2e, 11.4. https://openstax.org/books/psychology-2e/pages/11-4-learning-approaches (7a-bandura-rd, 7a-behaviorist, 7a-situation, 7c-sct, 8a-locus)
+- OpenStax Psychology 2e, 11.5. https://openstax.org/books/psychology-2e/pages/11-5-humanistic-approaches (7a-humanistic)
+- OpenStax Psychology 2e, 11.7. https://openstax.org/books/psychology-2e/pages/11-7-trait-theorists (7a-traits)
+- OpenStax Psychology 2e, 12.1. https://openstax.org/books/psychology-2e/pages/12-1-what-is-social-psychology (8b-dispositional, 8b-fae, 8b-self-serving, 8b-attribution-culture, 8b-just-world, 8b-halo)
+- OpenStax Psychology 2e, 12.2. https://openstax.org/books/psychology-2e/pages/12-2-self-presentation (7a-role-play)
+- OpenStax Psychology 2e, 12.3. https://openstax.org/books/psychology-2e/pages/12-3-attitudes-and-persuasion (7a-abc, 7a-foot, 7a-dissonance, 7c-elm, 7c-persuasion)
+- OpenStax Psychology 2e, 12.4. https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience (7b-loafing, 7b-conformity, 7b-obedience, 7b-milgram, 7b-polarization, 7b-groupthink)
+- OpenStax Psychology 2e, 12.5. https://openstax.org/books/psychology-2e/pages/12-5-prejudice-and-discrimination (8b-prejudice, 8b-prej-emotion)
+- OpenStax Psychology 2e, 12.6. https://openstax.org/books/psychology-2e/pages/12-6-aggression (7b-bystander, 7b-loafing, 8c-frustration)
+- OpenStax Psychology 2e, 12.7. https://openstax.org/books/psychology-2e/pages/12-7-prosocial-behavior (8c-attraction, 8c-altruism)
+- OpenStax Psychology 2e, 14.1. https://openstax.org/books/psychology-2e/pages/14-1-what-is-stress (6c-ans, 6c-appraisal, 6c-gas, 6c-hpa, 6c-chronic)
+- OpenStax Psychology 2e, 14.2. https://openstax.org/books/psychology-2e/pages/14-2-stressors (6c-stressors, 6c-stress-behavior)
+- OpenStax Psychology 2e, 14.4. https://openstax.org/books/psychology-2e/pages/14-4-regulation-of-stress (6c-coping, 6c-manage, 7c-helpless)
+- OpenStax Psychology 2e, 15.1. https://openstax.org/books/psychology-2e/pages/15-1-what-are-psychological-disorders (7a-dsm)
+- OpenStax Psychology 2e, 15.11. https://openstax.org/books/psychology-2e/pages/15-11-personality-disorders (7a-personality-clusters, 7a-ocpd)
+- OpenStax Psychology 2e, 15.2. https://openstax.org/books/psychology-2e/pages/15-2-diagnosing-and-classifying-psychological-disorders (7a-dsm)
+- OpenStax Psychology 2e, 15.3. https://openstax.org/books/psychology-2e/pages/15-3-perspectives-on-psychological-disorders (7a-stress-diathesis)
+- OpenStax Psychology 2e, 15.4. https://openstax.org/books/psychology-2e/pages/15-4-anxiety-disorders (7a-anxiety, 7c-obs-apply)
+- OpenStax Psychology 2e, 15.5. https://openstax.org/books/psychology-2e/pages/15-5-obsessive-compulsive-and-related-disorders (7a-ocd)
+- OpenStax Psychology 2e, 15.6. https://openstax.org/books/psychology-2e/pages/15-6-trauma-and-stressor-related-disorders (7a-ptsd)
+- OpenStax Psychology 2e, 15.7. https://openstax.org/books/psychology-2e/pages/15-7-depressive-bipolar-and-related-disorders (7a-depression, 7a-persistent)
+- OpenStax Psychology 2e, 15.8. https://openstax.org/books/psychology-2e/pages/15-8-schizophrenia (7a-dopamine, 7a-schizophrenia)
+- OpenStax Psychology 2e, 3.1. https://openstax.org/books/psychology-2e/pages/3-1-human-genetics (7a-twins, 7a-adoption, 7a-gxe)
+- OpenStax Psychology 2e, 3.2. https://openstax.org/books/psychology-2e/pages/3-2-cells-of-the-nervous-system (7a-ach, 7a-dopamine, 7a-serotonin, 7a-gaba, 7a-endorphins, 7a-agonist)
+- OpenStax Psychology 2e, 3.3. https://openstax.org/books/psychology-2e/pages/3-3-parts-of-the-nervous-system (7a-pns)
+- OpenStax Psychology 2e, 3.4. https://openstax.org/books/psychology-2e/pages/3-4-the-brain-and-spinal-cord (7a-lobes, 7a-thalamus, 7a-split, 7a-methods, 6b-bio-cognition)
+- OpenStax Psychology 2e, 3.5. https://openstax.org/books/psychology-2e/pages/3-5-the-endocrine-system (7a-endocrine, 7a-nervous-endocrine)
+- OpenStax Psychology 2e, 4.1. https://openstax.org/books/psychology-2e/pages/4-1-what-is-consciousness (6b-circadian)
+- OpenStax Psychology 2e, 4.3. https://openstax.org/books/psychology-2e/pages/4-3-stages-of-sleep (6b-eeg-waves, 6b-rem, 6b-dreams)
+- OpenStax Psychology 2e, 4.4. https://openstax.org/books/psychology-2e/pages/4-4-sleep-problems-and-disorders (6b-sleep-disorders)
+- OpenStax Psychology 2e, 4.5. https://openstax.org/books/psychology-2e/pages/4-5-substance-use-and-abuse (6b-drugs, 7a-endorphins)
+- OpenStax Psychology 2e, 4.6. https://openstax.org/books/psychology-2e/pages/4-6-other-states-of-consciousness (6b-hypnosis, 6b-meditation)
+- OpenStax Psychology 2e, 5.1. https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception (6a-threshold, 6a-weber, 6a-adaptation, 6a-transduction, 6a-bottom-up)
+- OpenStax Psychology 2e, 5.3. https://openstax.org/books/psychology-2e/pages/5-3-vision (6a-rods-cones, 6a-color-theories, 6a-parallel, 6a-feature-detect, 6a-depth-cues)
+- OpenStax Psychology 2e, 5.4. https://openstax.org/books/psychology-2e/pages/5-4-hearing (6a-ear-path, 6a-place-theory, 6a-auditory-path, 6a-geniculates, 6a-hearing-loss)
+- OpenStax Psychology 2e, 5.5. https://openstax.org/books/psychology-2e/pages/5-5-the-other-senses (6a-kinesthetic)
+- OpenStax Psychology 2e, 5.6. https://openstax.org/books/psychology-2e/pages/5-6-gestalt-principles-of-perception (6a-gestalt)
+- OpenStax Psychology 2e, 6.2. https://openstax.org/books/psychology-2e/pages/6-2-classical-conditioning (7c-classical, 7c-acquisition, 7c-extinction, 7c-generalization, 7c-higher, 7c-taste)
+- OpenStax Psychology 2e, 6.3. https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning (7c-operant, 7c-negative-r, 7c-punish, 7c-reinforcers, 7c-schedules, 7c-fixed-interval, 7c-partial, 7c-shaping, 7c-cognitive)
+- OpenStax Psychology 2e, 6.4. https://openstax.org/books/psychology-2e/pages/6-4-observational-learning-modeling (7c-bobo, 7c-modeling, 7c-vicarious, 7c-mirror)
+- OpenStax Psychology 2e, 7.2. https://openstax.org/books/psychology-2e/pages/7-2-language (6b-language-theories, 6b-whorf)
+- OpenStax Psychology 2e, 7.3. https://openstax.org/books/psychology-2e/pages/7-3-problem-solving (6b-algorithm, 6b-solving, 6b-barriers)
+- OpenStax Psychology 2e, 7.4. https://openstax.org/books/psychology-2e/pages/7-4-what-are-intelligence-and-creativity (6b-intelligence)
+- OpenStax Psychology 2e, 7.5. https://openstax.org/books/psychology-2e/pages/7-5-measures-of-intelligence (6b-intellect-var)
+- OpenStax Psychology 2e, 8.1. https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions (6b-info-model, 6b-encoding, 6b-working, 6b-ltm, 6b-spreading, 6b-recall)
+- OpenStax Psychology 2e, 8.2. https://openstax.org/books/psychology-2e/pages/8-2-parts-of-the-brain-involved-with-memory (6b-flashbulb)
+- OpenStax Psychology 2e, 8.3. https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory (6b-decay)
+- OpenStax Psychology 2e, 8.4. https://openstax.org/books/psychology-2e/pages/8-4-ways-to-enhance-memory (6b-encoding-aids)
+- OpenStax Psychology 2e, 9.2. https://openstax.org/books/psychology-2e/pages/9-2-lifespan-theories (6b-piaget, 6b-piaget-gains, 6b-preop, 6b-assimilation, 6b-vygotsky, 8a-erikson, 8a-erikson-ages, 8a-freud-stages, 8a-kohlberg, 8a-kohlberg-trap)
+- OpenStax Psychology 2e, 9.3. https://openstax.org/books/psychology-2e/pages/9-3-stages-of-development (7a-temperament, 7a-prenatal, 7a-motor, 7a-adolescence, 8c-attachment, 8c-ainsworth)
+- OpenStax Psychology 2e, chapter 10 key terms. https://openstax.org/books/psychology-2e/pages/10-key-terms (6c-components, 6c-cannon-bard, 6c-yerkes, 9b-orientation)
+- OpenStax Psychology 2e, chapter 11 key terms. https://openstax.org/books/psychology-2e/pages/11-key-terms (7a-temperament, 7a-defense, 7a-traits, 8a-self-concept, 8a-efficacy, 8a-locus)
+- OpenStax Psychology 2e, chapter 12 key terms. https://openstax.org/books/psychology-2e/pages/12-key-terms (7b-obedience, 8b-prophecy, 9a-exchange, 9b-ageism)
+- OpenStax Psychology 2e, chapter 14 key terms. https://openstax.org/books/psychology-2e/pages/14-key-terms (6c-eustress)
+- OpenStax Psychology 2e, chapter 15 key terms. https://openstax.org/books/psychology-2e/pages/15-key-terms (7a-dissociative, 7a-stress-diathesis)
+- OpenStax Psychology 2e, chapter 3 key terms. https://openstax.org/books/psychology-2e/pages/3-key-terms (6b-reward, 6c-limbic, 7a-hindbrain, 7a-midbrain, 7a-reticular, 7a-lobes, 7a-thalamus, 6b-bio-cognition)
+- OpenStax Psychology 2e, chapter 4 key terms. https://openstax.org/books/psychology-2e/pages/4-key-terms (6b-eeg-waves, 6b-circadian, 6b-tolerance, 6b-meditation)
+- OpenStax Psychology 2e, chapter 5 key terms. https://openstax.org/books/psychology-2e/pages/5-key-terms (6a-color-theories, 6a-hearing-loss, 6a-kinesthetic, 6a-bottom-up, 6a-gestalt, 6b-blindness)
+- OpenStax Psychology 2e, chapter 6 key terms. https://openstax.org/books/psychology-2e/pages/6-key-terms (7c-generalization)
+- OpenStax Psychology 2e, chapter 7 key terms. https://openstax.org/books/psychology-2e/pages/7-key-terms (6b-fluid, 6b-confirm, 6b-intelligence)
+- OpenStax Psychology 2e, chapter 8 key terms. https://openstax.org/books/psychology-2e/pages/8-key-terms (6b-encoding-aids, 6b-recall, 6b-interference, 6b-amnesia, 6b-source-error)
+- OpenStax Psychology 2e, chapter 9 key terms. https://openstax.org/books/psychology-2e/pages/9-key-terms (6b-piaget, 6b-assimilation)
+- OpenStax University Physics Volume 1, 14.1. https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure (4b-hydrostatic)
+- OpenStax University Physics Volume 1, 16.6. https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance (4d-pipes)
+- OpenStax University Physics Volume 1, 17.3. https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity (4d-intensity-distance)
+- OpenStax University Physics Volume 1, 17.7. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect (4d-doppler)
+- OpenStax University Physics Volume 1, 7.4. https://openstax.org/books/university-physics-volume-1/pages/7-4-power (4a-power)
+- OpenStax University Physics Volume 1, 9.6. https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass (4a-center-of-mass)
+- OpenStax University Physics Volume 2, 3.5. https://openstax.org/books/university-physics-volume-2/pages/3-5-heat-capacities-of-an-ideal-gas (4b-cp-cv)
+- OpenStax University Physics Volume 2, 8.4. https://openstax.org/books/university-physics-volume-2/pages/8-4-capacitor-with-a-dielectric (4c-dielectric)
+- OpenStax University Physics Volume 3, 4.6. https://openstax.org/books/university-physics-volume-3/pages/4-6-x-ray-diffraction (4d-xray-diff)
+- Our World in Data, Age standardization. https://ourworldindata.org/age-standardization (9b-asr)
+- Our World in Data, Fertility Rate. https://ourworldindata.org/fertility-rate (9b-tfr)
+- Our World in Data, Population momentum. https://ourworldindata.org/population-momentum (9b-momentum)
+- Roberts and Caserio, 19.11 Racemization (LibreTexts). https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Basic_Principles_of_Organic_Chemistry_(Roberts_and_Caserio)/19:_More_on_Stereochemistry/19.11:_Racemization (5d-alpha-racemization)
+- Rose-Hulman Institute of Technology, Chem 330, Inhibition Kinetics (PDF). https://www.rose-hulman.edu/~brandt/Chem330/Inhibition_kinetics.pdf (5e-inhibitors)
+- Swarthmore College, Echo Physics, Lesson 1. https://echophysics.swarthmore.edu/echocardiography-fundamentals-lesson-1/ (4d-echo-depth)
+- United Nations DESA, Vision for an Inclusive Society. https://www.un.org/esa/socdev/documents/compilation-brochure.pdf (10a-exclusion)
+- United Nations University Press, The Dark Side of Globalization. https://digitallibrary.un.org/record/719485/files/ebrary9789280811940.pdf (9b-global-unrest)
+- University of Wisconsin course slides (Oliver), Tactics and Strategy. https://users.ssc.wisc.edu/~oliver/wp/wp-content/uploads/2015/06/Tactics-and-Responses.pdf (9b-movement-tactics)
+- Western Oregon University, CH450 Biochemistry, Chapter 3: Investigating Proteins. https://wou.edu/chemistry/courses/online-chemistry-textbooks/ch450-and-ch451-biochemistry-defining-life-at-the-molecular-level/chapter-3-investigating-proteins/ (5c-native)
+- World Bank metadata glossary, Age dependency ratio. https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.POP.DPND (9b-dependency)
+- World Health Organization, Social determinants of health. https://www.who.int/news-room/fact-sheets/detail/social-determinants-of-health (10a-gradient, 10a-global-ineq)
+- chemguide.co.uk, change.html. https://www.chemguide.co.uk/physical/equilibria/change.html (5e-le-chatelier)
+- chemguide.co.uk, column.html. https://www.chemguide.co.uk/analysis/chromatography/column.html (5c-normal-reverse)
+- chemguide.co.uk, eas.html. https://www.chemguide.co.uk/atoms/properties/eas.html (4e-electron-affinity)
+- chemguide.co.uk, gas.html. https://www.chemguide.co.uk/analysis/chromatography/gas.html (5c-gc-area)
+- chemguide.co.uk, halogensasoas.html. https://www.chemguide.co.uk/inorganic/group7/halogensasoas.html (4e-halogens)
+- chemguide.co.uk, hplc.html. https://www.chemguide.co.uk/analysis/chromatography/hplc.html (5c-normal-reverse, 5c-hplc)
+- chemguide.co.uk, hydrolysis.html. https://www.chemguide.co.uk/organicprops/esters/hydrolysis.html (5d-esterification)
+- chemguide.co.uk, ies.html. https://www.chemguide.co.uk/atoms/properties/ies.html (4e-ie-dips)
+- chemguide.co.uk, indicators.html. https://www.chemguide.co.uk/physical/acidbaseeqia/indicators.html (5a-indicator)
+- chemguide.co.uk, iron.html. https://www.chemguide.co.uk/inorganic/transition/iron.html (5a-redox-titration)
+- chemguide.co.uk, phcurves.html. https://www.chemguide.co.uk/physical/acidbaseeqia/phcurves.html (5a-half-eq, 5a-eq-point)
+- chemguide.co.uk, theory.html. https://www.chemguide.co.uk/analysis/uvvisible/theory.html (4d-complement)
+- chemguide.co.uk, thinlayer.html. https://www.chemguide.co.uk/analysis/chromatography/thinlayer.html (5c-rf)
+
+### Biology: papers and pages
+
+Read 2026-12-26. Local copies of every OpenStax and LibreTexts page are in work/bio/pages; papers in work/bio/papers (BglB S1 Table in fc1/supp).
+
+
+- Carlin et al. 2016, PLoS ONE, doi:10.1371/journal.pone.0147596 — mcat-p-bglb: BglB from P. polymyxa, E164 acid–base and E353 nucleophile, pNPG assay at 420 nm, wild-type and mutant KM, kcat and kcat/KM (S1 Table; main text gives wild-type kcat/KM as 171,000, S1 Table 176,000, the passage uses S1 Table throughout).
+- Alaa el Din et al. 2015, PLOS ONE, doi:10.1371/journal.pone.0132111 — mcat-p-alk1: 23 variants, 5-fold BMP9 luciferase response, cDNA by site-directed mutagenesis, ER retention with calnexin, minigenes in HeLa, 397/357 bp (40 nt lost, exon 6) and 525/560 bp (35 nt of intron 7 kept), haploinsufficiency and NMD.
+- Ségurel et al. 2020, PLoS Biology, doi:10.1371/journal.pbio.3000742 — mcat-p-lct: 963 people in 30 populations, LP 12.2/17.5/10.3%, 1,434 ancient genomes, 5,960 BP, 3/259 vs 0/64, 13/280, 61/198 vs 4/72, 4% selection to 51%, dominance, fermentation.
+- Syamsunarno et al. 2013, PLoS ONE, doi:10.1371/journal.pone.0079386 — mcat-p-fabp: FABP4/5 DKO fasting, glucose, insulin, NEFA, BHB, glucagon, liver uptake, steatosis, carnitine and CoA, Table 1 liver amino acids (nmol/g, n = 7), re-feeding.
+- mcat-p-alk1 gained one sentence after the first gate (Glu111Asp, also extracellular, reached the surface; paper Table 1 and text), so the repaired mcat-alk1-3 could contrast with it. The four alk1 questions accepted in gate1 do not depend on it.
+- mcat-p-inhib, mcat-p-enh and mcat-p-resp are made up; their numbers come from the Michaelis–Menten equation (inhib) or simple chosen rates (resp: 300 nmol ADP, ADP/O 1.5 → 100 nmol O₂).
+
+
+Each question lists its pages in explanation.refs. Pages used: OpenStax Biology 2e 3.2, 3.4, 4.3, 4.4, 6.2, 6.4, 6.5, 7.4, 12.3, 13.2, 14.4, 14.5, 15.1, 15.4, 15.5, 16.3, 16.4, 17.1, 19.2, 19.3; LibreTexts Fundamentals of Biochemistry 3.1, 6.3, 6.4, 6.7, 6.9, 13.3, 16.1, 17.1, 17.3, 19.3; LibreTexts Biochemistry Free For All 6.1 (fatty acids give no net glucose; glycerol is the only part of fat used); MedlinePlus Genetics inheritance patterns (mitochondrial: only mothers pass it on); LibreTexts Fundamentals of Biochemistry 19.1 (antimycin A binds the Qi site of complex III).
+
+
+- mcat-card-1a-l-amino — LibreTexts Fundamentals of Biochemistry 3.1, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/03%3A_Amino_Acids_Peptides_and_Proteins/3.01%3A_Amino_Acids_and_Peptides
+- mcat-card-1a-zwitterion — LibreTexts Fundamentals of Biochemistry 3.1, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/03%3A_Amino_Acids_Peptides_and_Proteins/3.01%3A_Amino_Acids_and_Peptides
+- mcat-card-1a-charged — LibreTexts Fundamentals of Biochemistry 3.1, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/03%3A_Amino_Acids_Peptides_and_Proteins/3.01%3A_Amino_Acids_and_Peptides
+- mcat-card-1a-nonpolar — OpenStax Biology 2e 3.4, https://openstax.org/books/biology-2e/pages/3-4-proteins
+- mcat-card-1a-cystine — OpenStax Biology 2e 3.4, https://openstax.org/books/biology-2e/pages/3-4-proteins
+- mcat-card-1a-peptide-bond — OpenStax Biology 2e 3.4, https://openstax.org/books/biology-2e/pages/3-4-proteins
+- mcat-card-1a-levels — OpenStax Biology 2e 3.4, https://openstax.org/books/biology-2e/pages/3-4-proteins
+- mcat-card-1a-proline — LibreTexts Fundamentals of Biochemistry 4.2 and 4.9, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/04%3A_The_Three-Dimensional_Structure_of_Proteins/4.02%3A_Secondary_Structure_and_Loops ; https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/04%3A_The_Three-Dimensional_Structure_of_Proteins/4.09%3A_Protein_Stability_-_Thermodynamics
+- mcat-card-1a-hydrophobic-effect — LibreTexts Fundamentals of Biochemistry 4.2 and 4.9, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/04%3A_The_Three-Dimensional_Structure_of_Proteins/4.02%3A_Secondary_Structure_and_Loops ; https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/04%3A_The_Three-Dimensional_Structure_of_Proteins/4.09%3A_Protein_Stability_-_Thermodynamics
+- mcat-card-1a-denature — OpenStax Biology 2e 3.4, https://openstax.org/books/biology-2e/pages/3-4-proteins
+- mcat-card-1a-pi — LibreTexts Fundamentals of Biochemistry 3.1, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/03%3A_Amino_Acids_Peptides_and_Proteins/3.01%3A_Amino_Acids_and_Peptides
+- mcat-card-1a-km — LibreTexts Fundamentals of Biochemistry 6.3, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.03%3A_Kinetics_with_Enzymes
+- mcat-card-1a-inhibitors — LibreTexts Fundamentals of Biochemistry 6.4, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.04%3A_Enzyme_Inhibition
+- mcat-card-1a-lineweaver — LibreTexts Fundamentals of Biochemistry 6.4, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.04%3A_Enzyme_Inhibition
+- mcat-card-1a-no-dg — OpenStax Biology 2e 6.5, https://openstax.org/books/biology-2e/pages/6-5-enzymes
+- mcat-card-1a-cooperativity — LibreTexts Fundamentals of Biochemistry 6.7, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.07%3A_Enzymes_and_Protein_Regulation
+- mcat-card-1a-zymogen — LibreTexts Fundamentals of Biochemistry 6.7, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.07%3A_Enzymes_and_Protein_Regulation
+- mcat-card-1a-coenzymes — LibreTexts Fundamentals of Biochemistry 6.9, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.09%3A_Cofactors_and_Catalysis_-_A_Little_Help_From_My_Friends
+- mcat-card-1a-induced-fit — OpenStax Biology 2e 6.5, https://openstax.org/books/biology-2e/pages/6-5-enzymes
+- mcat-card-1b-nucleotide — OpenStax Biology 2e 3.5, https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids
+- mcat-card-1b-purines — OpenStax Biology 2e 3.5, https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids
+- mcat-card-1b-pairing — OpenStax Biology 2e 14.2, https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing
+- mcat-card-1b-direction — OpenStax Biology 2e 14.3, https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication
+- mcat-card-1b-semiconservative — OpenStax Biology 2e 14.3, https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication
+- mcat-card-1b-rep-enzymes — OpenStax Biology 2e 14.4, https://openstax.org/books/biology-2e/pages/14-4-dna-replication-in-prokaryotes
+- mcat-card-1b-lagging — OpenStax Biology 2e 14.5, https://openstax.org/books/biology-2e/pages/14-5-dna-replication-in-eukaryotes
+- mcat-card-1b-telomerase — OpenStax Biology 2e 14.5, https://openstax.org/books/biology-2e/pages/14-5-dna-replication-in-eukaryotes
+- mcat-card-1b-repair — OpenStax Biology 2e 14.6, https://openstax.org/books/biology-2e/pages/14-6-dna-repair
+- mcat-card-1b-code — OpenStax Biology 2e 15.1, https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code
+- mcat-card-1b-mutations — OpenStax Biology 2e 14.6, https://openstax.org/books/biology-2e/pages/14-6-dna-repair
+- mcat-card-1b-processing — OpenStax Biology 2e 15.4, https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes
+- mcat-card-1b-rna-pols — OpenStax Biology 2e 15.3, https://openstax.org/books/biology-2e/pages/15-3-eukaryotic-transcription
+- mcat-card-1b-ribosome — OpenStax Biology 2e 15.5, https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis
+- mcat-card-1b-lac — OpenStax Biology 2e 16.2, https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation
+- mcat-card-1b-trp — OpenStax Biology 2e 16.2, https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation
+- mcat-card-1b-chromatin — OpenStax Biology 2e 16.3, https://openstax.org/books/biology-2e/pages/16-3-eukaryotic-epigenetic-gene-regulation
+- mcat-card-1b-enhancer — OpenStax Biology 2e 16.4, https://openstax.org/books/biology-2e/pages/16-4-eukaryotic-transcription-gene-regulation
+- mcat-card-1b-onco — OpenStax Biology 2e 16.7, https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation
+- mcat-card-1b-cdna — OpenStax Biology 2e 17.1, https://openstax.org/books/biology-2e/pages/17-1-biotechnology
+- mcat-card-1b-blots — OpenStax Biology 2e 17.1, https://openstax.org/books/biology-2e/pages/17-1-biotechnology
+- mcat-card-1c-dominance — OpenStax Biology 2e 12.3, https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance
+- mcat-card-1c-penetrance — MedlinePlus Genetics, penetrance and expressivity, https://medlineplus.gov/genetics/understanding/inheritance/penetranceexpressivity/
+- mcat-card-1c-laws — OpenStax Biology 2e 12.3, https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance
+- mcat-card-1c-testcross — MedlinePlus Genetics, penetrance and expressivity, https://medlineplus.gov/genetics/understanding/inheritance/penetranceexpressivity/
+- mcat-card-1c-ratios — OpenStax Biology 2e 12.3, https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance
+- mcat-card-1c-map — OpenStax Biology 2e 13.1, https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage
+- mcat-card-1c-meiosis — OpenStax Biology 2e 11.1, https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis
+- mcat-card-1c-nondisjunction — OpenStax Biology 2e 13.2, https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders
+- mcat-card-1c-xlinked — MedlinePlus Genetics, inheritance patterns, https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/
+- mcat-card-1c-mito — MedlinePlus Genetics, inheritance patterns, https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/
+- mcat-card-1c-hw — OpenStax Biology 2e 19.2, https://openstax.org/books/biology-2e/pages/19-2-population-genetics
+- mcat-card-1c-drift — OpenStax Biology 2e 19.2, https://openstax.org/books/biology-2e/pages/19-2-population-genetics
+- mcat-card-1c-fitness — OpenStax Biology 2e 19.3, https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution
+- mcat-card-1c-inbreeding — OpenStax Biology 2e 19.2, https://openstax.org/books/biology-2e/pages/19-2-population-genetics
+- mcat-card-1c-dna-evidence — OpenStax Biology 2e 14.1, https://openstax.org/books/biology-2e/pages/14-1-historical-basis-of-modern-understanding
+- mcat-card-1c-chrom-mut — OpenStax Biology 2e 13.2, https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders
+- mcat-card-1d-dg-k — LibreTexts Fundamentals of Biochemistry 12.1, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/12%3A_Bioenergetics_and_Biochemical_Reaction_Types/12.01%3A_Biochemical_Reactions_and_Energy_Changes
+- mcat-card-1d-dg-q — LibreTexts Fundamentals of Biochemistry 12.1, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/12%3A_Bioenergetics_and_Biochemical_Reaction_Types/12.01%3A_Biochemical_Reactions_and_Energy_Changes
+- mcat-card-1d-atp — OpenStax Biology 2e 6.4, https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate
+- mcat-card-1d-coupling — OpenStax Biology 2e 6.4, https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate
+- mcat-card-1d-glycolysis-net — OpenStax Biology 2e 7.2, https://openstax.org/books/biology-2e/pages/7-2-glycolysis
+- mcat-card-1d-pfk — LibreTexts Fundamentals of Biochemistry 15.4, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/15%3A_Glucose_Glycogen_and_Their_Metabolic_Regulation/15.04%3A_Regulation_of_Glycolysis
+- mcat-card-1d-gng — LibreTexts Fundamentals of Biochemistry 13.3, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/13%3A_Glycolysis_Gluconeogenesis_and_the_Pentose_Phosphate_Pathway/13.03%3A_Gluconeogenesis
+- mcat-card-1d-gng-sources — LibreTexts Biochemistry Free For All 6.1, https://bio.libretexts.org/Bookshelves/Biochemistry/Book%3A_Biochemistry_Free_For_All_(Ahern_Rajagopal_and_Tan)/06%3A_Metabolism/6.01%3A_Metabolism_-_Sugars
+- mcat-card-1d-fermentation — OpenStax Biology 2e 7.5, https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen
+- mcat-card-1d-ppp — LibreTexts Fundamentals of Biochemistry 13.4, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/13%3A_Glycolysis_Gluconeogenesis_and_the_Pentose_Phosphate_Pathway/13.04%3A_Pentose_Phosphate_Pathway_of_Glucose_Oxidation
+- mcat-card-1d-pdh — LibreTexts Fundamentals of Biochemistry 16.1, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/16%3A_The_Citric_Acid_Cycle/16.01%3A_Production_of_Acetyl-CoA_(Activated_Acetate)
+- mcat-card-1d-tca — OpenStax Biology 2e 7.3, https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle
+- mcat-card-1d-etc-inhib — OpenStax Biology 2e 7.4, https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation
+- mcat-card-1d-yield — OpenStax Biology 2e 7.4, https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation
+- mcat-card-1d-beta-ox — LibreTexts Fundamentals of Biochemistry 17.2, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/17%3A_Fatty_Acid_Catabolism/17.02%3A_Oxidation_of_Fatty_Acids
+- mcat-card-1d-ketones — LibreTexts Fundamentals of Biochemistry 17.3, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/17%3A_Fatty_Acid_Catabolism/17.03%3A_Ketone_Bodies
+- mcat-card-1d-hormones — LibreTexts Fundamentals of Biochemistry 17.1, https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/17%3A_Fatty_Acid_Catabolism/17.01%3A_Digestion_Mobilization_and_Transport_of_Fats
+- mcat-card-1d-anomers — OpenStax Biology 2e 3.2, https://openstax.org/books/biology-2e/pages/3-2-carbohydrates
+- mcat-card-1d-disaccharides — OpenStax Biology 2e 3.2, https://openstax.org/books/biology-2e/pages/3-2-carbohydrates
+
+Opened 2026-12-26. OpenStax pages from the saved copies in S/work/bio/pages (each card and question fact was matched to the page text); papers from the PMC full-text XML in S/work/bio/papers, licence read in the XML.
+
+
+- S. B. Santos et al., "Population Dynamics of a Salmonella Lytic Phage and Its Host: Implications of the Host Bacterial Growth Rate in Modelling," PLoS ONE (2014). https://doi.org/10.1371/journal.pone.0102507. Licence: Creative Commons Attribution (CC BY 4.0).
+- R. Anour et al., "Klotho Lacks a Vitamin D Independent Physiological Role in Glucose Homeostasis, Bone Turnover, and Steady-State PTH Secretion In Vivo," PLoS ONE (2012). https://doi.org/10.1371/journal.pone.0031376. Licence: Creative Commons Attribution (CC BY, version not stated in the 2012 XML).
+- N. Serrano et al., "Extraordinary fast-twitch fiber abundance in elite weightlifters," PLOS ONE (2019). https://doi.org/10.1371/journal.pone.0207975. Licence: Creative Commons Attribution (CC BY 4.0).
+- A. V. Nair et al., "Sex-dependent differences in water homeostasis in wild-type and V-ATPase B1-subunit deficient mice," PLOS ONE (2019). https://doi.org/10.1371/journal.pone.0219940. Licence: Creative Commons Attribution (CC BY 4.0).
+  - mcat-p-phage: growth rate 0.356 h⁻¹; adsorption 1.00×10⁻⁹ mL per cell per phage per h at growth 0.326 h⁻¹; latent period 0.5 h; rise period 0.55 h; burst size 58 (Table 1). Stationary-phase infection: lower burst, longer latent period (Results). Figure 1 is an idealized curve drawn from those three numbers and is captioned as such.
+  - mcat-p-klotho: Table 1 gives directions only, from the abstract and Results; no values read off plots. Kl−/− PTH shown as 'Not raised': the Results group Kl−/− with WT when describing the PTH trend in VDR and double mutants (Fig. 3F), and do not state Kl−/− PTH separately. 40% lower body weight (Results); diet from 16 days of age (Methods).
+  - mcat-p-lifters: single-fiber 23/5/67/6/0% and homogenate MHC I 31%, IIx 3% (abstract); homogenate IIa 66.5% is the mean of the 21 values in Table 3, computed by script; group IIa 71±17, 67±8, 63±16 (abstract); heavyweights 91% of IIa/IIx fibers (abstract); four lifters with IIa/IIx above 4% (Table 3).
+  - mcat-p-aqp2: baseline 2,756 ± 734 and 2,421 ± 490 mOsm/kg; rises of 1,526, 686, 644 and 796 mOsm/kg (Results text and Fig 2 legend); AQP2 findings (abstract).
+
+- mcat-p-frap: FRAP curves are illustrations of textbook behavior (cholesterol as a fluidity buffer, OpenStax Biology 2e 5.1).
+- mcat-p-cycle: phase percentages and mitotic indices are made up to show textbook checkpoint behavior (OpenStax Biology 2e 10.2 to 10.4). RO-3306 and nocodazole are described only by their standard actions.
+
+
+- A. V. Nair et al., "Sex-dependent differences in water homeostasis in wild-type and V-ATPase B1-subunit deficient mice," PLOS ONE (2019) — https://doi.org/10.1371/journal.pone.0219940 — mcat-aqp2-1, mcat-aqp2-3, mcat-aqp2-5
+- J. Greenspan et al., "Historical Highlight: The Luria-Delbrück Fluctuation Test," Pathogens and Immunity (2024) — https://doi.org/10.20411/pai.v10i1.763 — mcat-phage-3
+- N. Serrano et al., "Extraordinary fast-twitch fiber abundance in elite weightlifters," PLOS ONE (2019) — https://doi.org/10.1371/journal.pone.0207975 — mcat-lifters-1, mcat-lifters-2, mcat-lifters-4
+- OpenStax Anatomy and Physiology 2e, 10.4 Nervous System Control of Muscle Tension — https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension — mcat-lifters-5
+- OpenStax Anatomy and Physiology 2e, 10.5 Types of Muscle Fibers — https://openstax.org/books/anatomy-and-physiology-2e/pages/10-5-types-of-muscle-fibers — mcat-lifters-1, mcat-lifters-2, mcat-lifters-5
+- OpenStax Anatomy and Physiology 2e, 12.4 The Action Potential — https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential — mcat-potassium-1
+- OpenStax Anatomy and Physiology 2e, 17.2 Hormones — https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones — mcat-receptor-1
+- OpenStax Anatomy and Physiology 2e, 17.3 The Pituitary Gland and Hypothalamus — https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus — mcat-steroid-1
+- OpenStax Anatomy and Physiology 2e, 17.5 The Parathyroid Glands — https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands — mcat-klotho-1, mcat-klotho-2, mcat-klotho-3, mcat-klotho-4, mcat-klotho-5
+- OpenStax Anatomy and Physiology 2e, 17.6 The Adrenal Glands — https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands — mcat-steroid-1
+- OpenStax Anatomy and Physiology 2e, 20.3 Capillary Exchange — https://openstax.org/books/anatomy-and-physiology-2e/pages/20-3-capillary-exchange — mcat-capillary-1
+- OpenStax Anatomy and Physiology 2e, 23.5 The Small and Large Intestines — https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines — mcat-cck-1
+- OpenStax Anatomy and Physiology 2e, 23.6 Accessory Organs in Digestion — https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder — mcat-cck-1
+- OpenStax Anatomy and Physiology 2e, 25.5 Physiology of Urine Formation — https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation — mcat-aqp2-4
+- OpenStax Anatomy and Physiology 2e, 25.6 Tubular Reabsorption — https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption — mcat-aqp2-3, mcat-aqp2-4
+- OpenStax Anatomy and Physiology 2e, 25.8 Endocrine Regulation of Kidney Function — https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function — mcat-aqp2-1, mcat-aqp2-4, mcat-aqp2-5
+- OpenStax Anatomy and Physiology 2e, 25.9 Regulation of Fluid Volume and Composition — https://openstax.org/books/anatomy-and-physiology-2e/pages/25-9-regulation-of-fluid-volume-and-composition — mcat-aqp2-3
+- OpenStax Anatomy and Physiology 2e, 26.3 Electrolyte Balance — https://openstax.org/books/anatomy-and-physiology-2e/pages/26-3-electrolyte-balance — mcat-potassium-1
+- OpenStax Anatomy and Physiology 2e, 28.2 Embryonic Development — https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development — mcat-germ-1
+- OpenStax Anatomy and Physiology 2e, 4.2 Epithelial Tissue — https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue — mcat-frap-5, mcat-junction-1
+- OpenStax Biology 2e, 10.2 The Cell Cycle — https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle — mcat-cellcycle-1, mcat-cellcycle-3
+- OpenStax Biology 2e, 10.3 Control of the Cell Cycle — https://openstax.org/books/biology-2e/pages/10-3-control-of-the-cell-cycle — mcat-cellcycle-1, mcat-cellcycle-2, mcat-cellcycle-3, mcat-cellcycle-4
+- OpenStax Biology 2e, 10.4 Cancer and the Cell Cycle — https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle — mcat-cellcycle-2
+- OpenStax Biology 2e, 21.2 Virus Infections and Hosts — https://openstax.org/books/biology-2e/pages/21-2-virus-infections-and-hosts — mcat-phage-5, mcat-retro-1
+- OpenStax Biology 2e, 4.3 Eukaryotic Cells — https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells — mcat-peroxisome-1
+- OpenStax Biology 2e, 4.5 The Cytoskeleton — https://openstax.org/books/biology-2e/pages/4-5-the-cytoskeleton — mcat-frap-3
+- OpenStax Biology 2e, 43.3 Human Reproductive Anatomy and Gametogenesis — https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis — mcat-oocyte-1
+- OpenStax Biology 2e, 5.1 Components and Structure — https://openstax.org/books/biology-2e/pages/5-1-components-and-structure — mcat-frap-1, mcat-frap-2, mcat-frap-3, mcat-frap-4, mcat-frap-5
+- OpenStax Microbiology, 11.5 Mutations — https://openstax.org/books/microbiology/pages/11-5-mutations — mcat-phage-3
+- OpenStax Microbiology, 6.2 The Viral Life Cycle — https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle — mcat-phage-1, mcat-phage-2, mcat-phage-4, mcat-phage-5, mcat-retro-1
+- OpenStax Microbiology, 9.1 How Microbes Grow — https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow — mcat-phage-2
+- R. Anour et al., "Klotho Lacks a Vitamin D Independent Physiological Role in Glucose Homeostasis, Bone Turnover, and Steady-State PTH Secretion In Vivo," PLoS ONE (2012) — https://doi.org/10.1371/journal.pone.0031376 — mcat-klotho-1, mcat-klotho-2, mcat-klotho-3, mcat-klotho-4, mcat-klotho-5
+- S. B. Santos et al., "Population Dynamics of a Salmonella Lytic Phage and Its Host: Implications of the Host Bacterial Growth Rate in Modelling," PLoS ONE (2014) — https://doi.org/10.1371/journal.pone.0102507 — mcat-phage-1, mcat-phage-2, mcat-phage-4
+
+
+- mcat-card-2a-fluid-mosaic: OpenStax Biology 2e, 5.1 Components and Structure, https://openstax.org/books/biology-2e/pages/5-1-components-and-structure
+- mcat-card-2a-cholesterol-buffer: OpenStax Biology 2e, 5.1 Components and Structure, https://openstax.org/books/biology-2e/pages/5-1-components-and-structure
+- mcat-card-2a-unsat-tails: OpenStax Biology 2e, 5.1 Components and Structure, https://openstax.org/books/biology-2e/pages/5-1-components-and-structure
+- mcat-card-2a-passive-active: OpenStax Biology 2e, 5.3 Active Transport, https://openstax.org/books/biology-2e/pages/5-3-active-transport
+- mcat-card-2a-nak-pump: OpenStax Biology 2e, 5.3 Active Transport, https://openstax.org/books/biology-2e/pages/5-3-active-transport
+- mcat-card-2a-secondary: OpenStax Biology 2e, 5.3 Active Transport, https://openstax.org/books/biology-2e/pages/5-3-active-transport
+- mcat-card-2a-osmosis: OpenStax Biology 2e, 5.2 Passive Transport, https://openstax.org/books/biology-2e/pages/5-2-passive-transport
+- mcat-card-2a-junctions: OpenStax Anatomy and Physiology 2e, 4.2 Epithelial Tissue, https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue
+- mcat-card-2a-rough-smooth-er: OpenStax Biology 2e, 4.4 The Endomembrane System and Proteins, https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins
+- mcat-card-2a-golgi: OpenStax Biology 2e, 4.4 The Endomembrane System and Proteins, https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins
+- mcat-card-2a-lysosome-peroxisome: OpenStax Biology 2e, 4.3 Eukaryotic Cells, https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells
+- mcat-card-2a-mito: OpenStax Biology 2e, 4.3 Eukaryotic Cells, https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells
+- mcat-card-2a-cytoskeleton: OpenStax Biology 2e, 4.5 The Cytoskeleton, https://openstax.org/books/biology-2e/pages/4-5-the-cytoskeleton
+- mcat-card-2a-cilia: OpenStax Biology 2e, 4.5 The Cytoskeleton, https://openstax.org/books/biology-2e/pages/4-5-the-cytoskeleton
+- mcat-card-2a-epithelium: OpenStax Anatomy and Physiology 2e, 4.2 Epithelial Tissue, https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue
+- mcat-card-2a-connective: OpenStax Anatomy and Physiology 2e, 4.3 Connective Tissue Supports and Protects, https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects
+- mcat-card-2b-cell-theory: OpenStax Microbiology, 3.2 Foundations of Modern Cell Theory, https://openstax.org/books/microbiology/pages/3-2-foundations-of-modern-cell-theory
+- mcat-card-2b-prokaryote: OpenStax Biology 2e, 22.2 Structure of Prokaryotes, https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea
+- mcat-card-2b-ribosome-70s: OpenStax Biology 2e, 15.5 Ribosomes and Protein Synthesis, https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis
+- mcat-card-2b-gram: OpenStax Biology 2e, 22.2 Structure of Prokaryotes, https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea
+- mcat-card-2b-shapes: OpenStax Biology 2e, 22.2 Structure of Prokaryotes, https://openstax.org/books/biology-2e/pages/22-2-structure-of-prokaryotes-bacteria-and-archaea
+- mcat-card-2b-o2-needs: OpenStax Microbiology, 9.2 Oxygen Requirements for Microbial Growth, https://openstax.org/books/microbiology/pages/9-2-oxygen-requirements-for-microbial-growth
+- mcat-card-2b-growth-phases: OpenStax Microbiology, 9.1 How Microbes Grow, https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow
+- mcat-card-2b-generation: OpenStax Microbiology, 9.1 How Microbes Grow, https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow
+- mcat-card-2b-binary-fission: OpenStax Biology 2e, 10.5 Prokaryotic Cell Division, https://openstax.org/books/biology-2e/pages/10-5-prokaryotic-cell-division
+- mcat-card-2b-transfer: OpenStax Microbiology, 11.6 How Asexual Prokaryotes Achieve Genetic Diversity, https://openstax.org/books/microbiology/pages/11-6-how-asexual-prokaryotes-achieve-genetic-diversity
+- mcat-card-2b-plasmid: OpenStax Microbiology, 11.6 How Asexual Prokaryotes Achieve Genetic Diversity, https://openstax.org/books/microbiology/pages/11-6-how-asexual-prokaryotes-achieve-genetic-diversity
+- mcat-card-2b-virus-parts: OpenStax Biology 2e, 21.1 Viral Evolution, Morphology, and Classification, https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification
+- mcat-card-2b-lytic-lysogenic: OpenStax Biology 2e, 21.2 Virus Infections and Hosts, https://openstax.org/books/biology-2e/pages/21-2-virus-infections-and-hosts
+- mcat-card-2b-one-step: OpenStax Microbiology, 6.2 The Viral Life Cycle, https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle
+- mcat-card-2b-retrovirus: OpenStax Microbiology, 6.2 The Viral Life Cycle, https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle
+- mcat-card-2b-ss-rna: OpenStax Microbiology, 6.1 Viruses, https://openstax.org/books/microbiology/pages/6-1-viruses
+- mcat-card-2b-prion-viroid: OpenStax Biology 2e, 21.4 Other Acellular Entities: Prions and Viroids, https://openstax.org/books/biology-2e/pages/21-4-other-acellular-entities-prions-and-viroids
+- mcat-card-2c-cell-cycle: OpenStax Biology 2e, 10.2 The Cell Cycle, https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle
+- mcat-card-2c-mitosis-phases: OpenStax Biology 2e, 10.2 The Cell Cycle, https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle
+- mcat-card-2c-checkpoints: OpenStax Biology 2e, 10.3 Control of the Cell Cycle, https://openstax.org/books/biology-2e/pages/10-3-control-of-the-cell-cycle
+- mcat-card-2c-cyclin-cdk: OpenStax Biology 2e, 10.3 Control of the Cell Cycle, https://openstax.org/books/biology-2e/pages/10-3-control-of-the-cell-cycle
+- mcat-card-2c-p53: OpenStax Biology 2e, 10.4 Cancer and the Cell Cycle, https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle
+- mcat-card-2c-oncogene: OpenStax Biology 2e, 10.4 Cancer and the Cell Cycle, https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle
+- mcat-card-2c-spermatogenesis: OpenStax Biology 2e, 43.3 Human Reproductive Anatomy and Gametogenesis, https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis
+- mcat-card-2c-oogenesis: OpenStax Biology 2e, 43.3 Human Reproductive Anatomy and Gametogenesis, https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis
+- mcat-card-2c-fsh-lh: OpenStax Biology 2e, 43.4 Hormonal Control of Human Reproduction, https://openstax.org/books/biology-2e/pages/43-4-hormonal-control-of-human-reproduction
+- mcat-card-2c-cleavage: OpenStax Biology 2e, 43.6 Fertilization and Early Embryonic Development, https://openstax.org/books/biology-2e/pages/43-6-fertilization-and-early-embryonic-development
+- mcat-card-2c-germ-layers: OpenStax Anatomy and Physiology 2e, 28.2 Embryonic Development, https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development
+- mcat-card-2c-neurulation: OpenStax Biology 2e, 43.7 Organogenesis and Vertebrate Axis Formation, https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation
+- mcat-card-2c-somites: OpenStax Biology 2e, 43.7 Organogenesis and Vertebrate Axis Formation, https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation
+- mcat-card-2c-differentiation: OpenStax Biology 2e, 43.7 Organogenesis and Vertebrate Axis Formation, https://openstax.org/books/biology-2e/pages/43-7-organogenesis-and-vertebrate-axis-formation
+- mcat-card-2c-apoptosis: OpenStax Biology 2e, 9.3 Response to the Signal, https://openstax.org/books/biology-2e/pages/9-3-response-to-the-signal
+- mcat-card-3a-resting: OpenStax Anatomy and Physiology 2e, 12.4 The Action Potential, https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential
+- mcat-card-3a-ap-sequence: OpenStax Anatomy and Physiology 2e, 12.4 The Action Potential, https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential
+- mcat-card-3a-refractory: OpenStax Anatomy and Physiology 2e, 12.4 The Action Potential, https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential
+- mcat-card-3a-myelin: OpenStax Anatomy and Physiology 2e, 12.4 The Action Potential, https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential
+- mcat-card-3a-glia-myelin: OpenStax Anatomy and Physiology 2e, 12.2 Nervous Tissue, https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue
+- mcat-card-3a-synapse: OpenStax Anatomy and Physiology 2e, 12.5 Communication Between Neurons, https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons
+- mcat-card-3a-epsp-ipsp: OpenStax Anatomy and Physiology 2e, 12.5 Communication Between Neurons, https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons
+- mcat-card-3a-ans: OpenStax Anatomy and Physiology 2e, 15.1 Divisions of the Autonomic Nervous System, https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system
+- mcat-card-3a-reflex: OpenStax Anatomy and Physiology 2e, 14.3 Motor Responses, https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses
+- mcat-card-3a-hormone-classes: OpenStax Anatomy and Physiology 2e, 17.2 Hormones, https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones
+- mcat-card-3a-second-messenger: OpenStax Anatomy and Physiology 2e, 17.2 Hormones, https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones
+- mcat-card-3a-posterior-pit: OpenStax Anatomy and Physiology 2e, 17.3 The Pituitary Gland and Hypothalamus, https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus
+- mcat-card-3a-anterior-pit: OpenStax Anatomy and Physiology 2e, 17.3 The Pituitary Gland and Hypothalamus, https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus
+- mcat-card-3a-calcium: OpenStax Anatomy and Physiology 2e, 17.5 The Parathyroid Glands, https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands
+- mcat-card-3a-adrenal: OpenStax Anatomy and Physiology 2e, 17.6 The Adrenal Glands, https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands
+- mcat-card-3a-feedback: OpenStax Anatomy and Physiology 2e, 17.6 The Adrenal Glands, https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands
+- mcat-card-3a-insulin-glucagon: OpenStax Anatomy and Physiology 2e, 17.9 The Endocrine Pancreas, https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas
+- mcat-card-3b-ventilation: OpenStax Anatomy and Physiology 2e, 22.3 The Process of Breathing, https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing
+- mcat-card-3b-surfactant: OpenStax Anatomy and Physiology 2e, 22.3 The Process of Breathing, https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing
+- mcat-card-3b-co2-control: OpenStax Anatomy and Physiology 2e, 22.3 The Process of Breathing, https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing
+- mcat-card-3b-bohr: OpenStax Anatomy and Physiology 2e, 22.5 Transport of Gases, https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases
+- mcat-card-3b-heart-path: OpenStax Anatomy and Physiology 2e, 19.1 Heart Anatomy, https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy
+- mcat-card-3b-cardiac-output: OpenStax Anatomy and Physiology 2e, 19.4 Cardiac Physiology, https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology
+- mcat-card-3b-starling: OpenStax Anatomy and Physiology 2e, 20.3 Capillary Exchange, https://openstax.org/books/anatomy-and-physiology-2e/pages/20-3-capillary-exchange
+- mcat-card-3b-lymph: OpenStax Anatomy and Physiology 2e, 21.1 Anatomy of the Lymphatic and Immune Systems, https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems
+- mcat-card-3b-innate-adaptive: OpenStax Anatomy and Physiology 2e, 21.2 Barrier Defenses and the Innate Immune Response, https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response
+- mcat-card-3b-t-cells: OpenStax Anatomy and Physiology 2e, 21.3 The Adaptive Immune Response: T lymphocytes, https://openstax.org/books/anatomy-and-physiology-2e/pages/21-3-the-adaptive-immune-response-t-lymphocytes-and-their-functional-types
+- mcat-card-3b-igg-igm: OpenStax Anatomy and Physiology 2e, 21.4 The Adaptive Immune Response: B-lymphocytes and Antibodies, https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies
+- mcat-card-3b-digestion-enzymes: OpenStax Anatomy and Physiology 2e, 23.7 Chemical Digestion and Absorption, https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look
+- mcat-card-3b-cck-secretin: OpenStax Anatomy and Physiology 2e, 23.6 Accessory Organs in Digestion, https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder
+- mcat-card-3b-nephron: OpenStax Anatomy and Physiology 2e, 25.6 Tubular Reabsorption, https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption
+- mcat-card-3b-adh-aldo: OpenStax Anatomy and Physiology 2e, 25.8 Endocrine Regulation of Kidney Function, https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function
+- mcat-card-3b-sliding: OpenStax Anatomy and Physiology 2e, 10.3 Muscle Fiber Contraction and Relaxation, https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation
+- mcat-card-3b-fiber-types: OpenStax Anatomy and Physiology 2e, 10.5 Types of Muscle Fibers, https://openstax.org/books/anatomy-and-physiology-2e/pages/10-5-types-of-muscle-fibers
+- mcat-card-3b-bone: OpenStax Anatomy and Physiology 2e, 6.3 Bone Structure, https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure
+- mcat-card-3b-skin: OpenStax Anatomy and Physiology 2e, 5.1 Layers of the Skin, https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin
+
+- mcat-spot-fc2-* (which cytoskeletal filament): OpenStax Biology 2e 4.5 The Cytoskeleton, 10.2 The Cell Cycle; A&P 2e 4.2 Epithelial Tissue (desmosomes).
+- mcat-spot-fc3-* (how a hormone reaches its receptor): OpenStax A&P 2e 17.2 Hormones (all amino acid–derived hormones except thyroid hormones bind surface receptors; steroids and thyroid hormones act inside the cell), 17.3, 17.6.

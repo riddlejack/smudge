@@ -1,0 +1,103 @@
+{
+  "id": "frm-2",
+  "name": "FRM Part II",
+  "full_name": "Financial Risk Manager (FRM) Exam Part II",
+  "group": "Actuarial and risk",
+  "family": {
+    "id": "frm",
+    "name": "FRM",
+    "order": 2
+  },
+  "aliases": [
+    "financial risk manager",
+    "garp",
+    "frm part 2",
+    "frm 2"
+  ],
+  "status": "outline",
+  "knowledge": true,
+  "edition": {
+    "year": "2027",
+    "checked": "2026-12-22"
+  },
+  "body": {
+    "name": "GARP",
+    "url": "https://www.garp.org/frm"
+  },
+  "links": [
+    {
+      "name": "FRM practice exams",
+      "what": "Two full-length practice exams from GARP for registered candidates, in GARP's candidate portal",
+      "url": "https://www.garp.org/frm/study-materials",
+      "free": false,
+      "account": true
+    },
+    {
+      "name": "2027 FRM Learning Objectives",
+      "what": "GARP's full list of topics, readings and approximate weights. Asks for your contact details",
+      "url": "https://www.garp.org/landing/frm-learning-objectives",
+      "free": true
+    },
+    {
+      "name": "2027 FRM Study Guide",
+      "what": "Main topics and required readings. Asks for your contact details",
+      "url": "https://www.garp.org/landing/frm-study-guide",
+      "free": true
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, each question worth the same",
+      "share": "100%",
+      "here": "no",
+      "note": "The app can show this format, but we have written no questions for this exam."
+    }
+  ],
+  "missing": [
+    "There are no questions of ours for this exam yet, only its outline.",
+    "Every topic counts the same here. GARP gives its topic weights only in a document we have not read, so we do not guess them.",
+    "There are no lessons. You need GARP's books or another course as well.",
+    "The readings on current issues change every year."
+  ],
+  "scale": {
+    "kind": "pass_fail",
+    "shown": "GARP reports pass or fail, plus quartile results that compare you with other candidates. The passing score is not on the pages we read, so this app shows only your percent right here, which does not say whether you will pass.",
+    "scored_questions": 80
+  },
+  "sections": [
+    {
+      "id": "exam",
+      "name": "FRM Part II",
+      "short": "FRM Part II",
+      "scored_sections": 1,
+      "questions_per_section": 80,
+      "scored_questions_per_test": 80,
+      "minutes": 240,
+      "seconds_per_question": 180,
+      "blocks": [
+        {
+          "name": "FRM Part II",
+          "questions": 80,
+          "minutes": 240
+        }
+      ],
+      "tools": [
+        "calculator"
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "FRM Part II (80 questions)",
+      "minutes": 240
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4
+}

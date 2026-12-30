@@ -1,0 +1,87 @@
+{
+  "id": "cissp",
+  "name": "CISSP",
+  "full_name": "Certified Information Systems Security Professional",
+  "group": "Technology",
+  "aliases": [
+    "isc2",
+    "cybersecurity",
+    "information security"
+  ],
+  "status": "outline",
+  "edition": {
+    "year": "April 2024 outline",
+    "checked": "2026-12-22",
+    "from": "2024-04-15",
+    "until": "2027-04-14",
+    "next": "A new outline applies from April 15, 2027."
+  },
+  "body": {
+    "name": "ISC2",
+    "url": "https://www.isc2.org/certifications/cissp"
+  },
+  "knowledge": true,
+  "scale": {
+    "kind": "pass_fail",
+    "unit": "pass or fail",
+    "shown": "The passing mark is 700 out of 1,000 points. This app shows only your own accuracy and never turns it into a score.",
+    "scored_questions": 125
+  },
+  "sections": [
+    {
+      "id": "cissp",
+      "name": "CISSP",
+      "short": "CISSP",
+      "scored_sections": 1,
+      "questions_per_section": 125,
+      "scored_questions_per_test": 125,
+      "minutes": 180,
+      "seconds_per_question": 86,
+      "blocks": [
+        {
+          "name": "CISSP",
+          "questions": 125,
+          "minutes": 180
+        }
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "CISSP",
+      "minutes": 180
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, one answer",
+      "here": "yes"
+    },
+    {
+      "name": "Advanced item types",
+      "here": "no",
+      "note": "ISC2 uses other computer item types. This app cannot show them."
+    }
+  ],
+  "missing": [
+    "There are no Smudge questions for this exam yet. This is the outline only: log practice you do elsewhere.",
+    "The real exam adapts and gives 100 to 150 questions. A fixed set here cannot copy that."
+  ],
+  "links": [
+    {
+      "name": "CISSP exam outline",
+      "what": "The official outline",
+      "url": "https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline",
+      "free": true
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 90
+}

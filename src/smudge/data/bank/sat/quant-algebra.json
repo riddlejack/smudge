@@ -1,0 +1,4691 @@
+{
+ "format": 1,
+ "pack": "sat-quant-algebra",
+ "exam": "sat",
+ "title": "Algebra",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "the same line written twice"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$6x + 7y = 8$\n\n$24x + py = q$\n\nIn the system above, $p$ and $q$ are constants, and the system has infinitely many solutions. What is the value of $p + q$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The second equation must be the first one times 4.",
+    "trap": "Every number is multiplied, the right side too.",
+    "full": "$24 = 4 \\times 6$, so $p = 4 \\times 7 = 28$ and $q = 4 \\times 8 = 32$. The sum is 60.",
+    "per_choice": {
+     "A": "Finds $p$ only.",
+     "B": "Adds the same amount to each number in place of multiplying.",
+     "D": "Counts the $x$ coefficient too."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the first equation, then searched for the pairs that match."
+   },
+   "family": "t:sat-endless-solutions",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "28"
+    },
+    {
+     "id": "B",
+     "text": "51"
+    },
+    {
+     "id": "C",
+     "text": "60"
+    },
+    {
+     "id": "D",
+     "text": "84"
+    }
+   ],
+   "id": "sat-endless-solutions-4eacbcc4"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "the same line written twice"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$4x + 7y = 10$\n\n$8x + py = q$\n\nIn the system above, $p$ and $q$ are constants, and the system has infinitely many solutions. What is the value of $p + q$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The second equation must be the first one times 2.",
+    "trap": "Every number is multiplied, the right side too.",
+    "full": "$8 = 2 \\times 4$, so $p = 2 \\times 7 = 14$ and $q = 2 \\times 10 = 20$. The sum is 34.",
+    "per_choice": {
+     "A": "Counts the $x$ coefficient too.",
+     "C": "Scales $p$ but not $q$.",
+     "D": "Finds $q$ only."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the first equation, then searched for the pairs that match."
+   },
+   "family": "t:sat-endless-solutions",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "42"
+    },
+    {
+     "id": "B",
+     "text": "34"
+    },
+    {
+     "id": "C",
+     "text": "24"
+    },
+    {
+     "id": "D",
+     "text": "20"
+    }
+   ],
+   "id": "sat-endless-solutions-f1d5bec6"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "the same line written twice"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$5x + 4y = 4$\n\n$20x + py = q$\n\nIn the system above, $p$ and $q$ are constants, and the system has infinitely many solutions. What is the value of $p + q$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The second equation must be the first one times 4.",
+    "trap": "Every number is multiplied, the right side too.",
+    "full": "$20 = 4 \\times 5$, so $p = 4 \\times 4 = 16$ and $q = 4 \\times 4 = 16$. The sum is 32.",
+    "per_choice": {
+     "B": "Scales $p$ but not $q$.",
+     "C": "Finds $p$ only.",
+     "D": "Adds the numbers in the first equation."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the first equation, then searched for the pairs that match."
+   },
+   "family": "t:sat-endless-solutions",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "32"
+    },
+    {
+     "id": "B",
+     "text": "20"
+    },
+    {
+     "id": "C",
+     "text": "16"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    }
+   ],
+   "id": "sat-endless-solutions-54987b8f"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_one",
+   "skills": [
+    "solve a linear equation"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$3(x - 7) = 5x - 27$\n\nWhat value of $x$ is the solution to the given equation?",
+   "key": {
+    "value": "3",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Multiply out the left side: $3x - 21 = 5x - 27$.",
+    "trap": "The 3 multiplies both terms in the parentheses, not only the $x$.",
+    "full": "Collect the $x$ terms on one side: $-2x = -6$. So $x = 3$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the equation, then checked by trying values in steps of 0.05."
+   },
+   "family": "t:sat-distribute-and-solve",
+   "variant": "0",
+   "id": "sat-distribute-and-solve-04b383f4"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_one",
+   "skills": [
+    "solve a linear equation"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$7(x + 3) = 6x + 27$\n\nWhat value of $x$ is the solution to the given equation?",
+   "key": {
+    "value": "6",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Multiply out the left side: $7x + 21 = 6x + 27$.",
+    "trap": "The 7 multiplies both terms in the parentheses, not only the $x$.",
+    "full": "Collect the $x$ terms on one side: $x = 6$. So $x = 6$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the equation, then checked by trying values in steps of 0.05."
+   },
+   "family": "t:sat-distribute-and-solve",
+   "variant": "1",
+   "id": "sat-distribute-and-solve-16b2acb3"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_one",
+   "skills": [
+    "solve a linear equation"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$6(x - 7) = 5x - 13$\n\nWhat value of $x$ is the solution to the given equation?",
+   "key": {
+    "value": "29",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Multiply out the left side: $6x - 42 = 5x - 13$.",
+    "trap": "The 6 multiplies both terms in the parentheses, not only the $x$.",
+    "full": "Collect the $x$ terms on one side: $x = 29$. So $x = 29$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the equation, then checked by trying values in steps of 0.05."
+   },
+   "family": "t:sat-distribute-and-solve",
+   "variant": "2",
+   "id": "sat-distribute-and-solve-6518b179"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_one",
+   "skills": [
+    "when a linear equation has no solution"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$2(5x + 2) = kx + 9$\n\nIn the given equation, $k$ is a constant. The equation has no solution. What is the value of $k$?",
+   "key": {
+    "value": "10",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Multiply out: $10x + 4 = kx + 9$. The $x$ terms must match exactly.",
+    "trap": "No solution means the same slope and different constants. If the constants matched too, every number would work.",
+    "full": "With $k = 10$ the $x$ terms cancel and leave 4 = 9, which is never true. Any other $k$ gives one solution."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the coefficients, then checked every whole number from -100 to 100."
+   },
+   "family": "t:sat-no-solution",
+   "variant": "2",
+   "id": "sat-no-solution-00484244"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_one",
+   "skills": [
+    "when a linear equation has no solution"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$5(2x + 8) = kx + 1$\n\nIn the given equation, $k$ is a constant. The equation has no solution. What is the value of $k$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Multiply out: $10x + 40 = kx + 1$. The $x$ terms must match exactly.",
+    "trap": "No solution means the same slope and different constants. If the constants matched too, every number would work.",
+    "full": "With $k = 10$ the $x$ terms cancel and leave 40 = 1, which is never true. Any other $k$ gives one solution.",
+    "per_choice": {
+     "B": "Adds the constant to the coefficient.",
+     "C": "The constant term on the left.",
+     "D": "Multiplies 5 by the sum of the numbers inside."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the coefficients, then checked every whole number from -100 to 100."
+   },
+   "family": "t:sat-no-solution",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10"
+    },
+    {
+     "id": "B",
+     "text": "18"
+    },
+    {
+     "id": "C",
+     "text": "40"
+    },
+    {
+     "id": "D",
+     "text": "50"
+    }
+   ],
+   "id": "sat-no-solution-08892e54"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_one",
+   "skills": [
+    "when a linear equation has no solution"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$4(5x + 6) = kx + 5$\n\nIn the given equation, $k$ is a constant. The equation has no solution. What is the value of $k$?",
+   "key": {
+    "value": "20",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Multiply out: $20x + 24 = kx + 5$. The $x$ terms must match exactly.",
+    "trap": "No solution means the same slope and different constants. If the constants matched too, every number would work.",
+    "full": "With $k = 20$ the $x$ terms cancel and leave 24 = 5, which is never true. Any other $k$ gives one solution."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the coefficients, then checked every whole number from -100 to 100."
+   },
+   "family": "t:sat-no-solution",
+   "variant": "5",
+   "id": "sat-no-solution-1d366ad1"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_two",
+   "skills": [
+    "say what a number in a model means"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The equation $C = 36h + 35$ gives the amount $C$, in dollars, that a plumber charges for a visit that lasts $h$ hours. What is the best interpretation of 36 in this context?",
+   "key": "C",
+   "explanation": {
+    "key_step": "See what changes when $h$ goes up by 1: $C$ goes up by 36.",
+    "trap": "Units settle it. The number that multiplies a variable is always an amount per one of something.",
+    "full": "In $C = 36h + 35$, 36 is added once for every hour, and 35 is there even when $h = 0$. So 36 means: the charge goes up by \\$36 for each additional hour.",
+    "per_choice": {
+     "A": "The total for one hour is 36 + 35 = 71 dollars.",
+     "B": "The number of hours is $h$, which can change.",
+     "D": "The charge keeps growing, so it has no greatest value here."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the terms, then checked each choice against the equation's own values."
+   },
+   "family": "t:sat-what-the-number-means",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The total charge for one hour is \\$36."
+    },
+    {
+     "id": "B",
+     "text": "The visit lasts 36 hours."
+    },
+    {
+     "id": "C",
+     "text": "The charge goes up by \\$36 for each additional hour."
+    },
+    {
+     "id": "D",
+     "text": "The greatest possible charge is \\$36."
+    }
+   ],
+   "id": "sat-what-the-number-means-4db93735"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_two",
+   "skills": [
+    "say what a number in a model means"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The equation $C = 59g + 20$ gives the amount $C$, in dollars, that a caterer charges for a lunch with $g$ guests. What is the best interpretation of 59 in this context?",
+   "key": "C",
+   "explanation": {
+    "key_step": "See what changes when $g$ goes up by 1: $C$ goes up by 59.",
+    "trap": "Units settle it. The number that multiplies a variable is always an amount per one of something.",
+    "full": "In $C = 59g + 20$, 59 is added once for every guest, and 20 is there even when $g = 0$. So 59 means: the charge goes up by \\$59 for each additional guest.",
+    "per_choice": {
+     "A": "The number that stands alone does that, and it is 20.",
+     "B": "The number of guests is $g$, which can change.",
+     "D": "The charge keeps growing, so it has no greatest value here."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the terms, then checked each choice against the equation's own values."
+   },
+   "family": "t:sat-what-the-number-means",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "There is a charge of \\$59 that does not depend on the number of guests."
+    },
+    {
+     "id": "B",
+     "text": "The lunch has 59 guests."
+    },
+    {
+     "id": "C",
+     "text": "The charge goes up by \\$59 for each additional guest."
+    },
+    {
+     "id": "D",
+     "text": "The greatest possible charge is \\$59."
+    }
+   ],
+   "id": "sat-what-the-number-means-891f3d1f"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_two",
+   "skills": [
+    "say what a number in a model means"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The equation $C = 34g + 45$ gives the amount $C$, in dollars, that a caterer charges for a lunch with $g$ guests. What is the best interpretation of 34 in this context?",
+   "key": "A",
+   "explanation": {
+    "key_step": "See what changes when $g$ goes up by 1: $C$ goes up by 34.",
+    "trap": "Units settle it. The number that multiplies a variable is always an amount per one of something.",
+    "full": "In $C = 34g + 45$, 34 is added once for every guest, and 45 is there even when $g = 0$. So 34 means: the charge goes up by \\$34 for each additional guest.",
+    "per_choice": {
+     "B": "The number that stands alone does that, and it is 45.",
+     "C": "The number of guests is $g$, which can change.",
+     "D": "The charge keeps growing, so it has no greatest value here."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the terms, then checked each choice against the equation's own values."
+   },
+   "family": "t:sat-what-the-number-means",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The charge goes up by \\$34 for each additional guest."
+    },
+    {
+     "id": "B",
+     "text": "There is a charge of \\$34 that does not depend on the number of guests."
+    },
+    {
+     "id": "C",
+     "text": "The lunch has 34 guests."
+    },
+    {
+     "id": "D",
+     "text": "The greatest possible charge is \\$34."
+    }
+   ],
+   "id": "sat-what-the-number-means-12385d24"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_two",
+   "skills": [
+    "turn a sentence into an equation"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A theater sold $x$ adult tickets at \\$11 each and $y$ child tickets at \\$10 each, for a total of \\$230. Which equation represents this situation?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Multiply each count by its own amount: $11x$ and $10y$.",
+    "trap": "Check which variable goes with which number. $10x + 11y$ swaps them.",
+    "full": "The $x$ adult tickets account for $11x$ and the $y$ child tickets for $10y$. Together they make 230, so $11x + 10y = 230$.",
+    "per_choice": {
+     "A": "Divides by the amount for each instead of multiplying.",
+     "B": "Gives every one the combined amount, 21.",
+     "C": "Multiplies the two parts instead of adding them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built the equation, then checked every choice with a pair that fits, x = 10 and y = 12."
+   },
+   "family": "t:sat-write-the-equation",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{x}{11} + \\frac{y}{10} = 230$"
+    },
+    {
+     "id": "B",
+     "text": "$21(x + y) = 230$"
+    },
+    {
+     "id": "C",
+     "text": "$110xy = 230$"
+    },
+    {
+     "id": "D",
+     "text": "$11x + 10y = 230$"
+    }
+   ],
+   "id": "sat-write-the-equation-6c416e66"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_two",
+   "skills": [
+    "turn a sentence into an equation"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Biking burns 7 calories a minute and rowing burns 3 calories a minute. Someone biked for $x$ minutes and rowed for $y$ minutes and burned 132 calories. Which equation represents this situation?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Multiply each count by its own amount: $7x$ and $3y$.",
+    "trap": "Check which variable goes with which number. $3x + 7y$ swaps them.",
+    "full": "The $x$ minutes biking account for $7x$ and the $y$ minutes rowing for $3y$. Together they make 132, so $7x + 3y = 132$.",
+    "per_choice": {
+     "A": "Divides by the amount for each instead of multiplying.",
+     "C": "Gives every one the combined amount, 10.",
+     "D": "Adds the counts and leaves out the amount for each."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built the equation, then checked every choice with a pair that fits, x = 15 and y = 9."
+   },
+   "family": "t:sat-write-the-equation",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{x}{7} + \\frac{y}{3} = 132$"
+    },
+    {
+     "id": "B",
+     "text": "$7x + 3y = 132$"
+    },
+    {
+     "id": "C",
+     "text": "$10(x + y) = 132$"
+    },
+    {
+     "id": "D",
+     "text": "$x + y = 132$"
+    }
+   ],
+   "id": "sat-write-the-equation-26a17313"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_two",
+   "skills": [
+    "turn a sentence into an equation"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A theater sold $x$ adult tickets at \\$3 each and $y$ child tickets at \\$7 each, for a total of \\$83. Which equation represents this situation?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Multiply each count by its own amount: $3x$ and $7y$.",
+    "trap": "Check which variable goes with which number. $7x + 3y$ swaps them.",
+    "full": "The $x$ adult tickets account for $3x$ and the $y$ child tickets for $7y$. Together they make 83, so $3x + 7y = 83$.",
+    "per_choice": {
+     "A": "Multiplies the two parts instead of adding them.",
+     "B": "Gives every one the combined amount, 10.",
+     "C": "Adds the counts and leaves out the amount for each."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built the equation, then checked every choice with a pair that fits, x = 16 and y = 5."
+   },
+   "family": "t:sat-write-the-equation",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$21xy = 83$"
+    },
+    {
+     "id": "B",
+     "text": "$10(x + y) = 83$"
+    },
+    {
+     "id": "C",
+     "text": "$x + y = 83$"
+    },
+    {
+     "id": "D",
+     "text": "$3x + 7y = 83$"
+    }
+   ],
+   "id": "sat-write-the-equation-11a3474e"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_functions",
+   "skills": [
+    "find a linear rule from a table"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table shows four values of $x$ and their corresponding values of $f(x)$ for the linear function $f$. Which equation defines $f$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "$f(x)$ changes by $10$ while $x$ changes by 2, so the slope is $5$.",
+    "trap": "Look at how far $x$ moves between rows before you call the change in $f(x)$ the slope.",
+    "full": "With slope $5$, use a row: $-3 = 5(1) + b$ gives $b = -8$.",
+    "per_choice": {
+     "B": "The values change by 10 from row to row, but $x$ moves 2 at a time.",
+     "C": "Has the slope going the wrong way.",
+     "D": "Uses the change between rows as the slope and the first value as the constant."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the rule from two rows, then checked it on the others."
+   },
+   "family": "t:sat-rule-from-table",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(x) = 5x - 8$"
+    },
+    {
+     "id": "B",
+     "text": "$f(x) = 10x - 8$"
+    },
+    {
+     "id": "C",
+     "text": "$f(x) = -5x - 8$"
+    },
+    {
+     "id": "D",
+     "text": "$f(x) = 10x - 3$"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "x",
+     "f(x)"
+    ],
+    "rows": [
+     [
+      1,
+      -3
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      5,
+      17
+     ],
+     [
+      7,
+      27
+     ]
+    ]
+   },
+   "id": "sat-rule-from-table-1baeb982"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_functions",
+   "skills": [
+    "find a linear rule from a table"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table shows four values of $x$ and their corresponding values of $f(x)$ for the linear function $f$. Which equation defines $f$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "$f(x)$ changes by $15$ while $x$ changes by 3, so the slope is $5$.",
+    "trap": "Look at how far $x$ moves between rows before you call the change in $f(x)$ the slope.",
+    "full": "With slope $5$, use a row: $5 = 5(-1) + b$ gives $b = 10$.",
+    "per_choice": {
+     "A": "Has the slope going the wrong way.",
+     "C": "Uses the first value in the table as the constant. That would be the value at $x = 0$.",
+     "D": "Uses the change between rows as the slope and the first value as the constant."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the rule from two rows, then checked it on the others."
+   },
+   "family": "t:sat-rule-from-table",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(x) = -5x + 10$"
+    },
+    {
+     "id": "B",
+     "text": "$f(x) = 5x + 10$"
+    },
+    {
+     "id": "C",
+     "text": "$f(x) = 5x + 5$"
+    },
+    {
+     "id": "D",
+     "text": "$f(x) = 15x + 5$"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "x",
+     "f(x)"
+    ],
+    "rows": [
+     [
+      -1,
+      5
+     ],
+     [
+      2,
+      20
+     ],
+     [
+      5,
+      35
+     ],
+     [
+      8,
+      50
+     ]
+    ]
+   },
+   "id": "sat-rule-from-table-b8953191"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_functions",
+   "skills": [
+    "find a linear rule from a table"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table shows four values of $x$ and their corresponding values of $f(x)$ for the linear function $f$. Which equation defines $f$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "$f(x)$ changes by $12$ while $x$ changes by 4, so the slope is $3$.",
+    "trap": "Look at how far $x$ moves between rows before you call the change in $f(x)$ the slope.",
+    "full": "With slope $3$, use a row: $13 = 3(-3) + b$ gives $b = 22$.",
+    "per_choice": {
+     "A": "Swaps the slope and the constant.",
+     "B": "Uses the change between rows as the slope and the first value as the constant.",
+     "D": "Has the slope going the wrong way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the rule from two rows, then checked it on the others."
+   },
+   "family": "t:sat-rule-from-table",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(x) = 22x + 3$"
+    },
+    {
+     "id": "B",
+     "text": "$f(x) = 12x + 13$"
+    },
+    {
+     "id": "C",
+     "text": "$f(x) = 3x + 22$"
+    },
+    {
+     "id": "D",
+     "text": "$f(x) = -3x + 22$"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "x",
+     "f(x)"
+    ],
+    "rows": [
+     [
+      -3,
+      13
+     ],
+     [
+      1,
+      25
+     ],
+     [
+      5,
+      37
+     ],
+     [
+      9,
+      49
+     ]
+    ]
+   },
+   "id": "sat-rule-from-table-e089b23c"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_functions",
+   "skills": [
+    "read slope and intercept from a graph"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is an equation of the line graphed in the $xy$-plane?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The line crosses the $y$-axis at $1$, and from $(0, 1)$ to $(3, 3)$ the slope is $\\frac{2}{3}$.",
+    "trap": "Slope is the change in $y$ over the change in $x$, in that order.",
+    "full": "Slope: $\\frac{3 - 1}{3 - 0} = \\frac{2}{3}$. Intercept: $1$. So $y = \\frac{2}{3}x + 1$.",
+    "per_choice": {
+     "A": "Has the slope going the wrong way.",
+     "B": "Swaps the slope and the $y$-intercept.",
+     "C": "This line is perpendicular to the one shown."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the two marked points, then rebuilt the line from them."
+   },
+   "family": "t:sat-line-on-a-graph",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y = -\\frac{2}{3}x + 1$"
+    },
+    {
+     "id": "B",
+     "text": "$y = x + \\frac{2}{3}$"
+    },
+    {
+     "id": "C",
+     "text": "$y = -\\frac{3}{2}x + 1$"
+    },
+    {
+     "id": "D",
+     "text": "$y = \\frac{2}{3}x + 1$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "0.666667*x + 1"
+     }
+    ],
+    "points": [
+     {
+      "x": 0,
+      "y": 1,
+      "label": "(0, 1)"
+     },
+     {
+      "x": 3,
+      "y": 3,
+      "label": "(3, 3)"
+     }
+    ],
+    "x": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "y": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "equal": true
+   },
+   "id": "sat-line-on-a-graph-07b0afdf"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_functions",
+   "skills": [
+    "read slope and intercept from a graph"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is an equation of the line graphed in the $xy$-plane?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The line crosses the $y$-axis at $2$, and from $(0, 2)$ to $(2, 3)$ the slope is $\\frac{1}{2}$.",
+    "trap": "Slope is the change in $y$ over the change in $x$, in that order.",
+    "full": "Slope: $\\frac{3 - 2}{2 - 0} = \\frac{1}{2}$. Intercept: $2$. So $y = \\frac{1}{2}x + 2$.",
+    "per_choice": {
+     "B": "Has the slope going the wrong way.",
+     "C": "Has the wrong sign on the $y$-intercept.",
+     "D": "Turns the slope upside down. Slope is rise over run."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the two marked points, then rebuilt the line from them."
+   },
+   "family": "t:sat-line-on-a-graph",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y = \\frac{1}{2}x + 2$"
+    },
+    {
+     "id": "B",
+     "text": "$y = -\\frac{1}{2}x + 2$"
+    },
+    {
+     "id": "C",
+     "text": "$y = \\frac{1}{2}x - 2$"
+    },
+    {
+     "id": "D",
+     "text": "$y = 2x + 2$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "0.5*x + 2"
+     }
+    ],
+    "points": [
+     {
+      "x": 0,
+      "y": 2,
+      "label": "(0, 2)"
+     },
+     {
+      "x": 2,
+      "y": 3,
+      "label": "(2, 3)"
+     }
+    ],
+    "x": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "y": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "equal": true
+   },
+   "id": "sat-line-on-a-graph-3ce192e9"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_functions",
+   "skills": [
+    "read slope and intercept from a graph"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is an equation of the line graphed in the $xy$-plane?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The line crosses the $y$-axis at $3$, and from $(0, 3)$ to $(3, 1)$ the slope is $-\\frac{2}{3}$.",
+    "trap": "Slope is the change in $y$ over the change in $x$, in that order.",
+    "full": "Slope: $\\frac{1 - 3}{3 - 0} = -\\frac{2}{3}$. Intercept: $3$. So $y = -\\frac{2}{3}x + 3$.",
+    "per_choice": {
+     "A": "Has the slope going the wrong way.",
+     "B": "Turns the slope upside down. Slope is rise over run.",
+     "D": "Swaps the slope and the $y$-intercept."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the two marked points, then rebuilt the line from them."
+   },
+   "family": "t:sat-line-on-a-graph",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y = \\frac{2}{3}x + 3$"
+    },
+    {
+     "id": "B",
+     "text": "$y = -\\frac{3}{2}x + 3$"
+    },
+    {
+     "id": "C",
+     "text": "$y = -\\frac{2}{3}x + 3$"
+    },
+    {
+     "id": "D",
+     "text": "$y = 3x - \\frac{2}{3}$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "-0.666667*x + 3"
+     }
+    ],
+    "points": [
+     {
+      "x": 0,
+      "y": 3,
+      "label": "(0, 3)"
+     },
+     {
+      "x": 3,
+      "y": 1,
+      "label": "(3, 1)"
+     }
+    ],
+    "x": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "y": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "equal": true
+   },
+   "id": "sat-line-on-a-graph-d5a7847f"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "solve a system for what is asked"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$6x + 5y = 80$\n\n$3x - 5y = -35$\n\nThe solution to the given system of equations is $(x, y)$. What is the value of $2x + y$?",
+   "key": {
+    "value": "20",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Multiply one or both equations so one letter cancels, then substitute back.",
+    "trap": "The question asks for $2x + y$. Check that before you pick or type the first number you find.",
+    "full": "Solving gives $x = 5$ and $y = 10$. Check in the first equation: $6(5) + 5(10) = 80$. So $2x + y = 20$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved by elimination, then checked every pair of integers from -40 to 40."
+   },
+   "family": "t:sat-system-for-a-sum",
+   "variant": "0",
+   "id": "sat-system-for-a-sum-0f666b6c"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "solve a system for what is asked"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$x + 2y = 2$\n\n$6x - 5y = 29$\n\nThe solution to the given system of equations is $(x, y)$. What is the value of $x + y$?",
+   "key": {
+    "value": "3",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Multiply one or both equations so one letter cancels, then substitute back.",
+    "trap": "The question asks for $x + y$. Check that before you pick or type the first number you find.",
+    "full": "Solving gives $x = 4$ and $y = -1$. Check in the first equation: $1(4) + 2(-1) = 2$. So $x + y = 3$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved by elimination, then checked every pair of integers from -40 to 40."
+   },
+   "family": "t:sat-system-for-a-sum",
+   "variant": "1",
+   "id": "sat-system-for-a-sum-dec463b7"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "solve a system for what is asked"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$5x - 4y = -18$\n\n$2x + 4y = 4$\n\nThe solution to the given system of equations is $(x, y)$. What is the value of $2x + y$?",
+   "key": {
+    "value": "-2",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Multiply one or both equations so one letter cancels, then substitute back.",
+    "trap": "The question asks for $2x + y$. Check that before you pick or type the first number you find.",
+    "full": "Solving gives $x = -2$ and $y = 2$. Check in the first equation: $5(-2) - 4(2) = -18$. So $2x + y = -2$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved by elimination, then checked every pair of integers from -40 to 40."
+   },
+   "family": "t:sat-system-for-a-sum",
+   "variant": "3",
+   "id": "sat-system-for-a-sum-a8b3eb57"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "when two lines are the same line"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$2x + 5y = 13$\n\n$10x + ky = 66$\n\nIn the given system of equations, $k$ is a constant. The system has no solution. What is the value of $k$?",
+   "key": {
+    "value": "25",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The second equation's $x$ term is $5$ times the first one's, so the $y$ term must be too.",
+    "trap": "Infinitely many solutions means every part scales the same way. No solution means the left sides match but the right sides do not.",
+    "full": "$2 \\times 5 = 10$, so $k = 5 \\times 5 = 25$. The right sides are 13 × 5 = 65 and 66, which do not match, so the lines are parallel."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the first equation, then checked values of k in half steps."
+   },
+   "family": "t:sat-same-line",
+   "variant": "7",
+   "id": "sat-same-line-91ca123b"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "when two lines are the same line"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$2x + 8y = 16$\n\n$x + ky = 13$\n\nIn the given system of equations, $k$ is a constant. The system has no solution. What is the value of $k$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The second equation's $x$ term is $\\frac{1}{2}$ times the first one's, so the $y$ term must be too.",
+    "trap": "Infinitely many solutions means every part scales the same way. No solution means the left sides match but the right sides do not.",
+    "full": "$2 \\times \\frac{1}{2} = 1$, so $k = 8 \\times \\frac{1}{2} = 4$. The right sides are 16 × $\\frac{1}{2}$ = 8 and 13, which do not match, so the lines are parallel.",
+    "per_choice": {
+     "A": "The coefficient of $x$.",
+     "C": "An arithmetic slip of 1.",
+     "D": "Copies the coefficient of $y$ without scaling it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the first equation, then checked values of k in half steps."
+   },
+   "family": "t:sat-same-line",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    }
+   ],
+   "id": "sat-same-line-23b5b0c4"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "when two lines are the same line"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$3x + 7y = 6$\n\n$15x + ky = 30$\n\nIn the given system of equations, $k$ is a constant. The system has infinitely many solutions. What is the value of $k$?",
+   "key": {
+    "value": "35",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The second equation's $x$ term is $5$ times the first one's, so the $y$ term must be too.",
+    "trap": "Infinitely many solutions means every part scales the same way. No solution means the left sides match but the right sides do not.",
+    "full": "$3 \\times 5 = 15$, so $k = 7 \\times 5 = 35$. The right sides are 6 × 5 = 30 and 30, which match, so the two equations are the same line."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the first equation, then checked values of k in half steps."
+   },
+   "family": "t:sat-same-line",
+   "variant": "10",
+   "id": "sat-same-line-4f8d6cef"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "count and value equations"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A shop sold 97 plants in one day. Small plants cost \\$4 each and large plants cost \\$6 each. The sales came to \\$474. How many large plants were sold?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Write one equation for the count, $x + y = 97$, and one for the money, $4x + 6y = 474$.",
+    "trap": "After solving, check which kind the question asks about. The other count is always among the choices.",
+    "full": "If all 97 cost \\$4, the total would be \\$388. The real total is \\$86 more, and each large one adds \\$2, so there were 43 large and 54 small plants.",
+    "per_choice": {
+     "A": "An arithmetic slip.",
+     "B": "An arithmetic slip.",
+     "D": "Divides the money by the two prices added together."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the pair of equations, then checked every possible split."
+   },
+   "family": "t:sat-two-kinds",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "38"
+    },
+    {
+     "id": "B",
+     "text": "41"
+    },
+    {
+     "id": "C",
+     "text": "43"
+    },
+    {
+     "id": "D",
+     "text": "47"
+    }
+   ],
+   "id": "sat-two-kinds-e9a0bed5"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "count and value equations"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A parking garage sold 91 tickets on Saturday. It charges \\$5 for a short stay and \\$16 for a long stay, and it took in \\$1,082. How many long stays were there?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Write one equation for the count, $x + y = 91$, and one for the money, $5x + 16y = 1082$.",
+    "trap": "After solving, check which kind the question asks about. The other count is always among the choices.",
+    "full": "If all 91 cost \\$5, the total would be \\$455. The real total is \\$627 more, and each long one adds \\$11, so there were 57 long and 34 short stays.",
+    "per_choice": {
+     "A": "The number of short stays.",
+     "C": "An arithmetic slip.",
+     "D": "Divides all the money by one price."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the pair of equations, then checked every possible split."
+   },
+   "family": "t:sat-two-kinds",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "34"
+    },
+    {
+     "id": "B",
+     "text": "57"
+    },
+    {
+     "id": "C",
+     "text": "59"
+    },
+    {
+     "id": "D",
+     "text": "67"
+    }
+   ],
+   "id": "sat-two-kinds-a4c58c24"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "count and value equations"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A parking garage sold 104 tickets on Saturday. It charges \\$10 for a short stay and \\$18 for a long stay, and it took in \\$1,472. How many long stays were there?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Write one equation for the count, $x + y = 104$, and one for the money, $10x + 18y = 1472$.",
+    "trap": "After solving, check which kind the question asks about. The other count is always among the choices.",
+    "full": "If all 104 cost \\$10, the total would be \\$1,040. The real total is \\$432 more, and each long one adds \\$8, so there were 54 long and 50 short stays.",
+    "per_choice": {
+     "B": "An arithmetic slip.",
+     "C": "An arithmetic slip.",
+     "D": "Divides all the money by one price."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the pair of equations, then checked every possible split."
+   },
+   "family": "t:sat-two-kinds",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "54"
+    },
+    {
+     "id": "B",
+     "text": "56"
+    },
+    {
+     "id": "C",
+     "text": "59"
+    },
+    {
+     "id": "D",
+     "text": "81"
+    }
+   ],
+   "id": "sat-two-kinds-e7f5c35d"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "round the right way for the situation"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "A club has \\$450 to spend on a picnic. The site costs \\$150, and food costs \\$7 a person. What is the greatest number of people who can come?",
+   "key": {
+    "value": "42",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Solve $150 + 7n \\le 450$.",
+    "trap": "The answer must be a whole number, and rounding up would go over the limit. Round down.",
+    "full": "$7n \\le 300$, so $n \\le 42.86$ (rounded). With 42 the total is 444, and with 43 it is 451, which is over 450."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the inequality, then checked by adding one at a time."
+   },
+   "family": "t:sat-most-it-can-hold",
+   "variant": "0",
+   "id": "sat-most-it-can-hold-c3867496"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "round the right way for the situation"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "A club has \\$850 to spend on a picnic. The site costs \\$195, and food costs \\$41 a person. What is the greatest number of people who can come?",
+   "key": {
+    "value": "15",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Solve $195 + 41n \\le 850$.",
+    "trap": "The answer must be a whole number, and rounding up would go over the limit. Round down.",
+    "full": "$41n \\le 655$, so $n \\le 15.98$ (rounded). With 15 the total is 810, and with 16 it is 851, which is over 850."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the inequality, then checked by adding one at a time."
+   },
+   "family": "t:sat-most-it-can-hold",
+   "variant": "1",
+   "id": "sat-most-it-can-hold-b650e2b0"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "round the right way for the situation"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "An elevator can carry at most 1100 pounds. An operator who weighs 185 pounds is loading boxes that weigh 44 pounds each. What is the greatest number of boxes the operator can take in one trip?",
+   "key": {
+    "value": "20",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Solve $185 + 44n \\le 1100$.",
+    "trap": "The answer must be a whole number, and rounding up would go over the limit. Round down.",
+    "full": "$44n \\le 915$, so $n \\le 20.80$ (rounded). With 20 the total is 1,065, and with 21 it is 1,109, which is over 1,100."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the inequality, then checked by adding one at a time."
+   },
+   "family": "t:sat-most-it-can-hold",
+   "variant": "2",
+   "id": "sat-most-it-can-hold-ac4cfa80"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "test a point in two inequalities"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$y > -3x + 6$\n\n$y < -x + 6$\n\nWhich point $(x, y)$ is a solution to the given system of inequalities?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Put each point into both inequalities. It has to pass both.",
+    "trap": "A point that passes one inequality looks right until you try the other.",
+    "full": "At $(4, -2)$: $-3(4) + 6 = -6$, and $-2 > -6$. Also $-4 + 6 = 2$, and $-2 < 2$. Both hold.",
+    "per_choice": {
+     "A": "Fits neither one.",
+     "B": "Fits the second inequality but not the first.",
+     "C": "Fits the first inequality but not the second."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tested each point, then checked again with the inequalities rearranged."
+   },
+   "family": "t:sat-point-in-the-region",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(-2, 8)$"
+    },
+    {
+     "id": "B",
+     "text": "$(-2, -4)$"
+    },
+    {
+     "id": "C",
+     "text": "$(2, 8)$"
+    },
+    {
+     "id": "D",
+     "text": "$(4, -2)$"
+    }
+   ],
+   "id": "sat-point-in-the-region-3970a53a"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "test a point in two inequalities"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$y > 2x + 6$\n\n$y < -2x - 4$\n\nWhich point $(x, y)$ is a solution to the given system of inequalities?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Put each point into both inequalities. It has to pass both.",
+    "trap": "A point that passes one inequality looks right until you try the other.",
+    "full": "At $(-6, 1)$: $2(-6) + 6 = -6$, and $1 > -6$. Also $12 - 4 = 8$, and $1 < 8$. Both hold.",
+    "per_choice": {
+     "A": "Fits the second inequality but not the first.",
+     "B": "Fits the first inequality but not the second.",
+     "C": "Fits neither one."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tested each point, then checked again with the inequalities rearranged."
+   },
+   "family": "t:sat-point-in-the-region",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(-5, -9)$"
+    },
+    {
+     "id": "B",
+     "text": "$(0, 8)$"
+    },
+    {
+     "id": "C",
+     "text": "$(4, -8)$"
+    },
+    {
+     "id": "D",
+     "text": "$(-6, 1)$"
+    }
+   ],
+   "id": "sat-point-in-the-region-00d128d9"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "test a point in two inequalities"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$y > 3x + 6$\n\n$y < -x + 3$\n\nWhich point $(x, y)$ is a solution to the given system of inequalities?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Put each point into both inequalities. It has to pass both.",
+    "trap": "A point that passes one inequality looks right until you try the other.",
+    "full": "At $(-6, -1)$: $3(-6) + 6 = -12$, and $-1 > -12$. Also $6 + 3 = 9$, and $-1 < 9$. Both hold.",
+    "per_choice": {
+     "A": "Fits the first inequality but not the second.",
+     "C": "Fits neither one.",
+     "D": "Fits the second inequality but not the first."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tested each point, then checked again with the inequalities rearranged."
+   },
+   "family": "t:sat-point-in-the-region",
+   "variant": "12",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(-4, 9)$"
+    },
+    {
+     "id": "B",
+     "text": "$(-6, -1)$"
+    },
+    {
+     "id": "C",
+     "text": "$(4, -1)$"
+    },
+    {
+     "id": "D",
+     "text": "$(-1, -3)$"
+    }
+   ],
+   "id": "sat-point-in-the-region-c6149778"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_functions",
+   "skills": [
+    "slope from standard form"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the $xy$-plane, line $\\ell$ is defined by $8x - 9y = 13$. Line $n$ is perpendicular to line $\\ell$. What is the slope of line $n$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Solve for $y$: $y = \\frac{8}{9}x - \\frac{13}{9}$, so line $\\ell$ has slope $\\frac{8}{9}$.",
+    "trap": "In $Ax + By = C$ the slope is $-\\frac{A}{B}$, not $A$.",
+    "full": "A perpendicular line has the negative reciprocal of $\\frac{8}{9}$, which is $-\\frac{9}{8}$.",
+    "per_choice": {
+     "B": "Reads the coefficient of $x$ as the slope.",
+     "C": "The slope of line $\\ell$, which a parallel line would have.",
+     "D": "Has the wrong sign."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Rearranged the equation, then checked with two points on the line."
+   },
+   "family": "t:sat-slope-of-a-perpendicular",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-\\frac{9}{8}$"
+    },
+    {
+     "id": "B",
+     "text": "$8$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{8}{9}$"
+    },
+    {
+     "id": "D",
+     "text": "$-\\frac{8}{9}$"
+    }
+   ],
+   "id": "sat-slope-of-a-perpendicular-2d18c8e9"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_functions",
+   "skills": [
+    "slope from standard form"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the $xy$-plane, line $\\ell$ is defined by $8x + 7y = 7$. Line $n$ is perpendicular to line $\\ell$. What is the slope of line $n$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Solve for $y$: $y = -\\frac{8}{7}x + 1$, so line $\\ell$ has slope $-\\frac{8}{7}$.",
+    "trap": "In $Ax + By = C$ the slope is $-\\frac{A}{B}$, not $A$.",
+    "full": "A perpendicular line has the negative reciprocal of $-\\frac{8}{7}$, which is $\\frac{7}{8}$.",
+    "per_choice": {
+     "A": "Reads the coefficient of $x$ as the slope.",
+     "B": "The $y$-intercept of line $\\ell$.",
+     "D": "Has the wrong sign."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Rearranged the equation, then checked with two points on the line."
+   },
+   "family": "t:sat-slope-of-a-perpendicular",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$8$"
+    },
+    {
+     "id": "B",
+     "text": "$1$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{7}{8}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{8}{7}$"
+    }
+   ],
+   "id": "sat-slope-of-a-perpendicular-5abcbbd7"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_functions",
+   "skills": [
+    "slope from standard form"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the $xy$-plane, line $\\ell$ is defined by $7x - 5y = 18$. Line $n$ is perpendicular to line $\\ell$. What is the slope of line $n$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Solve for $y$: $y = \\frac{7}{5}x - \\frac{18}{5}$, so line $\\ell$ has slope $\\frac{7}{5}$.",
+    "trap": "In $Ax + By = C$ the slope is $-\\frac{A}{B}$, not $A$.",
+    "full": "A perpendicular line has the negative reciprocal of $\\frac{7}{5}$, which is $-\\frac{5}{7}$.",
+    "per_choice": {
+     "A": "Has the wrong sign.",
+     "B": "The $y$-intercept of line $\\ell$.",
+     "C": "Reads the coefficient of $x$ as the slope."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Rearranged the equation, then checked with two points on the line."
+   },
+   "family": "t:sat-slope-of-a-perpendicular",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-\\frac{7}{5}$"
+    },
+    {
+     "id": "B",
+     "text": "$-\\frac{18}{5}$"
+    },
+    {
+     "id": "C",
+     "text": "$7$"
+    },
+    {
+     "id": "D",
+     "text": "$-\\frac{5}{7}$"
+    }
+   ],
+   "id": "sat-slope-of-a-perpendicular-bed21361"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_functions",
+   "skills": [
+    "use two values of a linear function"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "For the linear function $f$, $f(-2) = 24$ and $f(2) = 32$. What is the value of $f(6)$?",
+   "key": {
+    "value": "40",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The slope is $\\frac{32 - 24}{2 - (-2)} = 2$.",
+    "trap": "From $x = 2$ to $x = 6$ is 4 steps, not 6.",
+    "full": "$f(6) = 32 + 4(2) = 40$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the slope, then checked by stepping x up by 1."
+   },
+   "family": "t:sat-value-from-two",
+   "variant": "0",
+   "id": "sat-value-from-two-ab4d0726"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_functions",
+   "skills": [
+    "use two values of a linear function"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "For the linear function $f$, $f(-3) = 3$ and $f(1) = -9$. What is the value of $f(4)$?",
+   "key": {
+    "value": "-18",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The slope is $\\frac{-9 - 3}{1 - (-3)} = -3$.",
+    "trap": "From $x = 1$ to $x = 4$ is 3 steps, not 4.",
+    "full": "$f(4) = -9 + 3(-3) = -18$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the slope, then checked by stepping x up by 1."
+   },
+   "family": "t:sat-value-from-two",
+   "variant": "1",
+   "id": "sat-value-from-two-b9255d7f"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_functions",
+   "skills": [
+    "use two values of a linear function"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "For the linear function $f$, $f(-1) = -17$ and $f(4) = -7$. What is the value of $f(10)$?",
+   "key": {
+    "value": "5",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The slope is $\\frac{-7 - (-17)}{4 - (-1)} = 2$.",
+    "trap": "From $x = 4$ to $x = 10$ is 6 steps, not 10.",
+    "full": "$f(10) = -7 + 6(2) = 5$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the slope, then checked by stepping x up by 1."
+   },
+   "family": "t:sat-value-from-two",
+   "variant": "2",
+   "id": "sat-value-from-two-9c252abe"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_two",
+   "skills": [
+    "intercepts"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the $xy$-plane, what is the $y$-intercept of the graph of $7x - 4y = 20$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "On the $y$-axis, $x = 0$.",
+    "trap": "Set the other variable to 0, not $y$.",
+    "full": "With $x = 0$, $-4y = 20$, so $y = -5$.",
+    "per_choice": {
+     "A": "Right number, wrong axis.",
+     "B": "Uses the coefficient of $y$.",
+     "D": "The value for the other axis."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Set the other variable to zero, then checked by searching along the axis."
+   },
+   "family": "t:sat-where-it-crosses",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(-5, 0)$"
+    },
+    {
+     "id": "B",
+     "text": "$(0, -4)$"
+    },
+    {
+     "id": "C",
+     "text": "$(0, -5)$"
+    },
+    {
+     "id": "D",
+     "text": "$(0, \\frac{20}{7})$"
+    }
+   ],
+   "id": "sat-where-it-crosses-ddc679d3"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_two",
+   "skills": [
+    "intercepts"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the $xy$-plane, what is the $x$-intercept of the graph of $5x + 7y = 35$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "On the $x$-axis, $y = 0$.",
+    "trap": "Set the other variable to 0, not $x$.",
+    "full": "With $y = 0$, $5x = 35$, so $x = 7$.",
+    "per_choice": {
+     "A": "Uses the number on the right without dividing.",
+     "C": "The value for the other axis.",
+     "D": "Right number, wrong axis."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Set the other variable to zero, then checked by searching along the axis."
+   },
+   "family": "t:sat-where-it-crosses",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(35, 0)$"
+    },
+    {
+     "id": "B",
+     "text": "$(7, 0)$"
+    },
+    {
+     "id": "C",
+     "text": "$(5, 0)$"
+    },
+    {
+     "id": "D",
+     "text": "$(0, 7)$"
+    }
+   ],
+   "id": "sat-where-it-crosses-f4348276"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_two",
+   "skills": [
+    "intercepts"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the $xy$-plane, what is the $x$-intercept of the graph of $3x + 3y = 9$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "On the $x$-axis, $y = 0$.",
+    "trap": "Set the other variable to 0, not $x$.",
+    "full": "With $y = 0$, $3x = 9$, so $x = 3$.",
+    "per_choice": {
+     "B": "Right number, wrong axis.",
+     "C": "Uses the number on the right without dividing.",
+     "D": "Has the wrong sign."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Set the other variable to zero, then checked by searching along the axis."
+   },
+   "family": "t:sat-where-it-crosses",
+   "variant": "9",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(3, 0)$"
+    },
+    {
+     "id": "B",
+     "text": "$(0, 3)$"
+    },
+    {
+     "id": "C",
+     "text": "$(9, 0)$"
+    },
+    {
+     "id": "D",
+     "text": "$(-3, 0)$"
+    }
+   ],
+   "id": "sat-where-it-crosses-d24a678c"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_one",
+   "skills": [
+    "undo a coupon and a count"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "A teacher bought 9 calculators that each had the same price and used a coupon for \\$55 off the entire purchase. The cost after the coupon was \\$125. What was the original price, in dollars, of 1 calculator?",
+   "key": {
+    "value": "20",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Add the coupon back first: 125 + 55 = 180.",
+    "trap": "The coupon was taken off the whole purchase, so add it back before you divide.",
+    "full": "$9p - 55 = 125$, so $9p = 180$ and $p = 20$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the equation, then tried every whole number price."
+   },
+   "family": "t:sat-coupon-and-count",
+   "variant": "0",
+   "id": "sat-coupon-and-count-a3362445"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_one",
+   "skills": [
+    "undo a coupon and a count"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "A coach bought 9 jerseys that each had the same price and used a coupon for \\$45 off the entire purchase. The cost after the coupon was \\$27. What was the original price, in dollars, of 1 jersey?",
+   "key": {
+    "value": "8",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Add the coupon back first: 27 + 45 = 72.",
+    "trap": "The coupon was taken off the whole purchase, so add it back before you divide.",
+    "full": "$9p - 45 = 27$, so $9p = 72$ and $p = 8$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the equation, then tried every whole number price."
+   },
+   "family": "t:sat-coupon-and-count",
+   "variant": "1",
+   "id": "sat-coupon-and-count-dd33a340"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_one",
+   "skills": [
+    "undo a coupon and a count"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "A teacher bought 10 calculators that each had the same price and used a coupon for \\$60 off the entire purchase. The cost after the coupon was \\$140. What was the original price, in dollars, of 1 calculator?",
+   "key": {
+    "value": "20",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Add the coupon back first: 140 + 60 = 200.",
+    "trap": "The coupon was taken off the whole purchase, so add it back before you divide.",
+    "full": "$10p - 60 = 140$, so $10p = 200$ and $p = 20$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the equation, then tried every whole number price."
+   },
+   "family": "t:sat-coupon-and-count",
+   "variant": "2",
+   "id": "sat-coupon-and-count-dfa699aa"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_one",
+   "skills": [
+    "find a whole expression without solving"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $7x - 4 = 9$, what is the value of $21x - 4$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "$21x - 4$ is 3 times $7x - 4$, plus 8.",
+    "trap": "There is no need to find $x$, which is a fraction here.",
+    "full": "$3(7x - 4) + 8 = 3(9) + 8 = 35$.",
+    "per_choice": {
+     "A": "Moves the extra number the wrong way.",
+     "B": "Multiplies only the $x$ term and then adds the constant again.",
+     "C": "Multiplies by 3 but leaves out the extra 8."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the equation, then solved for $x$ and substituted."
+   },
+   "family": "t:sat-multiple-of-what-you-know",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "19"
+    },
+    {
+     "id": "B",
+     "text": "23"
+    },
+    {
+     "id": "C",
+     "text": "27"
+    },
+    {
+     "id": "D",
+     "text": "35"
+    }
+   ],
+   "id": "sat-multiple-of-what-you-know-30eab3b8"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_one",
+   "skills": [
+    "find a whole expression without solving"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $6x - 1 = 6$, what is the value of $12x + 1$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "$12x + 1$ is 2 times $6x - 1$, plus 3.",
+    "trap": "There is no need to find $x$, which is a fraction here.",
+    "full": "$2(6x - 1) + 3 = 2(6) + 3 = 15$.",
+    "per_choice": {
+     "A": "Moves the extra number the wrong way.",
+     "B": "Multiplies by 2 but leaves out the extra 3.",
+     "D": "Adds the extra number before multiplying by 2."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the equation, then solved for $x$ and substituted."
+   },
+   "family": "t:sat-multiple-of-what-you-know",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "9"
+    },
+    {
+     "id": "B",
+     "text": "12"
+    },
+    {
+     "id": "C",
+     "text": "15"
+    },
+    {
+     "id": "D",
+     "text": "18"
+    }
+   ],
+   "id": "sat-multiple-of-what-you-know-e2b8e7c3"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_one",
+   "skills": [
+    "find a whole expression without solving"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $6x - 5 = 16$, what is the value of $30x - 33$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "$30x - 33$ is 5 times $6x - 5$, minus 8.",
+    "trap": "There is no need to find $x$, which is a fraction here.",
+    "full": "$5(6x - 5) - 8 = 5(16) - 8 = 72$.",
+    "per_choice": {
+     "B": "Multiplies only the $x$ term and then adds the constant again.",
+     "C": "Adds the extra number before multiplying by 5.",
+     "D": "Leaves out the multiplication by 5."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the equation, then solved for $x$ and substituted."
+   },
+   "family": "t:sat-multiple-of-what-you-know",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "72"
+    },
+    {
+     "id": "B",
+     "text": "47"
+    },
+    {
+     "id": "C",
+     "text": "40"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    }
+   ],
+   "id": "sat-multiple-of-what-you-know-0ce35b1e"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_two",
+   "skills": [
+    "put in one value and solve for the other"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$1.5c + 4d = 56$\n\nThe given equation describes the relationship between the number of cats, $c$, and the number of dogs, $d$, that a shelter can care for on a given day. If the number of dogs is 8, what is the number of cats?",
+   "key": {
+    "value": "16",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Put 8 in for $d$ and solve for $c$.",
+    "trap": "Check which letter stands for dogs.",
+    "full": "$1.5c + 32 = 56$, so $1.5c = 24$ and $c = 16$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Substituted and solved, then tried every whole number."
+   },
+   "family": "t:sat-one-value-gives-the-other",
+   "variant": "0",
+   "id": "sat-one-value-gives-the-other-2577d244"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_two",
+   "skills": [
+    "put in one value and solve for the other"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$3s + 7g = 157$\n\nThe given equation describes the relationship between the number of small shelves, $s$, and the number of large shelves, $g$, that a carpenter can build in one week. If the number of large shelves is 13, what is the number of small shelves?",
+   "key": {
+    "value": "22",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Put 13 in for $g$ and solve for $s$.",
+    "trap": "Check which letter stands for large shelves.",
+    "full": "$3s + 91 = 157$, so $3s = 66$ and $s = 22$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Substituted and solved, then tried every whole number."
+   },
+   "family": "t:sat-one-value-gives-the-other",
+   "variant": "1",
+   "id": "sat-one-value-gives-the-other-ea87c101"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_two",
+   "skills": [
+    "put in one value and solve for the other"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$2.5s + 4g = 64$\n\nThe given equation describes the relationship between the number of small shelves, $s$, and the number of large shelves, $g$, that a carpenter can build in one week. If the number of large shelves is 6, what is the number of small shelves?",
+   "key": {
+    "value": "16",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Put 6 in for $g$ and solve for $s$.",
+    "trap": "Check which letter stands for large shelves.",
+    "full": "$2.5s + 24 = 64$, so $2.5s = 40$ and $s = 16$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Substituted and solved, then tried every whole number."
+   },
+   "family": "t:sat-one-value-gives-the-other",
+   "variant": "2",
+   "id": "sat-one-value-gives-the-other-8f22cffd"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_two",
+   "skills": [
+    "write a line from its slope and a point"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the $xy$-plane, line $t$ has a slope of $-\\frac{3}{2}$ and passes through the point $(-2, -3)$. Which equation defines line $t$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Put the point into $y = -\\frac{3}{2}x + b$ and solve for $b$.",
+    "trap": "A point gives you the $y$-intercept only when its $x$-coordinate is 0.",
+    "full": "$-3 = -\\frac{3}{2}(-2) + b$, so $b = -6$. The line is $y = -\\frac{3}{2}x - 6$.",
+    "per_choice": {
+     "A": "Uses $-3$ as the $y$-intercept, but the point is not on the $y$-axis.",
+     "C": "Uses the point as the slope and the intercept.",
+     "D": "Has a sign error when solving for the $y$-intercept."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for the intercept, then rebuilt the line from the point one step over."
+   },
+   "family": "t:sat-line-through-a-point",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y = -\\frac{3}{2}x - 3$"
+    },
+    {
+     "id": "B",
+     "text": "$y = -\\frac{3}{2}x - 6$"
+    },
+    {
+     "id": "C",
+     "text": "$y = -2x - 3$"
+    },
+    {
+     "id": "D",
+     "text": "$y = -\\frac{3}{2}x$"
+    }
+   ],
+   "id": "sat-line-through-a-point-904737ff"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_two",
+   "skills": [
+    "write a line from its slope and a point"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the $xy$-plane, line $t$ has a slope of $-\\frac{1}{2}$ and passes through the point $(2, 3)$. Which equation defines line $t$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Put the point into $y = -\\frac{1}{2}x + b$ and solve for $b$.",
+    "trap": "A point gives you the $y$-intercept only when its $x$-coordinate is 0.",
+    "full": "$3 = -\\frac{1}{2}(2) + b$, so $b = 4$. The line is $y = -\\frac{1}{2}x + 4$.",
+    "per_choice": {
+     "A": "This line passes through the point but is perpendicular to line $t$.",
+     "B": "Uses $3$ as the $y$-intercept, but the point is not on the $y$-axis.",
+     "D": "Uses the point as the slope and the intercept."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for the intercept, then rebuilt the line from the point one step over."
+   },
+   "family": "t:sat-line-through-a-point",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y = 2x - 1$"
+    },
+    {
+     "id": "B",
+     "text": "$y = -\\frac{1}{2}x + 3$"
+    },
+    {
+     "id": "C",
+     "text": "$y = -\\frac{1}{2}x + 4$"
+    },
+    {
+     "id": "D",
+     "text": "$y = 2x + 3$"
+    }
+   ],
+   "id": "sat-line-through-a-point-5e46827f"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_two",
+   "skills": [
+    "write a line from its slope and a point"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the $xy$-plane, line $t$ has a slope of $\\frac{1}{2}$ and passes through the point $(-10, 1)$. Which equation defines line $t$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Put the point into $y = \\frac{1}{2}x + b$ and solve for $b$.",
+    "trap": "A point gives you the $y$-intercept only when its $x$-coordinate is 0.",
+    "full": "$1 = \\frac{1}{2}(-10) + b$, so $b = 6$. The line is $y = \\frac{1}{2}x + 6$.",
+    "per_choice": {
+     "A": "Has a sign error when solving for the $y$-intercept.",
+     "B": "This line passes through the point but is perpendicular to line $t$.",
+     "C": "Uses $1$ as the $y$-intercept, but the point is not on the $y$-axis."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for the intercept, then rebuilt the line from the point one step over."
+   },
+   "family": "t:sat-line-through-a-point",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y = \\frac{1}{2}x - 4$"
+    },
+    {
+     "id": "B",
+     "text": "$y = -2x - 19$"
+    },
+    {
+     "id": "C",
+     "text": "$y = \\frac{1}{2}x + 1$"
+    },
+    {
+     "id": "D",
+     "text": "$y = \\frac{1}{2}x + 6$"
+    }
+   ],
+   "id": "sat-line-through-a-point-3c860e55"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_functions",
+   "skills": [
+    "a first unit priced differently from the rest"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A tutor charges \\$85 for the first session and \\$35 for each additional session. Which function $f$ gives the total charge, in dollars, for $x$ sessions, where $x$ is a positive integer?",
+   "key": "A",
+   "explanation": {
+    "key_step": "For $x$ sessions, only $x - 1$ of them cost \\$35.",
+    "trap": "Test the choice with $x = 1$. It has to give \\$85.",
+    "full": "$f(x) = 85 + 35(x - 1) = 35x + 50$.",
+    "per_choice": {
+     "B": "Charges \\$85 for the first session and then \\$35 for the same session again.",
+     "C": "Charges \\$85 for every session.",
+     "D": "Swaps the rate and the fixed part."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built the function, then compared it with bills added up one at a time."
+   },
+   "family": "t:sat-first-hour-costs-more",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(x) = 35x + 50$"
+    },
+    {
+     "id": "B",
+     "text": "$f(x) = 35x + 85$"
+    },
+    {
+     "id": "C",
+     "text": "$f(x) = 85x + 35$"
+    },
+    {
+     "id": "D",
+     "text": "$f(x) = 50x + 35$"
+    }
+   ],
+   "id": "sat-first-hour-costs-more-fcbb542a"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_functions",
+   "skills": [
+    "a first unit priced differently from the rest"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A tutor charges \\$50 for the first session and \\$20 for each additional session. Which function $f$ gives the total charge, in dollars, for $x$ sessions, where $x$ is a positive integer?",
+   "key": "B",
+   "explanation": {
+    "key_step": "For $x$ sessions, only $x - 1$ of them cost \\$20.",
+    "trap": "Test the choice with $x = 1$. It has to give \\$50.",
+    "full": "$f(x) = 50 + 20(x - 1) = 20x + 30$.",
+    "per_choice": {
+     "A": "Charges \\$50 for the first session and then \\$20 for the same session again.",
+     "C": "Adds the \\$20 it should take away: this gives \\$90 for 1 session.",
+     "D": "Charges \\$50 for every session."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built the function, then compared it with bills added up one at a time."
+   },
+   "family": "t:sat-first-hour-costs-more",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(x) = 20x + 50$"
+    },
+    {
+     "id": "B",
+     "text": "$f(x) = 20x + 30$"
+    },
+    {
+     "id": "C",
+     "text": "$f(x) = 20x + 70$"
+    },
+    {
+     "id": "D",
+     "text": "$f(x) = 50x + 20$"
+    }
+   ],
+   "id": "sat-first-hour-costs-more-1568e134"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_functions",
+   "skills": [
+    "a first unit priced differently from the rest"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A tutor charges \\$55 for the first session and \\$45 for each additional session. Which function $f$ gives the total charge, in dollars, for $x$ sessions, where $x$ is a positive integer?",
+   "key": "C",
+   "explanation": {
+    "key_step": "For $x$ sessions, only $x - 1$ of them cost \\$45.",
+    "trap": "Test the choice with $x = 1$. It has to give \\$55.",
+    "full": "$f(x) = 55 + 45(x - 1) = 45x + 10$.",
+    "per_choice": {
+     "A": "Charges \\$55 for the first session and then \\$45 for the same session again.",
+     "B": "Adds the \\$45 it should take away: this gives \\$145 for 1 session.",
+     "D": "Charges \\$55 for every session."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built the function, then compared it with bills added up one at a time."
+   },
+   "family": "t:sat-first-hour-costs-more",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(x) = 45x + 55$"
+    },
+    {
+     "id": "B",
+     "text": "$f(x) = 45x + 100$"
+    },
+    {
+     "id": "C",
+     "text": "$f(x) = 45x + 10$"
+    },
+    {
+     "id": "D",
+     "text": "$f(x) = 55x + 45$"
+    }
+   ],
+   "id": "sat-first-hour-costs-more-1b48b51c"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_functions",
+   "skills": [
+    "read a starting value from a graph"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph shows the number of books a class has read $x$ weeks after a contest begins. What is the best interpretation of the $y$-intercept of the graph?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The $y$-intercept is the value when $x = 0$, at the start.",
+    "trap": "The slope tells how fast it changes. The $y$-intercept tells where it starts.",
+    "full": "The line meets the $y$-axis at (0, 15), so the value at time 0 is 15.",
+    "per_choice": {
+     "A": "This is the value at $x = 4$, not at $x = 0$.",
+     "B": "This describes a rate, which is the slope.",
+     "C": "This is a time, and time is on the $x$-axis."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the intercept, then checked it from the second point and the slope."
+   },
+   "family": "t:sat-start-of-the-line",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The class had read 55 books when the contest began."
+    },
+    {
+     "id": "B",
+     "text": "The class reads 15 books each week."
+    },
+    {
+     "id": "C",
+     "text": "The contest lasts 15 weeks."
+    },
+    {
+     "id": "D",
+     "text": "The class had read 15 books when the contest began."
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "10*x + 15",
+      "domain": [
+       0,
+       8
+      ]
+     }
+    ],
+    "points": [
+     {
+      "x": 0,
+      "y": 15,
+      "label": "(0, 15)"
+     },
+     {
+      "x": 4,
+      "y": 55,
+      "label": "(4, 55)"
+     }
+    ],
+    "x": {
+     "min": 0,
+     "max": 9,
+     "step": 1,
+     "label": "Weeks"
+    },
+    "y": {
+     "min": 0,
+     "max": 100,
+     "step": 10,
+     "label": "Books read"
+    }
+   },
+   "id": "sat-start-of-the-line-fb928993"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_functions",
+   "skills": [
+    "read a starting value from a graph"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph shows the amount of water, in gallons, in a tank $x$ minutes after a valve is opened. What is the best interpretation of the $y$-intercept of the graph?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The $y$-intercept is the value when $x = 0$, at the start.",
+    "trap": "The slope tells how fast it changes. The $y$-intercept tells where it starts.",
+    "full": "The line meets the $y$-axis at (0, 60), so the value at time 0 is 60.",
+    "per_choice": {
+     "A": "This is a time, and time is on the $x$-axis.",
+     "C": "This is the value at $x = 4$, not at $x = 0$.",
+     "D": "This describes a rate, which is the slope."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the intercept, then checked it from the second point and the slope."
+   },
+   "family": "t:sat-start-of-the-line",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It takes 60 minutes for the tank to be empty."
+    },
+    {
+     "id": "B",
+     "text": "There were 60 gallons in the tank when the valve was opened."
+    },
+    {
+     "id": "C",
+     "text": "There were 40 gallons in the tank when the valve was opened."
+    },
+    {
+     "id": "D",
+     "text": "The amount of water decreases by 60 gallons each minute."
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "-5*x + 60",
+      "domain": [
+       0,
+       8
+      ]
+     }
+    ],
+    "points": [
+     {
+      "x": 0,
+      "y": 60,
+      "label": "(0, 60)"
+     },
+     {
+      "x": 4,
+      "y": 40,
+      "label": "(4, 40)"
+     }
+    ],
+    "x": {
+     "min": 0,
+     "max": 9,
+     "step": 1,
+     "label": "Time (minutes)"
+    },
+    "y": {
+     "min": 0,
+     "max": 70,
+     "step": 10,
+     "label": "Water (gallons)"
+    }
+   },
+   "id": "sat-start-of-the-line-3cd80f03"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "linear_functions",
+   "skills": [
+    "read a starting value from a graph"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph shows the amount of water, in gallons, in a tank $x$ minutes after a valve is opened. What is the best interpretation of the $y$-intercept of the graph?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The $y$-intercept is the value when $x = 0$, at the start.",
+    "trap": "The slope tells how fast it changes. The $y$-intercept tells where it starts.",
+    "full": "The line meets the $y$-axis at (0, 70), so the value at time 0 is 70.",
+    "per_choice": {
+     "B": "This describes a rate, which is the slope.",
+     "C": "This is the value at $x = 4$, not at $x = 0$.",
+     "D": "This is a time, and time is on the $x$-axis."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the intercept, then checked it from the second point and the slope."
+   },
+   "family": "t:sat-start-of-the-line",
+   "variant": "14",
+   "choices": [
+    {
+     "id": "A",
+     "text": "There were 70 gallons in the tank when the valve was opened."
+    },
+    {
+     "id": "B",
+     "text": "The amount of water decreases by 70 gallons each minute."
+    },
+    {
+     "id": "C",
+     "text": "There were 50 gallons in the tank when the valve was opened."
+    },
+    {
+     "id": "D",
+     "text": "It takes 70 minutes for the tank to be empty."
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "-5*x + 70",
+      "domain": [
+       0,
+       8
+      ]
+     }
+    ],
+    "points": [
+     {
+      "x": 0,
+      "y": 70,
+      "label": "(0, 70)"
+     },
+     {
+      "x": 4,
+      "y": 50,
+      "label": "(4, 50)"
+     }
+    ],
+    "x": {
+     "min": 0,
+     "max": 9,
+     "step": 1,
+     "label": "Time (minutes)"
+    },
+    "y": {
+     "min": 0,
+     "max": 80,
+     "step": 10,
+     "label": "Water (gallons)"
+    }
+   },
+   "id": "sat-start-of-the-line-6e93fed5"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "a solution is where the graphs cross"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of a system of two linear equations is shown. What is the solution $(x, y)$ to the system?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The solution is the one point that is on both lines.",
+    "trap": "Read the $x$-coordinate first, along the horizontal axis.",
+    "full": "The lines cross at $(4, -4)$. Both equations are true there.",
+    "per_choice": {
+     "A": "Swaps the coordinates.",
+     "B": "This is where one line crosses the $y$-axis.",
+     "D": "Has the wrong sign on the $x$-coordinate."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Placed the crossing point, then solved the two equations."
+   },
+   "family": "t:sat-where-two-lines-cross",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(-4, 4)$"
+    },
+    {
+     "id": "B",
+     "text": "$(0, 4)$"
+    },
+    {
+     "id": "C",
+     "text": "$(4, -4)$"
+    },
+    {
+     "id": "D",
+     "text": "$(-4, -4)$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "0.5*x - 6"
+     },
+     {
+      "expr": "-2*x + 4"
+     }
+    ],
+    "x": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "y": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "equal": true
+   },
+   "id": "sat-where-two-lines-cross-2c2bb2bf"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "a solution is where the graphs cross"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of a system of two linear equations is shown. What is the solution $(x, y)$ to the system?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The solution is the one point that is on both lines.",
+    "trap": "Read the $x$-coordinate first, along the horizontal axis.",
+    "full": "The lines cross at $(-2, -3)$. Both equations are true there.",
+    "per_choice": {
+     "A": "Has the wrong sign on the $y$-coordinate.",
+     "C": "Has the wrong sign on the $x$-coordinate.",
+     "D": "This is where one line crosses the $y$-axis."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Placed the crossing point, then solved the two equations."
+   },
+   "family": "t:sat-where-two-lines-cross",
+   "variant": "9",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(-2, 3)$"
+    },
+    {
+     "id": "B",
+     "text": "$(-2, -3)$"
+    },
+    {
+     "id": "C",
+     "text": "$(2, -3)$"
+    },
+    {
+     "id": "D",
+     "text": "$(0, -4)$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "1*x - 1"
+     },
+     {
+      "expr": "-0.5*x - 4"
+     }
+    ],
+    "x": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "y": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "equal": true
+   },
+   "id": "sat-where-two-lines-cross-d016c580"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "a solution is where the graphs cross"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of a system of two linear equations is shown. What is the solution $(x, y)$ to the system?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The solution is the one point that is on both lines.",
+    "trap": "Read the $x$-coordinate first, along the horizontal axis.",
+    "full": "The lines cross at $(4, 3)$. Both equations are true there.",
+    "per_choice": {
+     "A": "This is where one line crosses the $y$-axis.",
+     "B": "Has the wrong sign on the $x$-coordinate.",
+     "C": "Swaps the coordinates."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Placed the crossing point, then solved the two equations."
+   },
+   "family": "t:sat-where-two-lines-cross",
+   "variant": "20",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(0, -1)$"
+    },
+    {
+     "id": "B",
+     "text": "$(-4, 3)$"
+    },
+    {
+     "id": "C",
+     "text": "$(3, 4)$"
+    },
+    {
+     "id": "D",
+     "text": "$(4, 3)$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "1*x - 1"
+     },
+     {
+      "expr": "-0.5*x + 5"
+     }
+    ],
+    "x": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "y": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "equal": true
+   },
+   "id": "sat-where-two-lines-cross-6022cfb6"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "parallel lines have no point in common"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$3x - 8y = 22$\n\n$12x + py = 21$\n\nIn the given system of equations, $p$ is a constant. If the system has no solution, what is the value of $p$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The $x$-coefficient is multiplied by $4$, so the $y$-coefficient must be as well.",
+    "trap": "No solution needs matching coefficients and constants that do not match.",
+    "full": "$p = 4 \\times (-8) = -32$. The constants do not match, because $4 \\times 22 \\ne 21$, so the lines are parallel.",
+    "per_choice": {
+     "B": "Scales the wrong way.",
+     "C": "Adds the difference of the $x$-coefficients. Coefficients of parallel lines are multiples of each other.",
+     "D": "Copies the coefficient of $x$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the ratios, then tested every whole number for equal slopes."
+   },
+   "family": "t:sat-lines-that-never-meet",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-32$"
+    },
+    {
+     "id": "B",
+     "text": "$-2$"
+    },
+    {
+     "id": "C",
+     "text": "1"
+    },
+    {
+     "id": "D",
+     "text": "12"
+    }
+   ],
+   "id": "sat-lines-that-never-meet-d16cd7ff"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "parallel lines have no point in common"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$3x + 8y = 25$\n\n$6x + py = 26$\n\nIn the given system of equations, $p$ is a constant. If the system has no solution, what is the value of $p$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The $x$-coefficient is multiplied by $2$, so the $y$-coefficient must be as well.",
+    "trap": "No solution needs matching coefficients and constants that do not match.",
+    "full": "$p = 2 \\times 8 = 16$. The constants do not match, because $2 \\times 25 \\ne 26$, so the lines are parallel.",
+    "per_choice": {
+     "B": "Adds the difference of the $x$-coefficients. Coefficients of parallel lines are multiples of each other.",
+     "C": "Leaves out the change in the $x$-coefficient.",
+     "D": "Copies the coefficient of $x$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the ratios, then tested every whole number for equal slopes."
+   },
+   "family": "t:sat-lines-that-never-meet",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "16"
+    },
+    {
+     "id": "B",
+     "text": "11"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "6"
+    }
+   ],
+   "id": "sat-lines-that-never-meet-d72d7e45"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "parallel lines have no point in common"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$4x + 2y = 11$\n\n$10x + py = 57$\n\nIn the given system of equations, $p$ is a constant. If the system has no solution, what is the value of $p$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The $x$-coefficient is multiplied by $\\frac{5}{2}$, so the $y$-coefficient must be as well.",
+    "trap": "No solution needs matching coefficients and constants that do not match.",
+    "full": "$p = \\frac{5}{2} \\times 2 = 5$. The constants do not match, because $\\frac{5}{2} \\times 11 \\ne 57$, so the lines are parallel.",
+    "per_choice": {
+     "A": "Leaves out the change in the $x$-coefficient.",
+     "C": "Adds the difference of the $x$-coefficients. Coefficients of parallel lines are multiples of each other.",
+     "D": "Copies the coefficient of $x$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the ratios, then tested every whole number for equal slopes."
+   },
+   "family": "t:sat-lines-that-never-meet",
+   "variant": "9",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "10"
+    }
+   ],
+   "id": "sat-lines-that-never-meet-dc32c068"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "turn two totals into a system"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A truck carries 13 boxes with a total weight of 259 pounds. Each large box weighs 23 pounds and each small box weighs 18 pounds. Which system of equations can be used to find the number of large boxes, $x$, and the number of small boxes, $y$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "One equation counts the boxes, and the other adds up the weight.",
+    "trap": "Keep each amount next to the letter it belongs to.",
+    "full": "The count is $x + y = 13$. The weight is $23x + 18y = 259$.",
+    "per_choice": {
+     "A": "Uses the count where the total amount belongs.",
+     "B": "Swaps the two totals.",
+     "D": "Gives every one of them both amounts."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built both equations, then checked them with the actual counts."
+   },
+   "family": "t:sat-system-from-two-totals",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$23x + 18y = 13$ and $x + y = 41$"
+    },
+    {
+     "id": "B",
+     "text": "$x + y = 259$ and $23x + 18y = 13$"
+    },
+    {
+     "id": "C",
+     "text": "$x + y = 13$ and $23x + 18y = 259$"
+    },
+    {
+     "id": "D",
+     "text": "$x + y = 13$ and $41(x + y) = 259$"
+    }
+   ],
+   "id": "sat-system-from-two-totals-cf273e83"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "turn two totals into a system"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A truck carries 33 boxes with a total weight of 1,015 pounds. Each large box weighs 39 pounds and each small box weighs 22 pounds. Which system of equations can be used to find the number of large boxes, $x$, and the number of small boxes, $y$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "One equation counts the boxes, and the other adds up the weight.",
+    "trap": "Keep each amount next to the letter it belongs to.",
+    "full": "The count is $x + y = 33$. The weight is $39x + 22y = 1015$.",
+    "per_choice": {
+     "A": "Swaps the two totals.",
+     "B": "Matches each amount with the wrong box.",
+     "C": "Uses the count where the total amount belongs."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built both equations, then checked them with the actual counts."
+   },
+   "family": "t:sat-system-from-two-totals",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x + y = 1015$ and $39x + 22y = 33$"
+    },
+    {
+     "id": "B",
+     "text": "$x + y = 33$ and $22x + 39y = 1015$"
+    },
+    {
+     "id": "C",
+     "text": "$39x + 22y = 33$ and $x + y = 61$"
+    },
+    {
+     "id": "D",
+     "text": "$x + y = 33$ and $39x + 22y = 1015$"
+    }
+   ],
+   "id": "sat-system-from-two-totals-499a0858"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "systems",
+   "skills": [
+    "turn two totals into a system"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A truck carries 29 boxes with a total weight of 515 pounds. Each large box weighs 37 pounds and each small box weighs 6 pounds. Which system of equations can be used to find the number of large boxes, $x$, and the number of small boxes, $y$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "One equation counts the boxes, and the other adds up the weight.",
+    "trap": "Keep each amount next to the letter it belongs to.",
+    "full": "The count is $x + y = 29$. The weight is $37x + 6y = 515$.",
+    "per_choice": {
+     "A": "Gives every one of them both amounts.",
+     "B": "Swaps the two totals.",
+     "C": "Uses the count where the total amount belongs."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built both equations, then checked them with the actual counts."
+   },
+   "family": "t:sat-system-from-two-totals",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x + y = 29$ and $43(x + y) = 515$"
+    },
+    {
+     "id": "B",
+     "text": "$x + y = 515$ and $37x + 6y = 29$"
+    },
+    {
+     "id": "C",
+     "text": "$37x + 6y = 29$ and $x + y = 43$"
+    },
+    {
+     "id": "D",
+     "text": "$x + y = 29$ and $37x + 6y = 515$"
+    }
+   ],
+   "id": "sat-system-from-two-totals-c6ec5680"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "write a range as an inequality"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Each day in March, a bakery sold no fewer than 130 loaves and no more than 140 loaves. Which inequality represents this situation, where $n$ is the number of loaves sold on any day in March?",
+   "key": "B",
+   "explanation": {
+    "key_step": "$n$ has a least value, 130, and a greatest value, 140.",
+    "trap": "Both limits have to show. One inequality sign gives only one of them.",
+    "full": "$n$ is 130 or more and 140 or less, so $130 \\le n \\le 140$.",
+    "per_choice": {
+     "A": "Leaves out the lower limit, 130.",
+     "C": "10 is the distance between the two values, not a limit.",
+     "D": "140 is the greatest value, not the least."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Wrote both limits and joined them."
+   },
+   "family": "t:sat-between-two-values",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$n \\le 140$"
+    },
+    {
+     "id": "B",
+     "text": "$130 \\le n \\le 140$"
+    },
+    {
+     "id": "C",
+     "text": "$n \\le 10$"
+    },
+    {
+     "id": "D",
+     "text": "$n \\ge 140$"
+    }
+   ],
+   "id": "sat-between-two-values-138c7981"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "write a range as an inequality"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Each day in March, a bakery sold no fewer than 50 loaves and no more than 90 loaves. Which inequality represents this situation, where $n$ is the number of loaves sold on any day in March?",
+   "key": "A",
+   "explanation": {
+    "key_step": "$n$ has a least value, 50, and a greatest value, 90.",
+    "trap": "Both limits have to show. One inequality sign gives only one of them.",
+    "full": "$n$ is 50 or more and 90 or less, so $50 \\le n \\le 90$.",
+    "per_choice": {
+     "B": "40 is the distance between the two values, not a limit.",
+     "C": "90 is the greatest value, not the least.",
+     "D": "Leaves out the lower limit, 50."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Wrote both limits and joined them."
+   },
+   "family": "t:sat-between-two-values",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$50 \\le n \\le 90$"
+    },
+    {
+     "id": "B",
+     "text": "$n \\le 40$"
+    },
+    {
+     "id": "C",
+     "text": "$n \\ge 90$"
+    },
+    {
+     "id": "D",
+     "text": "$n \\le 90$"
+    }
+   ],
+   "id": "sat-between-two-values-fe244a83"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "write a range as an inequality"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Each day in March, a bakery sold no fewer than 80 loaves and no more than 135 loaves. Which inequality represents this situation, where $n$ is the number of loaves sold on any day in March?",
+   "key": "C",
+   "explanation": {
+    "key_step": "$n$ has a least value, 80, and a greatest value, 135.",
+    "trap": "Both limits have to show. One inequality sign gives only one of them.",
+    "full": "$n$ is 80 or more and 135 or less, so $80 \\le n \\le 135$.",
+    "per_choice": {
+     "A": "55 is the distance between the two values, not a limit.",
+     "B": "80 is the least value, not the greatest.",
+     "D": "135 is the greatest value, not the least."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Wrote both limits and joined them."
+   },
+   "family": "t:sat-between-two-values",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$n \\le 55$"
+    },
+    {
+     "id": "B",
+     "text": "$n \\le 80$"
+    },
+    {
+     "id": "C",
+     "text": "$80 \\le n \\le 135$"
+    },
+    {
+     "id": "D",
+     "text": "$n \\ge 135$"
+    }
+   ],
+   "id": "sat-between-two-values-00190584"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "every row has to satisfy the inequality"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$y < 3x + 10$\n\nFor which of the following lists are all three points $(x, y)$ solutions to the given inequality?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Work out $3x + 10$ for $x = 2$, 4, and 6: 16, 22, and 28.",
+    "trap": "One point that works is not enough. Check all three.",
+    "full": "Each $y$ must be less than 16, 22, and 28, in that order. Only the points $(2, 15)$; $(4, 20)$; $(6, 27)$ fit.",
+    "per_choice": {
+     "B": "These points are on the line, where $y$ equals $3x + 10$. The inequality does not include the line.",
+     "C": "All three points are on the wrong side of the line.",
+     "D": "The point $(2, 17)$ does not work: $3x + 10$ is 16 when $x = 2$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built the list to fit, then tested every point in every choice."
+   },
+   "family": "t:sat-table-that-fits",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(2, 15)$; $(4, 20)$; $(6, 27)$"
+    },
+    {
+     "id": "B",
+     "text": "$(2, 16)$; $(4, 22)$; $(6, 28)$"
+    },
+    {
+     "id": "C",
+     "text": "$(2, 21)$; $(4, 26)$; $(6, 33)$"
+    },
+    {
+     "id": "D",
+     "text": "$(2, 17)$; $(4, 20)$; $(6, 24)$"
+    }
+   ],
+   "id": "sat-table-that-fits-2f310134"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "every row has to satisfy the inequality"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$y > 5x + 10$\n\nFor which of the following lists are all three points $(x, y)$ solutions to the given inequality?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Work out $5x + 10$ for $x = 2$, 4, and 6: 20, 30, and 40.",
+    "trap": "One point that works is not enough. Check all three.",
+    "full": "Each $y$ must be greater than 20, 30, and 40, in that order. Only the points $(2, 23)$; $(4, 33)$; $(6, 43)$ fit.",
+    "per_choice": {
+     "A": "All three points are on the wrong side of the line.",
+     "B": "The point $(4, 28)$ does not work: $5x + 10$ is 30 when $x = 4$.",
+     "C": "These points are on the line, where $y$ equals $5x + 10$. The inequality does not include the line."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built the list to fit, then tested every point in every choice."
+   },
+   "family": "t:sat-table-that-fits",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(2, 18)$; $(4, 28)$; $(6, 36)$"
+    },
+    {
+     "id": "B",
+     "text": "$(2, 24)$; $(4, 28)$; $(6, 41)$"
+    },
+    {
+     "id": "C",
+     "text": "$(2, 20)$; $(4, 30)$; $(6, 40)$"
+    },
+    {
+     "id": "D",
+     "text": "$(2, 23)$; $(4, 33)$; $(6, 43)$"
+    }
+   ],
+   "id": "sat-table-that-fits-be9b0c51"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "every row has to satisfy the inequality"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$y > 5x + 4$\n\nFor which of the following lists are all three points $(x, y)$ solutions to the given inequality?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Work out $5x + 4$ for $x = 2$, 4, and 6: 14, 24, and 34.",
+    "trap": "One point that works is not enough. Check all three.",
+    "full": "Each $y$ must be greater than 14, 24, and 34, in that order. Only the points $(2, 18)$; $(4, 29)$; $(6, 36)$ fit.",
+    "per_choice": {
+     "A": "These points are on the line, where $y$ equals $5x + 4$. The inequality does not include the line.",
+     "C": "All three points are on the wrong side of the line.",
+     "D": "The point $(2, 13)$ does not work: $5x + 4$ is 14 when $x = 2$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built the list to fit, then tested every point in every choice."
+   },
+   "family": "t:sat-table-that-fits",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(2, 14)$; $(4, 24)$; $(6, 34)$"
+    },
+    {
+     "id": "B",
+     "text": "$(2, 18)$; $(4, 29)$; $(6, 36)$"
+    },
+    {
+     "id": "C",
+     "text": "$(2, 10)$; $(4, 20)$; $(6, 33)$"
+    },
+    {
+     "id": "D",
+     "text": "$(2, 13)$; $(4, 25)$; $(6, 39)$"
+    }
+   ],
+   "id": "sat-table-that-fits-a408c78c"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "match a shaded region to its inequality"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The shaded region shown represents all the solutions to a linear inequality. Points on the solid line are also solutions. Which inequality is it?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The line is $y = 2x + 3$, and the region above it is shaded.",
+    "trap": "A solid line means the sign is $\\le$ or $\\ge$.",
+    "full": "The line crosses the $y$-axis at $3$ with a slope of $2$. Above the line, $y$ is greater. So the inequality is $y \\ge 2x + 3$.",
+    "per_choice": {
+     "A": "Has the wrong side and the wrong kind of line.",
+     "B": "Shades the other side. Test the point $(0, 5)$, which is in the shaded region.",
+     "D": "The line itself is part of the solutions."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the line and the side, then tested a point in the shaded region."
+   },
+   "family": "t:sat-shaded-side",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y < 2x + 3$"
+    },
+    {
+     "id": "B",
+     "text": "$y \\le 2x + 3$"
+    },
+    {
+     "id": "C",
+     "text": "$y \\ge 2x + 3$"
+    },
+    {
+     "id": "D",
+     "text": "$y > 2x + 3$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "2*x + 3",
+      "dash": false
+     }
+    ],
+    "regions": [
+     {
+      "where": "y > 2*x + 3"
+     }
+    ],
+    "x": {
+     "min": -6,
+     "max": 6,
+     "step": 1
+    },
+    "y": {
+     "min": -6,
+     "max": 6,
+     "step": 1
+    },
+    "equal": true
+   },
+   "id": "sat-shaded-side-76770be9"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "match a shaded region to its inequality"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The shaded region shown represents all the solutions to a linear inequality. Points on the solid line are also solutions. Which inequality is it?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The line is $y = -\\frac{1}{2}x - 1$, and the region above it is shaded.",
+    "trap": "A solid line means the sign is $\\le$ or $\\ge$.",
+    "full": "The line crosses the $y$-axis at $-1$ with a slope of $-\\frac{1}{2}$. Above the line, $y$ is greater. So the inequality is $y \\ge -\\frac{1}{2}x - 1$.",
+    "per_choice": {
+     "A": "The line slopes the other way.",
+     "B": "The line itself is part of the solutions.",
+     "C": "Has the wrong side and the wrong kind of line."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the line and the side, then tested a point in the shaded region."
+   },
+   "family": "t:sat-shaded-side",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y \\ge \\frac{1}{2}x - 1$"
+    },
+    {
+     "id": "B",
+     "text": "$y > -\\frac{1}{2}x - 1$"
+    },
+    {
+     "id": "C",
+     "text": "$y < -\\frac{1}{2}x - 1$"
+    },
+    {
+     "id": "D",
+     "text": "$y \\ge -\\frac{1}{2}x - 1$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "-0.5*x - 1",
+      "dash": false
+     }
+    ],
+    "regions": [
+     {
+      "where": "y > -0.5*x - 1"
+     }
+    ],
+    "x": {
+     "min": -6,
+     "max": 6,
+     "step": 1
+    },
+    "y": {
+     "min": -6,
+     "max": 6,
+     "step": 1
+    },
+    "equal": true
+   },
+   "id": "sat-shaded-side-5fbcbe3a"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "match a shaded region to its inequality"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The shaded region shown represents all the solutions to a linear inequality. Points on the dashed line are not solutions. Which inequality is it?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The line is $y = 2x - 3$, and the region below it is shaded.",
+    "trap": "A dashed line means the sign is $<$ or $>$.",
+    "full": "The line crosses the $y$-axis at $-3$ with a slope of $2$. Above the line, $y$ is greater. So the inequality is $y < 2x - 3$.",
+    "per_choice": {
+     "A": "Has the wrong side and the wrong kind of line.",
+     "C": "The line itself is not part of the solutions.",
+     "D": "The line slopes the other way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the line and the side, then tested a point in the shaded region."
+   },
+   "family": "t:sat-shaded-side",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y \\ge 2x - 3$"
+    },
+    {
+     "id": "B",
+     "text": "$y < 2x - 3$"
+    },
+    {
+     "id": "C",
+     "text": "$y \\le 2x - 3$"
+    },
+    {
+     "id": "D",
+     "text": "$y < -2x - 3$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "2*x - 3",
+      "dash": true
+     }
+    ],
+    "regions": [
+     {
+      "where": "y < 2*x - 3"
+     }
+    ],
+    "x": {
+     "min": -6,
+     "max": 6,
+     "step": 1
+    },
+    "y": {
+     "min": -6,
+     "max": 6,
+     "step": 1
+    },
+    "equal": true
+   },
+   "id": "sat-shaded-side-fa448fa1"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "two limits at once"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Luis earns \\$18 per hour tutoring and \\$9 per hour babysitting. He can work at most 18 hours this week and wants to earn at least \\$240. Which system of inequalities represents this situation, where $x$ is the number of hours spent tutoring and $y$ is the number of hours spent babysitting?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Hours: $x + y \\le 18$. Money: $18x + 9y \\ge 240$.",
+    "trap": "\"At least\" sounds small but means that number or more.",
+    "full": "At most 18 hours gives $\\le$. At least \\$240 gives $\\ge$. Each rate goes with its own job.",
+    "per_choice": {
+     "B": "Matches each hourly rate with the wrong job.",
+     "C": "Turns both signs around. \"At most\" means $\\le$, and \"at least\" means $\\ge$.",
+     "D": "Says he earns no more than \\$240."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Translated each phrase, then matched the signs to the words."
+   },
+   "family": "t:sat-two-limits-at-once",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x + y \\le 18$ and $18x + 9y \\ge 240$"
+    },
+    {
+     "id": "B",
+     "text": "$x + y \\le 18$ and $9x + 18y \\ge 240$"
+    },
+    {
+     "id": "C",
+     "text": "$x + y \\ge 18$ and $18x + 9y \\le 240$"
+    },
+    {
+     "id": "D",
+     "text": "$x + y \\le 18$ and $18x + 9y \\le 240$"
+    }
+   ],
+   "id": "sat-two-limits-at-once-455b4032"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "two limits at once"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Yusuf earns \\$11 per hour mowing lawns and \\$15 per hour walking dogs. He can work at most 30 hours this week and wants to earn at least \\$390. Which system of inequalities represents this situation, where $x$ is the number of hours spent mowing lawns and $y$ is the number of hours spent walking dogs?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Hours: $x + y \\le 30$. Money: $11x + 15y \\ge 390$.",
+    "trap": "\"At least\" sounds small but means that number or more.",
+    "full": "At most 30 hours gives $\\le$. At least \\$390 gives $\\ge$. Each rate goes with its own job.",
+    "per_choice": {
+     "A": "Says he works 30 hours or more.",
+     "B": "Says he earns no more than \\$390.",
+     "D": "Matches each hourly rate with the wrong job."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Translated each phrase, then matched the signs to the words."
+   },
+   "family": "t:sat-two-limits-at-once",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x + y \\ge 30$ and $11x + 15y \\ge 390$"
+    },
+    {
+     "id": "B",
+     "text": "$x + y \\le 30$ and $11x + 15y \\le 390$"
+    },
+    {
+     "id": "C",
+     "text": "$x + y \\le 30$ and $11x + 15y \\ge 390$"
+    },
+    {
+     "id": "D",
+     "text": "$x + y \\le 30$ and $15x + 11y \\ge 390$"
+    }
+   ],
+   "id": "sat-two-limits-at-once-aac13782"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "two limits at once"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Priya earns \\$12 per hour tutoring and \\$11 per hour babysitting. She can work at most 30 hours this week and wants to earn at least \\$340. Which system of inequalities represents this situation, where $x$ is the number of hours spent tutoring and $y$ is the number of hours spent babysitting?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Hours: $x + y \\le 30$. Money: $12x + 11y \\ge 340$.",
+    "trap": "\"At least\" sounds small but means that number or more.",
+    "full": "At most 30 hours gives $\\le$. At least \\$340 gives $\\ge$. Each rate goes with its own job.",
+    "per_choice": {
+     "A": "Says she works 30 hours or more.",
+     "C": "Says she earns no more than \\$340.",
+     "D": "Turns both signs around. \"At most\" means $\\le$, and \"at least\" means $\\ge$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Translated each phrase, then matched the signs to the words."
+   },
+   "family": "t:sat-two-limits-at-once",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x + y \\ge 30$ and $12x + 11y \\ge 340$"
+    },
+    {
+     "id": "B",
+     "text": "$x + y \\le 30$ and $12x + 11y \\ge 340$"
+    },
+    {
+     "id": "C",
+     "text": "$x + y \\le 30$ and $12x + 11y \\le 340$"
+    },
+    {
+     "id": "D",
+     "text": "$x + y \\ge 30$ and $12x + 11y \\le 340$"
+    }
+   ],
+   "id": "sat-two-limits-at-once-ed70dbbc"
+  }
+ ]
+}

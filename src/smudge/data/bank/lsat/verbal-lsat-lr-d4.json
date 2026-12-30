@@ -1,0 +1,1190 @@
+{
+ "format": 1,
+ "pack": "lsat-lr-d4",
+ "exam": "lsat",
+ "title": "Logical reasoning D4: evaluation and inference",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "lsat-lr-d-ev-01",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "other_cause",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two years ago, some of the students at the Corley School began piano lessons. At that time their grades in mathematics were the same, on average, as those of the other students. Now they are a good deal better. The principal concludes that piano lessons make students better at mathematics.\n\nThe answer to which one of the following questions would be most useful in evaluating the principal's conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Did the students who take piano lessons have better grades in mathematics than the others before their lessons began?"
+    },
+    {
+     "id": "B",
+     "text": "Do most of the students who take piano lessons enjoy them more than they enjoy mathematics?"
+    },
+    {
+     "id": "C",
+     "text": "Did all of the students who take piano lessons have the same piano teacher during those two years?"
+    },
+    {
+     "id": "D",
+     "text": "Did a larger share of the piano group than of the other students get extra help with mathematics in those two years?"
+    },
+    {
+     "id": "E",
+     "text": "Do students who are good at mathematics learn to play the piano more quickly than students who are not?"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The groups began level, so ask what else might have pulled them apart since then.",
+    "trap": "A is usually the right question to ask. Here the passage has already answered it.",
+    "full": "The principal gives the piano the credit for a gap that opened over two years. If the same students were also given extra help with mathematics, that help could account for it. If they were not, the piano is a better explanation. D asks about this.",
+    "per_choice": {
+     "A": "The passage says that the two groups had the same grades at that time.",
+     "B": "What they enjoy does not show what raised their grades.",
+     "C": "The conclusion is about piano lessons, whoever gives them.",
+     "E": "This is about what makes a good pianist, not about what raises grades in mathematics."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ev-02",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "evidence",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "To learn what the wolves of the Dovar hills eat, biologists collected all the droppings that they could find, in every part of the hills and in every month of the year. Deer hair was in nine out of ten of them. Fish bones were in only three out of a hundred. The biologists conclude that the wolves eat a great deal of deer and hardly any fish.\n\nWhich one of the following would it be most useful to know in order to evaluate the biologists' conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "whether deer hair can pass through a wolf without being broken down more easily than fish bones can"
+    },
+    {
+     "id": "B",
+     "text": "whether the wolves eat more fish in some months of the year than they do in other months"
+    },
+    {
+     "id": "C",
+     "text": "whether wolves in other hills eat more deer than the wolves of the Dovar hills do"
+    },
+    {
+     "id": "D",
+     "text": "whether any of the droppings were collected in the parts of the hills that are close to a river"
+    },
+    {
+     "id": "E",
+     "text": "whether there are more deer in the Dovar hills than there are fish in the rivers there"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The droppings show only what gets through the wolf.",
+    "trap": "D would be a fair worry about many such studies, but this one covered every part of the hills.",
+    "full": "The biologists treat what is found in droppings as a fair record of what was eaten. If fish bones are mostly broken down and deer hair is not, the wolves could eat many fish and leave little sign of it. A tests this step.",
+    "per_choice": {
+     "B": "Droppings were collected in every month, so a season of fish would show up in the count.",
+     "C": "The conclusion compares two foods, not two groups of wolves.",
+     "D": "They were collected in every part of the hills, so some were.",
+     "E": "How much of a food there is does not show how much of it the wolves eat."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ev-03",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "plan",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "It takes as much water to make one of the cloth bags that Finch's Market now sells as it does to make 130 of the paper bags that it used to hand out. But a customer uses a cloth bag about 200 times before throwing it away, and each time it takes the place of one paper bag. So every cloth bag that the market sells, its owner says, means that less water is used.\n\nWhich one of the following would it be most useful to know in order to evaluate the owner's claim?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "how many times a customer uses a cloth bag before throwing it away"
+    },
+    {
+     "id": "B",
+     "text": "how many cloth bags a customer buys from the market in a year"
+    },
+    {
+     "id": "C",
+     "text": "how much more a customer pays for a cloth bag than the market paid for a paper bag"
+    },
+    {
+     "id": "D",
+     "text": "how much water it takes to make the plastic bags that other markets hand out"
+    },
+    {
+     "id": "E",
+     "text": "how much water customers use to keep a cloth bag clean"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "The sum counts the water that goes into making the bags and leaves out the water used after that.",
+    "trap": "A is the first thing to ask about such a bag, but the passage has already told us.",
+    "full": "Two hundred paper bags take more water to make than one cloth bag, so the making of the bags favors cloth. But washing the bag might use up the difference. If it takes hardly any water, the owner is probably right. E supplies the missing part.",
+    "per_choice": {
+     "A": "The passage gives the number: about 200.",
+     "B": "The claim is about each bag that is sold, however many there are.",
+     "C": "The claim is about water and not about money.",
+     "D": "The cloth bags take the place of this market's paper bags."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ev-04",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "evidence",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Pictures taken from the air show that Lake Hollin covers exactly as much ground today as it did in 1980. Officials conclude that, in spite of all the water that has been drawn from it for the new farms, the lake holds as much water as it did then.\n\nThe answer to which one of the following questions would be most relevant to evaluating the officials' conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Do the new farms use more water than was used by the farms that were there in 1980?"
+    },
+    {
+     "id": "B",
+     "text": "Has the bed of the lake been raised since 1980 by mud washed into the lake by its rivers?"
+    },
+    {
+     "id": "C",
+     "text": "Would the lake cover less ground if the new farms drew twice as much water from it?"
+    },
+    {
+     "id": "D",
+     "text": "Are there other lakes in the region that cover less ground today than they did in 1980?"
+    },
+    {
+     "id": "E",
+     "text": "Were the pictures of the lake that were taken in 1980 meant to be used for making maps?"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "How much a lake holds depends on its depth as well as on its area.",
+    "trap": "A is about the water that goes out, but the officials' claim is about the water that is still there.",
+    "full": "The pictures show the area only. If the lake has grown shallower, the same area holds less water. If the bed is as it was, the officials are probably right. B asks whether that has happened.",
+    "per_choice": {
+     "A": "The officials allow for the water drawn. The question is what is left.",
+     "C": "This is about what might happen, and not about how much water is there now.",
+     "D": "Other lakes do not tell us how much water is in this one.",
+     "E": "What they were for does not affect the size of the lake in them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ev-05",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "comparison",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Brandt and Sons gives some of its new workers a mentor, and it draws lots to decide which of them will have one. In a study of everyone hired over the past ten years, those who had been given a mentor stayed with the firm for an average of six years, and the others stayed for an average of three. The firm's director concludes that having a mentor leads new workers to stay longer.\n\nThe answer to which one of the following questions would be most useful in evaluating the director's conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "How long had the mentors themselves worked for the firm on average?"
+    },
+    {
+     "id": "B",
+     "text": "Were the workers who were given a mentor more eager to do well than the others?"
+    },
+    {
+     "id": "C",
+     "text": "How long have new workers been with the firm when the lots are drawn?"
+    },
+    {
+     "id": "D",
+     "text": "How many of the workers who were given a mentor had asked to have one?"
+    },
+    {
+     "id": "E",
+     "text": "How many of the workers who left the firm went on to work for a rival?"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Someone who left in the first month may have left before there was any draw.",
+    "trap": "B is a good question about most studies of this kind. Drawing lots is the usual way to keep it from mattering.",
+    "full": "Suppose that the lots are drawn after a year. Then everyone who left in the first year is counted among those without a mentor, and that alone makes the other group look loyal. If the lots are drawn on the first day, this doubt disappears. C asks which it is.",
+    "per_choice": {
+     "A": "This is about the mentors. It does not explain why one group would stay longer than the other.",
+     "B": "Drawing lots tends to spread the eager ones evenly between those who get a mentor and those who do not.",
+     "D": "The lots decided who had a mentor, so asking made no difference.",
+     "E": "Where people went does not show what made them stay or go."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ev-06",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "other_cause",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Robins in the city of Arlen sing at a higher pitch than robins in the forests nearby. The low rumble of traffic makes a low song hard to hear. According to one biologist, each robin that lives in the city learns to raise its song until it can be heard. According to another, robins hatch with a high song or a low one, and in the city those with a low song have found few mates, so that by now nearly all of the robins there have hatched with a high one.\n\nThe answer to which one of the following questions would be most useful in deciding between the two biologists' explanations?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Does a robin that hatches from a city egg but grows up in a quiet place sing as high as the robins in the city do?"
+    },
+    {
+     "id": "B",
+     "text": "Do the robins in the forests near Arlen sing at the same pitch as the robins in forests that are far from any city?"
+    },
+    {
+     "id": "C",
+     "text": "Did the robins in Arlen sing at a lower pitch in the days before there was any traffic in the city?"
+    },
+    {
+     "id": "D",
+     "text": "Do the robins in other cities that have a great deal of traffic also sing at a higher pitch than forest robins do?"
+    },
+    {
+     "id": "E",
+     "text": "Can a robin with a high song be heard from farther away in the city than a robin with a low song can?"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Find a case in which the two explanations predict different things.",
+    "trap": "C is about the city before traffic, which sounds decisive, but both biologists would give the same answer.",
+    "full": "If each robin learns its high song from living in noise, one that grows up in quiet should sing low. If robins hatch with their song, one from a city egg should sing high wherever it grows up. A asks about that case. To the other questions, both biologists would expect the same answers or have nothing to say.",
+    "per_choice": {
+     "B": "Neither explanation says anything about how forest robins differ from one another.",
+     "C": "Both explanations would lead us to expect that they did.",
+     "D": "Both explanations would lead us to expect that they do.",
+     "E": "Both explanations take it that a high song is easier to hear there."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ev-07",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "other_cause",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Each year the city of Lorne counts the crashes at its 400 junctions. In January it put cameras at the ten junctions that had had the most crashes in the year just ended. In the twelve months that followed, there were 30 percent fewer crashes at those ten junctions than in the year before, though as many cars passed through them. At the other junctions, the number did not change. The mayor concludes that the cameras have prevented crashes.\n\nThe answer to which one of the following questions would be most useful in evaluating the mayor's conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Did drivers who knew about the cameras begin to take other roads in order to keep away from the ten junctions?"
+    },
+    {
+     "id": "B",
+     "text": "Did the ten junctions still have more crashes than most of the others in the twelve months after the cameras were put in?"
+    },
+    {
+     "id": "C",
+     "text": "Did the number of crashes at the city's other junctions also fall in the twelve months after the cameras were put in?"
+    },
+    {
+     "id": "D",
+     "text": "Did the drivers who were caught by the cameras at the ten junctions pay the fines that they were sent by the city?"
+    },
+    {
+     "id": "E",
+     "text": "How many crashes had there been at the ten junctions in earlier years, before the one that led the city to choose them?"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "The ten were chosen because of one year, and one year can be unusually bad.",
+    "trap": "C asks for a comparison that the passage has already made.",
+    "full": "Places picked for one very bad year will often do better in the next, with or without a camera. If the ten had been just as bad for years, the fall means something. If that one year was a fluke, the fall may be only a return to normal. E tells the two apart.",
+    "per_choice": {
+     "A": "As many cars passed through the ten junctions as before.",
+     "B": "They may still be the worst and yet be safer than they were. This does not say what caused the fall.",
+     "C": "The passage says that it did not change.",
+     "D": "Paying a fine does not show whether crashes were prevented."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ev-08",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "other_cause",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A tax on imported milk was brought in last year. Since then, the price that dairy farmers in Osterby get for a liter of milk has gone up by a tenth, while they have sold as much milk as before and have spent no more on making it. The minister concludes that the tax has made the dairy farmers of Osterby better off.\n\nWhich one of the following would it be most useful to know in order to evaluate the minister's conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "whether it has cost the dairy farmers of Osterby more to make a liter of milk since the tax was brought in"
+    },
+    {
+     "id": "B",
+     "text": "whether those who bring milk into Osterby from other countries have lost more by the tax than the farmers have gained"
+    },
+    {
+     "id": "C",
+     "text": "whether the price that dairy farmers get has gone up by as much in nearby countries that did not bring in such a tax"
+    },
+    {
+     "id": "D",
+     "text": "whether the price that people in Osterby pay for milk in the shops has gone up by more than a tenth since last year"
+    },
+    {
+     "id": "E",
+     "text": "whether the dairy farmers of Osterby had asked the minister to bring in a tax on imported milk"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The farmers are better off; the question is whether the tax is the reason.",
+    "trap": "A would be the gap in the argument if the passage had not already closed it.",
+    "full": "Prices, sales and costs show that the farmers are doing better than last year. They do not show why. If prices rose as much where there was no tax, something else was probably pushing them up. If they rose far more in Osterby, the tax is a likelier cause. C asks about this.",
+    "per_choice": {
+     "A": "The passage says that they have spent no more.",
+     "B": "The conclusion is about the farmers alone, not about whether the tax was good on the whole.",
+     "D": "What shoppers pay does not change what the farmers get.",
+     "E": "What they asked for does not show what the tax did for them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ev-09",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "evidence",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The account books of the Lissen bridge record a toll on nearly every page until 1412. The books for the years after 1412 have also survived, and there is not one toll in them. A historian concludes that after 1412 people were allowed to cross the bridge for nothing.\n\nThe answer to which one of the following questions would be most useful in evaluating the historian's conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Was the toll that was collected in the years before 1412 higher for carts than for people on foot?"
+    },
+    {
+     "id": "B",
+     "text": "Did more people cross the bridge in the years just after 1412 than in the years just before it?"
+    },
+    {
+     "id": "C",
+     "text": "Were the account books of the bridge in the years before and after 1412 kept by the same person?"
+    },
+    {
+     "id": "D",
+     "text": "Was the right to collect the toll sold in 1412 to someone who kept accounts of his own?"
+    },
+    {
+     "id": "E",
+     "text": "Did the owners of the bridge spend more on repairs after 1412 than they had spent before it?"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The books show that the toll was no longer written down in them, not that no one was collecting it.",
+    "trap": "B would fit a free bridge, but a busier bridge might still have had a toll.",
+    "full": "The historian goes from \"no toll in these books\" to \"no toll at all\". If someone else had bought the right to collect it, it could vanish from these books and still be paid. If no one had, the historian's reading is far stronger. D asks about this.",
+    "per_choice": {
+     "A": "How the old toll was set does not show whether it came to an end.",
+     "B": "More people might cross for many reasons, such as a fair or a new road.",
+     "C": "Whoever kept them, we would still not know whether the toll was written down somewhere else or had stopped.",
+     "E": "What was spent on repairs does not tell us who paid to cross."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ev-10",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "comparison",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Advertisement: A thousand adults took part in a two-year trial. Each of them chose to use either Brillo or an ordinary toothpaste, and for the whole of the two years each of them brushed exactly twice a day, with a nurse looking on. In that time those who used Brillo got 20 percent fewer new cavities, on average, than the others did. So Brillo is better at preventing cavities than ordinary toothpaste is.\n\nThe answer to which one of the following questions would be most useful in evaluating the advertisement's argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "During the trial, how much more did those who chose Brillo spend on toothpaste than the others did?"
+    },
+    {
+     "id": "B",
+     "text": "In the years before the trial, did those who chose Brillo get as many new cavities as the others did?"
+    },
+    {
+     "id": "C",
+     "text": "After the trial, how many of those who had chosen the ordinary toothpaste began to use Brillo?"
+    },
+    {
+     "id": "D",
+     "text": "In the course of two years, how many new cavities does an adult who is not in a trial usually get?"
+    },
+    {
+     "id": "E",
+     "text": "During the trial, did those who chose Brillo brush their teeth more often than the others did?"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "People chose their own toothpaste, so the two groups may have been different from the start.",
+    "trap": "E is a fair worry in most such trials. Here the nurse has taken care of it.",
+    "full": "The two groups brushed equally often and used different toothpastes. But people who choose a special toothpaste may be people who already look after their teeth. If the groups had the same number of cavities before, Brillo is a good explanation of the gap. If the Brillo group already had fewer, it is a poor one. B asks which.",
+    "per_choice": {
+     "A": "The claim is about cavities and not about value for money.",
+     "C": "What people did afterward does not explain what happened during the trial.",
+     "D": "The trial has its own comparison, between those who used Brillo and those who did not.",
+     "E": "All of them brushed exactly twice a day."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ev-11",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "plan",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The city of Tarvik wants to build houses on the land where its airport now stands, which is close to the center, and to build a new airport thirty kilometers away. The mayor says that for people who live in Tarvik, the journey from home to the plane will take no longer than it does now, because a fast train will run between the center and the new airport.\n\nIt would be useful to know the answer to each of the following questions in evaluating the mayor's claim EXCEPT:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Will planes take longer to get to other cities from the new airport than they do now?"
+    },
+    {
+     "id": "B",
+     "text": "How often will the train to the new airport leave from the center?"
+    },
+    {
+     "id": "C",
+     "text": "How long will it take people in the outer parts of Tarvik to get to the center?"
+    },
+    {
+     "id": "D",
+     "text": "How long does it take people to get from home to the present airport?"
+    },
+    {
+     "id": "E",
+     "text": "How long will it take to walk from the train to the planes at the new airport?"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The mayor's claim ends at the plane, so nothing that happens after that can affect it.",
+    "trap": "A is about travel time too, which is why it is easy to pass over. It is the time in the air, not the time from home to the plane.",
+    "full": "The claim is that one journey, from home to the plane, will take no longer than it does now. Getting to the train, waiting for it and walking from it are all parts of the new journey, and the time that people need now is what it is compared with. How long the flight takes is another matter, so A is the exception.",
+    "per_choice": {
+     "B": "A long wait for the train would add to the journey.",
+     "C": "Many of them would have to reach the center before they could take the train.",
+     "D": "The claim compares the new journey with this one.",
+     "E": "This is part of the journey from home to the plane."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ev-12",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "other_cause",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Chess coach: The students in my club trained with the Castellan program for a year, and their ratings went up by an average of 80 points. In the same year, the ratings of the students in the club across the river, who did not use it, went up by an average of 30. They are the same age as ours, and the two clubs were equally strong when the year began. So the program makes young players improve faster.\n\nWhich one of the following would it be most useful to know in order to evaluate the coach's argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "whether the coach's students had higher ratings than the students in the other club when the year began"
+    },
+    {
+     "id": "B",
+     "text": "whether the coach's students would sooner train with the program than play against one another"
+    },
+    {
+     "id": "C",
+     "text": "how many of the coach's students had heard of the program before the club began to use it"
+    },
+    {
+     "id": "D",
+     "text": "whether the students in the other club spent as many hours a week on chess as the coach's students did"
+    },
+    {
+     "id": "E",
+     "text": "how much the ratings of students who did not use the program went up in the course of the year"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Age and strength were the same, so look for another difference between the clubs that could account for the gap.",
+    "trap": "E would be the missing number if the coach had not already given it.",
+    "full": "The coach compares two clubs and gives the program the credit. If the coach's students also spent twice as many hours on chess, the hours could explain the faster progress. If both clubs spent the same time, the program is a better explanation. D asks about this.",
+    "per_choice": {
+     "A": "The passage says that the clubs were equally strong.",
+     "B": "What they like does not show what made them improve.",
+     "C": "Having heard of it does not affect what it did.",
+     "E": "The coach gives a figure for this: 30 points on average."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ev-13",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "other_cause",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A certain fungus grows on the roots of the silver heath. To find out what it does for the plant, botanists treated the soil around fifty silver heaths with a chemical that kills the fungus. Those plants grew only half as much in a year as fifty others whose soil was not treated. The botanists conclude that the fungus helps the silver heath to grow.\n\nThe answer to which one of the following questions would be most useful in evaluating the botanists' conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Does the fungus grow on the roots of any plants other than the silver heath?"
+    },
+    {
+     "id": "B",
+     "text": "Does the fungus grow better on the roots of large silver heaths than on small ones?"
+    },
+    {
+     "id": "C",
+     "text": "Does the silver heath grow more in a year than other plants that live in the same soil?"
+    },
+    {
+     "id": "D",
+     "text": "Does the chemical kill the fungus more quickly in dry soil than it does in wet soil?"
+    },
+    {
+     "id": "E",
+     "text": "Does the chemical slow the growth of silver heaths that have no fungus on their roots?"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "The treated plants lost the fungus, but they were also given the chemical.",
+    "trap": "C turns to other plants, when the test was between silver heaths with and without treatment.",
+    "full": "Two things differ between the groups: the fungus, and the chemical in the soil. If the chemical stunts the plant by itself, that could account for the slow growth. If it does not, the conclusion stands on firmer ground. E separates the two.",
+    "per_choice": {
+     "A": "The conclusion is only about the silver heath.",
+     "B": "This is about what the plant does for the fungus.",
+     "C": "Both of the groups that were compared are silver heaths.",
+     "D": "The speed at which the fungus dies does not tell us whether the chemical itself harms the plant."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ev-14",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "plan",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An electric bus costs the bus company of Harl as much to buy as a diesel bus does, and it can be driven just as far before it wears out. But it costs 40 percent less to run for each kilometer. The company concludes that it will spend less over the coming ten years if it replaces its diesel buses, as they wear out, with electric ones and not with new diesel ones.\n\nWhich one of the following would it be most useful to know in order to evaluate the company's conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "whether other bus companies have found it hard to sell the diesel buses that they no longer need"
+    },
+    {
+     "id": "B",
+     "text": "whether the company would have to pay more for an electric bus than for a new diesel bus"
+    },
+    {
+     "id": "C",
+     "text": "whether the company would have to rebuild its garages before it could keep electric buses in them"
+    },
+    {
+     "id": "D",
+     "text": "whether the people who ride the company's buses would sooner ride in an electric one"
+    },
+    {
+     "id": "E",
+     "text": "whether an electric bus wears out after fewer kilometers than a diesel bus does"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Buying, wear and running are all in the sum; ask what is not.",
+    "trap": "E is the kind of cost that such sums often forget, but this one has it in.",
+    "full": "The company compares the price, the working life and the running cost. If the change also means new garages, that single expense could be larger than what is saved in ten years. If it does not, the conclusion looks sound. C asks about a cost that has been left out.",
+    "per_choice": {
+     "A": "The old buses will be worn out, and they must go under either plan.",
+     "B": "The passage says that they cost the same.",
+     "D": "What riders prefer may matter to the company, but the conclusion is about spending.",
+     "E": "The passage says that it can be driven just as far."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ev-15",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "other_cause",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A person's teeth keep a chemical record of what he ate as a child, and his bones a record of what he ate in his last ten years. A man who was buried in the ancient fishing village of Vesk has teeth that show that he ate no fish as a child, and bones that show that he ate a great deal of it at the end of his life. Archaeologists conclude that he grew up somewhere else and came to Vesk as an adult.\n\nThe answer to which one of the following questions would be most useful in evaluating the archaeologists' conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Did the people of Vesk often bury those who had died while visiting the village?"
+    },
+    {
+     "id": "B",
+     "text": "Did the people of Vesk give fish to children who were growing up in the village?"
+    },
+    {
+     "id": "C",
+     "text": "Did the people of Vesk eat more fish than the people of other fishing villages did?"
+    },
+    {
+     "id": "D",
+     "text": "Did the man live to a greater age than most people who were buried in Vesk?"
+    },
+    {
+     "id": "E",
+     "text": "Did the man eat fish of the same kinds as the other adults who were buried in Vesk?"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The argument takes it that a child in Vesk would have eaten fish.",
+    "trap": "A raises the thought that he was an outsider, but it does not test the evidence that he was.",
+    "full": "Teeth without fish point away from Vesk only if children in Vesk ate fish. If they did not, a man who had lived there all his life would have just such teeth. If they did, the conclusion is a good one. B asks the deciding question.",
+    "per_choice": {
+     "A": "That would cast doubt on whether he lived in Vesk at all. It would not show where he grew up.",
+     "C": "How much others ate does not show where this man grew up.",
+     "D": "His age at death does not show where he grew up.",
+     "E": "This is about the last years of his life, not about his childhood."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ev-16",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "comparison",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Compared with ordinary wheat, Duro wheat gives 15 percent more grain in a dry year and 3 percent less in any other year. In the Kerrin valley, one year in three is dry. A seed company argues that since a gain of 15 percent in one year is more than a loss of 3 percent in each of two, farmers in the valley would harvest more grain in the long run if they sowed Duro every year in place of ordinary wheat.\n\nWhich one of the following would it be most useful to determine in order to evaluate the seed company's argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "how much smaller a harvest of ordinary wheat is in a dry year than it is in other years"
+    },
+    {
+     "id": "B",
+     "text": "how long before the seed is sown farmers in the valley can tell that a year will be dry"
+    },
+    {
+     "id": "C",
+     "text": "how much grain Duro gives in years that are not dry, compared with ordinary wheat"
+    },
+    {
+     "id": "D",
+     "text": "how often the valley has a dry year, compared with how often it has a year of another kind"
+    },
+    {
+     "id": "E",
+     "text": "how much more farmers in the valley are paid for their grain in a dry year than in other years"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The company adds up percentages, but 15 percent of a small harvest can be less than 3 percent of a large one.",
+    "trap": "C is the first gap to look for in an argument about dry years, and the passage has filled it.",
+    "full": "Suppose that a dry year gives only a quarter of the usual harvest. Then a gain of 15 percent on it is less grain than two losses of 3 percent on full harvests, and Duro does worse in the long run. If dry years give nearly as much as others, the company is right. A asks for the missing figure.",
+    "per_choice": {
+     "B": "The plan is to sow Duro every year, so no one needs to know in advance.",
+     "C": "The passage says that it gives 3 percent less.",
+     "D": "The passage says that one year in three is dry.",
+     "E": "The claim is about how much grain is harvested, not about what it sells for."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-in-01",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.must_be_true",
+   "subtype": "amounts",
+   "skills": [
+    "must be true, counting"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Forty boats took part in the harbor race. Twenty-five of them had a crew of more than four. Twenty of the boats finished within the time limit. Every boat that finished within the time limit with a crew of four or fewer was built of wood. Only three of the boats in the race were built of wood.\n\nIf the statements above are true, which one of the following must also be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Every boat with a crew of four or fewer that was not built of wood had finished by the time the limit was reached."
+    },
+    {
+     "id": "B",
+     "text": "Exactly three boats with a crew of four or fewer finished within the time limit."
+    },
+    {
+     "id": "C",
+     "text": "At least seventeen boats with a crew of more than four finished within the time limit."
+    },
+    {
+     "id": "D",
+     "text": "Most of the boats that were built of wood had a crew of four or fewer."
+    },
+    {
+     "id": "E",
+     "text": "At least one of the boats that were built of wood finished within the time limit."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "At most three small crews could have finished in time, because there are only three wooden boats.",
+    "trap": "B takes the largest possible number to be the actual one.",
+    "full": "Any small crew that finished in time was in a wooden boat, and there were three of those. So at most three of the twenty boats that finished in time had small crews. The other seventeen or more had crews of more than four. That is C.",
+    "per_choice": {
+     "A": "The reverse is true: no such boat finished within the limit.",
+     "B": "There could be fewer. A wooden boat may have finished late or had a larger crew.",
+     "D": "Nothing says how many people sailed in the wooden boats.",
+     "E": "All twenty that finished in time could have had large crews and not been wooden."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-in-02",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.most_strongly_supported",
+   "subtype": "inference",
+   "skills": [
+    "most strongly supported"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Three groups of people learned the same list of words equally well and were asked to recall it eight hours later. The first group slept in between and recalled most of the list. The second went about an ordinary day and recalled a third of it. The third lay awake in a dark and quiet room, and recalled nearly as much as those who had slept.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The people in the third group would have recalled the whole of the list if they had also been able to sleep."
+    },
+    {
+     "id": "B",
+     "text": "Much of what the second group forgot was lost because of what they did or met with, and not merely because time had passed."
+    },
+    {
+     "id": "C",
+     "text": "People who want to remember something for a good deal longer than eight hours should go to sleep as soon as they have learned it."
+    },
+    {
+     "id": "D",
+     "text": "The people in the second group had learned the list less thoroughly than the people in the first and third groups."
+    },
+    {
+     "id": "E",
+     "text": "Sleep does nothing to help people remember a list of words other than to keep them from learning more words."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The same eight hours passed for all three groups, so time alone cannot explain the difference.",
+    "trap": "E starts from the right comparison, but goes too far with \"nothing\" and \"other than\".",
+    "full": "The second and third groups were both awake for eight hours, but only one of them had a day full of events. That one forgot far more. So the events, not the hours, account for much of the loss. This is B.",
+    "per_choice": {
+     "A": "The group that slept recalled most of the list, not the whole of it.",
+     "C": "The study says nothing about longer times, and lying awake did nearly as well.",
+     "D": "The passage says that all three groups learned it equally well.",
+     "E": "Too strong. Those who slept did do slightly better, and more words are not the only thing that a day brings."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-in-03",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.most_strongly_supported",
+   "subtype": "inference",
+   "skills": [
+    "most strongly supported"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In Selland it is against the law for a company to sell facts about a customer without the customer's consent. The courts have held that a customer has not consented unless he could have refused and still used the company's service. Of the companies in Selland that sell facts about their customers, nearly all ask each customer to consent, and turn away any customer who refuses.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most of the companies in Selland that offer a service to customers sell facts about those customers."
+    },
+    {
+     "id": "B",
+     "text": "A company in Selland that does not turn away customers who refuse to consent does not break the law."
+    },
+    {
+     "id": "C",
+     "text": "The courts in Selland will not allow a company to sell facts about its customers under any conditions."
+    },
+    {
+     "id": "D",
+     "text": "Most of the customers of these companies would refuse to consent if they could do so and still use the service."
+    },
+    {
+     "id": "E",
+     "text": "Most of the companies in Selland that sell facts about their customers break the law when they do so."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Consent that is a condition of the service does not count, so nearly all of these companies sell without consent.",
+    "trap": "B looks like the other side of the same rule, but keeping customers who refuse does not guarantee that nothing about them is sold.",
+    "full": "A customer who will be turned away if he refuses has not consented, by the courts' test. Nearly all of the selling companies work in this way. So nearly all of them sell without consent, which is against the law. E says \"most\", which is safe.",
+    "per_choice": {
+     "A": "The passage speaks only of the companies that do sell, not of how many do.",
+     "B": "Such a company might sell facts about the customers who refused.",
+     "C": "A company may sell them if the customer was free to refuse and consented.",
+     "D": "We are not told what customers want."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-in-04",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.most_strongly_supported",
+   "subtype": "inference",
+   "skills": [
+    "most strongly supported"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At the only clinic in Dorn, one patient in ten comes nearly every week. These patients make half of all the visits to the clinic in a year. Visits by patients of every kind last about as long as one another, and they are spread evenly over the day and over the year.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The patients who come nearly every week are more seriously ill than most of those who come to the clinic less often."
+    },
+    {
+     "id": "B",
+     "text": "A patient who comes to the clinic nearly every week is likely to be seen by the same doctor on most visits."
+    },
+    {
+     "id": "C",
+     "text": "Most of the visits that are made to the clinic at a typical time of day are made by patients who come there no more than once in a year."
+    },
+    {
+     "id": "D",
+     "text": "Someone who judged the clinic's patients by those who are there at a typical moment would think that more of them come nearly every week than really do."
+    },
+    {
+     "id": "E",
+     "text": "The clinic would have only half as much to do in a year if the patients who now come nearly every week were to come as often as the others do."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "A tenth of the patients make half of the visits, so at a typical moment they are about half of the patients present.",
+    "trap": "E forgets that patients who came as often as the others would still come sometimes.",
+    "full": "Visits are spread evenly and last equally long, so about half of the people who are in the clinic at a typical moment are those who come nearly every week. But they are only a tenth of the patients. Judging by who is there would make them seem five times as common as they are. That is D.",
+    "per_choice": {
+     "A": "Nothing is said about why anyone comes.",
+     "B": "Nothing is said about who sees the patients.",
+     "C": "The other nine-tenths make half of the visits, not most of them, and nothing says how often each of them comes.",
+     "E": "They would still make some visits, so the work would fall by less than half."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

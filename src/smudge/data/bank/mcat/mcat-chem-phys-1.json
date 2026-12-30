@@ -1,0 +1,1624 @@
+{
+ "format": 1,
+ "pack": "mcat-chem-phys-1",
+ "exam": "mcat",
+ "title": "Chemical and physical foundations 1",
+ "licence": "CC BY 4.0",
+ "passages": [
+  {
+   "id": "mcat-p-bicarb",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "Carbon dioxide dissolved in plasma is in equilibrium with bicarbonate:\n\n$$\\text{CO}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{H}^+ + \\text{HCO}_3^-$$\n\nAt 37°C the plasma pH is given by Equation 1, where $[\\text{HCO}_3^-]$ is in mM, $P_{\\text{CO}_2}$ is in mm Hg, and 0.030 converts $P_{\\text{CO}_2}$ to the concentration of dissolved CO₂ in mM.\n\n$$\\text{pH} = 6.1 + \\log\\frac{[\\text{HCO}_3^-]}{0.030 \\times P_{\\text{CO}_2}} \\qquad \\text{(Equation 1)}$$\n\nArterial blood was drawn from four people. The pH and $P_{\\text{CO}_2}$ were measured with electrodes, and $[\\text{HCO}_3^-]$ was calculated with Equation 1 (Table 1). Person 1 was healthy.\n\nIn a second experiment, 10 mmol of HCl was added to each of two flasks. Both held 1.0 L of a solution of 24 mM $\\text{HCO}_3^-$ and 1.2 mM dissolved CO₂. Flask S was sealed with no gas space. Flask O was open, and gas was bubbled through it so that $P_{\\text{CO}_2}$ stayed at 40 mm Hg. The final pH was 6.2 in Flask S and 7.2 in Flask O.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Person",
+     "pH",
+     "PCO₂ (mm Hg)",
+     "HCO₃⁻ (mM)"
+    ],
+    "rows": [
+     [
+      1,
+      "7.40",
+      40,
+      24
+     ],
+     [
+      2,
+      "7.29",
+      26,
+      12
+     ],
+     [
+      3,
+      "7.21",
+      70,
+      27
+     ],
+     [
+      4,
+      "7.58",
+      20,
+      18
+     ]
+    ],
+    "caption": "Table 1. Arterial blood values. The normal pH range is 7.35 to 7.45."
+   }
+  },
+  {
+   "id": "mcat-p-stenosis",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "Plaque can narrow an artery. To study the flow through such a narrowing, researchers built three rigid tubes. Each had a radius of 4.0 mm except in a middle section, the throat, which was 2.0 cm long. The throat radius differed from tube to tube (Table 1).\n\nA mixture of glycerol and water with a density of $1.06 \\times 10^3$ kg/m³ and a viscosity of $4.0 \\times 10^{-3}$ Pa·s was pumped through each tube. The tubes were level. The pump kept the volume flow rate at the same constant value in all three, and dye showed that the flow stayed laminar. Mean speeds were measured with Doppler ultrasound.\n\nThe pressure drop caused by viscosity along the throat was calculated from Poiseuille's law:\n\n$$\\Delta P = \\frac{8 \\eta L Q}{\\pi r^4}$$\n\nwhere $\\eta$ is the viscosity, $L$ the length, $Q$ the volume flow rate and $r$ the radius.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Tube",
+     "Throat radius (mm)",
+     "Mean speed in throat (cm/s)",
+     "Viscous pressure drop along throat (Pa)"
+    ],
+    "rows": [
+     [
+      1,
+      "4.0",
+      20,
+      8
+     ],
+     [
+      2,
+      "2.0",
+      80,
+      128
+     ],
+     [
+      3,
+      "1.0",
+      "not recorded",
+      2048
+     ]
+    ],
+    "caption": "Table 1. Throat measurements. The speed in Tube 3 was left out because of a recording fault."
+   }
+  },
+  {
+   "id": "mcat-p-pnpp",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "Alkaline phosphatase removes phosphate groups from many molecules. Its activity is often measured with a colorless substrate, *p*-nitrophenyl phosphate (pNPP). The enzyme releases *p*-nitrophenol, whose p$K_a$ is 7.15. The *p*-nitrophenolate ion is yellow and absorbs strongly at 405 nm, with a molar absorptivity of $1.8 \\times 10^4$ M⁻¹ cm⁻¹. The un-ionized *p*-nitrophenol absorbs very little at this wavelength.\n\n$$\\text{pNPP} + \\text{H}_2\\text{O} \\rightarrow p\\text{-nitrophenol} + \\text{phosphate}$$\n\nResearchers measured the initial rate of this reaction at pH 9.8 in cuvettes with a 1.0 cm path. The enzyme concentration was the same in every trial. The trials were repeated with a fixed concentration of one of two reversible inhibitors, X or Y (Figure 1). Further trials showed that the rate without inhibitor levels off at 60 μM/min at high pNPP concentrations.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "figure": {
+    "kind": "chart",
+    "type": "line",
+    "categories": [
+     "0.25",
+     "0.50",
+     "1.0",
+     "2.0",
+     "4.5"
+    ],
+    "series": [
+     {
+      "name": "No inhibitor",
+      "data": [
+       20.0,
+       30.0,
+       40.0,
+       48.0,
+       54.0
+      ]
+     },
+     {
+      "name": "With X",
+      "data": [
+       8.6,
+       15.0,
+       24.0,
+       34.3,
+       45.0
+      ]
+     },
+     {
+      "name": "With Y",
+      "data": [
+       10.0,
+       15.0,
+       20.0,
+       24.0,
+       27.0
+      ]
+     }
+    ],
+    "x": {
+     "label": "pNPP (mM)"
+    },
+    "y": {
+     "label": "Initial rate (μM/min)",
+     "min": 0,
+     "max": 60,
+     "step": 10
+    },
+    "caption": "Figure 1. Initial rate at five concentrations of pNPP. The points on the horizontal axis are not evenly spaced."
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "mcat-bicarb-1",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc5",
+   "subtype": "5a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Acid-base equilibria"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A fifth person has a $P_{\\text{CO}_2}$ of 60 mm Hg and an $[\\text{HCO}_3^-]$ of 18 mM. What is the pH of this person's arterial blood?",
+   "passage": "mcat-p-bicarb",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5.1"
+    },
+    {
+     "id": "B",
+     "text": "5.6"
+    },
+    {
+     "id": "C",
+     "text": "7.1"
+    },
+    {
+     "id": "D",
+     "text": "7.4"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The ratio is $18/(0.030 \\times 60) = 18/1.8 = 10$, and $\\log 10 = 1$.",
+    "trap": "Leaving out 0.030 compares a concentration with a pressure.",
+    "full": "Dissolved CO₂ is $0.030 \\times 60 = 1.8$ mM. The ratio of bicarbonate to dissolved CO₂ is 10, so the pH is $6.1 + 1 = 7.1$.",
+    "per_choice": {
+     "A": "This turns the ratio upside down and subtracts 1 from 6.1.",
+     "B": "This leaves out the factor 0.030 and takes the log of 18/60.",
+     "D": "This is the normal value. It needs a ratio of about 20, not 10."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Chemistry 2e, 14.6 Buffers",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-bicarb-2",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc5",
+   "subtype": "5a",
+   "skills": [
+    "Skill 4: data-based and statistical reasoning",
+    "Acid-base equilibria"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which explanation best accounts for the $P_{\\text{CO}_2}$ of Person 2?",
+   "passage": "mcat-p-bicarb",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A fall in blood pH stimulated breathing."
+    },
+    {
+     "id": "B",
+     "text": "Slow breathing lowered the blood pH."
+    },
+    {
+     "id": "C",
+     "text": "Rapid breathing caused the abnormal pH."
+    },
+    {
+     "id": "D",
+     "text": "The kidneys retained extra bicarbonate."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Person 2 is acidic with low bicarbonate, so the low PCO₂ is the response, not the cause.",
+    "trap": "A low PCO₂ on its own suggests alkalosis. The pH shows which change is the main problem.",
+    "full": "The pH of 7.29 with bicarbonate at 12 mM is a metabolic acidosis. Low pH stimulates ventilation, which removes CO₂ and moves the ratio, and the pH, part of the way back to normal.",
+    "per_choice": {
+     "B": "Slow breathing tends to raise the PCO₂. Person 2 is at 26.",
+     "C": "Rapid breathing alone raises pH, as in Person 4. Person 2 is acidic.",
+     "D": "Extra bicarbonate would raise its level. Here it is half of normal."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 26.5 Disorders of Acid-Base Balance",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-5-disorders-of-acid-base-balance",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-bicarb-4",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc5",
+   "subtype": "5a",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Acid-base equilibria"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A researcher needs a buffer for a sealed vessel that best resists added acid and added base at pH 7.4. At equal total concentrations, which conjugate pair should be chosen?",
+   "passage": "mcat-p-bicarb",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\text{CO}_2/\\text{HCO}_3^-$ (p$K_a$ 6.1)"
+    },
+    {
+     "id": "B",
+     "text": "$\\text{NH}_4^+/\\text{NH}_3$ (p$K_a$ 9.2)"
+    },
+    {
+     "id": "C",
+     "text": "$\\text{H}_3\\text{PO}_4/\\text{H}_2\\text{PO}_4^-$ (p$K_a$ 2.1)"
+    },
+    {
+     "id": "D",
+     "text": "$\\text{H}_2\\text{PO}_4^-/\\text{HPO}_4^{2-}$ (p$K_a$ 7.2)"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "A closed buffer works best when its pKₐ is close to the target pH.",
+    "trap": "Bicarbonate is the main buffer of blood, and it works so well there because the lungs keep the CO₂ level steady. A sealed vessel has no lungs.",
+    "full": "Near its pKₐ a buffer holds similar amounts of acid and base, so it can neutralize either. Of the four, 7.2 is closest to 7.4.",
+    "per_choice": {
+     "A": "At pH 7.4 this pair is about 95% bicarbonate, with little acid left to neutralize added base.",
+     "B": "At pH 7.4 this pair is almost all acid, with little base left to neutralize added acid.",
+     "C": "At pH 7.4 almost none of the acid form is left."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Chemistry 2e, 14.6 Buffers",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-bicarb-5",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc5",
+   "subtype": "5e",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Enzymes"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The enzyme carbonic anhydrase is added to Flask O before the HCl. Compared with the original experiment, the solution will reach:",
+   "passage": "mcat-p-bicarb",
+   "choices": [
+    {
+     "id": "A",
+     "text": "a higher final pH in less time."
+    },
+    {
+     "id": "B",
+     "text": "the same final pH in less time."
+    },
+    {
+     "id": "C",
+     "text": "a higher final pH in the same time."
+    },
+    {
+     "id": "D",
+     "text": "the same final pH in the same time."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "An enzyme changes the rate, not the equilibrium.",
+    "trap": "Faster removal of CO₂ can look like more removal of CO₂.",
+    "full": "Carbonic anhydrase speeds up the forward and reverse reactions equally. The final concentrations, and so the pH, depend on the equilibrium constant, the fixed PCO₂ and the acid added. The enzyme changes none of these.",
+    "per_choice": {
+     "A": "A catalyst does not shift the position of equilibrium, so the final pH does not rise.",
+     "C": "Neither half fits: the enzyme speeds up the reaction and leaves the equilibrium alone.",
+     "D": "The enzyme lowers the activation energy, so equilibrium comes sooner."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 6.5 Enzymes",
+      "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-bicarb-6",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc5",
+   "subtype": "5a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Acid-base equilibria"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Why did the pH fall so much less in Flask O than in Flask S?",
+   "passage": "mcat-p-bicarb",
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "The CO₂ made from the added acid was carried off by the gas."
+    },
+    {
+     "id": "B",
+     "text": "The CO₂ in the gas reacted with part of the added H⁺."
+    },
+    {
+     "id": "C",
+     "text": "The gas supplied fresh HCO₃⁻ for the part used up."
+    },
+    {
+     "id": "D",
+     "text": "The added H⁺ reacted with less HCO₃⁻ in the open flask."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The pH depends on the ratio of HCO₃⁻ to CO₂, and only Flask O could lose CO₂.",
+    "trap": "Both flasks lose about the same HCO₃⁻. The difference lies in the other half of the ratio.",
+    "full": "In both flasks the acid turns about 10 mM of HCO₃⁻ into CO₂. In Flask S this CO₂ stays in solution and the ratio in Equation 1 drops sharply. In Flask O the gas holds dissolved CO₂ at 1.2 mM, so the ratio drops only through the loss of HCO₃⁻. Breathing does the same for blood.",
+    "per_choice": {
+     "B": "CO₂ does not take up H⁺. It forms H⁺ with water.",
+     "C": "The gas holds CO₂, and at this pH new HCO₃⁻ from it would come with new H⁺.",
+     "D": "The same amount of HCl was added, and in both flasks nearly all of it reacted with HCO₃⁻."
+    },
+    "refs": [
+     {
+      "name": "OpenStax, Chemistry 2e, 14.6 Buffers",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-sten-1",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc4",
+   "subtype": "4b",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Fluids"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What was the mean speed in the throat of Tube 3?",
+   "passage": "mcat-p-stenosis",
+   "choices": [
+    {
+     "id": "A",
+     "text": "40 cm/s"
+    },
+    {
+     "id": "B",
+     "text": "160 cm/s"
+    },
+    {
+     "id": "C",
+     "text": "320 cm/s"
+    },
+    {
+     "id": "D",
+     "text": "1,280 cm/s"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The flow rate is fixed, so speed goes as 1 over radius squared.",
+    "trap": "The table shows a factor of 16 in the last column. That is pressure, not speed.",
+    "full": "Continuity gives $A_1v_1 = A_2v_2$. Halving the radius cuts the area to a quarter, so the speed is $4 \\times 80 = 320$ cm/s.",
+    "per_choice": {
+     "A": "This halves the speed in Tube 2. Fluid speeds up in a narrower section.",
+     "B": "This doubles the speed in Tube 2, as if area went with radius and not radius squared.",
+     "D": "This multiplies by 16. The fourth power of radius belongs to the viscous pressure drop, not to speed."
+    },
+    "refs": [
+     {
+      "name": "OpenStax College Physics 2e, 12.1 Flow Rate and Its Relation to Velocity",
+      "url": "https://openstax.org/books/college-physics-2e/pages/12-1-flow-rate-and-its-relation-to-velocity",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-sten-2",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc4",
+   "subtype": "4b",
+   "skills": [
+    "Skill 4: data-based and statistical reasoning",
+    "Fluids"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If a fourth tube had a throat radius of 0.50 mm and the flow stayed laminar, the viscous pressure drop along its throat would be closest to:",
+   "passage": "mcat-p-stenosis",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$4.1 \\times 10^3$ Pa."
+    },
+    {
+     "id": "B",
+     "text": "$8.2 \\times 10^3$ Pa."
+    },
+    {
+     "id": "C",
+     "text": "$1.6 \\times 10^4$ Pa."
+    },
+    {
+     "id": "D",
+     "text": "$3.3 \\times 10^4$ Pa."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Each halving of the radius multiplies the drop by 16, as 8, 128 and 2,048 show.",
+    "trap": "Area scales with the square of the radius. This drop scales with the fourth power.",
+    "full": "With $Q$, $L$ and $\\eta$ fixed, $\\Delta P \\propto 1/r^4$. Halving the radius again gives $2048 \\times 16 \\approx 3.3 \\times 10^4$ Pa.",
+    "per_choice": {
+     "A": "This doubles the value for Tube 3.",
+     "B": "This multiplies the value for Tube 3 by 4, as for area.",
+     "C": "This multiplies by 8, the third power of 2."
+    },
+    "refs": [
+     {
+      "name": "OpenStax College Physics 2e, 12.4 Viscosity and Laminar Flow; Poiseuille's Law",
+      "url": "https://openstax.org/books/college-physics-2e/pages/12-4-viscosity-and-laminar-flow-poiseuilles-law",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-sten-4",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc4",
+   "subtype": "4b",
+   "skills": [
+    "Skill 3: reasoning about the design and execution of research",
+    "Fluids"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which feature of the study lets the researchers link the differences in viscous pressure drop between the tubes to throat radius alone?",
+   "passage": "mcat-p-stenosis",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The throat length and flow rate were the same in every tube."
+    },
+    {
+     "id": "B",
+     "text": "The speed in the throat was measured by a method that did not disturb flow."
+    },
+    {
+     "id": "C",
+     "text": "The fluid had a viscosity higher than that of water in every tube."
+    },
+    {
+     "id": "D",
+     "text": "The tubes were rigid, so no throat widened as the pump ran."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "To isolate one variable, the other variables in the equation must be held constant.",
+    "trap": "Several choices are real strengths of the study. Only one controls the other variables.",
+    "full": "Poiseuille's law has four variables besides $\\Delta P$: viscosity, length, flow rate and radius. The same fluid, length and flow rate leave radius as the only one that changes.",
+    "per_choice": {
+     "B": "This makes the speeds more trustworthy. It does not rule out other causes of the pressure differences.",
+     "C": "What matters is that the viscosity was the same, not that it was high.",
+     "D": "This keeps each radius constant over time. Another variable could still differ between tubes."
+    },
+    "refs": [
+     {
+      "name": "OpenStax College Physics 2e, 12.4 Viscosity and Laminar Flow; Poiseuille's Law",
+      "url": "https://openstax.org/books/college-physics-2e/pages/12-4-viscosity-and-laminar-flow-poiseuilles-law",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-sten-6",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc4",
+   "subtype": "4b",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Fluids"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If viscosity is ignored, which graph shows the pressure along Tube 2?",
+   "passage": "mcat-p-stenosis",
+   "focus": null,
+   "figure": {
+    "kind": "svg",
+    "source": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 440\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"><text x=\"30\" y=\"20\" fill=\"currentColor\" stroke=\"none\" font-weight=\"bold\">Graph 1</text><path d=\"M30 30V160H190\" stroke-width=\"1.6\"/><text x=\"110\" y=\"178\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">Distance along tube</text><text x=\"21\" y=\"95\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" transform=\"rotate(-90 21 95)\">Pressure</text><path d=\"M82.8 36V160\" stroke-width=\"1\" stroke-dasharray=\"2 4\"/><path d=\"M137.2 36V160\" stroke-width=\"1\" stroke-dasharray=\"2 4\"/><polyline points=\"30,62.5 78,62.5 87.6,121 132.4,121 142,121 190,121\" stroke-width=\"2.4\"/><text x=\"235\" y=\"20\" fill=\"currentColor\" stroke=\"none\" font-weight=\"bold\">Graph 2</text><path d=\"M235 30V160H395\" stroke-width=\"1.6\"/><text x=\"315\" y=\"178\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">Distance along tube</text><text x=\"226\" y=\"95\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" transform=\"rotate(-90 226 95)\">Pressure</text><path d=\"M287.8 36V160\" stroke-width=\"1\" stroke-dasharray=\"2 4\"/><path d=\"M342.2 36V160\" stroke-width=\"1\" stroke-dasharray=\"2 4\"/><polyline points=\"235,108 283,108 292.6,49.5 337.4,49.5 347,108 395,108\" stroke-width=\"2.4\"/><text x=\"30\" y=\"225\" fill=\"currentColor\" stroke=\"none\" font-weight=\"bold\">Graph 3</text><path d=\"M30 235V365H190\" stroke-width=\"1.6\"/><text x=\"110\" y=\"383\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">Distance along tube</text><text x=\"21\" y=\"300\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" transform=\"rotate(-90 21 300)\">Pressure</text><path d=\"M82.8 241V365\" stroke-width=\"1\" stroke-dasharray=\"2 4\"/><path d=\"M137.2 241V365\" stroke-width=\"1\" stroke-dasharray=\"2 4\"/><polyline points=\"30,267.5 78,267.5 87.6,326 132.4,326 142,267.5 190,267.5\" stroke-width=\"2.4\"/><text x=\"235\" y=\"225\" fill=\"currentColor\" stroke=\"none\" font-weight=\"bold\">Graph 4</text><path d=\"M235 235V365H395\" stroke-width=\"1.6\"/><text x=\"315\" y=\"383\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">Distance along tube</text><text x=\"226\" y=\"300\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" transform=\"rotate(-90 226 300)\">Pressure</text><path d=\"M287.8 241V365\" stroke-width=\"1\" stroke-dasharray=\"2 4\"/><path d=\"M342.2 241V365\" stroke-width=\"1\" stroke-dasharray=\"2 4\"/><polyline points=\"235,254.5 283,254.5 292.6,293.5 337.4,293.5 347,332.5 395,332.5\" stroke-width=\"2.4\"/><text x=\"30\" y=\"428\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">The throat lies between the dotted lines.</text></svg>"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Graph 1"
+    },
+    {
+     "id": "B",
+     "text": "Graph 2"
+    },
+    {
+     "id": "C",
+     "text": "Graph 3"
+    },
+    {
+     "id": "D",
+     "text": "Graph 4"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Where a level tube narrows the fluid speeds up and its pressure drops.",
+    "trap": "Without viscosity no energy is lost, so the pressure returns to its first value.",
+    "full": "The flow rate is the same everywhere, so the fluid moves faster in the throat. By Bernoulli’s equation the gain in kinetic energy is paid for by a drop in pressure. After the throat the tube is as wide as before, the speed is the same as before, and so is the pressure.",
+    "per_choice": {
+     "A": "The pressure does fall in the throat, but the fluid slows down again after it, so the pressure comes back.",
+     "B": "This is the pattern of the speed. Pressure is lowest where speed is highest.",
+     "D": "Pressure that keeps falling along the flow is an effect of viscosity, which is ignored here."
+    },
+    "refs": [
+     {
+      "name": "OpenStax, College Physics 2e, 12.2 Bernoulli's Equation",
+      "url": "https://openstax.org/books/college-physics-2e/pages/12-2-bernoullis-equation",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax, College Physics 2e, 12.1 Flow Rate and Its Relation to Velocity",
+      "url": "https://openstax.org/books/college-physics-2e/pages/12-1-flow-rate-and-its-relation-to-velocity",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-sten-7",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc4",
+   "subtype": "4d",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Sound"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The ultrasound probe sends and receives, and the fluid moves straight away from it. How do the echoes from Tube 2 compare with the sound that was sent?",
+   "passage": "mcat-p-stenosis",
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Both the wide part and the throat give a lower frequency, and the wide part the lowest."
+    },
+    {
+     "id": "B",
+     "text": "Both the wide part and the throat give a lower frequency, and the throat the lowest."
+    },
+    {
+     "id": "C",
+     "text": "Both the wide part and the throat give a higher frequency, and the throat the highest."
+    },
+    {
+     "id": "D",
+     "text": "Both the wide part and the throat give a higher frequency, and the wide part the highest."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Moving away lowers the frequency, and a higher speed shifts it more.",
+    "trap": "The direction of motion sets the sign of the shift, and the speed sets its size.",
+    "full": "Sound that reflects from something moving away comes back with a lower frequency. The shift is proportional to the speed. In Tube 2 the fluid moves four times as fast in the throat as in the wide part, so the echo from the throat is lowered four times as much.",
+    "per_choice": {
+     "A": "The shift grows with speed, and the fluid is faster in the throat.",
+     "C": "A higher frequency would mean that the fluid moves toward the probe.",
+     "D": "The fluid moves away from the probe, and it moves faster in the throat."
+    },
+    "refs": [
+     {
+      "name": "OpenStax, College Physics 2e, 17.7 Ultrasound",
+      "url": "https://openstax.org/books/college-physics-2e/pages/17-7-ultrasound",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax, College Physics 2e, 12.1 Flow Rate and Its Relation to Velocity",
+      "url": "https://openstax.org/books/college-physics-2e/pages/12-1-flow-rate-and-its-relation-to-velocity",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-pnpp-2",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc5",
+   "subtype": "5e",
+   "skills": [
+    "Skill 4: data-based and statistical reasoning",
+    "Enzymes"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which conclusion about Inhibitor Y do the data support?",
+   "passage": "mcat-p-pnpp",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It raises $K_m$ and leaves $V_{\\max}$ unchanged."
+    },
+    {
+     "id": "B",
+     "text": "It lowers $V_{\\max}$ and raises $K_m$."
+    },
+    {
+     "id": "C",
+     "text": "It lowers $V_{\\max}$ and leaves $K_m$ unchanged."
+    },
+    {
+     "id": "D",
+     "text": "It lowers $V_{\\max}$ and lowers $K_m$."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The rate with Y is half of the uninhibited rate at every concentration.",
+    "trap": "A curve that sits lower does not by itself show what happened to the Michaelis constant.",
+    "full": "Rates of 10, 15, 20, 24 and 27 are half of 20, 30, 40, 48 and 54. Halving every rate halves $V_{\\max}$ to 30 μM/min. The concentration that gives half of the new maximum is still 0.50 mM, so $K_m$ is the same. This is noncompetitive inhibition.",
+    "per_choice": {
+     "A": "This fits Inhibitor X, whose curve closes in on the uninhibited curve.",
+     "B": "If $K_m$ rose too, the rate with Y would be less than half at low pNPP and closer to half at high pNPP. It is half throughout.",
+     "D": "Then the rate at low pNPP would be more than half of the uninhibited rate."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 6.5 Enzymes",
+      "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry, 6.4 Enzyme Inhibition",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.04%3A_Enzyme_Inhibition",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-pnpp-3",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc5",
+   "subtype": "5e",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Enzymes"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If the concentration of pNPP is raised to 100 mM in the presence of Inhibitor X, the initial rate will be closest to:",
+   "passage": "mcat-p-pnpp",
+   "choices": [
+    {
+     "id": "A",
+     "text": "30 μM/min."
+    },
+    {
+     "id": "B",
+     "text": "45 μM/min."
+    },
+    {
+     "id": "C",
+     "text": "50 μM/min."
+    },
+    {
+     "id": "D",
+     "text": "60 μM/min."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "X is competitive, so a large excess of substrate overcomes it.",
+    "trap": "The curve for X lies below the others at first, but it has not leveled off at 4.5 mM.",
+    "full": "The rates with X fit an apparent $K_m$ of about 1.5 mM and the same $V_{\\max}$, 60 μM/min. At 100 mM the rate is $60 \\times 100/101.5 \\approx 59$ μM/min.",
+    "per_choice": {
+     "A": "This is the maximum with Y, not X.",
+     "B": "This is the rate with X at 4.5 mM. The curve is still climbing there.",
+     "C": "The curve does not stop here. X does not lower the maximum rate."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 6.5 Enzymes",
+      "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-pnpp-5",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc5",
+   "subtype": "5e",
+   "skills": [
+    "Skill 4: data-based and statistical reasoning",
+    "Enzymes"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which double-reciprocal plot fits the data for Inhibitor X?",
+   "passage": "mcat-p-pnpp",
+   "focus": null,
+   "figure": {
+    "kind": "svg",
+    "source": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 440\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"><text x=\"30\" y=\"20\" fill=\"currentColor\" stroke=\"none\" font-weight=\"bold\">Graph 1</text><path d=\"M30 30V160H190\" stroke-width=\"1.6\"/><text x=\"110\" y=\"178\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">1/[pNPP]</text><text x=\"21\" y=\"95\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" transform=\"rotate(-90 21 95)\">1/rate</text><polyline points=\"30,144.4 190,101.5\" stroke-width=\"2.4\"/><polyline points=\"30,108 190,65.1\" stroke-width=\"2.4\" stroke-dasharray=\"7 5\"/><text x=\"235\" y=\"20\" fill=\"currentColor\" stroke=\"none\" font-weight=\"bold\">Graph 2</text><path d=\"M235 30V160H395\" stroke-width=\"1.6\"/><text x=\"315\" y=\"178\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">1/[pNPP]</text><text x=\"226\" y=\"95\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" transform=\"rotate(-90 226 95)\">1/rate</text><polyline points=\"235,134 395,103.7\" stroke-width=\"2.4\"/><polyline points=\"235,134 395,43\" stroke-width=\"2.4\" stroke-dasharray=\"7 5\"/><text x=\"30\" y=\"225\" fill=\"currentColor\" stroke=\"none\" font-weight=\"bold\">Graph 3</text><path d=\"M30 235V365H190\" stroke-width=\"1.6\"/><text x=\"110\" y=\"383\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">1/[pNPP]</text><text x=\"21\" y=\"300\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" transform=\"rotate(-90 21 300)\">1/rate</text><polyline points=\"30,339 190,313\" stroke-width=\"2.4\"/><polyline points=\"30,313 190,261\" stroke-width=\"2.4\" stroke-dasharray=\"7 5\"/><text x=\"235\" y=\"225\" fill=\"currentColor\" stroke=\"none\" font-weight=\"bold\">Graph 4</text><path d=\"M235 235V365H395\" stroke-width=\"1.6\"/><text x=\"315\" y=\"383\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">1/[pNPP]</text><text x=\"226\" y=\"300\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\" transform=\"rotate(-90 226 300)\">1/rate</text><polyline points=\"235,339 395,248\" stroke-width=\"2.4\"/><polyline points=\"235,339 395,308.7\" stroke-width=\"2.4\" stroke-dasharray=\"7 5\"/><text x=\"30\" y=\"428\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">Solid line: no inhibitor. Dashed line: with X.</text></svg>"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Graph 1"
+    },
+    {
+     "id": "B",
+     "text": "Graph 2"
+    },
+    {
+     "id": "C",
+     "text": "Graph 3"
+    },
+    {
+     "id": "D",
+     "text": "Graph 4"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "X matters less and less as pNPP rises, so both lines reach the same 1/$V_{\\max}$.",
+    "trap": "On this plot high concentrations lie at the left, near the vertical axis.",
+    "full": "At 0.25 mM pNPP the rate with X is less than half of that without it, but at 4.5 mM it is 45 against 54. A competitor is pushed aside by more substrate, so $V_{\\max}$ is unchanged and $K_m$ seems larger. The lines then meet on the vertical axis at 1/$V_{\\max}$, and the line with X is steeper.",
+    "per_choice": {
+     "A": "Parallel lines mark an uncompetitive inhibitor. The effect of X shrinks as pNPP rises, while that of an uncompetitive one grows.",
+     "C": "Lines that meet on the horizontal axis mark an inhibitor that lowers $V_{\\max}$ and leaves $K_m$, as Y does.",
+     "D": "The two lines are swapped. With X the rate is lower, so 1/rate must be higher."
+    },
+    "refs": [
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry, 6.4 Enzyme Inhibition",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(LibreTexts)/01:_Unit_I-_Structure_and_Catalysis/06:_Enzyme_Activity/6.04:_Enzyme_Inhibition",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-pnpp-6",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc5",
+   "subtype": "5e",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Enzymes"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The trials without inhibitor are repeated with twice as much enzyme. How does the new curve compare with the old one?",
+   "passage": "mcat-p-pnpp",
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "It levels off higher, and reaches half of its maximum at a lower pNPP concentration."
+    },
+    {
+     "id": "B",
+     "text": "It levels off at the same rate, and reaches half of it at a lower pNPP concentration."
+    },
+    {
+     "id": "C",
+     "text": "It levels off at the same rate, and reaches half of it at a higher pNPP concentration."
+    },
+    {
+     "id": "D",
+     "text": "It levels off higher, and reaches half of its maximum at the same pNPP concentration."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "$V_{\\max}$ grows with the amount of enzyme, and $K_m$ does not depend on it.",
+    "trap": "$K_m$ belongs to the enzyme and its substrate, not to how much enzyme is in the cuvette.",
+    "full": "With twice the enzyme, twice as many active sites work at any concentration of pNPP, so every rate doubles. The top of the curve doubles from 60 to 120 μM/min. Half of the new maximum is reached at the same concentration as before, since every point was raised by the same factor.",
+    "per_choice": {
+     "A": "The curve does rise faster, but its half maximum is higher too, and the two effects cancel.",
+     "B": "The top rate is $k_{cat}$ times the amount of enzyme, so it doubles.",
+     "C": "This is the pattern of a competitive inhibitor, such as X."
+    },
+    "refs": [
+     {
+      "name": "LibreTexts, Michaelis-Menten Kinetics",
+      "url": "https://chem.libretexts.org/Bookshelves/Biological_Chemistry/Supplemental_Modules_(Biological_Chemistry)/Enzymes/Enzymatic_Kinetics/Michaelis-Menten_Kinetics",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry, 6.4 Enzyme Inhibition",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(LibreTexts)/01:_Unit_I-_Structure_and_Catalysis/06:_Enzyme_Activity/6.04:_Enzyme_Inhibition",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-pnpp-7",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc5",
+   "subtype": "5e",
+   "skills": [
+    "Skill 3: reasoning about the design and execution of research",
+    "Enzymes"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A student wants to use the same assay for a phosphatase that works best at pH 5.0. Which change to the method would let her measure its rate at 405 nm?",
+   "passage": "mcat-p-pnpp",
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Stop each sample after a set time by adding strong acid, then read it."
+    },
+    {
+     "id": "B",
+     "text": "Run the reaction at pH 9.8 instead, and read it as it proceeds."
+    },
+    {
+     "id": "C",
+     "text": "Stop each sample after a set time by adding strong base, then read it."
+    },
+    {
+     "id": "D",
+     "text": "Raise pNPP far above its $K_m$, and read the reaction as it proceeds."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "At pH 5.0 the product is almost all un-ionized, so it must be ionized before it is read.",
+    "trap": "The best pH for the enzyme and the best pH for the color are not the same.",
+    "full": "The product has a p$K_a$ of 7.15. At pH 5.0 less than 1% of it is the yellow ion, so the absorbance would hardly rise even if the enzyme worked well. Strong base added at a set time stops the enzyme and turns all of the product into the yellow ion. The absorbance then shows how much was made.",
+    "per_choice": {
+     "A": "Acid would turn the last of the yellow ion into the form that absorbs little.",
+     "B": "The yellow ion would form, but the enzyme would be far from the pH at which it works best.",
+     "D": "More product would form, but at pH 5.0 nearly all of it is un-ionized."
+    },
+    "refs": [
+     {
+      "name": "OpenStax, Organic Chemistry, 17.2 Properties of Alcohols and Phenols",
+      "url": "https://openstax.org/books/organic-chemistry/pages/17-2-properties-of-alcohols-and-phenols",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax, Biology 2e, 6.5 Enzymes",
+      "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-d-torque",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc4",
+   "subtype": "4a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Equilibrium"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A person holds a 50 N weight with the forearm level and the elbow at a right angle. The weight is 36 cm from the elbow joint. The forearm and hand weigh 15 N, and their center of gravity is 16 cm from the joint. The biceps pulls straight up 4.0 cm from the joint. How much force does the biceps exert?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "65 N"
+    },
+    {
+     "id": "B",
+     "text": "450 N"
+    },
+    {
+     "id": "C",
+     "text": "510 N"
+    },
+    {
+     "id": "D",
+     "text": "585 N"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Set the torques about the elbow equal, so that the force at the joint drops out.",
+    "trap": "The forearm has weight too, and it acts at its own distance.",
+    "full": "$F(4.0) = 50(36) + 15(16) = 1800 + 240 = 2040$ N·cm, so $F = 510$ N. The muscle pulls close to the joint, so it must pull much harder than the weight it holds.",
+    "per_choice": {
+     "A": "This balances the forces and ignores the lever arms.",
+     "B": "This leaves out the weight of the forearm.",
+     "D": "This puts the weight of the forearm at the hand, 36 cm from the joint."
+    },
+    "refs": [
+     {
+      "name": "OpenStax College Physics 2e, 9.6 Forces and Torques in Muscles and Joints",
+      "url": "https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-d-myelin",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc4",
+   "subtype": "4c",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Specialized cell: nerve cell",
+    "Circuit elements"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A patch of axon membrane behaves like a parallel-plate capacitor. Wrapping the axon in myelin increases the distance between the charged surfaces several-fold. For the same change in membrane voltage, the myelinated patch needs:",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "less charge to move, because its capacitance is lower."
+    },
+    {
+     "id": "B",
+     "text": "more charge to move, because its capacitance is higher."
+    },
+    {
+     "id": "C",
+     "text": "more charge to move, because its electric field is stronger."
+    },
+    {
+     "id": "D",
+     "text": "the same charge to move, because the voltage change is equal."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "For parallel plates, $C$ is proportional to area over separation, and $Q = CV$.",
+    "trap": "A thicker layer can seem able to store more. For a capacitor the opposite is true.",
+    "full": "Greater separation lowers the capacitance. Less charge is then needed for the same change in voltage, so the membrane under myelin charges quickly and the signal travels faster.",
+    "per_choice": {
+     "B": "Capacitance falls as the plates move apart.",
+     "C": "For the same voltage over a greater distance, the field is weaker.",
+     "D": "Charge depends on capacitance as well as voltage."
+    },
+    "refs": [
+     {
+      "name": "OpenStax College Physics 2e, 19.5 Capacitors and Dielectrics",
+      "url": "https://openstax.org/books/college-physics-2e/pages/19-5-capacitors-and-dielectrics",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-d-f18",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc4",
+   "subtype": "4e",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Atomic nucleus"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A PET tracer contains fluorine-18, which decays by positron emission with a half-life of 110 minutes. What does the fluorine-18 become, and about how much of it is left after 5.5 hours?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Oxygen-18, with 1/8 left"
+    },
+    {
+     "id": "B",
+     "text": "Oxygen-18, with 1/3 left"
+    },
+    {
+     "id": "C",
+     "text": "Neon-18, with 1/8 left"
+    },
+    {
+     "id": "D",
+     "text": "Neon-18, with 1/3 left"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "A proton becomes a neutron, so the atomic number falls from 9 to 8 and the mass number stays 18.",
+    "trap": "Beta-minus decay raises the atomic number. Positron emission lowers it.",
+    "full": "Oxygen has atomic number 8. The time is 330/110 = 3 half-lives, which leaves $(1/2)^3 = 1/8$.",
+    "per_choice": {
+     "B": "5.5 hours is 3 half-lives. The amount halves three times, it is not divided by 3.",
+     "C": "Emitting a positron lowers the atomic number by 1. Neon has one more proton than fluorine.",
+     "D": "The atomic number goes down, not up, and three half-lives leave 1/8."
+    },
+    "refs": [
+     {
+      "name": "OpenStax College Physics 2e, 31.4 Nuclear Decay and Conservation Laws",
+      "url": "https://openstax.org/books/college-physics-2e/pages/31-4-nuclear-decay-and-conservation-laws",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "OpenStax College Physics 2e, 31.5 Half-Life and Activity",
+      "url": "https://openstax.org/books/college-physics-2e/pages/31-5-half-life-and-activity",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-d-cation",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc5",
+   "subtype": "5c",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Separations and purifications"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Three proteins have isoelectric points of 4.5, 6.8 and 9.2. The mixture is loaded on a column packed with negatively charged beads. At which pH of the loading buffer will the column hold two of the proteins and let the third flow through?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "4.0"
+    },
+    {
+     "id": "B",
+     "text": "5.6"
+    },
+    {
+     "id": "C",
+     "text": "8.0"
+    },
+    {
+     "id": "D",
+     "text": "10.0"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Negative beads hold positive proteins, and a protein is positive when the pH is below its pI.",
+    "trap": "The type of column is not named. Work from the charge on the beads.",
+    "full": "The pH must lie below two of the isoelectric points and above the third, so between 4.5 and 6.8. At pH 5.6 the proteins with pI 6.8 and 9.2 are positive and bind. The one with pI 4.5 is negative and flows through. A rising salt concentration or a higher pH then frees the other two.",
+    "per_choice": {
+     "A": "Below all three isoelectric points every protein is positive, so all three are held.",
+     "C": "Here only the protein with pI 9.2 is positive and is held.",
+     "D": "Above all three isoelectric points every protein is negative, so none is held."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Organic Chemistry, 26.2 Amino Acids, the Henderson-Hasselbalch Equation and Isoelectric Points",
+      "url": "https://openstax.org/books/organic-chemistry/pages/26-2-amino-acids-and-the-henderson-hasselbalch-equation-isoelectric-points",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-d-bp3",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc5",
+   "subtype": "5b",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Liquid phase: intermolecular forces"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table shows three compounds of similar molar mass. Where would the boiling point of ethylamine, CH₃CH₂NH₂, be expected to fall?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Below −42.1°C"
+    },
+    {
+     "id": "B",
+     "text": "Between −42.1°C and −24.8°C"
+    },
+    {
+     "id": "C",
+     "text": "Between −24.8°C and 78.5°C"
+    },
+    {
+     "id": "D",
+     "text": "Above 78.5°C"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Ethylamine can hydrogen bond with itself, but more weakly than ethanol can.",
+    "trap": "Seeing that hydrogen bonds form is half of the answer. Their strength is the other half.",
+    "full": "Hydrogen bonds between N–H groups put ethylamine above the ether. Nitrogen is less electronegative than oxygen, so these bonds are weaker than those in ethanol, and ethylamine boils at a lower temperature than ethanol does.",
+    "per_choice": {
+     "A": "Propane has only dispersion forces. Ethylamine has these and hydrogen bonds as well.",
+     "B": "Dimethyl ether has no hydrogen on oxygen, so its molecules cannot hydrogen bond with one another. Ethylamine molecules can.",
+     "D": "An N–H bond is less polar than an O–H bond, so its hydrogen bonds are weaker than those of ethanol."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Chemistry 2e, 10.1 Intermolecular Forces",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Compound",
+     "Boiling point (°C)"
+    ],
+    "rows": [
+     [
+      "Propane, CH₃CH₂CH₃",
+      "−42.1"
+     ],
+     [
+      "Dimethyl ether, CH₃OCH₃",
+      "−24.8"
+     ],
+     [
+      "Ethanol, CH₃CH₂OH",
+      "78.5"
+     ]
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-d-acyl2",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc5",
+   "subtype": "5d",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Acid derivatives (anhydrides, amides, esters)"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Equal amounts of four compounds, each with an acetyl group, are mixed separately with the same amine in water at pH 8. No enzyme is present. Which compound would transfer its acetyl group to the amine fastest?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Ethyl acetate, an ester"
+    },
+    {
+     "id": "B",
+     "text": "Acetyl-CoA, a thioester"
+    },
+    {
+     "id": "C",
+     "text": "Acetamide, an amide"
+    },
+    {
+     "id": "D",
+     "text": "Sodium acetate, a salt"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The less the neighboring atom donates its lone pair to the carbonyl, the faster a nucleophile attacks.",
+    "trap": "Going by electronegativity alone would put the ester first. Overlap of the lone pair with the carbonyl matters more here.",
+    "full": "Sulfur's larger orbitals overlap poorly with those of carbon, so the thioester's carbonyl carbon stays open to attack, and a thiolate is a good leaving group. This is one reason cells use acetyl-CoA to carry acetyl groups.",
+    "per_choice": {
+     "A": "Oxygen donates its lone pair to the carbonyl better than sulfur does, so an ester is less reactive than a thioester.",
+     "C": "Nitrogen donates its lone pair strongly. Amides are the least reactive of the common acid derivatives.",
+     "D": "Resonance in the carboxylate ion makes its carbon a poor target, and it has no good leaving group."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Organic Chemistry, 21.2 Nucleophilic Acyl Substitution Reactions",
+      "url": "https://openstax.org/books/organic-chemistry/pages/21-2-nucleophilic-acyl-substitution-reactions",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "OpenStax Organic Chemistry, 21.8 Chemistry of Thioesters and Acyl Phosphates",
+      "url": "https://openstax.org/books/organic-chemistry/pages/21-8-chemistry-of-thioesters-and-acyl-phosphates-biological-carboxylic-acid-derivatives",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-d-dg",
+   "exam": "mcat",
+   "section": "chem",
+   "type": "chem.fc5",
+   "subtype": "5e",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Principles of bioenergetics"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A step in a metabolic pathway has $\\Delta G^{\\circ\\prime} = +1.7$ kJ/mol. In a cell at 37°C, the ratio of products to reactants is held at 0.050. If $RT = 2.6$ kJ/mol and $\\ln(0.050) = -3.0$, which statement is correct?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "The step runs forward, with $\\Delta G \\approx -6$ kJ/mol."
+    },
+    {
+     "id": "B",
+     "text": "The step runs forward, with $\\Delta G \\approx -8$ kJ/mol."
+    },
+    {
+     "id": "C",
+     "text": "The step runs in reverse, with $\\Delta G \\approx +2$ kJ/mol."
+    },
+    {
+     "id": "D",
+     "text": "The step runs in reverse, with $\\Delta G \\approx +9$ kJ/mol."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Use $\\Delta G = \\Delta G^{\\circ\\prime} + RT \\ln Q$.",
+    "trap": "A positive standard free energy change does not mean that a step cannot run forward in a cell.",
+    "full": "$1.7 + 2.6(-3.0) = 1.7 - 7.8 \\approx -6.1$ kJ/mol. The low ratio of products to reactants pulls this step forward.",
+    "per_choice": {
+     "B": "This is $RT\\ln Q$ alone. The standard free energy change still has to be added.",
+     "C": "This uses the standard value, which applies only when the ratio is 1.",
+     "D": "This has the sign of $\\ln Q$ wrong."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Chemistry 2e, 16.4 Free Energy",
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-4-free-energy",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

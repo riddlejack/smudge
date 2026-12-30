@@ -1,0 +1,1788 @@
+{
+ "format": 1,
+ "pack": "mcat-bio-biochem-1",
+ "exam": "mcat",
+ "title": "Biological and biochemical foundations 1",
+ "licence": "CC BY 4.0",
+ "passages": [
+  {
+   "id": "mcat-p-hb",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "Hemoglobin A (HbA), the main hemoglobin of adults, has two α and two β subunits. It switches between a low-affinity T state and a high-affinity R state. Certain bonds between subunits form only in the T state and hold it together.\n\nSeveral members of one family have a red blood cell count well above normal, though their lungs, hearts and bone marrow are healthy. Sequencing showed a single amino acid change in the β chain: an aspartate at a contact between subunits is replaced by valine. In HbA, this aspartate accepts a hydrogen bond from the neighboring subunit, and only in the T state.\n\nResearchers purified the variant, called Hb V, and measured its oxygen saturation at a range of oxygen partial pressures. HbA was measured under the same conditions (Figure 1). The pH, temperature and 2,3-bisphosphoglycerate concentration were kept constant.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "figure": {
+    "kind": "chart",
+    "type": "line",
+    "categories": [
+     0,
+     10,
+     20,
+     30,
+     40,
+     50,
+     60,
+     70,
+     80,
+     90,
+     100
+    ],
+    "series": [
+     {
+      "name": "HbA",
+      "data": [
+       0,
+       6,
+       31,
+       57,
+       74,
+       84,
+       90,
+       93,
+       95,
+       96,
+       97
+      ]
+     },
+     {
+      "name": "Hb V",
+      "data": [
+       0,
+       38,
+       63,
+       76,
+       83,
+       87,
+       90,
+       92,
+       93,
+       94,
+       95
+      ]
+     }
+    ],
+    "x": {
+     "label": "PO₂ (mm Hg)"
+    },
+    "y": {
+     "label": "O₂ saturation (%)",
+     "min": 0,
+     "max": 100,
+     "step": 20
+    },
+    "caption": "Figure 1. Percent of oxygen-binding sites that are occupied."
+   }
+  },
+  {
+   "id": "mcat-p-mito",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "Researchers isolated mitochondria from the muscle of a healthy volunteer (the control) and from a patient with muscle weakness. The mitochondria were placed in a sealed chamber with inorganic phosphate, and the rate of O₂ use was measured. Compounds were then added one after another. Each one stayed in the chamber for the rest of the run (Table 1).\n\nPyruvate and malate enter the matrix and lead to the production of NADH. Succinate is oxidized to fumarate at Complex II. Oligomycin blocks the flow of protons through ATP synthase. 2,4-Dinitrophenol (DNP) carries protons across the inner mitochondrial membrane. Rotenone blocks the transfer of electrons from Complex I to ubiquinone.\n\nIn a separate run, the patient's mitochondria were given succinate and ADP, without pyruvate, malate or any inhibitor. They used O₂ at a rate close to that of the control mitochondria.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Order",
+     "Addition",
+     "Control",
+     "Patient"
+    ],
+    "rows": [
+     [
+      1,
+      "Pyruvate + malate",
+      12,
+      9
+     ],
+     [
+      2,
+      "ADP",
+      60,
+      14
+     ],
+     [
+      3,
+      "Oligomycin",
+      11,
+      9
+     ],
+     [
+      4,
+      "DNP",
+      95,
+      16
+     ],
+     [
+      5,
+      "Rotenone",
+      3,
+      3
+     ],
+     [
+      6,
+      "Succinate",
+      72,
+      70
+     ]
+    ],
+    "caption": "Table 1. Rate of O₂ use after each addition, in nmol O₂ per minute per mg of protein."
+   }
+  },
+  {
+   "id": "mcat-p-cycle",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "Before a cell divides, it checks its DNA for damage. To study the role of the protein p53, researchers used two human cell lines that differ only in the gene for p53. Line N makes normal p53. Line K makes none.\n\nDividing cells from each line were left untreated, exposed to a dose of radiation that breaks DNA, or grown with Compound T, which binds to microtubules and prevents them from shortening. After 24 hours the DNA was stained with a dye whose fluorescence is proportional to the amount of DNA. The fluorescence of each cell was used to assign it to a phase of the cell cycle (Table 1). G₂ and M cells cannot be told apart by this method.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Cell line",
+     "Treatment",
+     "G₁",
+     "S",
+     "G₂ or M"
+    ],
+    "rows": [
+     [
+      "N",
+      "None",
+      50,
+      30,
+      20
+     ],
+     [
+      "N",
+      "Radiation",
+      70,
+      4,
+      26
+     ],
+     [
+      "N",
+      "Compound T",
+      8,
+      7,
+      85
+     ],
+     [
+      "K",
+      "None",
+      46,
+      33,
+      21
+     ],
+     [
+      "K",
+      "Radiation",
+      19,
+      11,
+      70
+     ],
+     [
+      "K",
+      "Compound T",
+      7,
+      8,
+      85
+     ]
+    ],
+    "caption": "Table 1. Percent of cells in each phase after 24 hours."
+   }
+  },
+  {
+   "id": "mcat-p-water",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "Antidiuretic hormone (ADH) controls how much water the kidneys return to the blood. Three patients came to a clinic because they pass large volumes of urine and are often thirsty. All had normal blood glucose.\n\nEach patient, along with a healthy volunteer, had nothing to drink for 8 hours. The osmolality of their plasma and urine and the level of ADH in their plasma were then measured. Next, each was injected with desmopressin, a synthetic form of ADH, and urine osmolality was measured again (Table 1).\n\nIn the healthy state, plasma osmolality is about 275 to 295 mOsm/kg.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Person",
+     "Plasma osmolality (mOsm/kg)",
+     "Plasma ADH (pg/mL)",
+     "Urine osmolality (mOsm/kg)",
+     "Urine osmolality after desmopressin (mOsm/kg)"
+    ],
+    "rows": [
+     [
+      "Volunteer",
+      289,
+      "5.0",
+      860,
+      875
+     ],
+     [
+      "Patient 1",
+      306,
+      "less than 0.5",
+      140,
+      640
+     ],
+     [
+      "Patient 2",
+      307,
+      "14",
+      155,
+      170
+     ],
+     [
+      "Patient 3",
+      288,
+      "4.5",
+      560,
+      590
+     ]
+    ],
+    "caption": "Table 1. Results after 8 hours without water, and after desmopressin."
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "mcat-hb-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1a",
+   "skills": [
+    "Skill 4: data and statistics"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Blood leaves the lungs at a $P_{\\text{O}_2}$ of 100 mm Hg and leaves a tissue at 30 mm Hg. Based on Figure 1, the fraction of binding sites on Hb V that release oxygen in the tissue is about:",
+   "passage": "mcat-p-hb",
+   "choices": [
+    {
+     "id": "A",
+     "text": "one quarter of that on HbA."
+    },
+    {
+     "id": "B",
+     "text": "half of that on HbA."
+    },
+    {
+     "id": "C",
+     "text": "equal to that on HbA."
+    },
+    {
+     "id": "D",
+     "text": "twice that on HbA."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Take each curve's drop between 100 and 30 mm Hg.",
+    "trap": "Hb V has the higher saturation at 30 mm Hg. That is oxygen it kept, not oxygen it delivered.",
+    "full": "HbA falls from 97% to 57%, about 40 points. Hb V falls from 95% to 76%, about 19 points. That is about half as much.",
+    "per_choice": {
+     "A": "The drop for Hb V is about 19 points and for HbA about 40, which is close to a half.",
+     "C": "The curves are close at 100 mm Hg but well apart at 30.",
+     "D": "This is the other way around. Hb V holds on to more of its oxygen."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 22.5 Transport of Gases",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-hb-2",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1a",
+   "skills": [
+    "Skill 1: concepts and principles"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The shape of the Hb V curve, compared with that of HbA, shows that in Hb V:",
+   "passage": "mcat-p-hb",
+   "choices": [
+    {
+     "id": "A",
+     "text": "binding of one O₂ raises the affinity of the other sites more."
+    },
+    {
+     "id": "B",
+     "text": "each molecule can bind fewer O₂ when it is fully saturated."
+    },
+    {
+     "id": "C",
+     "text": "binding of one O₂ raises the affinity of the other sites less."
+    },
+    {
+     "id": "D",
+     "text": "the first O₂ to bind lowers the affinity of the other sites."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "An S-shaped curve is the sign of cooperative binding. The curve for Hb V has little of the S.",
+    "trap": "The left shift shows higher affinity. The question asks about the shape.",
+    "full": "In HbA, each O₂ that binds pushes the molecule toward the R state and makes the next O₂ easier to bind. Hb V has lost a bond that holds the T state together, so it shifts to the high-affinity form more easily and there is less left to gain.",
+    "per_choice": {
+     "A": "A stronger effect would make the curve more S-shaped, not less.",
+     "B": "Percent saturation does not show how many sites there are, and the variant still has four subunits.",
+     "D": "The curve is steep at first because affinity is high from the start, not because it falls."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 22.5 Transport of Gases",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-hb-3",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which explanation best links the amino acid change to the measured oxygen affinity?",
+   "passage": "mcat-p-hb",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The T state is less stable, so R is favored."
+    },
+    {
+     "id": "B",
+     "text": "The R state is less stable, so T is favored."
+    },
+    {
+     "id": "C",
+     "text": "The heme iron is oxidized, so O₂ binds tightly."
+    },
+    {
+     "id": "D",
+     "text": "The β chain is shorter, so fewer O₂ can bind."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The lost hydrogen bond existed only in the T state.",
+    "trap": "Losing a bond can sound like losing function. Here it removes what held the low-affinity form together.",
+    "full": "Valine has a nonpolar side chain and cannot accept the hydrogen bond. Without it the T state is less stable, the balance moves to the R state, and affinity rises.",
+    "per_choice": {
+     "B": "This would lower the affinity and move the curve to the right.",
+     "C": "Oxidized heme iron does not bind O₂, and the change is at a contact between subunits.",
+     "D": "One amino acid replaces another. The chain keeps its length."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 22.5 Transport of Gases",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-hb-4",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3b",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the most likely reason for the family's high red blood cell count?",
+   "passage": "mcat-p-hb",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The lungs load less oxygen and signal the marrow for more cells."
+    },
+    {
+     "id": "B",
+     "text": "The spleen removes fewer cells because the cells carry more oxygen."
+    },
+    {
+     "id": "C",
+     "text": "The marrow senses high oxygen and makes cells to carry it."
+    },
+    {
+     "id": "D",
+     "text": "The kidneys sense low oxygen and release more erythropoietin."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Hb V releases less oxygen in tissues, and the kidney is one of those tissues.",
+    "trap": "The blood is full of oxygen, yet the tissues are short of it.",
+    "full": "Because Hb V holds its oxygen, tissue oxygen falls. Cells in the kidney respond with more erythropoietin, which makes the marrow produce more red cells.",
+    "per_choice": {
+     "A": "Hb V is about 95% saturated at 100 mm Hg, so loading is close to normal.",
+     "B": "Nothing in the passage points to slower removal, and this would not follow from oxygen content.",
+     "C": "Red cell production rises when oxygen is low in the tissue. The kidney is the main sensor."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 18.3 Erythrocytes",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 22.5 Transport of Gases",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-hb-5",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A sample from a family member who carries one normal and one variant gene is run on a gel at pH 8.6, where hemoglobin is negatively charged. Compared with HbA, Hb V will move toward the positive electrode:",
+   "passage": "mcat-p-hb",
+   "choices": [
+    {
+     "id": "A",
+     "text": "more slowly, because it has a much larger mass."
+    },
+    {
+     "id": "B",
+     "text": "more slowly, because it has less negative charge."
+    },
+    {
+     "id": "C",
+     "text": "faster, because it has more negative charge."
+    },
+    {
+     "id": "D",
+     "text": "at the same rate, because it has the same length."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Aspartate carries a negative charge at pH 8.6 and valine carries none.",
+    "trap": "The chains have the same length, which would matter most in a gel with SDS.",
+    "full": "Each variant β chain loses one negative charge. With less net negative charge, Hb V is pulled more weakly toward the positive electrode.",
+    "per_choice": {
+     "A": "The two differ by one side chain in each β chain. The mass is nearly the same.",
+     "C": "Aspartate is negative at pH 8.6 and valine is neutral, so negative charge is lost.",
+     "D": "In a native gel, charge matters as well as size."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Organic Chemistry, 26.2 Amino Acids, the Henderson-Hasselbalch Equation and Isoelectric Points",
+      "url": "https://openstax.org/books/organic-chemistry/pages/26-2-amino-acids-and-the-henderson-hasselbalch-equation-isoelectric-points",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-mito-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1d",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Oligomycin acts on ATP synthase and not on the electron transport chain. Why does it lower the rate of O₂ use in the control mitochondria?",
+   "passage": "mcat-p-mito",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The proton gradient collapses and electrons stop moving."
+    },
+    {
+     "id": "B",
+     "text": "ADP builds up and blocks electron entry at Complex I."
+    },
+    {
+     "id": "C",
+     "text": "The proton gradient grows until it resists further pumping."
+    },
+    {
+     "id": "D",
+     "text": "ATP builds up and takes the place of O₂ as electron acceptor."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Electron flow and proton pumping are coupled. If protons cannot return, pumping stalls.",
+    "trap": "It is easy to think a blocked synthase means a lost gradient. The gradient gets steeper.",
+    "full": "With ATP synthase blocked, protons pile up outside the matrix. The steeper the gradient, the less energy is left over to drive pumping against it, so electron flow, and O₂ use, slow down.",
+    "per_choice": {
+     "A": "Blocking the way back for protons builds the gradient up. A collapse would speed up O₂ use, as DNP shows.",
+     "B": "A buildup of ADP goes with faster respiration, as the second addition shows.",
+     "D": "ATP does not accept electrons from the chain."
+    },
+    "refs": [
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry, 19.2 ATP Synthesis",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/19%3A_Oxidative_Phosphorylation/19.02%3A_ATP_Synthesis",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "OpenStax Biology 2e, 7.4 Oxidative Phosphorylation",
+      "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-mito-2",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1d",
+   "skills": [
+    "Skill 4: data and statistics"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "After DNP is added to the control mitochondria, most of the energy released by electron transport is:",
+   "passage": "mcat-p-mito",
+   "choices": [
+    {
+     "id": "A",
+     "text": "captured in ATP."
+    },
+    {
+     "id": "B",
+     "text": "stored in NADH."
+    },
+    {
+     "id": "C",
+     "text": "held in the proton gradient."
+    },
+    {
+     "id": "D",
+     "text": "given off as heat."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "DNP lets protons return without passing through ATP synthase.",
+    "trap": "O₂ use is at its fastest, which can look like ATP production at its fastest.",
+    "full": "The chain runs quickly because little gradient is left to oppose proton pumping. The protons flow straight back through DNP, so the energy makes no ATP and becomes heat.",
+    "per_choice": {
+     "A": "Oligomycin is still present, and protons now bypass the synthase.",
+     "B": "NADH is being used up as the source of electrons, not made by the chain.",
+     "C": "DNP lets protons back across the membrane, so the gradient cannot hold the energy."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 7.4 Oxidative Phosphorylation",
+      "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-mito-3b",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1d",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Antimycin A blocks Complex III. If it were added to the control mitochondria after the last step in Table 1, the rate of O₂ use, in nmol per minute per mg, would be closest to:",
+   "passage": "mcat-p-mito",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3."
+    },
+    {
+     "id": "B",
+     "text": "12."
+    },
+    {
+     "id": "C",
+     "text": "72."
+    },
+    {
+     "id": "D",
+     "text": "95."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Electrons from succinate pass from ubiquinone to Complex III on the way to O₂.",
+    "trap": "Succinate gets around the block at Complex I. It cannot get around a block farther along.",
+    "full": "Succinate gives its electrons to ubiquinone by way of Complex II. With Complex III blocked they cannot go on to Complex IV and O₂, so O₂ use falls to about the low level seen after rotenone was added.",
+    "per_choice": {
+     "B": "This is the rate with fuel but no ADP. There, protons limit the chain. Here, electrons would have no path to O₂.",
+     "C": "Electrons from succinate go around Complex I, but they still need Complex III.",
+     "D": "This rate was reached before rotenone, with the whole chain working."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 7.4 Oxidative Phosphorylation",
+      "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-mito-4",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1d",
+   "skills": [
+    "Skill 4: data and statistics"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The data are most consistent with a defect in which component of the patient's mitochondria?",
+   "passage": "mcat-p-mito",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Complex IV"
+    },
+    {
+     "id": "B",
+     "text": "ATP synthase"
+    },
+    {
+     "id": "C",
+     "text": "The carrier that brings ADP into the matrix"
+    },
+    {
+     "id": "D",
+     "text": "Complex I"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Ask which step is needed for pyruvate and malate but not for succinate.",
+    "trap": "The weak response to ADP suggests a fault in making ATP. The weak response to DNP rules that out.",
+    "full": "The patient's rate stays low with NADH-linked fuels, even with DNP, so the fault is not in making ATP. It is normal with succinate, so everything from ubiquinone onward works. Of the choices, that leaves Complex I.",
+    "per_choice": {
+     "A": "Electrons from succinate also need Complex IV, and the rate with succinate is normal.",
+     "B": "DNP removes the need for ATP synthase. It would have restored the rate if the synthase were the problem.",
+     "C": "With this defect too, DNP would have raised the rate. The run with succinate and ADP would also have been slow."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 7.4 Oxidative Phosphorylation",
+      "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-mito-5",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1d",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "During exercise, the lactate level in the patient's blood rises much more than in healthy people. Which process in the patient's muscle best explains this?",
+   "passage": "mcat-p-mito",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Oxidation of pyruvate, which restores NAD⁺ for glycolysis"
+    },
+    {
+     "id": "B",
+     "text": "Reduction of pyruvate, which restores NAD⁺ for glycolysis"
+    },
+    {
+     "id": "C",
+     "text": "Reduction of pyruvate, which supplies NADH for Complex I"
+    },
+    {
+     "id": "D",
+     "text": "Oxidation of lactate, which supplies ATP without oxygen"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "When NADH cannot give its electrons to the chain, the cell gives them to pyruvate.",
+    "trap": "Lactate forms to recycle NAD⁺. The step itself makes no ATP.",
+    "full": "With a weak Complex I, the mitochondria take up electrons from NADH too slowly, and the NAD⁺ that glycolysis needs runs short. Lactate dehydrogenase passes electrons from NADH to pyruvate. This forms lactate and NAD⁺, and glycolysis goes on.",
+    "per_choice": {
+     "A": "Turning pyruvate into lactate is a reduction. Oxidizing pyruvate uses NAD⁺.",
+     "C": "Making lactate uses NADH. It does not supply it.",
+     "D": "This would lower lactate, and oxidizing it makes no ATP directly."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 7.5 Metabolism without Oxygen",
+      "url": "https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-cycle-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2c",
+   "skills": [
+    "Skill 4: data and statistics"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the untreated sample of Line N, a cell in G₁ gives a fluorescence of 200 units. A cell that gives 310 units is most likely:",
+   "passage": "mcat-p-cycle",
+   "choices": [
+    {
+     "id": "A",
+     "text": "in G₁, growing larger."
+    },
+    {
+     "id": "B",
+     "text": "in G₂, preparing to divide."
+    },
+    {
+     "id": "C",
+     "text": "copying its DNA."
+    },
+    {
+     "id": "D",
+     "text": "in metaphase of mitosis."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "G₁ is 200 and G₂ or M is 400, so 310 falls in between.",
+    "trap": "The dye measures DNA, not cell size.",
+    "full": "Only in S phase does a cell have more than the G₁ amount of DNA and less than the G₂ amount.",
+    "per_choice": {
+     "A": "A G₁ cell has not started to copy its DNA and stays near 200.",
+     "B": "A G₂ cell has twice the DNA of a G₁ cell and would give about 400.",
+     "D": "The chromosomes have not separated yet, so the cell would give about 400."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 10.2 The Cell Cycle",
+      "url": "https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-cycle-2b",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2c",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A third cell line makes normal p53 but cannot make p21. If p53 holds cells in G₁ mainly by way of p21, what percentages of irradiated cells in G₁, S, and G₂ or M would be expected in this line?",
+   "passage": "mcat-p-cycle",
+   "choices": [
+    {
+     "id": "A",
+     "text": "About 7, 8 and 85"
+    },
+    {
+     "id": "B",
+     "text": "About 19, 11 and 70"
+    },
+    {
+     "id": "C",
+     "text": "About 46, 33 and 21"
+    },
+    {
+     "id": "D",
+     "text": "About 70, 4 and 26"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Without p21, p53 can do little to hold cells in G₁, so the line should act much like irradiated Line K.",
+    "trap": "Normal p53 suggests a normal result. p53 needs p21 to pass on the signal.",
+    "full": "Damaged DNA raises p53, which raises the production of p21. p21 inhibits cyclin–Cdk complexes and so blocks entry into S phase. If p21 is missing, the result is much the same as if p53 were missing.",
+    "per_choice": {
+     "A": "This is the pattern with Compound T, which acts on the spindle and not on DNA.",
+     "C": "This is untreated Line K. Losing p21 does not hide the damage from the checkpoint in G₂.",
+     "D": "This is irradiated Line N. Its stop in G₁ needs p21, which this line lacks."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 10.3 Control of the Cell Cycle",
+      "url": "https://openstax.org/books/biology-2e/pages/10-3-control-of-the-cell-cycle",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-cycle-3",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2c",
+   "skills": [
+    "Skill 4: data and statistics"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which conclusion do the results for radiation best support?",
+   "passage": "mcat-p-cycle",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Cells without p53 can no longer detect that DNA is damaged."
+    },
+    {
+     "id": "B",
+     "text": "Cells without p53 can still stop before finishing division."
+    },
+    {
+     "id": "C",
+     "text": "Cells without p53 suffer less DNA damage from radiation."
+    },
+    {
+     "id": "D",
+     "text": "Cells without p53 pass through G₂ and M faster after radiation."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Irradiated Line K cells pile up in G₂ or M, so something still holds them there.",
+    "trap": "Losing the G₁ stop is not the same as losing every stop.",
+    "full": "Without p53, few cells stay in G₁. The share in G₂ or M rises from 21% to 70%. That suggests that a checkpoint after S phase works without p53.",
+    "per_choice": {
+     "A": "If so, irradiated Line K should look much like untreated Line K. Instead, 70% of the cells are in G₂ or M.",
+     "C": "The table shows where the cells are in the cycle, not how much damage they have.",
+     "D": "Faster passage would leave fewer cells in G₂ or M, not more."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 10.3 Control of the Cell Cycle",
+      "url": "https://openstax.org/books/biology-2e/pages/10-3-control-of-the-cell-cycle",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-cycle-4",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2c",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Cells treated with Compound T most likely stop at the point in mitosis when:",
+   "passage": "mcat-p-cycle",
+   "choices": [
+    {
+     "id": "A",
+     "text": "chromosomes are about to condense."
+    },
+    {
+     "id": "B",
+     "text": "DNA is about to be copied."
+    },
+    {
+     "id": "C",
+     "text": "the two new nuclei are about to form."
+    },
+    {
+     "id": "D",
+     "text": "sister chromatids are about to be pulled apart."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Moving chromatids to the poles needs microtubules that can shorten.",
+    "trap": "The table cannot tell G₂ from M. The way the compound acts can.",
+    "full": "In anaphase the microtubules attached to the chromatids shorten and pull them to opposite poles. If they cannot shorten, most cells are held in metaphase.",
+    "per_choice": {
+     "A": "Condensing does not depend on microtubules getting shorter.",
+     "B": "This is S phase, before mitosis. Treated cells already have the G₂ or M amount of DNA.",
+     "C": "The cell gets here only after the chromatids have moved, and that is what the compound prevents."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 10.2 The Cell Cycle",
+      "url": "https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-water-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3b",
+   "skills": [
+    "Skill 4: data and statistics"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The results for Patient 2 are best explained by:",
+   "passage": "mcat-p-water",
+   "choices": [
+    {
+     "id": "A",
+     "text": "a pituitary gland that does not release ADH."
+    },
+    {
+     "id": "B",
+     "text": "kidneys that do not respond to ADH."
+    },
+    {
+     "id": "C",
+     "text": "drinking too much water out of habit."
+    },
+    {
+     "id": "D",
+     "text": "an ADH gene that makes an inactive hormone."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "ADH is high, yet the urine stays dilute, and desmopressin does not help.",
+    "trap": "Patients 1 and 2 have almost the same plasma and urine values before the injection. ADH and the response to desmopressin tell them apart.",
+    "full": "There is plenty of hormone, and adding a working form of it changes little. The fault is in the kidney's response. This is nephrogenic diabetes insipidus.",
+    "per_choice": {
+     "A": "This patient has the highest level of ADH in the table.",
+     "C": "Overdrinking tends to dilute the plasma. This patient's plasma is concentrated and ADH is high, yet the urine stays dilute.",
+     "D": "An inactive hormone would be corrected by desmopressin. This patient barely responded."
+    },
+    "refs": [
+     {
+      "name": "NIDDK, Diabetes Insipidus",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/diabetes-insipidus",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-water-2",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Patient 1 had a head injury before the symptoms began. Damage to which cells would best account for the results?",
+   "passage": "mcat-p-water",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Hypothalamic neurons with axons that end in the posterior pituitary"
+    },
+    {
+     "id": "B",
+     "text": "Hypothalamic neurons that release hormones to the anterior pituitary"
+    },
+    {
+     "id": "C",
+     "text": "Endocrine cells of the anterior pituitary that respond to releasing hormones"
+    },
+    {
+     "id": "D",
+     "text": "Endocrine cells of the adrenal cortex that respond to plasma sodium and potassium"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "ADH is made in the hypothalamus and released from the posterior pituitary.",
+    "trap": "The posterior pituitary releases ADH but does not make it.",
+    "full": "Patient 1 has almost no ADH and responds well to desmopressin, so the hormone is missing. The neurons that make ADH have cell bodies in the hypothalamus and send it down their axons to the posterior pituitary.",
+    "per_choice": {
+     "B": "These control hormones such as TSH and ACTH. ADH does not come from the anterior pituitary.",
+     "C": "The anterior pituitary does not make ADH.",
+     "D": "These make aldosterone. ADH would not be low."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 17.3 The Pituitary Gland and Hypothalamus",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "NIDDK, Diabetes Insipidus",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/diabetes-insipidus",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-water-3",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3b",
+   "skills": [
+    "Skill 1: concepts and principles"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the kidneys of Patient 1, desmopressin most directly causes:",
+   "passage": "mcat-p-water",
+   "choices": [
+    {
+     "id": "A",
+     "text": "more sodium pumps in the proximal tubule cells."
+    },
+    {
+     "id": "B",
+     "text": "a higher rate of filtration in the glomerulus."
+    },
+    {
+     "id": "C",
+     "text": "more water channels in the membranes of collecting duct cells."
+    },
+    {
+     "id": "D",
+     "text": "active transport of water out of the collecting duct."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "ADH puts aquaporins into the membrane of collecting duct cells.",
+    "trap": "The hormone makes the duct permeable to water. The salty medulla does the pulling.",
+    "full": "With aquaporins in place, water leaves the duct by osmosis into the concentrated tissue around it. The urine that remains is more concentrated.",
+    "per_choice": {
+     "A": "ADH does not act mainly here, and the proximal tubule reabsorbs salt and water together.",
+     "B": "Filtering more would not concentrate the urine.",
+     "D": "Water moves by osmosis. Cells do not pump it."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 25.8 Endocrine Regulation of Kidney Function",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-water-4",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3b",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Compared with the volunteer after 8 hours without water, body cells of Patient 1 before the injection have most likely:",
+   "passage": "mcat-p-water",
+   "choices": [
+    {
+     "id": "A",
+     "text": "swollen, as water moved into them."
+    },
+    {
+     "id": "B",
+     "text": "shrunk, as water moved out of them."
+    },
+    {
+     "id": "C",
+     "text": "shrunk, as solutes were pumped out of them."
+    },
+    {
+     "id": "D",
+     "text": "kept their size, as only plasma lost water."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Plasma at 306 mOsm/kg is more concentrated than normal, so water leaves cells.",
+    "trap": "The urine is dilute. The plasma, which cells are in contact with through the fluid around them, is concentrated.",
+    "full": "Losing dilute urine leaves the extracellular fluid concentrated. Water moves by osmosis from the cells to that fluid, and the cells shrink.",
+    "per_choice": {
+     "A": "This happens when plasma osmolality is low. It is 306 here.",
+     "C": "Water crosses the membrane by osmosis. Pumping solutes out is not needed.",
+     "D": "Water moves between the compartments until the osmolality is equal."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 26.1 Body Fluids and Fluid Compartments",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-1-body-fluids-and-fluid-compartments",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-d-tea",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A drug blocks voltage-gated K⁺ channels in an axon and has no effect on voltage-gated Na⁺ channels. What change in the action potential would be expected?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "A lower peak, close to the threshold"
+    },
+    {
+     "id": "B",
+     "text": "A faster return to the resting potential"
+    },
+    {
+     "id": "C",
+     "text": "A slower return to the resting potential"
+    },
+    {
+     "id": "D",
+     "text": "A deeper dip below the resting potential"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "K⁺ leaving through voltage-gated channels drives repolarization.",
+    "trap": "Resting K⁺ leak channels are not blocked, so the voltage still returns, only more slowly.",
+    "full": "The upstroke still happens because Na⁺ channels work. Without voltage-gated K⁺ channels, the cell relies on Na⁺ channel inactivation and leak channels, so the action potential lasts longer.",
+    "per_choice": {
+     "A": "The rise to the peak depends on Na⁺ entry, which the drug does not affect.",
+     "B": "K⁺ leaving the cell brings the voltage down. With less of it, the return is slower.",
+     "D": "The dip comes from K⁺ channels that stay open. With them blocked it shrinks or disappears."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 12.4 The Action Potential",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-d-phage",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2b",
+   "skills": [
+    "Skill 3: research design"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two strains of bacteria grow in the two arms of a U-shaped tube. A filter between the arms lets virus-sized particles through but not cells. After a day, some cells in the right arm have a gene from the strain on the left. The result is the same when DNase, which breaks down free DNA, is in the medium. How was the gene most likely transferred?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Transduction"
+    },
+    {
+     "id": "B",
+     "text": "Conjugation"
+    },
+    {
+     "id": "C",
+     "text": "Transformation"
+    },
+    {
+     "id": "D",
+     "text": "Binary fission"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The filter rules out cell contact, and DNase rules out free DNA.",
+    "trap": "Each control removes one route. The answer has to survive both.",
+    "full": "A bacteriophage is small enough to pass through the filter, and its protein coat protects the DNA it carries from DNase.",
+    "per_choice": {
+     "B": "This needs contact between cells, and the filter prevents it.",
+     "C": "This is uptake of free DNA from the medium. DNase would have stopped it.",
+     "D": "This passes genes from a parent cell to its own daughters, not from one strain to another."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Microbiology, 11.6 How Asexual Prokaryotes Achieve Genetic Diversity",
+      "url": "https://openstax.org/books/microbiology/pages/11-6-how-asexual-prokaryotes-achieve-genetic-diversity",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-d-ouabain",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Cells of the intestine take up glucose with a carrier that moves Na⁺ and glucose into the cell together. A drug that blocks only the Na⁺/K⁺ pump is added to these cells. What happens to glucose uptake by the carrier?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "It does not change, as the carrier does not use ATP."
+    },
+    {
+     "id": "B",
+     "text": "It stops at once, as the carrier has lost its supply of ATP."
+    },
+    {
+     "id": "C",
+     "text": "It speeds up over time, as Na⁺ inside the cell attracts glucose."
+    },
+    {
+     "id": "D",
+     "text": "It slows over time, as Na⁺ builds up inside the cell."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The carrier runs on the Na⁺ gradient, and the pump maintains that gradient.",
+    "trap": "This is secondary active transport: no direct use of ATP does not mean no need for ATP.",
+    "full": "With the pump blocked, Na⁺ that enters is not removed. The gradient shrinks little by little, and so does the energy available to bring in glucose.",
+    "per_choice": {
+     "A": "The carrier does not split ATP, but the Na⁺ gradient that drives it depends on a pump that does.",
+     "B": "The carrier uses no ATP. It keeps working until the gradient runs down.",
+     "C": "Na⁺ building up inside weakens the gradient that pulls glucose in."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 5.3 Active Transport",
+      "url": "https://openstax.org/books/biology-2e/pages/5-3-active-transport",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-d-splice",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1b",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A patient has a single base change in the gene for an enzyme. Compared with normal, the mature mRNA is 85 nucleotides longer, but the protein is much shorter. Where is the base change most likely to be?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "In the promoter, ahead of the first exon"
+    },
+    {
+     "id": "B",
+     "text": "At the boundary between an exon and an intron"
+    },
+    {
+     "id": "C",
+     "text": "In the third position of a codon in an exon"
+    },
+    {
+     "id": "D",
+     "text": "In the poly-A signal, near the end of the last exon"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "A longer mRNA with a shorter protein suggests that part of an intron was kept.",
+    "trap": "A longer message does not have to make a longer protein.",
+    "full": "A change at a splice site can leave intron sequence in the mRNA. If the extra 85 fall within the coding sequence, the reading frame shifts after them, since 85 is not a multiple of 3, and the ribosome soon meets a stop codon. A stop codon may also lie in the intron itself.",
+    "per_choice": {
+     "A": "This mostly changes how much mRNA is made, and it would not explain a much shorter protein.",
+     "C": "This is often silent, and by itself it adds no nucleotides.",
+     "D": "This could change the length of the mRNA past the stop codon, but not the length of the protein."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 15.4 RNA Processing in Eukaryotes",
+      "url": "https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-d-link",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1c",
+   "skills": [
+    "Skill 4: data and statistics"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A plant with genotype AaBb was crossed with an aabb plant. The AaBb plant had received A and B together from one parent, and a and b from the other. The table shows the 1,000 offspring. How far apart are the two genes?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "20 map units"
+    },
+    {
+     "id": "B",
+     "text": "25 map units"
+    },
+    {
+     "id": "C",
+     "text": "40 map units"
+    },
+    {
+     "id": "D",
+     "text": "80 map units"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Recombinant offspring are the two smaller classes: 96 + 104 = 200.",
+    "trap": "The total goes in the denominator, not the number of parental types.",
+    "full": "The parental types are AaBb and aabb. The recombinants are Aabb and aaBb. The frequency is $200/1000 = 20\\%$, or 20 map units.",
+    "per_choice": {
+     "B": "This divides the recombinants by the parental types, not by all the offspring.",
+     "C": "This counts each recombinant twice.",
+     "D": "This uses the parental types. Recombinants are the smaller classes."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 13.1 Chromosomal Theory and Genetic Linkage",
+      "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Offspring genotype",
+     "Number"
+    ],
+    "rows": [
+     [
+      "AaBb",
+      407
+     ],
+     [
+      "aabb",
+      393
+     ],
+     [
+      "Aabb",
+      96
+     ],
+     [
+      "aaBb",
+      104
+     ]
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-d-xlinked",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1c",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a large population at Hardy–Weinberg equilibrium, 1 in 50 males has a certain X-linked recessive trait. About what fraction of females are carriers who do not have the trait?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "1 in 2,500"
+    },
+    {
+     "id": "B",
+     "text": "1 in 50"
+    },
+    {
+     "id": "C",
+     "text": "1 in 25"
+    },
+    {
+     "id": "D",
+     "text": "1 in 7"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Males have one X, so the share of affected males is the allele frequency, q.",
+    "trap": "For an autosomal trait you would take a square root. Here you do not.",
+    "full": "$q = 0.02$ and $p = 0.98$. Carrier females are $2pq = 2(0.98)(0.02) \\approx 0.039$, or about 1 in 25.",
+    "per_choice": {
+     "A": "This is the fraction of females who have the trait.",
+     "B": "This is the frequency of the allele. A carrier can get it on either of two X chromosomes.",
+     "D": "This treats 1/50 as the square of the allele frequency. Males have one X, so it is the allele frequency."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 12.2 Characteristics and Traits",
+      "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Results reader</title>
+<link rel="stylesheet" href="popup.css">
+<main>
+  <section id="read" hidden>
+    <h1 id="where"></h1>
+    <p id="found" role="status" aria-live="polite"></p>
+    <div id="peek" hidden><table></table></div>
+    <div class="actions"><button id="go" class="primary">Read this page</button><button id="send" class="primary" hidden>Send to the app</button></div>
+  </section>
+  <section id="setup" hidden>
+    <h1>Connect the app</h1>
+    <p>In the app, open Sources and copy the key.</p>
+    <form><label>Key<input id="key" type="password" autocomplete="off" required></label>
+      <label>App address<input id="app" value="http://127.0.0.1:8765" required></label>
+      <button class="primary">Connect</button></form>
+    <p id="setup-said" role="status"></p>
+  </section>
+  <section id="sites" hidden>
+    <h2>Sites it may read</h2>
+    <ul></ul>
+    <p class="quiet">It reads only when you press Read, only the page in front of you, and sends it only to this computer.</p>
+    <button id="forget" class="link">Disconnect the app</button>
+  </section>
+</main>
+<script src="sites.js"></script>
+<script src="popup.js"></script>
+</html>

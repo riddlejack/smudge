@@ -1,0 +1,297 @@
+{
+  "id": "sat",
+  "name": "SAT",
+  "full_name": "Digital SAT",
+  "scale": {
+    "kind": "points",
+    "min": 400,
+    "max": 1600,
+    "unit": "total score (200-800 per section)",
+    "scored_questions": 90,
+    "shown": "College Board reports 200 to 800 for each section and 400 to 1600 in total. The score depends on which questions you got right, not only how many. This app shows how many you got right. It cannot turn that into an SAT score."
+  },
+  "sections": [
+    {
+      "id": "rw",
+      "name": "Reading and Writing",
+      "short": "R&W",
+      "scored_sections": 2,
+      "questions_per_section": 27,
+      "scored_questions_per_test": 50,
+      "minutes": 32,
+      "seconds_per_question": 71,
+      "blocks": [
+        {
+          "name": "Reading and Writing",
+          "questions": 27,
+          "minutes": 32,
+          "shape": {
+            "says": "One question a text, grouped by skill: craft and structure, information and ideas, conventions, expression of ideas",
+            "order": "listed",
+            "parts": [
+              {
+                "name": "craft and structure",
+                "types": [
+                  "rw.craft_structure"
+                ],
+                "not_kinds": [
+                  "paired"
+                ],
+                "questions": [
+                  6,
+                  8
+                ],
+                "by_topic": true
+              },
+              {
+                "name": "paired texts",
+                "kinds": [
+                  "paired"
+                ],
+                "questions": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "name": "information and ideas",
+                "types": [
+                  "rw.information_ideas"
+                ],
+                "questions": [
+                  6,
+                  8
+                ],
+                "by_topic": true
+              },
+              {
+                "name": "conventions",
+                "types": [
+                  "rw.conventions"
+                ],
+                "questions": [
+                  6,
+                  8
+                ]
+              },
+              {
+                "name": "expression of ideas",
+                "types": [
+                  "rw.expression"
+                ],
+                "questions": [
+                  4,
+                  7
+                ],
+                "by_topic": true
+              }
+            ]
+          }
+        }
+      ],
+      "unlike": [
+        "On the real SAT the second module is harder or easier depending on the first. Here it does not change."
+      ]
+    },
+    {
+      "id": "math",
+      "name": "Math",
+      "short": "Math",
+      "scored_sections": 2,
+      "questions_per_section": 22,
+      "scored_questions_per_test": 40,
+      "minutes": 35,
+      "seconds_per_question": 95,
+      "blocks": [
+        {
+          "name": "Math",
+          "questions": 22,
+          "minutes": 35,
+          "shape": {
+            "says": "Easier ones first, about 1 in 4 with an answer to type",
+            "order": "easy_first",
+            "parts": [
+              {
+                "name": "multiple choice",
+                "formats": [
+                  "one"
+                ],
+                "questions": [
+                  16,
+                  18
+                ]
+              },
+              {
+                "name": "typed answers",
+                "formats": [
+                  "number"
+                ],
+                "questions": [
+                  4,
+                  6
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "tools": [
+        "calculator",
+        "graphing"
+      ],
+      "unlike": [
+        "On the real SAT the second module is harder or easier depending on the first. Here it does not change."
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Reading and Writing, module 1 (27 questions)",
+      "minutes": 32
+    },
+    {
+      "kind": "section",
+      "label": "Reading and Writing, module 2 (27 questions)",
+      "minutes": 32
+    },
+    {
+      "kind": "break",
+      "label": "Break",
+      "minutes": 10
+    },
+    {
+      "kind": "section",
+      "label": "Math, module 1 (22 questions)",
+      "minutes": 35
+    },
+    {
+      "kind": "section",
+      "label": "Math, module 2 (22 questions)",
+      "minutes": 35
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "group": "College",
+  "aliases": [
+    "college board",
+    "digital sat"
+  ],
+  "status": "ready",
+  "edition": {
+    "year": "2026-27",
+    "checked": "2026-12-26"
+  },
+  "body": {
+    "name": "College Board",
+    "url": "https://satsuite.collegeboard.org/sat"
+  },
+  "question_formats": [
+    {
+      "name": "Reading and Writing: one short text (or a pair), one question, four choices",
+      "share": "all 54",
+      "here": "yes"
+    },
+    {
+      "name": "Math: four choices",
+      "share": "about 75% of Math",
+      "here": "yes"
+    },
+    {
+      "name": "Math: type your own answer",
+      "share": "about 25% of Math",
+      "here": "yes"
+    },
+    {
+      "name": "A second module that is easier or harder, chosen by how you did in the first",
+      "share": "both sections",
+      "here": "no",
+      "note": "Our timed sets don't adapt. Bluebook's practice tests do."
+    }
+  ],
+  "missing": [
+    "There is no adaptive full test here. Take the free ones in Bluebook, College Board's testing app.",
+    "The Desmos graphing calculator is built into the real test for all of Math. It is not built in here, so practise with it in Bluebook or at desmos.com.",
+    "The real Math section shows a reference sheet of formulas. Our questions don't show it.",
+    "How hard each question is has been guessed. No students have tested them yet."
+  ],
+  "links": [
+    {
+      "name": "Bluebook practice tests",
+      "what": "Full adaptive tests on the real test screen, scored",
+      "url": "https://bluebook.collegeboard.org/students/download-bluebook",
+      "free": true,
+      "account": true
+    },
+    {
+      "name": "Question bank",
+      "what": "Thousands of official questions by skill and difficulty",
+      "url": "https://satsuitequestionbank.collegeboard.org",
+      "free": true
+    },
+    {
+      "name": "Khan Academy Digital SAT course",
+      "what": "Lessons and practice for every skill, made with College Board",
+      "url": "https://www.khanacademy.org/digital-sat",
+      "free": true
+    }
+  ],
+  "know": [
+    {
+      "text": "Each section has two modules. How you do in the first decides whether the second is easier or harder.",
+      "url": "https://satsuite.collegeboard.org/media/pdf/assessment-framework-for-digital-sat-suite.pdf",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "A wrong answer takes no points off, so leave nothing blank.",
+      "url": "https://satsuite.collegeboard.org/media/pdf/assessment-framework-for-digital-sat-suite.pdf",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "A Desmos graphing calculator is on the screen for all of Math.",
+      "url": "https://satsuite.collegeboard.org/media/pdf/assessment-framework-for-digital-sat-suite.pdf",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "Every Reading and Writing question has its own short text, 25 to 150 words.",
+      "url": "https://satsuite.collegeboard.org/media/pdf/assessment-framework-for-digital-sat-suite.pdf",
+      "read": "2026-12-26"
+    }
+  ],
+  "start": [
+    "math.algebra",
+    "rw.conventions",
+    "rw.information_ideas",
+    "math.advanced_math"
+  ],
+  "full_test": {
+    "order": "fixed",
+    "parts": [
+      {
+        "section": "rw"
+      },
+      {
+        "section": "rw"
+      },
+      {
+        "section": "math"
+      },
+      {
+        "section": "math"
+      }
+    ],
+    "breaks": [
+      {
+        "after": 2,
+        "minutes": 10
+      }
+    ],
+    "says": "The real one has 2 unscored questions in each module and does not say which."
+  }
+}

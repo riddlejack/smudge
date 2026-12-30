@@ -1,0 +1,75 @@
+{
+  "stages": [
+    "reading",
+    "understanding",
+    "setup",
+    "working",
+    "evaluating_choices",
+    "pacing"
+  ],
+  "causes": [
+    {
+      "id": "GAP",
+      "label": "Did not know it",
+      "stage": "understanding",
+      "sections": [
+        "cissp"
+      ],
+      "description": "The fact, rule or term was new or forgotten."
+    },
+    {
+      "id": "MIXED",
+      "label": "Mixed up two things",
+      "stage": "understanding",
+      "sections": [
+        "cissp"
+      ],
+      "description": "Knew both ideas but swapped them, or used one where the other belongs."
+    },
+    {
+      "id": "ASK",
+      "label": "Missed what was asked",
+      "stage": "reading",
+      "sections": [
+        "cissp"
+      ],
+      "description": "Skipped a word such as first, best, most likely, not or except."
+    },
+    {
+      "id": "FACT",
+      "label": "Missed a fact in the question",
+      "stage": "reading",
+      "sections": [
+        "cissp"
+      ],
+      "description": "A detail that changes the answer was read past."
+    },
+    {
+      "id": "TOOL",
+      "label": "Wrong tool or service",
+      "stage": "evaluating_choices",
+      "sections": [
+        "cissp"
+      ],
+      "description": "Picked something that works but does not fit the stated need."
+    },
+    {
+      "id": "HALF",
+      "label": "Picked a half-right choice",
+      "stage": "evaluating_choices",
+      "sections": [
+        "cissp"
+      ],
+      "description": "The choice was true, but did not answer this question or was only partly right."
+    },
+    {
+      "id": "RUSHED",
+      "label": "Ran short of time",
+      "stage": "pacing",
+      "sections": [
+        "cissp"
+      ],
+      "description": "Guessed or hurried because the clock was low."
+    }
+  ]
+}

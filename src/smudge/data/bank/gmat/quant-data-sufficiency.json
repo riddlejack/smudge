@@ -1,0 +1,925 @@
+{
+ "format": 1,
+ "pack": "gmat-quant-data-sufficiency",
+ "exam": "gmat",
+ "title": "Data Sufficiency",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "algebra",
+   "skills": [
+    "count equations, then check they are different"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the value of $x + y$?\n\n(1) $7x + 4y = 53$\n\n(2) $4x + 4y = 32$",
+   "key": "B",
+   "explanation": {
+    "key_step": "Ask whether a statement can be turned into $x + y$ directly.",
+    "trap": "Two equations are not always enough, and one equation is not always too few. Check whether they say different things.",
+    "full": "Statement (2) divides by 4 to give $x + y = 8$. Statement (1) allows many pairs with different sums.",
+    "per_choice": {
+     "A": "Statement (1) settles it, but statement (2) does not. That is not the case here.",
+     "C": "Neither one settles it alone. Together they do. That is not the case here.",
+     "D": "Each statement settles it alone. That is not the case here.",
+     "E": "Even together they leave more than one answer. That is not the case here."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared the equations, then checked every pair of half-integers from -40 to 40."
+   },
+   "family": "t:gmat-ds-sum-of-two",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "id": "gmat-ds-sum-of-two-38e2b78e"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "algebra",
+   "skills": [
+    "count equations, then check they are different"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the value of $x + y$?\n\n(1) $8x + 20y = 128$\n\n(2) $2x + 5y = 32$",
+   "key": "E",
+   "explanation": {
+    "key_step": "Ask whether a statement can be turned into $x + y$ directly.",
+    "trap": "Two equations are not always enough, and one equation is not always too few. Check whether they say different things.",
+    "full": "One statement is 4 times the other, so together they say no more than one of them does.",
+    "per_choice": {
+     "A": "Statement (1) settles it, but statement (2) does not. That is not the case here.",
+     "B": "Statement (2) settles it, but statement (1) does not. That is not the case here.",
+     "C": "Neither one settles it alone. Together they do. That is not the case here.",
+     "D": "Each statement settles it alone. That is not the case here."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared the equations, then checked every pair of half-integers from -40 to 40."
+   },
+   "family": "t:gmat-ds-sum-of-two",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "id": "gmat-ds-sum-of-two-512d4a3c"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "algebra",
+   "skills": [
+    "count equations, then check they are different"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the value of $x + y$?\n\n(1) $3x + 3y = -15$\n\n(2) $7x + 5y = -33$",
+   "key": "A",
+   "explanation": {
+    "key_step": "Ask whether a statement can be turned into $x + y$ directly.",
+    "trap": "Two equations are not always enough, and one equation is not always too few. Check whether they say different things.",
+    "full": "Statement (1) divides by 3 to give $x + y = -5$. Statement (2) allows many pairs with different sums.",
+    "per_choice": {
+     "B": "Statement (2) settles it, but statement (1) does not. That is not the case here.",
+     "C": "Neither one settles it alone. Together they do. That is not the case here.",
+     "D": "Each statement settles it alone. That is not the case here.",
+     "E": "Even together they leave more than one answer. That is not the case here."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared the equations, then checked every pair of half-integers from -40 to 40."
+   },
+   "family": "t:gmat-ds-sum-of-two",
+   "variant": "9",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "id": "gmat-ds-sum-of-two-3b52432e"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "number_properties",
+   "skills": [
+    "odd and even with yes-or-no questions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $a$ and $b$ are integers, is $ab$ even?\n\n(1) $a + b$ is odd.\n\n(2) $a - 2b$ is even.",
+   "key": "D",
+   "explanation": {
+    "key_step": "Only four cases matter: each of $a$ and $b$ is odd or even.",
+    "trap": "A firm \"no\" answers the question just as well as a firm \"yes\".",
+    "full": "With (1) the answer is always yes. With (2) it is always yes.",
+    "per_choice": {
+     "A": "Statement (1) settles it, but statement (2) does not. That is not the case here.",
+     "B": "Statement (2) settles it, but statement (1) does not. That is not the case here.",
+     "C": "Neither one settles it alone. Together they do. That is not the case here.",
+     "E": "Even together they leave more than one answer. That is not the case here."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Checked the four odd and even cases, then every pair of integers from -7 to 7."
+   },
+   "family": "t:gmat-ds-is-it-even",
+   "variant": "9",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "id": "gmat-ds-is-it-even-4c608a4a"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "number_properties",
+   "skills": [
+    "odd and even with yes-or-no questions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $a$ and $b$ are integers, is $ab$ even?\n\n(1) $a + b$ is even.\n\n(2) $3a + 2b$ is odd.",
+   "key": "C",
+   "explanation": {
+    "key_step": "Only four cases matter: each of $a$ and $b$ is odd or even.",
+    "trap": "A firm \"no\" answers the question just as well as a firm \"yes\".",
+    "full": "With (1) the answer is sometimes yes, sometimes no. With (2) it is sometimes yes, sometimes no. With both it is always no.",
+    "per_choice": {
+     "A": "Statement (1) settles it, but statement (2) does not. That is not the case here.",
+     "B": "Statement (2) settles it, but statement (1) does not. That is not the case here.",
+     "D": "Each statement settles it alone. That is not the case here.",
+     "E": "Even together they leave more than one answer. That is not the case here."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Checked the four odd and even cases, then every pair of integers from -7 to 7."
+   },
+   "family": "t:gmat-ds-is-it-even",
+   "variant": "22",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "id": "gmat-ds-is-it-even-432aff04"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "number_properties",
+   "skills": [
+    "odd and even with yes-or-no questions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $a$ and $b$ are integers, is $ab$ even?\n\n(1) $a^2b$ is odd.\n\n(2) $b$ is odd.",
+   "key": "A",
+   "explanation": {
+    "key_step": "Only four cases matter: each of $a$ and $b$ is odd or even.",
+    "trap": "A firm \"no\" answers the question just as well as a firm \"yes\".",
+    "full": "With (1) the answer is always no. With (2) it is sometimes yes, sometimes no.",
+    "per_choice": {
+     "B": "Statement (2) settles it, but statement (1) does not. That is not the case here.",
+     "C": "Neither one settles it alone. Together they do. That is not the case here.",
+     "D": "Each statement settles it alone. That is not the case here.",
+     "E": "Even together they leave more than one answer. That is not the case here."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Checked the four odd and even cases, then every pair of integers from -7 to 7."
+   },
+   "family": "t:gmat-ds-is-it-even",
+   "variant": "24",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "id": "gmat-ds-is-it-even-65a01ec4"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "word_problems",
+   "skills": [
+    "a ratio plus one more fact"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many poets are in a writing workshop that has at least one poet and one novelist?\n\n(1) The ratio of poets to novelists is 7 to 3.\n\n(2) There are 20 more poets than novelists.",
+   "key": "C",
+   "explanation": {
+    "key_step": "A ratio alone never gives a count. It only says the total is a multiple of 10.",
+    "trap": "The numbers of people or things must be whole. That can turn a range into a single answer.",
+    "full": "Neither statement alone fixes the number. Together: The difference is 4 parts, so one part is 5 and there are 35 poets.",
+    "per_choice": {
+     "A": "Statement (1) settles it, but statement (2) does not. That is not the case here.",
+     "B": "Statement (2) settles it, but statement (1) does not. That is not the case here.",
+     "D": "Each statement settles it alone. That is not the case here.",
+     "E": "Even together they leave more than one answer. That is not the case here."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used multiples of the ratio, then checked every pair of counts up to 180."
+   },
+   "family": "t:gmat-ds-ratio-and-a-fact",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "id": "gmat-ds-ratio-and-a-fact-445be810"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "word_problems",
+   "skills": [
+    "a ratio plus one more fact"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many poets are in a writing workshop that has at least one poet and one novelist?\n\n(1) The total number of poets and novelists is between 75 and 98, inclusive.\n\n(2) The ratio of poets to novelists is 3 to 7.",
+   "key": "E",
+   "explanation": {
+    "key_step": "A ratio alone never gives a count. It only says the total is a multiple of 10.",
+    "trap": "The numbers of people or things must be whole. That can turn a range into a single answer.",
+    "full": "Neither statement alone fixes the number. Together: The total must be a multiple of 10. Between 75 and 98 there is more than one: 80 and 90.",
+    "per_choice": {
+     "A": "Statement (1) settles it, but statement (2) does not. That is not the case here.",
+     "B": "Statement (2) settles it, but statement (1) does not. That is not the case here.",
+     "C": "Neither one settles it alone. Together they do. That is not the case here.",
+     "D": "Each statement settles it alone. That is not the case here."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used multiples of the ratio, then checked every pair of counts up to 180."
+   },
+   "family": "t:gmat-ds-ratio-and-a-fact",
+   "variant": "11",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "id": "gmat-ds-ratio-and-a-fact-4c37f594"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "word_problems",
+   "skills": [
+    "a ratio plus one more fact"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many violinists are in an orchestra that has at least one violinist and one cellist?\n\n(1) The ratio of violinists to cellists is 7 to 5.\n\n(2) If 5 more cellists joined, the ratio of violinists to cellists would be 49 to 40.",
+   "key": "C",
+   "explanation": {
+    "key_step": "A ratio alone never gives a count. It only says the total is a multiple of 12.",
+    "trap": "The numbers of people or things must be whole. That can turn a range into a single answer.",
+    "full": "Neither statement alone fixes the number. Together: The ratio gives $7t$ and $5t$. The second fact then allows only $t = 7$, so there are 49 violinists.",
+    "per_choice": {
+     "A": "Statement (1) settles it, but statement (2) does not. That is not the case here.",
+     "B": "Statement (2) settles it, but statement (1) does not. That is not the case here.",
+     "D": "Each statement settles it alone. That is not the case here.",
+     "E": "Even together they leave more than one answer. That is not the case here."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used multiples of the ratio, then checked every pair of counts up to 180."
+   },
+   "family": "t:gmat-ds-ratio-and-a-fact",
+   "variant": "400",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "id": "gmat-ds-ratio-and-a-fact-e074ec10"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "word_problems",
+   "skills": [
+    "a percent change needs a ratio, not amounts"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "By what percent did a company's revenue increase from last year to this year?\n\n(1) Last year's revenue was \\$400,000.\n\n(2) This year's revenue was 1.25 times last year's.",
+   "key": "B",
+   "explanation": {
+    "key_step": "Percent change depends only on the ratio of the two amounts.",
+    "trap": "A dollar increase alone says nothing about the percent. You need something to compare it with.",
+    "full": "Statement (2) gives the ratio, so the increase is 25%. The other statement gives one amount or a difference, which is not enough.",
+    "per_choice": {
+     "A": "Statement (1) settles it, but statement (2) does not. That is not the case here.",
+     "C": "Neither one settles it alone. Together they do. That is not the case here.",
+     "D": "Each statement settles it alone. That is not the case here.",
+     "E": "Even together they leave more than one answer. That is not the case here."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Looked for the ratio, then checked a grid of possible amounts."
+   },
+   "family": "t:gmat-ds-percent-change",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "id": "gmat-ds-percent-change-e3a3627e"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "word_problems",
+   "skills": [
+    "a percent change needs a ratio, not amounts"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "By what percent did a company's payroll increase from last year to this year?\n\n(1) This year's payroll was 1.3 times last year's.\n\n(2) Last year's payroll was $\\frac{10}{13}$ of this year's.",
+   "key": "D",
+   "explanation": {
+    "key_step": "Percent change depends only on the ratio of the two amounts.",
+    "trap": "A dollar increase alone says nothing about the percent. You need something to compare it with.",
+    "full": "Statement (1) and statement (2) each give the ratio, so the increase is 30%.",
+    "per_choice": {
+     "A": "Statement (1) settles it, but statement (2) does not. That is not the case here.",
+     "B": "Statement (2) settles it, but statement (1) does not. That is not the case here.",
+     "C": "Neither one settles it alone. Together they do. That is not the case here.",
+     "E": "Even together they leave more than one answer. That is not the case here."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Looked for the ratio, then checked a grid of possible amounts."
+   },
+   "family": "t:gmat-ds-percent-change",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "id": "gmat-ds-percent-change-09275522"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "word_problems",
+   "skills": [
+    "a percent change needs a ratio, not amounts"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "By what percent did a company's budget increase from last year to this year?\n\n(1) This year's budget was \\$900,000.\n\n(2) This year's budget was 1.5 times last year's.",
+   "key": "B",
+   "explanation": {
+    "key_step": "Percent change depends only on the ratio of the two amounts.",
+    "trap": "A dollar increase alone says nothing about the percent. You need something to compare it with.",
+    "full": "Statement (2) gives the ratio, so the increase is 50%. The other statement gives one amount or a difference, which is not enough.",
+    "per_choice": {
+     "A": "Statement (1) settles it, but statement (2) does not. That is not the case here.",
+     "C": "Neither one settles it alone. Together they do. That is not the case here.",
+     "D": "Each statement settles it alone. That is not the case here.",
+     "E": "Even together they leave more than one answer. That is not the case here."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Looked for the ratio, then checked a grid of possible amounts."
+   },
+   "family": "t:gmat-ds-percent-change",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "id": "gmat-ds-percent-change-0680f5f4"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "number_properties",
+   "skills": [
+    "list what each statement allows"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $n$ is a positive integer less than 60, what is the value of $n$?\n\n(1) When $n$ is divided by 7, the remainder is 5.\n\n(2) When $n$ is divided by 5, the remainder is 4.",
+   "key": "E",
+   "explanation": {
+    "key_step": "List the values each statement allows, then see which lists have one number or share exactly one.",
+    "trap": "Do not stop when the lists share a number. Make sure they share only one.",
+    "full": "(1) allows 5, 12, 19, 26, 33, 40, 47, 54. (2) allows 4, 9, 14, 19, 24, 29, 34, 39, 44, …. Both allow 19, 54.",
+    "per_choice": {
+     "A": "Statement (1) settles it, but statement (2) does not. That is not the case here.",
+     "B": "Statement (2) settles it, but statement (1) does not. That is not the case here.",
+     "C": "Neither one settles it alone. Together they do. That is not the case here.",
+     "D": "Each statement settles it alone. That is not the case here."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built both lists, then tested every integer in the range."
+   },
+   "family": "t:gmat-ds-which-integer",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "id": "gmat-ds-which-integer-b15c5ec9"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "number_properties",
+   "skills": [
+    "list what each statement allows"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $n$ is a positive integer less than 60, what is the value of $n$?\n\n(1) The sum of the digits of $n$ is 14.\n\n(2) $n$ is greater than 58 and less than 61.",
+   "key": "D",
+   "explanation": {
+    "key_step": "List the values each statement allows, then see which lists have one number or share exactly one.",
+    "trap": "Do not stop when the lists share a number. Make sure they share only one.",
+    "full": "(1) allows 59. (2) allows 59. Both allow 59.",
+    "per_choice": {
+     "A": "Statement (1) settles it, but statement (2) does not. That is not the case here.",
+     "B": "Statement (2) settles it, but statement (1) does not. That is not the case here.",
+     "C": "Neither one settles it alone. Together they do. That is not the case here.",
+     "E": "Even together they leave more than one answer. That is not the case here."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built both lists, then tested every integer in the range."
+   },
+   "family": "t:gmat-ds-which-integer",
+   "variant": "364",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "id": "gmat-ds-which-integer-476dcbf7"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "number_properties",
+   "skills": [
+    "list what each statement allows"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $n$ is a positive integer less than 60, what is the value of $n$?\n\n(1) The sum of the digits of $n$ is 5.\n\n(2) When $n$ is divided by 7, the remainder is 1.",
+   "key": "C",
+   "explanation": {
+    "key_step": "List the values each statement allows, then see which lists have one number or share exactly one.",
+    "trap": "Do not stop when the lists share a number. Make sure they share only one.",
+    "full": "(1) allows 5, 14, 23, 32, 41, 50. (2) allows 1, 8, 15, 22, 29, 36, 43, 50, 57. Both allow 50.",
+    "per_choice": {
+     "A": "Statement (1) settles it, but statement (2) does not. That is not the case here.",
+     "B": "Statement (2) settles it, but statement (1) does not. That is not the case here.",
+     "D": "Each statement settles it alone. That is not the case here.",
+     "E": "Even together they leave more than one answer. That is not the case here."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built both lists, then tested every integer in the range."
+   },
+   "family": "t:gmat-ds-which-integer",
+   "variant": "400",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "id": "gmat-ds-which-integer-c8e2a4c1"
+  }
+ ]
+}

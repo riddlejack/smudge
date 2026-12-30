@@ -1,0 +1,32 @@
+/* the test at a glance */
+.ab-two { display: grid; gap: 40px 64px; }
+@container page (min-width: 780px) { .ab-two { grid-template-columns: 1fr 1fr; } }
+.ab-big { margin-top: 10px; color: var(--ink-secondary); }
+.ab-big span { margin-left: 8px; }
+.ab-big strong { font-size: 28px; font-weight: 620; letter-spacing: -.02em; color: var(--ink); }
+.ab-bar { display: flex; gap: 2px; height: 28px; margin: 16px 0 10px; }
+.ab-bar i { flex: 1 1 0; min-width: 2px; border-radius: 4px; background: var(--accent); transform-origin: left; animation: grow .5s var(--ease) both; }
+.ab-bar .gap { background: var(--track); }
+@keyframes grow { from { opacity: 0; transform: scaleX(.6); } }
+.ab-parts li { display: flex; justify-content: space-between; gap: 16px; padding: 5px 0; font-size: var(--t-small); }
+.ab-parts li > :last-child { flex: none; color: var(--ink-secondary); }
+.ab-parts .gap { color: var(--ink-muted); }
+.ab-parts + p { margin-top: 8px; }
+.ab-scale { position: relative; height: 6px; margin: 27px 0 21px; border-radius: 3px; background: linear-gradient(90deg, var(--accent-wash-strong), var(--accent)); }
+.ab-scale b { position: absolute; top: -6px; width: 4px; height: 18px; margin-left: -2px; border-radius: 2px; background: var(--ink); box-shadow: 0 0 0 2px var(--paper); }
+.ab-said { max-width: 52ch; color: var(--ink-secondary); }
+.ab-said + .ab-said { margin-top: 10px; }
+.ab-know { display: grid; gap: 10px 64px; margin-top: 14px; }
+@container page (min-width: 780px) { .ab-know { grid-template-columns: 1fr 1fr; } }
+.ab-know li { padding-left: 14px; border-left: 2px solid var(--accent); }
+.ab-know a { font-size: var(--t-small); color: var(--ink-muted); white-space: nowrap; }
+.ab-small { margin-top: 8px; max-width: var(--measure); color: var(--ink-secondary); }
+.ab-first { display: grid; gap: 10px; margin-top: 16px; }
+.ab-first li { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 16px 14px 18px; border-radius: 12px; background: var(--fill-quiet); }
+.ab-first li:first-child { background: var(--accent-wash); }
+.ab-first li:not(:first-child) .btn { background: var(--paper-raised); }
+.ab-first strong { display: block; font-size: 16px; font-weight: 600; }
+.ab-first span { display: block; color: var(--ink-secondary); font-size: var(--t-small); }
+.ab-first span::first-letter { text-transform: uppercase; }
+.ab-first .btn { flex: none; }
+.ex-other { margin: 28px 0 -6px; font-size: 16px; }

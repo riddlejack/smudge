@@ -1,0 +1,1843 @@
+{
+ "format": 1,
+ "pack": "gre-quant-problems-3",
+ "exam": "gre",
+ "title": "Quantitative reasoning, set 3",
+ "licence": "CC BY 4.0",
+ "passages": [
+  {
+   "id": "gre-q3-libraries",
+   "exam": "gre",
+   "kind": "prose",
+   "title": "Library loans",
+   "body": "The table gives the number of books lent by each of a city's four libraries last year, in hundreds, by kind of book. The city has no other library.",
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Library",
+     "Fiction",
+     "Nonfiction",
+     "Children's"
+    ],
+    "rows": [
+     [
+      "North",
+      420,
+      300,
+      180
+     ],
+     [
+      "South",
+      260,
+      340,
+      200
+     ],
+     [
+      "East",
+      150,
+      250,
+      400
+     ],
+     [
+      "West",
+      170,
+      110,
+      220
+     ]
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  },
+  {
+   "id": "gre-q3-power",
+   "exam": "gre",
+   "kind": "prose",
+   "title": "Two sources of power",
+   "body": "The graph shows the power produced from sun and from wind in a region each year, in thousands of gigawatt-hours.",
+   "figure": {
+    "kind": "chart",
+    "type": "line",
+    "categories": [
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ],
+    "series": [
+     {
+      "name": "Sun",
+      "data": [
+       12,
+       15,
+       24,
+       30,
+       36,
+       45
+      ]
+     },
+     {
+      "name": "Wind",
+      "data": [
+       40,
+       42,
+       36,
+       48,
+       50,
+       54
+      ]
+     }
+    ],
+    "y": {
+     "min": 0,
+     "max": 60,
+     "step": 5,
+     "label": "Power (thousands of gigawatt-hours)"
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "gre-q3-ratio-parts",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "ratios",
+   "skills": [
+    "part and whole"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The ratio of red to blue tiles in a box is 3 to 5, and there are no other tiles.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The fraction of the tiles that are red | $\\frac{3}{5}$ |",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Red is 3 parts out of 8.",
+    "trap": "3 to 5 compares red with blue, not red with the whole.",
+    "full": "Red tiles are $\\frac38$ of the box, and $\\frac38 < \\frac35$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared both quantities over every allowed case tested."
+   }
+  },
+  {
+   "id": "gre-q3-ratio-inverse",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "ratios",
+   "skills": [
+    "cancel the shared letter"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $\\frac{x}{y} = \\frac{2}{3}$ and $\\frac{y}{z} = \\frac{9}{4}$, what is the ratio of $z$ to $x$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8 to 27"
+    },
+    {
+     "id": "B",
+     "text": "4 to 9"
+    },
+    {
+     "id": "C",
+     "text": "2 to 3"
+    },
+    {
+     "id": "D",
+     "text": "3 to 2"
+    },
+    {
+     "id": "E",
+     "text": "2 to 1"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Multiply the fractions: $\\frac{x}{y} \\times \\frac{y}{z} = \\frac{x}{z}$.",
+    "trap": "The question asks for $z$ to $x$, the other way round.",
+    "full": "$\\frac{x}{z} = \\frac23 \\times \\frac94 = \\frac32$, so $z$ to $x$ is 2 to 3.",
+    "per_choice": {
+     "A": "Divides the fractions. Multiply them.",
+     "B": "This is the ratio of $z$ to $y$.",
+     "D": "This is the ratio of $x$ to $z$.",
+     "E": "Takes 4 and 2 straight from the two ratios."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gre-q3-abs-sum",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "absolute_value",
+   "skills": [
+    "opposite signs"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$xy < 0$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $|x + y|$ | $|x| + |y|$ |",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "One number is positive and the other is negative, so they pull against each other.",
+    "trap": "The two sides are equal only when $x$ and $y$ do not have opposite signs.",
+    "full": "With $x = 5$ and $y = -2$: $|3| = 3$, and $5 + 2 = 7$. Opposite signs always make the sum smaller in size."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared both quantities over every allowed case tested."
+   }
+  },
+  {
+   "id": "gre-q3-abs-values",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "absolute_value",
+   "skills": [
+    "distance"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "many"
+   },
+   "stem": "If $|x| < 4$ and $|x - 3| > 2$, which of the following could be the value of $x$?\n\nIndicate **all** such values.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-$5"
+    },
+    {
+     "id": "B",
+     "text": "$-$3"
+    },
+    {
+     "id": "C",
+     "text": "0"
+    },
+    {
+     "id": "D",
+     "text": "1"
+    },
+    {
+     "id": "E",
+     "text": "3.5"
+    },
+    {
+     "id": "F",
+     "text": "5"
+    }
+   ],
+   "key": [
+    "B",
+    "C"
+   ],
+   "explanation": {
+    "key_step": "$x$ is between $-4$ and 4, and more than 2 away from 3.",
+    "trap": "\"More than 2\" leaves out numbers exactly 2 away.",
+    "full": "The first rule gives $-4 < x < 4$. The second gives $x < 1$ or $x > 5$. Both hold only for $-4 < x < 1$.",
+    "per_choice": {
+     "A": "Its size is 5, which is not less than 4.",
+     "B": "$|-3| = 3$, and it is 6 away from 3.",
+     "C": "$|0| = 0$, and it is 3 away from 3.",
+     "D": "It is exactly 2 away from 3, not more than 2.",
+     "E": "It is only 0.5 away from 3.",
+     "F": "Its size is 5, which is not less than 4."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Every choice was tested."
+   }
+  },
+  {
+   "id": "gre-q3-seq-steps",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "sequences",
+   "skills": [
+    "work backward"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number",
+    "form": "decimal"
+   },
+   "stem": "In a sequence, each term after the first is 2 more than 3 times the term before it. If the fourth term is 107, what is the first term?",
+   "key": {
+    "value": "3",
+    "accept": [],
+    "tolerance": 0
+   },
+   "explanation": {
+    "key_step": "Go backward: subtract 2, then divide by 3.",
+    "trap": "Undo the steps in the opposite order.",
+    "full": "$107 \\to 35 \\to 11 \\to 3$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by a second method."
+   }
+  },
+  {
+   "id": "gre-q3-linear-diff",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "linear_equations",
+   "skills": [
+    "eliminate"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $3a + 4b = 29$ and $5a + 2b = 25$, what is the value of $a + b$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "9"
+    },
+    {
+     "id": "E",
+     "text": "15"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Double the second equation and subtract the first to remove $b$.",
+    "trap": "Adding the equations does not give a multiple of $a + b$ here.",
+    "full": "$10a + 4b = 50$. Take away $3a + 4b = 29$: $7a = 21$, so $a = 3$ and $b = 5$. The sum is 8.",
+    "per_choice": {
+     "A": "This is the value of $a$.",
+     "B": "This is the value of $b$.",
+     "D": "Adds the equations and divides by 6. $8a + 6b$ is not a multiple of $a + b$.",
+     "E": "This is $ab$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gre-q3-ineq-reciprocal",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "try negatives"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$x < y$ and $xy \\ne 0$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $\\frac{1}{x}$ | $\\frac{1}{y}$ |",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Test both signs.",
+    "trap": "Flipping turns the order around only when the two numbers have the same sign.",
+    "full": "With 1 and 2, Quantity A is greater: 1 against $\\frac12$. With $-1$ and 2, Quantity B is greater: $-1$ against $\\frac12$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared both quantities over every allowed case tested."
+   }
+  },
+  {
+   "id": "gre-q3-quad-roots",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "quadratics",
+   "skills": [
+    "two roots"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$(x - 3)^2 = 16$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $x$ | $6$ |",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "A square of 16 comes from 4 or from $-4$.",
+    "trap": "Taking only the positive root gives 7 and the wrong answer.",
+    "full": "$x = 7$ or $x = -1$. One is greater than 6 and the other is less."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared both quantities over every allowed case tested."
+   }
+  },
+  {
+   "id": "gre-q3-func-shift",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "functions",
+   "skills": [
+    "replace every x"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "For all numbers $x$, $g(x) = x^2 - 4x$. Which of the following equals $g(x + 2)$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x^2 - 4$"
+    },
+    {
+     "id": "B",
+     "text": "$x^2 - 4x + 2$"
+    },
+    {
+     "id": "C",
+     "text": "$x^2 + 4$"
+    },
+    {
+     "id": "D",
+     "text": "$x^2 - 4x - 4$"
+    },
+    {
+     "id": "E",
+     "text": "$x^2 - 8x - 4$"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Put $x + 2$ in for every $x$.",
+    "trap": "$(x + 2)^2$ has a middle term, $4x$.",
+    "full": "$(x + 2)^2 - 4(x + 2) = x^2 + 4x + 4 - 4x - 8 = x^2 - 4$.",
+    "per_choice": {
+     "B": "Adds 2 to $g(x)$ in place of putting $x + 2$ into it.",
+     "C": "The last terms are $4 - 8$, not $+4$.",
+     "D": "The $4x$ from the square and the $-4x$ cancel.",
+     "E": "The $4x$ from the square has the sign $+$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gre-q3-line-intercept",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "coordinate",
+   "skills": [
+    "slope and intercept"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the $xy$-plane, line $k$ passes through $(2, 7)$ and $(6, -1)$. At what point does line $k$ cross the $x$-axis?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(0, 11)$"
+    },
+    {
+     "id": "B",
+     "text": "$(4, 3)$"
+    },
+    {
+     "id": "C",
+     "text": "$(5, 0)$"
+    },
+    {
+     "id": "D",
+     "text": "$(5.5, 0)$"
+    },
+    {
+     "id": "E",
+     "text": "$(11, 0)$"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The slope is $\\frac{-1 - 7}{6 - 2} = -2$.",
+    "trap": "On the $x$-axis, $y$ is 0, not $x$.",
+    "full": "$y = -2x + 11$. Set $y = 0$: $x = 5.5$.",
+    "per_choice": {
+     "A": "This is where the line crosses the $y$-axis.",
+     "B": "This is halfway between the two points.",
+     "C": "At $x = 5$ the height is 1.",
+     "E": "Mixes up the two intercepts."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gre-q3-line-slope",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "coordinate",
+   "skills": [
+    "signs of slope and intercept"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the $xy$-plane, line $m$ has the equation $ax + by = c$, where $a$, $b$ and $c$ are positive.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The slope of line $m$ | The $y$-intercept of line $m$ |",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Solve for $y$: $y = -\\frac{a}{b}x + \\frac{c}{b}$.",
+    "trap": "You do not need the numbers. The signs are enough.",
+    "full": "The slope, $-\\frac ab$, is negative. The $y$-intercept, $\\frac cb$, is positive."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared both quantities over every allowed case tested."
+   }
+  },
+  {
+   "id": "gre-q3-similar-shadow",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.geometry",
+   "subtype": "similar",
+   "skills": [
+    "similar triangles"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In triangle $ABC$, point $D$ is on side $AB$ and point $E$ is on side $AC$, and $DE$ is parallel to $BC$. If $AD = 6$, $DB = 3$ and $BC = 12$, what is the length of $DE$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "9"
+    },
+    {
+     "id": "E",
+     "text": "18"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Triangle $ADE$ is similar to triangle $ABC$, with sides in the ratio $AD$ to $AB$.",
+    "trap": "Use the whole side, $AB = 9$, not $DB$.",
+    "full": "$\\frac{DE}{12} = \\frac69$, so $DE = 8$.",
+    "per_choice": {
+     "A": "Uses 3 over 9, the lower part.",
+     "B": "This would need $D$ halfway along $AB$.",
+     "D": "This is the length of $AB$.",
+     "E": "Turns the ratio over. $DE$ is shorter than $BC$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gre-q3-similar-area",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.geometry",
+   "subtype": "similar",
+   "skills": [
+    "scale the area"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Triangles $S$ and $T$ are similar. The perimeter of $S$ is 3 times the perimeter of $T$. The area of $T$ is 5.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The area of $S$ | 15 |",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "If lengths are 3 times as long, area is $3^2$ times as large.",
+    "trap": "Multiplying the area by 3 forgets the second direction.",
+    "full": "The area of $S$ is $9 \\times 5 = 45$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared both quantities over every allowed case tested."
+   }
+  },
+  {
+   "id": "gre-q3-solid-diagonal",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.geometry",
+   "subtype": "solids",
+   "skills": [
+    "use the theorem twice"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number",
+    "form": "decimal",
+    "after": "inches"
+   },
+   "stem": "A rectangular box is 3 inches wide, 4 inches deep and 12 inches high. What is the length, in inches, of the longest straight rod that fits inside it?",
+   "key": {
+    "value": "13",
+    "accept": [],
+    "tolerance": 0
+   },
+   "explanation": {
+    "key_step": "The longest rod runs between opposite corners: $\\sqrt{3^2 + 4^2 + 12^2}$.",
+    "trap": "The diagonal of one face is shorter.",
+    "full": "The diagonal of the base is 5. With the height, 12, it makes a right triangle: $\\sqrt{25 + 144} = 13$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by a second method."
+   }
+  },
+  {
+   "id": "gre-q3-chord",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.geometry",
+   "subtype": "circles",
+   "skills": [
+    "right triangle in a circle"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A chord of a circle is 24 units long and is 5 units from the center of the circle. What is the circumference of the circle?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$13\\pi$"
+    },
+    {
+     "id": "B",
+     "text": "$24\\pi$"
+    },
+    {
+     "id": "C",
+     "text": "$26\\pi$"
+    },
+    {
+     "id": "D",
+     "text": "$34\\pi$"
+    },
+    {
+     "id": "E",
+     "text": "$169\\pi$"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The line from the center to the chord cuts it in half at a right angle.",
+    "trap": "Use half the chord, 12.",
+    "full": "The radius is $\\sqrt{12^2 + 5^2} = 13$. The circumference is $26\\pi$.",
+    "per_choice": {
+     "A": "Uses the radius in place of the diameter.",
+     "B": "The chord is not a diameter.",
+     "D": "The radius is $\\sqrt{12^2 + 5^2}$, not $12 + 5$.",
+     "E": "This is the area."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gre-q3-angles-triangle",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.geometry",
+   "subtype": "lines_angles",
+   "skills": [
+    "exterior angle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In triangle $PQR$, the exterior angle at $R$ measures $110°$.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The sum of the measures of angles $P$ and $Q$ | $110°$ |",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The angle inside at $R$ is $180° - 110° = 70°$.",
+    "trap": "You cannot find $P$ or $Q$, but you do not need to.",
+    "full": "$P + Q = 180° - 70° = 110°$. An exterior angle always equals the sum of the two far angles."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared both quantities over every allowed case tested."
+   }
+  },
+  {
+   "id": "gre-q3-spread-quartile",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "spread",
+   "skills": [
+    "quartiles"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "many"
+   },
+   "stem": "The 15 values in a data set are all different. The least is 10, the greatest is 60, the median is 30 and the interquartile range is 20. Which of the following must be true?\n\nIndicate **all** such statements.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The range is 50."
+    },
+    {
+     "id": "B",
+     "text": "Exactly 7 of the values are greater than 30."
+    },
+    {
+     "id": "C",
+     "text": "The first quartile is 20."
+    },
+    {
+     "id": "D",
+     "text": "The average (arithmetic mean) is 30."
+    }
+   ],
+   "key": [
+    "A",
+    "B"
+   ],
+   "explanation": {
+    "key_step": "Take each statement on its own and try to break it.",
+    "trap": "The interquartile range gives the gap between the quartiles, not where they are.",
+    "full": "The range and the count above the median are fixed. The quartiles can slide as long as they stay 20 apart, and nothing fixes the mean.",
+    "per_choice": {
+     "A": "$60 - 10 = 50$.",
+     "B": "With 15 different values, the 8th is the median and 7 are above it.",
+     "C": "The quartiles are 20 apart, but they could be 25 and 45.",
+     "D": "The mean can differ from the median."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Every choice was tested."
+   }
+  },
+  {
+   "id": "gre-q3-spread-outlier",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "spread",
+   "skills": [
+    "look for a tie"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "List $K$ consists of 11 numbers, not all equal. List $L$ is made by removing the greatest number and the least number from list $K$.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The range of list $K$ | The range of list $L$ |",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Think of a list with several copies of the greatest and the least number.",
+    "trap": "The range usually falls, but it need not.",
+    "full": "In 1, 2, …, 11 the range falls from 10 to 8. In a list with 1 twice and 9 twice, the range stays 8."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared both quantities over every allowed case tested."
+   }
+  },
+  {
+   "id": "gre-q3-conditional",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "probability",
+   "skills": [
+    "given means out of"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A group has 12 men and 8 women. Of these, 6 men and 5 women wear glasses. One person is chosen at random.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The probability that the person wears glasses, given that the person is a woman | The probability that the person is a woman, given that the person wears glasses |",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "\"Given\" tells you what goes on the bottom.",
+    "trap": "The two are not the same, though both have 5 on top.",
+    "full": "A: $\\frac58$, out of the 8 women. B: $\\frac{5}{11}$, out of the 11 people with glasses. The smaller bottom gives the greater fraction."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared both quantities over every allowed case tested."
+   }
+  },
+  {
+   "id": "gre-q3-prob-independent",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "probability",
+   "skills": [
+    "neither"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number",
+    "form": "decimal"
+   },
+   "stem": "Events $A$ and $B$ are independent. The probability that $A$ happens is 0.5, and the probability that at least one of $A$ and $B$ happens is 0.8. What is the probability that $B$ happens?",
+   "key": {
+    "value": "0.6",
+    "accept": [
+     "3/5"
+    ],
+    "tolerance": 0
+   },
+   "explanation": {
+    "key_step": "The chance that neither happens is 0.2.",
+    "trap": "Do not take 0.5 from 0.8. That works only if both can never happen together.",
+    "full": "$0.5 \\times (1 - b) = 0.2$, so $1 - b = 0.4$ and $b = 0.6$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by a second method."
+   }
+  },
+  {
+   "id": "gre-q3-sets-only",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "sets",
+   "skills": [
+    "overlap"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number",
+    "form": "decimal"
+   },
+   "stem": "Of 60 members of a club, 34 play chess, 29 play bridge and 8 play neither. How many members play chess but not bridge?",
+   "key": {
+    "value": "23",
+    "accept": [],
+    "tolerance": 0
+   },
+   "explanation": {
+    "key_step": "$60 = 34 + 29 - \\text{both} + 8$.",
+    "trap": "The question asks for chess only, not for both.",
+    "full": "Both: $34 + 29 + 8 - 60 = 11$. Chess only: $34 - 11 = 23$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by a second method."
+   }
+  },
+  {
+   "id": "gre-q3-expected",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "distributions",
+   "skills": [
+    "weighted mean"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table gives the probability of each value of the random variable $X$.\n\n| Value of $X$ | 0 | 1 | 2 | 4 |\n|:---|:---:|:---:|:---:|:---:|\n| Probability | 0.2 | $p$ | 0.3 | $2p$ |\n\nWhat is the mean of $X$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0.5"
+    },
+    {
+     "id": "B",
+     "text": "1.6"
+    },
+    {
+     "id": "C",
+     "text": "1.75"
+    },
+    {
+     "id": "D",
+     "text": "2.1"
+    },
+    {
+     "id": "E",
+     "text": "2.6"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The probabilities add up to 1, so $3p = 0.5$.",
+    "trap": "Values with a higher chance count for more.",
+    "full": "$p = \\frac16$. Mean: $0 + \\frac16 + 0.6 + \\frac43 = 2.1$.",
+    "per_choice": {
+     "A": "This is $p + 2p$.",
+     "B": "Swaps the chances of 1 and 4.",
+     "C": "This is the average of 0, 1, 2 and 4, as if they were equally likely.",
+     "E": "Gives 4 all of the remaining 0.5."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gre-q3-equation-ages",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "equations",
+   "skills": [
+    "write both times"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Six years ago, Lena was three times as old as Milo. Today she is twice as old as he is. How old is Lena today?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12"
+    },
+    {
+     "id": "B",
+     "text": "18"
+    },
+    {
+     "id": "C",
+     "text": "24"
+    },
+    {
+     "id": "D",
+     "text": "30"
+    },
+    {
+     "id": "E",
+     "text": "36"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Let Milo be $m$ and Lena $2m$ today.",
+    "trap": "Take 6 from both ages.",
+    "full": "$2m - 6 = 3(m - 6)$ gives $m = 12$, so Lena is 24.",
+    "per_choice": {
+     "A": "This is Milo's age today.",
+     "B": "This is Lena's age six years ago.",
+     "D": "Six years ago she would have been 24 and Milo 9.",
+     "E": "Six years ago she would have been 30 and Milo 12."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gre-q3-equation-plans",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "equations",
+   "skills": [
+    "close the gap"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "One phone plan costs \\$18 a month plus \\$0.04 for each minute over 300. Another costs \\$10 a month plus \\$0.06 for each minute over 300. For how many minutes in a month, more than 300, do the two plans cost the same?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "400"
+    },
+    {
+     "id": "B",
+     "text": "500"
+    },
+    {
+     "id": "C",
+     "text": "600"
+    },
+    {
+     "id": "D",
+     "text": "700"
+    },
+    {
+     "id": "E",
+     "text": "1,100"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The gap of \\$8 is closed at \\$0.02 a minute.",
+    "trap": "Add the first 300 minutes back at the end.",
+    "full": "$8 \\div 0.02 = 400$ minutes over 300, so 700 minutes.",
+    "per_choice": {
+     "A": "This counts only the minutes over 300.",
+     "B": "The plans cost \\$26 and \\$22.",
+     "C": "The plans cost \\$30 and \\$28.",
+     "E": "The plans cost \\$50 and \\$58."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gre-q3-interest-simple",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "interest",
+   "skills": [
+    "part of a year"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Ravi puts \\$2,000 in an account that pays 6 percent simple annual interest.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The interest earned in the first 8 months | \\$80 |",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "8 months is $\\frac23$ of a year.",
+    "trap": "The 6 percent is for a whole year.",
+    "full": "$2{,}000 \\times 0.06 \\times \\frac23 = 80$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared both quantities over every allowed case tested."
+   }
+  },
+  {
+   "id": "gre-q3-interest-rate",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "interest",
+   "skills": [
+    "compound growth"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "many"
+   },
+   "stem": "An investment of \\$1,000 grew at $r$ percent a year, compounded annually. After 2 years it was worth more than \\$1,150 but less than \\$1,250. Which of the following could be the value of $r$?\n\nIndicate **all** such values.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6"
+    },
+    {
+     "id": "B",
+     "text": "7"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "10"
+    },
+    {
+     "id": "E",
+     "text": "11"
+    },
+    {
+     "id": "F",
+     "text": "12"
+    }
+   ],
+   "key": [
+    "C",
+    "D",
+    "E"
+   ],
+   "explanation": {
+    "key_step": "Square $1 + \\frac{r}{100}$ and compare with 1.15 and 1.25.",
+    "trap": "Halving 15 and 25 percent gives 7.5 and 12.5, but interest on interest lowers both limits.",
+    "full": "$1.08^2 = 1.1664$, $1.1^2 = 1.21$ and $1.11^2 = 1.2321$ are in range. The others are not.",
+    "per_choice": {
+     "A": "$1.06^2 = 1.1236$: too low.",
+     "B": "$1.07^2 = 1.1449$: just too low.",
+     "C": "$1.08^2 = 1.1664$.",
+     "D": "$1.1^2 = 1.21$.",
+     "E": "$1.11^2 = 1.2321$.",
+     "F": "$1.12^2 = 1.2544$: just too high."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Every choice was tested."
+   }
+  },
+  {
+   "id": "gre-q3-discount-tax",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "profit",
+   "skills": [
+    "multiply the changes"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A jacket was marked down by 30 percent, and then a 10 percent tax was added to the reduced price. The buyer paid \\$92.40. What was the price before the markdown?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$84"
+    },
+    {
+     "id": "B",
+     "text": "\\$110.88"
+    },
+    {
+     "id": "C",
+     "text": "\\$115.50"
+    },
+    {
+     "id": "D",
+     "text": "\\$120"
+    },
+    {
+     "id": "E",
+     "text": "\\$132"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The buyer paid $0.7 \\times 1.1 = 0.77$ of the first price.",
+    "trap": "Do not combine $-30$ and $+10$ into $-20$. They are percents of different amounts.",
+    "full": "$92.40 \\div 0.77 = 120$.",
+    "per_choice": {
+     "A": "This is the reduced price before the tax.",
+     "B": "Adds 20 percent to what was paid.",
+     "C": "Divides by 0.8, as if the two percents could be combined.",
+     "E": "Divides only by 0.7."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gre-q3-di-lib-1",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "data_interpretation",
+   "skills": [
+    "row or column"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Children's books made up what percent of all the books lent by the East library?",
+   "passage": "gre-q3-libraries",
+   "choices": [
+    {
+     "id": "A",
+     "text": "40%"
+    },
+    {
+     "id": "B",
+     "text": "50%"
+    },
+    {
+     "id": "C",
+     "text": "62.5%"
+    },
+    {
+     "id": "D",
+     "text": "75%"
+    },
+    {
+     "id": "E",
+     "text": "100%"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Divide by the row total: $150 + 250 + 400 = 800$.",
+    "trap": "The column total answers another question.",
+    "full": "$\\frac{400}{800} = 50$ percent.",
+    "per_choice": {
+     "A": "This is East's share of all the children's books that were lent.",
+     "C": "Compares children's books with nonfiction upside down: $\\frac{250}{400}$.",
+     "D": "Leaves out fiction and rounds.",
+     "E": "Compares children's books with the other two kinds, not with all three."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gre-q3-di-lib-2",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "data_interpretation",
+   "skills": [
+    "test each one"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "many"
+   },
+   "stem": "Which of the following statements are true?\n\nIndicate **all** such statements.",
+   "passage": "gre-q3-libraries",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The North library lent more than one-third of all the books lent in the city."
+    },
+    {
+     "id": "B",
+     "text": "The South library lent more nonfiction than any other library."
+    },
+    {
+     "id": "C",
+     "text": "The West library lent twice as many children's books as nonfiction books."
+    }
+   ],
+   "key": [
+    "B",
+    "C"
+   ],
+   "explanation": {
+    "key_step": "Check each statement on its own.",
+    "trap": "Every column adds up to 1,000, so the city lent 3,000 hundred books.",
+    "full": "North lent $420 + 300 + 180 = 900$, which is 30 percent. The other two can be read from the table.",
+    "per_choice": {
+     "A": "North lent 900 of 3,000 hundred, or 30 percent.",
+     "B": "340 is the greatest number in that column.",
+     "C": "$220 = 2 \\times 110$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Every choice was tested."
+   }
+  },
+  {
+   "id": "gre-q3-di-lib-3",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "data_interpretation",
+   "skills": [
+    "both numbers change"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number",
+    "form": "decimal",
+    "after": "%"
+   },
+   "stem": "This year the number of fiction books lent by the North library fell by 20 percent, and nothing else changed. Fiction books are now what percent of all the books lent by the North library?\n\nGive your answer to the nearest whole percent.",
+   "passage": "gre-q3-libraries",
+   "key": {
+    "value": "41",
+    "accept": [],
+    "tolerance": 0
+   },
+   "explanation": {
+    "key_step": "Find the new row total after you change the fiction number.",
+    "trap": "The total falls as well. $\\frac{336}{900}$ uses the old one.",
+    "full": "Fiction falls from 420 to 336. The new total is $336 + 300 + 180 = 816$, and $\\frac{336}{816} \\approx 0.41$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by a second method."
+   }
+  },
+  {
+   "id": "gre-q3-di-power-1",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "data_interpretation",
+   "skills": [
+    "percent change"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Between which two consecutive years was the percent increase in power from sun the greatest?",
+   "passage": "gre-q3-power",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2019 and 2020"
+    },
+    {
+     "id": "B",
+     "text": "2020 and 2021"
+    },
+    {
+     "id": "C",
+     "text": "2021 and 2022"
+    },
+    {
+     "id": "D",
+     "text": "2022 and 2023"
+    },
+    {
+     "id": "E",
+     "text": "2023 and 2024"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Divide each rise by the year it starts from.",
+    "trap": "The rise of 9 from 2023 to 2024 is as big in amount as the one from 2020 to 2021, but it starts from a larger number.",
+    "full": "From 2020 to 2021: $\\frac{24 - 15}{15} = 60$ percent. No other year passes 25 percent.",
+    "per_choice": {
+     "A": "From 12 to 15 is 25 percent.",
+     "C": "From 24 to 30 is 25 percent.",
+     "D": "From 30 to 36 is 20 percent.",
+     "E": "From 36 to 45 is 25 percent. It ties for the greatest rise in amount, not in percent."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gre-q3-di-power-2",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "data_interpretation",
+   "skills": [
+    "part of a total"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In 2024, the power from sun was approximately what fraction of the total from sun and wind together?",
+   "passage": "gre-q3-power",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{2}{5}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{5}{11}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{6}{11}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{5}{6}$"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The total in 2024 is $45 + 54 = 99$.",
+    "trap": "A fraction of the total needs the total on the bottom.",
+    "full": "$\\frac{45}{99} = \\frac{5}{11}$.",
+    "per_choice": {
+     "A": "This is close to the fraction in 2023.",
+     "C": "Sun is still below wind in 2024, so it is less than half of the total.",
+     "D": "This is the fraction from wind.",
+     "E": "Compares sun with wind, not with the total."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gre-q3-di-power-3",
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "data_interpretation",
+   "skills": [
+    "compare each year"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number",
+    "form": "decimal"
+   },
+   "stem": "In how many of the six years was the power from wind more than twice the power from sun?",
+   "passage": "gre-q3-power",
+   "key": {
+    "value": "2",
+    "accept": [],
+    "tolerance": 0
+   },
+   "explanation": {
+    "key_step": "Double the sun figure and compare, year by year.",
+    "trap": "\"More than twice\" leaves out exactly twice.",
+    "full": "2019: 40 against 24. 2020: 42 against 30. 2021: 36 against 48, and after that the gap keeps closing. So two years."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by a second method."
+   }
+  }
+ ]
+}

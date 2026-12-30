@@ -1,0 +1,6080 @@
+{
+ "format": 1,
+ "pack": "act-verbal-science-2",
+ "exam": "act",
+ "title": "ACT science 2",
+ "licence": "CC BY 4.0",
+ "passages": [
+  {
+   "id": "act-sc2-star",
+   "exam": "act",
+   "kind": "tabs",
+   "title": "Data Representation: How Long Stars Last",
+   "body": "A main-sequence star shines by turning hydrogen into helium in its core. The star leaves the main sequence when the hydrogen in its core is used up. Astronomers used a computer model to find the properties of main-sequence stars with different masses. Mass and luminosity (the energy that a star gives off each second) are given in units of the Sun's mass and the Sun's luminosity.",
+   "parts": [
+    {
+     "id": "t1",
+     "label": "Table 1",
+     "body": "Properties of six model stars.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Star",
+       "Mass (Sun = 1)",
+       "Luminosity (Sun = 1)",
+       "Surface temperature (K)"
+      ],
+      "rows": [
+       [
+        "P",
+        0.5,
+        0.06,
+        3800
+       ],
+       [
+        "Q",
+        1.0,
+        1.0,
+        5800
+       ],
+       [
+        "R",
+        2.0,
+        16,
+        9100
+       ],
+       [
+        "S",
+        3.0,
+        60,
+        12000
+       ],
+       [
+        "T",
+        5.0,
+        550,
+        17000
+       ],
+       [
+        "U",
+        10.0,
+        6000,
+        25000
+       ]
+      ]
+     }
+    },
+    {
+     "id": "f1",
+     "label": "Figure 1",
+     "body": "Time that five of the stars spend on the main sequence.",
+     "figure": {
+      "kind": "chart",
+      "type": "bar",
+      "categories": [
+       "Q",
+       "R",
+       "S",
+       "T",
+       "U"
+      ],
+      "series": [
+       {
+        "name": "Time on the main sequence",
+        "data": [
+         10000,
+         1200,
+         350,
+         95,
+         20
+        ]
+       }
+      ],
+      "x": {
+       "label": "Star"
+      },
+      "y": {
+       "label": "Time (millions of years)",
+       "min": 0,
+       "max": 10000,
+       "step": 2000
+      }
+     }
+    },
+    {
+     "id": "t2",
+     "label": "Table 2",
+     "body": "Color of a star by surface temperature.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Surface temperature (K)",
+       "Color"
+      ],
+      "rows": [
+       [
+        "below 3,900",
+        "red"
+       ],
+       [
+        "3,900 to 5,300",
+        "orange"
+       ],
+       [
+        "5,300 to 6,000",
+        "yellow"
+       ],
+       [
+        "6,000 to 7,500",
+        "yellow-white"
+       ],
+       [
+        "7,500 to 10,000",
+        "white"
+       ],
+       [
+        "above 10,000",
+        "blue-white"
+       ]
+      ]
+     }
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  },
+  {
+   "id": "act-sc2-popcorn",
+   "exam": "act",
+   "kind": "tabs",
+   "title": "Data Representation: Why Popcorn Pops",
+   "body": "A popcorn kernel holds a small amount of water inside a hard shell. When the kernel is heated, the water becomes steam and pressure builds until the shell bursts. Food scientists brought samples of kernels to different moisture contents (the percent of the kernel's mass that is water). They popped 100 g of each sample in hot air and measured the total volume of the popcorn.",
+   "parts": [
+    {
+     "id": "f1",
+     "label": "Figure 1",
+     "body": "Volume of popcorn at two air temperatures.",
+     "figure": {
+      "kind": "chart",
+      "type": "line",
+      "categories": [
+       "8",
+       "10",
+       "12",
+       "14",
+       "16",
+       "18"
+      ],
+      "series": [
+       {
+        "name": "200°C",
+        "data": [
+         1200,
+         2100,
+         3000,
+         3600,
+         3100,
+         2300
+        ]
+       },
+       {
+        "name": "230°C",
+        "data": [
+         1500,
+         2700,
+         3900,
+         4300,
+         3500,
+         2500
+        ]
+       }
+      ],
+      "x": {
+       "label": "Moisture content (%)"
+      },
+      "y": {
+       "label": "Volume (mL)",
+       "min": 0,
+       "max": 5000,
+       "step": 1000
+      }
+     }
+    },
+    {
+     "id": "t1",
+     "label": "Table 1",
+     "body": "Kernels left unpopped at 230°C, for each 100 g of kernels.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Moisture content (%)",
+       "Unpopped kernels"
+      ],
+      "rows": [
+       [
+        8,
+        212
+       ],
+       [
+        10,
+        96
+       ],
+       [
+        12,
+        41
+       ],
+       [
+        14,
+        28
+       ],
+       [
+        16,
+        35
+       ],
+       [
+        18,
+        74
+       ]
+      ]
+     }
+    },
+    {
+     "id": "t2",
+     "label": "Table 2",
+     "body": "Average time until a kernel popped, and the pressure inside it when it popped, at a moisture content of 14%.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Air temperature (°C)",
+       "Time to pop (s)",
+       "Pressure (atmospheres)"
+      ],
+      "rows": [
+       [
+        180,
+        "did not pop",
+        "below 9"
+       ],
+       [
+        200,
+        118,
+        9.1
+       ],
+       [
+        215,
+        92,
+        9.2
+       ],
+       [
+        230,
+        74,
+        9.1
+       ],
+       [
+        245,
+        61,
+        9.2
+       ]
+      ]
+     }
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  },
+  {
+   "id": "act-sc2-brine",
+   "exam": "act",
+   "kind": "tabs",
+   "title": "Data Representation: Salt for Icy Roads",
+   "body": "Road crews spread salts on ice. A salt dissolves in water on the surface and lowers the temperature at which the water freezes. Engineers compared three salts, called X, Y and Z.",
+   "parts": [
+    {
+     "id": "f1",
+     "label": "Figure 1",
+     "body": "Freezing point of water that holds different amounts of each salt. At concentrations above 25%, no more of Salt X would dissolve.",
+     "figure": {
+      "kind": "chart",
+      "type": "line",
+      "categories": [
+       "5",
+       "10",
+       "15",
+       "20",
+       "25",
+       "30"
+      ],
+      "series": [
+       {
+        "name": "Salt X",
+        "data": [
+         -3,
+         -7,
+         -11,
+         -16,
+         -21,
+         null
+        ]
+       },
+       {
+        "name": "Salt Y",
+        "data": [
+         -2,
+         -6,
+         -12,
+         -20,
+         -31,
+         -46
+        ]
+       },
+       {
+        "name": "Salt Z",
+        "data": [
+         -3,
+         -8,
+         -17,
+         -30,
+         -33,
+         -27
+        ]
+       }
+      ],
+      "x": {
+       "label": "Concentration of salt (% by mass)"
+      },
+      "y": {
+       "label": "Freezing point (°C)",
+       "min": -50,
+       "max": 0,
+       "step": 10
+      }
+     }
+    },
+    {
+     "id": "t1",
+     "label": "Table 1",
+     "body": "Ice melted in 1 hour by 1 g of each salt.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Temperature of ice (°C)",
+       "Salt X (g)",
+       "Salt Y (g)",
+       "Salt Z (g)"
+      ],
+      "rows": [
+       [
+        -5,
+        6.3,
+        5.4,
+        5.9
+       ],
+       [
+        -10,
+        3.2,
+        4.3,
+        4.0
+       ],
+       [
+        -15,
+        0.8,
+        3.1,
+        2.6
+       ],
+       [
+        -20,
+        0.0,
+        2.0,
+        1.4
+       ]
+      ]
+     }
+    },
+    {
+     "id": "t2",
+     "label": "Table 2",
+     "body": "Cost and effect on steel.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Salt",
+       "Cost (cents per kg)",
+       "Steel lost to rust in 30 days (mg per cm²)"
+      ],
+      "rows": [
+       [
+        "X",
+        7,
+        14
+       ],
+       [
+        "Y",
+        36,
+        17
+       ],
+       [
+        "Z",
+        28,
+        9
+       ]
+      ]
+     }
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  },
+  {
+   "id": "act-sc2-quake",
+   "exam": "act",
+   "kind": "tabs",
+   "title": "Data Representation: Timing an Earthquake",
+   "body": "An earthquake sends out P waves and S waves at the same moment. Both travel through Earth, but at different speeds. The time between the arrival of the first P wave and the first S wave at a station is called the lag.",
+   "parts": [
+    {
+     "id": "f1",
+     "label": "Figure 1",
+     "body": "Travel times of P waves and S waves.",
+     "figure": {
+      "kind": "chart",
+      "type": "line",
+      "categories": [
+       "0",
+       "2,000",
+       "4,000",
+       "6,000",
+       "8,000",
+       "10,000"
+      ],
+      "series": [
+       {
+        "name": "P wave",
+        "data": [
+         0,
+         4,
+         7,
+         9.5,
+         11.5,
+         13
+        ]
+       },
+       {
+        "name": "S wave",
+        "data": [
+         0,
+         7,
+         12.5,
+         17,
+         20.5,
+         23.5
+        ]
+       }
+      ],
+      "x": {
+       "label": "Distance from the earthquake (km)"
+      },
+      "y": {
+       "label": "Travel time (min)",
+       "min": 0,
+       "max": 25,
+       "step": 5
+      }
+     }
+    },
+    {
+     "id": "t1",
+     "label": "Table 1",
+     "body": "Arrival times at four stations for one earthquake, in minutes after 9:00.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Station",
+       "First P wave (min)",
+       "First S wave (min)"
+      ],
+      "rows": [
+       [
+        "J",
+        16.0,
+        19.0
+       ],
+       [
+        "K",
+        19.0,
+        24.5
+       ],
+       [
+        "L",
+        21.5,
+        29.0
+       ],
+       [
+        "M",
+        23.5,
+        32.5
+       ]
+      ]
+     }
+    },
+    {
+     "id": "t2",
+     "label": "Table 2",
+     "body": "Largest ground movement at each station, and what lies under the station.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Station",
+       "Ground movement (mm)",
+       "Ground under the station"
+      ],
+      "rows": [
+       [
+        "J",
+        4.0,
+        "solid rock"
+       ],
+       [
+        "K",
+        1.4,
+        "solid rock"
+       ],
+       [
+        "L",
+        2.2,
+        "loose sand"
+       ],
+       [
+        "M",
+        0.4,
+        "solid rock"
+       ]
+      ]
+     }
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  },
+  {
+   "id": "act-sc2-egg",
+   "exam": "act",
+   "kind": "tabs",
+   "title": "Data Representation: What an Egg Loses",
+   "body": "The shell of a bird's egg has tiny holes called pores. While the egg is incubated (kept warm until it hatches), water leaves it through the pores. Scientists studied the eggs of six species of birds.",
+   "parts": [
+    {
+     "id": "t1",
+     "label": "Table 1",
+     "body": "Average properties of the eggs.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Species",
+       "Egg mass (g)",
+       "Incubation time (days)",
+       "Shell thickness (mm)",
+       "Pores"
+      ],
+      "rows": [
+       [
+        "A",
+        1.5,
+        13,
+        0.08,
+        350
+       ],
+       [
+        "B",
+        9,
+        19,
+        0.13,
+        1100
+       ],
+       [
+        "C",
+        35,
+        26,
+        0.23,
+        3700
+       ],
+       [
+        "D",
+        60,
+        21,
+        0.35,
+        10000
+       ],
+       [
+        "E",
+        160,
+        35,
+        0.47,
+        15000
+       ],
+       [
+        "F",
+        620,
+        48,
+        0.68,
+        26000
+       ]
+      ]
+     }
+    },
+    {
+     "id": "f1",
+     "label": "Figure 1",
+     "body": "Water lost each day by eggs of three species in air of different humidity.",
+     "figure": {
+      "kind": "chart",
+      "type": "line",
+      "categories": [
+       "20",
+       "40",
+       "60",
+       "80"
+      ],
+      "series": [
+       {
+        "name": "Species C",
+        "data": [
+         270,
+         200,
+         135,
+         70
+        ]
+       },
+       {
+        "name": "Species D",
+        "data": [
+         570,
+         430,
+         290,
+         140
+        ]
+       },
+       {
+        "name": "Species E",
+        "data": [
+         915,
+         690,
+         460,
+         230
+        ]
+       }
+      ],
+      "x": {
+       "label": "Relative humidity (%)"
+      },
+      "y": {
+       "label": "Water lost (mg per day)",
+       "min": 0,
+       "max": 1000,
+       "step": 200
+      }
+     }
+    },
+    {
+     "id": "t2",
+     "label": "Table 2",
+     "body": "Eggs of Species D that hatched after losing different amounts of water.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Water lost (% of egg mass)",
+       "Eggs that hatched (%)"
+      ],
+      "rows": [
+       [
+        5,
+        31
+       ],
+       [
+        10,
+        72
+       ],
+       [
+        15,
+        88
+       ],
+       [
+        20,
+        64
+       ],
+       [
+        25,
+        24
+       ]
+      ]
+     }
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  },
+  {
+   "id": "act-sc2-rotor",
+   "exam": "act",
+   "kind": "tabs",
+   "title": "Research Summaries: Paper Spinners",
+   "body": "A paper spinner has two flat wings and a short stem. When it is dropped, it spins and falls slowly. Students cut spinners from the same kind of paper, clipped paper clips to the stem and dropped the spinners indoors from a height of 3.0 m. A longer fall time means a slower fall. Each result is the average of 10 drops.",
+   "parts": [
+    {
+     "id": "e1",
+     "label": "Experiment 1",
+     "body": "Each spinner had 1 clip and wings 3 cm wide. The length of the wings was changed.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Wing length (cm)",
+       "Fall time (s)"
+      ],
+      "rows": [
+       [
+        4,
+        1.21
+       ],
+       [
+        6,
+        1.46
+       ],
+       [
+        8,
+        1.68
+       ],
+       [
+        10,
+        1.87
+       ],
+       [
+        12,
+        1.79
+       ]
+      ]
+     }
+    },
+    {
+     "id": "e2",
+     "label": "Experiment 2",
+     "body": "Each spinner had wings 8 cm long and 3 cm wide. The number of clips was changed.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Clips",
+       "Fall time (s)"
+      ],
+      "rows": [
+       [
+        1,
+        1.68
+       ],
+       [
+        2,
+        1.34
+       ],
+       [
+        3,
+        1.16
+       ],
+       [
+        4,
+        1.04
+       ]
+      ]
+     }
+    },
+    {
+     "id": "e3",
+     "label": "Experiment 3",
+     "body": "Each spinner had 1 clip and wings 8 cm long. The width of the wings was changed. The students also filmed each drop to find how fast the spinner turned.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Wing width (cm)",
+       "Fall time (s)",
+       "Turns per second"
+      ],
+      "rows": [
+       [
+        2,
+        1.42,
+        9.1
+       ],
+       [
+        3,
+        1.68,
+        7.4
+       ],
+       [
+        4,
+        1.86,
+        6.2
+       ],
+       [
+        5,
+        1.98,
+        5.3
+       ]
+      ]
+     }
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  },
+  {
+   "id": "act-sc2-dough",
+   "exam": "act",
+   "kind": "tabs",
+   "title": "Research Summaries: How High the Dough Goes",
+   "body": "Yeast in bread dough feeds on sugar and gives off carbon dioxide, a gas that makes the dough rise. Students placed 50 mL of dough in each of several tall cylinders and measured the volume of the dough after 60 minutes. The basic dough contained sugar equal to 2% of the mass of the flour and salt equal to 1%.",
+   "parts": [
+    {
+     "id": "e1",
+     "label": "Experiment 1",
+     "body": "Cylinders of basic dough were kept at different temperatures.",
+     "figure": {
+      "kind": "chart",
+      "type": "line",
+      "categories": [
+       "10",
+       "20",
+       "30",
+       "38",
+       "45",
+       "55"
+      ],
+      "series": [
+       {
+        "name": "Volume after 60 min",
+        "data": [
+         55,
+         78,
+         118,
+         142,
+         121,
+         52
+        ]
+       }
+      ],
+      "x": {
+       "label": "Temperature (°C)"
+      },
+      "y": {
+       "label": "Volume (mL)",
+       "min": 0,
+       "max": 160,
+       "step": 40
+      }
+     }
+    },
+    {
+     "id": "e2",
+     "label": "Experiment 2",
+     "body": "The amount of sugar was changed. All of the cylinders were kept at 30°C.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Sugar (% of flour mass)",
+       "Volume after 60 min (mL)"
+      ],
+      "rows": [
+       [
+        0,
+        104
+       ],
+       [
+        2,
+        118
+       ],
+       [
+        5,
+        126
+       ],
+       [
+        10,
+        109
+       ],
+       [
+        20,
+        71
+       ]
+      ]
+     }
+    },
+    {
+     "id": "e3",
+     "label": "Experiment 3",
+     "body": "The amount of salt was changed. All of the cylinders were kept at 30°C.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Salt (% of flour mass)",
+       "Volume after 60 min (mL)"
+      ],
+      "rows": [
+       [
+        0,
+        127
+       ],
+       [
+        1,
+        118
+       ],
+       [
+        2,
+        103
+       ],
+       [
+        4,
+        66
+       ]
+      ]
+     }
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  },
+  {
+   "id": "act-sc2-slope",
+   "exam": "act",
+   "kind": "tabs",
+   "title": "Research Summaries: Rain on a Slope",
+   "body": "When rain falls on soil, some of the water soaks in and the rest runs off, carrying soil with it. Scientists filled trays with the same soil and tilted them. Each tray had an area of 1 square meter. A sprinkler rained 20 L of water on each tray in 30 minutes. The scientists collected the runoff (the water that ran off) and dried and weighed the soil in it. Unless noted, the soil was bare and contained 15% water at the start.",
+   "parts": [
+    {
+     "id": "e1",
+     "label": "Experiment 1",
+     "body": "The slope of the tray was changed.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Slope (%)",
+       "Runoff (L)",
+       "Soil lost (g)"
+      ],
+      "rows": [
+       [
+        5,
+        6.1,
+        40
+       ],
+       [
+        10,
+        8.0,
+        95
+       ],
+       [
+        20,
+        10.9,
+        260
+       ],
+       [
+        30,
+        12.6,
+        480
+       ]
+      ]
+     }
+    },
+    {
+     "id": "e2",
+     "label": "Experiment 2",
+     "body": "The slope was 20%. The soil was covered with different materials.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Cover",
+       "Runoff (L)",
+       "Soil lost (g)"
+      ],
+      "rows": [
+       [
+        "None",
+        10.9,
+        260
+       ],
+       [
+        "Gravel",
+        7.5,
+        48
+       ],
+       [
+        "Straw",
+        6.2,
+        34
+       ],
+       [
+        "Grass",
+        3.8,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "id": "e3",
+     "label": "Experiment 3",
+     "body": "The slope was 20%. The amount of water in the soil at the start was changed.",
+     "figure": {
+      "kind": "chart",
+      "type": "bar",
+      "categories": [
+       "5",
+       "15",
+       "25",
+       "35"
+      ],
+      "series": [
+       {
+        "name": "Runoff",
+        "data": [
+         8.7,
+         10.9,
+         13.1,
+         14.6
+        ]
+       }
+      ],
+      "x": {
+       "label": "Water in soil at start (%)"
+      },
+      "y": {
+       "label": "Runoff (L)",
+       "min": 0,
+       "max": 16,
+       "step": 4
+      }
+     }
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  },
+  {
+   "id": "act-sc2-panel",
+   "exam": "act",
+   "kind": "tabs",
+   "title": "Research Summaries: A Panel and a Lamp",
+   "body": "A solar panel turns light into electric power. Students set a small panel in front of a lamp in a dark room and measured the power that the panel produced. Unless noted, the panel faced the lamp directly (an angle of 0°), was 50 cm from it and was kept at 25°C.",
+   "parts": [
+    {
+     "id": "e1",
+     "label": "Experiment 1",
+     "body": "The students turned the panel away from the lamp by different angles.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Angle (degrees)",
+       "Power (W)"
+      ],
+      "rows": [
+       [
+        0,
+        2.0
+       ],
+       [
+        15,
+        1.93
+       ],
+       [
+        30,
+        1.73
+       ],
+       [
+        45,
+        1.41
+       ],
+       [
+        60,
+        1.0
+       ],
+       [
+        75,
+        0.52
+       ]
+      ]
+     }
+    },
+    {
+     "id": "e2",
+     "label": "Experiment 2",
+     "body": "The students warmed or cooled the panel.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Panel temperature (°C)",
+       "Power (W)"
+      ],
+      "rows": [
+       [
+        15,
+        2.08
+       ],
+       [
+        25,
+        2.0
+       ],
+       [
+        35,
+        1.92
+       ],
+       [
+        45,
+        1.84
+       ],
+       [
+        55,
+        1.76
+       ]
+      ]
+     }
+    },
+    {
+     "id": "e3",
+     "label": "Experiment 3",
+     "body": "The students moved the panel closer to the lamp or farther from it. A fan kept it at 25°C.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Distance (cm)",
+       "Power (W)"
+      ],
+      "rows": [
+       [
+        40,
+        3.12
+       ],
+       [
+        50,
+        2.0
+       ],
+       [
+        70,
+        1.02
+       ],
+       [
+        100,
+        0.5
+       ]
+      ]
+     }
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  },
+  {
+   "id": "act-sc2-ants",
+   "exam": "act",
+   "kind": "tabs",
+   "title": "Research Summaries: A Trail That Fades",
+   "body": "Ants of a certain species leave a scented chemical on the ground as they walk, and other ants tend to follow it. Scientists built a bridge that split into two equal branches. In each trial, a group of ants was allowed to walk on one branch only. The scientists then removed those ants, waited, opened both branches and let 200 new ants cross one at a time. They recorded the percent that chose the branch that had been walked on. If the ants chose by chance, the result would be about 50%.",
+   "parts": [
+    {
+     "id": "e1",
+     "label": "Experiment 1",
+     "body": "The number of ants in the first group was changed. The bridge was at 20°C, and the wait was 0 minutes.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Ants in first group",
+       "Chose the walked branch (%)"
+      ],
+      "rows": [
+       [
+        0,
+        50
+       ],
+       [
+        10,
+        58
+       ],
+       [
+        30,
+        71
+       ],
+       [
+        100,
+        86
+       ],
+       [
+        300,
+        89
+       ]
+      ]
+     }
+    },
+    {
+     "id": "e2",
+     "label": "Experiment 2",
+     "body": "The first group had 100 ants, and the bridge was at 20°C. The wait was changed.",
+     "figure": {
+      "kind": "chart",
+      "type": "line",
+      "categories": [
+       "0",
+       "10",
+       "20",
+       "40",
+       "60"
+      ],
+      "series": [
+       {
+        "name": "Chose the walked branch",
+        "data": [
+         86,
+         80,
+         72,
+         60,
+         52
+        ]
+       }
+      ],
+      "x": {
+       "label": "Wait (min)"
+      },
+      "y": {
+       "label": "Ants (%)",
+       "min": 40,
+       "max": 100,
+       "step": 10
+      }
+     }
+    },
+    {
+     "id": "e3",
+     "label": "Experiment 3",
+     "body": "The first group had 100 ants, and the wait was 20 minutes. The temperature of the bridge was changed.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Bridge temperature (°C)",
+       "Chose the walked branch (%)"
+      ],
+      "rows": [
+       [
+        10,
+        79
+       ],
+       [
+        20,
+        72
+       ],
+       [
+        30,
+        61
+       ],
+       [
+        40,
+        53
+       ]
+      ]
+     }
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  },
+  {
+   "id": "act-sc2-lake",
+   "exam": "act",
+   "kind": "tabs",
+   "title": "Conflicting Viewpoints: The Lake That Empties",
+   "body": "Every few years Lake Orrin loses nearly all of its water in 2 or 3 days. It then fills again slowly, from rain and melting snow. The lake lies in a valley with a floor of limestone, a rock that often contains caves. A glacier (a slow river of ice) crosses the lower end of the valley. Three students offer explanations.",
+   "parts": [
+    {
+     "id": "s1",
+     "label": "Student 1",
+     "body": "The glacier is a dam. Ice floats, so when the water beside the glacier becomes deep enough, it lifts the edge of the ice and escapes beneath it. The escaping water rushes into the river below the glacier. When the lake is nearly empty, the ice settles back and seals the valley again. Since the ice is always about as thick, the lake should empty each time it reaches about the same depth."
+    },
+    {
+     "id": "s2",
+     "label": "Student 2",
+     "body": "The glacier leaks very little. The lake empties through a hole in its floor that leads to a system of caves. Most of the time the hole is plugged with mud and branches. As the lake fills, the weight of the water presses on the plug until the plug gives way. The water flows through the caves and comes out at springs farther down the valley, brown with mud. New mud then washes into the hole. Some plugs are stronger than others, so the depth at which the lake empties should differ from one time to the next."
+    },
+    {
+     "id": "s3",
+     "label": "Student 3",
+     "body": "The lake does empty through its floor, but not through one hole and not because of the weight of the water. Small earthquakes open many narrow cracks in the limestone, and the water sinks deep into the rock, where it stays. No flood should be seen anywhere. Later the cracks fill with fine mud and close. Because earthquakes have nothing to do with the lake, it may empty when it is full, half full or nearly dry."
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  },
+  {
+   "id": "act-sc2-dim",
+   "exam": "act",
+   "kind": "tabs",
+   "title": "Conflicting Viewpoints: A Star That Dims",
+   "body": "Star HR-7 is about the size and age of the Sun. At times that follow no clear pattern, it dims by 5% to 20% for a few days and then becomes bright again. The star turns once every 24 days. Its light contains no more infrared (the light that warm dust gives off) than the light of other stars like it. Three scientists offer explanations.",
+   "parts": [
+    {
+     "id": "s1",
+     "label": "Scientist 1",
+     "body": "Groups of comets pass in front of the star. As a comet nears a star, it loses gas and dust and forms a long tail. The head of a comet blocks light first and the tail afterward, so the star should dim quickly and become bright again slowly. The tails contain fine dust, which blocks blue light more than red light. Because the comets come close to the star only briefly, their dust does not stay warm for long, and little infrared is given off."
+    },
+    {
+     "id": "s2",
+     "label": "Scientist 2",
+     "body": "Two small planets collided, and the pieces now travel around the star in a cloud. Some parts of the cloud are thick and some are thin, so the dimming is uneven. The fine dust in it blocks blue light more than red light. The cloud goes around the star once every few years, so the same pattern of dimming should return after that time. If the cloud is far from the star, its dust is cold and gives off little infrared."
+    },
+    {
+     "id": "s3",
+     "label": "Scientist 3",
+     "body": "Nothing passes in front of the star. The star itself changes. Dark spots, which are cooler than the rest of the surface, form in groups much larger than those on the Sun. When a group turns toward us, the star dims. All colors should dim, but the star should also look slightly cooler while it is dim. A group that lasts long enough should return to view about 24 days later."
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  },
+  {
+   "id": "act-sc2-freeze",
+   "exam": "act",
+   "kind": "tabs",
+   "title": "Conflicting Viewpoints: The Hot Cup Wins",
+   "body": "Students put two open metal cups on a shelf in a freezer. Each held 100 g of water. The water in one cup was at 80°C, and the water in the other was at 20°C. The hot cup always went on the left side of the shelf. In 11 of 20 trials the hot cup froze first. Four students offer explanations.",
+   "parts": [
+    {
+     "id": "s1",
+     "label": "Student 1",
+     "body": "Hot water evaporates faster than cool water. By the time the two cups are at the same temperature, the hot cup holds less water, and less water takes less time to freeze. If both cups had lids, the cool cup would always freeze first."
+    },
+    {
+     "id": "s2",
+     "label": "Student 2",
+     "body": "The shelf is covered with frost. Frost contains air, and it slows the flow of heat out of a cup. The hot cup melts the frost under it and then rests on the bare metal of the shelf, so it loses heat much faster than the cool cup does. Lids would make no difference. If the cups stood on a dry board, the cool cup would always freeze first."
+    },
+    {
+     "id": "s3",
+     "label": "Student 3",
+     "body": "Water contains dissolved gases, which lower the temperature at which it freezes. Heating the water drives most of these gases out, and they return only slowly. The water that was heated can therefore begin to freeze at a higher temperature. It does not need to be hot when it goes into the freezer, as long as it was hot not long before."
+    },
+    {
+     "id": "s4",
+     "label": "Student 4",
+     "body": "Heating has nothing to do with it. One side of the freezer is colder than the other, and the class never traded the places of the cups. If the cups traded places, the hot cup would seldom freeze first."
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "act-sc2-star-1",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "read_values",
+   "skills": [
+    "read a table"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "According to Table 1, the surface temperature of a star with twice the mass of the Sun is:",
+   "passage": "act-sc2-star",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3,800 K."
+    },
+    {
+     "id": "B",
+     "text": "5,800 K."
+    },
+    {
+     "id": "C",
+     "text": "9,100 K."
+    },
+    {
+     "id": "D",
+     "text": "12,000 K."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Find the row with a mass of 2.0 and read the last column.",
+    "trap": "The numbers in the rows above and below are close by and easy to pick up.",
+    "full": "Star R has a mass of 2.0 and a surface temperature of 9,100 K.",
+    "per_choice": {
+     "A": "This is for a star with half the Sun's mass.",
+     "B": "This is for a star with the Sun's mass.",
+     "D": "This is for a star with 3 times the Sun's mass."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-star-2",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "read_values",
+   "skills": [
+    "read across two parts"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many of the stars in Figure 1 spend less than 1 billion years on the main sequence? (1 billion years = 1,000 million years)",
+   "passage": "act-sc2-star",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "4"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Turn 1 billion into 1,000 million, the unit of the figure.",
+    "trap": "The bar for R looks tiny beside the bar for Q, but it stands for 1,200 million years.",
+    "full": "S (350), T (95) and U (20) are below 1,000. R (1,200) and Q (10,000) are not.",
+    "per_choice": {
+     "A": "Only U is counted here, but S and T are also below 1,000 million years.",
+     "B": "S, at 350 million years, is also below the line.",
+     "D": "R spends 1,200 million years, which is more than 1 billion."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-star-5",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "predict",
+   "skills": [
+    "estimate between values"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A star with a mass of 4.0 would most likely spend about how long on the main sequence?",
+   "passage": "act-sc2-star",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20 million years"
+    },
+    {
+     "id": "B",
+     "text": "60 million years"
+    },
+    {
+     "id": "C",
+     "text": "175 million years"
+    },
+    {
+     "id": "D",
+     "text": "700 million years"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "A mass of 4 falls between Star S and Star T, so the time must fall between theirs.",
+    "trap": "The scale of the figure makes the small bars hard to tell apart, so use the masses in Table 1 to place the star.",
+    "full": "Star S lasts 350 million years and Star T 95 million. Only 175 million lies between them.",
+    "per_choice": {
+     "A": "This is the time for a mass of 10.",
+     "B": "This is less than the time for a mass of 5.",
+     "D": "This is more than the time for a mass of 3."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-star-6",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "predict",
+   "skills": [
+    "extend a pattern"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Star P is not shown in Figure 1. Based on the data, its time on the main sequence is most likely:",
+   "passage": "act-sc2-star",
+   "choices": [
+    {
+     "id": "A",
+     "text": "greater than 10,000 million years."
+    },
+    {
+     "id": "B",
+     "text": "between 1,200 million and 10,000 million years."
+    },
+    {
+     "id": "C",
+     "text": "about the same as the time for Star Q."
+    },
+    {
+     "id": "D",
+     "text": "less than 20 million years."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Star P has less mass than Star Q, and time goes up as mass goes down.",
+    "trap": "P comes first in the table, so it is tempting to place it near the smallest numbers.",
+    "full": "Star Q, with a mass of 1.0, lasts 10,000 million years. A lighter star lasts longer.",
+    "per_choice": {
+     "B": "These are the times for stars with masses of 2 and 1.",
+     "C": "Halving the mass would change the time a great deal.",
+     "D": "This would be a star with more mass than U."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-star-7",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "combine_data",
+   "skills": [
+    "use one table to read another"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Based on Tables 1 and 2, which star is white?",
+   "passage": "act-sc2-star",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Star P"
+    },
+    {
+     "id": "B",
+     "text": "Star Q"
+    },
+    {
+     "id": "C",
+     "text": "Star R"
+    },
+    {
+     "id": "D",
+     "text": "Star S"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Find the range for white in Table 2, then the star in that range in Table 1.",
+    "trap": "Blue-white contains the word white, but it is a separate color in Table 2.",
+    "full": "White stars are between 7,500 K and 10,000 K. Star R is at 9,100 K.",
+    "per_choice": {
+     "A": "At 3,800 K it is red.",
+     "B": "At 5,800 K it is yellow.",
+     "D": "At 12,000 K it is blue-white."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-star-8",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "combine_data",
+   "skills": [
+    "link three displays"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Of the blue-white stars, which spends the longest time on the main sequence?",
+   "passage": "act-sc2-star",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Star Q"
+    },
+    {
+     "id": "B",
+     "text": "Star R"
+    },
+    {
+     "id": "C",
+     "text": "Star S"
+    },
+    {
+     "id": "D",
+     "text": "Star T"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "First use Table 2 to find which stars are blue-white; then compare only those bars.",
+    "trap": "The longest bars belong to stars of other colors, so starting with the figure leads to the wrong star.",
+    "full": "Stars S, T and U are above 10,000 K. Of these, Star S has the longest time, 350 million years.",
+    "per_choice": {
+     "A": "It lasts the longest in Figure 1, but at 5,800 K it is yellow.",
+     "B": "It is next longest, but at 9,100 K it is white.",
+     "D": "It is blue-white, but Star S lasts longer."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-star-10",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "conclusions",
+   "skills": [
+    "judge a statement"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "All the stars in a certain cluster formed at the same time. The cluster still has main-sequence stars like Star R, but none like Star S. Based on Figure 1, the age of the cluster is most likely between:",
+   "passage": "act-sc2-star",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20 million and 95 million years."
+    },
+    {
+     "id": "B",
+     "text": "95 million and 350 million years."
+    },
+    {
+     "id": "C",
+     "text": "350 million and 1,200 million years."
+    },
+    {
+     "id": "D",
+     "text": "1,200 million and 10,000 million years."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Stars like S have run out and stars like R have not, so the age lies between their two times.",
+    "trap": "It is easy to use S as the upper limit, but S is the star that has already left.",
+    "full": "S leaves after 350 million years and R after 1,200 million. The cluster is older than the first and younger than the second.",
+    "per_choice": {
+     "A": "Stars like S would still be on the main sequence.",
+     "B": "Stars like S last 350 million years, so they would still be there.",
+     "D": "Stars like R would be gone."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-popcorn-1",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "read_values",
+   "skills": [
+    "read a graph"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "According to Figure 1, the volume of popcorn at a moisture content of 12% and an air temperature of 230°C was closest to:",
+   "passage": "act-sc2-popcorn",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3,000 mL."
+    },
+    {
+     "id": "B",
+     "text": "3,500 mL."
+    },
+    {
+     "id": "C",
+     "text": "3,900 mL."
+    },
+    {
+     "id": "D",
+     "text": "4,300 mL."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Find 12% on the horizontal axis and use the line for 230°C.",
+    "trap": "The line for 200°C passes through the same moisture content at 3,000 mL.",
+    "full": "At 12% the 230°C line is just under 4,000 mL.",
+    "per_choice": {
+     "A": "This is the volume at 200°C.",
+     "B": "This is the volume at 16% and 230°C.",
+     "D": "This is the volume at 14%."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-popcorn-2",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "read_values",
+   "skills": [
+    "difference between values"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At a moisture content of 14%, raising the air temperature from 200°C to 230°C increased the volume of the popcorn by about:",
+   "passage": "act-sc2-popcorn",
+   "choices": [
+    {
+     "id": "A",
+     "text": "200 mL."
+    },
+    {
+     "id": "B",
+     "text": "400 mL."
+    },
+    {
+     "id": "C",
+     "text": "700 mL."
+    },
+    {
+     "id": "D",
+     "text": "900 mL."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Read both lines at 14% and subtract.",
+    "trap": "The lines are farthest apart at 12%, not at 14%.",
+    "full": "At 14% the volumes are 3,600 mL and 4,300 mL, a difference of 700 mL.",
+    "per_choice": {
+     "A": "This is the difference at 18%.",
+     "B": "This is close to the difference at 16%.",
+     "D": "This is the difference at 12%."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-popcorn-3-r",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "trends",
+   "skills": [
+    "compare two lines"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "According to Figure 1, at which moisture content did raising the air temperature from 200°C to 230°C increase the volume the most?",
+   "passage": "act-sc2-popcorn",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10%"
+    },
+    {
+     "id": "B",
+     "text": "12%"
+    },
+    {
+     "id": "C",
+     "text": "14%"
+    },
+    {
+     "id": "D",
+     "text": "16%"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Look for the widest gap between the two lines, not the highest point.",
+    "trap": "The peak of both lines is at 14%, but the gap is not widest there.",
+    "full": "At 12% the volume rose from 3,000 mL to 3,900 mL, or 900 mL. At 14% it rose by 700 mL, and at 10% by 600 mL.",
+    "per_choice": {
+     "A": "The volume rose by 600 mL there.",
+     "C": "Both volumes are largest there, but the increase was only 700 mL.",
+     "D": "The volume rose by 400 mL there."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-popcorn-6",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "predict",
+   "skills": [
+    "estimate between values"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Based on Table 2, at an air temperature of 222°C, a kernel with a moisture content of 14% would most likely pop after about:",
+   "passage": "act-sc2-popcorn",
+   "choices": [
+    {
+     "id": "A",
+     "text": "68 s."
+    },
+    {
+     "id": "B",
+     "text": "74 s."
+    },
+    {
+     "id": "C",
+     "text": "83 s."
+    },
+    {
+     "id": "D",
+     "text": "97 s."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "222°C is about halfway between 215°C and 230°C.",
+    "trap": "Time falls as temperature rises, so the answer must be more than 74 s, not less.",
+    "full": "The times are 92 s at 215°C and 74 s at 230°C. Halfway between them is 83 s.",
+    "per_choice": {
+     "A": "This lies between the times for 230°C and 245°C.",
+     "B": "This is the time for 230°C. A cooler kernel takes longer.",
+     "D": "This is longer than the time for 215°C."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-popcorn-8",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "combine_data",
+   "skills": [
+    "supply a missing value"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the test that gave the largest volume in Figure 1, a kernel popped after an average of about:",
+   "passage": "act-sc2-popcorn",
+   "choices": [
+    {
+     "id": "A",
+     "text": "61 s."
+    },
+    {
+     "id": "B",
+     "text": "74 s."
+    },
+    {
+     "id": "C",
+     "text": "92 s."
+    },
+    {
+     "id": "D",
+     "text": "118 s."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Find the conditions of the largest volume, 14% and 230°C, and look them up in Table 2.",
+    "trap": "The highest temperature in Table 2 looks like the best guess, but Figure 1 does not include it.",
+    "full": "The largest volume, 4,300 mL, was at 14% and 230°C. Table 2 gives 74 s for that temperature.",
+    "per_choice": {
+     "A": "This is for 245°C, which is not in Figure 1.",
+     "C": "This is for 215°C, which is not in Figure 1.",
+     "D": "This is for 200°C, where the largest volume was smaller."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-popcorn-7-r",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "combine_data",
+   "skills": [
+    "meet two conditions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At how many of the moisture contents tested at 230°C was the volume of popcorn more than 2,000 mL **and** the number of unpopped kernels less than 80?",
+   "passage": "act-sc2-popcorn",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "5"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Use Figure 1 for the volume and Table 1 for the unpopped kernels.",
+    "trap": "Five samples pass the test for volume, but one of them fails the test for kernels.",
+    "full": "At 230°C the volume was more than 2,000 mL at every moisture content but 8%. The number of unpopped kernels was less than 80 at 12%, 14%, 16% and 18%. Those four meet both conditions.",
+    "per_choice": {
+     "A": "Only the driest two samples fail. The other four pass.",
+     "B": "At 18% the volume was 2,500 mL and 74 kernels were left, so it passes too.",
+     "D": "At 10% the volume was large enough, but 96 kernels were left unpopped."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-popcorn-10-r",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "conclusions",
+   "skills": [
+    "find a counterexample"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A student claims that, at 230°C, a sample with fewer unpopped kernels always gives a larger volume of popcorn than a sample with more. The results for which two moisture contents show that this claim is incorrect?",
+   "passage": "act-sc2-popcorn",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8% and 14%"
+    },
+    {
+     "id": "B",
+     "text": "10% and 16%"
+    },
+    {
+     "id": "C",
+     "text": "12% and 16%"
+    },
+    {
+     "id": "D",
+     "text": "14% and 18%"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Look for a pair in which the sample with fewer unpopped kernels has the smaller volume.",
+    "trap": "Most pairs agree with the claim. One pair against it is enough.",
+    "full": "At 16%, 35 kernels were left and the volume was 3,500 mL. At 12%, more were left, 41, but the volume was larger, 3,900 mL. This is the reverse of the claim.",
+    "per_choice": {
+     "A": "At 14% fewer kernels were left and the volume was larger, as the claim says.",
+     "B": "At 16% fewer kernels were left and the volume was larger, as the claim says.",
+     "D": "At 14% fewer kernels were left and the volume was larger, as the claim says."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-brine-1",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "read_values",
+   "skills": [
+    "read a graph"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "According to Figure 1, at a concentration of 20%, the freezing point of water with Salt Y is closest to:",
+   "passage": "act-sc2-brine",
+   "choices": [
+    {
+     "id": "A",
+     "text": "−30°C."
+    },
+    {
+     "id": "B",
+     "text": "−20°C."
+    },
+    {
+     "id": "C",
+     "text": "−16°C."
+    },
+    {
+     "id": "D",
+     "text": "−12°C."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Find 20% on the horizontal axis and use the line for Salt Y.",
+    "trap": "The concentration is 20%, and so is the size of the answer, which can make a right reading look like a mistake.",
+    "full": "At 20% the line for Salt Y is at −20°C.",
+    "per_choice": {
+     "A": "This is for Salt Z.",
+     "C": "This is for Salt X.",
+     "D": "This is for Salt Y at 15%."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-brine-3-r",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "trends",
+   "skills": [
+    "describe the steps of a fall"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "According to Figure 1, each time the concentration of Salt Y was raised by 5 points, the freezing point of the water:",
+   "passage": "act-sc2-brine",
+   "choices": [
+    {
+     "id": "A",
+     "text": "fell by more than it had the time before."
+    },
+    {
+     "id": "B",
+     "text": "fell by less than it had the time before."
+    },
+    {
+     "id": "C",
+     "text": "fell by the same amount as the time before."
+    },
+    {
+     "id": "D",
+     "text": "fell at first and then rose."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Follow the line for Salt Y and compare one step with the next.",
+    "trap": "The line for Salt X is almost straight, and the line for Salt Z turns up. Salt Y does neither.",
+    "full": "The freezing points are −2, −6, −12, −20, −31 and −46°C. The drops are 4, 6, 8, 11 and 15°C, each larger than the last.",
+    "per_choice": {
+     "B": "The drops grew larger, not smaller.",
+     "C": "The drops grew from 4°C to 15°C.",
+     "D": "That describes Salt Z, not Salt Y."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-brine-5",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "predict",
+   "skills": [
+    "extend a pattern"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At −25°C, 1 g of Salt Y would most likely melt how much ice in 1 hour?",
+   "passage": "act-sc2-brine",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0.0 g"
+    },
+    {
+     "id": "B",
+     "text": "0.9 g"
+    },
+    {
+     "id": "C",
+     "text": "2.0 g"
+    },
+    {
+     "id": "D",
+     "text": "3.0 g"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Look at the steps between the values for Salt Y: 5.4, 4.3, 3.1, 2.0.",
+    "trap": "Salt X reaches zero at −20°C, but the question is about Salt Y.",
+    "full": "Each drop of 5°C lowers the amount by about 1.1 g. From 2.0 g, that gives about 0.9 g.",
+    "per_choice": {
+     "A": "The amounts fall by about 1.1 g each time, which does not bring Salt Y to zero.",
+     "C": "This is the amount at −20°C.",
+     "D": "The amount falls as the ice gets colder."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-brine-6",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "predict",
+   "skills": [
+    "estimate between values"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Water with 28% of one of the salts stays liquid at −38°C. Based on Figure 1, the salt:",
+   "passage": "act-sc2-brine",
+   "choices": [
+    {
+     "id": "A",
+     "text": "must be Salt X."
+    },
+    {
+     "id": "B",
+     "text": "must be Salt Y."
+    },
+    {
+     "id": "C",
+     "text": "must be Salt Z."
+    },
+    {
+     "id": "D",
+     "text": "could be Salt Y or Salt Z."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "At 28% the freezing point must be below −38°C.",
+    "trap": "Salt Z has the lowest freezing point at 20%, but its line turns up after 25%.",
+    "full": "Between 25% and 30% Salt Y falls from −31°C to −46°C. At 28% it is about −40°C, so the water is still liquid.",
+    "per_choice": {
+     "A": "Salt X does not dissolve above 25%.",
+     "C": "At 28% Salt Z freezes between −33°C and −27°C.",
+     "D": "Salt Z would be frozen at −38°C."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-brine-8-r",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "combine_data",
+   "skills": [
+    "compare rates from two tables"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "On ice at −15°C, which salt melts the most ice in 1 hour for each gram of salt, and which melts the most for each cent spent?",
+   "passage": "act-sc2-brine",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Each gram: Salt Y. Each cent: Salt Z"
+    },
+    {
+     "id": "B",
+     "text": "Each gram: Salt Y. Each cent: Salt X"
+    },
+    {
+     "id": "C",
+     "text": "Each gram: Salt Z. Each cent: Salt X"
+    },
+    {
+     "id": "D",
+     "text": "Each gram: Salt Z. Each cent: Salt Z"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "For each cent, compare how many times more ice a salt melts with how many times more it costs.",
+    "trap": "Salt X melts the least for each gram at −15°C, but it is so cheap that it still wins on cost.",
+    "full": "For each gram, Salt Y melts the most, 3.1 g. For each cent, compare with Salt X, which melts 0.8 g and costs 7 cents per kg. Salt Y melts about 3.9 times as much but costs 5.1 times as much. Salt Z melts about 3.3 times as much but costs 4 times as much. Salt X is the best buy.",
+    "per_choice": {
+     "A": "One gram of Salt Z melts about 3 times as much as Salt X, but it costs 4 times as much.",
+     "C": "At −15°C, Salt Y melts 3.1 g and Salt Z only 2.6 g.",
+     "D": "Salt Y melts more for each gram, and Salt X melts more for each cent."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-brine-9",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "conclusions",
+   "skills": [
+    "judge a claim"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A crew chief says that Salt X is always the best at melting ice. The data in Table 1 show that this is:",
+   "passage": "act-sc2-brine",
+   "choices": [
+    {
+     "id": "A",
+     "text": "not correct at any temperature."
+    },
+    {
+     "id": "B",
+     "text": "correct at all four temperatures."
+    },
+    {
+     "id": "C",
+     "text": "correct at −5°C and −10°C but not at colder ones."
+    },
+    {
+     "id": "D",
+     "text": "correct at −5°C but not at the other three temperatures."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Check each row for the largest number.",
+    "trap": "Salt X still melts 3.2 g at −10°C, which seems like a lot until it is compared with the others.",
+    "full": "Salt X leads at −5°C with 6.3 g. Salt Y leads in the other three rows.",
+    "per_choice": {
+     "A": "It melts the most at −5°C.",
+     "B": "It melts the least at three of them.",
+     "C": "At −10°C both Y and Z melt more."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-quake-1",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "read_values",
+   "skills": [
+    "read a graph"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "According to Figure 1, a P wave takes about how long to travel 8,000 km?",
+   "passage": "act-sc2-quake",
+   "choices": [
+    {
+     "id": "A",
+     "text": "9.0 min"
+    },
+    {
+     "id": "B",
+     "text": "9.5 min"
+    },
+    {
+     "id": "C",
+     "text": "11.5 min"
+    },
+    {
+     "id": "D",
+     "text": "20.5 min"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Find 8,000 km on the horizontal axis and use the P wave line.",
+    "trap": "Both lines pass through 8,000 km, and the S wave line is the higher one.",
+    "full": "At 8,000 km the P wave line is a little above 10 min, at 11.5 min.",
+    "per_choice": {
+     "A": "This is the lag at 8,000 km.",
+     "B": "This is the time for a P wave to travel 6,000 km.",
+     "D": "This is the time for an S wave."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-quake-2",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "read_values",
+   "skills": [
+    "difference between columns"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What was the lag at Station L?",
+   "passage": "act-sc2-quake",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2.5 min"
+    },
+    {
+     "id": "B",
+     "text": "5.5 min"
+    },
+    {
+     "id": "C",
+     "text": "7.5 min"
+    },
+    {
+     "id": "D",
+     "text": "9.0 min"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The lag is the S wave time minus the P wave time in the same row.",
+    "trap": "Neighboring rows give similar differences, so stay in the row for Station L.",
+    "full": "At Station L, 29.0 − 21.5 = 7.5 min.",
+    "per_choice": {
+     "A": "This is the time between the P waves at Stations K and L.",
+     "B": "This is the lag at Station K.",
+     "D": "This is the lag at Station M."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-quake-10",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "new_trials",
+   "skills": [
+    "test an explanation"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The scientists think that loose sand made the ground movement at Station L larger. Which added measurement from the same earthquake would best test this idea?",
+   "passage": "act-sc2-quake",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The ground movement at a second station on solid rock 2,000 km away"
+    },
+    {
+     "id": "B",
+     "text": "The arrival time of the first P wave at a second station on loose sand"
+    },
+    {
+     "id": "C",
+     "text": "The ground movement at a station on loose sand 10,000 km away"
+    },
+    {
+     "id": "D",
+     "text": "The ground movement at a station on solid rock 6,000 km away"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "A fair test changes the ground and keeps the distance the same.",
+    "trap": "A second station on sand sounds right, but it would leave nothing to compare the sand with.",
+    "full": "The lag at Station L is 7.5 min, so it is 6,000 km away. A station on rock at that distance would differ only in the ground beneath it.",
+    "per_choice": {
+     "A": "This would check Station J, not Station L.",
+     "B": "The idea is about movement, not about arrival times.",
+     "C": "The distance would change too, and there is no station on rock to compare with it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-quake-7",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "combine_data",
+   "skills": [
+    "use a graph to read a table"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Based on Figure 1 and Table 1, how far was Station K from the earthquake?",
+   "passage": "act-sc2-quake",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2,000 km"
+    },
+    {
+     "id": "B",
+     "text": "4,000 km"
+    },
+    {
+     "id": "C",
+     "text": "6,000 km"
+    },
+    {
+     "id": "D",
+     "text": "8,000 km"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Find the lag at Station K, then find the distance where the lines are that far apart.",
+    "trap": "The P wave time of 19.0 is measured from 9:00 and not from the earthquake, so it cannot be used directly.",
+    "full": "The lag at K is 24.5 − 19.0 = 5.5 min. In Figure 1 the lines are 12.5 − 7 = 5.5 min apart at 4,000 km.",
+    "per_choice": {
+     "A": "The lag there would be 3 min.",
+     "C": "The lag there would be 7.5 min.",
+     "D": "The lag there would be 9 min."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-quake-8",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "combine_data",
+   "skills": [
+    "work backward"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Based on Figure 1 and Table 1, at what time did the earthquake happen?",
+   "passage": "act-sc2-quake",
+   "choices": [
+    {
+     "id": "A",
+     "text": "9:00"
+    },
+    {
+     "id": "B",
+     "text": "9:12"
+    },
+    {
+     "id": "C",
+     "text": "9:16"
+    },
+    {
+     "id": "D",
+     "text": "9:19"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Find the distance of a station from its lag, then subtract the travel time from the arrival time.",
+    "trap": "It is easy to take 9:00 as the start, since every time in Table 1 is counted from it.",
+    "full": "Station J has a lag of 3 min, so it was 2,000 km away. A P wave takes 4 min to go that far, and it arrived at 9:16, so it left at 9:12.",
+    "per_choice": {
+     "A": "The table counts minutes from 9:00, but the earthquake came later.",
+     "C": "This is when the first P wave reached Station J.",
+     "D": "This is when the first S wave reached Station J."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-egg-1",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "read_values",
+   "skills": [
+    "read a graph backward"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "According to Figure 1, an egg of Species E lost about 460 mg of water a day when the relative humidity was:",
+   "passage": "act-sc2-egg",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20%."
+    },
+    {
+     "id": "B",
+     "text": "40%."
+    },
+    {
+     "id": "C",
+     "text": "60%."
+    },
+    {
+     "id": "D",
+     "text": "80%."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Follow the line for Species E until it reaches 460 mg, then read the humidity.",
+    "trap": "The line for Species D is near 430 mg at 40%, which is close enough to mislead.",
+    "full": "The line for Species E passes through 460 mg at 60%.",
+    "per_choice": {
+     "A": "Species E lost 915 mg a day here.",
+     "B": "Species D lost 430 mg a day here, but Species E lost 690.",
+     "D": "Species E lost 230 mg a day here."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-egg-2",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "read_values",
+   "skills": [
+    "compare two columns"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which species has an egg that takes less time to hatch than the egg of Species C and also has a thicker shell?",
+   "passage": "act-sc2-egg",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Species A"
+    },
+    {
+     "id": "B",
+     "text": "Species B"
+    },
+    {
+     "id": "C",
+     "text": "Species D"
+    },
+    {
+     "id": "D",
+     "text": "Species E"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Check both conditions against Species C: less than 26 days and more than 0.23 mm.",
+    "trap": "Most of the species that hatch sooner have thinner shells, so the rows above C look right.",
+    "full": "Species D takes 21 days and has a shell 0.35 mm thick.",
+    "per_choice": {
+     "A": "It hatches sooner, but its shell is thinner.",
+     "B": "It hatches sooner, but its shell is thinner.",
+     "D": "Its shell is thicker, but it takes longer to hatch."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-egg-4",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "trends",
+   "skills": [
+    "shape of a line"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In Figure 1, each increase of 20 points in humidity changed the daily water loss of Species E by:",
+   "passage": "act-sc2-egg",
+   "choices": [
+    {
+     "id": "A",
+     "text": "about the same amount."
+    },
+    {
+     "id": "B",
+     "text": "about the same amount as for Species C."
+    },
+    {
+     "id": "C",
+     "text": "a larger amount than the increase before it."
+    },
+    {
+     "id": "D",
+     "text": "a smaller amount than the increase before it."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Subtract each value for Species E from the one before it.",
+    "trap": "All three lines are straight, but they do not have the same slope.",
+    "full": "The drops are 225, 230 and 230 mg a day, which are nearly equal.",
+    "per_choice": {
+     "B": "Species C lost about 65 mg less at each step, and Species E about 230.",
+     "C": "The amounts are nearly equal.",
+     "D": "The amounts are nearly equal."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-egg-6",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "predict",
+   "skills": [
+    "estimate between values"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At a relative humidity of 50%, an egg of Species C would most likely lose about how much water each day?",
+   "passage": "act-sc2-egg",
+   "choices": [
+    {
+     "id": "A",
+     "text": "100 mg"
+    },
+    {
+     "id": "B",
+     "text": "168 mg"
+    },
+    {
+     "id": "C",
+     "text": "235 mg"
+    },
+    {
+     "id": "D",
+     "text": "360 mg"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "50% is halfway between 40% and 60% on the line for Species C.",
+    "trap": "Three lines pass 50%, so make sure to use the lowest one.",
+    "full": "Halfway between 200 mg and 135 mg is about 168 mg.",
+    "per_choice": {
+     "A": "This is near the value for 70%.",
+     "C": "This is near the value for 30%.",
+     "D": "This is for an egg of Species D."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-egg-9",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "combine_data",
+   "skills": [
+    "link three displays"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If eggs of Species D were incubated at a relative humidity of 60%, about what percent of them would hatch?",
+   "passage": "act-sc2-egg",
+   "choices": [
+    {
+     "id": "A",
+     "text": "31%"
+    },
+    {
+     "id": "B",
+     "text": "64%"
+    },
+    {
+     "id": "C",
+     "text": "72%"
+    },
+    {
+     "id": "D",
+     "text": "88%"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Find the total water lost at 60%, turn it into a percent of 60 g, and use Table 2.",
+    "trap": "The number 60 appears as a humidity and as an egg mass, so keep track of which is which.",
+    "full": "290 mg a day for 21 days is about 6 g. That is 10% of 60 g, and at 10% the table gives 72%.",
+    "per_choice": {
+     "A": "This would follow a loss of 5%, which happens at a humidity of 80%.",
+     "B": "This would follow a loss of 20%, which happens at a humidity of 20%.",
+     "D": "This would follow a loss of 15%, which happens at a humidity of 40%."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-egg-11",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "conclusions",
+   "skills": [
+    "second difference"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A student uses Species C, D and E to conclude that the number of pores alone sets how fast an egg loses water. What is the main weakness of this conclusion?",
+   "passage": "act-sc2-egg",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The three species did not lose water at every humidity."
+    },
+    {
+     "id": "B",
+     "text": "The egg with the most pores did not lose the most water."
+    },
+    {
+     "id": "C",
+     "text": "The eggs with more pores also had thinner shells."
+    },
+    {
+     "id": "D",
+     "text": "The eggs with more pores also had more mass."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "To say that one thing alone is the cause, nothing else should change along with it.",
+    "trap": "The data do agree with the student's idea, so the weakness is not a result that contradicts it.",
+    "full": "From C to E, pores and mass both increase, so either one could be the reason for the faster loss.",
+    "per_choice": {
+     "A": "They did.",
+     "B": "Among the three, Species E has the most pores and lost the most.",
+     "C": "They had thicker shells."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-egg-12",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "conclusions",
+   "skills": [
+    "choose under conditions"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bird park wants as many eggs of Species D as possible to hatch. Which humidity should it choose for its incubator, and why?",
+   "passage": "act-sc2-egg",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20%, because the eggs lose the most water there"
+    },
+    {
+     "id": "B",
+     "text": "80%, because the eggs lose the least water there"
+    },
+    {
+     "id": "C",
+     "text": "60%, because the total loss there is close to 15% of egg mass"
+    },
+    {
+     "id": "D",
+     "text": "40%, because the total loss there is close to 15% of egg mass"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Table 2 gives the best total loss, 15%; find the humidity that leads to it.",
+    "trap": "Losing water sounds harmful, but the table shows that losing too little is as bad as losing too much.",
+    "full": "At 40% an egg loses 430 mg a day for 21 days, about 9 g. That is 15% of 60 g, the loss at which the most eggs hatched.",
+    "per_choice": {
+     "A": "The loss would be about 20% of egg mass, and 64% of the eggs would hatch.",
+     "B": "The loss would be about 5%, and only 31% of the eggs would hatch.",
+     "C": "At 60% the total loss is about 10%."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-rotor-1",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "read_values",
+   "skills": [
+    "read a table"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In Experiment 2, the spinner with 3 clips had a fall time of:",
+   "passage": "act-sc2-rotor",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1.04 s."
+    },
+    {
+     "id": "B",
+     "text": "1.16 s."
+    },
+    {
+     "id": "C",
+     "text": "1.34 s."
+    },
+    {
+     "id": "D",
+     "text": "1.86 s."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Use the table for Experiment 2 and the row for 3 clips.",
+    "trap": "Three rows of the table have times close to each other.",
+    "full": "The row for 3 clips gives 1.16 s.",
+    "per_choice": {
+     "A": "This is for 4 clips.",
+     "C": "This is for 2 clips.",
+     "D": "This is from Experiment 3."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-rotor-3",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "trends",
+   "skills": [
+    "find a turning point"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In Experiment 1, as the length of the wings increased from 4 cm to 12 cm, the fall time:",
+   "passage": "act-sc2-rotor",
+   "choices": [
+    {
+     "id": "A",
+     "text": "decreased only."
+    },
+    {
+     "id": "B",
+     "text": "decreased, then increased."
+    },
+    {
+     "id": "C",
+     "text": "increased only."
+    },
+    {
+     "id": "D",
+     "text": "increased, then decreased."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Read down the column and check every step, the last one too.",
+    "trap": "The first four values rise steadily, so it is easy to stop reading too soon.",
+    "full": "The time rose from 1.21 s to 1.87 s at 10 cm and fell to 1.79 s at 12 cm.",
+    "per_choice": {
+     "A": "The time rose at first.",
+     "B": "The changes are in the opposite order.",
+     "C": "The last value is lower than the one before it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-rotor-11-r",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "methods",
+   "skills": [
+    "count trials"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The same spinner design was used in all three experiments. If the students made new drops for each experiment, how many times in all did they drop spinners of this design?",
+   "passage": "act-sc2-rotor",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20"
+    },
+    {
+     "id": "B",
+     "text": "30"
+    },
+    {
+     "id": "C",
+     "text": "40"
+    },
+    {
+     "id": "D",
+     "text": "50"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Each result in a table is the average of 10 drops.",
+    "trap": "One number in a table stands for more than one drop.",
+    "full": "The spinner with 1 clip and wings 8 cm long and 3 cm wide appears once in each experiment. Each result is the average of 10 drops, so there were 3 × 10 = 30.",
+    "per_choice": {
+     "A": "This counts only two of the experiments.",
+     "C": "This is the number of drops of all the designs in Experiment 2.",
+     "D": "This is the number of drops of all the designs in Experiment 1."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-rotor-8",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "design",
+   "skills": [
+    "variable that is controlled"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which feature of the spinners was the same in Experiments 1 and 2 but was changed in Experiment 3?",
+   "passage": "act-sc2-rotor",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The length of the wings"
+    },
+    {
+     "id": "B",
+     "text": "The kind of paper"
+    },
+    {
+     "id": "C",
+     "text": "The number of clips"
+    },
+    {
+     "id": "D",
+     "text": "The width of the wings"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Read the first sentence of each experiment and list what was held fixed.",
+    "trap": "The kind of paper was kept the same throughout, so it fits only half of the question.",
+    "full": "The wings were 3 cm wide in Experiments 1 and 2. In Experiment 3 the width ran from 2 cm to 5 cm.",
+    "per_choice": {
+     "A": "It was changed in Experiment 1.",
+     "B": "It was the same in all three.",
+     "C": "It was changed in Experiment 2."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-rotor-5-r",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "new_trials",
+   "skills": [
+    "repeat with one change"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Suppose Experiment 3 had been done with 2 clips on every spinner. The fall time of the spinner with wings 3 cm wide would most likely have been closest to:",
+   "passage": "act-sc2-rotor",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1.16 s."
+    },
+    {
+     "id": "B",
+     "text": "1.34 s."
+    },
+    {
+     "id": "C",
+     "text": "1.42 s."
+    },
+    {
+     "id": "D",
+     "text": "1.68 s."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Find a spinner in Experiment 2 with the same wings and 2 clips.",
+    "trap": "The answer is already in one of the tables, but not in the one for Experiment 3.",
+    "full": "In Experiment 3 the wings were 8 cm long. A spinner with wings 8 cm long and 3 cm wide and with 2 clips was dropped in Experiment 2. It fell in 1.34 s.",
+    "per_choice": {
+     "A": "This is the time with 3 clips.",
+     "C": "This is the spinner with wings 2 cm wide and 1 clip.",
+     "D": "This is the time with 1 clip, as in the real Experiment 3."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-rotor-7",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "combine_data",
+   "skills": [
+    "find the shared case"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The same spinner design was tested in all three experiments. How many turns per second did it make?",
+   "passage": "act-sc2-rotor",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5.3"
+    },
+    {
+     "id": "B",
+     "text": "6.2"
+    },
+    {
+     "id": "C",
+     "text": "7.4"
+    },
+    {
+     "id": "D",
+     "text": "9.1"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Find the design with 1 clip and wings 8 cm long and 3 cm wide.",
+    "trap": "Turns were recorded only in Experiment 3, so find the shared design there.",
+    "full": "That design has a fall time of 1.68 s in every table, and Experiment 3 gives 7.4 turns per second.",
+    "per_choice": {
+     "A": "This is for wings 5 cm wide.",
+     "B": "This is for wings 4 cm wide.",
+     "D": "This is for wings 2 cm wide."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-rotor-10-r",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "conclusions",
+   "skills": [
+    "test two claims"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A student says that each added clip shortened the fall time by less than the clip before it, and that each added centimeter of wing width lengthened the fall time by less than the centimeter before it. The results of Experiments 2 and 3 support:",
+   "passage": "act-sc2-rotor",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the statement about clips only."
+    },
+    {
+     "id": "B",
+     "text": "the statement about width only."
+    },
+    {
+     "id": "C",
+     "text": "both statements."
+    },
+    {
+     "id": "D",
+     "text": "neither statement."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Subtract each fall time from the next, in both tables.",
+    "trap": "One table goes down and the other goes up, but look only at the size of the steps.",
+    "full": "In Experiment 2 the time fell by 0.34, 0.18 and 0.12 s. In Experiment 3 it rose by 0.26, 0.18 and 0.12 s. The steps get smaller in both.",
+    "per_choice": {
+     "A": "In Experiment 3 the time rose by 0.26, 0.18 and 0.12 s, so the other statement is true too.",
+     "B": "In Experiment 2 the time fell by 0.34, 0.18 and 0.12 s, so the other statement is true too.",
+     "D": "In both tables, the steps get smaller."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-dough-4",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "trends",
+   "skills": [
+    "compare sizes of a change"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In which step of Experiment 1 did the final volume rise the most for each added degree?",
+   "passage": "act-sc2-dough",
+   "choices": [
+    {
+     "id": "A",
+     "text": "From 10°C to 20°C"
+    },
+    {
+     "id": "B",
+     "text": "From 20°C to 30°C"
+    },
+    {
+     "id": "C",
+     "text": "From 30°C to 38°C"
+    },
+    {
+     "id": "D",
+     "text": "From 38°C to 45°C"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Divide the change in volume by the change in temperature, since the steps are not all equal.",
+    "trap": "The highest volume is at 38°C, but that does not make the step before it the steepest.",
+    "full": "From 20°C to 30°C the volume rose 40 mL over 10 degrees, or 4.0 mL per degree.",
+    "per_choice": {
+     "A": "The volume rose 23 mL over 10 degrees, or 2.3 mL per degree.",
+     "C": "The volume rose 24 mL over 8 degrees, or 3.0 mL per degree.",
+     "D": "The volume fell."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-dough-3-r",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "methods",
+   "skills": [
+    "separate what is measured"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Assume that dough grows only because it traps gas. In the basic dough kept at 30°C, the volume of trapped gas after 60 minutes was closest to:",
+   "passage": "act-sc2-dough",
+   "choices": [
+    {
+     "id": "A",
+     "text": "14 mL."
+    },
+    {
+     "id": "B",
+     "text": "63 mL."
+    },
+    {
+     "id": "C",
+     "text": "68 mL."
+    },
+    {
+     "id": "D",
+     "text": "118 mL."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Subtract the volume that the dough had before any gas was made.",
+    "trap": "The volumes in the tables are for dough and gas together.",
+    "full": "Every cylinder began with 50 mL of dough. The basic dough at 30°C measured 118 mL after 60 minutes, so it held 118 − 50 = 68 mL of gas.",
+    "per_choice": {
+     "A": "This subtracts the final volume of the dough with no sugar, which had already trapped some gas.",
+     "B": "This subtracts the final volume of the dough at 10°C, which had already trapped a little gas.",
+     "D": "This is the volume of the dough and the gas together."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-dough-9",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "design",
+   "skills": [
+    "starting conditions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which of the following was different for each cylinder in Experiment 1 but the same for every cylinder in Experiment 3?",
+   "passage": "act-sc2-dough",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The amount of sugar"
+    },
+    {
+     "id": "B",
+     "text": "The starting volume of the dough"
+    },
+    {
+     "id": "C",
+     "text": "The amount of salt"
+    },
+    {
+     "id": "D",
+     "text": "The temperature"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Find what each experiment changed on purpose.",
+    "trap": "Salt was changed in one of the two experiments, but in the wrong one.",
+    "full": "Experiment 1 changed the temperature. In Experiment 3 every cylinder was at 30°C.",
+    "per_choice": {
+     "A": "It was the same in both.",
+     "B": "It was 50 mL in both.",
+     "C": "It was changed in Experiment 3."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-dough-5",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "new_trials",
+   "skills": [
+    "estimate between values"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If dough with sugar equal to 15% of the flour mass had been tested in Experiment 2, its volume after 60 minutes would most likely have been closest to:",
+   "passage": "act-sc2-dough",
+   "choices": [
+    {
+     "id": "A",
+     "text": "60 mL."
+    },
+    {
+     "id": "B",
+     "text": "90 mL."
+    },
+    {
+     "id": "C",
+     "text": "115 mL."
+    },
+    {
+     "id": "D",
+     "text": "126 mL."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "15% lies halfway between 10% and 20%.",
+    "trap": "The volume rises at first, so make sure to use the part of the table where it falls.",
+    "full": "Halfway between 109 mL and 71 mL is 90 mL.",
+    "per_choice": {
+     "A": "This is less than the volume at 20%.",
+     "C": "This is more than the volume at 10%.",
+     "D": "This is the volume at 5%."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-dough-6",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "new_trials",
+   "skills": [
+    "combine two effects"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Dough with no salt and with sugar equal to 2% of the flour mass is kept at 38°C. Based on Experiments 1 and 3, its volume after 60 minutes will most likely be:",
+   "passage": "act-sc2-dough",
+   "choices": [
+    {
+     "id": "A",
+     "text": "less than 118 mL."
+    },
+    {
+     "id": "B",
+     "text": "between 118 mL and 127 mL."
+    },
+    {
+     "id": "C",
+     "text": "between 127 mL and 142 mL."
+    },
+    {
+     "id": "D",
+     "text": "greater than 142 mL."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Start with basic dough at 38°C, 142 mL, and ask what removing the salt does.",
+    "trap": "Taking a value between the two results seems safe, but both changes push the same way.",
+    "full": "Warming from 30°C to 38°C raises the volume, and so does removing the salt. Together they should give more than either alone.",
+    "per_choice": {
+     "A": "Both changes from the basic dough at 30°C raise the volume.",
+     "B": "Removing salt at 30°C already gives 127 mL, and 38°C raises it more.",
+     "C": "Basic dough at 38°C gives 142 mL, and removing the salt raises it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-dough-7",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "combine_data",
+   "skills": [
+    "find the shared case"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which volume was measured for the same dough at the same temperature in all three experiments?",
+   "passage": "act-sc2-dough",
+   "choices": [
+    {
+     "id": "A",
+     "text": "104 mL"
+    },
+    {
+     "id": "B",
+     "text": "118 mL"
+    },
+    {
+     "id": "C",
+     "text": "126 mL"
+    },
+    {
+     "id": "D",
+     "text": "127 mL"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Look for basic dough, with 2% sugar and 1% salt, at 30°C.",
+    "trap": "The volumes 126 mL and 127 mL are nearly the same, but they belong to different doughs.",
+    "full": "Basic dough at 30°C appears as the third point in Experiment 1 and as the second row in Experiments 2 and 3. Each time it is 118 mL.",
+    "per_choice": {
+     "A": "This is for dough without sugar in Experiment 2.",
+     "C": "This is for dough with 5% sugar in Experiment 2.",
+     "D": "This is for dough without salt in Experiment 3."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-dough-11",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "conclusions",
+   "skills": [
+    "check two claims"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A baker says that, compared with the basic dough at 30°C, using 5% sugar adds at least 10 mL to the final volume, and that leaving out the salt does too. The results support:",
+   "passage": "act-sc2-dough",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the statement about salt only."
+    },
+    {
+     "id": "B",
+     "text": "both statements."
+    },
+    {
+     "id": "C",
+     "text": "the statement about sugar only."
+    },
+    {
+     "id": "D",
+     "text": "neither statement."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The basic dough reached 118 mL, so a gain of at least 10 mL means 128 mL or more.",
+    "trap": "Both changes did raise the volume, so the baker is right about the direction, but the claim is about the amount.",
+    "full": "Sugar at 5% gave 126 mL and dough with no salt gave 127 mL. Both fall short of 128 mL.",
+    "per_choice": {
+     "A": "Leaving out the salt added 9 mL.",
+     "B": "Neither change added as much as 10 mL.",
+     "C": "Sugar at 5% added 8 mL."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-slope-2",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "read_values",
+   "skills": [
+    "find what soaked in"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In Experiment 1, about how much water soaked into the soil on the tray with a slope of 10%?",
+   "passage": "act-sc2-slope",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8.0 L"
+    },
+    {
+     "id": "B",
+     "text": "9.1 L"
+    },
+    {
+     "id": "C",
+     "text": "12.0 L"
+    },
+    {
+     "id": "D",
+     "text": "13.9 L"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Each tray received 20 L, and what did not run off soaked in.",
+    "trap": "The table gives the water that left, and the question asks for the water that stayed.",
+    "full": "At a slope of 10% the runoff was 8.0 L, and 20 − 8.0 = 12.0 L.",
+    "per_choice": {
+     "A": "This is the runoff.",
+     "B": "This is the amount that soaked in at a slope of 20%.",
+     "D": "This is the amount that soaked in at a slope of 5%."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-slope-4",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "trends",
+   "skills": [
+    "describe a rate of change"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In Experiment 3, each step up in the water in the soil at the start raised the runoff by:",
+   "passage": "act-sc2-slope",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2.2 L, except for a smaller rise in the last step."
+    },
+    {
+     "id": "B",
+     "text": "a larger amount than the step before it."
+    },
+    {
+     "id": "C",
+     "text": "2.2 L, except for a smaller rise in the first step."
+    },
+    {
+     "id": "D",
+     "text": "2.2 L every time."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Subtract each bar from the next one.",
+    "trap": "The first two steps are equal, so it is easy to assume that the third is too.",
+    "full": "The runoff rose from 8.7 to 10.9 to 13.1 L, by 2.2 L each time, and then by 1.5 L to 14.6 L.",
+    "per_choice": {
+     "B": "The last step was the smallest.",
+     "C": "The first step was 2.2 L.",
+     "D": "The last step raised it by only 1.5 L."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-slope-7-r",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "methods",
+   "skills": [
+    "compute from the procedure"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What total volume of water did the sprinkler rain on the trays of Experiment 1?",
+   "passage": "act-sc2-slope",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20 L"
+    },
+    {
+     "id": "B",
+     "text": "37.6 L"
+    },
+    {
+     "id": "C",
+     "text": "80 L"
+    },
+    {
+     "id": "D",
+     "text": "240 L"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The introduction gives the volume of water for each tray.",
+    "trap": "The table shows what ran off, not what was rained on the trays.",
+    "full": "Each tray received 20 L, and Experiment 1 had four trays. That is 4 × 20 = 80 L.",
+    "per_choice": {
+     "A": "This is the volume for one tray.",
+     "B": "This is the total runoff. Some of the water soaked in.",
+     "D": "This is the total for all three experiments."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-slope-9",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "design",
+   "skills": [
+    "variable that is controlled"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which condition was the same for every tray in Experiment 3 but not for every tray in Experiment 2?",
+   "passage": "act-sc2-slope",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The amount of water from the sprinkler"
+    },
+    {
+     "id": "B",
+     "text": "The slope of the tray"
+    },
+    {
+     "id": "C",
+     "text": "The amount of water in the soil at the start"
+    },
+    {
+     "id": "D",
+     "text": "The cover on the soil"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Find what Experiment 2 changed, and check that Experiment 3 left it alone.",
+    "trap": "Slope was the same for every tray in Experiment 3, but it was also the same in Experiment 2.",
+    "full": "Experiment 2 changed the cover. In Experiment 3 the soil was bare in every tray.",
+    "per_choice": {
+     "A": "It was 20 L in both.",
+     "B": "It was 20% in both.",
+     "C": "It was changed in Experiment 3."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-slope-6-r",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "new_trials",
+   "skills": [
+    "combine two effects"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Suppose Experiment 3 had been done with a slope of 10%. The runoff from the tray whose soil contained 5% water at the start would most likely have been:",
+   "passage": "act-sc2-slope",
+   "choices": [
+    {
+     "id": "A",
+     "text": "less than 8.0 L."
+    },
+    {
+     "id": "B",
+     "text": "between 8.0 L and 8.7 L."
+    },
+    {
+     "id": "C",
+     "text": "between 8.7 L and 10.9 L."
+    },
+    {
+     "id": "D",
+     "text": "greater than 10.9 L."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Start from 8.0 L, the runoff on a 10% slope with 15% water, and ask what drier soil does.",
+    "trap": "Two changes in the same direction add up. They do not average.",
+    "full": "In Experiment 1, a slope of 10% gave 8.0 L with soil that contained 15% water. Experiment 3 shows that drier soil gives less runoff, so soil with 5% water should give less than 8.0 L.",
+    "per_choice": {
+     "B": "Each of these comes from one change alone. A gentler slope and drier soil both lower the runoff, so together they go below both.",
+     "C": "On a slope of 20%, the soil with 5% water already gave only 8.7 L.",
+     "D": "Both changes lower the runoff from 10.9 L."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-slope-11",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "conclusions",
+   "skills": [
+    "check two claims"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A seed company says that, on a slope of 20%, grass cuts runoff by at least two-thirds and soil loss by at least 90%. The results of Experiment 2 support:",
+   "passage": "act-sc2-slope",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the statement about soil loss only."
+    },
+    {
+     "id": "B",
+     "text": "neither statement."
+    },
+    {
+     "id": "C",
+     "text": "the statement about runoff only."
+    },
+    {
+     "id": "D",
+     "text": "both statements."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Work out each cut as a part of the value for bare soil.",
+    "trap": "The drop from 10.9 to 3.8 L is very close to two-thirds, so it has to be worked out and not guessed.",
+    "full": "Runoff fell by 7.1 of 10.9 L, about 65%. Soil loss fell by 248 of 260 g, about 95%.",
+    "per_choice": {
+     "B": "Soil loss fell by about 95%.",
+     "C": "Soil loss is the one that fell by enough.",
+     "D": "Runoff fell by about 65%, which is less than two-thirds."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-panel-1",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "read_values",
+   "skills": [
+    "read a table"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In Experiment 1, turning the panel from 0° to 60° lowered its power by:",
+   "passage": "act-sc2-panel",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0.50 W."
+    },
+    {
+     "id": "B",
+     "text": "0.59 W."
+    },
+    {
+     "id": "C",
+     "text": "1.00 W."
+    },
+    {
+     "id": "D",
+     "text": "1.48 W."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Subtract the power at 60° from the power at 0°.",
+    "trap": "The power at 60° is also 1.00 W, so the right number can be reached by accident without subtracting.",
+    "full": "The power fell from 2.00 W to 1.00 W, a drop of 1.00 W.",
+    "per_choice": {
+     "A": "This is the power at 100 cm in Experiment 3.",
+     "B": "This is the drop from 0° to 45°.",
+     "D": "This is the drop from 0° to 75°."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-panel-2",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "read_values",
+   "skills": [
+    "count cases"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In how many of the 15 measurements in the three tables was the power greater than 2.00 W?",
+   "passage": "act-sc2-panel",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "5"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Greater than 2.00 leaves out the values that are equal to it.",
+    "trap": "The value 2.00 W appears in every table and is easy to count by mistake.",
+    "full": "Only 2.08 W (15°C) and 3.12 W (40 cm) are above 2.00 W.",
+    "per_choice": {
+     "A": "There is one in Experiment 2 and one in Experiment 3.",
+     "C": "The third largest value is 2.00 W itself.",
+     "D": "This counts the three values that are equal to 2.00 W."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-panel-3",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "trends",
+   "skills": [
+    "compare steps"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In Experiment 1, each time the angle increased by 15°, the power:",
+   "passage": "act-sc2-panel",
+   "choices": [
+    {
+     "id": "A",
+     "text": "fell by more than it had the time before."
+    },
+    {
+     "id": "B",
+     "text": "fell by half."
+    },
+    {
+     "id": "C",
+     "text": "fell by about the same amount."
+    },
+    {
+     "id": "D",
+     "text": "fell by less than it had the time before."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Subtract each value from the one before it: 0.07, 0.20, 0.32, 0.41, 0.48.",
+    "trap": "The angle rises in equal steps, which can suggest equal drops.",
+    "full": "Each drop is larger than the one before it, so the power falls faster and faster.",
+    "per_choice": {
+     "B": "Only the drop from 60° to 75° is close to half.",
+     "C": "The drops range from 0.07 W to 0.48 W.",
+     "D": "The drops get larger, not smaller."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-panel-9",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "design",
+   "skills": [
+    "identify the setup"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In which of the experiments did the panel face the lamp directly from the same distance in every measurement?",
+   "passage": "act-sc2-panel",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Experiment 1 only"
+    },
+    {
+     "id": "B",
+     "text": "Experiment 2 only"
+    },
+    {
+     "id": "C",
+     "text": "Experiments 1 and 3 only"
+    },
+    {
+     "id": "D",
+     "text": "Experiments 2 and 3 only"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The question sets two conditions, so check the angle and the distance in each experiment.",
+    "trap": "Experiment 3 meets the first condition, since the panel always faced the lamp, but not the second.",
+    "full": "In Experiment 2 only the temperature changed. The panel stayed at 0° and 50 cm.",
+    "per_choice": {
+     "A": "The panel was turned to different angles.",
+     "C": "The angle changed in Experiment 1 and the distance in Experiment 3.",
+     "D": "The distance changed in Experiment 3."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-panel-5",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "new_trials",
+   "skills": [
+    "extend a pattern"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At a panel temperature of 70°C, the power in Experiment 2 would most likely have been closest to:",
+   "passage": "act-sc2-panel",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1.52 W."
+    },
+    {
+     "id": "B",
+     "text": "1.64 W."
+    },
+    {
+     "id": "C",
+     "text": "1.72 W."
+    },
+    {
+     "id": "D",
+     "text": "1.76 W."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The power drops by 0.08 W for every 10°C.",
+    "trap": "The table goes up in steps of 10°C, but 70°C is 15°C above the last row.",
+    "full": "From 55°C, 15°C more lowers the power by 0.12 W, from 1.76 W to 1.64 W.",
+    "per_choice": {
+     "A": "This would need a drop of twice the usual size.",
+     "C": "This is the value expected at 60°C.",
+     "D": "This is the value at 55°C."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-panel-11",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "conclusions",
+   "skills": [
+    "check two claims"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A student says that warming the panel from 15°C to 55°C costs less power than turning it from 0° to 30°, and also less than moving it from 50 cm to 70 cm. The results support:",
+   "passage": "act-sc2-panel",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the statement about moving only."
+    },
+    {
+     "id": "B",
+     "text": "neither statement."
+    },
+    {
+     "id": "C",
+     "text": "both statements."
+    },
+    {
+     "id": "D",
+     "text": "the statement about turning only."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Find the three losses by subtraction and compare them.",
+    "trap": "The loss from the usual 25°C to 55°C is 0.24 W, which would make both statements true, but the warming here starts at 15°C.",
+    "full": "Warming cost 2.08 − 1.76 = 0.32 W, turning cost 0.27 W and moving cost 0.98 W. Warming beat only the move.",
+    "per_choice": {
+     "B": "Moving the panel cost 0.98 W, far more than warming it did.",
+     "C": "Warming cost 0.32 W, which is more than turning cost.",
+     "D": "Turning cost 0.27 W, less than warming did."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-ants-1",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "read_values",
+   "skills": [
+    "turn a percent into a count"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the trial of Experiment 1 with 30 ants in the first group, how many of the new ants chose the walked branch?",
+   "passage": "act-sc2-ants",
+   "choices": [
+    {
+     "id": "A",
+     "text": "30"
+    },
+    {
+     "id": "B",
+     "text": "58"
+    },
+    {
+     "id": "C",
+     "text": "71"
+    },
+    {
+     "id": "D",
+     "text": "142"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The table gives percents, and 200 new ants crossed in each trial.",
+    "trap": "The number 71 is in the right row, but it is a percent.",
+    "full": "71% of 200 ants is 142 ants.",
+    "per_choice": {
+     "A": "This is the size of the first group.",
+     "B": "This is the number that chose the other branch.",
+     "C": "This is a percent, not a number of ants."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-ants-8-r",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "design",
+   "skills": [
+    "variable against constant"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In which of the experiments did the first group have the same number of ants in every trial?",
+   "passage": "act-sc2-ants",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Experiment 1 only"
+    },
+    {
+     "id": "B",
+     "text": "Experiment 2 only"
+    },
+    {
+     "id": "C",
+     "text": "Experiments 2 and 3 only"
+    },
+    {
+     "id": "D",
+     "text": "Experiments 1, 2 and 3"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Read the line above each table or figure.",
+    "trap": "Each experiment changed one thing. Only one of them changed the number of ants.",
+    "full": "Experiment 1 changed the first group from 0 to 300 ants. Experiments 2 and 3 used 100 ants in the first group every time and changed the wait and the temperature.",
+    "per_choice": {
+     "A": "Experiment 1 is the one that changed this number.",
+     "B": "Experiment 3 also used 100 ants every time.",
+     "D": "In Experiment 1 the first group had from 0 to 300 ants."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-ants-5",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "new_trials",
+   "skills": [
+    "combine two effects"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A trial uses 100 ants in the first group, a wait of 40 minutes and a bridge at 30°C. Based on Experiments 2 and 3, the percent that chooses the walked branch will most likely be:",
+   "passage": "act-sc2-ants",
+   "choices": [
+    {
+     "id": "A",
+     "text": "between 50% and 60%."
+    },
+    {
+     "id": "B",
+     "text": "between 60% and 61%."
+    },
+    {
+     "id": "C",
+     "text": "between 61% and 72%."
+    },
+    {
+     "id": "D",
+     "text": "greater than 72%."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Start at 60% (40 minutes at 20°C) and ask what a warmer bridge does.",
+    "trap": "The two results are 60% and 61%, and a value between them seems natural, but both changes push the same way.",
+    "full": "A warmer bridge should lower 60% still more, but the ants would not go below about 50%, the result of chance.",
+    "per_choice": {
+     "B": "Each value already includes one of the changes, and the two together should lower it more.",
+     "C": "This is higher than either result alone.",
+     "D": "Both changes lower the percent."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-ants-6",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "combine_data",
+   "skills": [
+    "find a matching condition"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In Experiment 3, warming the bridge from 20°C to 40°C had about the same effect on the result as which change in Experiment 2?",
+   "passage": "act-sc2-ants",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Lengthening the wait from 20 minutes to 60 minutes"
+    },
+    {
+     "id": "B",
+     "text": "Lengthening the wait from 0 minutes to 20 minutes"
+    },
+    {
+     "id": "C",
+     "text": "Lengthening the wait from 20 minutes to 40 minutes"
+    },
+    {
+     "id": "D",
+     "text": "Shortening the wait from 20 minutes to 0 minutes"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Both experiments include 100 ants, 20 minutes and 20°C, with a result of 72%; start from there.",
+    "trap": "The temperature doubled, so doubling the wait seems to match, but the percents have to be compared.",
+    "full": "Warming to 40°C lowered 72% to 53%. A wait of 60 minutes lowered it to 52%.",
+    "per_choice": {
+     "B": "This lowered it from 86% to 72%.",
+     "C": "This lowered it only to 60%.",
+     "D": "This raised the percent to 86%."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-ants-10",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "conclusions",
+   "skills": [
+    "read a result against chance"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Based on Experiment 2, a scientist says that the trail left by 100 ants at 20°C has almost no effect on other ants after about:",
+   "passage": "act-sc2-ants",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10 minutes."
+    },
+    {
+     "id": "B",
+     "text": "20 minutes."
+    },
+    {
+     "id": "C",
+     "text": "40 minutes."
+    },
+    {
+     "id": "D",
+     "text": "60 minutes."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "No effect means a result near 50%, not near 0%.",
+    "trap": "The line is still above 50 at the right side of the graph, so it can look as if the trail were still working.",
+    "full": "After 60 minutes, 52% chose the walked branch, which is about what chance would give.",
+    "per_choice": {
+     "A": "The result was still 80%.",
+     "B": "The result was still 72%.",
+     "C": "The result was 60%, well above chance."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-ants-11",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "conclusions",
+   "skills": [
+    "check two claims"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A student says that a trail made by 100 ants works better after 20 minutes at 10°C than after 10 minutes at 20°C, and better after 20 minutes at 30°C than after 40 minutes at 20°C. The results support:",
+   "passage": "act-sc2-ants",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the second statement only."
+    },
+    {
+     "id": "B",
+     "text": "both statements."
+    },
+    {
+     "id": "C",
+     "text": "the first statement only."
+    },
+    {
+     "id": "D",
+     "text": "neither statement."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Look up all four values and compare them in pairs.",
+    "trap": "The pairs are within 1 point of each other, so a rough reading of the graph is not enough.",
+    "full": "At 10°C after 20 minutes the result was 79%, below the 80% after 10 minutes at 20°C. At 30°C after 20 minutes it was 61%, above the 60% after 40 minutes at 20°C.",
+    "per_choice": {
+     "B": "The first comparison is 79% against 80%.",
+     "C": "In the first comparison, the older trail did slightly worse.",
+     "D": "In the second comparison, 61% is higher than 60%."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-lake-2",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "understand_view",
+   "skills": [
+    "which views share a feature"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which students' explanations require that the water leave through the limestone under the lake?",
+   "passage": "act-sc2-lake",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Student 2 only"
+    },
+    {
+     "id": "B",
+     "text": "Students 1 and 2 only"
+    },
+    {
+     "id": "C",
+     "text": "Students 2 and 3 only"
+    },
+    {
+     "id": "D",
+     "text": "Students 1, 2 and 3"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Trace the path of the water in each view.",
+    "trap": "Student 3 begins by disagreeing with Student 2, but agrees that the water goes through the floor.",
+    "full": "Student 2 has it leave through a hole and Student 3 through cracks. Both are in the limestone.",
+    "per_choice": {
+     "A": "Student 3 also says that the lake empties through its floor.",
+     "B": "In Student 1's view the water leaves beneath the ice.",
+     "D": "In Student 1's view the water leaves beneath the ice."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-lake-1-r",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "understand_view",
+   "skills": [
+    "order of events in one view"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "According to Student 2, which of the following happens after the lake has emptied?",
+   "passage": "act-sc2-lake",
+   "choices": [
+    {
+     "id": "A",
+     "text": "New mud washes into the hole."
+    },
+    {
+     "id": "B",
+     "text": "The cracks in the limestone close."
+    },
+    {
+     "id": "C",
+     "text": "The edge of the ice settles back onto the valley floor."
+    },
+    {
+     "id": "D",
+     "text": "The weight of the water breaks the plug."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Keep to Student 2, and to what comes after the water has gone.",
+    "trap": "Each student says how the way out is closed again.",
+    "full": "Student 2 says that the plug gives way, the water flows out through the caves, and new mud then washes into the hole.",
+    "per_choice": {
+     "B": "This is Student 3's explanation.",
+     "C": "This is Student 1's explanation.",
+     "D": "Student 2 says this, but it is what makes the lake empty."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-lake-4",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "compare_views",
+   "skills": [
+    "point of agreement"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Students 1 and 2 agree, and Student 3 does not, that the lake empties because:",
+   "passage": "act-sc2-lake",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the caves beneath the lake have filled."
+    },
+    {
+     "id": "B",
+     "text": "an earthquake has shaken the valley."
+    },
+    {
+     "id": "C",
+     "text": "the ice has settled on the valley floor."
+    },
+    {
+     "id": "D",
+     "text": "the lake has become deep enough."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Ask in each view what the water itself does to start the process.",
+    "trap": "The two views name different exits, so it is easy to miss that they share a cause.",
+    "full": "Deep water lifts the ice for Student 1 and pushes out the plug for Student 2. Student 3 says that the depth has nothing to do with it.",
+    "per_choice": {
+     "A": "No student says this.",
+     "B": "This is Student 3's view.",
+     "C": "In Student 1's view this stops the emptying."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-lake-9-r",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "compare_views",
+   "skills": [
+    "how two views differ"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If the lake empties many times, what do Students 1 and 2 expect about the depth of the water at which it empties?",
+   "passage": "act-sc2-lake",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Student 1: nearly the same each time. Student 2: different from one time to the next"
+    },
+    {
+     "id": "B",
+     "text": "Student 1: nearly the same each time. Student 2: nearly the same each time"
+    },
+    {
+     "id": "C",
+     "text": "Student 1: different from one time to the next. Student 2: nearly the same each time"
+    },
+    {
+     "id": "D",
+     "text": "Student 1: different from one time to the next. Student 2: different from one time to the next"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Read the last sentence of each explanation.",
+    "trap": "For both of them the depth of the water starts the emptying, but only one expects the same depth each time.",
+    "full": "Student 1 says that the ice is always about as thick, so the lake should empty at about the same depth. Student 2 says that some plugs are stronger than others, so the depth should differ.",
+    "per_choice": {
+     "B": "Student 2 says that some plugs are stronger than others, so the depth should differ.",
+     "C": "The two are the wrong way around.",
+     "D": "Student 1 says that the ice is always about as thick, so the depth should not differ much."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-lake-6",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "evidence_views",
+   "skills": [
+    "apply data to views"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Records show that the lake began to empty at depths of 61 m, 38 m and 55 m. These records are consistent with the explanations of:",
+   "passage": "act-sc2-lake",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Student 1 only."
+    },
+    {
+     "id": "B",
+     "text": "Student 3 only."
+    },
+    {
+     "id": "C",
+     "text": "Students 1 and 2 only."
+    },
+    {
+     "id": "D",
+     "text": "Students 2 and 3 only."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Compare what each student says about the depth at which the lake empties.",
+    "trap": "Student 2 connects emptying with depth, so it may seem that the depths should match, but the plugs differ in strength.",
+    "full": "For Student 2 some plugs are stronger than others, and for Student 3 depth plays no part. Both allow for different depths.",
+    "per_choice": {
+     "A": "Student 1 expects nearly the same depth each time.",
+     "B": "Student 2 also expects different depths.",
+     "C": "Student 1 expects nearly the same depth each time."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-lake-7",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "evidence_views",
+   "skills": [
+    "weaken a view"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "On the day after the lake last emptied, the springs down the valley ran brown for the first time in years. Which student's explanation is most weakened by this?",
+   "passage": "act-sc2-lake",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Student 1's, because the springs should have run clear and high"
+    },
+    {
+     "id": "B",
+     "text": "Student 3's, because the water should have stayed in the rock"
+    },
+    {
+     "id": "C",
+     "text": "Student 3's, because the cracks should have filled with branches"
+    },
+    {
+     "id": "D",
+     "text": "Student 2's, because the caves should have held the water back"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Decide which student rules out what was seen.",
+    "trap": "The finding also does nothing for Student 1, but Student 3 says outright that the water does not come out.",
+    "full": "Student 3 says that the water sinks deep and stays there and that no flood should be seen anywhere.",
+    "per_choice": {
+     "A": "Student 1 does not mention the springs, and the water would go to the river.",
+     "C": "Student 3 says that the cracks fill with fine mud.",
+     "D": "Student 2 expects brown water at the springs."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-lake-8-r",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "evidence_views",
+   "skills": [
+    "test the views"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Instruments in the valley recorded no earthquakes at all during the year before the lake last emptied. This finding weakens the explanation of:",
+   "passage": "act-sc2-lake",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Student 1 only."
+    },
+    {
+     "id": "B",
+     "text": "Student 2 only."
+    },
+    {
+     "id": "C",
+     "text": "Student 3 only."
+    },
+    {
+     "id": "D",
+     "text": "Students 2 and 3 only."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Find who needs an earthquake to start the emptying.",
+    "trap": "Students 2 and 3 agree about where the water goes, not about why it starts.",
+    "full": "Student 3 says that small earthquakes open the cracks through which the lake empties. With no earthquake, there should have been no new cracks.",
+    "per_choice": {
+     "A": "Student 1 says that deep water lifts the ice. No earthquake is needed.",
+     "B": "Student 2 says that the weight of the water breaks a plug. No earthquake is needed.",
+     "D": "Both say that the water leaves through the lake floor, but only Student 3 needs an earthquake."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-dim-2",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "understand_view",
+   "skills": [
+    "which views share a feature"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which scientists explain the dimming by something that comes between the star and Earth?",
+   "passage": "act-sc2-dim",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Scientist 1 only"
+    },
+    {
+     "id": "B",
+     "text": "Scientists 1 and 2 only"
+    },
+    {
+     "id": "C",
+     "text": "Scientists 2 and 3 only"
+    },
+    {
+     "id": "D",
+     "text": "Scientists 1, 2 and 3"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Look at the first sentence of each explanation.",
+    "trap": "Spots do hide part of the bright surface, but they are on the star and not in front of it.",
+    "full": "Comets and a cloud of pieces both cross in front of the star. Spots are part of the star itself.",
+    "per_choice": {
+     "A": "Scientist 2's cloud also passes in front of the star.",
+     "C": "Scientist 3 says that nothing passes in front of the star.",
+     "D": "Scientist 3 says that nothing passes in front of the star."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-dim-3",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "understand_view",
+   "skills": [
+    "reason within a view"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Scientist 2 says that the cloud may be far from the star in order to account for:",
+   "passage": "act-sc2-dim",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the lack of extra infrared."
+    },
+    {
+     "id": "B",
+     "text": "the uneven dimming."
+    },
+    {
+     "id": "C",
+     "text": "the time that passes before the pattern returns."
+    },
+    {
+     "id": "D",
+     "text": "the stronger dimming of blue light."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Read the sentence that begins with if.",
+    "trap": "A distant cloud would also take longer to go around, but Scientist 2 brings up the distance to explain the temperature of the dust.",
+    "full": "Warm dust gives off infrared, and none is seen. Dust far from the star would be cold.",
+    "per_choice": {
+     "B": "This is explained by the thick and thin parts of the cloud.",
+     "C": "The distance fits this, but it is not the reason given.",
+     "D": "This is explained by the fine dust."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-dim-5",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "compare_views",
+   "skills": [
+    "who makes a prediction"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which scientists say when a pattern of dimming should be seen again?",
+   "passage": "act-sc2-dim",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Scientist 2 only"
+    },
+    {
+     "id": "B",
+     "text": "Scientists 1 and 2 only"
+    },
+    {
+     "id": "C",
+     "text": "Scientists 2 and 3 only"
+    },
+    {
+     "id": "D",
+     "text": "Scientists 1, 2 and 3"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Look for a length of time in each explanation.",
+    "trap": "Scientist 1 also speaks of time, but only of how quickly the star dims and becomes bright again.",
+    "full": "Scientist 2 says once every few years. Scientist 3 says about 24 days.",
+    "per_choice": {
+     "A": "Scientist 3 expects a group of spots to return after about 24 days.",
+     "B": "Scientist 1 gives no time for a return.",
+     "D": "Scientist 1 gives no time for a return."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-dim-4-r",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "compare_views",
+   "skills": [
+    "how two views differ"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Scientists 1 and 2 both explain why dust near Star HR-7 adds so little infrared. Which of the following best compares their reasons?",
+   "passage": "act-sc2-dim",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Scientist 1 says that the dust is close to the star for only a short time, whereas Scientist 2 says that it may be far from the star."
+    },
+    {
+     "id": "B",
+     "text": "Scientist 1 says that the dust may be far from the star, whereas Scientist 2 says that it is close to the star for only a short time."
+    },
+    {
+     "id": "C",
+     "text": "Both say that the dust is close to the star for only a short time."
+    },
+    {
+     "id": "D",
+     "text": "Both say that the dust may be far from the star."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Find the word \"infrared\" at the end of each explanation.",
+    "trap": "Both say that the dust is not warm for long, or not warm at all, but for different reasons.",
+    "full": "Scientist 1 says that the comets come close only briefly, so their dust does not stay warm. Scientist 2 says that if the cloud is far from the star, its dust is cold.",
+    "per_choice": {
+     "B": "The two are the wrong way around.",
+     "C": "Scientist 2 says that the cloud goes around the star, perhaps far from it.",
+     "D": "Scientist 1 says that the comets do come close, but only briefly."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-dim-7",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "evidence_views",
+   "skills": [
+    "apply data to views"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "During one dimming, astronomers find that blue light and red light fall by the same percent, and that the star looks slightly cooler than usual. These findings:",
+   "passage": "act-sc2-dim",
+   "choices": [
+    {
+     "id": "A",
+     "text": "support Scientists 1 and 2 and weaken Scientist 3."
+    },
+    {
+     "id": "B",
+     "text": "weaken the explanations of all three scientists."
+    },
+    {
+     "id": "C",
+     "text": "support Scientist 3 and weaken Scientists 1 and 2."
+    },
+    {
+     "id": "D",
+     "text": "support Scientist 2 and weaken Scientists 1 and 3."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "There are two findings, so check both against each view.",
+    "trap": "The first finding alone weakens two of the views, but the second is needed to see that it supports the other.",
+    "full": "Fine dust would take away more blue light. Scientist 3 expects all colors to dim and the star to look cooler.",
+    "per_choice": {
+     "A": "This is the reverse.",
+     "B": "They agree with what Scientist 3 expects.",
+     "D": "Scientist 2 expects more blue light to be lost."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-dim-9",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "evidence_views",
+   "skills": [
+    "effect of a new fact"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Suppose the astronomers made a mistake, and the star really turns once every 40 days. Whose prediction about the return of a pattern would have to change?",
+   "passage": "act-sc2-dim",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Scientist 1's only"
+    },
+    {
+     "id": "B",
+     "text": "Scientist 2's only"
+    },
+    {
+     "id": "C",
+     "text": "Scientist 3's only"
+    },
+    {
+     "id": "D",
+     "text": "Scientist 2's and Scientist 3's"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Ask which prediction was based on the 24 days given in the introduction.",
+    "trap": "Two of the scientists predict a return, but only one of them connects it with the turning of the star.",
+    "full": "Scientist 3's spots are on the star and return when it has turned once. That would take 40 days and not 24.",
+    "per_choice": {
+     "A": "Scientist 1 makes no prediction about a return.",
+     "B": "The time for the cloud to go around does not depend on how fast the star turns.",
+     "D": "The time for the cloud to go around does not depend on how fast the star turns."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-dim-6-r",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "evidence_views",
+   "skills": [
+    "apply one view"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which of these dimmings would best fit the explanation of Scientist 1?",
+   "passage": "act-sc2-dim",
+   "choices": [
+    {
+     "id": "A",
+     "text": "One in which the star fades in 5 hours and takes 40 hours to become bright again"
+    },
+    {
+     "id": "B",
+     "text": "One in which the star fades in 40 hours and takes 5 hours to become bright again"
+    },
+    {
+     "id": "C",
+     "text": "One in which the star fades in 5 hours and takes 5 hours to become bright again"
+    },
+    {
+     "id": "D",
+     "text": "One in which the star fades in 40 hours and takes 40 hours to become bright again"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The head of the comet crosses the star first, and the long tail follows.",
+    "trap": "The order matters: a tail in front would give the reverse.",
+    "full": "Scientist 1 says that the head blocks light first and the tail afterward, so the star should dim quickly and become bright again slowly.",
+    "per_choice": {
+     "B": "This would fit a comet whose tail passed in front of the star before its head.",
+     "C": "The tail should make the return slower than the fading.",
+     "D": "The head should make the fading quicker than the return."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-freeze-2",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "understand_view",
+   "skills": [
+    "condition in a view"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which student's explanation depends on the two cups holding different amounts of water at the end of a trial?",
+   "passage": "act-sc2-freeze",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Student 1's"
+    },
+    {
+     "id": "B",
+     "text": "Student 2's"
+    },
+    {
+     "id": "C",
+     "text": "Student 3's"
+    },
+    {
+     "id": "D",
+     "text": "Student 4's"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Ask what each student thinks differs between the cups: water, frost, gases or place.",
+    "trap": "Student 3 also says that something leaves the hot water, but it is gas, not water.",
+    "full": "Student 1 says that the hot cup holds less water by the time the temperatures are equal.",
+    "per_choice": {
+     "B": "This depends on what is under the cups.",
+     "C": "This depends on the gases in the water.",
+     "D": "This depends on where the cups stand."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-freeze-3",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "understand_view",
+   "skills": [
+    "apply a view"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Water is heated to 80°C, cooled quickly to 20°C and put into the freezer beside water that was always at 20°C. Which student would expect the water that had been heated to freeze first?",
+   "passage": "act-sc2-freeze",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Student 1"
+    },
+    {
+     "id": "B",
+     "text": "Student 2"
+    },
+    {
+     "id": "C",
+     "text": "Student 3"
+    },
+    {
+     "id": "D",
+     "text": "Student 4"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Both cups are at 20°C when they go in, so find the view in which past heating still matters.",
+    "trap": "Several views begin with hot water, but in only one of them does the water not have to be hot in the freezer.",
+    "full": "Student 3 says that heating drives out the gases and that they return slowly. The effect lasts after the water has cooled.",
+    "per_choice": {
+     "A": "At the same temperature, both cups would evaporate equally in the freezer.",
+     "B": "Neither cup would be hot enough to melt the frost.",
+     "D": "Student 4 says that heating has nothing to do with it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-freeze-5",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "compare_views",
+   "skills": [
+    "apply views to a change"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Suppose that the trials were repeated with lids on both cups and nothing else changed. Which students would still expect the hot cup to freeze first in some trials?",
+   "passage": "act-sc2-freeze",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Student 2 only"
+    },
+    {
+     "id": "B",
+     "text": "Students 1 and 2 only"
+    },
+    {
+     "id": "C",
+     "text": "Students 1 and 3 only"
+    },
+    {
+     "id": "D",
+     "text": "Students 2, 3 and 4 only"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "A lid stops evaporation; ask which explanations need evaporation.",
+    "trap": "Only Student 2 says outright that lids would make no difference, but the views of two others lead to the same result.",
+    "full": "Lids would not affect the frost, the gases that heating has driven out already, or the colder side of the freezer.",
+    "per_choice": {
+     "A": "Students 3 and 4 give reasons that do not depend on lids either.",
+     "B": "Student 1 says that with lids the cool cup would always win.",
+     "C": "Student 1 says that with lids the cool cup would always win."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-freeze-6",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "compare_views",
+   "skills": [
+    "similar idea, different cause"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Students 2 and 4 both think that where the cups stand is important. They differ in that Student 4 believes that:",
+   "passage": "act-sc2-freeze",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the frost is thicker on one side than on the other."
+    },
+    {
+     "id": "B",
+     "text": "the two places were different before the cups were put there."
+    },
+    {
+     "id": "C",
+     "text": "the cups should stand on a dry board."
+    },
+    {
+     "id": "D",
+     "text": "the hot cup changes the place where it stands."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Ask whether the difference between the two places was made by the hot cup or was there already.",
+    "trap": "A difference in frost would combine the two views, but neither student says it.",
+    "full": "For Student 2 the hot cup melts the frost under it. For Student 4 one side of the freezer is always colder.",
+    "per_choice": {
+     "A": "Student 4 does not mention frost.",
+     "C": "This test belongs to Student 2.",
+     "D": "This is Student 2's view."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-freeze-7",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "compare_views",
+   "skills": [
+    "trace a prediction"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many of the four students describe a change to the experiment that they believe would keep the hot cup from freezing first in all or most trials?",
+   "passage": "act-sc2-freeze",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "4"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Look for an \"if\" in each explanation.",
+    "trap": "Student 3 also describes another way to do the experiment, but expects the heated water to win.",
+    "full": "Student 1 suggests lids, Student 2 a dry board and Student 4 trading places. Each expects the cool cup to win then.",
+    "per_choice": {
+     "A": "More than one student describes such a change.",
+     "B": "Students 1 and 2 do, but one more does too.",
+     "D": "Student 3 describes a case in which the effect would still be seen."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-freeze-8",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "evidence_views",
+   "skills": [
+    "apply data to views"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a new set of 20 trials, the cups traded places after each trial, and the hot cup still froze first in 11 of them. This result most weakens the explanation of:",
+   "passage": "act-sc2-freeze",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Student 1."
+    },
+    {
+     "id": "B",
+     "text": "Student 2."
+    },
+    {
+     "id": "C",
+     "text": "Student 3."
+    },
+    {
+     "id": "D",
+     "text": "Student 4."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Find the student who predicted what would happen if the cups traded places.",
+    "trap": "Student 2 is also concerned with the shelf, but frost would be on both sides of it.",
+    "full": "Student 4 said that the hot cup would then seldom freeze first. It won as often as before.",
+    "per_choice": {
+     "A": "Student 1's view does not depend on place.",
+     "B": "The hot cup would melt the frost on either side.",
+     "C": "Student 3's view does not depend on place."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc2-freeze-10",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "evidence_views",
+   "skills": [
+    "test between views"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The students stand both cups on a dry board, put lids on them and leave the hot cup on the left. The hot cup freezes first in 12 of 20 trials. Which explanations are still possible?",
+   "passage": "act-sc2-freeze",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Student 1's and Student 2's only"
+    },
+    {
+     "id": "B",
+     "text": "Student 1's and Student 4's only"
+    },
+    {
+     "id": "C",
+     "text": "Student 2's and Student 3's only"
+    },
+    {
+     "id": "D",
+     "text": "Student 3's and Student 4's only"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Use the lids to test one view and the board to test another.",
+    "trap": "The result is much like the first one, which can suggest that nothing has been learned.",
+    "full": "Students 1 and 2 both predicted that the cool cup would always win under these conditions. Gases and the colder side of the freezer were not affected.",
+    "per_choice": {
+     "A": "Lids rule out Student 1, and the board rules out Student 2.",
+     "B": "With lids, Student 1 expects the cool cup always to win.",
+     "C": "On a board, Student 2 expects the cool cup always to win."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

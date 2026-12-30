@@ -1,0 +1,2406 @@
+{
+ "format": 1,
+ "pack": "cfa-1-session1-1",
+ "exam": "cfa-1",
+ "title": "Session 1 starter set",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "cfa-1-eth-stricter-law",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.ethics",
+   "subtype": "s1",
+   "skills": [
+    "apply the stricter rule"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Oduya, a CFA charterholder, works in a country whose law bars advisers from buying any share they hold for clients. Her employer, based abroad, lets staff buy such shares two days after client orders are filled. She wants to buy a share that she holds for clients. To comply with the Standards, she should *most likely*:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "not buy the share."
+    },
+    {
+     "id": "B",
+     "text": "buy it once client orders are filled."
+    },
+    {
+     "id": "C",
+     "text": "buy it two days after client orders are filled."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "When the law and the Standards differ, follow the stricter one.",
+    "trap": "Putting clients first is the usual rule for personal trades, but it is not always enough.",
+    "full": "Standard I(A) requires the more strict of applicable law and the Code and Standards. The Standards can allow personal trades once clients have been put first, but the law that governs her bars them, so she may not buy.",
+    "per_choice": {
+     "B": "Even where waiting puts clients first, as Standard VI(B) asks, the local law that applies to her is stricter.",
+     "C": "An employer's policy does not excuse her from the law where she works."
+    },
+    "refs": [
+     {
+      "name": "CFA Institute Code of Ethics and Standards of Professional Conduct (2024)",
+      "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/ethics-in-practice/code_of_ethics_and_standards_of_professional_conduct_2024.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "Standards of Practice Handbook, 12th edition (2024), guidance on Standard I(A)",
+      "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/code/code-ethics-standards/standards-practice-handbook-12th-edition.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2024"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-eth-issuer-paid",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.ethics",
+   "subtype": "s1",
+   "skills": [
+    "issuer-paid research"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Lindqvist, an independent analyst, is asked by a small listed company to write a research report on its shares. The report will disclose whatever pay is agreed. Which pay arrangement is *most* consistent with recommended practice under the Standards?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A flat fee"
+    },
+    {
+     "id": "B",
+     "text": "Warrants on the shares"
+    },
+    {
+     "id": "C",
+     "text": "A flat fee plus a bonus for each new shareholder"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Look for pay that cannot change with what the report says.",
+    "trap": "Disclosure alone does not cure pay that depends on the conclusion.",
+    "full": "The handbook's best practice for issuer-paid research is a flat fee, settled before writing, that is not linked to the conclusions, together with disclosure that the issuer is paying.",
+    "per_choice": {
+     "B": "Warrants gain value if a favorable report lifts the share price, so the pay is tied to the conclusion.",
+     "C": "A positive report is more likely to bring in shareholders, so the bonus favors one. Disclosure does not remove that pressure."
+    },
+    "refs": [
+     {
+      "name": "CFA Institute Code of Ethics and Standards of Professional Conduct (2024)",
+      "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/ethics-in-practice/code_of_ethics_and_standards_of_professional_conduct_2024.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "Standards of Practice Handbook, 12th edition (2024), guidance on Standard I(B)",
+      "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/code/code-ethics-standards/standards-practice-handbook-12th-edition.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2024"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-eth-client-bonus",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.ethics",
+   "subtype": "s4",
+   "skills": [
+    "additional compensation"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A client offers Reyes, a portfolio manager at an advisory firm, a week at the client's ski lodge if the account beats its benchmark next year. Reyes emails the terms to his employer. The employer and the client both reply with written consent, and he accepts. Under the Standard on additional compensation arrangements, accepting the offer is *most likely*:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "permitted."
+    },
+    {
+     "id": "B",
+     "text": "prohibited, because it comes from a client."
+    },
+    {
+     "id": "C",
+     "text": "prohibited, because it depends on performance."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "This Standard bars the arrangement only when written consent is missing.",
+    "trap": "Accepting without consent would have been a violation; the emails change the answer.",
+    "full": "Standard IV(B) bars benefits that might conflict with the employer's interest unless written consent is obtained from all parties involved. Email counts, because it can be documented. Reyes must still treat all his clients fairly.",
+    "per_choice": {
+     "B": "The Standard covers benefits from anyone, and allows them with written consent.",
+     "C": "Pay tied to performance can create a conflict, which is why consent is needed. It is not banned outright."
+    },
+    "refs": [
+     {
+      "name": "CFA Institute Code of Ethics and Standards of Professional Conduct (2024)",
+      "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/ethics-in-practice/code_of_ethics_and_standards_of_professional_conduct_2024.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "Standards of Practice Handbook, 12th edition (2024), guidance on Standard IV(B)",
+      "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/code/code-ethics-standards/standards-practice-handbook-12th-edition.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2024"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-eth-mosaic",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.ethics",
+   "subtype": "s2",
+   "skills": [
+    "mosaic theory"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Banerjee studies a retailer's public filings, counts cars at its stores, and hears from a supplier that one minor product line was dropped, which has not been announced and which would not matter to investors by itself. Put together, the facts convince her that earnings will fall well short of forecasts. She may *most likely*:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "recommend selling the shares to her clients."
+    },
+    {
+     "id": "B",
+     "text": "act only after the retailer announces that the line was dropped."
+    },
+    {
+     "id": "C",
+     "text": "publish her conclusion to the whole market before any client can act on it."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Ask whether any single piece is both material and nonpublic.",
+    "trap": "The conclusion can be material without making the inputs inside information.",
+    "full": "Under the mosaic theory, an analyst may combine public information with nonmaterial nonpublic information and act on the result. No single input here was both material and nonpublic, so there is no violation of Standard II(A).",
+    "per_choice": {
+     "B": "The dropped line is nonpublic but not material by itself, so using it is allowed.",
+     "C": "An analyst's own conclusion does not have to be made public, even if investors would want to know it."
+    },
+    "refs": [
+     {
+      "name": "Standards of Practice Handbook, 12th edition (2024), guidance on Standard II(A)",
+      "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/code/code-ethics-standards/standards-practice-handbook-12th-edition.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2024"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-eth-ipo-family",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.ethics",
+   "subtype": "s3",
+   "skills": [
+    "fair allocation"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A new issue is oversubscribed. Among Tanaka's discretionary accounts for which it is suitable is that of his brother, who pays the firm's normal fee and is managed like any other client. Tanaka should *most likely*:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "leave the brother out of the allocation."
+    },
+    {
+     "id": "B",
+     "text": "fill the other suitable accounts before the brother's."
+    },
+    {
+     "id": "C",
+     "text": "give the brother a pro rata share with the other suitable accounts."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Ask whether the relative is a normal client or a personal account.",
+    "trap": "Members give up their own shares in a hot issue, but a family member who is a regular client is not shut out.",
+    "full": "Standard III(B) requires fair allocation, and its guidance is to prorate an oversubscribed issue among the suitable accounts that want it. The handbook says family accounts managed like those of other clients must not be excluded.",
+    "per_choice": {
+     "A": "A family account that is a regular client must not be treated worse than other clients.",
+     "B": "That puts a regular fee-paying client behind the others, which is not fair dealing."
+    },
+    "refs": [
+     {
+      "name": "Standards of Practice Handbook, 12th edition (2024), guidance on Standard III(B)",
+      "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/code/code-ethics-standards/standards-practice-handbook-12th-edition.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2024"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-eth-former-client",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.ethics",
+   "subtype": "s3",
+   "skills": [
+    "confidentiality exceptions"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Haddad's former client sold a business for a large sum. A year after the relationship ended, a charity asks Haddad to suggest possible donors, and he names the former client and mentions the sale, which was never made public. Haddad *most likely*:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "violated the duty of confidentiality."
+    },
+    {
+     "id": "B",
+     "text": "did not violate the Standards, because the relationship had ended."
+    },
+    {
+     "id": "C",
+     "text": "did not violate the Standards, because he gained nothing from telling the charity."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Confidentiality covers current, former and prospective clients.",
+    "trap": "A good cause or an ended relationship is not one of the exceptions.",
+    "full": "Standard III(E) allows disclosure only when the information concerns illegal activity by the client, the law requires it, or the client permits it. None applies here.",
+    "per_choice": {
+     "B": "The duty covers former clients as well as current and prospective ones.",
+     "C": "The Standard does not depend on personal gain."
+    },
+    "refs": [
+     {
+      "name": "CFA Institute Code of Ethics and Standards of Professional Conduct (2024)",
+      "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/ethics-in-practice/code_of_ethics_and_standards_of_professional_conduct_2024.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "Standards of Practice Handbook, 12th edition (2024), guidance on Standard III(E)",
+      "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/code/code-ethics-standards/standards-practice-handbook-12th-edition.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2024"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-eth-leaving",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.ethics",
+   "subtype": "s4",
+   "skills": [
+    "leaving an employer"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Kowalski plans to resign and start a competing advisory firm. No contract restricts her. Which action, taken *before* she resigns, is *most likely* consistent with the Standards?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Registering the new firm in her own time"
+    },
+    {
+     "id": "B",
+     "text": "Telling her largest clients that she plans to leave"
+    },
+    {
+     "id": "C",
+     "text": "Saving models she built at work so that she can use them later"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Getting ready is allowed. Taking clients or property is not.",
+    "trap": "Having built something at work does not make it yours.",
+    "full": "Under Standard IV(A), a departing employee may prepare to compete as long as the preparation does not breach the duty of loyalty. Clients may not be solicited before the relationship ends, and firm property may not be taken without permission at any time.",
+    "per_choice": {
+     "B": "Telling the largest clients about the move before leaving invites them to follow, which breaks the duty of loyalty to the employer.",
+     "C": "Work done for the employer belongs to the employer, even if she wrote it."
+    },
+    "refs": [
+     {
+      "name": "Standards of Practice Handbook, 12th edition (2024), guidance on Standard IV(A)",
+      "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/code/code-ethics-standards/standards-practice-handbook-12th-edition.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2024"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-eth-group-report",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.ethics",
+   "subtype": "s5",
+   "skills": [
+    "group research"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Moreau is one of five named authors of a research report. She disagrees with its buy rating but thinks the group's view is independent and has a reasonable and adequate basis. Moreau:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "may leave her name on the report."
+    },
+    {
+     "id": "B",
+     "text": "must have her name removed from the report."
+    },
+    {
+     "id": "C",
+     "text": "must publish a separate note that sets out her own opinion of the shares."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Disagreeing with a view is different from the view having no reasonable basis.",
+    "trap": "The test is the quality of the basis, not whether every author agrees.",
+    "full": "The guidance to Standard V(A) says a member need not dissociate from a group report she disagrees with if she believes the consensus has a reasonable and adequate basis and is independent and objective.",
+    "per_choice": {
+     "B": "Removal is needed only if the view lacks a reasonable basis, independence or objectivity. Mere disagreement is not enough.",
+     "C": "Nothing in the Standards requires a public dissent."
+    },
+    "refs": [
+     {
+      "name": "Standards of Practice Handbook, 12th edition (2024), guidance on Standard V(A)",
+      "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/code/code-ethics-standards/standards-practice-handbook-12th-edition.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2024"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-eth-supervisor",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.ethics",
+   "subtype": "s4",
+   "skills": [
+    "supervisor duties"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Farouk is offered a promotion to head a trading desk. He finds that the firm has no compliance procedures for the desk and that management will not say when it will adopt any. Farouk should *most likely*:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "decline the role for now."
+    },
+    {
+     "id": "B",
+     "text": "accept the role after telling the regulator."
+    },
+    {
+     "id": "C",
+     "text": "accept the role after the traders sign statements."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "A supervisor who cannot supervise properly should not accept the job yet.",
+    "trap": "Pointing out the gap does not fill it.",
+    "full": "Standard IV(C) requires reasonable efforts to ensure compliance by those supervised. The handbook says a member who cannot do that because the compliance system is missing or inadequate should decline supervisory responsibility until it is fixed.",
+    "per_choice": {
+     "B": "Reporting the gap does not give him a system to supervise with. He would still take on a duty he cannot carry out.",
+     "C": "Signed statements do not replace a working compliance system."
+    },
+    "refs": [
+     {
+      "name": "CFA Institute Code of Ethics and Standards of Professional Conduct (2024)",
+      "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/ethics-in-practice/code_of_ethics_and_standards_of_professional_conduct_2024.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "Standards of Practice Handbook, 12th edition (2024), guidance on Standard IV(C)",
+      "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/code/code-ethics-standards/standards-practice-handbook-12th-edition.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2024"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-eth-candidate-title",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.ethics",
+   "subtype": "s7",
+   "skills": [
+    "referring to the CFA Program"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Ferreira passed Levels I, II and III of the CFA Program in consecutive sittings and is completing her work experience. On her website she writes, “I passed all three levels of the CFA exam in consecutive sittings,” and says nothing more about it. The statement is *most likely*:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "permitted."
+    },
+    {
+     "id": "B",
+     "text": "a violation, because she does not hold the charter."
+    },
+    {
+     "id": "C",
+     "text": "a violation, because it suggests that she is more able than others."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "A true statement of exams passed is allowed; a claim of superior ability is not.",
+    "trap": "The line is crossed by the claim built on the fact, not by the fact.",
+    "full": "The guidance to Standard VII(B) says that stating one passed each level in consecutive sittings is a statement of fact. Going on to claim or imply superior ability because of it would be a violation.",
+    "per_choice": {
+     "B": "She does not claim the charter. She may state which exams she has passed.",
+     "C": "It would be a violation to claim superior ability. Stating the fact alone does not do that."
+    },
+    "refs": [
+     {
+      "name": "Standards of Practice Handbook, 12th edition (2024), guidance on Standard VII(B)",
+      "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/code/code-ethics-standards/standards-practice-handbook-12th-edition.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2024"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-quant-twr",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.quant",
+   "subtype": "returns",
+   "skills": [
+    "time-weighted return"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A fund starts with \\$100 million and returns 20% in its first year. At the start of the second year an investor adds \\$180 million, and the fund then loses 10% in that year. There are no other cash flows. The fund's annual time-weighted return for the two years is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "−2.65%"
+    },
+    {
+     "id": "B",
+     "text": "3.92%"
+    },
+    {
+     "id": "C",
+     "text": "5.00%"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Link the yearly returns and take the square root; ignore the size of the cash flow.",
+    "trap": "The added money changes the money-weighted return, not the time-weighted one.",
+    "full": "$(1.20 \\times 0.90)^{1/2} - 1 = 3.92\\%$. The \\$180 million flow does not enter.",
+    "per_choice": {
+     "A": "This is the money-weighted return, which gives more weight to the losing year because more money was invested then.",
+     "C": "This is the plain average of 20% and −10%, which ignores compounding."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, 2020 GIPS Standards for Firms, Glossary (time-weighted return)",
+      "url": "https://www.gipsstandards.org/wp-content/uploads/2021/03/2020_gips_standards_firms.pdf"
+     },
+     {
+      "read": "2026-12-26",
+      "name": "OpenStax, Introductory Business Statistics 2e, 2.5 Geometric Mean",
+      "url": "https://openstax.org/books/introductory-business-statistics-2e/pages/2-5-geometric-mean"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-quant-harmonic",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.quant",
+   "subtype": "returns",
+   "skills": [
+    "harmonic mean"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An investor puts \\$6,000 into the same share at the start of each of three months, at prices of \\$20, \\$25 and \\$50. Ignoring fees, the average cost per share is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$27.27"
+    },
+    {
+     "id": "B",
+     "text": "\\$29.24"
+    },
+    {
+     "id": "C",
+     "text": "\\$31.67"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Divide the total spent by the total number of shares.",
+    "trap": "Equal money, not equal shares, went in each month.",
+    "full": "Shares bought: 300 + 240 + 120 = 660. Cost: \\$18,000. \\$18,000 / 660 = \\$27.27, the harmonic mean of the prices.",
+    "per_choice": {
+     "B": "This is the geometric mean, which is used for linking returns, not for average cost.",
+     "C": "This is the arithmetic mean. It ignores that more shares are bought when the price is low."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "NIST Dataplot Reference Manual, Harmonic mean",
+      "url": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/harmmean.htm"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-quant-bayes",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.quant",
+   "subtype": "distributions",
+   "skills": [
+    "Bayes' formula"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An analyst puts a 30% probability on a drug being approved. A trial result is good in 80% of cases where a drug is later approved and in 25% of cases where it is not. The trial result is good. The updated probability of approval is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "24.0%"
+    },
+    {
+     "id": "B",
+     "text": "30.0%"
+    },
+    {
+     "id": "C",
+     "text": "57.8%"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Divide the joint probability by the total probability of a good result.",
+    "trap": "$P(\\text{good} \\mid \\text{approved})$ is not $P(\\text{approved} \\mid \\text{good})$.",
+    "full": "$P(\\text{good}) = 0.30(0.80) + 0.70(0.25) = 0.415$. Updated probability: $0.24 / 0.415 = 57.8\\%$.",
+    "per_choice": {
+     "A": "This is the chance of approval and a good result together. It still has to be divided by the chance of a good result.",
+     "B": "This is the probability before the trial. A good result should raise it."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "Pishro-Nik, Introduction to Probability, 1.4.3 Bayes' Rule",
+      "url": "https://www.probabilitycourse.com/chapter1/1_4_3_bayes_rule.php"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-quant-ci",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.quant",
+   "subtype": "inference",
+   "skills": [
+    "confidence interval"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A sample of 36 monthly returns, from a normally distributed population with unknown variance, has a mean of 8% and a standard deviation of 15%. The two-sided 5% critical value of *t* with 35 degrees of freedom is 2.03. The 95% confidence interval for the population mean is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "−22.4% to 38.4%"
+    },
+    {
+     "id": "B",
+     "text": "2.9% to 13.1%"
+    },
+    {
+     "id": "C",
+     "text": "7.2% to 8.8%"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Use the standard error, 15% divided by the square root of 36.",
+    "trap": "The interval is for the mean, not for a single month's return.",
+    "full": "Standard error: $15\\% / \\sqrt{36} = 2.5\\%$. Half-width: $2.03 \\times 2.5\\% = 5.075\\%$.",
+    "per_choice": {
+     "A": "This uses the standard deviation of single returns instead of the standard error of the mean.",
+     "C": "This divides by 36 rather than by its square root."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "OpenStax, Introductory Business Statistics 2e, 8.2 A Confidence Interval When the Population Standard Deviation Is Unknown and Small Sample Case",
+      "url": "https://openstax.org/books/introductory-business-statistics-2e/pages/8-2-a-confidence-interval-when-the-population-standard-deviation-is-unknown-and-small-sample-case"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-quant-power",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.quant",
+   "subtype": "inference",
+   "skills": [
+    "Type I and Type II errors"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An analyst tests whether a strategy's mean excess return is zero. She changes the significance level from 5% to 1% and keeps the sample as it is. The change *most likely*:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "raises the power of the test."
+    },
+    {
+     "id": "B",
+     "text": "lowers the chance of both error types."
+    },
+    {
+     "id": "C",
+     "text": "raises the probability of a Type II error."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "A stricter test rejects less often, so it misses more real effects.",
+    "trap": "The significance level controls only the Type I error.",
+    "full": "The significance level is the probability of rejecting a true null. Lowering it makes rejection harder, so a false null is kept more often. That is a Type II error, and the test's power falls.",
+    "per_choice": {
+     "A": "Power is one minus the probability of a Type II error, so it falls.",
+     "B": "Lowering both takes something more, such as a larger sample. Here one falls and the other rises."
+    },
+    "refs": [
+     {
+      "name": "OpenStax, Introductory Statistics 2e, 9.2",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/9-2-outcomes-and-the-type-i-and-type-ii-errors",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-quant-minvar",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.quant",
+   "subtype": "portfolio_math",
+   "skills": [
+    "minimum-variance weight"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Asset X has a standard deviation of 10%, Asset Y has a standard deviation of 20%, and their correlation is 0.25. With no other assets, the weight of X in the minimum-variance portfolio is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "66.7%"
+    },
+    {
+     "id": "B",
+     "text": "80.0%"
+    },
+    {
+     "id": "C",
+     "text": "87.5%"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Use $w_X = (\\sigma_Y^2 - \\text{Cov}) / (\\sigma_X^2 + \\sigma_Y^2 - 2\\,\\text{Cov})$.",
+    "trap": "Leaving out the covariance gives 80%, a tempting round number.",
+    "full": "Covariance: $0.25 \\times 0.10 \\times 0.20 = 0.005$. Weight: $(0.04 - 0.005) / (0.01 + 0.04 - 0.01) = 87.5\\%$.",
+    "per_choice": {
+     "A": "This weights by the inverse of standard deviation and ignores the correlation.",
+     "B": "This weights by the inverse of variance, which leaves out the correlation."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "MIT OpenCourseWare 15.401, Lectures 13 and 14, Portfolio Theory",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/dd628e151309a7f23962b1a31b9356e5_MIT15_401F08_lec13.pdf"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-quant-slope-test",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.quant",
+   "subtype": "regression",
+   "skills": [
+    "testing a slope"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A regression of a share's excess returns on the market's excess returns gives a slope of 1.30 with a standard error of 0.16. The two-sided critical value of *t* at the 5% level is 2.00. The analyst tests the null hypothesis that the share's beta equals 1. She should:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "reject the null, since the *t*-statistic is about 8.1."
+    },
+    {
+     "id": "B",
+     "text": "not reject the null, since the *t*-statistic is about 1.9."
+    },
+    {
+     "id": "C",
+     "text": "not reject the null, since the *t*-statistic is about 0.3."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Subtract the hypothesized value of 1 before dividing by the standard error.",
+    "trap": "Software reports the test against zero, which is a different question.",
+    "full": "$t = (1.30 - 1) / 0.16 = 1.875$, which is below 2.00, so the null is not rejected.",
+    "per_choice": {
+     "A": "That statistic tests a beta of zero. The null here is a beta of one.",
+     "C": "0.3 is the gap between the estimate and one. It still has to be divided by the standard error."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "OpenStax, Introductory Business Statistics 2e, 13.4 The Regression Equation",
+      "url": "https://openstax.org/books/introductory-business-statistics-2e/pages/13-4-the-regression-equation"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-quant-log",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.quant",
+   "subtype": "returns",
+   "skills": [
+    "continuous compounding"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A share that pays no dividend rises from \\$50 to \\$60 in two years. Its annual continuously compounded return is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "9.12%"
+    },
+    {
+     "id": "B",
+     "text": "9.54%"
+    },
+    {
+     "id": "C",
+     "text": "10.00%"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Take the natural log of the price ratio and divide by the years.",
+    "trap": "A continuously compounded rate is always below the matching yearly-compounded rate when the return is positive.",
+    "full": "$\\ln(60/50) / 2 = 18.23\\% / 2 = 9.12\\%$.",
+    "per_choice": {
+     "B": "This is the annual return with yearly compounding.",
+     "C": "This is the 20% total return split evenly, with no compounding at all."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "Zivot, Introduction to Computational Finance, University of Washington, 1 Return Calculations",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/AssetReturnCalculations.html"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-quant-bootstrap",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.quant",
+   "subtype": "simulation",
+   "skills": [
+    "bootstrap"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "To judge how reliable a fund's Sharpe ratio is, an analyst builds 1,000 new samples by drawing from the fund's 60 observed monthly returns, with replacement, and computes the ratio for each. This method is *best described* as:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "bootstrap resampling."
+    },
+    {
+     "id": "B",
+     "text": "historical simulation."
+    },
+    {
+     "id": "C",
+     "text": "Monte Carlo simulation."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Drawing repeatedly, with replacement, from the observed sample is the mark of a bootstrap.",
+    "trap": "All three methods can use past data; the way of drawing is what differs.",
+    "full": "A bootstrap treats the observed sample as a stand-in for the population, redraws from it with replacement many times, and uses the spread of the statistic to estimate its sampling distribution.",
+    "per_choice": {
+     "B": "Historical simulation applies the actual past record as it is. It does not build many new samples by redrawing.",
+     "C": "Monte Carlo simulation usually draws from a probability distribution that the analyst specifies. Redrawing the observed returns has its own name."
+    },
+    "refs": [
+     {
+      "name": "NIST/SEMATECH e-Handbook of Statistical Methods, Bootstrap plot",
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/bootplot.htm",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-econ-shutdown",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.econ",
+   "subtype": "firm",
+   "skills": [
+    "shutdown point"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A firm in a perfectly competitive market sells at \\$14 a unit. At its best output, average variable cost is \\$12 and average total cost is \\$17. If these figures do not change, the firm should *most likely*:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "keep producing both now and in the long run."
+    },
+    {
+     "id": "B",
+     "text": "shut down now, since it loses \\$3 on each unit."
+    },
+    {
+     "id": "C",
+     "text": "keep producing now but leave the market in the long run."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Compare price with average variable cost now and with average total cost later.",
+    "trap": "A loss is not by itself a reason to shut down in the short run.",
+    "full": "Each unit brings in \\$2 more than its variable cost, toward a fixed cost of \\$5 a unit, so producing loses less than closing. In the long run a price below average total cost means exit.",
+    "per_choice": {
+     "A": "In the long run all costs are variable, so price must cover average total cost.",
+     "B": "Price covers variable cost, so shutting down would lose all of the fixed cost instead of part of it."
+    },
+    "refs": [
+     {
+      "name": "OpenStax, Principles of Economics 3e, 8.2",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/8-2-how-perfectly-competitive-firms-make-output-decisions",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-econ-hhi",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.econ",
+   "subtype": "firm",
+   "skills": [
+    "concentration measures"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Five firms make up an industry, with market shares of 30%, 25%, 20%, 15% and 10%. If the two smallest firms merge, the industry's Herfindahl–Hirschman index, with shares stated in percentage points, will be *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2,250"
+    },
+    {
+     "id": "B",
+     "text": "2,400"
+    },
+    {
+     "id": "C",
+     "text": "2,550"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Square each share after the merger and add them up.",
+    "trap": "A merger adds twice the product of the two shares.",
+    "full": "$30^2 + 25^2 + 20^2 + 25^2 = 900 + 625 + 400 + 625 = 2{,}550$, a rise of $2 \\times 15 \\times 10 = 300$.",
+    "per_choice": {
+     "A": "This is the index before the merger.",
+     "B": "This adds the product of the two shares once. The square of a sum adds it twice."
+    },
+    "refs": [
+     {
+      "name": "OpenStax, Principles of Economics 3e, 11.1",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/11-1-corporate-mergers",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-econ-monopolistic",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.econ",
+   "subtype": "firm",
+   "skills": [
+    "monopolistic competition"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Compared with its short-run position, a typical firm in a monopolistically competitive market that is in long-run equilibrium *most likely* has a price that is:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "equal to both marginal cost and average total cost."
+    },
+    {
+     "id": "B",
+     "text": "above marginal cost and equal to average total cost."
+    },
+    {
+     "id": "C",
+     "text": "above both marginal cost and average total cost, so that the firm keeps an economic profit."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Free entry removes profit, but a downward-sloping demand curve keeps price above marginal cost.",
+    "trap": "Zero economic profit does not mean price equals marginal cost.",
+    "full": "New firms enter until demand just touches average total cost, so economic profit is zero. Because products differ, demand still slopes down and marginal revenue is below price, so price stays above marginal cost.",
+    "per_choice": {
+     "A": "That is the long-run result under perfect competition, where the firm faces a flat demand curve.",
+     "C": "Free entry removes economic profit in the long run."
+    },
+    "refs": [
+     {
+      "name": "OpenStax, Principles of Economics 3e, 10.1",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/10-1-monopolistic-competition",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-econ-crossrate",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.econ",
+   "subtype": "fx",
+   "skills": [
+    "cross-rates"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Quotes are written as price currency per one unit of base currency. If MXN/USD is 18.50 and USD/EUR is 1.12, then MXN/EUR is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "16.52"
+    },
+    {
+     "id": "B",
+     "text": "19.62"
+    },
+    {
+     "id": "C",
+     "text": "20.72"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Multiply so that USD cancels.",
+    "trap": "Check which currency is the base before choosing to multiply or divide.",
+    "full": "$\\dfrac{\\text{MXN}}{\\text{USD}} \\times \\dfrac{\\text{USD}}{\\text{EUR}} = 18.50 \\times 1.12 = 20.72$.",
+    "per_choice": {
+     "A": "This divides the rates, which does not cancel the US dollar.",
+     "B": "Rates are multiplied or divided, never added."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-econ-forward",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.econ",
+   "subtype": "fx",
+   "skills": [
+    "covered interest parity"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The spot rate is 1.2500 US dollars per British pound. The 180-day interest rate is 5.00% a year in dollars and 3.00% a year in pounds, both simple rates on a 360-day year. The 180-day no-arbitrage forward rate, in dollars per pound, is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1.2378"
+    },
+    {
+     "id": "B",
+     "text": "1.2623"
+    },
+    {
+     "id": "C",
+     "text": "1.2743"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Grow the spot rate by the dollar rate over the pound rate, each for half a year.",
+    "trap": "The currency with the higher interest rate trades at a forward discount.",
+    "full": "$1.2500 \\times \\dfrac{1 + 0.05(180/360)}{1 + 0.03(180/360)} = 1.2623$. The pound costs more forward, so the dollar is at a discount.",
+    "per_choice": {
+     "A": "This puts the pound rate on top. It would make the higher-yielding dollar trade at a forward premium.",
+     "C": "This uses a full year of interest for a 180-day contract."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "BIS Quarterly Review, Covered interest parity and FX swaps",
+      "url": "https://www.bis.org/publ/qtrpdf/r_qt1609y.htm"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-econ-stabilizers",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.econ",
+   "subtype": "policy",
+   "skills": [
+    "automatic stabilizers"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "As an economy enters a recession, its budget deficit widens sharply although its tax rates and spending laws have not changed. The wider deficit is *best described* as the result of:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "crowding out."
+    },
+    {
+     "id": "B",
+     "text": "automatic stabilizers."
+    },
+    {
+     "id": "C",
+     "text": "discretionary fiscal policy."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "No law changed, so the budget moved by itself.",
+    "trap": "A bigger deficit is not proof that the government chose to stimulate.",
+    "full": "In a recession incomes and profits fall, so tax receipts drop, while payments such as unemployment benefits rise. Both happen under existing law.",
+    "per_choice": {
+     "A": "Crowding out is a possible effect of government borrowing on private investment, not a cause of the deficit.",
+     "C": "Discretionary policy means new decisions on taxes or spending, and there were none."
+    },
+    "refs": [
+     {
+      "name": "OpenStax, Principles of Macroeconomics 3e, 17.5",
+      "url": "https://openstax.org/books/principles-macroeconomics-3e/pages/17-5-automatic-stabilizers",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-econ-peg",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.econ",
+   "subtype": "fx",
+   "skills": [
+    "exchange rate regimes"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A small open economy with free capital flows fixes its currency firmly to the US dollar. If it slides into recession while US interest rates are rising, its central bank *most likely*:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "has little room to cut its own interest rates."
+    },
+    {
+     "id": "B",
+     "text": "can cut its rates freely, since a peg fixes only the price of its currency."
+    },
+    {
+     "id": "C",
+     "text": "can hold the peg by selling its own currency for dollars as capital leaves the country."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "A hard peg uses up monetary policy, so little is left for the home economy.",
+    "trap": "Selling its own currency would weaken it further.",
+    "full": "With a hard peg and open capital markets, interest rates must be set to keep the exchange rate at the peg. They cannot also be set to fight a domestic recession.",
+    "per_choice": {
+     "B": "Lower rates would push capital out and put the peg under pressure.",
+     "C": "When capital leaves, defending the peg means buying its own currency with dollar reserves."
+    },
+    "refs": [
+     {
+      "name": "OpenStax, Principles of Economics 3e, 29.4",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/29-4-exchange-rate-policies",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-econ-lagging",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.econ",
+   "subtype": "cycle",
+   "skills": [
+    "economic indicators"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which US economic series would an analyst *most likely* use to confirm that a turn in the business cycle has already taken place?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Average duration of unemployment"
+    },
+    {
+     "id": "B",
+     "text": "Average weekly hours in manufacturing"
+    },
+    {
+     "id": "C",
+     "text": "New building permits for private housing"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Confirming a past turn calls for a lagging indicator.",
+    "trap": "Not every labor-market series lags: hours lead, while the duration of unemployment lags.",
+    "full": "The Conference Board lists the average duration of unemployment among its lagging indicators, and lists building permits and manufacturing hours among its leading ones.",
+    "per_choice": {
+     "B": "Hours are a leading indicator. Firms cut or add hours before they change staff numbers.",
+     "C": "Permits are a leading indicator. They tend to turn before the economy does."
+    },
+    "refs": [
+     {
+      "name": "The Conference Board, Business Cycle Indicators components",
+      "url": "https://www.conference-board.org/data/bci/index.cfm?id=2160",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-fsa-inventory-reversal",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.fsa",
+   "subtype": "inventory",
+   "skills": [
+    "write-down reversal"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company reporting under IFRS holds goods that cost €500,000. At the end of Year 1 their net realisable value is €440,000. At the end of Year 2 the same goods are still held, and their net realisable value has risen to €530,000. The goods are carried at the end of Year 2 at:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "€440,000"
+    },
+    {
+     "id": "B",
+     "text": "€500,000"
+    },
+    {
+     "id": "C",
+     "text": "€530,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Reverse the write-down, but never go above cost.",
+    "trap": "Under US GAAP the write-down would not be reversed; the stem says IFRS.",
+    "full": "Year 1: written down to €440,000. Year 2: a new assessment gives the lower of cost (€500,000) and net realisable value (€530,000), so €60,000 is reversed.",
+    "per_choice": {
+     "A": "This would keep the write-down for good. IFRS requires it to be reversed when value recovers.",
+     "C": "The reversal stops at the original write-down, so inventory cannot be carried above cost."
+    },
+    "refs": [
+     {
+      "name": "IAS 2, paragraphs 9 and 33 (IFRS Foundation, 2026 issued standards)",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias2.html",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-fsa-development",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.fsa",
+   "subtype": "longterm_assets",
+   "skills": [
+    "development costs"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "During the year a company reporting under IFRS spends €3.0 million on research, €1.2 million on development before the project meets the criteria for recognition as an asset, and €2.5 million on development after it meets them. The amount recognised as an intangible asset is:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "€2.5 million"
+    },
+    {
+     "id": "B",
+     "text": "€3.7 million"
+    },
+    {
+     "id": "C",
+     "text": "€6.7 million"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Only development cost incurred after the criteria are met is capitalised.",
+    "trap": "Not all development cost qualifies; the date matters.",
+    "full": "IAS 38 expenses research as incurred and measures an internally generated asset from the date the criteria are first met. The €3.0 million and €1.2 million are expensed.",
+    "per_choice": {
+     "B": "Development spending before the criteria are met is expensed and cannot be added back later.",
+     "C": "Research spending is always expensed under IFRS."
+    },
+    "refs": [
+     {
+      "name": "IAS 38, paragraphs 54, 57, 65 and 71 (IFRS Foundation, 2026 issued standards)",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias38.html",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-fsa-diluted-eps",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.fsa",
+   "subtype": "income_statement",
+   "skills": [
+    "antidilutive securities"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company has net income of \\$1,200,000, preferred dividends of \\$200,000, and a weighted average of 400,000 ordinary shares. All of the preferred stock was outstanding all year and can be converted into 60,000 ordinary shares. Diluted earnings per share are *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$2.17"
+    },
+    {
+     "id": "B",
+     "text": "\\$2.50"
+    },
+    {
+     "id": "C",
+     "text": "\\$2.61"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Compare the if-converted figure with basic earnings per share before using it.",
+    "trap": "Diluted earnings per share can never be higher than basic when there is a profit.",
+    "full": "Basic: $(1{,}200{,}000 - 200{,}000) / 400{,}000 = 2.50$. If converted: $1{,}200{,}000 / 460{,}000 = 2.61$. That is higher, so conversion is left out and diluted earnings per share equal the basic \\$2.50.",
+    "per_choice": {
+     "A": "This adds the new shares but still deducts the preferred dividends, which would not be paid after conversion.",
+     "C": "This assumes conversion, but conversion raises earnings per share above the basic figure, so it is antidilutive."
+    },
+    "refs": [
+     {
+      "name": "IAS 33, paragraphs 41 to 43 (IFRS Foundation, 2026 issued standards)",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias33.html",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-fsa-dtl",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.fsa",
+   "subtype": "taxes",
+   "skills": [
+    "temporary differences"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A machine costs \\$600,000 and has no residual value. It is depreciated straight-line over six years in the accounts and straight-line over three years for tax. The tax rate is 25%. The deferred tax liability at the end of Year 2 is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$25,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$50,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$200,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Multiply the gap between carrying amount and tax base by the tax rate.",
+    "trap": "The balance sheet liability is cumulative, not one year's change.",
+    "full": "Carrying amount: \\$600,000 − \\$200,000 = \\$400,000. Tax base: \\$600,000 − \\$400,000 = \\$200,000. Liability: 25% × \\$200,000 = \\$50,000.",
+    "per_choice": {
+     "A": "This is the amount added in one year. The liability builds up over both years.",
+     "C": "This is the temporary difference itself, before applying the tax rate."
+    },
+    "refs": [
+     {
+      "name": "IAS 12, paragraphs 15 to 17 and 47 (IFRS Foundation, 2026 issued standards)",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias12.html",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-fsa-dupont",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.fsa",
+   "subtype": "ratios",
+   "skills": [
+    "five-part DuPont"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company has a tax burden (net income / pretax income) of 0.75, an interest burden (pretax income / EBIT) of 0.80, an EBIT margin of 12%, asset turnover of 1.25 and financial leverage of 2.40. Its return on equity is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "21.6%"
+    },
+    {
+     "id": "B",
+     "text": "27.0%"
+    },
+    {
+     "id": "C",
+     "text": "36.0%"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Multiply all five ratios together.",
+    "trap": "EBIT margin is not net margin; tax and interest still have to come off.",
+    "full": "$0.75 \\times 0.80 \\times 0.12 \\times 1.25 \\times 2.40 = 21.6\\%$.",
+    "per_choice": {
+     "B": "This leaves out the interest burden.",
+     "C": "This leaves out both the interest burden and the tax burden."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "OpenStax, Principles of Finance, 6.6 Profitability Ratios and the DuPont Method",
+      "url": "https://openstax.org/books/principles-finance/pages/6-6-profitability-ratios-and-the-dupont-method"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-fsa-cash-collected",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.fsa",
+   "subtype": "cash_flow",
+   "skills": [
+    "indirect to direct method"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Revenue for the year is \\$900 million. Accounts receivable rose by \\$40 million and unearned revenue rose by \\$15 million. Cash collected from customers was *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$845 million"
+    },
+    {
+     "id": "B",
+     "text": "\\$875 million"
+    },
+    {
+     "id": "C",
+     "text": "\\$925 million"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Subtract the rise in receivables and add the rise in unearned revenue.",
+    "trap": "Treating the rise in unearned revenue as a deduction. It is cash collected ahead of revenue, so it is added.",
+    "full": "\\$900 − \\$40 + \\$15 = \\$875 million.",
+    "per_choice": {
+     "A": "This subtracts the rise in unearned revenue. That rise is cash received before revenue is recorded.",
+     "C": "This reverses both signs."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "IAS 7, paragraph 19 (IFRS Foundation, 2026 issued standards)",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-fsa-fcff",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.fsa",
+   "subtype": "cash_flow",
+   "skills": [
+    "free cash flow"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Under US GAAP a company reports cash flow from operations of \\$320 million, after paying interest of \\$50 million. Capital expenditure is \\$140 million, net borrowing is \\$25 million, and the tax rate is 30%. Free cash flow to the firm is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$180 million"
+    },
+    {
+     "id": "B",
+     "text": "\\$205 million"
+    },
+    {
+     "id": "C",
+     "text": "\\$215 million"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Add back interest after tax, then subtract capital expenditure.",
+    "trap": "Net borrowing belongs in free cash flow to equity, not to the firm.",
+    "full": "$320 + 50(1 - 0.30) - 140 = 215$.",
+    "per_choice": {
+     "A": "This does not add back any interest. The firm's cash flow is measured before payments to lenders.",
+     "B": "This adds net borrowing instead of after-tax interest. That is free cash flow to equity."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "FASB Statement No. 95, Statement of Cash Flows (interest paid is an operating outflow)",
+      "url": "https://storage.fasb.org/fas95.pdf"
+     },
+     {
+      "read": "2026-12-26",
+      "name": "Damodaran, Definitions of financial ratios and measures (free cash flow to firm)",
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/definitions.html"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-fsa-lease",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.fsa",
+   "subtype": "liabilities",
+   "skills": [
+    "lessee accounting"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company reporting under IFRS signs a five-year lease with payments of €100,000 at the end of each year. The discount rate is 6%, and there are no other costs. The right-of-use asset is depreciated straight-line. The lease's total effect on expenses in the first year is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "€84,247"
+    },
+    {
+     "id": "B",
+     "text": "€100,000"
+    },
+    {
+     "id": "C",
+     "text": "€109,521"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Add straight-line depreciation of the asset to interest on the opening liability.",
+    "trap": "The expense starts above the cash payment and falls each year as interest falls.",
+    "full": "Liability and asset at the start: €421,236. Depreciation: €84,247. Interest: 6% × €421,236 = €25,274. Total: €109,521.",
+    "per_choice": {
+     "A": "This is the depreciation alone. Interest on the lease liability is also an expense.",
+     "B": "This is the cash payment, not the expense."
+    },
+    "refs": [
+     {
+      "name": "IFRS 16, paragraphs 26, 31, 36 and 49 (IFRS Foundation, 2026 issued standards)",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs16.html",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-fsa-capitalise",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.fsa",
+   "subtype": "longterm_assets",
+   "skills": [
+    "capitalising and expensing"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two companies are alike except that one capitalises a large software cost that the other expenses. In the year of the spending, and ignoring taxes, the company that capitalises *most likely* reports higher:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "total cash flow."
+    },
+    {
+     "id": "B",
+     "text": "cash flow from investing."
+    },
+    {
+     "id": "C",
+     "text": "cash flow from operations."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Capitalising a long-term asset moves the outflow from operating to investing.",
+    "trap": "The choice changes where the cash is shown, not how much was paid.",
+    "full": "Only spending that creates a recognised asset is an investing cash flow. The company that expenses the cost shows it as an operating outflow, so its operating cash flow is lower. Total cash flow is equal.",
+    "per_choice": {
+     "A": "The same cash was spent, so the total is the same. Only the category changes.",
+     "B": "The spending is shown as an investing outflow, so investing cash flow is lower."
+    },
+    "refs": [
+     {
+      "name": "IAS 7, paragraph 16 (IFRS Foundation, 2026 issued standards)",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-corp-wacc",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.corp",
+   "subtype": "capital_structure",
+   "skills": [
+    "WACC"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company's target debt-to-equity ratio is 0.50. Its pretax cost of debt is 6.0%, its cost of equity is 12.0%, and its tax rate is 25%. Its weighted-average cost of capital is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7.0%"
+    },
+    {
+     "id": "B",
+     "text": "8.3%"
+    },
+    {
+     "id": "C",
+     "text": "9.5%"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Turn the ratio into weights: debt 1/3, equity 2/3.",
+    "trap": "Debt-to-equity is not debt-to-capital.",
+    "full": "$\\tfrac{1}{3}(6.0\\%)(1 - 0.25) + \\tfrac{2}{3}(12.0\\%) = 1.5\\% + 8.0\\% = 9.5\\%$.",
+    "per_choice": {
+     "A": "This swaps the weights, giving two thirds to debt.",
+     "B": "This gives debt a 50% weight. A debt-to-equity ratio of 0.50 means debt is one third of capital."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "OpenStax, Principles of Finance, 17.3 Calculating the Weighted Average Cost of Capital",
+      "url": "https://openstax.org/books/principles-finance/pages/17-3-calculating-the-weighted-average-cost-of-capital"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-corp-npv-irr",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.corp",
+   "subtype": "capital_allocation",
+   "skills": [
+    "NPV against IRR"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two one-year projects cannot both be done. Project P costs \\$100 and pays \\$130. Project Q costs \\$500 and pays \\$600. The cost of capital is 10%, and funds are not limited. The company should *most likely* choose:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Project Q."
+    },
+    {
+     "id": "B",
+     "text": "Project P."
+    },
+    {
+     "id": "C",
+     "text": "either project."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "When projects exclude each other, rank them by net present value.",
+    "trap": "A higher rate on a smaller sum can add less value.",
+    "full": "P: $130/1.10 - 100 = 18.18$. Q: $600/1.10 - 500 = 45.45$. Q adds more value although its internal rate of return is lower.",
+    "per_choice": {
+     "B": "P earns 30% against 20%, but on a much smaller amount. The rate ignores scale.",
+     "C": "Only one can be done, so they have to be ranked by the value they add."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "OpenStax, Principles of Finance, 16.5 Choosing between Projects",
+      "url": "https://openstax.org/books/principles-finance/pages/16-5-choosing-between-projects"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-corp-mm",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.corp",
+   "subtype": "capital_structure",
+   "skills": [
+    "MM Proposition II"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a Modigliani–Miller world without taxes, a company financed only by equity has a cost of equity of 10%. It issues debt at 5% and buys back shares until its debt-to-equity ratio is 1.0. Its new cost of equity is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10.0%"
+    },
+    {
+     "id": "B",
+     "text": "12.5%"
+    },
+    {
+     "id": "C",
+     "text": "15.0%"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "$r_e = r_0 + (r_0 - r_d)(D/E)$.",
+    "trap": "The average cost of capital does not change, but the cost of equity does.",
+    "full": "$10\\% + (10\\% - 5\\%)(1.0) = 15\\%$. Check: $0.5(5\\%) + 0.5(15\\%) = 10\\%$, so the weighted average has not moved.",
+    "per_choice": {
+     "A": "The weighted-average cost of capital stays at 10%, but equity becomes riskier and costs more.",
+     "B": "This multiplies by debt-to-capital. The formula uses debt-to-equity."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "OpenStax, Principles of Finance, 17.4 Capital Structure Choices",
+      "url": "https://openstax.org/books/principles-finance/pages/17-4-capital-structure-choices"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-corp-ccc",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.corp",
+   "subtype": "working_capital",
+   "skills": [
+    "cash conversion cycle"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company has revenue of \\$6,000, cost of goods sold of \\$4,000, average inventory of \\$800, average receivables of \\$500 and average payables of \\$600. Using cost of goods sold for payables and a 365-day year, its cash conversion cycle is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "49 days"
+    },
+    {
+     "id": "B",
+     "text": "64 days"
+    },
+    {
+     "id": "C",
+     "text": "103 days"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Add days of inventory and receivables, then subtract days of payables.",
+    "trap": "Match receivables with revenue, and inventory and payables with cost of goods sold.",
+    "full": "Inventory: 73.0 days. Receivables: 30.4 days. Payables: 54.8 days. $73.0 + 30.4 - 54.8 = 48.6$ days, or 49 to the nearest day.",
+    "per_choice": {
+     "B": "This divides receivables by cost of goods sold. Receivables go with revenue.",
+     "C": "This is the operating cycle. Days of payables have not been subtracted."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "OpenStax, Principles of Finance, 19.1 What Is Working Capital?",
+      "url": "https://openstax.org/books/principles-finance/pages/19-1-what-is-working-capital"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-corp-roic",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.corp",
+   "subtype": "capital_allocation",
+   "skills": [
+    "ROIC"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company has operating profit (EBIT) of \\$90 million and a tax rate of 25%. Its invested capital was \\$500 million at the start of the year and \\$580 million at the end. Using average invested capital, its return on invested capital is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12.5%"
+    },
+    {
+     "id": "B",
+     "text": "13.5%"
+    },
+    {
+     "id": "C",
+     "text": "16.7%"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Divide after-tax operating profit by average invested capital.",
+    "trap": "Interest is not deducted, but tax is.",
+    "full": "$90(1 - 0.25) / [(500 + 580)/2] = 67.5 / 540 = 12.5\\%$.",
+    "per_choice": {
+     "B": "This divides by opening capital instead of the average.",
+     "C": "This uses profit before tax."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "Damodaran, Applied Corporate Finance, Chapter 5 (return on capital)",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/acf2E/Chap5.pdf"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-corp-risk-shift",
+   "exam": "cfa-1",
+   "section": "session1",
+   "type": "session1.corp",
+   "subtype": "governance",
+   "skills": [
+    "shareholder and lender conflict"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company owes lenders \\$90 million, due in one year, and has no other debt. Its assets will be worth \\$100 million for certain. Managers can switch to a plan under which the assets will be worth either \\$160 million or \\$40 million, with equal probability. Shareholders have limited liability. Ignoring discounting, the switch changes the shareholders' expected payoff by:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "+\\$0 million"
+    },
+    {
+     "id": "B",
+     "text": "+\\$25 million"
+    },
+    {
+     "id": "C",
+     "text": "+\\$60 million"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Shareholders receive the assets less \\$90 million, but never less than zero.",
+    "trap": "Equal expected asset value does not mean equal value for each claim.",
+    "full": "Before: \\$100 − \\$90 = \\$10 million. After: 0.5(\\$160 − \\$90) + 0.5(\\$0) = \\$35 million, a gain of \\$25 million. Lenders' expected payoff falls from \\$90 million to 0.5(\\$90) + 0.5(\\$40) = \\$65 million. This is why lenders ask for covenants.",
+    "per_choice": {
+     "A": "The expected value of the assets is unchanged, but the split between shareholders and lenders is not.",
+     "C": "This is the gain if the plan succeeds, not the expected gain."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "Damodaran, Applied Corporate Finance, Chapter 2, The Objective in Decision Making",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/acf2E/Chap2.pdf"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

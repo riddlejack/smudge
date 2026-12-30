@@ -1,0 +1,3624 @@
+{
+ "format": 1,
+ "pack": "lsat-lr-a",
+ "exam": "lsat",
+ "title": "Logical reasoning A",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "lsat-lr-a-boltrane-taste",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.flaw",
+   "subtype": "circular",
+   "skills": [
+    "arguing in a circle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Critic: No one with real taste admires Boltrane's late paintings. People tell me that several well-known collectors admire them a great deal. But that only shows that those collectors, whatever their reputations, do not have real taste.\n\nThe critic's response to the point about the collectors is flawed because it",
+   "choices": [
+    {
+     "id": "A",
+     "text": "takes what is true of a few collectors to be true of all collectors"
+    },
+    {
+     "id": "B",
+     "text": "concludes that a claim is false because of who believes it"
+    },
+    {
+     "id": "C",
+     "text": "presumes that people with real taste always agree about which paintings to admire"
+    },
+    {
+     "id": "D",
+     "text": "treats the high price of a painting as if it were proof of its quality"
+    },
+    {
+     "id": "E",
+     "text": "relies on the very claim that the collectors were offered as evidence against"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "The critic uses the disputed claim to throw out the evidence against it.",
+    "trap": "Choice B has the direction backwards: the critic attacks the collectors because of their view.",
+    "full": "The collectors are a possible counterexample to \"no one with real taste admires these paintings\". To answer it, the critic needs a separate reason to think that they lack taste. Instead the reason is that they admire the paintings, which counts against them only if the critic's claim is already true.",
+    "per_choice": {
+     "A": "The critic speaks only about \"those collectors\".",
+     "B": "The critic judges the collectors by their view, not the view by who holds it.",
+     "C": "The critic says only that they do not admire these. They may disagree about many others.",
+     "D": "Price is never mentioned.",
+     "E": "The only reason given for doubting the collectors' taste is that they break the critic's rule."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-chairs-cousin",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.flaw",
+   "subtype": "belief",
+   "skills": [
+    "choosing under one description"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The arts council voted to give its travel grant to whichever applicant the outside readers scored highest. The applicant they scored highest, it turns out, was the council chair's cousin. So the council voted to give its travel grant to the chair's cousin, and its members can hardly deny that they meant to favor a relative of one of their own.\n\nThe argument's reasoning is most vulnerable to criticism on the grounds that it",
+   "choices": [
+    {
+     "id": "A",
+     "text": "takes for granted that the members knew who would turn out to fit the description they voted for"
+    },
+    {
+     "id": "B",
+     "text": "presumes that a grant is unfair whenever the winner is related to someone on the council"
+    },
+    {
+     "id": "C",
+     "text": "fails to consider that the outside readers may have used different standards from one another"
+    },
+    {
+     "id": "D",
+     "text": "concludes that the outside readers meant to favor the cousin from the claim that the council did"
+    },
+    {
+     "id": "E",
+     "text": "overlooks the possibility that the chair voted against giving a travel grant at all"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The council chose a rule, not a person, and may not have known whom the rule would pick.",
+    "trap": "Choice B fits the mood of the argument, but its conclusion is about intent, not fairness.",
+    "full": "\"The highest scorer\" and \"the chair's cousin\" turned out to be the same person. Someone can choose the first without knowing it is the second. Nothing here shows that the members knew. Without that, the vote is no proof that they meant to favor a relative.",
+    "per_choice": {
+     "A": "They voted for \"whoever scores highest\". Unless they knew who that was, they did not mean to pick the cousin.",
+     "B": "The conclusion is about what the members meant, not about whether the grant was fair.",
+     "C": "How the readers scored has no bearing on what the council meant to do.",
+     "D": "The argument draws no conclusion about the readers.",
+     "E": "One vote against would not change what the council as a whole meant."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-college-departments",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.flaw",
+   "subtype": "numbers",
+   "skills": [
+    "groups within groups"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Each applicant to Norrland College applies to one of its five departments. Last year, in every one of the departments, a larger share of the women who applied was admitted than of the men who applied. It follows that, of all those who applied to the college last year, a larger share of the women than of the men was admitted.\n\nThe reasoning in the argument is flawed because it overlooks the possibility that",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the women who applied were on the whole better prepared than the men who applied"
+    },
+    {
+     "id": "B",
+     "text": "women applied mostly to the departments that admit the smallest share of their applicants"
+    },
+    {
+     "id": "C",
+     "text": "far more men than women applied to the college as a whole"
+    },
+    {
+     "id": "D",
+     "text": "one department admitted women and men at almost the same rate"
+    },
+    {
+     "id": "E",
+     "text": "men applied mostly to the departments that admit the smallest share of their applicants"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The overall share depends on where people applied as well as on how they did there.",
+    "trap": "Choice E has the right idea about hard departments but gives them to the wrong group.",
+    "full": "Suppose that a hard department admits 10 percent of the men and 12 percent of the women, and an easy one admits 80 percent of the men and 85 percent of the women. If nearly all of the women apply to the hard one and nearly all of the men to the easy one, a far larger share of the men gets in overall. Better in every part does not mean better in total.",
+    "per_choice": {
+     "A": "This might explain why women did better. It does not suggest that they did not.",
+     "B": "Women could do better in each department and still do worse overall, if most of them applied where few get in.",
+     "C": "The conclusion compares shares. Unequal numbers matter only if they are spread unevenly over the departments.",
+     "D": "We are told that women did at least a little better there too, and the conclusion can stand.",
+     "E": "That would push the men's overall share down, which only helps the conclusion."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-kiln-glaze",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.flaw",
+   "subtype": "conditional",
+   "skills": [
+    "needed is not enough"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Potter: An ash glaze comes out clear only if the kiln stays above 1,200 degrees for a full hour. The gauge shows that yesterday's firing stayed above 1,250 degrees for nearly two hours. So when I open the kiln, the ash glaze on these bowls will be clear.\n\nThe potter's reasoning is flawed in that it",
+   "choices": [
+    {
+     "id": "A",
+     "text": "draws a conclusion about every bowl from what was seen in only some of them"
+    },
+    {
+     "id": "B",
+     "text": "takes for granted that a hotter firing gives a better glaze than a cooler one"
+    },
+    {
+     "id": "C",
+     "text": "presumes that the gauge has never given a wrong reading"
+    },
+    {
+     "id": "D",
+     "text": "treats something that guarantees a result as if the result could not come about without it"
+    },
+    {
+     "id": "E",
+     "text": "treats something that must happen for a result as if it guaranteed the result"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "\"Only if\" gives a requirement, and the potter uses it as a guarantee.",
+    "trap": "Choice D names the reverse mistake, treating a guarantee as a requirement.",
+    "full": "The rule says: clear glaze needs an hour above 1,200 degrees. It does not say that an hour above 1,200 degrees gives a clear glaze. The glaze could still fail for another reason, such as a bad mix or a fast cooling.",
+    "per_choice": {
+     "A": "The potter has not looked at any of the bowls yet.",
+     "B": "The potter compares the heat with a minimum, not hotter firings with cooler ones.",
+     "C": "The potter needs one reading to be right, not every reading the gauge ever gave.",
+     "D": "This is the same mix-up backwards. The potter starts from a requirement, not a guarantee.",
+     "E": "\"Only if\" makes the heat a requirement. Meeting one requirement does not promise a clear glaze."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-lantern-street",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.flaw",
+   "subtype": "false_choice",
+   "skills": [
+    "a false choice"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Council member: Lantern Street has had eleven crashes this year. The people who live there do not want it closed to cars. But we cannot leave the street just as it is and wait for a twelfth crash. So the council must close Lantern Street to cars, whatever the residents say.\n\nThe council member's reasoning is flawed because it",
+   "choices": [
+    {
+     "id": "A",
+     "text": "assumes that Lantern Street has more crashes than any other street in town"
+    },
+    {
+     "id": "B",
+     "text": "assumes that no one but the residents drives on Lantern Street"
+    },
+    {
+     "id": "C",
+     "text": "rejects the residents' view because they have something to gain from it"
+    },
+    {
+     "id": "D",
+     "text": "infers that closing the street would be popular from the claim that it is needed"
+    },
+    {
+     "id": "E",
+     "text": "ignores ways of making the street safer that would not close it"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Only two options are considered, and there are others.",
+    "trap": "Choice C notices that the residents are brushed aside, but the council member never says why they hold their view.",
+    "full": "The argument rules out doing nothing and jumps to closing the street. That works only if those are the only two choices. Speed bumps, a crossing or a traffic light are all left out.",
+    "per_choice": {
+     "A": "The council member says eleven crashes are too many, not that they are the most.",
+     "B": "The argument does not depend on who drives there.",
+     "C": "The council member never questions the residents' motives.",
+     "D": "The council member admits that the residents do not want it.",
+     "E": "A lower speed limit, a crossing or speed bumps would be neither \"leave it\" nor \"close it\"."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-mountain-water",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.flaw",
+   "subtype": "conditional",
+   "skills": [
+    "turning a share around"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Every climber who fell ill on Mount Sorrel last summer had turned down the extra water that the guides offer at the last hut. Clearly, then, most climbers who turn down the extra water at the last hut fall ill.\n\nThe argument is most vulnerable to criticism on the grounds that it",
+   "choices": [
+    {
+     "id": "A",
+     "text": "infers that a thing will happen to most members of a group from the fact that it could happen to any of them"
+    },
+    {
+     "id": "B",
+     "text": "infers that climbers who accept the extra water do not fall ill from the fact that most who turn it down do"
+    },
+    {
+     "id": "C",
+     "text": "infers that climbers had no need of the extra water from the fact that they turned it down when it was offered"
+    },
+    {
+     "id": "D",
+     "text": "infers what share of a first group belongs to a second from what share of the second belongs to the first"
+    },
+    {
+     "id": "E",
+     "text": "infers that one thing brings about another from the fact that the first came before the second"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "\"All of the ill turned it down\" is not \"most who turned it down fell ill\".",
+    "trap": "Choice E names a well-known mistake, but this argument makes no claim about causes.",
+    "full": "Suppose that 200 climbers turned down the water, and that only 5 climbers fell ill, all of them among those 200. Then every ill climber had turned it down, just as the argument says, yet only a few of those who turned it down fell ill. The argument looks at the ill and draws a conclusion about a different group.",
+    "per_choice": {
+     "A": "The evidence is about what did happen, not what could.",
+     "B": "This starts from the argument's conclusion. The argument draws nothing about climbers who accept.",
+     "C": "The argument never says whether they needed it.",
+     "D": "All of the ill had turned down water. That does not say what share of those who turned it down fell ill.",
+     "E": "The conclusion says how often the two go together. It does not say that one causes the other."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-okafor-essay",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.flaw",
+   "subtype": "false_choice",
+   "skills": [
+    "not all is not none"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The rules of the Fenwick Prize give the prize to any essay that impresses every one of the judges. Okafor's essay did not win the prize. We must conclude that it left the judges unimpressed, and that our own reviewer, who thought it was superb, is badly out of step with them.\n\nThe reasoning in the argument is most vulnerable to criticism on the grounds that it",
+   "choices": [
+    {
+     "id": "A",
+     "text": "treats what is true of the judges as a group as if it had to be true of each judge alone"
+    },
+    {
+     "id": "B",
+     "text": "treats the judges' opinion of the essay as more reliable than the reviewer's without giving a reason"
+    },
+    {
+     "id": "C",
+     "text": "treats the fact that an essay did not win a prize as proof that it did not deserve to win"
+    },
+    {
+     "id": "D",
+     "text": "treats a reason to think that a view was not shared by all of a group as a reason to think that it was held by few or none of them"
+    },
+    {
+     "id": "E",
+     "text": "treats something that is enough for winning the prize as if the prize could not be won without it"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "\"Did not impress every judge\" is not the same as \"impressed none of them\".",
+    "trap": "Choice E looks right because the argument starts from a rule, but the step from the rule is sound.",
+    "full": "If every judge had been impressed, the essay would have won. It did not win, so at least one judge was not impressed. The argument jumps from there to \"the judges were unimpressed\". Perhaps all but one of them agreed with the reviewer.",
+    "per_choice": {
+     "A": "The argument goes wrong earlier, when it moves from \"not every judge\" to \"the judges in general\".",
+     "B": "It says that the reviewer differs from the judges, not that the judges are right.",
+     "C": "The argument never says what the essay deserved.",
+     "D": "Losing shows that at least one judge was not impressed. The rest may have loved the essay.",
+     "E": "The argument uses the rule correctly up to here: no prize means that not every judge was impressed."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-pump-or-valve",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.flaw",
+   "subtype": "conditional",
+   "skills": [
+    "a sign with more than one cause"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Whenever the pump or the valve of the Aldane fountain fails, the alarm in the park office sounds. The alarm sounded last night. The valve is new, and tests show that it has not failed. So it must be the pump that failed.\n\nThe reasoning in the argument is flawed because the argument",
+   "choices": [
+    {
+     "id": "A",
+     "text": "fails to consider that the alarm may sound when neither the pump nor the valve has failed"
+    },
+    {
+     "id": "B",
+     "text": "takes for granted that a part that is new is less likely to fail than a part that is old"
+    },
+    {
+     "id": "C",
+     "text": "fails to consider that the pump and the valve may both have failed on the same night"
+    },
+    {
+     "id": "D",
+     "text": "fails to consider that the pump may fail without causing the alarm to sound"
+    },
+    {
+     "id": "E",
+     "text": "takes for granted that the alarm sounds whenever one of the two parts has failed"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "\"Whenever one fails, the alarm sounds\" does not mean \"whenever the alarm sounds, one has failed\".",
+    "trap": "Choice E is something that the argument relies on, but it is given, not taken for granted.",
+    "full": "The argument treats the alarm as proof that the pump or the valve failed, and then rules out the valve. But the rule runs only from a failure to the alarm. A power cut or a loose wire might set it off too. In that case neither part needs to have failed.",
+    "per_choice": {
+     "A": "The rule says what sets the alarm off. It does not say that nothing else does.",
+     "B": "The valve is ruled out by tests, not by its age.",
+     "C": "Tests show that the valve has not failed.",
+     "D": "The rule says that the alarm sounds whenever the pump fails.",
+     "E": "This is stated as a fact, so the argument is allowed to use it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-shell-lime",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.flaw",
+   "subtype": "no_evidence",
+   "skills": [
+    "a weak case is not a false claim"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Dovrik argues that the Penn Head lighthouse is older than the harbor wall beside it. His only evidence is that the lighthouse mortar contains shell lime, which he says local builders gave up before the wall was begun in 1782. But account books show that local builders were still buying shell lime in 1840. So Dovrik is mistaken: the lighthouse is no older than the wall.\n\nThe reasoning in the argument is flawed because the argument",
+   "choices": [
+    {
+     "id": "A",
+     "text": "assumes from the start that the lighthouse was built after 1840"
+    },
+    {
+     "id": "B",
+     "text": "criticizes the person who made a claim and ignores the evidence he gave"
+    },
+    {
+     "id": "C",
+     "text": "takes for granted that no building contains materials older than the building itself"
+    },
+    {
+     "id": "D",
+     "text": "treats the failure of the evidence for a claim as if it showed that the claim is false"
+    },
+    {
+     "id": "E",
+     "text": "infers that the wall contains shell lime from the fact that the lighthouse contains it"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Showing that Dovrik's proof fails does not show that he is wrong.",
+    "trap": "Choice A seems close because of the date 1840, but the argument uses it only to show that builders still bought shell lime then.",
+    "full": "The account books show that shell lime does not date the lighthouse to before 1782. That leaves its age open. The argument goes further and says that the lighthouse is no older than the wall, with nothing to support it.",
+    "per_choice": {
+     "A": "The argument never gives the lighthouse a date after 1840.",
+     "B": "The argument goes straight at Dovrik's evidence.",
+     "C": "The dispute is about when a material went out of use, not how old it was when used.",
+     "D": "The account books ruin Dovrik's evidence. The lighthouse could still be older.",
+     "E": "Nothing is said about what the wall is made of."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-significant-shoe",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.flaw",
+   "subtype": "equivocation",
+   "skills": [
+    "a word that shifts meaning"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Advertisement: In a trial with eight thousand runners, the Corvid shoe improved race times by a statistically significant amount. And any runner would gladly pay a little more for a shoe that brings a significant improvement in race times. So any runner should gladly pay a little more for the Corvid.\n\nThe reasoning in the advertisement is questionable in that it",
+   "choices": [
+    {
+     "id": "A",
+     "text": "treats a shoe that improves race times as if it must also be better than others in every other way"
+    },
+    {
+     "id": "B",
+     "text": "treats what was found in a few of the runners in the trial as if it had been found in most of them"
+    },
+    {
+     "id": "C",
+     "text": "treats a result reported by the maker of a shoe as if it came from someone with nothing to gain"
+    },
+    {
+     "id": "D",
+     "text": "treats what runners would pay for a shoe as if it showed how much the shoe improves race times"
+    },
+    {
+     "id": "E",
+     "text": "treats an improvement that is probably not due to chance as if it must be large enough to matter"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "\"Significant\" changes its meaning between the first sentence and the second.",
+    "trap": "Choice C is a fair worry about any advertisement, but nothing here says who reported the result.",
+    "full": "With eight thousand runners, an improvement of half a second can be statistically significant. That only means that luck alone would seldom produce it. The second sentence is about an improvement big enough to pay for. The conclusion follows only if \"significant\" means the same thing both times.",
+    "per_choice": {
+     "A": "The advertisement claims only that the better times are worth a little more money.",
+     "B": "The result comes from the whole trial, not from a few runners picked out of it.",
+     "C": "We are not told who reported the result, and the argument does not lean on who did.",
+     "D": "The argument goes the other way, from the improvement to the price.",
+     "E": "\"Statistically significant\" is about how unlikely a result would be by luck alone. It says nothing about size."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-whistling-miners",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.flaw",
+   "subtype": "ad_hominem",
+   "skills": [
+    "where a belief came from"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Miners in Orrel have long believed that whistling underground brings on rockfalls. A historian has now shown that the belief took hold because it kept the miners quiet, which let them hear when the rock was starting to crack. So the belief is owed to its usefulness, and not to any evidence that whistling brings on rockfalls. We can conclude that whistling underground does not bring on rockfalls.\n\nThe argument is flawed in that it",
+   "choices": [
+    {
+     "id": "A",
+     "text": "takes the lack of evidence for a belief among miners to show that they do not really hold it"
+    },
+    {
+     "id": "B",
+     "text": "takes what one historian says about the past as settling what miners believe today"
+    },
+    {
+     "id": "C",
+     "text": "takes a consequence of people's holding a belief to be what caused them to hold it"
+    },
+    {
+     "id": "D",
+     "text": "takes the usefulness of a belief as evidence that the belief is true"
+    },
+    {
+     "id": "E",
+     "text": "takes an account of why people came to hold a belief as settling whether the belief is true"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Why people believe something and whether it is so are different questions.",
+    "trap": "Choice D mentions both usefulness and truth, but the argument uses usefulness against the belief, not for it.",
+    "full": "The historian explains how the belief arose: it was handy. That may show that the belief did not rest on evidence. It does not show that the belief is wrong. To conclude that whistling does not bring on rockfalls, we would need evidence about whistling and rock.",
+    "per_choice": {
+     "A": "The argument grants that the miners believe it.",
+     "B": "The conclusion is about whistling and rockfalls, not about what miners believe today.",
+     "C": "The historian has shown that the usefulness was the cause, and the argument may rely on that.",
+     "D": "This is the opposite mistake. The argument concludes that the belief is false.",
+     "E": "A belief can start for reasons that have nothing to do with evidence and still turn out to be right."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-cooperative-fine",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.necessary_assumption",
+   "subtype": "defend",
+   "skills": [
+    "costs that are not money"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The fishing cooperative fines any boat that lands more than its share of the catch. But the fine for each extra ton is less than the profit on a ton, as every crew knows. A crew therefore always makes more money by landing extra fish and paying the fine. So the fine does nothing to keep any boat within its share.\n\nWhich one of the following is an assumption required by the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Crews that land more than their share always pay the fines that they owe."
+    },
+    {
+     "id": "B",
+     "text": "No crew stays within its share because of some cost of being fined other than the money."
+    },
+    {
+     "id": "C",
+     "text": "Every boat in the cooperative lands more than its share of the catch."
+    },
+    {
+     "id": "D",
+     "text": "A fine larger than the profit on a ton would keep every boat within its share."
+    },
+    {
+     "id": "E",
+     "text": "The cooperative could raise the fine without causing any boat to leave it."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "\"It costs less than it earns\" shows only that a crew still comes out ahead in money.",
+    "trap": "Choice C is tempting because the fine is said to be useless, but boats could hold back for reasons other than the fine.",
+    "full": "The evidence is about money alone. The conclusion is that the fine does nothing at all. A crew might hold back because a fine is announced in the harbor and costs them respect. The argument has to assume that no crew is moved that way.",
+    "per_choice": {
+     "A": "If some never pay, the fine is weaker still, which only helps the argument.",
+     "B": "If one crew holds back out of shame at being fined, then the fine does keep a boat within its share.",
+     "C": "Some boats may stay within their share for reasons that have nothing to do with the fine.",
+     "D": "The argument says that this fine fails. It does not have to say what would work.",
+     "E": "Whether the fine could be raised is a separate question."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-dock-line-trams",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.necessary_assumption",
+   "subtype": "link",
+   "skills": [
+    "the real limit"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The new streetcars on the Dock line have twice as many doors as the old ones, which cuts in half the time that streetcars spend at stops. With the new streetcars, then, the line will be able to run more streetcars each hour than it does now.\n\nWhich one of the following is an assumption that the argument requires?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "More people will ride the Dock line once its streetcars come more often."
+    },
+    {
+     "id": "B",
+     "text": "The time that streetcars spend at stops is part of what limits how many can run each hour."
+    },
+    {
+     "id": "C",
+     "text": "The new streetcars travel faster between stops than the old ones did."
+    },
+    {
+     "id": "D",
+     "text": "Passengers on the old streetcars often complained about how long the stops took."
+    },
+    {
+     "id": "E",
+     "text": "The new streetcars have room for at least as many passengers as the old streetcars that they will replace."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Shorter stops help only if stops are part of what limits the line.",
+    "trap": "Choice C would help, but the argument needs only the time saved at stops.",
+    "full": "Suppose the choice is false: something else, such as the signals, fully fixes how many streetcars can run. Then halving the time at stops changes nothing, and the conclusion fails. So the argument needs this to be true.",
+    "per_choice": {
+     "A": "The conclusion is about what the line will be able to run, not who will ride.",
+     "B": "If signals or a single-track bridge set the limit, faster stops would add no streetcars.",
+     "C": "If they go at the same speed, shorter stops could still make room for more streetcars.",
+     "D": "Complaints have no bearing on how many streetcars can run.",
+     "E": "The conclusion is about how many streetcars run, not how many people they carry."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-marlowe-cookbook",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.necessary_assumption",
+   "subtype": "defend",
+   "skills": [
+    "another way to know"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The recipes in the unsigned Marlowe cookbook all give oven heat in degrees. Yet household ovens had no way of showing their heat in degrees until about 1915. Before then, home cooks judged it by hand. The cookbook therefore cannot have been written before about 1915.\n\nWhich one of the following is an assumption required by the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "People who cooked from the book had ovens that showed their heat in degrees."
+    },
+    {
+     "id": "B",
+     "text": "The author wrote the cookbook soon after household ovens began to show their heat in degrees."
+    },
+    {
+     "id": "C",
+     "text": "The author had no other way before about 1915 to tell an oven's heat in degrees."
+    },
+    {
+     "id": "D",
+     "text": "No other cookbook written at about the same time gives oven heat in degrees."
+    },
+    {
+     "id": "E",
+     "text": "Judging an oven's heat by hand is less exact than reading it in degrees."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "No degrees on household ovens is not the same as no degrees anywhere.",
+    "trap": "Choice A moves from the writer to the readers, and the argument can do without it.",
+    "full": "The argument goes from \"household ovens did not show degrees\" to \"the author could not have written in degrees\". That skips other sources, such as a baker's oven or a loose thermometer. If the author had one of those before 1915, the date no longer follows.",
+    "per_choice": {
+     "A": "The argument rests on what the author could know. A writer can give degrees that some readers cannot use.",
+     "B": "The conclusion only says \"not before\". It could have been written much later.",
+     "C": "If the author had a bakery oven or a separate thermometer, the degrees prove nothing about the date.",
+     "D": "The argument does not need the book to be the only one.",
+     "E": "Which method is more exact does not affect when the book was written."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-ness-seed-vault",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.necessary_assumption",
+   "subtype": "defend",
+   "skills": [
+    "the condition that was dropped"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Seeds that are kept dry and below minus 18 degrees stay alive for decades. The vault at Ness is dug into ground so cold that the air inside stays below minus 18 even with the power off. The seeds in the vault would therefore stay alive for decades even if the vault were abandoned.\n\nThe argument requires assuming which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The vault is likely to be abandoned within the next few decades."
+    },
+    {
+     "id": "B",
+     "text": "Seeds kept above minus 18 degrees die within a few years."
+    },
+    {
+     "id": "C",
+     "text": "The seeds in the vault were gathered from plants that grow only in very cold places."
+    },
+    {
+     "id": "D",
+     "text": "The seeds in the vault would stay dry even if the vault were abandoned."
+    },
+    {
+     "id": "E",
+     "text": "No other vault could keep its seeds alive with its power off."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The rule has two conditions, dry and cold, and the argument checks only one.",
+    "trap": "Choice B flips the rule around, and the argument never needs that version.",
+    "full": "Seeds last for decades if they are both dry and below minus 18. The second sentence takes care of the cold. Nothing says that an abandoned vault stays dry. If water got in, the first sentence would no longer apply.",
+    "per_choice": {
+     "A": "The argument says what would happen if it were abandoned, not that it will be.",
+     "B": "What happens to warmer seeds does not affect these.",
+     "C": "The rule covers seeds in general.",
+     "D": "The rule asks for dry and cold. The argument shows only cold.",
+     "E": "The argument does not claim that Ness is the only one."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-promise-to-the-dead",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.necessary_assumption",
+   "subtype": "link",
+   "skills": [
+    "harm and wrong"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Breaking a promise to a person who has since died cannot spoil that person's plans, cause that person pain, or take away anything that he or she could have enjoyed. So it does that person no harm. It follows that whoever breaks a promise to a person now dead does that person no wrong.\n\nThe argument requires the assumption that",
+   "choices": [
+    {
+     "id": "A",
+     "text": "anyone who harms another person thereby wrongs that person"
+    },
+    {
+     "id": "B",
+     "text": "breaking a promise to a person now dead harms no one who is still living"
+    },
+    {
+     "id": "C",
+     "text": "a person who has died cannot be wronged without being harmed"
+    },
+    {
+     "id": "D",
+     "text": "a promise to a living person should never be broken"
+    },
+    {
+     "id": "E",
+     "text": "a person who makes a promise to someone who is dying rarely means to keep it"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The argument shows \"no harm\" and concludes \"no wrong\", so it must tie the two together.",
+    "trap": "Choice A links the same two ideas in the wrong direction.",
+    "full": "The first two sentences reach \"no harm\". The last one says \"no wrong\". Someone could reply that a broken promise wrongs a person even when it does no harm. The argument has to rule that out, at least for the dead.",
+    "per_choice": {
+     "A": "This runs the other way, from harm to wrong. The argument goes from no harm to no wrong.",
+     "B": "The conclusion is only about whether the dead person is wronged.",
+     "C": "If the dead could be wronged without being harmed, \"no harm\" would not lead to \"no wrong\".",
+     "D": "Promises to the living are not at issue.",
+     "E": "What people mean when they promise does not affect the argument."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-sarn-buyers",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.necessary_assumption",
+   "subtype": "defend",
+   "skills": [
+    "what moved the average"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In Sarn, the average age of people buying their first home has risen since 2000 from 29 to 35. Among buyers who had married before they bought, the average time between marrying and buying has stayed the same. So buyers of first homes who had already married must, on average, have married later in life than such buyers did in 2000.\n\nWhich one of the following is an assumption on which the argument depends?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "People in Sarn who never marry are no older than other people when they buy a first home."
+    },
+    {
+     "id": "B",
+     "text": "People in Sarn who marry later in life do not wait longer than others to buy a first home."
+    },
+    {
+     "id": "C",
+     "text": "The rise in the average age is not due only to buyers who had not married before they bought."
+    },
+    {
+     "id": "D",
+     "text": "Most people in Sarn who buy a first home have married before they do so."
+    },
+    {
+     "id": "E",
+     "text": "The rise in the average age is not due only to an increase in the price of homes."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The average is for all buyers, and the conclusion is about only some of them.",
+    "trap": "Choice D would make the married buyers matter more, but the argument needs them to have changed, not to be the majority.",
+    "full": "For married buyers, age at marriage is age at buying minus the wait. The wait has not changed, so they married later only if they are now older when they buy. The figures show only that buyers as a whole are older. If all of the change came from buyers who had not married, the conclusion would fail.",
+    "per_choice": {
+     "A": "They could be older or younger. What matters is whether they explain all of the change.",
+     "B": "We are told that the average wait has not changed. The argument needs nothing more about who waits longer.",
+     "C": "If the married buyers were no older than before, and only the unmarried ones were, the married ones did not marry later.",
+     "D": "Even if they are a small share of buyers, they could still have married later than before.",
+     "E": "Prices could be why people buy later, and the conclusion could still be true."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-varn-salmon",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.necessary_assumption",
+   "subtype": "defend",
+   "skills": [
+    "presence is not success"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Since the Varn dam was taken down, counters have recorded adult salmon swimming upstream past the place where it stood, for the first time in sixty years. Adult salmon stop feeding once they leave the sea, so they are not going upstream for food. Salmon must therefore be spawning again in the river above the old dam.\n\nWhich one of the following is an assumption required by the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No salmon ever spawned in the river above the old dam in the years before the dam was built."
+    },
+    {
+     "id": "B",
+     "text": "The old dam was the only thing on the river that ever slowed the salmon down."
+    },
+    {
+     "id": "C",
+     "text": "More salmon now spawn above the old dam than spawn below it."
+    },
+    {
+     "id": "D",
+     "text": "At least some salmon that pass the old dam live to reach a place where they can spawn."
+    },
+    {
+     "id": "E",
+     "text": "The salmon that pass the old dam were hatched in the river above it."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Swimming past the dam is not the same as spawning above it.",
+    "trap": "Choice B is too strong: other obstacles are fine as long as some salmon get past them.",
+    "full": "The evidence is that adults pass the old dam and are not looking for food. The conclusion is that they spawn. Between the two lies the rest of the trip. If none of them lives to reach a spawning place, the conclusion fails, so the argument needs at least some to make it.",
+    "per_choice": {
+     "A": "\"Again\" suggests that they did. The argument does not need this, and it even pulls the other way.",
+     "B": "Salmon can be slowed and still get through.",
+     "C": "The conclusion is only that some spawn above it.",
+     "D": "If every one of them died first, there would be salmon passing but none spawning.",
+     "E": "Where they were hatched does not matter to whether they spawn there now."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-water-price",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.necessary_assumption",
+   "subtype": "defend",
+   "skills": [
+    "has anyone been left out?"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A higher price for water will not lead the farms around Aldmoor to use less, because contracts fix the price that they pay until 2035. Households do not have such contracts, but they use only a tenth of the water that the town supplies. So before 2035, a higher price cannot cut the use of the town's water by more than a tenth.\n\nWhich one of the following is an assumption on which the argument depends?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The farms around Aldmoor would use less water if the price that they pay were to rise."
+    },
+    {
+     "id": "B",
+     "text": "Households would not cut their use by as much as a tenth if the price rose."
+    },
+    {
+     "id": "C",
+     "text": "The farms around Aldmoor pay a lower price for their water than households do."
+    },
+    {
+     "id": "D",
+     "text": "Households would cut their use by more than farms would even if farms had no contracts."
+    },
+    {
+     "id": "E",
+     "text": "Users other than farms and households would not cut back by enough to bring the total cut above a tenth."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "The argument counts farms and households and then stops counting.",
+    "trap": "Choice B has the right number in it, but it is a tenth of what households use, not a tenth of the total.",
+    "full": "Farms have no reason to cut back, and households could save a tenth of the total at the very most. That caps the saving only if no one else would cut back by much. Hotels, factories or schools might use a lot of water and pay the higher price. The argument assumes that they would not make a big difference.",
+    "per_choice": {
+     "A": "Their price will not rise, so what they would do if it did does not matter.",
+     "B": "Even if they stopped using water altogether, the cut would not be more than a tenth.",
+     "C": "The argument needs their price to be fixed, not low.",
+     "D": "Farms do have contracts, so the comparison does not matter.",
+     "E": "If factories used a third of the water and could cut back a great deal, the total could fall by more than a tenth."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-zoo-visits",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.necessary_assumption",
+   "subtype": "defend",
+   "skills": [
+    "an average of two groups"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Since entry to the Brill zoo was made free, the people who used to pay have made as many visits as ever, and people who would never have paid have made just as many again. The average visit used to last three hours, and now it lasts two. So the visits of those who come only because the zoo is free must last about one hour on average.\n\nThe argument depends on assuming which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The visits of those who used to pay last about as long on average as they did before."
+    },
+    {
+     "id": "B",
+     "text": "Those who used to pay come to the zoo about as often as those who come only because it is free."
+    },
+    {
+     "id": "C",
+     "text": "Those who used to pay make up more than half of the people who visit the zoo in a year."
+    },
+    {
+     "id": "D",
+     "text": "None of those who come only because the zoo is free have ever stayed for three hours."
+    },
+    {
+     "id": "E",
+     "text": "Most of those who come only because the zoo is free live closer to it than those who used to pay."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The average can fall because short visits were added or because the old visits got shorter.",
+    "trap": "Choice D fits the picture of short free visits, but one long visit would not upset an average.",
+    "full": "With two groups of the same size, an average of two hours gives the new group one hour only if the old group still stays for three. People who no longer pay might feel less need to make a day of it. If the old visitors now stay for two hours, so do the new ones, and the conclusion is wrong.",
+    "per_choice": {
+     "A": "Two equal groups that average two hours can be three and one, but also two and two.",
+     "B": "The argument already tells us that there are equal numbers of the two.",
+     "C": "The argument is about visits, and we are told that the two groups make equal numbers of those.",
+     "D": "The conclusion is about an average. A few of them could stay all day.",
+     "E": "This might explain short visits, but the argument does not need a reason for them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-blue-harbor",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.sufficient_assumption",
+   "subtype": "if_then",
+   "skills": [
+    "ruling out one of two routes"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Every work that the Lindqvist Museum displays has been approved by its curator or by its board. The board approves only works that were given by a member of the museum. The painting \"Blue Harbor\" was not given by a member. So if the museum displays \"Blue Harbor\", the painting has been examined for damage.\n\nThe conclusion of the argument follows logically if which one of the following is assumed?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\"Blue Harbor\" has been approved by the curator and not by the board."
+    },
+    {
+     "id": "B",
+     "text": "The board approves only works that have been examined for damage."
+    },
+    {
+     "id": "C",
+     "text": "The curator approves only works that have been examined for damage."
+    },
+    {
+     "id": "D",
+     "text": "The curator approves every work that has been examined for damage."
+    },
+    {
+     "id": "E",
+     "text": "Every work that was given by a member of the museum has been examined for damage."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Rule out the board, and then link the curator's approval to being examined.",
+    "trap": "Choice D joins the right two things in the wrong direction.",
+    "full": "If the painting is on display, the curator or the board approved it. The board approves only gifts from members, and this was not one. So the curator did. To get from there to \"examined for damage\", we need the rule that the curator approves nothing that has not been examined.",
+    "per_choice": {
+     "A": "This names who approved it but does not say that it was examined.",
+     "B": "The board cannot have approved this painting, so its habits do not matter.",
+     "C": "It was not given by a member, so if it is displayed the curator approved it, and so it has been examined.",
+     "D": "This runs from examined to approved. We need approved to examined.",
+     "E": "\"Blue Harbor\" was not given by a member, so this says nothing about it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-charity-and-guilt",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.sufficient_assumption",
+   "subtype": "new_idea",
+   "skills": [
+    "finding the missing link"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An act is generous only if it is done for the sake of someone else. Nothing that is done in order to ease one's own guilt is done for the sake of someone else. So much of what is praised as charity is not generous.\n\nThe conclusion of the argument follows logically if which one of the following is assumed?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most of what is done for the sake of someone else is praised as charity."
+    },
+    {
+     "id": "B",
+     "text": "Much of what is praised as charity is done in order to ease the giver's own guilt."
+    },
+    {
+     "id": "C",
+     "text": "People who feel no guilt seldom do anything that is praised as charity."
+    },
+    {
+     "id": "D",
+     "text": "Whatever is done for the sake of someone else is generous."
+    },
+    {
+     "id": "E",
+     "text": "Much of what is praised as charity does little good for the people who are meant to receive it."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Connect \"praised as charity\" to \"done to ease one's own guilt\".",
+    "trap": "Choice C links charity to feeling guilt, but not to giving in order to ease it.",
+    "full": "The two rules combine: an act done to ease guilt is not generous. Charity appears only in the conclusion. If much of it is done to ease guilt, then much of it is not generous.",
+    "per_choice": {
+     "A": "This leaves open whether any charity is done for another reason.",
+     "B": "Those acts are not done for someone else, so they are not generous.",
+     "C": "Givers might feel guilt and still act for someone else's sake.",
+     "D": "This says what makes an act generous. It cannot show that any act of charity is not.",
+     "E": "The test here is why the act is done, not how much good it does."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-comet-poems",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.sufficient_assumption",
+   "subtype": "new_idea",
+   "skills": [
+    "from \"some\" to one person"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The notebook found at Harl holds poems by several poets, and some of the poems describe the great comet. Each poem that describes the comet was written by someone who had seen it. So at least some of the poems in the notebook are by Keld.\n\nThe conclusion of the argument follows logically if which one of the following is assumed?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "None of the poets whose work is in the notebook wrote more poems about the comet than Keld did."
+    },
+    {
+     "id": "B",
+     "text": "None of the poets whose work is in the notebook, except for Keld, had seen the comet."
+    },
+    {
+     "id": "C",
+     "text": "None of the poems in the notebook that do not describe the comet are by Keld."
+    },
+    {
+     "id": "D",
+     "text": "None of the poems that Keld is known to have written fail to describe the comet."
+    },
+    {
+     "id": "E",
+     "text": "None of the people who lived in Harl at the time, except for Keld, had seen the comet."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The comet poems must be by someone in the notebook who saw the comet, so show that Keld is the only one.",
+    "trap": "Choice E narrows it down to one person in Harl, but nothing says that the poets lived there.",
+    "full": "Some poems in the notebook describe the comet, and their authors had all seen it. So at least one poet in the notebook had seen the comet. If Keld was the only such poet, those poems are his. The other choices leave room for a different author.",
+    "per_choice": {
+     "A": "Keld could have written comet poems that are not in the notebook, and others could have written these.",
+     "B": "The comet poems are by a poet in the notebook who had seen it. That leaves only Keld.",
+     "C": "This says what Keld did not write. The comet poems could still be by someone else.",
+     "D": "This tells us about Keld's poems. It does not say that any of them are in the notebook.",
+     "E": "The poets in the notebook might have lived somewhere else."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-dorn-apology",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.sufficient_assumption",
+   "subtype": "if_then",
+   "skills": [
+    "belief and what someone would do"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An apology is sincere only if the person who makes it believes that what he or she did was wrong. Dorn apologized to Vale for missing the meeting. But if he had the chance, Dorn would do the same thing again. So his apology was not sincere.\n\nThe conclusion of the argument follows logically if which one of the following is assumed?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Vale does not believe that Dorn's apology was sincere."
+    },
+    {
+     "id": "B",
+     "text": "Dorn did nothing wrong when he missed the meeting."
+    },
+    {
+     "id": "C",
+     "text": "No one who believes that what he or she did was wrong makes an apology that is not sincere."
+    },
+    {
+     "id": "D",
+     "text": "No one who would not do the same thing again believes that it was right to do it."
+    },
+    {
+     "id": "E",
+     "text": "No one who would do the same thing again believes that it was wrong to do it."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Get from \"would do it again\" to \"does not believe that it was wrong\".",
+    "trap": "Choice B is about whether the act was wrong, when what counts is whether Dorn believes that it was.",
+    "full": "The first sentence makes one belief necessary for a sincere apology. To show that Dorn's was not sincere, we must show that he lacks the belief. All we know about him is that he would do the same again. The right choice says that no such person has the belief.",
+    "per_choice": {
+     "A": "What Vale believes does not settle whether it was sincere.",
+     "B": "The test is what Dorn believes, not what is so. He could be wrong about it.",
+     "C": "This says when an apology is sincere. We need to show that one is not.",
+     "D": "This is about people who would act differently next time, and Dorn is not one of them.",
+     "E": "Dorn would do it again, so he does not believe that it was wrong, so the apology is not sincere."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-halden-chess-dues",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.sufficient_assumption",
+   "subtype": "if_then",
+   "skills": [
+    "chains of \"only\" and \"every\""
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the Halden Chess Club, only members who have won a tournament may vote on the rules. Every member who may vote on the rules is exempt from dues. Ilse, who is a member of the club, is not exempt from dues. So Ilse has not won a tournament.\n\nThe conclusion of the argument can be properly drawn if which one of the following is assumed?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Every member who is exempt from dues may vote on the rules."
+    },
+    {
+     "id": "B",
+     "text": "Some members who have won a tournament may not vote on the rules."
+    },
+    {
+     "id": "C",
+     "text": "Ilse may not vote on the rules."
+    },
+    {
+     "id": "D",
+     "text": "Every member who has won a tournament is exempt from dues."
+    },
+    {
+     "id": "E",
+     "text": "Only members who have won a tournament are exempt from dues."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "From \"not exempt\" to \"has not won\" needs the rule \"won, so exempt\".",
+    "trap": "Choice E uses \"only\" and so runs the wrong way, from exempt to won.",
+    "full": "From the statements, a voter has won and a voter is exempt. Ilse is not exempt, so she is not a voter. That does not show that she has not won, since winning is needed to vote but may not be enough. If every winner is exempt, though, a member who is not exempt cannot be a winner.",
+    "per_choice": {
+     "A": "From this we learn only that a member who may not vote is not exempt, and we already knew that Ilse is not exempt.",
+     "B": "This leaves room for Ilse to be a winner who cannot vote.",
+     "C": "This already follows from what we are told, and it does not show that she has never won.",
+     "D": "Ilse is not exempt, so by this rule she has not won one.",
+     "E": "This says that exempt members have won. It says nothing about members who are not exempt, such as Ilse."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-harrow-fern",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.sufficient_assumption",
+   "subtype": "if_then",
+   "skills": [
+    "leaving no exceptions"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The Harrow fern soon dies wherever it is exposed to full sun. If the old oaks in Dell Wood are felled, therefore, the Harrow fern will soon die out in Dell Wood.\n\nThe argument's conclusion follows logically if which one of the following is assumed?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "If the old oaks are not felled, the Harrow fern will not die out in Dell Wood."
+    },
+    {
+     "id": "B",
+     "text": "Felling the old oaks would expose every Harrow fern in Dell Wood to full sun."
+    },
+    {
+     "id": "C",
+     "text": "Every plant in Dell Wood that needs shade grows better under oaks than under other trees."
+    },
+    {
+     "id": "D",
+     "text": "Felling the old oaks would expose more of Dell Wood to full sun than any other change would."
+    },
+    {
+     "id": "E",
+     "text": "Harrow ferns grow in Dell Wood only in places where old oaks also grow."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The rule kills ferns in full sun, so every fern must end up in full sun.",
+    "trap": "Choice E puts the ferns near the oaks but does not say that losing the oaks leaves them in full sun.",
+    "full": "The only rule we have is that full sun soon kills the fern. To conclude that the fern dies out in the whole wood, we need all of the ferns to be in full sun after the felling. Anything less leaves room for survivors.",
+    "per_choice": {
+     "A": "This is about what happens if the oaks stay.",
+     "B": "Every fern would be in full sun, and ferns in full sun soon die.",
+     "C": "Growing less well under other trees is not the same as dying out.",
+     "D": "\"More\" is not \"all\". Some ferns could still be in the shade.",
+     "E": "Other trees or a steep bank might still shade those places once the oaks are gone."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-moss-quilt",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.sufficient_assumption",
+   "subtype": "if_then",
+   "skills": [
+    "closing off an \"unless\""
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Cloth that has been dyed with madder does not fade unless it has been washed in salt water. Every piece of cloth in the Moss quilt has faded. So no piece of cloth in the quilt has been dyed with madder.\n\nThe conclusion of the argument follows logically if which one of the following is assumed?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No piece of cloth in the quilt has been washed in salt water."
+    },
+    {
+     "id": "B",
+     "text": "No cloth that has been washed in salt water keeps its color."
+    },
+    {
+     "id": "C",
+     "text": "Some cloth that has been dyed with madder and washed in salt water has not faded."
+    },
+    {
+     "id": "D",
+     "text": "No cloth keeps its color for long unless it has been dyed with madder."
+    },
+    {
+     "id": "E",
+     "text": "Some pieces of cloth in the quilt had faded before the quilt was made."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Madder cloth can fade in one way only, so rule that way out.",
+    "trap": "Choice D suggests that faded cloth is not madder cloth, but it still lets madder cloth fade in salt water.",
+    "full": "The first sentence leaves one way for madder cloth to fade: a wash in salt water. The pieces in the quilt have all faded. If none of them was ever washed in salt water, none of them can be madder cloth. Without that, they could be madder cloth that was washed in the sea.",
+    "per_choice": {
+     "A": "Madder cloth that has not met salt water does not fade, and all of these pieces have faded.",
+     "B": "This says that cloth washed in salt water fades. The faded pieces could still be madder cloth washed in salt water.",
+     "C": "These pieces have faded, so cloth that did not fade tells us nothing about them.",
+     "D": "This explains why other cloth fades. It does not show that these pieces are other cloth.",
+     "E": "When they faded does not show what they were dyed with."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-rook-theater",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.sufficient_assumption",
+   "subtype": "new_idea",
+   "skills": [
+    "joining two groups"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "No play that the Rook Theater staged last year lost money. Several of the plays that it staged last year were by first-time playwrights. So at least some plays that critics disliked did not lose money.\n\nThe conclusion of the argument follows logically if which one of the following is assumed?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Critics disliked every play by a first-time playwright that the Rook staged last year."
+    },
+    {
+     "id": "B",
+     "text": "The only plays that critics disliked last year were by first-time playwrights."
+    },
+    {
+     "id": "C",
+     "text": "Critics liked every play that the Rook staged last year that was not by a first-time playwright."
+    },
+    {
+     "id": "D",
+     "text": "Critics disliked most of the plays by first-time playwrights that were staged in the city last year."
+    },
+    {
+     "id": "E",
+     "text": "Plays that critics dislike are more likely to lose money than plays that critics like."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Tie \"disliked by critics\" to plays that we know did not lose money.",
+    "trap": "Choice D has the right groups, but the disliked plays could all have been at other theaters.",
+    "full": "We know that several first-time plays were staged at the Rook and that none of them lost money. To reach \"some disliked plays did not lose money\", some of those plays need to be among the disliked. The right choice says that they all were.",
+    "per_choice": {
+     "A": "There were several such plays, none lost money, and now all were disliked. That gives the conclusion.",
+     "B": "This limits which plays were disliked. It does not say that any of the Rook's plays were.",
+     "C": "This tells us about the other plays and leaves the first-time playwrights open.",
+     "D": "\"Most\" in the whole city could leave out every one of the Rook's plays.",
+     "E": "A claim about what is likely cannot guarantee that some disliked play did not lose money."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-arden-wells",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.strengthen",
+   "subtype": "clue",
+   "skills": [
+    "which came first?"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the Arden Valley, the villages that have deep wells are also the ones that have the richest farms. Most historians say that the deep wells made the farms rich. Pell says that it was the other way round: only villages whose farms were already rich could pay to have deep wells dug.\n\nWhich one of the following, if true, most supports Pell's view?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "In most of the villages with deep wells, the farms have more water in a dry summer than other farms do."
+    },
+    {
+     "id": "B",
+     "text": "In a few of the villages without deep wells, people tried to dig one and stopped when they reached hard rock."
+    },
+    {
+     "id": "C",
+     "text": "In most of the villages with deep wells, the great barns built by rich farmers were put up soon after the wells."
+    },
+    {
+     "id": "D",
+     "text": "In most of the villages with deep wells, the great barns built by rich farmers are older than the wells."
+    },
+    {
+     "id": "E",
+     "text": "In a few of the villages without deep wells, there are great barns that were built by rich farmers."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "To show which caused which, find out which came first.",
+    "trap": "Choice E shows that wells are not the only way to get rich, but it says nothing about who could pay for one.",
+    "full": "Both sides accept that deep wells and rich farms go together. They disagree about which led to which. A cause has to come first. If the signs of wealth are older than the wells, the wells cannot have been what made the farms rich in the first place.",
+    "per_choice": {
+     "A": "This shows how the wells could have made the farms rich, which helps the other historians.",
+     "B": "This suggests that the kind of rock, not the lack of money, kept them from having deep wells.",
+     "C": "This suggests that the wells came first and the money followed.",
+     "D": "The farms were rich before the wells were there, so the wells did not make them rich.",
+     "E": "Farms can be rich without deep wells, it seems, but that does not show why the other villages have them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-ferry-painting",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.strengthen",
+   "subtype": "clue",
+   "skills": [
+    "what only the first painter would do"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two versions of a painting called \"The Ferry\" have survived, one at Aldby and one at Carrow. They look almost exactly alike. One of them must be a copy of the other, but it is not known which. The art historian Reuss argues that the version at Aldby came first.\n\nWhich one of the following, if true, most strengthens Reuss's argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "X-rays of both versions show that an earlier painting of a different scene lies underneath each of them."
+    },
+    {
+     "id": "B",
+     "text": "X-rays of the version at Aldby show that its boat was first painted farther to the left and then moved."
+    },
+    {
+     "id": "C",
+     "text": "The version at Carrow has more small details in its background than the version at Aldby."
+    },
+    {
+     "id": "D",
+     "text": "The version at Aldby has been repaired and cleaned more often than the version at Carrow."
+    },
+    {
+     "id": "E",
+     "text": "X-rays of the version at Carrow show that its boat was first painted farther to the left and then moved."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Look for traces of someone making up the picture and not just repeating it.",
+    "trap": "Choice E is the right kind of evidence, but it is found in the wrong painting.",
+    "full": "A copyist sees where the boat ends up and paints it there. The first painter may try one place and then another. So a boat that was moved while the picture was being painted is a sign of the original. The right choice finds that sign at Aldby.",
+    "per_choice": {
+     "A": "Either painter could have reused a canvas, and both did.",
+     "B": "Someone working out a picture changes things. Someone copying a finished one has little need to.",
+     "C": "A copyist can add details or leave them out, so this points neither way.",
+     "D": "Care taken later says little about which was painted first.",
+     "E": "This makes it look as if the painter at work on the Carrow version was the one working things out."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-garrow-boulders",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.strengthen",
+   "subtype": "clue",
+   "skills": [
+    "what each cause would leave behind"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Fast water drops the heaviest stones first and carries the lighter ones farther. Ice drops stones of every size together. The boulders on Garrow Plain were long thought to have been left there by a glacier. But the geologist Amadi argues that they were carried there by a single great flood, when a lake in the hills above burst its banks.\n\nWhich one of the following, if true, most strengthens Amadi's argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The boulders on the plain are made of the same rock as the hills above it."
+    },
+    {
+     "id": "B",
+     "text": "Some of the boulders are too heavy to be moved by the streams that now cross the plain."
+    },
+    {
+     "id": "C",
+     "text": "The boulders on the plain get smaller the farther they are from the hills."
+    },
+    {
+     "id": "D",
+     "text": "Large and small boulders lie side by side in every part of the plain."
+    },
+    {
+     "id": "E",
+     "text": "The lake in the hills was once much larger than any lake that is there today."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Use the first two sentences to work out what a flood would leave.",
+    "trap": "Choice E makes a great flood possible, but it is no evidence that one moved these boulders.",
+    "full": "We are told how water and ice differ: water sorts stones by weight and ice does not. If a flood came down from the hills, the biggest boulders should lie nearest to them. That is what the right choice reports.",
+    "per_choice": {
+     "A": "Ice or water could have brought them down from there.",
+     "B": "Amadi blames one great flood, not today's streams. A glacier could move heavy rocks too.",
+     "C": "Water from the hills would drop the largest first, so this is the pattern of a flood.",
+     "D": "This is what ice leaves, so it favors the older view.",
+     "E": "There may have been a great deal of water, but this does not show that it ever burst out."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-hollis-bread",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.strengthen",
+   "subtype": "other_cause",
+   "skills": [
+    "pulling two causes apart"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Loaves from the Hollis bakery stay fresh for a week, far longer than most bread. They differ from most bread in two ways: they contain honey, and they are left to rise very slowly. The baker says that it is the honey, and not the slow rise, that keeps them fresh.\n\nWhich one of the following, if true, most supports the baker's view?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Loaves made with honey but left to rise quickly stay fresh for about a week."
+    },
+    {
+     "id": "B",
+     "text": "Loaves made without honey but left to rise slowly stay fresh for about a week."
+    },
+    {
+     "id": "C",
+     "text": "Loaves made without honey and left to rise quickly go stale in about two days."
+    },
+    {
+     "id": "D",
+     "text": "Loaves made with twice as much honey as the Hollis loaves are too sweet for most people."
+    },
+    {
+     "id": "E",
+     "text": "Loaves made at the Hollis bakery rise for longer than loaves made at any other bakery nearby."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "To credit one of two causes, find a case that has it without the other.",
+    "trap": "Choice C seems to test the honey, but it takes away the slow rise at the same time.",
+    "full": "The Hollis loaves have both honey and a slow rise, so on their own they cannot show which one works. A loaf with honey and a quick rise separates the two. If it stays fresh just as long, the honey is enough by itself.",
+    "per_choice": {
+     "A": "Honey without the slow rise is enough, so the slow rise is not what matters.",
+     "B": "This points to the slow rise and against the honey.",
+     "C": "Both things are missing here, so we cannot tell which one mattered.",
+     "D": "How bread tastes says nothing about how long it stays fresh.",
+     "E": "This tells us more about the slow rise. It does not show that the honey is at work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-long-tailed-moth",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.strengthen",
+   "subtype": "other_cause",
+   "skills": [
+    "ruling out a side effect"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The Luma moth has long, trailing tails on its wings. When researchers clipped the tails off, bats caught the moths almost twice as often. The researchers conclude that the tails draw the bats' attacks away from the moth's body, toward a part that it can afford to lose.\n\nWhich one of the following, if true, most strengthens the researchers' conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Bats struck at the bodies of moths with whole tails more often than they struck at the tails."
+    },
+    {
+     "id": "B",
+     "text": "Moths with clipped tails flew more slowly but turned more sharply than moths with whole tails."
+    },
+    {
+     "id": "C",
+     "text": "Bats caught moths with whole tails about as often as they caught moths of other kinds."
+    },
+    {
+     "id": "D",
+     "text": "Moths with clipped tails flew as fast and turned as sharply as moths with whole tails."
+    },
+    {
+     "id": "E",
+     "text": "Moths with clipped tails were as likely to find a mate as moths with whole tails."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Clipping might have hurt the moths' flying, so check that it did not.",
+    "trap": "Choice E rules out a rival use for the tails, but not a rival reason for the extra catches.",
+    "full": "Clipping does two things: it removes the lure, and it might make the moth clumsy. Either could explain why bats caught more. If clipped moths fly just as well, clumsiness is out, and the lure is the likelier reason.",
+    "per_choice": {
+     "A": "This suggests that the tails do not draw most attacks away, which hurts the conclusion if anything.",
+     "B": "Slower flight could be why bats caught more of them, so this leaves a rival story open.",
+     "C": "How Luma moths compare with other kinds does not show what the tails do.",
+     "D": "This rules out the main rival story, that clipping just made the moths easier to catch.",
+     "E": "This is about another possible use of the tails. The extra catches are still unexplained."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-orm-early-risers",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.strengthen",
+   "subtype": "other_cause",
+   "skills": [
+    "what each explanation predicts"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "People in the village of Orm wake about an hour earlier in summer than in winter. Some of them say that birdsong wakes them, since the birds start to sing much earlier in summer. But it is more likely that they are woken by the light, which also comes earlier in summer.\n\nWhich one of the following, if true, most strengthens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "People in Orm go to bed about an hour later in summer than they do in winter."
+    },
+    {
+     "id": "B",
+     "text": "People in Orm who cannot hear also wake about an hour earlier in summer than in winter."
+    },
+    {
+     "id": "C",
+     "text": "The birds around Orm begin to sing each day at the moment when the sky starts to grow light."
+    },
+    {
+     "id": "D",
+     "text": "In the next village, which has just as many birds, people wake at the same hour all year."
+    },
+    {
+     "id": "E",
+     "text": "People in Orm who sleep behind thick shutters also wake about an hour earlier in summer than in winter."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Look for people who get the light but not the birdsong.",
+    "trap": "Choice C ties the birds to the light, which makes it harder, not easier, to say which of them wakes people.",
+    "full": "Light and birdsong both come earlier in summer, so either could explain the early waking. People who cannot hear get only the light. If they wake early too, birdsong is not needed, and the light is the better explanation.",
+    "per_choice": {
+     "A": "This makes their early waking more surprising, but it does not say what wakes them.",
+     "B": "Birdsong cannot be what wakes them, and they still wake early.",
+     "C": "Light and birdsong come together, so this cannot tell them apart.",
+     "D": "The light there comes earlier in summer too, so this counts against the light.",
+     "E": "They get no light and still wake early, so this counts against the light."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-orrin-chronicle",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.strengthen",
+   "subtype": "clue",
+   "skills": [
+    "what a copy would show"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two old manuscripts of the Orrin Chronicle, known as M and N, share forty strange mistakes, so they must be related. Either N was copied from M, or both were copied from some third manuscript that is now lost. N was probably copied from M.\n\nWhich one of the following, if true, most strengthens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Several of the mistakes that are found in N are not found in M."
+    },
+    {
+     "id": "B",
+     "text": "Every manuscript of the Chronicle that is older than M and N has been lost."
+    },
+    {
+     "id": "C",
+     "text": "Every mistake that is found in M is also found in N."
+    },
+    {
+     "id": "D",
+     "text": "Several of the mistakes that are found in M are not found in N."
+    },
+    {
+     "id": "E",
+     "text": "Every mistake that is found in both M and N is one that a careful reader would notice."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "If N was copied from M, whatever is wrong in M should be wrong in N.",
+    "trap": "Choice A shows that N has mistakes of its own, but that could happen whichever manuscript was being copied.",
+    "full": "The forty shared mistakes fit both stories. What would separate them is a mistake in M that N does not have, since N could hardly avoid it if it were copied from M. If there is no such mistake, the story that N came from M passes a test that it could have failed.",
+    "per_choice": {
+     "A": "A copyist can add new mistakes on either story, so this does not favor one.",
+     "B": "This only says that a third manuscript could have existed, which both sides can accept.",
+     "C": "A copy tends to repeat the mistakes of its original, so this is what we would expect if N came from M.",
+     "D": "If N had been copied from M, those mistakes should have come along.",
+     "E": "This makes it a little odd that a copyist kept them, on either story."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-tarn-village-ash",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.strengthen",
+   "subtype": "clue",
+   "skills": [
+    "what the layers should show"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The village of Tarn was abandoned about three thousand years ago. At about that time the region had a long drought, and a volcano nearby covered the village with ash. Most scholars think that the drought drove the villagers out before the ash fell. Ibsen argues that they were still living there when the ash began to fall and that this is what drove them out.\n\nWhich one of the following, if true, most strengthens Ibsen's argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "In every house at Tarn, the ash lies directly on a clean floor."
+    },
+    {
+     "id": "B",
+     "text": "In every house at Tarn, a thin layer of blown dust lies between the floor and the ash."
+    },
+    {
+     "id": "C",
+     "text": "No human remains have been found beneath the ash in any house at Tarn."
+    },
+    {
+     "id": "D",
+     "text": "The ash that covers Tarn is much deeper than the ash that covers any other village nearby."
+    },
+    {
+     "id": "E",
+     "text": "The people of other villages in the region left their homes during the drought and did not return."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Ask what the floors would look like if people were still there when the ash fell.",
+    "trap": "Choice D shows that the ash could have driven people out, but not that there was still anyone to drive out.",
+    "full": "The two sides disagree about whether the village was already empty. An empty house in a drought collects dust. If the ash sits right on clean floors, people had probably been living there until it fell. That is just what Ibsen's view predicts.",
+    "per_choice": {
+     "A": "If the houses had stood empty for a time, dust would have settled before the ash did.",
+     "B": "This suggests that the houses stood empty before the ash fell, which helps the other scholars.",
+     "C": "They might have fled from the ash or left long before it. Both sides expect this.",
+     "D": "This shows how bad the eruption was at Tarn, not whether anyone was still there.",
+     "E": "This makes it more likely that the drought drove people out of Tarn as well."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-tolver-bells",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.strengthen",
+   "subtype": "comparison",
+   "skills": [
+    "making the comparison fair"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The church at Tolver has two bells. Records show that Hale cast one of them in 1640 and that Brandt cast the other in 1690, but not which is which. The larger bell is probably Hale's, because the metal is worn more deeply at the spot where its clapper strikes.\n\nWhich one of the following, if true, most strengthens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The smaller bell has been rung at least as often as the larger one since 1690."
+    },
+    {
+     "id": "B",
+     "text": "The church at Tolver was built at least twenty years before Hale cast his bell for it."
+    },
+    {
+     "id": "C",
+     "text": "The shape that Brandt gave to his bells was the same as the shape that Hale had used."
+    },
+    {
+     "id": "D",
+     "text": "The clapper of the larger bell strikes with more force than that of the smaller one."
+    },
+    {
+     "id": "E",
+     "text": "The larger bell has been rung more often than the smaller one since 1690."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "More wear means more years only if both bells have been treated alike.",
+    "trap": "Choice D explains the deeper wear, but with a cause that has nothing to do with age.",
+    "full": "The argument reads deeper wear as greater age. Wear also depends on how often and how hard a bell is struck. If the smaller bell has been rung just as often since both were in place, more ringing does not explain the difference, and fifty extra years does.",
+    "per_choice": {
+     "A": "Then ringing since 1690 cannot explain the extra wear, so it probably comes from earlier years.",
+     "B": "The age of the church does not show which bell is older.",
+     "C": "This makes it harder to tell the bells apart by shape. It says nothing about the wear.",
+     "D": "The extra wear could then come from harder blows and not from greater age.",
+     "E": "The extra wear could then have come after 1690, which weakens the argument."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-ashby-swimming",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.weaken",
+   "subtype": "overlooked",
+   "skills": [
+    "a total can hide a change"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Last spring the town of Ashby stopped charging for its swimming course. The number of children who took the course rose by half. But the number who passed the test at the end was the same as in other years. So few if any of the children who came only because the course was free can have passed the test.\n\nWhich one of the following, if true, most weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Of the children who would have paid to come, about as many passed the test as in other years."
+    },
+    {
+     "id": "B",
+     "text": "Of the children who would have paid to come, fewer passed the test than in other years."
+    },
+    {
+     "id": "C",
+     "text": "Of the children who came only because the course was free, some left before the test."
+    },
+    {
+     "id": "D",
+     "text": "Of the children who came only because the course was free, most lived far from the pool."
+    },
+    {
+     "id": "E",
+     "text": "Of the children who took the course in other years, about half came back for another year."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The same total can be made up of different children.",
+    "trap": "Choice A is about the right children but points the other way.",
+    "full": "The argument assumes that the usual children passed at the usual rate, which leaves no passes for the newcomers. But if fewer of the usual children passed this time, someone else must have made up the number. That could only be the newcomers.",
+    "per_choice": {
+     "A": "That would leave few or no passes for the new children, which helps the argument.",
+     "B": "The total stayed the same, so some of the children who came because it was free must have passed.",
+     "C": "Children who left did not pass, so this fits the conclusion.",
+     "D": "How far they lived from the pool does not show whether they passed.",
+     "E": "This is about other years and does not say who passed last spring."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-cafe-wage",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.weaken",
+   "subtype": "overlooked",
+   "skills": [
+    "acting before the date"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Some economists say that the higher minimum wage in Dunholt led its cafes to hire fewer teenagers. But that cannot be right. The number of teenagers working in Dunholt's cafes began to fall a full year before the higher wage took effect.\n\nWhich one of the following, if true, most weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The number of teenagers living in Dunholt has fallen since the higher wage took effect."
+    },
+    {
+     "id": "B",
+     "text": "Some teenagers who left cafe jobs in Dunholt found better-paid work elsewhere."
+    },
+    {
+     "id": "C",
+     "text": "The higher wage was announced two years early, and employers began to plan for it at once."
+    },
+    {
+     "id": "D",
+     "text": "Cafes in a nearby city whose minimum wage did not change also employ fewer teenagers than they once did."
+    },
+    {
+     "id": "E",
+     "text": "Cafes in Dunholt employ more teenagers than all of its shops and movie theaters do together."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "A cause can act before its official date if people see it coming.",
+    "trap": "Choice D is about the same question, but it gives another reason to doubt the economists.",
+    "full": "The argument says that the drop came first, so the wage cannot be the cause. That holds only if the wage could have no effect until it began. If cafes knew about it two years ahead, a drop one year ahead fits what the economists say.",
+    "per_choice": {
+     "A": "This offers another cause, which helps the argument.",
+     "B": "Why some teenagers left does not show that the wage led cafes to hire fewer.",
+     "C": "Cafes could have cut back on hiring early because of the wage, so the timing does not clear it.",
+     "D": "This suggests that something else is at work, which helps the argument.",
+     "E": "How many work in cafes compared with elsewhere does not bear on why the number fell."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-fenn-house",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.weaken",
+   "subtype": "overlooked",
+   "skills": [
+    "does the sign belong to the thing?"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The year 1702 is carved in the stone arch over the front door of Fenn House. The carving is deep and clear, and experts agree that it was made in 1702. So Fenn House was built no later than 1702.\n\nWhich one of the following, if true, most weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The front door that now stands under the arch was put there about a hundred years ago."
+    },
+    {
+     "id": "B",
+     "text": "The oldest letter that mentions the house by name was written in 1790."
+    },
+    {
+     "id": "C",
+     "text": "The front of the house has been painted many times since the year was carved."
+    },
+    {
+     "id": "D",
+     "text": "The arch over the front door is made of a kind of stone that is found nowhere else in the house."
+    },
+    {
+     "id": "E",
+     "text": "The arch over the front door is made of the same kind of stone as every wall of the house."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The carving dates the arch, and the arch may not have been made for this house.",
+    "trap": "Choice B hints at a later date, but a letter shows only that the house was there by 1790.",
+    "full": "The experts date the carving, not the house. The argument assumes that the arch was carved for this house. If its stone matches nothing else there, it may have been taken from an older building and set over the door of a newer one.",
+    "per_choice": {
+     "A": "A new door can be put into an old house. The date is on the arch.",
+     "B": "A house can stand for a long time before anyone mentions it in a letter that survives.",
+     "C": "Paint does not change when the house was built.",
+     "D": "The arch may have come from another building, so its date may not be the date of the house.",
+     "E": "This ties the arch to the house, which helps the argument."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-halden-letters",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.weaken",
+   "subtype": "evidence",
+   "skills": [
+    "how the evidence was collected"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The Halden archive holds several thousand letters written in the town two centuries ago. Of the letters in it that were written by women, four in five are about family matters. Of the letters in it that were written by men, only one in five is. So the women of the town wrote about family matters a far larger share of the time than its men did.\n\nWhich one of the following, if true, most weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The collector who put the archive together was able to find many more letters by men than by women."
+    },
+    {
+     "id": "B",
+     "text": "The collector who put the archive together kept few letters by women except those that mentioned his own relatives."
+    },
+    {
+     "id": "C",
+     "text": "The women of the town were less likely than its men to have been taught to write as children."
+    },
+    {
+     "id": "D",
+     "text": "The men of the town often wrote about family matters in the same letters as they wrote about business."
+    },
+    {
+     "id": "E",
+     "text": "The collector who put the archive together kept few letters by men except those that mentioned his own relatives."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Ask how the letters came to be in the archive.",
+    "trap": "Choice A makes the women's letters fewer, but a smaller group can still be a fair sample.",
+    "full": "The argument goes from the letters in the archive to all of the letters that were written. That is safe only if the letters were not chosen for what they say. If the women's letters were kept because they mentioned the collector's family, it is no surprise that most of them are about family.",
+    "per_choice": {
+     "A": "The argument compares shares, and either group could still be a fair sample.",
+     "B": "He kept the women's letters that were likely to be about family, so they are not a fair sample.",
+     "C": "This is about how many women wrote, not what those who wrote chose to write about.",
+     "D": "Those letters would have been counted among the one in five.",
+     "E": "The men's letters were then picked to be about family, and still few of them are. That helps the argument."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-karst-beacons",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.weaken",
+   "subtype": "evidence",
+   "skills": [
+    "who gets counted"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Of the hikers who were rescued in the Karst Range last year, 70 percent were carrying satellite beacons, though only about 20 percent of all hikers there carry one. It seems that having a beacon tempts hikers to take risks that they would otherwise avoid.\n\nWhich one of the following, if true, most weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Hikers there who carry beacons are more likely than others to choose steep and lonely trails."
+    },
+    {
+     "id": "B",
+     "text": "Rescuers there seldom learn that a hiker is in trouble unless the hiker has a beacon."
+    },
+    {
+     "id": "C",
+     "text": "Most hikers there, whether or not they carry beacons, never need to be rescued."
+    },
+    {
+     "id": "D",
+     "text": "Rescuers there seldom reach a hiker in trouble in time unless a friend knows the hiker's route."
+    },
+    {
+     "id": "E",
+     "text": "Hikers there seldom use their beacons to call for help until they have tried to get out alone."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "\"Rescued\" is not the same as \"in trouble\", and a beacon helps to turn one into the other.",
+    "trap": "Choice C makes rescues sound rare, but the gap between the two groups is still there.",
+    "full": "The figures count rescues, not dangerous choices. A beacon is how a hiker calls for rescue. If hikers without one mostly get themselves out or are never reached, beacon carriers will fill the rescue list even if they take no more risks than anyone else.",
+    "per_choice": {
+     "A": "This fits the idea that beacons go with risk.",
+     "B": "Hikers without beacons get into trouble too, but they are seldom rescued, so they are seldom counted.",
+     "C": "Rescues can be rare and still happen more often to hikers who take risks.",
+     "D": "This affects hikers with and without beacons alike, so it does not explain the gap.",
+     "E": "That would keep some beacon carriers off the list, so it cannot explain why there are so many."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-orlov-chess-school",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.weaken",
+   "subtype": "comparison",
+   "skills": [
+    "who is still there at the end"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Students who have just joined the Orlov chess school win about a third of their games against the players of a nearby club. Students who have been at the school for three years win about two thirds of theirs. Evidently, three years at the school greatly improves a student's play.\n\nWhich one of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Of the students who join the school, most of those who play very well leave within a year."
+    },
+    {
+     "id": "B",
+     "text": "Of the players at the nearby club, many were once students at the school themselves."
+    },
+    {
+     "id": "C",
+     "text": "Of the students who join the school, most have already been playing chess for several years."
+    },
+    {
+     "id": "D",
+     "text": "Of the students who have been at the school for three years, some still lose most of their games."
+    },
+    {
+     "id": "E",
+     "text": "Of the students who join the school, most of those who play poorly leave within a year."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "The students who stay for three years may not be like the ones who join.",
+    "trap": "Choice D shows that the school does not work for everyone, but the claim is about students in general.",
+    "full": "The argument compares newcomers with students who stayed. If the weaker newcomers leave, the ones who remain would win more even if no one learned anything. The difference could come from who left, not from what was taught.",
+    "per_choice": {
+     "A": "Then the three-year group did well without many of the best players who joined, which makes the school look better.",
+     "B": "Both groups of students play the same club, so this does not explain the difference between them.",
+     "C": "They could still improve a great deal in three more years.",
+     "D": "Some students can lose most of their games while students in general improve.",
+     "E": "The three-year group is then mostly people who were good to begin with, whether or not they improved."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-orpheum-reminders",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.weaken",
+   "subtype": "other_cause",
+   "skills": [
+    "two changes that cancel out"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "People are more likely to miss a show the longer ago they bought their tickets. Last year the Orpheum theater began to send a reminder to every ticket holder two days before the show. But the share of ticket holders who miss their show is the same as it was before. Evidently the reminders do nothing to help people remember.\n\nWhich one of the following, if true, most weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "When it began to send the reminders, the theater also raised the price of its tickets by a small amount."
+    },
+    {
+     "id": "B",
+     "text": "Most of the people who hold tickets for the Orpheum have been to a show there before."
+    },
+    {
+     "id": "C",
+     "text": "When it began to send the reminders, the theater also began to sell its tickets closer to the date."
+    },
+    {
+     "id": "D",
+     "text": "When it began to send the reminders, the theater also began to sell its tickets much further ahead."
+    },
+    {
+     "id": "E",
+     "text": "Most of the people who miss a show at the Orpheum say that they had read the reminder."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "No change overall can mean that two effects canceled out.",
+    "trap": "Choice C brings in the right fact about tickets but turns it the wrong way.",
+    "full": "The first sentence says that buying early leads to more missed shows. If the theater started to sell tickets much earlier, we would expect the share of missed shows to go up. It stayed level. Something held it down, and the reminders are a good candidate.",
+    "per_choice": {
+     "A": "Nothing suggests how the price affects who remembers to come.",
+     "B": "Nothing suggests that this changed when the reminders began.",
+     "C": "That alone should have cut the number of missed shows. That it did not makes the reminders look worse.",
+     "D": "That should have led more people to miss their shows. Since no more did, the reminders may have helped.",
+     "E": "This suggests that the reminders fail, which helps the argument."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-relvane-dose",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.weaken",
+   "subtype": "other_cause",
+   "skills": [
+    "who chose which time?"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Among people who take Relvane for back pain, those who take it in the morning report much less pain than those who take it at night. So people who now take it at night can expect to have less pain if they switch to taking it in the morning.\n\nWhich one of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Doctors usually tell people whose back pain is severe to take Relvane at night."
+    },
+    {
+     "id": "B",
+     "text": "Doctors usually tell people whose back pain is mild to take Relvane at night."
+    },
+    {
+     "id": "C",
+     "text": "Many people who take Relvane in the morning have taken it at night at some time in the past."
+    },
+    {
+     "id": "D",
+     "text": "Relvane begins to work about an hour after it is taken, whatever the time of day."
+    },
+    {
+     "id": "E",
+     "text": "People who take Relvane at night take the same dose as people who take it in the morning."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The two groups may have differed in pain before they chose a time.",
+    "trap": "Choice D seems to say that timing does not matter, but it is about the wait, not about how much relief follows.",
+    "full": "The argument credits the time of day. If people with severe pain are sent to the night group, that group will report more pain even if the drug works equally well at any hour. Switching would then not help them.",
+    "per_choice": {
+     "A": "The night group had worse pain to begin with, so the time of day may make no difference.",
+     "B": "Then the night group should have had less pain. That it had more makes the time of day look important.",
+     "C": "We are not told what happened to their pain when they changed.",
+     "D": "This says how soon it starts, not how well it works at each time.",
+     "E": "This removes another explanation for the gap, which helps the argument."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-valley-knot",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.weaken",
+   "subtype": "other_cause",
+   "skills": [
+    "a shared origin"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Herders in the Tavi and Moro valleys tie the same unusual knot in their ropes, and very old ropes from both valleys show it. But no one crossed the mountains between the valleys until about 1900. The knot must therefore have been invented separately in each valley.\n\nWhich one of the following, if true, most weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The same knot is also tied by fishermen on an island far from either valley."
+    },
+    {
+     "id": "B",
+     "text": "Herders in the two valleys use the knot for different purposes."
+    },
+    {
+     "id": "C",
+     "text": "Since 1900, herders from the two valleys have often traded ropes with one another."
+    },
+    {
+     "id": "D",
+     "text": "The oldest known rope from the Tavi valley is older than the oldest known rope from the Moro valley."
+    },
+    {
+     "id": "E",
+     "text": "The people who first settled the two valleys came from the same village on the plain."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "The two valleys could share the knot without ever being in touch, if they got it from the same place.",
+    "trap": "Choice D suggests that the knot moved from Tavi to Moro, but nobody crossed the mountains.",
+    "full": "The argument considers only two routes: contact across the mountains or separate invention. A third is that both peoples learned it before they came. Settlers from one village could have carried the same knot into both valleys.",
+    "per_choice": {
+     "A": "If anything, this suggests that the knot can be invented more than once.",
+     "B": "This fits separate invention at least as well as shared origin.",
+     "C": "The knot is already there in very old ropes from both valleys.",
+     "D": "With no one crossing, an earlier date in one valley does not show that the knot spread.",
+     "E": "They could have brought the knot with them, so it need have been invented only once."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-colm-bay-kelp",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.must_be_true",
+   "subtype": "if_then",
+   "skills": [
+    "combining a rule with a case",
+    "must be true"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Wherever sea urchins in Colm Bay number more than ten to the square meter, they eat kelp faster than it grows back, and the kelp bed shrinks. Wherever otters live in the bay, there are never more than five urchins to the square meter. Last year the kelp bed at North Point, where otters have lived for decades, shrank.\n\nIf the statements above are true, which one of the following must also be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Wherever there are ten or fewer urchins to the square meter, kelp grows back as fast as it is eaten."
+    },
+    {
+     "id": "B",
+     "text": "The kelp bed at North Point would have shrunk more last year if no otters had lived in that part of the bay."
+    },
+    {
+     "id": "C",
+     "text": "The kelp bed at North Point shrank last year although it had no more than five urchins to the square meter."
+    },
+    {
+     "id": "D",
+     "text": "Wherever no otters live in the bay, there are more than five urchins to the square meter."
+    },
+    {
+     "id": "E",
+     "text": "The otters at North Point ate some of the kelp there last year."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Otters mean few urchins, so many urchins cannot be what shrank this bed.",
+    "trap": "Choice B is a reasonable guess about otters, but the statements do not guarantee it.",
+    "full": "North Point has otters, so it never has more than five urchins to the square meter. Its kelp bed shrank anyway. Putting those two facts together gives the answer and nothing more. We are not told what did cause it.",
+    "per_choice": {
+     "A": "The first rule covers only places with more than ten.",
+     "B": "Likely, perhaps, but nothing says what else shrank the bed or how many urchins there would have been.",
+     "C": "Otters live there, so there were never more than five, and the bed shrank all the same.",
+     "D": "The rule says what happens where otters live, not where they do not.",
+     "E": "Nothing says that otters eat kelp."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-dunmore-wind",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.must_be_true",
+   "subtype": "amounts",
+   "skills": [
+    "a smaller share of more",
+    "must be true"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In 2015, wind supplied 40 percent of the electricity used in Dunmore. In 2025, wind supplied only 30 percent of it. Yet Dunmore used more electricity from wind in 2025 than it had in 2015.\n\nIf the statements above are true, which one of the following must also be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Dunmore used about as much electricity from sources other than wind in 2025 as it did in 2015."
+    },
+    {
+     "id": "B",
+     "text": "Wind supplied a smaller share of Dunmore's electricity each year from 2015 to 2025 than the year before."
+    },
+    {
+     "id": "C",
+     "text": "Dunmore used more electricity in 2025 than it did in 2015."
+    },
+    {
+     "id": "D",
+     "text": "Some other source supplied a larger share of Dunmore's electricity in 2025 than wind did."
+    },
+    {
+     "id": "E",
+     "text": "Dunmore had more wind turbines in 2025 than it did in 2015."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "More wind power but a smaller share means a bigger total.",
+    "trap": "Choice D forgets that \"not wind\" can be many sources.",
+    "full": "Suppose that Dunmore used 100 units in 2015, 40 of them from wind. In 2025 wind gave more than 40 units, and that was only 30 percent. So the total was more than 133 units. It must have grown.",
+    "per_choice": {
+     "A": "It must have used more, since both the total and the share from other sources grew.",
+     "B": "Only the first and last years are given.",
+     "C": "A larger amount can be a smaller share only if the total grew.",
+     "D": "The other 70 percent could be split among several sources, each below 30.",
+     "E": "The same turbines might have run more, or the power might have been bought elsewhere."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-festival-soprano",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.must_be_true",
+   "subtype": "if_then",
+   "skills": [
+    "working backward through conditions",
+    "must be true"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The festival will be held outdoors unless it rains. If the festival is held outdoors, the string quartet will not play. And if the quartet does not play, the soprano will sing only if the organizers find a piano.\n\nIf the statements above are true, which one of the following must also be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "If it does not rain, then the soprano will not sing."
+    },
+    {
+     "id": "B",
+     "text": "If the string quartet plays, then the soprano will not sing."
+    },
+    {
+     "id": "C",
+     "text": "If the organizers find a piano, then the soprano will sing at the festival."
+    },
+    {
+     "id": "D",
+     "text": "If it rains, then the string quartet will play."
+    },
+    {
+     "id": "E",
+     "text": "If the soprano sings and the organizers find no piano, then it rains."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Start from \"sings with no piano\" and work back through each condition.",
+    "trap": "Choice D runs the chain in the wrong direction.",
+    "full": "No rain means outdoors, outdoors means no quartet, and no quartet means that she sings only with a piano. So with no rain, she never sings without a piano. If she does sing without one, it must have rained.",
+    "per_choice": {
+     "A": "Without rain she can still sing if a piano is found.",
+     "B": "Nothing says that they cannot both perform.",
+     "C": "The piano is needed in one case. It is never said to be enough.",
+     "D": "Rain allows the festival to move indoors. It does not make the quartet play.",
+     "E": "She sings without a piano, so the quartet plays, so the festival is not outdoors, so it rains."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-lower-meadow",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.must_be_true",
+   "subtype": "if_then",
+   "skills": [
+    "working back from what did not happen",
+    "must be true"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The gates of the dam are opened only when the lake is more than forty meters deep. Whenever the gates are open, the lower meadow floods unless the pumps are running. The pumps cannot run when the power is out. All day yesterday the power was out, and the lower meadow did not flood.\n\nIf the statements above are true, which one of the following must also be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The gates of the dam were not open yesterday."
+    },
+    {
+     "id": "B",
+     "text": "Whenever the power is on and the gates of the dam are open, the pumps are running."
+    },
+    {
+     "id": "C",
+     "text": "The lower meadow floods only when the gates of the dam are open."
+    },
+    {
+     "id": "D",
+     "text": "The lake was not more than forty meters deep yesterday."
+    },
+    {
+     "id": "E",
+     "text": "Whenever the lake is more than forty meters deep and the power is out, the lower meadow floods."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "No power means no pumps, and no pumps and no flood mean no open gates.",
+    "trap": "Choice D takes one step too many, because a deep lake does not mean that the gates are opened.",
+    "full": "The power was out, so the pumps were not running. If the gates had been open, the meadow would have flooded. It did not flood, so the gates were not open. That tells us nothing about how deep the lake was.",
+    "per_choice": {
+     "A": "With no power there were no pumps, so open gates would have flooded the meadow.",
+     "B": "The power lets the pumps run. It does not mean that they do.",
+     "C": "Heavy rain might flood it too. Nothing rules that out.",
+     "D": "A deep lake is needed to open the gates, but the gates can stay shut when it is deep.",
+     "E": "The gates might be shut even then."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-oboe-tour",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.must_be_true",
+   "subtype": "if_then",
+   "skills": [
+    "two paths and a case",
+    "must be true"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "No member of the Linz Street orchestra who plays the oboe ever misses a rehearsal. Every member who goes on the summer tour misses a rehearsal or gives up teaching. At least one member who goes on the summer tour does not give up teaching.\n\nIf the statements above are true, which one of the following must also be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "At least one member who plays the oboe does not go on the summer tour."
+    },
+    {
+     "id": "B",
+     "text": "At least one member who goes on the summer tour does not play the oboe."
+    },
+    {
+     "id": "C",
+     "text": "No member who gives up teaching misses a rehearsal."
+    },
+    {
+     "id": "D",
+     "text": "No member who plays the oboe goes on the summer tour."
+    },
+    {
+     "id": "E",
+     "text": "At least one member who does not play the oboe gives up teaching."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Follow the member who tours and keeps teaching: that person misses a rehearsal, so does not play the oboe.",
+    "trap": "Choice D overlooks the second path, which is to give up teaching.",
+    "full": "Someone goes on the tour and does not give up teaching. Everyone on the tour does at least one of two things, so that person misses a rehearsal. No oboe player ever misses one. So that person does not play the oboe, and at least one member on the tour is not an oboe player.",
+    "per_choice": {
+     "A": "All of the oboe players could go, as long as each gives up teaching.",
+     "B": "The one who keeps teaching must miss a rehearsal, and no oboe player ever does.",
+     "C": "\"Or\" allows both, and nothing here rules it out.",
+     "D": "An oboe player can go on the tour by giving up teaching.",
+     "E": "Perhaps only oboe players give up teaching, or no one does."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-prize-panel",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.must_be_true",
+   "subtype": "if_then",
+   "skills": [
+    "either, or, and at least one",
+    "must be true"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Every translator on the prize panel speaks Basque or Welsh. No one on the panel who speaks Welsh has published a novel. Everyone on the panel who speaks Basque has lived abroad. At least one translator on the panel has published a novel.\n\nIf the statements above are true, which one of the following must also be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Everyone on the panel who has not published a novel is a person who speaks Welsh."
+    },
+    {
+     "id": "B",
+     "text": "At least one translator on the panel speaks Welsh."
+    },
+    {
+     "id": "C",
+     "text": "No one on the panel speaks both Basque and Welsh."
+    },
+    {
+     "id": "D",
+     "text": "Everyone on the panel who has lived abroad speaks Basque."
+    },
+    {
+     "id": "E",
+     "text": "At least one translator on the panel has both published a novel and lived abroad."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Follow the novelist: not Welsh, so Basque, so has lived abroad.",
+    "trap": "Choice D reads \"every Basque speaker has lived abroad\" backward.",
+    "full": "A translator on the panel has published a novel. That translator cannot speak Welsh, so he or she must speak Basque. Everyone who speaks Basque has lived abroad. So that same person has published a novel and lived abroad.",
+    "per_choice": {
+     "A": "A Basque speaker might not have published one either.",
+     "B": "Every one of them could speak only Basque.",
+     "C": "\"Or\" allows both, and nothing rules it out.",
+     "D": "This turns the third statement around. A Welsh speaker may have lived abroad too.",
+     "E": "The novelist does not speak Welsh, so speaks Basque, and so has lived abroad."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-rowing-club",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.must_be_true",
+   "subtype": "must_be_false",
+   "skills": [
+    "what cannot be true",
+    "must be true"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The council gives money only to clubs that have at least twenty members and no paid staff. Every club that owns a building has paid staff. This year the council gave money to the rowing club.\n\nIf the statements above are true, which one of the following must be false?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The rowing club owns a building."
+    },
+    {
+     "id": "B",
+     "text": "Some clubs that do not own a building have paid staff."
+    },
+    {
+     "id": "C",
+     "text": "The rowing club has more members than any other club in town."
+    },
+    {
+     "id": "D",
+     "text": "The council turned down some clubs that have no paid staff."
+    },
+    {
+     "id": "E",
+     "text": "The council gave no money to the rowing club last year."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Money means no paid staff, and no paid staff means no building.",
+    "trap": "Choice D seems to clash with the council's rule, but the rule only says which clubs cannot get money.",
+    "full": "The rowing club got money, so it has no paid staff. Every club that owns a building has paid staff. So the rowing club cannot own a building. The other statements could all be true.",
+    "per_choice": {
+     "A": "A club with a building has paid staff, and a club with paid staff gets no money.",
+     "B": "The rule covers only clubs that own one.",
+     "C": "It has at least twenty, and it could have the most.",
+     "D": "Having no paid staff is needed to get money. It is not said to be enough.",
+     "E": "We know only about this year."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-hand-raised-parrots",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.most_strongly_supported",
+   "subtype": "inference",
+   "skills": [
+    "learned or built in?",
+    "most strongly supported"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Gray-crowned parrots raised where they cannot hear any other parrot begin to call at the usual age. The rhythm of their calls is unlike that of wild parrots. But their calls use the same four notes, in the same order, as the calls of every wild flock that has been studied.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Gray-crowned parrots that were raised alone could never learn the rhythm of the wild call."
+    },
+    {
+     "id": "B",
+     "text": "The rhythm of the call differs from one wild flock to another."
+    },
+    {
+     "id": "C",
+     "text": "Gray-crowned parrots can produce the notes of the wild call without having heard it."
+    },
+    {
+     "id": "D",
+     "text": "Wild parrots ignore the calls of gray-crowned parrots that were raised alone."
+    },
+    {
+     "id": "E",
+     "text": "The rhythm of the call matters more to gray-crowned parrots than its notes do."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "What appears without hearing others does not depend on hearing others.",
+    "trap": "Choice A goes from \"did not pick up the rhythm\" to \"could never learn it\".",
+    "full": "These parrots heard no other parrot, yet they use the wild call's four notes in the wild order. So hearing the call is not needed to produce those notes. The rhythm is different, but we do not know whether they could still learn it.",
+    "per_choice": {
+     "A": "They did not have the chance. That does not show that they could not learn it later.",
+     "B": "Wild rhythm is compared only with that of birds raised alone.",
+     "C": "Birds that never heard another parrot still use the same four notes in the same order.",
+     "D": "Nothing is said about how wild parrots respond.",
+     "E": "The facts say which part differs, not which part matters more."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-lund-boat",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.most_strongly_supported",
+   "subtype": "inference",
+   "skills": [
+    "a rule, an exception and a gap",
+    "most strongly supported"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A statement counts as a promise only if the speaker intends the hearer to rely on it. A person who says something as a joke does not intend the hearer to rely on it. But a person who learns that a joke has been taken seriously, and who says nothing, is treated as having intended the hearer to rely on it. As a joke, Lund told Perez that she could have his boat for the summer. Perez took him seriously.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "If what Lund said does not count as a promise, then he did not learn that Perez had taken him seriously."
+    },
+    {
+     "id": "B",
+     "text": "If a statement is made as a joke, then it does not count as a promise."
+    },
+    {
+     "id": "C",
+     "text": "If Lund told Perez that he had been joking, then he had learned that she had taken him seriously."
+    },
+    {
+     "id": "D",
+     "text": "If Lund learned that Perez had taken him seriously and said nothing, then what he said counts as a promise."
+    },
+    {
+     "id": "E",
+     "text": "If Lund never learned that Perez had taken him seriously, then what he said does not count as a promise."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "\"Only if\" means that without the intent there is no promise, but with it there may or may not be one.",
+    "trap": "Choice D treats the intent as enough for a promise, when the first sentence only makes it necessary.",
+    "full": "Lund was joking, so he did not intend Perez to rely on what he said. He would be treated as if he had only if he learned that she took him seriously and kept quiet. If he never learned it, the needed intent is missing, and there is no promise. If he did learn it and kept quiet, we still know only that one requirement is met.",
+    "per_choice": {
+     "A": "It might fail to be a promise for some other reason, or he might have learned of it and spoken up.",
+     "B": "This is too broad. A speaker who keeps quiet can be treated as having meant it.",
+     "C": "He might have told her just in case.",
+     "D": "Then he is treated as having the intent. That is needed for a promise, but it is not said to be enough.",
+     "E": "It was a joke, and the exception does not apply, so the intent that a promise needs is missing."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-moreau-tickets",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.most_strongly_supported",
+   "subtype": "inference",
+   "skills": [
+    "two rules that begin with \"only if\"",
+    "most strongly supported"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The railway owes a traveler the cost of a missed connection only if it sold the traveler both tickets in a single sale and the first train was late. A train counts as late only if it arrives more than ten minutes after the time printed on the ticket. Moreau missed a connection at Dell. Her first train arrived there twelve minutes after the time printed on her ticket. The railway had sold her the two tickets on different days.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Moreau's first train counts as late under the railway's rules."
+    },
+    {
+     "id": "B",
+     "text": "Moreau would not have missed the connection if her first train had been on time."
+    },
+    {
+     "id": "C",
+     "text": "The railway owes nothing to a traveler whose first train arrives less than ten minutes after the printed time."
+    },
+    {
+     "id": "D",
+     "text": "The railway does not owe Moreau the cost of the missed connection."
+    },
+    {
+     "id": "E",
+     "text": "The railway would owe Moreau the cost if it had sold her both tickets in a single sale."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "One missing requirement is enough to settle that nothing is owed for the connection.",
+    "trap": "Choice E fixes the requirement that was missed, but \"only if\" never promises that she would then be paid.",
+    "full": "Two things are required, and one of them is a single sale. Moreau's tickets were sold on different days, so the railway does not owe her the cost. We cannot say that the train counts as late, since twelve minutes only meets a requirement. For the same reason we cannot say what she would have been owed with a single sale.",
+    "per_choice": {
+     "A": "More than ten minutes is needed to count as late. It is not said to be enough.",
+     "B": "She may have missed it for some other reason, such as going to the wrong platform.",
+     "C": "It might owe the traveler something for another reason. The rule is only about missed connections.",
+     "D": "The tickets were not sold in a single sale, and without that nothing is owed.",
+     "E": "Both conditions are needed, but nothing says that meeting them is enough."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-penhall-pay",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.most_strongly_supported",
+   "subtype": "inference",
+   "skills": [
+    "each part up, the whole down",
+    "most strongly supported"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At the Penhall works, the average pay of workers under forty is higher than it was five years ago, and so is the average pay of workers of forty and over. Yet the average pay of all of the workers taken together is lower than it was five years ago.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most of the workers at the works now belong to the age group that is paid less on average."
+    },
+    {
+     "id": "B",
+     "text": "The workers under forty are paid less on average than the workers of forty and over."
+    },
+    {
+     "id": "C",
+     "text": "Some workers at the works are paid less now than they were paid five years ago."
+    },
+    {
+     "id": "D",
+     "text": "One of the two age groups is paid less on average and makes up a larger share of the workers than before."
+    },
+    {
+     "id": "E",
+     "text": "The number of workers at the works is larger now than it was five years ago."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "If both averages rise and the total falls, the shares of the two groups must have changed.",
+    "trap": "Choice B is what we would guess from other workplaces, but nothing here says which group earns less.",
+    "full": "The overall average depends on the pay in each group and on how many workers are in each. Pay went up in both. So the fall must come from the numbers: a larger share of the workers are now in the group with the lower pay. We cannot tell which group that is or whether it is now the majority.",
+    "per_choice": {
+     "A": "That group's share has grown, but it could still be under half.",
+     "B": "One group must be paid less, but we are not told which one it is.",
+     "C": "Every single worker who stayed could have had a raise.",
+     "D": "If both groups went up and the total still went down, the mix must have moved toward the lower-paid group.",
+     "E": "The mix can change while the number stays the same or falls."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-recipe-readers",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.most_strongly_supported",
+   "subtype": "inference",
+   "skills": [
+    "doing the subtraction",
+    "most strongly supported"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a test of a cooking app, some people read the whole recipe before they began. On average they finished in 50 minutes, 15 of which they spent reading. The others began at once and read as they went. On average they finished in 45 minutes, 5 of which they spent reading.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "On average, the people who read the whole recipe first spent less time on the cooking itself."
+    },
+    {
+     "id": "B",
+     "text": "On average, the people who began at once read a smaller part of the recipe than the others."
+    },
+    {
+     "id": "C",
+     "text": "On average, the people who read the whole recipe first made fewer mistakes as they cooked."
+    },
+    {
+     "id": "D",
+     "text": "The people who began at once would have finished sooner if they had read the whole recipe first."
+    },
+    {
+     "id": "E",
+     "text": "The people who read the whole recipe first had less experience of cooking than the others."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Take the reading time away from the total to get the time spent cooking.",
+    "trap": "Choice B seems to follow from \"5 minutes, not 15\", but less time reading does not have to mean less of the recipe read.",
+    "full": "Those who read first took longer in all, but 15 of their 50 minutes went on reading. That leaves 35 minutes of cooking. The others spent 40 of their 45 minutes cooking. So the group with the longer total had the shorter cooking time.",
+    "per_choice": {
+     "A": "Fifty minus 15 is 35 minutes. Forty-five minus 5 is 40 minutes.",
+     "B": "They spent less time reading. They could have read all of it quickly, or read each step only once.",
+     "C": "That may well be so, but we are told only about times.",
+     "D": "Those who read first took longer in all. Nothing suggests that the others would have been quicker.",
+     "E": "Nothing is said about how much either group had cooked before."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-varda-moth",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.most_strongly_supported",
+   "subtype": "inference",
+   "skills": [
+    "what a presumption does and does not show",
+    "most strongly supported"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The credit for discovering a species goes to the first person to describe it in print, unless that person learned of it from someone else. Anyone who read another person's notes on a species before describing it in print is presumed to have learned of it from those notes. Ito was the first person to describe the Varda moth in print. A year earlier, she had read Brandt's notes on it.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Unless there is reason to set the presumption aside, the credit for discovering the Varda moth goes to Brandt."
+    },
+    {
+     "id": "B",
+     "text": "Ito would not have described the Varda moth in print if she had not read Brandt's notes on it."
+    },
+    {
+     "id": "C",
+     "text": "Unless there is reason to set the presumption aside, the credit for discovering the Varda moth does not go to Ito."
+    },
+    {
+     "id": "D",
+     "text": "Brandt knew of the Varda moth before anyone else who has described it in print."
+    },
+    {
+     "id": "E",
+     "text": "If Ito had not read Brandt's notes on the Varda moth, the credit for discovering it would have gone to her."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Apply each sentence to Ito, and stop where the rules stop.",
+    "trap": "Choice A gives the credit to the next person in line, but no rule here does that.",
+    "full": "Ito was first in print, so the credit is hers unless she learned of the moth from someone else. She read Brandt's notes first, so she is presumed to have done just that. As long as the presumption stands, she does not get the credit. Nothing here says who does.",
+    "per_choice": {
+     "A": "The rules do not say who gets the credit when the first person in print loses it.",
+     "B": "A presumption says how the case is to be treated, not what really happened.",
+     "C": "She read the notes first, so she is presumed to have learned of the moth from them, and that rules out the credit.",
+     "D": "Brandt had notes before Ito's description, but others could have known of the moth earlier.",
+     "E": "She might have learned of the moth from someone else."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-a-winter-concrete",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.most_strongly_supported",
+   "subtype": "inference",
+   "skills": [
+    "putting two facts together",
+    "most strongly supported"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The colder concrete is, the more slowly it hardens. In winter, builders often cover fresh concrete with heated blankets. The blankets keep the top few centimeters warm, but the middle of a thick slab stays nearly as cold as the ground. Builders usually judge whether a slab can bear weight by testing its surface.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A thick slab may harden more slowly under heated blankets than it would without them."
+    },
+    {
+     "id": "B",
+     "text": "A thick slab under heated blankets may be harder than a test of it suggests."
+    },
+    {
+     "id": "C",
+     "text": "A thick slab under heated blankets may be softer than a test of it suggests."
+    },
+    {
+     "id": "D",
+     "text": "A slab that hardens slowly may end up weaker than a slab that hardens fast."
+    },
+    {
+     "id": "E",
+     "text": "A thin slab may need heated blankets for a longer time than a thick slab does."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The part that is tested is the part that hardens first.",
+    "trap": "Choice D sounds like common sense about cold weather, but nothing is said about final strength.",
+    "full": "Warm concrete hardens faster. Under a blanket, the surface of a thick slab is warm and the middle is not. So the surface gets ahead of the middle. A test of the surface alone can make the slab seem harder than it is all the way through.",
+    "per_choice": {
+     "A": "The blankets warm the top and are not said to cool anything.",
+     "B": "This is backward. The part that is tested is the part that hardens first.",
+     "C": "The surface is warm and hardens sooner than the cold middle, and the surface is what builders usually test.",
+     "D": "The facts are about how fast concrete hardens, not how strong it is in the end.",
+     "E": "Only the middle of thick slabs is said to stay cold."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

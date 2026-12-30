@@ -1,0 +1,93 @@
+{
+  "stages": [
+    "reading",
+    "understanding",
+    "setup",
+    "working",
+    "evaluating_choices",
+    "pacing"
+  ],
+  "causes": [
+    {
+      "id": "RULE_GAP",
+      "label": "Did not know the rule",
+      "stage": "understanding",
+      "sections": [
+        "reg"
+      ],
+      "description": "The rule, standard or law was not known."
+    },
+    {
+      "id": "RULE_MIXED",
+      "label": "Mixed up two rules",
+      "stage": "understanding",
+      "sections": [
+        "reg"
+      ],
+      "description": "Used a rule that belongs to a different case, entity or standard."
+    },
+    {
+      "id": "OLD_AMOUNT",
+      "label": "Used an old amount or repealed rule",
+      "stage": "understanding",
+      "sections": [
+        "reg"
+      ],
+      "description": "The limit, rate or rule was right for another year."
+    },
+    {
+      "id": "MISSED_FACT",
+      "label": "Missed a fact or date",
+      "stage": "reading",
+      "sections": [
+        "reg"
+      ],
+      "description": "A date, a party or a condition in the facts was not used."
+    },
+    {
+      "id": "WRONG_SETUP",
+      "label": "Set up the calculation wrong",
+      "stage": "setup",
+      "sections": [
+        "reg"
+      ],
+      "description": "Left out a step, added an item that does not belong, or took steps out of order."
+    },
+    {
+      "id": "DOCUMENT_MISS",
+      "label": "Missed something in the documents",
+      "stage": "reading",
+      "sections": [
+        "reg"
+      ],
+      "description": "The answer was in an exhibit that was skipped or misread."
+    },
+    {
+      "id": "SLIP",
+      "label": "Arithmetic or sign slip",
+      "stage": "working",
+      "sections": [
+        "reg"
+      ],
+      "description": "The method was right and the number was not."
+    },
+    {
+      "id": "SECOND_BEST",
+      "label": "Picked a true but weaker choice",
+      "stage": "evaluating_choices",
+      "sections": [
+        "reg"
+      ],
+      "description": "The choice was true or tempting but did not answer what was asked."
+    },
+    {
+      "id": "RUSHED",
+      "label": "Ran short of time",
+      "stage": "pacing",
+      "sections": [
+        "reg"
+      ],
+      "description": "Guessed or left it because of the clock."
+    }
+  ]
+}

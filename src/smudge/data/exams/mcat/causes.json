@@ -1,0 +1,139 @@
+{
+  "stages": [
+    "reading",
+    "understanding",
+    "setup",
+    "working",
+    "evaluating_choices",
+    "pacing"
+  ],
+  "causes": [
+    {
+      "id": "CONTENT_GAP",
+      "label": "Did not know the fact",
+      "stage": "understanding",
+      "sections": [
+        "chem",
+        "bio",
+        "psych"
+      ],
+      "description": "The question needed a fact, term or formula you had not learned."
+    },
+    {
+      "id": "CONTENT_MIXUP",
+      "label": "Mixed up two similar ideas",
+      "stage": "understanding",
+      "sections": [
+        "chem",
+        "bio",
+        "psych"
+      ],
+      "description": "You knew the topic but swapped two terms or processes, such as Km and Vmax or proactive and retroactive."
+    },
+    {
+      "id": "FIGURE_READ",
+      "label": "Misread a table or figure",
+      "stage": "reading",
+      "sections": [
+        "chem",
+        "bio",
+        "psych"
+      ],
+      "description": "You read the wrong row, curve, axis or unit."
+    },
+    {
+      "id": "PASSAGE_LINK",
+      "label": "Missed the clue in the passage",
+      "stage": "reading",
+      "sections": [
+        "chem",
+        "bio",
+        "psych"
+      ],
+      "description": "The passage gave the fact you needed and you did not connect it to the question."
+    },
+    {
+      "id": "DESIGN",
+      "label": "Study design slip",
+      "stage": "understanding",
+      "sections": [
+        "chem",
+        "bio",
+        "psych"
+      ],
+      "description": "You missed a control, a confounding variable or what a result can show."
+    },
+    {
+      "id": "SETUP",
+      "label": "Wrong formula or setup",
+      "stage": "setup",
+      "sections": [
+        "chem",
+        "bio"
+      ],
+      "description": "You chose the wrong relationship, or set up the ratio or units wrongly."
+    },
+    {
+      "id": "MATH_SLIP",
+      "label": "Arithmetic or estimate slip",
+      "stage": "working",
+      "sections": [
+        "chem",
+        "bio",
+        "psych"
+      ],
+      "description": "The setup was right, but a power of ten, a sign or a rounding went wrong."
+    },
+    {
+      "id": "CARS_MAIN",
+      "label": "Lost the author's main point",
+      "stage": "understanding",
+      "sections": [
+        "cars"
+      ],
+      "description": "You took an example or someone else's view for the author's own point."
+    },
+    {
+      "id": "CARS_OUTSIDE",
+      "label": "Used outside opinion",
+      "stage": "evaluating_choices",
+      "sections": [
+        "cars"
+      ],
+      "description": "You chose what seems true in general, not what the passage supports."
+    },
+    {
+      "id": "CARS_EXTEND",
+      "label": "Applied the idea to the wrong case",
+      "stage": "evaluating_choices",
+      "sections": [
+        "cars"
+      ],
+      "description": "The new case matched the topic of the passage but not its reasoning."
+    },
+    {
+      "id": "HALF_RIGHT",
+      "label": "Chose a half-right answer",
+      "stage": "evaluating_choices",
+      "sections": [
+        "chem",
+        "cars",
+        "bio",
+        "psych"
+      ],
+      "description": "Part of the choice was right, and you did not check the rest."
+    },
+    {
+      "id": "RUSHED",
+      "label": "Rushed or ran out of time",
+      "stage": "pacing",
+      "sections": [
+        "chem",
+        "cars",
+        "bio",
+        "psych"
+      ],
+      "description": "You guessed, or skipped a check, because of the clock."
+    }
+  ]
+}

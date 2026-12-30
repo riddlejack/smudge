@@ -1,0 +1,93 @@
+{
+  "id": "aws-solutions-architect-associate",
+  "name": "AWS Solutions Architect Associate",
+  "full_name": "AWS Certified Solutions Architect - Associate (SAA-C03)",
+  "group": "Technology",
+  "aliases": [
+    "aws",
+    "amazon web services",
+    "cloud",
+    "saa-c03",
+    "saa",
+    "solutions architect"
+  ],
+  "status": "outline",
+  "edition": {
+    "year": "SAA-C03",
+    "checked": "2026-12-22"
+  },
+  "body": {
+    "name": "AWS",
+    "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/"
+  },
+  "knowledge": true,
+  "scale": {
+    "kind": "points",
+    "min": 100,
+    "max": 1000,
+    "unit": "scaled score",
+    "shown": "Scores run from 100 to 1,000 and 720 passes. This app shows only your own accuracy and never turns it into a scaled score.",
+    "pass": 720,
+    "scored_questions": 50
+  },
+  "sections": [
+    {
+      "id": "exam",
+      "name": "AWS Solutions Architect Associate",
+      "short": "SAA",
+      "scored_sections": 1,
+      "questions_per_section": 65,
+      "scored_questions_per_test": 50,
+      "minutes": 130,
+      "seconds_per_question": 120,
+      "blocks": [
+        {
+          "name": "AWS Solutions Architect Associate",
+          "questions": 65,
+          "minutes": 130
+        }
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "AWS Solutions Architect Associate",
+      "minutes": 130
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, one answer",
+      "here": "yes"
+    },
+    {
+      "name": "Multiple response: two or more right answers",
+      "here": "yes"
+    }
+  ],
+  "missing": [
+    "There are no Smudge questions for this exam yet. This is the outline only: log practice you do elsewhere."
+  ],
+  "links": [
+    {
+      "name": "Exam guide",
+      "what": "The official outline and list of services",
+      "url": "https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.html",
+      "free": true
+    },
+    {
+      "name": "Certification page",
+      "what": "AWS practice questions and exam prep",
+      "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/"
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 90
+}

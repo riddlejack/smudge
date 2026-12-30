@@ -1,0 +1,2119 @@
+{
+ "format": 1,
+ "pack": "cfa-1-session2-1",
+ "exam": "cfa-1",
+ "title": "Session 2 starter set",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "cfa-1-equity-two-stage",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.equity",
+   "subtype": "dcf",
+   "skills": [
+    "two-stage dividend model"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A share has just paid a yearly dividend of \\$2.00. Dividends will grow 12% a year for two years and 4% a year after that. The required return is 10%. The value of the share is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$34.67"
+    },
+    {
+     "id": "B",
+     "text": "\\$40.05"
+    },
+    {
+     "id": "C",
+     "text": "\\$43.64"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Value the shares at the end of Year 2, then discount that value for two years.",
+    "trap": "The terminal value built from the Year 3 dividend sits at Year 2.",
+    "full": "Dividends: \\$2.24 and \\$2.5088. Value at Year 2: $2.5088(1.04)/(0.10 - 0.04) = 43.49$. Value now: $2.24/1.10 + (2.5088 + 43.49)/1.10^2 = 40.05$.",
+    "per_choice": {
+     "A": "This uses 4% growth from the start and ignores the fast-growth years.",
+     "C": "This discounts the Year 2 terminal value for only one year."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Discounted Dividend Valuation (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/discounted-dividend-valuation"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-equity-justified-pe",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.equity",
+   "subtype": "multiples",
+   "skills": [
+    "justified P/E"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company pays out 40% of its earnings, earns a return on equity of 15% and has a required return on equity of 12%. Growth is expected to stay at the sustainable rate. Its justified forward price-to-earnings ratio is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "13.3"
+    },
+    {
+     "id": "B",
+     "text": "14.5"
+    },
+    {
+     "id": "C",
+     "text": "20.0"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Growth is $0.60 \\times 15\\% = 9\\%$; then divide the payout by $r - g$.",
+    "trap": "Growth comes from retained earnings, not from the earnings paid out.",
+    "full": "$g = (1 - 0.40)(0.15) = 9\\%$. Forward P/E: $0.40 / (0.12 - 0.09) = 13.3$.",
+    "per_choice": {
+     "B": "This is the trailing ratio, which is higher by one year of growth.",
+     "C": "This divides the share of earnings kept, not the share paid out, by $r - g$."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Discounted Dividend Valuation (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/discounted-dividend-valuation"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-equity-ev-ebitda",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.equity",
+   "subtype": "multiples",
+   "skills": [
+    "enterprise value"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company has ordinary shares with a market value of \\$1,800 million, debt with a market value of \\$600 million, preferred stock of \\$100 million, cash of \\$250 million and EBITDA of \\$300 million. Its EV/EBITDA multiple is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6.0"
+    },
+    {
+     "id": "B",
+     "text": "7.2"
+    },
+    {
+     "id": "C",
+     "text": "7.5"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Enterprise value is equity plus debt plus preferred stock, less cash.",
+    "trap": "Preferred stock is a claim on the business too, so it counts.",
+    "full": "$(1{,}800 + 600 + 100 - 250) / 300 = 2{,}250 / 300 = 7.5$.",
+    "per_choice": {
+     "A": "This uses the market value of the ordinary shares alone.",
+     "B": "This leaves out the preferred stock."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Market-Based Valuation: Price and Enterprise Value Multiples (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/market-based-valuation-price-enterprise-value-multiples"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-equity-split-divisor",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.equity",
+   "subtype": "trading",
+   "skills": [
+    "index construction"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A price-weighted index holds one share each of three companies priced at \\$60, \\$30 and \\$90, and its divisor is 3. The \\$90 share splits three-for-one. The new divisor is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2.0"
+    },
+    {
+     "id": "B",
+     "text": "3.0"
+    },
+    {
+     "id": "C",
+     "text": "5.0"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Choose the divisor that leaves the index level unchanged.",
+    "trap": "A split changes nothing about value, so it must not move the index.",
+    "full": "Before: $(60 + 30 + 90)/3 = 60$. After: prices add up to $60 + 30 + 30 = 120$, so the divisor must be $120/60 = 2.0$.",
+    "per_choice": {
+     "B": "Keeping the divisor would make the index fall from 60 to 40 because of the split alone.",
+     "C": "This counts the extra shares. A price-weighted index still holds one share of each company."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "Nikkei Stock Average Index Guidebook (price weighting and the divisor)",
+      "url": "https://indexes.nikkei.co.jp/nkave/archives/file/nikkei_stock_average_guidebook_en.pdf"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-equity-ex-date",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.equity",
+   "subtype": "returns",
+   "skills": [
+    "dividend dates"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A US company sets Thursday, a business day, as the record date for a regular cash dividend. US stock trades settle one business day after the trade. The last day on which an investor can buy the shares in a normal trade and receive the dividend is:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Tuesday."
+    },
+    {
+     "id": "B",
+     "text": "Thursday."
+    },
+    {
+     "id": "C",
+     "text": "Wednesday."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The trade must settle by the record date.",
+    "trap": "Under one-day settlement the ex-dividend date is usually the record date itself.",
+    "full": "A trade on Wednesday settles on Thursday, the record date. Shares bought on or after the ex-dividend date, Thursday, do not carry the dividend.",
+    "per_choice": {
+     "A": "This was right when trades took two business days to settle.",
+     "B": "Thursday is the ex-dividend date. A buyer that day is not on the books in time."
+    },
+    "refs": [
+     {
+      "name": "SEC, Investor.gov, Ex-dividend dates",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-equity-float-weight",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.equity",
+   "subtype": "trading",
+   "skills": [
+    "float adjustment"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An index of three shares is weighted by float-adjusted market value. Company K has 100 million shares, 40% of them in free float, priced at \\$50. Company L has 60 million shares, all in free float, priced at \\$50. Company M has 200 million shares, 25% of them in free float, priced at \\$100. The weight of K is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "18%"
+    },
+    {
+     "id": "B",
+     "text": "20%"
+    },
+    {
+     "id": "C",
+     "text": "25%"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Multiply price by the shares in free float only.",
+    "trap": "Closely held shares do not count toward the weight.",
+    "full": "Float values: K \\$2,000 million, L \\$3,000 million, M \\$5,000 million. K: $2{,}000/10{,}000 = 20\\%$.",
+    "per_choice": {
+     "A": "This uses all shares and ignores the free float.",
+     "C": "This is the price weight: 50 out of 200."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "FTSE Russell, Free Float Restrictions",
+      "url": "https://www.lseg.com/content/dam/ftse-russell/en_us/documents/policy-documents/free-float-restrictions.pdf"
+     },
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Security Market Indexes (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/security-market-indexes"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-equity-buyback",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.equity",
+   "subtype": "returns",
+   "skills": [
+    "buyback and EPS"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company has net income of \\$40 million, 10 million shares and a share price of \\$50. It borrows \\$50 million at an after-tax cost of 5% and uses it all to buy back shares at \\$50. Earnings per share after the buyback are *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$3.75"
+    },
+    {
+     "id": "B",
+     "text": "\\$4.00"
+    },
+    {
+     "id": "C",
+     "text": "\\$4.17"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Take the after-tax interest off earnings and the bought shares off the count.",
+    "trap": "A buyback paid for with debt changes both the top and the bottom of the ratio.",
+    "full": "Interest after tax: \\$2.5 million. Shares left: 9 million. $37.5/9 = 4.17$, up from \\$4.00, because the earnings yield of 8% is above the 5% cost of debt.",
+    "per_choice": {
+     "A": "This subtracts the interest but keeps the old share count.",
+     "B": "This is the figure before the buyback. Earnings and share count both change."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Analysis of Dividends and Share Repurchases (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-of-dividends-and-share-repurchases"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-equity-capm-value",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.equity",
+   "subtype": "capm",
+   "skills": [
+    "CAPM and valuation"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A share trades at \\$40.00. An analyst expects it to pay a dividend of \\$0.60 and to trade at \\$43.00 in one year. The risk-free rate is 3%, the expected market return is 8%, and the share's beta is 1.4. Based on the CAPM, the share is *most likely*:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "overvalued, since its required return is 10.0%."
+    },
+    {
+     "id": "B",
+     "text": "undervalued, since its required return is 7.0%."
+    },
+    {
+     "id": "C",
+     "text": "undervalued, since the forecast return is above 8.0%."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Compare the forecast return with the CAPM required return.",
+    "trap": "Beating the market's expected return is not enough for a share with a beta above 1.",
+    "full": "Forecast: $(43.00 + 0.60 - 40.00)/40.00 = 9.0\\%$. Required: $3\\% + 1.4(8\\% - 3\\%) = 10.0\\%$. The forecast is too low for the risk, so the share is overvalued.",
+    "per_choice": {
+     "B": "7.0% is the risk premium of 1.4 × 5%. The risk-free rate still has to be added.",
+     "C": "The hurdle is the return required for this share's beta, not the market's return."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Portfolio Risk and Return: Part II (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/portfolio-risk-return-part-2"
+     },
+     {
+      "read": "2026-12-26",
+      "name": "NYU Stern, Shapiro, Foundations of Finance, Lecture Notes 9: The CAPM",
+      "url": "https://pages.stern.nyu.edu/~ashapiro/courses/B01.231103/FFL09.pdf"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-fixed-flat-price",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.fixed",
+   "subtype": "pricing",
+   "skills": [
+    "full and flat price"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bond pays a 6% annual coupon in semiannual payments. At the last coupon date it had exactly three years to maturity. It is now 60 days into a 180-day coupon period (30/360 day count), and its yield to maturity is 8%, stated on a semiannual bond basis. Per 100 of par value, its flat price is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "94.76"
+    },
+    {
+     "id": "B",
+     "text": "95.00"
+    },
+    {
+     "id": "C",
+     "text": "96.00"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Price the bond at the last coupon date, grow it for a third of a period, then subtract accrued interest.",
+    "trap": "The quoted (flat) price leaves out accrued interest.",
+    "full": "Price at the last coupon date: 94.7579. Full price: $94.7579(1.04)^{60/180} = 96.0048$. Accrued interest: $3 \\times 60/180 = 1.00$. Flat price: 95.00.",
+    "per_choice": {
+     "A": "This is the price at the last coupon date.",
+     "C": "This is the full price. Accrued interest of 1.00 has not been taken off."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Fixed-Income Bond Valuation: Prices and Yields (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/fixed-income-bond-valuation-prices-and-yields"
+     },
+     {
+      "read": "2026-12-26",
+      "name": "Case Western Reserve University, Ritchken, Price Quotations and Accrued Interest",
+      "url": "https://faculty.weatherhead.case.edu/ritchken/textbook/Fixed_Income/Chap_revised_1.pdf"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-fixed-forward",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.fixed",
+   "subtype": "term_structure",
+   "skills": [
+    "implied forward rates"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Annual spot rates for one, two and three years are 3.00%, 3.50% and 4.20%, with annual compounding. The one-year rate two years from now (the “2y1y” forward rate) is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4.81%"
+    },
+    {
+     "id": "B",
+     "text": "4.90%"
+    },
+    {
+     "id": "C",
+     "text": "5.61%"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Divide three years of growth at the three-year rate by two years at the two-year rate.",
+    "trap": "The first number in 2y1y is when the loan starts, the second is how long it runs.",
+    "full": "$\\dfrac{1.0420^3}{1.0350^2} - 1 = 5.61\\%$.",
+    "per_choice": {
+     "A": "This is the two-year rate starting one year from now (1y2y).",
+     "B": "This adds the rise in spot rates to the three-year rate, which is not how forward rates link."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, The Term Structure of Interest Rates (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/the-term-structure-of-interest-rates-spot-par-and-forward-curves"
+     },
+     {
+      "read": "2026-12-26",
+      "name": "NYU Stern, Carpenter, Debt Instruments and Markets: Forward Contracts and Forward Rates",
+      "url": "https://pages.stern.nyu.edu/~jcarpen0/courses/b403333/07forward.pdf"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-fixed-convexity",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.fixed",
+   "subtype": "rate_risk",
+   "skills": [
+    "duration and convexity"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bond has an annual modified duration of 7.2 and an annual convexity of 68. If its yield to maturity rises by 125 basis points, its price will change by *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "−9.53%"
+    },
+    {
+     "id": "B",
+     "text": "−8.47%"
+    },
+    {
+     "id": "C",
+     "text": "−7.94%"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "$-\\text{ModDur}\\,\\Delta y + \\tfrac{1}{2}\\,\\text{Convexity}\\,(\\Delta y)^2$.",
+    "trap": "Positive convexity makes a loss smaller, not larger.",
+    "full": "$-7.2(0.0125) + \\tfrac12(68)(0.0125)^2 = -9.00\\% + 0.53\\% = -8.47\\%$.",
+    "per_choice": {
+     "A": "This subtracts the convexity adjustment. For an option-free bond it is added whichever way yields move.",
+     "C": "This leaves out the one-half in the convexity term."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Yield-Based Bond Convexity and Portfolio Properties (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/yield-based-bond-convexity-and-portfolio-properties"
+     },
+     {
+      "read": "2026-12-26",
+      "name": "NYU Stern, Shapiro, Foundations of Finance, Lecture Notes 13: Bond Portfolio Management",
+      "url": "https://pages.stern.nyu.edu/~ashapiro/courses/B01.231103/FFL13.pdf"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-fixed-pvbp",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.fixed",
+   "subtype": "rate_risk",
+   "skills": [
+    "price value of a basis point"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bond position has a full market value of \\$8,000,000. The bond pays semiannual coupons, its annual Macaulay duration is 6.30, and its yield to maturity is 5.00% on a semiannual bond basis. If the yield changes by one basis point, the value of the position changes by *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$4,800"
+    },
+    {
+     "id": "B",
+     "text": "\\$4,917"
+    },
+    {
+     "id": "C",
+     "text": "\\$5,040"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Turn Macaulay duration into modified duration using the yield per period.",
+    "trap": "Use the 2.5% periodic yield, not the 5% annual one.",
+    "full": "Modified duration: $6.30/1.025 = 6.1463$. Change: $6.1463 \\times 0.0001 \\times 8{,}000{,}000 = 4,917$.",
+    "per_choice": {
+     "A": "This divides by one plus the full annual yield. With semiannual coupons, divide by one plus half of it.",
+     "C": "This uses Macaulay duration without turning it into modified duration."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Yield-Based Bond Duration Measures and Properties (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/yield-based-bond-duration-measures-and-properties"
+     },
+     {
+      "read": "2026-12-26",
+      "name": "NYU Stern, Shapiro, Foundations of Finance, Lecture Notes 13: Bond Portfolio Management",
+      "url": "https://pages.stern.nyu.edu/~ashapiro/courses/B01.231103/FFL13.pdf"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-fixed-expected-loss",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.fixed",
+   "subtype": "credit",
+   "skills": [
+    "expected loss"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A one-year corporate bond has a 2.0% probability of default, and investors expect to recover 35% of the exposure if it defaults. The expected loss is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0.70%"
+    },
+    {
+     "id": "B",
+     "text": "1.30%"
+    },
+    {
+     "id": "C",
+     "text": "2.00%"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Multiply the probability of default by one minus the recovery rate.",
+    "trap": "Recovery rate and loss given default add up to 100%.",
+    "full": "$2.0\\% \\times (1 - 0.35) = 1.30\\%$.",
+    "per_choice": {
+     "A": "This multiplies by the recovery rate. The loss is the part that is not recovered.",
+     "C": "This assumes nothing is recovered."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Credit Risk (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/credit-risk"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-fixed-callable",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.fixed",
+   "subtype": "rate_risk",
+   "skills": [
+    "embedded options"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A callable bond and an option-free bond have the same issuer, coupon and maturity. Benchmark yields fall to well below the coupon rate. Compared with the option-free bond, the callable bond *most likely* has an effective duration that is:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "lower, because its price is held down near the call price."
+    },
+    {
+     "id": "B",
+     "text": "higher, because its cash flows now have less certain timing."
+    },
+    {
+     "id": "C",
+     "text": "the same, because the two bonds have the same promised cash flows."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "When rates are low the issuer is likely to call, so further falls barely lift the price.",
+    "trap": "The issuer owns the call, and its value rises at the investor's expense.",
+    "full": "When yields are far below the coupon, refinancing pays and a call is likely. Buyers will not pay much more than the call price, so the callable bond's price reacts less to a change in yields. That is a lower effective duration, and usually negative convexity.",
+    "per_choice": {
+     "B": "Uncertain timing is why effective duration is used. It does not raise the number.",
+     "C": "The cash flows are not the same in practice, because the issuer may repay early."
+    },
+    "refs": [
+     {
+      "name": "SEC, Investor.gov, Callable or redeemable bonds",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/callable-or-redeemable-bonds",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-fixed-repo",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.fixed",
+   "subtype": "markets",
+   "skills": [
+    "repurchase agreements"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A dealer funds a bond with a market value of \\$5,000,000 through a 30-day repo. The haircut, stated as a percentage of the bond's market value, is 3%. The repo rate is 4.50% on a 360-day year. The dealer's repurchase price is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$4,868,188"
+    },
+    {
+     "id": "B",
+     "text": "\\$5,018,750"
+    },
+    {
+     "id": "C",
+     "text": "\\$5,169,312"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Take the haircut off first, then add 30 days of interest.",
+    "trap": "Interest runs on the cash lent, not on the value of the bond.",
+    "full": "Cash lent: \\$5,000,000 × 0.97 = \\$4,850,000. Interest: \\$4,850,000 × 4.50% × 30/360 = \\$18,187.50. Total: \\$4,868,188.",
+    "per_choice": {
+     "B": "This borrows the full market value and ignores the haircut.",
+     "C": "This adds the haircut to the bond's value. A haircut makes the loan smaller than the collateral."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "Federal Reserve Bank of New York, Staff Report 529, Repo and Securities Lending (haircuts)",
+      "url": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr529.pdf"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-fixed-tranches",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.fixed",
+   "subtype": "securitization",
+   "skills": [
+    "subordination"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A securitization has \\$500 million of loans, funded by \\$400 million of senior notes, \\$60 million of mezzanine notes and \\$40 million of equity. Losses go to the lowest-ranking class first. If \\$55 million of principal is lost, the mezzanine notes lose:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0% of their principal."
+    },
+    {
+     "id": "B",
+     "text": "11% of their principal."
+    },
+    {
+     "id": "C",
+     "text": "25% of their principal."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Wipe out the equity first, then pass what is left up to the mezzanine notes.",
+    "trap": "Losses are not shared in proportion.",
+    "full": "The equity takes \\$40 million. The other \\$15 million falls on the mezzanine notes: $15/60 = 25\\%$. The senior notes lose nothing.",
+    "per_choice": {
+     "A": "The equity absorbs only the first \\$40 million of the losses.",
+     "B": "This spreads the loss evenly over the pool. The classes rank one after another."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Asset-Backed Security Instrument and Market Features (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/asset-backed-security-abs-instrument-and-market-features"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-fixed-frn",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.fixed",
+   "subtype": "yields",
+   "skills": [
+    "quoted and required margin"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A floating-rate note pays its reference rate plus a quoted margin of 150 basis points. Since issue, the issuer's credit quality has worsened, and investors now require a margin of 210 basis points. On its next reset date the note will *most likely* trade:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "below par."
+    },
+    {
+     "id": "B",
+     "text": "above par."
+    },
+    {
+     "id": "C",
+     "text": "at par, since its coupon resets to the market rate."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Compare the margin the note pays with the margin investors require.",
+    "trap": "A floating coupon protects against moves in the reference rate, not against a change in credit risk.",
+    "full": "The note pays 150 basis points over the reference rate and investors want 210. The shortfall of 60 basis points a year is made up by a price below par.",
+    "per_choice": {
+     "B": "The note pays less than investors now require, so they will not pay a premium.",
+     "C": "Only the reference rate resets. The quoted margin is fixed at issue."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Yield and Yield Spread Measures for Floating-Rate Instruments (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/yield-and-yield-spread-measures-for-floating-rate-instruments"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-deriv-carry",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.deriv",
+   "subtype": "forwards",
+   "skills": [
+    "cost of carry"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Gold trades at \\$2,000 an ounce. The risk-free rate is 5% a year, compounded annually. Storing an ounce for six months costs \\$10 in present value terms, and gold pays no income or other benefit. The six-month no-arbitrage forward price is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$2,039.14"
+    },
+    {
+     "id": "B",
+     "text": "\\$2,049.39"
+    },
+    {
+     "id": "C",
+     "text": "\\$2,059.64"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Add the present value of costs to the spot price, then grow it at the risk-free rate.",
+    "trap": "Costs push the forward price up; income pushes it down.",
+    "full": "$(2{,}000 + 10)(1.05)^{0.5} = 2,059.64$.",
+    "per_choice": {
+     "A": "This subtracts the storage cost. Costs of holding an asset raise its forward price; benefits lower it.",
+     "B": "This leaves out the storage cost."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Arbitrage, Replication, and the Cost of Carry in Pricing Derivatives (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/arbitrage-replication-cost-of-carry-in-pricing-derivatives"
+     },
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Pricing and Valuation of Forward Contracts (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/pricing-valuation-forward-contracts-underlying-varying-maturities"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-deriv-parity",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.deriv",
+   "subtype": "options",
+   "skills": [
+    "put–call parity"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A share that pays no dividend trades at \\$52.00. A six-month European call with an exercise price of \\$50.00 costs \\$4.10. The risk-free rate is 4% a year, compounded annually. The price of a six-month European put with the same exercise price is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$1.13"
+    },
+    {
+     "id": "B",
+     "text": "\\$2.10"
+    },
+    {
+     "id": "C",
+     "text": "\\$3.07"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "$p = c - S + X/(1 + r)^T$.",
+    "trap": "The exercise price is paid later, so use its present value.",
+    "full": "$4.10 - 52.00 + 50.00/1.04^{0.5} = 4.10 - 52.00 + 49.03 = 1.13$.",
+    "per_choice": {
+     "B": "This does not discount the exercise price.",
+     "C": "This adds the \\$0.97 of interest on the exercise price instead of taking it off."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Option Replication Using Put-Call Parity (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/option-replication-using-put-call-parity"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-deriv-binomial",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.deriv",
+   "subtype": "options",
+   "skills": [
+    "binomial model"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A share trades at \\$40. In one year it will be worth either \\$50 or \\$32. The risk-free rate is 5% a year, compounded annually, and the share pays no dividend. The value of a one-year European call with an exercise price of \\$42 is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$3.81"
+    },
+    {
+     "id": "B",
+     "text": "\\$4.23"
+    },
+    {
+     "id": "C",
+     "text": "\\$4.44"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Find the risk-neutral probability, weight the payoffs, then discount.",
+    "trap": "Actual probabilities are not needed, and guessing 50% gives a wrong price.",
+    "full": "$\\pi = (1.05 - 0.80)/(1.25 - 0.80) = 0.5556$. Payoffs: \\$8 and \\$0. Value: $0.5556 \\times 8 / 1.05 = 4.23$.",
+    "per_choice": {
+     "A": "This gives each outcome a 50% chance. The method uses the risk-neutral probability.",
+     "C": "This is the expected payoff in one year. It still has to be discounted."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Valuing a Derivative Using a One-Period Binomial Model (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/valuing-derivative-one-period-binomial-model"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-deriv-short-put",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.deriv",
+   "subtype": "options",
+   "skills": [
+    "option profit"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An investor sells a put with an exercise price of \\$35.00 for a premium of \\$2.40. At expiration the share trades at \\$31.00. Ignoring the time value of money, the investor's profit per share is:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "−\\$4.00"
+    },
+    {
+     "id": "B",
+     "text": "−\\$1.60"
+    },
+    {
+     "id": "C",
+     "text": "\\$2.40"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Subtract the put's payoff from the premium received.",
+    "trap": "Payoff and profit differ by the premium.",
+    "full": "The put pays its owner \\$35.00 − \\$31.00 = \\$4.00. The seller's profit is \\$2.40 − \\$4.00 = −\\$1.60.",
+    "per_choice": {
+     "A": "This is the payoff. The premium received has to be added.",
+     "C": "The seller keeps the full premium only if the put expires worthless."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "Options Industry Council, Cash-Secured Put",
+      "url": "https://www.optionseducation.org/strategies/all-strategies/cash-secured-put"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-deriv-forward-value",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.deriv",
+   "subtype": "forwards",
+   "skills": [
+    "forward value"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Nine months ago an investor went long a one-year forward contract on a share that pays no dividend, at a forward price of \\$102.00. The share now trades at \\$110.00. The risk-free rate is 4% a year, compounded annually. The value of the investor's position now is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$6.99"
+    },
+    {
+     "id": "B",
+     "text": "\\$8.00"
+    },
+    {
+     "id": "C",
+     "text": "\\$9.00"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Subtract the present value of the agreed price from the share price, using the time left.",
+    "trap": "Value during the life of the contract depends on the time remaining, not the time elapsed.",
+    "full": "$110.00 - 102.00/(1.04)^{0.25} = 9.00$.",
+    "per_choice": {
+     "A": "This grows the agreed price instead of discounting it.",
+     "B": "This compares the share price with the forward price without discounting the forward price."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Pricing and Valuation of Forward Contracts (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/pricing-valuation-forward-contracts-underlying-varying-maturities"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-deriv-dividend-effect",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.deriv",
+   "subtype": "options",
+   "skills": [
+    "factors in option value"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company unexpectedly raises the dividends it will pay before a set of European options on its shares expires. The current share price and all other inputs stay the same. The values of the options will *most likely*:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "fall for both calls and puts."
+    },
+    {
+     "id": "B",
+     "text": "fall for calls and rise for puts."
+    },
+    {
+     "id": "C",
+     "text": "rise for calls and fall for puts."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Option holders do not receive dividends, and paying them lowers the later share price.",
+    "trap": "The missing dividend hurts the call but helps the put.",
+    "full": "Put–call parity with dividends is $c - p = S - PV(D) - PV(X)$. A larger $PV(D)$ lowers the call relative to the put. The share price at expiration is lower than it would have been, which hurts calls and helps puts.",
+    "per_choice": {
+     "A": "Put holders gain, because the share is worth less after it pays out.",
+     "C": "This has the direction reversed. Dividends lower the share price expected after they are paid."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Pricing and Valuation of Options (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/pricing-valuation-options"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-alts-hurdle-fee",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.alts",
+   "subtype": "returns",
+   "skills": [
+    "fees and net return"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A hedge fund starts the year with \\$200 million and earns 15% before fees. It charges a 2% management fee on year-end assets before fees, and a 20% incentive fee on returns above a 5% hard hurdle, worked out after the management fee. There were no flows, and the fund is above its high-water mark. The investors' net return is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10.2%"
+    },
+    {
+     "id": "B",
+     "text": "10.7%"
+    },
+    {
+     "id": "C",
+     "text": "11.2%"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Take off the management fee and the \\$10 million hurdle before applying 20%.",
+    "trap": "With a hard hurdle the manager earns the fee only on the part above the hurdle.",
+    "full": "Gain: \\$30 million. Management fee: 2% × \\$230 = \\$4.60 million. Incentive fee: 20% × (30 − 4.60 − 10) = \\$3.08 million. Net: $(30 - 4.60 - 3.08)/200 = 11.2\\%$.",
+    "per_choice": {
+     "A": "This charges the incentive fee on the whole gain. A hard hurdle exempts the first 5%.",
+     "B": "This works out the incentive fee before taking off the management fee."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "NAIC Capital Markets Bureau, Primer: Hedge Funds",
+      "url": "https://content.naic.org/sites/default/files/capital-markets-primer-hedge-fund.pdf"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-alts-high-water",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.alts",
+   "subtype": "returns",
+   "skills": [
+    "high-water mark"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A hedge fund charges a 20% incentive fee on gains above its high-water mark. An investor's holding, measured after fees, was \\$120 million at the end of Year 1, its highest value to that date, and \\$105 million at the end of Year 2. At the end of Year 3 it is worth \\$126 million before the incentive fee. The Year 3 incentive fee is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$0.0 million"
+    },
+    {
+     "id": "B",
+     "text": "\\$1.2 million"
+    },
+    {
+     "id": "C",
+     "text": "\\$4.2 million"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Charge the fee only on the value above the earlier peak.",
+    "trap": "Winning back a loss does not earn a fee.",
+    "full": "$20\\% \\times (126 - 120) = 1.2$ million.",
+    "per_choice": {
+     "A": "The value is above the earlier peak of \\$120 million, so a fee is due.",
+     "C": "This charges a fee on the whole Year 3 gain, including the part that only makes up the loss."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "NAIC Capital Markets Bureau, Primer: Hedge Funds",
+      "url": "https://content.naic.org/sites/default/files/capital-markets-primer-hedge-fund.pdf"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-alts-roll",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.alts",
+   "subtype": "natural_resources",
+   "skills": [
+    "contango and roll return"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Futures prices for a commodity are higher the later the delivery month, and neither the spot price nor the shape of the curve changes over the year. An investor who stays long by selling each contract near expiration and buying the next one *most likely* earns, apart from interest on collateral, a return that is:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "negative."
+    },
+    {
+     "id": "B",
+     "text": "positive."
+    },
+    {
+     "id": "C",
+     "text": "zero, because the spot price is unchanged."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Each contract is bought above spot and slides down toward it.",
+    "trap": "A flat spot price does not mean a flat futures return.",
+    "full": "This curve is in contango. With spot unchanged, a contract bought at a higher price converges down to spot, so the investor loses each time. This is a negative roll return.",
+    "per_choice": {
+     "B": "A positive roll return needs a curve that slopes down, known as backwardation.",
+     "C": "The investor holds futures, not the commodity. Each contract falls toward spot as it nears delivery."
+    },
+    "refs": [
+     {
+      "name": "CFTC Glossary, contango and backwardation",
+      "url": "https://www.cftc.gov/LearnAndProtect/EducationCenter/CFTCGlossary/glossary_co.html",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-alts-clawback",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.alts",
+   "subtype": "structures",
+   "skills": [
+    "carried interest and clawback"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A private equity fund pays its general partner 20% of the profit on each deal as it is sold, with no hurdle, and has a clawback based on the whole fund. The first deal makes a profit of \\$40 million. The second and last deal loses \\$25 million. The general partner must return:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$3 million."
+    },
+    {
+     "id": "B",
+     "text": "\\$5 million."
+    },
+    {
+     "id": "C",
+     "text": "\\$8 million."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Compare the carry already paid with the carry due on the fund's total profit.",
+    "trap": "A later loss reduces the carry; it wipes it out only if the whole fund has no profit.",
+    "full": "Paid: 20% × \\$40 = \\$8 million. Due: 20% × (\\$40 − \\$25) = \\$3 million. Returned: \\$5 million.",
+    "per_choice": {
+     "A": "This is the carried interest the general partner may keep on the whole fund, not the amount to return.",
+     "C": "This is all of the carry paid on the first deal. The fund still made a profit, so part of it is kept."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "ILPA Principles 3.0 (carried interest and clawback)",
+      "url": "https://ilpa.org/wp-content/uploads/2019/06/ILPA-Principles-3.0_2019.pdf"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-alts-real-estate-leverage",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.alts",
+   "subtype": "real_assets",
+   "skills": [
+    "leverage in real estate"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An investor buys a building for \\$20 million with an interest-only loan for 60% of the price at 5% a year. Net operating income is \\$1.4 million a year. Ignoring taxes and other costs, the first-year cash return on the investor's equity is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4.0%"
+    },
+    {
+     "id": "B",
+     "text": "7.0%"
+    },
+    {
+     "id": "C",
+     "text": "10.0%"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Subtract the interest, then divide by the equity put in.",
+    "trap": "Borrowing at 5% against a building that yields 7% raises the return on equity.",
+    "full": "Interest: 5% × \\$12 million = \\$0.6 million. Equity: \\$8 million. $(1.4 - 0.6)/8 = 10.0\\%$.",
+    "per_choice": {
+     "A": "This divides cash after interest by the full price instead of by the equity.",
+     "B": "This is the return on the whole building, before the loan is considered."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-alts-survivorship",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.alts",
+   "subtype": "returns",
+   "skills": [
+    "survivorship bias"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A database of hedge funds lists only funds that are still open. Of ten funds of equal size that started the year, the eight still listed averaged a return of 9%, and the two that closed averaged −12%. For the year, the database's average return is too high by *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2.4 percentage points."
+    },
+    {
+     "id": "B",
+     "text": "4.2 percentage points."
+    },
+    {
+     "id": "C",
+     "text": "21.0 percentage points."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Work out the average for all ten funds and compare it with 9%.",
+    "trap": "The bias depends on both the share of closed funds and how far behind they were.",
+    "full": "All ten: $0.8(9\\%) + 0.2(-12\\%) = 4.8\\%$. Bias: $9.0 - 4.8 = 4.2$ percentage points.",
+    "per_choice": {
+     "A": "This counts only the closed funds' losses. It forgets that their weight is also taken from the 9% average.",
+     "C": "This is the gap between the two groups, not between the listed average and the true average."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "Malkiel and Saha, Hedge Funds: Risk and Return (survivorship bias)",
+      "url": "https://www.princeton.edu/~ceps/workingpapers/104malkiel.pdf"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-alts-proof-of-stake",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.alts",
+   "subtype": "digital",
+   "skills": [
+    "consensus methods"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two blockchain networks differ in how they agree on new blocks: one uses proof of work and the other proof of stake. In the proof-of-stake network, the right to propose or confirm blocks *most likely* depends on:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "how fast a participant solves a computing puzzle."
+    },
+    {
+     "id": "B",
+     "text": "the amount of the network's own cryptocurrency that a participant has locked up."
+    },
+    {
+     "id": "C",
+     "text": "whether a central operator has approved the participant to take part in the network."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "In proof of stake, participants put up their own coins as security.",
+    "trap": "Who may join a network is a separate question from how it reaches agreement.",
+    "full": "Proof of stake relies on participants who have invested cryptocurrency in the system and stand to lose from its failure. It needs far less computing than proof of work.",
+    "per_choice": {
+     "A": "This describes proof of work.",
+     "C": "This describes a permissioned network, which is a different matter from proof of stake."
+    },
+    "refs": [
+     {
+      "name": "NIST IR 8202, Blockchain Technology Overview, sections 4.1 and 4.2",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2018/NIST.IR.8202.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-portfolio-sd",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.portfolio",
+   "subtype": "risk_return",
+   "skills": [
+    "portfolio risk"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A portfolio holds 60% in shares with a standard deviation of 20% and 40% in bonds with a standard deviation of 10%. The correlation between them is 0.30. The portfolio's standard deviation is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "13.7%"
+    },
+    {
+     "id": "B",
+     "text": "15.0%"
+    },
+    {
+     "id": "C",
+     "text": "16.0%"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Add the two weighted variances and twice the weighted covariance, then take the square root.",
+    "trap": "The weighted average of standard deviations ignores diversification.",
+    "full": "$0.6^2(0.2^2) + 0.4^2(0.1^2) + 2(0.6)(0.4)(0.3)(0.2)(0.1) = 0.01888$. Square root: 13.7%.",
+    "per_choice": {
+     "B": "This is the plain average of the two figures and ignores both the weights and the correlation.",
+     "C": "This is the weighted average, which is right only if the correlation is one."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "OpenStax, Principles of Finance, 15.2 Risk and Return to Multiple Assets",
+      "url": "https://openstax.org/books/principles-finance/pages/15-2-risk-and-return-to-multiple-assets"
+     },
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Portfolio Risk and Return: Part I (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/portfolio-risk-return-part-1"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-portfolio-cml",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.portfolio",
+   "subtype": "capm",
+   "skills": [
+    "capital market line"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The risk-free rate is 3%. The market portfolio has an expected return of 8% and a standard deviation of 16%. An investor combines the two to reach a standard deviation of 12%. The expected return of the combined portfolio is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6.00%"
+    },
+    {
+     "id": "B",
+     "text": "6.75%"
+    },
+    {
+     "id": "C",
+     "text": "9.00%"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The weight in the market is 12/16, or 75%.",
+    "trap": "The quarter held in the risk-free asset earns 3%, not zero.",
+    "full": "$3\\% + (8\\% - 3\\%)(12/16) = 6.75\\%$.",
+    "per_choice": {
+     "A": "This is 75% of the market return and leaves out the return on the risk-free part.",
+     "C": "This adds the full risk-free rate to 75% of the whole market return. Only the excess return should be scaled."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Portfolio Risk and Return: Part II (public overview page)",
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/portfolio-risk-return-part-2"
+     },
+     {
+      "read": "2026-12-26",
+      "name": "NYU Stern, Shapiro, Foundations of Finance, Lecture Notes 9: The CAPM",
+      "url": "https://pages.stern.nyu.edu/~ashapiro/courses/B01.231103/FFL09.pdf"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-portfolio-treynor",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.portfolio",
+   "subtype": "performance",
+   "skills": [
+    "choosing a risk measure"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An investor with a large, fully diversified portfolio wants to add a small holding in one of two funds. Fund G has an excess return of 6%, a standard deviation of 24% and a beta of 0.8. Fund H has an excess return of 7%, a standard deviation of 17.5% and a beta of 1.2. Judged by the most appropriate measure for this purpose, the investor should prefer:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "H, because its Sharpe ratio is higher."
+    },
+    {
+     "id": "B",
+     "text": "G, because its Treynor ratio is higher."
+    },
+    {
+     "id": "C",
+     "text": "H, because its excess return is higher."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "A small addition to a diversified portfolio should be judged on beta risk.",
+    "trap": "The Sharpe ratio suits an investor's whole portfolio, not a small slice of it.",
+    "full": "Treynor: G $6/0.8 = 7.5$; H $7/1.2 = 5.8$. Sharpe: G $6/24 = 0.25$; H $7/17.5 = 0.40$. Because the portfolio is diversified, only systematic risk matters, so Treynor is the right measure.",
+    "per_choice": {
+     "A": "The Sharpe ratio uses total risk. In a diversified portfolio most of a fund's own risk is diversified away.",
+     "C": "Return alone ignores the risk the fund adds, and H has the higher beta."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "CFA Institute, Measures of Risk-Adjusted Return (Kidd)",
+      "url": "https://rpc.cfainstitute.org/sites/default/files/-/media/documents/code/gips/measures-risk-adjusted-return.pdf"
+     },
+     {
+      "read": "2026-12-26",
+      "name": "OpenStax, Principles of Finance, 15.4 Applications in Performance Measurement",
+      "url": "https://openstax.org/books/principles-finance/pages/15-4-applications-in-performance-measurement"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-portfolio-ability",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.portfolio",
+   "subtype": "ips",
+   "skills": [
+    "ability and willingness"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A 64-year-old client says he loves taking risks. He will retire next year, has no pension, and must live on his modest portfolio from then on. In the investment policy statement, his overall risk tolerance is *most likely*:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "low."
+    },
+    {
+     "id": "B",
+     "text": "high."
+    },
+    {
+     "id": "C",
+     "text": "moderate."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "When willingness and ability conflict, the lower one governs.",
+    "trap": "What a client says about risk shows willingness, not ability.",
+    "full": "He needs the money soon and cannot replace losses, so his ability is low. His high willingness does not change that. The adviser should set the tolerance by ability and explain why.",
+    "per_choice": {
+     "B": "Willingness cannot make up for a lack of ability. The lower of the two sets the limit.",
+     "C": "The two are not averaged. When they conflict, the cautious choice is the lower one."
+    },
+    "refs": [
+     {
+      "name": "SEC, Investor.gov, Assessing your risk tolerance",
+      "url": "https://www.investor.gov/introduction-investing/getting-started/assessing-your-risk-tolerance",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-portfolio-anchoring",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.portfolio",
+   "subtype": "behavioral",
+   "skills": [
+    "behavioral biases"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An analyst first valued a share at \\$80. After news that cuts the company's expected earnings by half, she lowers her value only to \\$76, reasoning from her earlier number. Her behavior *best* illustrates:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "loss aversion."
+    },
+    {
+     "id": "B",
+     "text": "anchoring bias."
+    },
+    {
+     "id": "C",
+     "text": "confirmation bias."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "She started from an old number and moved too little.",
+    "trap": "Confirmation bias is about which evidence is noticed; anchoring is about the starting point.",
+    "full": "Anchoring means relying too heavily on one starting piece of information. The \\$80 estimate served as the anchor, so she moved only a little from it after large news.",
+    "per_choice": {
+     "A": "That means feeling losses more strongly than gains. Nothing here turns on a loss.",
+     "C": "That means looking for or favoring evidence that supports a belief. She accepted the news but adjusted too little."
+    },
+    "refs": [
+     {
+      "name": "OpenStax, Psychology 2e, 7.3 Problem solving",
+      "url": "https://openstax.org/books/psychology-2e/pages/7-3-problem-solving",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-portfolio-pension-surplus",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.portfolio",
+   "subtype": "planning",
+   "skills": [
+    "pension risk"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A defined benefit pension plan has assets of \\$100 million with a duration of 5 and liabilities with a present value of \\$100 million and a duration of 14. All interest rates fall by one percentage point. Using duration alone, the plan's surplus will change by *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "−\\$14 million."
+    },
+    {
+     "id": "B",
+     "text": "−\\$9 million."
+    },
+    {
+     "id": "C",
+     "text": "+\\$5 million."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Compare the change in assets with the change in liabilities.",
+    "trap": "Lower rates lift the bonds, but they lift longer liabilities by more.",
+    "full": "Assets rise by about 5%, or \\$5 million. Liabilities rise by about 14%, or \\$14 million. The surplus falls by \\$9 million.",
+    "per_choice": {
+     "A": "This counts only the growth in the liabilities.",
+     "C": "This counts only the gain on the assets. The liabilities grow as well."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "NYU Stern, Shapiro, Foundations of Finance, Lecture Notes 13: Bond Portfolio Management",
+      "url": "https://pages.stern.nyu.edu/~ashapiro/courses/B01.231103/FFL13.pdf"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cfa-1-portfolio-required-return",
+   "exam": "cfa-1",
+   "section": "session2",
+   "type": "session2.portfolio",
+   "subtype": "ips",
+   "skills": [
+    "return objective"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A foundation spends 4.0% of its assets each year, expects inflation of 2.5% and pays investment costs of 0.5%. It wants to keep the real value of its assets. Compounding the three figures, its required nominal return is *closest* to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6.60%"
+    },
+    {
+     "id": "B",
+     "text": "7.00%"
+    },
+    {
+     "id": "C",
+     "text": "7.13%"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Multiply one plus each figure, then subtract one.",
+    "trap": "The stem asks for compounding, so a simple sum falls short.",
+    "full": "$1.040 \\times 1.025 \\times 1.005 - 1 = 7.13\\%$.",
+    "per_choice": {
+     "A": "This leaves out investment costs.",
+     "B": "This adds the figures instead of compounding them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

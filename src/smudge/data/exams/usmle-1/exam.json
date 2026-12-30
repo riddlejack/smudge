@@ -1,0 +1,156 @@
+{
+  "id": "usmle-1",
+  "name": "USMLE Step 1",
+  "full_name": "United States Medical Licensing Examination Step 1",
+  "group": "Medicine and health",
+  "family": {
+    "id": "usmle",
+    "name": "USMLE",
+    "order": 1
+  },
+  "aliases": [
+    "usmle",
+    "step 1",
+    "medical boards",
+    "medical school"
+  ],
+  "status": "outline",
+  "edition": {
+    "year": "2026",
+    "checked": "2026-12-22"
+  },
+  "body": {
+    "name": "USMLE",
+    "url": "https://www.usmle.org"
+  },
+  "knowledge": true,
+  "scale": {
+    "kind": "pass_fail",
+    "unit": "pass or fail",
+    "shown": "Step 1 has been reported as pass or fail only since January 26, 2022. This app shows only your own accuracy and never turns it into a pass or fail guess.",
+    "scored_questions": 280
+  },
+  "sections": [
+    {
+      "id": "mcq",
+      "name": "Step 1",
+      "short": "Step 1",
+      "scored_sections": 14,
+      "questions_per_section": 20,
+      "scored_questions_per_test": 280,
+      "minutes": 30,
+      "seconds_per_question": 90,
+      "blocks": [
+        {
+          "name": "Step 1",
+          "questions": 20,
+          "minutes": 30
+        }
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Block 1",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Block 2",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Block 3",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Block 4",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Block 5",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Block 6",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Block 7",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Block 8",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Block 9",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Block 10",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Block 11",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Block 12",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Block 13",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Block 14",
+      "minutes": 30
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, one answer",
+      "here": "yes"
+    },
+    {
+      "name": "Questions with images, graphs and tables",
+      "here": "partly",
+      "note": "Graphs and tables can be shown. There are no pathology or imaging photos here."
+    }
+  ],
+  "missing": [
+    "There are no Smudge questions for this exam yet. This is the outline only: log practice you do elsewhere.",
+    "USMLE also weighs each form by physician task and by subject, such as pathology (45-55%) and physiology (30-40%). This outline follows body systems only.",
+    "There are no pathology slides, scans or heart sounds here."
+  ],
+  "links": [
+    {
+      "name": "USMLE practice materials",
+      "what": "Free sample questions in the real test software",
+      "url": "https://www.usmle.org/exam-resources",
+      "free": true
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 90
+}

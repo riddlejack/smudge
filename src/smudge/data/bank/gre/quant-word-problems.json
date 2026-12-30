@@ -1,0 +1,1948 @@
+{
+ "format": 1,
+ "pack": "gre-quant-word-problems",
+ "exam": "gre",
+ "title": "Word Problems & Rates",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "rates",
+   "skills": [
+    "closing speed"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A delivery van leaves a depot at a constant 50 miles per hour. Exactly 1 hour later, a motorcycle leaves the same depot along the same road in the same direction at a constant 60 miles per hour. How many hours after the motorcycle leaves does it catch up?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The gap is $50 \\times 1 = 50$ miles, and it closes at 10 miles per hour.",
+    "trap": "Divide the gap by the difference of the speeds, 10, not by 60.",
+    "full": "When the motorcycle sets out, the gap is 50 miles. It gains 60 − 50 = 10 miles each hour, so it needs 50 ÷ 10 = 5 hours.",
+    "per_choice": {
+     "A": "Repeats the head start in hours.",
+     "B": "Halves the time.",
+     "D": "Close, but put it back into the question and it does not work.",
+     "E": "Counts from the time the first one left."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the closing speed, then checked by moving both along in five-minute steps."
+   },
+   "family": "t:gre-catching-up",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "2.5"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "5.5"
+    },
+    {
+     "id": "E",
+     "text": "6"
+    }
+   ],
+   "id": "gre-catching-up-cfab76b9"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "rates",
+   "skills": [
+    "closing speed"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A freight train leaves a depot at a constant 40 miles per hour. Exactly 45 minutes later, an express train leaves the same depot on a parallel track in the same direction at a constant 50 miles per hour. How many hours after the express train leaves does it catch up?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The gap is $40 \\times \\frac{3}{4} = 30$ miles, and it closes at 10 miles per hour.",
+    "trap": "Divide the gap by the difference of the speeds, 10, not by 50.",
+    "full": "When the express train sets out, the gap is 30 miles. It gains 50 − 40 = 10 miles each hour, so it needs 30 ÷ 10 = 3 hours.",
+    "per_choice": {
+     "A": "Halves the time.",
+     "C": "Counts from the time the first one left.",
+     "D": "Divides the speeds and ignores the head start.",
+     "E": "Doubles the time."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the closing speed, then checked by moving both along in five-minute steps."
+   },
+   "family": "t:gre-catching-up",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1.5"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "3.75"
+    },
+    {
+     "id": "D",
+     "text": "5"
+    },
+    {
+     "id": "E",
+     "text": "6"
+    }
+   ],
+   "id": "gre-catching-up-28859e6c"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "rates",
+   "skills": [
+    "closing speed"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A delivery van leaves a depot at a constant 60 miles per hour. Exactly 45 minutes later, a motorcycle leaves the same depot along the same road in the same direction at a constant 66 miles per hour. How many hours after the motorcycle leaves does it catch up?",
+   "key": "E",
+   "explanation": {
+    "key_step": "The gap is $60 \\times \\frac{3}{4} = 45$ miles, and it closes at 6 miles per hour.",
+    "trap": "Divide the gap by the difference of the speeds, 6, not by 66.",
+    "full": "When the motorcycle sets out, the gap is 45 miles. It gains 66 − 60 = 6 miles each hour, so it needs 45 ÷ 6 = 7.5 hours.",
+    "per_choice": {
+     "A": "Doubles the time.",
+     "B": "Divides the speeds and ignores the head start.",
+     "C": "Counts from the time the first one left.",
+     "D": "Close, but put it back into the question and it does not work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the closing speed, then checked by moving both along in five-minute steps."
+   },
+   "family": "t:gre-catching-up",
+   "variant": "32",
+   "choices": [
+    {
+     "id": "A",
+     "text": "15"
+    },
+    {
+     "id": "B",
+     "text": "11"
+    },
+    {
+     "id": "C",
+     "text": "8.25"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    },
+    {
+     "id": "E",
+     "text": "7.5"
+    }
+   ],
+   "id": "gre-catching-up-7cd8ff53"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "mixtures",
+   "skills": [
+    "track the part that stays the same"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many ounces of water must be added to 30 ounces of a solution that is 30 percent sugar to make a solution that is 12 percent sugar?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The amount of sugar does not change: 9 ounces. It must be 12 percent of the new total.",
+    "trap": "The percent is of the new, larger volume. Do not take it of the starting volume.",
+    "full": "There are 9 ounces of sugar. If that is 12 percent of the new total, the total is 9 ÷ 0.12 = 75 ounces. So 75 − 30 = 45 ounces of water were added.",
+    "per_choice": {
+     "A": "Scales the volume down, not up.",
+     "B": "The water already in the solution.",
+     "C": "Assumes the volume doubles.",
+     "E": "The total volume at the end, not the water added."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Kept the solute fixed, then checked by trying every whole amount of water."
+   },
+   "family": "t:gre-add-water",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12"
+    },
+    {
+     "id": "B",
+     "text": "21"
+    },
+    {
+     "id": "C",
+     "text": "30"
+    },
+    {
+     "id": "D",
+     "text": "45"
+    },
+    {
+     "id": "E",
+     "text": "75"
+    }
+   ],
+   "id": "gre-add-water-c2a83594"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "mixtures",
+   "skills": [
+    "track the part that stays the same"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many ounces of water must be added to 40 ounces of a solution that is 30 percent alcohol to make a solution that is 10 percent alcohol?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The amount of alcohol does not change: 12 ounces. It must be 10 percent of the new total.",
+    "trap": "The percent is of the new, larger volume. Do not take it of the starting volume.",
+    "full": "There are 12 ounces of alcohol. If that is 10 percent of the new total, the total is 12 ÷ 0.1 = 120 ounces. So 120 − 40 = 80 ounces of water were added.",
+    "per_choice": {
+     "B": "The water already in the solution.",
+     "C": "Subtracts the percents.",
+     "D": "The amount of alcohol.",
+     "E": "Takes the drop in percent of the starting volume."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Kept the solute fixed, then checked by trying every whole amount of water."
+   },
+   "family": "t:gre-add-water",
+   "variant": "14",
+   "choices": [
+    {
+     "id": "A",
+     "text": "80"
+    },
+    {
+     "id": "B",
+     "text": "28"
+    },
+    {
+     "id": "C",
+     "text": "20"
+    },
+    {
+     "id": "D",
+     "text": "12"
+    },
+    {
+     "id": "E",
+     "text": "8"
+    }
+   ],
+   "id": "gre-add-water-a1a8366c"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "mixtures",
+   "skills": [
+    "track the part that stays the same"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many liters of water must be added to 24 liters of a solution that is 25 percent acid to make a solution that is 15 percent acid?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The amount of acid does not change: 6 liters. It must be 15 percent of the new total.",
+    "trap": "The percent is of the new, larger volume. Do not take it of the starting volume.",
+    "full": "There are 6 liters of acid. If that is 15 percent of the new total, the total is 6 ÷ 0.15 = 40 liters. So 40 − 24 = 16 liters of water were added.",
+    "per_choice": {
+     "A": "Subtracts the percents.",
+     "C": "The water already in the solution.",
+     "D": "Counts the acid as water.",
+     "E": "Assumes the volume doubles."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Kept the solute fixed, then checked by trying every whole amount of water."
+   },
+   "family": "t:gre-add-water",
+   "variant": "17",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10"
+    },
+    {
+     "id": "B",
+     "text": "16"
+    },
+    {
+     "id": "C",
+     "text": "18"
+    },
+    {
+     "id": "D",
+     "text": "22"
+    },
+    {
+     "id": "E",
+     "text": "24"
+    }
+   ],
+   "id": "gre-add-water-501215c5"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "work",
+   "skills": [
+    "add rates, not times"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "One printer working alone at a constant rate can run a batch of leaflets in 63 hours, and a second can do it in 18 hours. Working together at these rates, how many hours will they take?",
+   "key": "A",
+   "explanation": {
+    "key_step": "In one hour they do $\\frac{1}{63} + \\frac{1}{18} = \\frac{1}{14}$ of the job.",
+    "trap": "The answer must be less than 18, the time the faster one needs alone.",
+    "full": "The rates add: $\\frac{1}{63} + \\frac{1}{18} = \\frac{1}{14}$ of the job per hour. The time is the reciprocal, $14$ hours.",
+    "per_choice": {
+     "B": "Close, but put it back into the question and it does not work.",
+     "C": "Close, but put it back into the question and it does not work.",
+     "D": "The faster one alone.",
+     "E": "Subtracts the times."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the rates, then checked minute by minute."
+   },
+   "family": "t:gre-finish-the-job-together",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "14"
+    },
+    {
+     "id": "B",
+     "text": "15"
+    },
+    {
+     "id": "C",
+     "text": "16"
+    },
+    {
+     "id": "D",
+     "text": "18"
+    },
+    {
+     "id": "E",
+     "text": "45"
+    }
+   ],
+   "id": "gre-finish-the-job-together-de85124a"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "work",
+   "skills": [
+    "add rates, not times"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "One baker working alone at a constant rate can ice an order of cakes in 12 hours, and a second can do it in 4 hours. Working together at these rates, how many hours will they take?",
+   "key": "E",
+   "explanation": {
+    "key_step": "In one hour they do $\\frac{1}{12} + \\frac{1}{4} = \\frac{1}{3}$ of the job.",
+    "trap": "The answer must be less than 4, the time the faster one needs alone.",
+    "full": "The rates add: $\\frac{1}{12} + \\frac{1}{4} = \\frac{1}{3}$ of the job per hour. The time is the reciprocal, $3$ hours.",
+    "per_choice": {
+     "A": "Adds the times.",
+     "B": "Assumes both work at the slower rate.",
+     "C": "Close, but put it back into the question and it does not work.",
+     "D": "Averages the times and halves the result."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the rates, then checked minute by minute."
+   },
+   "family": "t:gre-finish-the-job-together",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "16"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "4"
+    },
+    {
+     "id": "E",
+     "text": "3"
+    }
+   ],
+   "id": "gre-finish-the-job-together-86e8c636"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "work",
+   "skills": [
+    "add rates, not times"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "One pump working alone at a constant rate can empty a flooded basement in 3 hours, and a second can do it in 6 hours. Working together at these rates, how many hours will they take?",
+   "key": "D",
+   "explanation": {
+    "key_step": "In one hour they do $\\frac{1}{3} + \\frac{1}{6} = \\frac{1}{2}$ of the job.",
+    "trap": "The answer must be less than 3, the time the faster one needs alone.",
+    "full": "The rates add: $\\frac{1}{3} + \\frac{1}{6} = \\frac{1}{2}$ of the job per hour. The time is the reciprocal, $2$ hours.",
+    "per_choice": {
+     "A": "Adds the times.",
+     "B": "Averages the two times. Together they must be faster than either one.",
+     "C": "Averages the times and halves the result.",
+     "E": "The share done in one hour, not the time."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the rates, then checked minute by minute."
+   },
+   "family": "t:gre-finish-the-job-together",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "9"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{9}{2}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{9}{4}$"
+    },
+    {
+     "id": "D",
+     "text": "2"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{1}{2}$"
+    }
+   ],
+   "id": "gre-finish-the-job-together-6322f001"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "sets",
+   "skills": [
+    "count people in both groups once"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "Of the 170 students in a school, 51 play a sport, 74 play an instrument, and 71 do neither. How many do both?",
+   "key": {
+    "value": "26",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "170 − 71 = 99 do at least one, and 51 + 74 = 125 counts those who do both twice.",
+    "trap": "Take out the 71 who do neither before you compare.",
+    "full": "At least one: 170 − 71 = 99. Adding the two groups gives 125, which is 26 too many. Those are the people counted twice, so 26 do both."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the overlap rule, then checked by trying every possible overlap."
+   },
+   "family": "t:gre-both-groups",
+   "variant": "0",
+   "figure": {
+    "kind": "venn",
+    "sets": [
+     {
+      "label": "Play a sport"
+     },
+     {
+      "label": "Play an instrument"
+     }
+    ],
+    "regions": {
+     "01": "?",
+     "none": 71
+    }
+   },
+   "id": "gre-both-groups-5880bc4c"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "sets",
+   "skills": [
+    "count people in both groups once"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "Of the 210 employees at a firm, 102 speak Spanish, 54 speak French, and 78 do neither. How many do both?",
+   "key": {
+    "value": "24",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "210 − 78 = 132 do at least one, and 102 + 54 = 156 counts those who do both twice.",
+    "trap": "Take out the 78 who do neither before you compare.",
+    "full": "At least one: 210 − 78 = 132. Adding the two groups gives 156, which is 24 too many. Those are the people counted twice, so 24 do both."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the overlap rule, then checked by trying every possible overlap."
+   },
+   "family": "t:gre-both-groups",
+   "variant": "2",
+   "id": "gre-both-groups-35ca7038"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "sets",
+   "skills": [
+    "count people in both groups once"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "Of the 210 members of a gym, 63 swim, 58 lift weights, and 101 do neither. How many do both?",
+   "key": {
+    "value": "12",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "210 − 101 = 109 do at least one, and 63 + 58 = 121 counts those who do both twice.",
+    "trap": "Take out the 101 who do neither before you compare.",
+    "full": "At least one: 210 − 101 = 109. Adding the two groups gives 121, which is 12 too many. Those are the people counted twice, so 12 do both."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the overlap rule, then checked by trying every possible overlap."
+   },
+   "family": "t:gre-both-groups",
+   "variant": "3",
+   "figure": {
+    "kind": "venn",
+    "sets": [
+     {
+      "label": "Swim"
+     },
+     {
+      "label": "Lift weights"
+     }
+    ],
+    "regions": {
+     "01": "?",
+     "none": 101
+    }
+   },
+   "id": "gre-both-groups-2582db23"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "profit",
+   "skills": [
+    "profit on part, loss on the rest"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A shop bought 40 chess sets at \\$55 each. It sold 24 of them for 60 percent more than it paid and the rest for 25 percent less than it paid. The shop's total profit was what percent of the total cost?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Weight each percent by its share: $\\frac{3}{5}$ of 60 less $\\frac{2}{5}$ of 25.",
+    "trap": "The groups are different sizes, so the percents cannot simply be subtracted.",
+    "full": "Cost: 40 × \\$55 = \\$2,200. Gain on 24: \\$792. Loss on 16: \\$220. Profit: \\$572, which is 26% of \\$2,200.",
+    "per_choice": {
+     "A": "Swaps the two groups.",
+     "B": "The loss alone, as a percent of all the cost.",
+     "D": "Close, but no right step leads to it.",
+     "E": "Revenue as a percent of cost, not profit."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Weighted the percents, then checked by adding up every sale."
+   },
+   "family": "t:gre-mixed-sale",
+   "variant": "16",
+   "choices": [
+    {
+     "id": "A",
+     "text": "9%"
+    },
+    {
+     "id": "B",
+     "text": "10%"
+    },
+    {
+     "id": "C",
+     "text": "26%"
+    },
+    {
+     "id": "D",
+     "text": "31%"
+    },
+    {
+     "id": "E",
+     "text": "126%"
+    }
+   ],
+   "id": "gre-mixed-sale-4f52d6b6"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "profit",
+   "skills": [
+    "profit on part, loss on the rest"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A shop bought 40 backpacks at \\$50 each. It sold 24 of them for 40 percent more than it paid and the rest for 10 percent less than it paid. The shop's total profit was what percent of the total cost?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Weight each percent by its share: $\\frac{3}{5}$ of 40 less $\\frac{2}{5}$ of 10.",
+    "trap": "The groups are different sizes, so the percents cannot simply be subtracted.",
+    "full": "Cost: 40 × \\$50 = \\$2,000. Gain on 24: \\$480. Loss on 16: \\$80. Profit: \\$400, which is 20% of \\$2,000.",
+    "per_choice": {
+     "A": "Swaps the two groups.",
+     "C": "Adds the loss as if it were a gain.",
+     "D": "Subtracts the percents as if the two groups were the same size.",
+     "E": "Revenue as a percent of cost, not profit."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Weighted the percents, then checked by adding up every sale."
+   },
+   "family": "t:gre-mixed-sale",
+   "variant": "17",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10%"
+    },
+    {
+     "id": "B",
+     "text": "20%"
+    },
+    {
+     "id": "C",
+     "text": "28%"
+    },
+    {
+     "id": "D",
+     "text": "30%"
+    },
+    {
+     "id": "E",
+     "text": "120%"
+    }
+   ],
+   "id": "gre-mixed-sale-6c193c58"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "profit",
+   "skills": [
+    "profit on part, loss on the rest"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A shop bought 120 lamps at \\$50 each. It sold 90 of them for 50 percent more than it paid and the rest for 20 percent less than it paid. The shop's total profit was what percent of the total cost?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Weight each percent by its share: $\\frac{3}{4}$ of 50 less $\\frac{1}{4}$ of 20.",
+    "trap": "The groups are different sizes, so the percents cannot simply be subtracted.",
+    "full": "Cost: 120 × \\$50 = \\$6,000. Gain on 90: \\$2,250. Loss on 30: \\$300. Profit: \\$1,950, which is 32.5% of \\$6,000.",
+    "per_choice": {
+     "A": "The loss alone, as a percent of all the cost.",
+     "B": "Averages the percents as if the two groups were the same size.",
+     "D": "Adds the loss as if it were a gain.",
+     "E": "Doubles the percent."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Weighted the percents, then checked by adding up every sale."
+   },
+   "family": "t:gre-mixed-sale",
+   "variant": "19",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5%"
+    },
+    {
+     "id": "B",
+     "text": "15%"
+    },
+    {
+     "id": "C",
+     "text": "32.5%"
+    },
+    {
+     "id": "D",
+     "text": "42.5%"
+    },
+    {
+     "id": "E",
+     "text": "65%"
+    }
+   ],
+   "id": "gre-mixed-sale-ce8aecbd"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "ratios",
+   "skills": [
+    "a ratio changes when one part grows"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The ratio of novels to biographies at a small library is 3 to 7. After 2 more novels arrive and nothing else changes, the ratio is 1 to 2. How many biographies are there?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Call them $3n$ and $7n$. Then $\\frac{3n + 2}{7n} = \\frac{1}{2}$.",
+    "trap": "The biographies do not change, so write both ratios over the same number of biographies.",
+    "full": "$2(3n + 2) = 1(7n)$ gives $n = 4$, so there are $7 \\times 4 = 28$ biographies.",
+    "per_choice": {
+     "A": "The novels at the start.",
+     "B": "The novels at the end.",
+     "C": "One part too few.",
+     "E": "All the novels and biographies at the start."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for one part, then tried every possible number."
+   },
+   "family": "t:gre-ratio-after-adding",
+   "variant": "42",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12"
+    },
+    {
+     "id": "B",
+     "text": "14"
+    },
+    {
+     "id": "C",
+     "text": "21"
+    },
+    {
+     "id": "D",
+     "text": "28"
+    },
+    {
+     "id": "E",
+     "text": "40"
+    }
+   ],
+   "id": "gre-ratio-after-adding-274e1681"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "ratios",
+   "skills": [
+    "a ratio changes when one part grows"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The ratio of novels to biographies at a small library is 3 to 4. After 18 more novels arrive and nothing else changes, the ratio is 3 to 2. How many biographies are there?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Call them $3n$ and $4n$. Then $\\frac{3n + 18}{4n} = \\frac{3}{2}$.",
+    "trap": "The biographies do not change, so write both ratios over the same number of biographies.",
+    "full": "$2(3n + 18) = 3(4n)$ gives $n = 6$, so there are $4 \\times 6 = 24$ biographies.",
+    "per_choice": {
+     "A": "Multiplies the number that arrived by the ratio.",
+     "B": "The novels at the end.",
+     "C": "Two parts too many.",
+     "D": "One part too many."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for one part, then tried every possible number."
+   },
+   "family": "t:gre-ratio-after-adding",
+   "variant": "70",
+   "choices": [
+    {
+     "id": "A",
+     "text": "72"
+    },
+    {
+     "id": "B",
+     "text": "36"
+    },
+    {
+     "id": "C",
+     "text": "32"
+    },
+    {
+     "id": "D",
+     "text": "28"
+    },
+    {
+     "id": "E",
+     "text": "24"
+    }
+   ],
+   "id": "gre-ratio-after-adding-3444343c"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "ratios",
+   "skills": [
+    "a ratio changes when one part grows"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The ratio of cats to dogs at a shelter is 4 to 5. After 22 more cats arrive and nothing else changes, the ratio is 7 to 6. How many dogs are there?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Call them $4n$ and $5n$. Then $\\frac{4n + 22}{5n} = \\frac{7}{6}$.",
+    "trap": "The dogs do not change, so write both ratios over the same number of dogs.",
+    "full": "$6(4n + 22) = 7(5n)$ gives $n = 12$, so there are $5 \\times 12 = 60$ dogs.",
+    "per_choice": {
+     "B": "One part too many.",
+     "C": "The cats at the end.",
+     "D": "All the cats and dogs at the start.",
+     "E": "Multiplies the number that arrived by the ratio."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for one part, then tried every possible number."
+   },
+   "family": "t:gre-ratio-after-adding",
+   "variant": "99",
+   "choices": [
+    {
+     "id": "A",
+     "text": "60"
+    },
+    {
+     "id": "B",
+     "text": "65"
+    },
+    {
+     "id": "C",
+     "text": "70"
+    },
+    {
+     "id": "D",
+     "text": "108"
+    },
+    {
+     "id": "E",
+     "text": "110"
+    }
+   ],
+   "id": "gre-ratio-after-adding-9974ff6c"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "mixtures",
+   "skills": [
+    "what stays after two swaps"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A tank holds 50 liters of pure juice. A worker takes out 5 liters and puts in 5 liters of water, then mixes it. The worker then does the same thing once more. How many liters of juice are left in the tank?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Each time, $\\frac{9}{10}$ of the juice stays.",
+    "trap": "The second time, what comes out is part water.",
+    "full": "$50 \\times \\frac{9}{10} \\times \\frac{9}{10} = 40.5$.",
+    "per_choice": {
+     "B": "Takes out 5 liters of juice both times. The second time it is part water.",
+     "C": "Close, but no right step leads to it.",
+     "D": "All the liquid taken out.",
+     "E": "The water, not the juice."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the shares, then followed the tank step by step."
+   },
+   "family": "t:gre-twice-replaced",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "40.5"
+    },
+    {
+     "id": "B",
+     "text": "40"
+    },
+    {
+     "id": "C",
+     "text": "39.5"
+    },
+    {
+     "id": "D",
+     "text": "10"
+    },
+    {
+     "id": "E",
+     "text": "9.5"
+    }
+   ],
+   "id": "gre-twice-replaced-c7063835"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "mixtures",
+   "skills": [
+    "what stays after two swaps"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A tank holds 50 liters of pure juice. A worker takes out 10 liters and puts in 10 liters of water, then mixes it. The worker then does the same thing once more. How many liters of juice are left in the tank?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Each time, $\\frac{4}{5}$ of the juice stays.",
+    "trap": "The second time, what comes out is part water.",
+    "full": "$50 \\times \\frac{4}{5} \\times \\frac{4}{5} = 32$.",
+    "per_choice": {
+     "A": "The water, not the juice.",
+     "B": "Takes out 10 liters of juice both times. The second time it is part water.",
+     "C": "Close, but no right step leads to it.",
+     "E": "Stops after the first swap."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the shares, then followed the tank step by step."
+   },
+   "family": "t:gre-twice-replaced",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "18"
+    },
+    {
+     "id": "B",
+     "text": "30"
+    },
+    {
+     "id": "C",
+     "text": "31"
+    },
+    {
+     "id": "D",
+     "text": "32"
+    },
+    {
+     "id": "E",
+     "text": "40"
+    }
+   ],
+   "id": "gre-twice-replaced-e4742e63"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "mixtures",
+   "skills": [
+    "what stays after two swaps"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A tank holds 80 liters of pure juice. A worker takes out 20 liters and puts in 20 liters of water, then mixes it. The worker then does the same thing once more. How many liters of juice are left in the tank?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Each time, $\\frac{3}{4}$ of the juice stays.",
+    "trap": "The second time, what comes out is part water.",
+    "full": "$80 \\times \\frac{3}{4} \\times \\frac{3}{4} = 45$.",
+    "per_choice": {
+     "A": "Takes out 20 liters of juice both times. The second time it is part water.",
+     "C": "Close, but no right step leads to it.",
+     "D": "Stops after the first swap.",
+     "E": "Close, but no right step leads to it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the shares, then followed the tank step by step."
+   },
+   "family": "t:gre-twice-replaced",
+   "variant": "28",
+   "choices": [
+    {
+     "id": "A",
+     "text": "40"
+    },
+    {
+     "id": "B",
+     "text": "45"
+    },
+    {
+     "id": "C",
+     "text": "46"
+    },
+    {
+     "id": "D",
+     "text": "60"
+    },
+    {
+     "id": "E",
+     "text": "65"
+    }
+   ],
+   "id": "gre-twice-replaced-a9790327"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "work",
+   "skills": [
+    "one is slower by a set time"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Working together at their own steady rates, two printers finish a job in 6 hours. Working alone, the slower one takes 5 hours longer than the faster one. How many hours does the faster printer take alone?",
+   "key": "C",
+   "explanation": {
+    "key_step": "With $x$ for the faster one: $\\frac{1}{x} + \\frac{1}{x + 5} = \\frac{1}{6}$.",
+    "trap": "Alone, each printer takes longer than the two take together.",
+    "full": "Quickest is to test the choices: $10$ gives $\\frac{1}{10} + \\frac{1}{15} = \\frac{1}{6}$. Algebra agrees. Clear the fractions: $x^2 - 7x - 30 = 0$, or $(x - 10)(x + 3) = 0$. A time cannot be negative, so $x = 10$.",
+    "per_choice": {
+     "A": "The time together.",
+     "B": "Close, but put it back into the question and it does not work.",
+     "D": "Treats them as the same speed.",
+     "E": "Close, but put it back into the question and it does not work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built from both times, then tried every whole number of hours."
+   },
+   "family": "t:gre-slower-by-hours",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6"
+    },
+    {
+     "id": "B",
+     "text": "9"
+    },
+    {
+     "id": "C",
+     "text": "10"
+    },
+    {
+     "id": "D",
+     "text": "12"
+    },
+    {
+     "id": "E",
+     "text": "13"
+    }
+   ],
+   "id": "gre-slower-by-hours-ca58da22"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "work",
+   "skills": [
+    "one is slower by a set time"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Working together at their own steady rates, two printers finish a job in 9 hours. Working alone, the slower one takes 24 hours longer than the faster one. How many hours does the faster printer take alone?",
+   "key": "E",
+   "explanation": {
+    "key_step": "With $x$ for the faster one: $\\frac{1}{x} + \\frac{1}{x + 24} = \\frac{1}{9}$.",
+    "trap": "Alone, each printer takes longer than the two take together.",
+    "full": "Quickest is to test the choices: $12$ gives $\\frac{1}{12} + \\frac{1}{36} = \\frac{1}{9}$. Algebra agrees. Clear the fractions: $x^2 + 6x - 216 = 0$, or $(x - 12)(x + 18) = 0$. A time cannot be negative, so $x = 12$.",
+    "per_choice": {
+     "A": "The slower printer.",
+     "B": "Adds the difference to the time together.",
+     "C": "The difference.",
+     "D": "Treats them as the same speed."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built from both times, then tried every whole number of hours."
+   },
+   "family": "t:gre-slower-by-hours",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "36"
+    },
+    {
+     "id": "B",
+     "text": "33"
+    },
+    {
+     "id": "C",
+     "text": "24"
+    },
+    {
+     "id": "D",
+     "text": "18"
+    },
+    {
+     "id": "E",
+     "text": "12"
+    }
+   ],
+   "id": "gre-slower-by-hours-1a793ec9"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "work",
+   "skills": [
+    "one is slower by a set time"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Working together at their own steady rates, two printers finish a job in 12 hours. Working alone, the slower one takes 18 hours longer than the faster one. How many hours does the faster printer take alone?",
+   "key": "B",
+   "explanation": {
+    "key_step": "With $x$ for the faster one: $\\frac{1}{x} + \\frac{1}{x + 18} = \\frac{1}{12}$.",
+    "trap": "Alone, each printer takes longer than the two take together.",
+    "full": "Quickest is to test the choices: $18$ gives $\\frac{1}{18} + \\frac{1}{36} = \\frac{1}{12}$. Algebra agrees. Clear the fractions: $x^2 - 6x - 216 = 0$, or $(x - 18)(x + 12) = 0$. A time cannot be negative, so $x = 18$.",
+    "per_choice": {
+     "A": "The time together.",
+     "C": "Close, but put it back into the question and it does not work.",
+     "D": "Treats them as the same speed.",
+     "E": "Adds the difference to the time together."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built from both times, then tried every whole number of hours."
+   },
+   "family": "t:gre-slower-by-hours",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12"
+    },
+    {
+     "id": "B",
+     "text": "18"
+    },
+    {
+     "id": "C",
+     "text": "21"
+    },
+    {
+     "id": "D",
+     "text": "24"
+    },
+    {
+     "id": "E",
+     "text": "30"
+    }
+   ],
+   "id": "gre-slower-by-hours-994f209b"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "sets",
+   "skills": [
+    "three groups that overlap"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a class of 50 students, 26 are in the chess club, 23 are in the drama club and 24 are in the garden club. Exactly 12 students are in exactly two of the clubs. 1 student is in none of them. How many students are in all three?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Add the clubs: $26 + 23 + 24 = 73$. Students in two clubs are counted twice, students in three are counted three times.",
+    "trap": "A student in all three clubs is two extra counts, not one.",
+    "full": "$73 - 12 - 2t = 49$, so $t = 6$.",
+    "per_choice": {
+     "A": "Everyone counted more than once.",
+     "B": "Close, but put it back into the question and it does not work.",
+     "C": "Close, but put it back into the question and it does not work.",
+     "D": "Close, but put it back into the question and it does not work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the count, starting from a class built part by part."
+   },
+   "family": "t:gre-three-clubs",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "23"
+    },
+    {
+     "id": "B",
+     "text": "9"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    },
+    {
+     "id": "E",
+     "text": "6"
+    }
+   ],
+   "id": "gre-three-clubs-c08e4c2a"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "sets",
+   "skills": [
+    "three groups that overlap"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a class of 46 students, 21 are in the chess club, 15 are in the drama club and 16 are in the garden club. Exactly 10 students are in exactly two of the clubs. 8 students are in none of them. How many students are in all three?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Add the clubs: $21 + 15 + 16 = 52$. Students in two clubs are counted twice, students in three are counted three times.",
+    "trap": "A student in all three clubs is two extra counts, not one.",
+    "full": "$52 - 10 - 2t = 38$, so $t = 2$.",
+    "per_choice": {
+     "B": "Close, but put it back into the question and it does not work.",
+     "C": "Takes off the students in all three once. They were counted three times.",
+     "D": "Close, but put it back into the question and it does not work.",
+     "E": "Everyone counted more than once."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the count, starting from a class built part by part."
+   },
+   "family": "t:gre-three-clubs",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "5"
+    },
+    {
+     "id": "E",
+     "text": "6"
+    }
+   ],
+   "id": "gre-three-clubs-0958ab35"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.data_analysis",
+   "subtype": "sets",
+   "skills": [
+    "three groups that overlap"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a class of 49 students, 20 are in the chess club, 25 are in the drama club and 21 are in the garden club. Exactly 10 students are in exactly two of the clubs. 5 students are in none of them. How many students are in all three?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Add the clubs: $20 + 25 + 21 = 66$. Students in two clubs are counted twice, students in three are counted three times.",
+    "trap": "A student in all three clubs is two extra counts, not one.",
+    "full": "$66 - 10 - 2t = 44$, so $t = 6$.",
+    "per_choice": {
+     "A": "Everyone counted more than once.",
+     "B": "Close, but put it back into the question and it does not work.",
+     "C": "Close, but put it back into the question and it does not work.",
+     "E": "Close, but put it back into the question and it does not work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the count, starting from a class built part by part."
+   },
+   "family": "t:gre-three-clubs",
+   "variant": "23",
+   "choices": [
+    {
+     "id": "A",
+     "text": "17"
+    },
+    {
+     "id": "B",
+     "text": "9"
+    },
+    {
+     "id": "C",
+     "text": "7"
+    },
+    {
+     "id": "D",
+     "text": "6"
+    },
+    {
+     "id": "E",
+     "text": "5"
+    }
+   ],
+   "id": "gre-three-clubs-7fa28dd2"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "rates",
+   "skills": [
+    "average speed leans to the slower part"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A driver goes 20 miles per hour for half of the time of a trip and 45 miles per hour for the other half of the time.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The average speed for the whole trip, in miles per hour | 32.5 |",
+   "key": "C",
+   "explanation": {
+    "key_step": "Average speed is total distance over total time.",
+    "trap": "Half the distance and half the time are not the same: more time is spent at the slower speed.",
+    "full": "The average is 32.5, because the times are equal.",
+    "per_choice": {
+     "A": "Quantity A is not larger here. Half the distance and half the time are not the same: more time is spent at the slower speed.",
+     "B": "Quantity B is not larger here. Half the distance and half the time are not the same: more time is spent at the slower speed.",
+     "D": "What is given settles it: every allowed case comes out the same way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-average-speed",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-average-speed-61294d08"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "rates",
+   "skills": [
+    "average speed leans to the slower part"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A driver goes 40 miles per hour for half of the time of a trip and 60 miles per hour for the other half of the time.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The average speed for the whole trip, in miles per hour | 50 |",
+   "key": "C",
+   "explanation": {
+    "key_step": "Average speed is total distance over total time.",
+    "trap": "Half the distance and half the time are not the same: more time is spent at the slower speed.",
+    "full": "The average is 50, because the times are equal.",
+    "per_choice": {
+     "A": "Quantity A is not larger here. Half the distance and half the time are not the same: more time is spent at the slower speed.",
+     "B": "Quantity B is not larger here. Half the distance and half the time are not the same: more time is spent at the slower speed.",
+     "D": "What is given settles it: every allowed case comes out the same way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-average-speed",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-average-speed-7ec3ac34"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "rates",
+   "skills": [
+    "average speed leans to the slower part"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A driver goes 40 miles per hour for half of the distance of a trip and 45 miles per hour for the other half of the distance.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The average speed for the whole trip, in miles per hour | 42.5 |",
+   "key": "B",
+   "explanation": {
+    "key_step": "Average speed is total distance over total time.",
+    "trap": "Half the distance and half the time are not the same: more time is spent at the slower speed.",
+    "full": "More of the time is spent at 40, so the average is below 42.5.",
+    "per_choice": {
+     "A": "Quantity A is not larger here. Half the distance and half the time are not the same: more time is spent at the slower speed.",
+     "C": "One is larger. Half the distance and half the time are not the same: more time is spent at the slower speed.",
+     "D": "What is given settles it: every allowed case comes out the same way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-average-speed",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-average-speed-8983311b"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "interest",
+   "skills": [
+    "compound interest earns interest on interest"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "\\$500 is invested for 2 years at 6% a year, compounded once a year.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The interest earned in the 2 years | 12% of \\$500 |",
+   "key": "A",
+   "explanation": {
+    "key_step": "Two years at 6% is a factor of $1.06^2$.",
+    "trap": "Two years at 6% earns a little more than 12%, and it is worth checking how much.",
+    "full": "$1.06^2 = 1.1236$, so the interest is 12.36% of the start, against 12%.",
+    "per_choice": {
+     "B": "Quantity B is not larger here. Two years at 6% earns a little more than 12%, and it is worth checking how much.",
+     "C": "One is larger. Two years at 6% earns a little more than 12%, and it is worth checking how much.",
+     "D": "What is given settles it: every allowed case comes out the same way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-interest",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-interest-4ffe3345"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "interest",
+   "skills": [
+    "compound interest earns interest on interest"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "\\$800 is invested for 2 years at 6% a year, compounded once a year.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The interest earned in the 2 years | 13% of \\$800 |",
+   "key": "B",
+   "explanation": {
+    "key_step": "Two years at 6% is a factor of $1.06^2$.",
+    "trap": "Two years at 6% earns a little more than 12%, and it is worth checking how much.",
+    "full": "$1.06^2 = 1.1236$, so the interest is 12.36% of the start, against 13%.",
+    "per_choice": {
+     "A": "Quantity A is not larger here. Two years at 6% earns a little more than 12%, and it is worth checking how much.",
+     "C": "One is larger. Two years at 6% earns a little more than 12%, and it is worth checking how much.",
+     "D": "What is given settles it: every allowed case comes out the same way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-interest",
+   "variant": "400",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-interest-eca108f7"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.word_problems",
+   "subtype": "interest",
+   "skills": [
+    "compound interest earns interest on interest"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "\\$1,000 is invested for 2 years at 5% a year, compounded once a year.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The interest earned in the 2 years | 10% of \\$1,000 |",
+   "key": "A",
+   "explanation": {
+    "key_step": "Two years at 5% is a factor of $1.05^2$.",
+    "trap": "Two years at 5% earns a little more than 10%, and it is worth checking how much.",
+    "full": "$1.05^2 = 1.1025$, so the interest is 10.25% of the start, against 10%.",
+    "per_choice": {
+     "B": "Quantity B is not larger here. Two years at 5% earns a little more than 10%, and it is worth checking how much.",
+     "C": "One is larger. Two years at 5% earns a little more than 10%, and it is worth checking how much.",
+     "D": "What is given settles it: every allowed case comes out the same way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-interest",
+   "variant": "401",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-interest-016d0c3e"
+  }
+ ]
+}

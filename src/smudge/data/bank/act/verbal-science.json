@@ -1,0 +1,1694 @@
+{
+ "format": 1,
+ "pack": "act-verbal-science",
+ "exam": "act",
+ "title": "ACT science",
+ "licence": "CC BY 4.0",
+ "passages": [
+  {
+   "id": "act-sc-sound",
+   "exam": "act",
+   "kind": "tabs",
+   "title": "Data Representation: Sound in Seawater",
+   "body": "The speed of sound in seawater depends on the water's temperature, its salinity (the mass of dissolved salt in each kilogram of water) and its pressure, which rises with depth. Scientists lowered instruments at two sites, Site A and Site B, where the salinity was 35 g/kg at every depth.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "parts": [
+    {
+     "id": "f1",
+     "label": "Figure 1",
+     "body": "Water temperature at six depths.",
+     "figure": {
+      "kind": "chart",
+      "type": "line",
+      "categories": [
+       "0",
+       "500",
+       "1,000",
+       "2,000",
+       "3,000",
+       "4,000"
+      ],
+      "series": [
+       {
+        "name": "Site A",
+        "data": [
+         24,
+         12,
+         6,
+         3,
+         2,
+         2
+        ]
+       },
+       {
+        "name": "Site B",
+        "data": [
+         2,
+         2,
+         2,
+         2,
+         2,
+         2
+        ]
+       }
+      ],
+      "x": {
+       "label": "Depth (m)"
+      },
+      "y": {
+       "label": "Temperature (°C)",
+       "min": 0,
+       "max": 25,
+       "step": 5
+      }
+     }
+    },
+    {
+     "id": "f2",
+     "label": "Figure 2",
+     "body": "Speed of sound at the same six depths.",
+     "figure": {
+      "kind": "chart",
+      "type": "line",
+      "categories": [
+       "0",
+       "500",
+       "1,000",
+       "2,000",
+       "3,000",
+       "4,000"
+      ],
+      "series": [
+       {
+        "name": "Site A",
+        "data": [
+         1532,
+         1505,
+         1491,
+         1495,
+         1506,
+         1522
+        ]
+       },
+       {
+        "name": "Site B",
+        "data": [
+         1458,
+         1466,
+         1474,
+         1490,
+         1506,
+         1522
+        ]
+       }
+      ],
+      "x": {
+       "label": "Depth (m)"
+      },
+      "y": {
+       "label": "Speed of sound (m/s)",
+       "min": 1440,
+       "max": 1540,
+       "step": 20
+      }
+     }
+    },
+    {
+     "id": "f3",
+     "label": "Table 1",
+     "body": "Speed of sound in surface water (depth 0 m) prepared in a tank at different salinities.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Salinity (g/kg)",
+       "Speed at 10°C (m/s)",
+       "Speed at 20°C (m/s)"
+      ],
+      "rows": [
+       [
+        0,
+        1447,
+        1482
+       ],
+       [
+        10,
+        1459,
+        1493
+       ],
+       [
+        20,
+        1471,
+        1504
+       ],
+       [
+        30,
+        1484,
+        1516
+       ],
+       [
+        40,
+        1496,
+        1527
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "act-sc-magnet",
+   "exam": "act",
+   "kind": "tabs",
+   "title": "Research Summaries: A Magnet in a Pipe",
+   "body": "When a magnet falls through a metal pipe, it creates electric currents in the wall of the pipe, and these currents slow its fall. Students dropped the same magnet through vertical pipes that were 1.00 m long and had the same inside diameter. They measured the time the magnet took to fall through. Each result is the average of 5 trials.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "parts": [
+    {
+     "id": "e1",
+     "label": "Experiment 1",
+     "body": "The students used copper pipes with walls of 4 different thicknesses. All of the pipes were at 20°C.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Wall thickness (mm)",
+       "Fall time (s)"
+      ],
+      "rows": [
+       [
+        1.0,
+        3.3
+       ],
+       [
+        1.5,
+        4.7
+       ],
+       [
+        2.0,
+        6.1
+       ],
+       [
+        3.0,
+        8.7
+       ]
+      ]
+     }
+    },
+    {
+     "id": "e2",
+     "label": "Experiment 2",
+     "body": "The students used pipes made of 4 materials. All had walls 2.0 mm thick and were at 20°C. Conductivity is a measure of how easily a material carries electric current.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Material",
+       "Conductivity (millions of S/m)",
+       "Fall time (s)"
+      ],
+      "rows": [
+       [
+        "Plastic",
+        0,
+        0.45
+       ],
+       [
+        "Brass",
+        16,
+        1.8
+       ],
+       [
+        "Aluminum",
+        38,
+        4.0
+       ],
+       [
+        "Copper",
+        59,
+        6.1
+       ]
+      ]
+     }
+    },
+    {
+     "id": "e3",
+     "label": "Experiment 3",
+     "body": "The students cooled or heated a copper pipe with a wall 2.0 mm thick before each set of trials.",
+     "figure": {
+      "kind": "chart",
+      "type": "line",
+      "categories": [
+       "-40",
+       "0",
+       "20",
+       "60"
+      ],
+      "series": [
+       {
+        "name": "Fall time",
+        "data": [
+         8.0,
+         6.6,
+         6.1,
+         5.3
+        ]
+       }
+      ],
+      "x": {
+       "label": "Temperature of pipe (°C)"
+      },
+      "y": {
+       "label": "Fall time (s)",
+       "min": 0,
+       "max": 10,
+       "step": 2
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "act-sc-weed",
+   "exam": "act",
+   "kind": "tabs",
+   "title": "Research Summaries: Nitrate and Duckweed",
+   "body": "Duckweed is a tiny floating plant made up of leaflike parts called fronds. It takes up nitrate, which often pollutes ponds. Scientists did 3 experiments in tanks that each held 2 L of water at 25°C.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "parts": [
+    {
+     "id": "e1",
+     "label": "Experiment 1",
+     "body": "Each tank began with 10 fronds and received 12 hours of light a day. The nitrate concentration at the start differed from tank to tank. The fronds were counted after 14 days.",
+     "figure": {
+      "kind": "chart",
+      "type": "line",
+      "categories": [
+       "0",
+       "5",
+       "10",
+       "20",
+       "40",
+       "80"
+      ],
+      "series": [
+       {
+        "name": "Fronds after 14 days",
+        "data": [
+         12,
+         38,
+         61,
+         84,
+         85,
+         52
+        ]
+       }
+      ],
+      "x": {
+       "label": "Nitrate at start (mg/L)"
+      },
+      "y": {
+       "label": "Number of fronds",
+       "min": 0,
+       "max": 100,
+       "step": 20
+      }
+     }
+    },
+    {
+     "id": "e2",
+     "label": "Experiment 2",
+     "body": "Each tank began with 10 fronds and 20 mg/L of nitrate. The hours of light a day differed. The fronds were counted after 14 days.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Light (hours per day)",
+       "Fronds after 14 days"
+      ],
+      "rows": [
+       [
+        4,
+        21
+       ],
+       [
+        8,
+        47
+       ],
+       [
+        12,
+        84
+       ],
+       [
+        16,
+        97
+       ],
+       [
+        20,
+        98
+       ]
+      ]
+     }
+    },
+    {
+     "id": "e3",
+     "label": "Experiment 3",
+     "body": "Each tank began with 20 mg/L of nitrate and received 12 hours of light a day. The number of fronds at the start was 0, 10 or 40. The nitrate concentration was measured on Days 0, 7 and 14.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Fronds at start",
+       "Day 0 (mg/L)",
+       "Day 7 (mg/L)",
+       "Day 14 (mg/L)"
+      ],
+      "rows": [
+       [
+        0,
+        20.0,
+        19.7,
+        19.3
+       ],
+       [
+        10,
+        20.0,
+        15.1,
+        7.4
+       ],
+       [
+        40,
+        20.0,
+        8.3,
+        1.2
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "act-sc-beads",
+   "exam": "act",
+   "kind": "tabs",
+   "title": "Conflicting Viewpoints: Glass in the Clay",
+   "body": "A thin layer of clay on the Tamrin Plateau contains millions of glass beads, each less than 1 mm across. The layer lies between two beds of rock. Three scientists offer explanations for the beads.\n\nAll three agree on these facts: Glass forms when melted rock or sand cools too quickly for crystals to grow. Glass that forms in a volcano holds a small amount of water, usually more than 0.1% by mass. Glass that forms when a meteorite strikes the ground becomes so hot that almost all of its water escapes.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "parts": [
+    {
+     "id": "s1",
+     "label": "Scientist 1",
+     "body": "The beads came from a volcano. A fountain of lava threw drops of melted rock into the air, and the drops cooled as they fell. Wind carried the smallest ones across the plateau. The layer should therefore be thickest near the volcano and grow thinner with distance, and the largest beads should lie closest to it. The volcano itself has since worn away."
+    },
+    {
+     "id": "s2",
+     "label": "Scientist 2",
+     "body": "The beads came from the impact of a meteorite. The impact melted rock at the surface and threw it high above the ground, and it cooled into beads that rained down over a wide area. The beads should contain less than 0.05% water. Because meteorites are rich in the metal iridium, which is rare in Earth's crust, the clay around the beads should contain more iridium than the rock above and below it."
+    },
+    {
+     "id": "s3",
+     "label": "Scientist 3",
+     "body": "The beads are waste from ancient glassmaking. Workers melted sand in furnaces and added ash, which is rich in potassium, to make the sand melt at a lower temperature. Drops that spilled were swept out and spread by streams. The beads should contain far more potassium than the rock of the plateau does, and pieces of charcoal should be found in the clay with them."
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "act-sc-sound-1",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "read_values",
+   "skills": [
+    "read a graph"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "According to Figure 2, the speed of sound at a depth of 1,000 m at Site A was closest to:",
+   "passage": "act-sc-sound",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1,475 m/s."
+    },
+    {
+     "id": "B",
+     "text": "1,490 m/s."
+    },
+    {
+     "id": "C",
+     "text": "1,505 m/s."
+    },
+    {
+     "id": "D",
+     "text": "1,530 m/s."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Find 1,000 m on the depth axis of Figure 2 and read the line for Site A.",
+    "trap": "1,475 is directly below the right point, on the other line.",
+    "full": "At 1,000 m the line for Site A is at its lowest, about 1,490 m/s.",
+    "per_choice": {
+     "A": "This is close to the speed at 1,000 m at Site B.",
+     "C": "This is the speed at 500 m at Site A.",
+     "D": "This is close to the speed at the surface at Site A."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-sound-2",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "trends",
+   "skills": [
+    "describe a trend"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "According to Figure 2, as depth increased from 0 m to 4,000 m, the speed of sound at Site A:",
+   "passage": "act-sc-sound",
+   "choices": [
+    {
+     "id": "A",
+     "text": "decreased only."
+    },
+    {
+     "id": "B",
+     "text": "increased, then decreased."
+    },
+    {
+     "id": "C",
+     "text": "decreased, then increased."
+    },
+    {
+     "id": "D",
+     "text": "increased only."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Follow the line for Site A from left to right.",
+    "trap": "Increased only is right for the other site.",
+    "full": "The speed at Site A fell from 1,532 m/s at the surface to 1,491 m/s at 1,000 m and then rose to 1,522 m/s at 4,000 m.",
+    "per_choice": {
+     "A": "After 1,000 m the speed rose.",
+     "B": "The speed fell first, from 1,532 to 1,491 m/s.",
+     "D": "This describes Site B."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-sound-4",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "predict",
+   "skills": [
+    "estimate between values"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Based on Table 1, the speed of sound in surface water with a salinity of 25 g/kg and a temperature of 20°C would be closest to:",
+   "passage": "act-sc-sound",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1,478 m/s."
+    },
+    {
+     "id": "B",
+     "text": "1,498 m/s."
+    },
+    {
+     "id": "C",
+     "text": "1,510 m/s."
+    },
+    {
+     "id": "D",
+     "text": "1,521 m/s."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "25 is halfway between 20 and 30, so take the speed halfway between 1,504 and 1,516.",
+    "trap": "1,478 comes from the right rows but the wrong temperature column.",
+    "full": "In the 20°C column, the speeds at 20 and 30 g/kg are 1,504 and 1,516 m/s. Halfway between them is 1,510 m/s.",
+    "per_choice": {
+     "A": "This falls between the values for 20 and 30 g/kg at 10°C.",
+     "B": "This falls between the values for 10 and 20 g/kg at 20°C.",
+     "D": "This falls between the values for 30 and 40 g/kg at 20°C."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-sound-5",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "combine_data",
+   "skills": [
+    "combine figures"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At which depths did Site A and Site B have both the same temperature and the same speed of sound?",
+   "passage": "act-sc-sound",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4,000 m only"
+    },
+    {
+     "id": "B",
+     "text": "2,000 m, 3,000 m and 4,000 m"
+    },
+    {
+     "id": "C",
+     "text": "None of the depths"
+    },
+    {
+     "id": "D",
+     "text": "3,000 m and 4,000 m"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Find the depths at which the two lines meet in both figures.",
+    "trap": "The lines are close at 2,000 m, but they do not meet.",
+    "full": "At 3,000 m both sites were at 2°C with a speed of 1,506 m/s, and at 4,000 m both were at 2°C with a speed of 1,522 m/s.",
+    "per_choice": {
+     "A": "The two sites also match at 3,000 m: 2°C and 1,506 m/s.",
+     "B": "At 2,000 m the temperatures were 3°C and 2°C, and the speeds were 1,495 and 1,490 m/s.",
+     "C": "The lines meet in both figures at the two greatest depths."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-sound-3-r",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "combine_data",
+   "skills": [
+    "link two graphs"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At the depth where sound was slowest at Site A, the temperature of the water at Site A was closest to:",
+   "passage": "act-sc-sound",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2°C."
+    },
+    {
+     "id": "B",
+     "text": "3°C."
+    },
+    {
+     "id": "C",
+     "text": "6°C."
+    },
+    {
+     "id": "D",
+     "text": "12°C."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Find the lowest point for Site A in Figure 2, then use that depth in Figure 1.",
+    "trap": "Sound was not slowest where the water was coldest.",
+    "full": "At Site A, sound was slowest at 1,000 m, 1,491 m/s. Figure 1 shows that the water there was at 6°C.",
+    "per_choice": {
+     "A": "This is the temperature at 3,000 m and 4,000 m, the coldest water.",
+     "B": "This is the temperature at 2,000 m.",
+     "D": "This is the temperature at 500 m."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-magnet-3",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "read_values",
+   "skills": [
+    "compare results"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In Experiment 2, the fall time for the copper pipe was closest to how many times the fall time for the plastic pipe?",
+   "passage": "act-sc-magnet",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "9"
+    },
+    {
+     "id": "D",
+     "text": "14"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Divide 6.1 s by 0.45 s.",
+    "trap": "9 uses the right plastic time but the wrong metal.",
+    "full": "The fall took 6.1 s in copper and 0.45 s in plastic, and 6.1 ÷ 0.45 is about 13.6.",
+    "per_choice": {
+     "A": "Copper's time is about 1.5 times the time for aluminum.",
+     "B": "Copper's time is about 3 times the time for brass.",
+     "C": "Aluminum's time is about 9 times the time for plastic."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-magnet-4",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "design",
+   "skills": [
+    "compare designs"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which variable was kept the same in Experiment 1 but was changed in Experiment 3?",
+   "passage": "act-sc-magnet",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The temperature of the pipe"
+    },
+    {
+     "id": "B",
+     "text": "The length of the pipe"
+    },
+    {
+     "id": "C",
+     "text": "The thickness of the wall"
+    },
+    {
+     "id": "D",
+     "text": "The material of the pipe"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "In Experiment 1 every pipe was at 20°C. In Experiment 3 the pipe was cooled or heated.",
+    "trap": "Wall thickness fits the reverse: changed in Experiment 1, kept the same in Experiment 3.",
+    "full": "Experiment 1 changed only the wall, at 20°C. Experiment 3 changed only the temperature, with a wall of 2.0 mm.",
+    "per_choice": {
+     "B": "This was 1.00 m in every experiment.",
+     "C": "This was changed in Experiment 1 and kept at 2.0 mm in Experiment 3.",
+     "D": "This was copper in both experiments."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-magnet-2",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "new_trials",
+   "skills": [
+    "estimate between values"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If the students had used a copper pipe at 20°C with a wall 2.5 mm thick, the fall time would most likely have been:",
+   "passage": "act-sc-magnet",
+   "choices": [
+    {
+     "id": "A",
+     "text": "between 4.7 s and 6.1 s."
+    },
+    {
+     "id": "B",
+     "text": "less than 3.3 s."
+    },
+    {
+     "id": "C",
+     "text": "greater than 8.7 s."
+    },
+    {
+     "id": "D",
+     "text": "between 6.1 s and 8.7 s."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "2.5 mm lies between 2.0 mm and 3.0 mm, so the time lies between theirs.",
+    "trap": "The range from 4.7 s to 6.1 s is one step too low in the table.",
+    "full": "Fall time rose steadily with thickness. A wall 2.5 mm thick should give a time between 6.1 s, for 2.0 mm, and 8.7 s, for 3.0 mm.",
+    "per_choice": {
+     "A": "These are the times for walls 1.5 and 2.0 mm thick.",
+     "B": "Only walls thinner than 1.0 mm would give such short times.",
+     "C": "This would need a wall thicker than 3.0 mm."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-magnet-6",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "new_trials",
+   "skills": [
+    "combine experiments"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Suppose that Experiment 1 had been done with all of the pipes at −40°C. Based on Experiment 3, the fall time for the pipe with a wall 2.0 mm thick would have been closest to:",
+   "passage": "act-sc-magnet",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5.3 s."
+    },
+    {
+     "id": "B",
+     "text": "6.1 s."
+    },
+    {
+     "id": "C",
+     "text": "8.0 s."
+    },
+    {
+     "id": "D",
+     "text": "8.7 s."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Experiment 3 already tested copper with a wall 2.0 mm thick at −40°C.",
+    "trap": "6.1 s is the answer in the table for Experiment 1, but the question changes the temperature.",
+    "full": "The pipe in Experiment 3 was copper with a wall 2.0 mm thick. At −40°C the fall took 8.0 s.",
+    "per_choice": {
+     "A": "This is the time at 60°C.",
+     "B": "This is the time at 20°C, the temperature really used in Experiment 1.",
+     "D": "This is the time for a wall 3.0 mm thick at 20°C."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-magnet-7",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "new_trials",
+   "skills": [
+    "apply a pattern"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The students plan to drop the magnet through an aluminum pipe with a wall 2.0 mm thick that has been cooled to −40°C. Based on the results of Experiments 2 and 3, the fall time will most likely be:",
+   "passage": "act-sc-magnet",
+   "choices": [
+    {
+     "id": "A",
+     "text": "greater than 4.0 s."
+    },
+    {
+     "id": "B",
+     "text": "equal to 4.0 s."
+    },
+    {
+     "id": "C",
+     "text": "less than 1.8 s."
+    },
+    {
+     "id": "D",
+     "text": "between 1.8 s and 4.0 s."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Start with aluminum at 20°C, 4.0 s, and then apply the effect of cooling.",
+    "trap": "Equal to 4.0 s ignores the change in temperature.",
+    "full": "Aluminum gave 4.0 s at 20°C. In copper, cooling from 20°C to −40°C raised the time from 6.1 s to 8.0 s. If aluminum behaves in the same way, its time will be more than 4.0 s.",
+    "per_choice": {
+     "B": "This is the time for aluminum at 20°C, and cooling lengthened the fall in copper.",
+     "C": "This would make cold aluminum slow the magnet less than brass does.",
+     "D": "This would mean that cooling aluminum shortens the fall."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-magnet-5",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "combine_data",
+   "skills": [
+    "combine experiments"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "One set of conditions was tested in all 3 experiments. What was the fall time under those conditions?",
+   "passage": "act-sc-magnet",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4.0 s"
+    },
+    {
+     "id": "B",
+     "text": "6.1 s"
+    },
+    {
+     "id": "C",
+     "text": "6.6 s"
+    },
+    {
+     "id": "D",
+     "text": "8.7 s"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Look for copper, 2.0 mm and 20°C in each experiment.",
+    "trap": "6.6 s is for the right pipe at the wrong temperature.",
+    "full": "A copper pipe with a wall 2.0 mm thick at 20°C appears in all three experiments. Each gives 6.1 s, which shows that the results agree.",
+    "per_choice": {
+     "A": "This is the time for aluminum, which was used only in Experiment 2.",
+     "C": "This is the time for copper at 0°C, which was used only in Experiment 3.",
+     "D": "This is the time for a wall 3.0 mm thick, which was used only in Experiment 1."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-weed-1",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "trends",
+   "skills": [
+    "describe a trend"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "According to Experiment 1, as the nitrate concentration at the start increased from 0 mg/L to 80 mg/L, the number of fronds after 14 days:",
+   "passage": "act-sc-weed",
+   "choices": [
+    {
+     "id": "A",
+     "text": "increased at every step."
+    },
+    {
+     "id": "B",
+     "text": "increased, and then stayed about the same."
+    },
+    {
+     "id": "C",
+     "text": "increased, stayed about the same, and then decreased."
+    },
+    {
+     "id": "D",
+     "text": "decreased, stayed about the same, and then increased."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Follow the line to its right end: up, level, down.",
+    "trap": "The choice that stops at level fits Experiment 2 and most of Experiment 1, but not the last point.",
+    "full": "The count rose from 12 to 84 by 20 mg/L, was 85 at 40 mg/L, and fell to 52 at 80 mg/L.",
+    "per_choice": {
+     "A": "The number fell from 85 to 52 at the last step.",
+     "B": "This leaves out the drop from 85 to 52 fronds at 80 mg/L.",
+     "D": "The number rose at first, from 12 to 84."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-weed-2",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "design",
+   "skills": [
+    "identify variables"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which factor was varied in Experiment 2 but kept the same in Experiment 3?",
+   "passage": "act-sc-weed",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The hours of light each day"
+    },
+    {
+     "id": "B",
+     "text": "The number of fronds at the start"
+    },
+    {
+     "id": "C",
+     "text": "The volume of water in the tank"
+    },
+    {
+     "id": "D",
+     "text": "The nitrate concentration at the start"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Experiment 3 used 12 hours of light in every tank.",
+    "trap": "The number of fronds at the start fits the reverse: varied in Experiment 3, kept the same in Experiment 2.",
+    "full": "In Experiment 2 the light ranged from 4 to 20 hours. In Experiment 3 it was always 12 hours.",
+    "per_choice": {
+     "B": "This was 10 in Experiment 2 and was varied in Experiment 3.",
+     "C": "This was 2 L in every experiment.",
+     "D": "This was 20 mg/L in both experiments."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-weed-5",
+   "exam": "act",
+   "section": "science",
+   "type": "science.investigation",
+   "subtype": "new_trials",
+   "skills": [
+    "estimate between values"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If a tank in Experiment 3 had begun with 20 fronds, the nitrate concentration on Day 7 would most likely have been closest to:",
+   "passage": "act-sc-weed",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4 mg/L."
+    },
+    {
+     "id": "B",
+     "text": "7 mg/L."
+    },
+    {
+     "id": "C",
+     "text": "12 mg/L."
+    },
+    {
+     "id": "D",
+     "text": "17 mg/L."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "20 fronds lies between 10 and 40, so read the Day 7 column for those two rows.",
+    "trap": "4 mg/L comes from the right rows and the wrong day.",
+    "full": "On Day 7 the tanks with 10 and 40 fronds had 15.1 and 8.3 mg/L. A tank with 20 fronds should fall between them, and only 12 mg/L does.",
+    "per_choice": {
+     "A": "This lies between the values for Day 14.",
+     "B": "This is lower than the value for 40 fronds, so it would suit a tank that began with more than 40.",
+     "D": "This is higher than the value for 10 fronds, so it would suit a tank that began with fewer than 10."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-weed-4",
+   "exam": "act",
+   "section": "science",
+   "type": "science.interpretation",
+   "subtype": "combine_data",
+   "skills": [
+    "combine experiments"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A tank in Experiment 3 began with 10 fronds. Based on Experiments 1 and 2, about how many fronds did it most likely hold on Day 14?",
+   "passage": "act-sc-weed",
+   "choices": [
+    {
+     "id": "A",
+     "text": "47"
+    },
+    {
+     "id": "B",
+     "text": "61"
+    },
+    {
+     "id": "C",
+     "text": "84"
+    },
+    {
+     "id": "D",
+     "text": "97"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Match the conditions: 10 fronds, 20 mg/L of nitrate and 12 hours of light.",
+    "trap": "61 is on the same graph, but its tank started with half as much nitrate.",
+    "full": "Tanks in Experiments 1 and 2 with 10 fronds, 20 mg/L and 12 hours of light both held 84 fronds after 14 days. The tank in Experiment 3 had the same conditions.",
+    "per_choice": {
+     "A": "This is the count for 8 hours of light, and Experiment 3 used 12.",
+     "B": "This is the count for 10 mg/L of nitrate, and Experiment 3 used 20.",
+     "D": "This is the count for 16 hours of light, and Experiment 3 used 12."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-weed-6-r",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "conclusions",
+   "skills": [
+    "compare two rates"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In Experiment 3, one tank began with 4 times as many fronds as another. A student claims that it therefore lost 4 times as much nitrate by Day 14. The results show that it really lost about:",
+   "passage": "act-sc-weed",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1.5 times as much."
+    },
+    {
+     "id": "B",
+     "text": "2.5 times as much."
+    },
+    {
+     "id": "C",
+     "text": "4 times as much."
+    },
+    {
+     "id": "D",
+     "text": "6 times as much."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Find how much each tank lost, not how much was left.",
+    "trap": "The table shows what was left in the water, so subtract from 20.0 first.",
+    "full": "The tank with 40 fronds lost 20.0 − 1.2 = 18.8 mg/L. The tank with 10 fronds lost 20.0 − 7.4 = 12.6 mg/L. The first is about 1.5 times the second.",
+    "per_choice": {
+     "B": "This is about the ratio of the two losses by Day 7.",
+     "C": "This is the ratio of the fronds. The losses were 18.8 mg/L and 12.6 mg/L.",
+     "D": "This is about the ratio of the nitrate that was left, 7.4 to 1.2."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-beads-1",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "understand_view",
+   "skills": [
+    "understand a view"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which scientist's explanation requires that people were present when the beads formed?",
+   "passage": "act-sc-beads",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Scientists 2 and 3 only"
+    },
+    {
+     "id": "B",
+     "text": "Scientists 1 and 3 only"
+    },
+    {
+     "id": "C",
+     "text": "Scientist 1 only"
+    },
+    {
+     "id": "D",
+     "text": "Scientist 3 only"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Look for the explanation that involves furnaces.",
+    "trap": "Two of the scientists have the beads thrown into the air, but only one has workers.",
+    "full": "Scientist 3 says that the beads are waste from glassmaking. The other two describe natural events.",
+    "per_choice": {
+     "A": "Scientist 2 describes a natural impact.",
+     "B": "Scientist 1 describes a natural eruption.",
+     "C": "A volcano needs no people."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-beads-2",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "understand_view",
+   "skills": [
+    "understand a view"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "According to Scientist 1, which beads should be found closest to the source?",
+   "passage": "act-sc-beads",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The largest"
+    },
+    {
+     "id": "B",
+     "text": "The ones with the least water"
+    },
+    {
+     "id": "C",
+     "text": "The ones with the most potassium"
+    },
+    {
+     "id": "D",
+     "text": "The smallest"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Scientist 1 says that wind carried the smallest beads across the plateau.",
+    "trap": "The smallest beads are named in the text, but as the ones that traveled.",
+    "full": "Large drops fall sooner, so Scientist 1 expects the largest beads near the volcano.",
+    "per_choice": {
+     "B": "Low water is part of Scientist 2's explanation.",
+     "C": "Potassium is part of Scientist 3's explanation.",
+     "D": "Wind carried the smallest ones farther away."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-beads-3",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "compare_views",
+   "skills": [
+    "compare views"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Scientists 1 and 2 would most likely agree with which statement?",
+   "passage": "act-sc-beads",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The beads contain almost no water."
+    },
+    {
+     "id": "B",
+     "text": "The beads cooled after being thrown into the air."
+    },
+    {
+     "id": "C",
+     "text": "The beads were spread by streams."
+    },
+    {
+     "id": "D",
+     "text": "The beads formed far from the plateau."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Compare how the drops are thrown and cooled in the two explanations.",
+    "trap": "Almost no water fits only one of the two.",
+    "full": "Scientist 1 has a lava fountain throwing drops that cool as they fall. Scientist 2 has an impact throwing melted rock that cools into beads.",
+    "per_choice": {
+     "A": "Scientist 2 expects this. Volcanic glass usually holds more than 0.1% water.",
+     "C": "Only Scientist 3 mentions streams.",
+     "D": "Neither says so, and Scientist 1's volcano has worn away from the area."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-beads-6",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "compare_views",
+   "skills": [
+    "test between views"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which measurement would be most useful for deciding between Scientist 1 and Scientist 3?",
+   "passage": "act-sc-beads",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The size of the smallest beads found in the clay"
+    },
+    {
+     "id": "B",
+     "text": "The amount of potassium in the beads and in the plateau's rock"
+    },
+    {
+     "id": "C",
+     "text": "The temperature at which the beads would melt again today"
+    },
+    {
+     "id": "D",
+     "text": "The amount of iridium in the beads and in the plateau's rock"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Find something that one of them predicts and the other would not expect.",
+    "trap": "Bead size matters to Scientist 1, but by distance from the volcano, which this measurement leaves out.",
+    "full": "Scientist 3 expects far more potassium in the beads, from the ash. Scientist 1's beads are melted rock with no ash added. The amount of potassium separates the two.",
+    "per_choice": {
+     "A": "All agree that the beads are tiny. Scientist 1 predicts where large and small ones lie and not how small they get.",
+     "C": "Neither scientist gives a melting temperature to compare it with.",
+     "D": "Iridium tests Scientist 2's explanation. Neither Scientist 1 nor Scientist 3 predicts anything about it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-beads-4",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "evidence_views",
+   "skills": [
+    "match evidence to a view"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Tests show that the beads contain 0.02% water by mass. This finding is most consistent with the explanation of:",
+   "passage": "act-sc-beads",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Scientist 1, and it weakens the explanation of Scientist 2."
+    },
+    {
+     "id": "B",
+     "text": "both Scientist 1 and Scientist 2."
+    },
+    {
+     "id": "C",
+     "text": "Scientist 1, and it weakens the explanation of Scientist 3."
+    },
+    {
+     "id": "D",
+     "text": "Scientist 2, and it weakens the explanation of Scientist 1."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Compare 0.02% with the two limits given: more than 0.1% and less than 0.05%.",
+    "trap": "The number is small in any case, so be sure to compare it with the limits.",
+    "full": "Scientist 2 predicts less than 0.05% water, and 0.02% fits. Volcanic glass usually has more than 0.1%, so the finding counts against Scientist 1.",
+    "per_choice": {
+     "A": "Scientist 1's volcanic glass should hold more than 0.1% water.",
+     "B": "The two expect different amounts of water.",
+     "C": "0.02% is well below the usual amount for volcanic glass."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-beads-5",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "evidence_views",
+   "skills": [
+    "match evidence to a view"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The clay with the beads and the rock above and below it are found to contain the same small amount of iridium. Which scientist's explanation is weakened by this finding?",
+   "passage": "act-sc-beads",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Scientists 1, 2 and 3"
+    },
+    {
+     "id": "B",
+     "text": "Scientists 1 and 3 only"
+    },
+    {
+     "id": "C",
+     "text": "Scientist 1 only"
+    },
+    {
+     "id": "D",
+     "text": "Scientist 2 only"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Only one scientist predicts extra iridium in the clay.",
+    "trap": "The finding does not prove Scientists 1 or 3 right, but it does not weaken them.",
+    "full": "Scientist 2 expects more iridium in the clay than in the rock around it. Equal amounts go against that prediction.",
+    "per_choice": {
+     "A": "Only one of them predicts a difference in iridium.",
+     "B": "Neither of them expects extra iridium, so the finding does them no harm.",
+     "C": "Scientist 1 says nothing about iridium."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "act-sc-beads-7",
+   "exam": "act",
+   "section": "science",
+   "type": "science.evaluation",
+   "subtype": "evidence_views",
+   "skills": [
+    "defend a view"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A critic points out that no crater has been found on the Tamrin Plateau. Which reply would best defend Scientist 2's explanation and agree with what Scientist 2 says?",
+   "passage": "act-sc-beads",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The beads were carried by wind, so the crater was probably very small."
+    },
+    {
+     "id": "B",
+     "text": "The beads were spread by streams, so the crater may lie upstream."
+    },
+    {
+     "id": "C",
+     "text": "The beads rained down over a wide area, so the crater may lie outside the plateau."
+    },
+    {
+     "id": "D",
+     "text": "The beads contain so little water that no crater would have formed."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Use a statement that Scientist 2 makes: the beads fell over a wide area.",
+    "trap": "The stream reply has the right shape, but it borrows another scientist's idea.",
+    "full": "If the melted rock was thrown high and came down far away, beads can be found where there is no crater. The missing crater does not then rule out an impact.",
+    "per_choice": {
+     "A": "Wind is part of Scientist 1's explanation, and it says nothing about the size of a crater.",
+     "B": "Streams are part of Scientist 3's explanation.",
+     "D": "The water escaped because of the heat. It has no effect on whether a crater forms."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

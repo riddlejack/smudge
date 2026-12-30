@@ -1,0 +1,3340 @@
+{
+ "format": 1,
+ "pack": "mcat-bio-2",
+ "exam": "mcat",
+ "title": "MCAT biology: molecules, genes and metabolism",
+ "licence": "CC BY 4.0",
+ "passages": [
+  {
+   "id": "mcat-p-bglb",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "β-Glucosidase B (BglB), a family 1 glycoside hydrolase from the soil bacterium *Paenibacillus polymyxa*, cuts the glycosidic bond that joins glucose to another group, such as a second sugar. Enzymes of this family carry out a late step in the breakdown of plant cellulose. In BglB, two active-site glutamates do the chemistry: E164 acts as the acid–base catalyst and E353 as the nucleophile that attacks the anomeric carbon.\n\nResearchers made 100 single mutants of BglB, most of them in or near the active site. Each was expressed in *Escherichia coli* and purified, and the protein yield was measured from absorbance at 280 nm. For some mutants no soluble protein could be recovered, so they could not be assayed; these are marked ND.\n\nActivity was measured with the colorless substrate *p*-nitrophenyl-β-D-glucoside (pNPG). Hydrolysis releases glucose and 4-nitrophenol, which absorbs light at 420 nm. Initial rates at several pNPG concentrations were fitted to the Michaelis–Menten equation to give $k_\\text{cat}$ and $K_\\text{M}$. Where no rate could be fitted, only the ratio $k_\\text{cat}/K_\\text{M}$ was estimated; the lowest value the assay could detect was about 10 M⁻¹ min⁻¹. Selected results are shown in Table 1.\n\nSource: Adapted from D. A. Carlin et al., \"Kinetic Characterization of 100 Glycoside Hydrolase Mutants Enables the Discovery of Structural Features Correlated with Kinetic Constants,\" *PLoS ONE* (2016), CC BY 4.0. doi:10.1371/journal.pone.0147596",
+   "source": {
+    "name": "D. A. Carlin et al.",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "url": "https://doi.org/10.1371/journal.pone.0147596"
+   },
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Enzyme",
+     "$K_\\text{M}$ (mM)",
+     "$k_\\text{cat}$ (min⁻¹)",
+     "$k_\\text{cat}/K_\\text{M}$ (M⁻¹ min⁻¹)"
+    ],
+    "rows": [
+     [
+      "Wild type",
+      "5.00",
+      "880",
+      "176,000"
+     ],
+     [
+      "E164A",
+      "1.01",
+      "< 1",
+      "190"
+     ],
+     [
+      "W120A",
+      "—",
+      "—",
+      "< 10"
+     ],
+     [
+      "W120F",
+      "16.08",
+      "472",
+      "29,334"
+     ],
+     [
+      "W120H",
+      "89.18",
+      "84",
+      "943"
+     ],
+     [
+      "R240A",
+      "19.46",
+      "11,011",
+      "565,763"
+     ],
+     [
+      "W407A",
+      "ND",
+      "ND",
+      "ND"
+     ]
+    ],
+    "caption": "Table 1. Kinetic constants of wild-type BglB and selected mutants with pNPG. A mutant name gives the original residue, its position and the new residue (E164A: glutamate 164 to alanine)."
+   }
+  },
+  {
+   "id": "mcat-p-inhib",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "Enzyme T catalyzes the first committed step in a bacterial pathway that makes amino acid Z: it converts substrate S to product P. Humans lack this pathway and obtain Z from their diet, so enzyme T is a candidate target for antibacterial drugs. Researchers tested three compounds from a chemical library against purified enzyme T. Each compound had stopped the growth of the bacteria in culture.\n\n**Experiment 1.** Initial rates were measured at a range of S concentrations with no inhibitor, with 10 μM compound A, or with 10 μM compound B, at fixed enzyme concentration, pH 7.5 and 30 °C (Figure 1). Compound A has a shape much like S. Compound B looks nothing like S.\n\n**Experiment 2.** Enzyme T was incubated for 30 minutes alone or with a high concentration of compound A, B or C. Each sample was then dialyzed overnight against buffer through a membrane that holds back the enzyme but lets small molecules pass. The enzyme concentration was the same in every sample after dialysis. Activity was then measured at a saturating concentration of S and is given as a percentage of the enzyme incubated alone:\n\n- Compound A: 100%\n- Compound B: 98%\n- Compound C: 31%\n\nBefore dialysis, all three compounds had reduced activity to less than 10% of the enzyme incubated alone.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "120*x/(4+x)",
+      "label": "No inhibitor",
+      "domain": [
+       0,
+       100
+      ]
+     },
+     {
+      "expr": "120*x/(12+x)",
+      "label": "10 μM A",
+      "domain": [
+       0,
+       100
+      ],
+      "dash": true
+     },
+     {
+      "expr": "60*x/(4+x)",
+      "label": "10 μM B",
+      "domain": [
+       0,
+       100
+      ],
+      "tone": "second"
+     }
+    ],
+    "x": {
+     "min": 0,
+     "max": 100,
+     "label": "[S] (mM)",
+     "step": 20
+    },
+    "y": {
+     "min": 0,
+     "max": 130,
+     "label": "Initial rate (μmol/min)",
+     "step": 20
+    },
+    "caption": "Figure 1. Initial rate of enzyme T against substrate concentration. Without inhibitor the maximum rate is 120 μmol/min, and the rate is half of that at 4 mM S."
+   }
+  },
+  {
+   "id": "mcat-p-alk1",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "Hereditary hemorrhagic telangiectasia (HHT) is an autosomal dominant disorder of blood vessels. One form, HHT2, is caused by mutations in *ACVRL1*, which encodes ALK1, a receptor in the plasma membrane of endothelial cells. When the ligand BMP9 binds, the kinase domain of ALK1 phosphorylates signaling proteins that move to the nucleus and turn on target genes.\n\nResearchers tested 23 *ACVRL1* variants found in patients. Each of the 22 missense variants, and the silent change Pro378Pro, was introduced into an *ACVRL1* cDNA by site-directed mutagenesis and expressed in cultured cells together with a reporter gene, luciferase, whose transcription is driven by ALK1 signaling. With normal ALK1, BMP9 raised luciferase activity 5-fold. Most variants gave no response. A few responded like normal ALK1, among them Ile245Val (c.733A>G) and Pro378Pro, a change that leaves the amino acid the same. Microscopy showed that several variants in the extracellular domain, including Cys41Gly, Cys46Gly and Cys77Phe, stayed in the endoplasmic reticulum (ER) with the ER protein calnexin instead of reaching the cell surface. Another extracellular variant, Glu111Asp, reached the surface.\n\nBecause the Ile245Val patient had HHT, the team tested splicing with minigenes. Each contained one *ACVRL1* exon with about 200 bp of intron on each side, placed between two exons of another gene, and was expressed in HeLa cells. RT-PCR products are shown in Table 1. Sequencing showed that c.733A>G created a new splice site that removed the last 40 nucleotides of exon 6. A change five nucleotides into intron 7, c.1048+5G>A, caused 35 nucleotides of that intron to be kept in the mRNA.\n\nSource: Adapted from F. Alaa el Din et al., \"Functional and splicing defect analysis of 23 ACVRL1 mutations in a cohort of patients affected by Hereditary Hemorrhagic Telangiectasia,\" *PLOS ONE* (2015), CC BY 4.0. doi:10.1371/journal.pone.0132111",
+   "source": {
+    "name": "F. Alaa el Din et al.",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "url": "https://doi.org/10.1371/journal.pone.0132111"
+   },
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Minigene",
+     "Main RT-PCR product (bp)"
+    ],
+    "rows": [
+     [
+      "Exon 6, normal",
+      "397"
+     ],
+     [
+      "Exon 6, c.733A>G",
+      "about 357"
+     ],
+     [
+      "Exon 7, normal",
+      "525"
+     ],
+     [
+      "Exon 7, c.1048+5G>A",
+      "about 560"
+     ]
+    ],
+    "caption": "Table 1. Sizes of the spliced products from each minigene."
+   }
+  },
+  {
+   "id": "mcat-p-enh",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "Gene *G* is transcribed in liver cells but not in kidney cells. To find the DNA that controls it, researchers joined pieces of the region upstream of *G* to the coding sequence of firefly luciferase and introduced each plasmid into cultured liver cells. A second plasmid, which makes a different enzyme, Renilla luciferase, from a promoter active in all cells, was added to every dish, and firefly activity was divided by Renilla activity.\n\nThe constructs contained:\n\n- P: the 300 bp just upstream of the transcription start site of *G*\n- E + P: a 400 bp element from 3 kb upstream, placed next to P\n- E(rev) + P: the same element turned around\n- Emut + P: the element with one 10 bp sequence changed\n- S + P: a 500 bp segment from 1.5 kb upstream, placed next to P\n- E + S + P: both pieces next to P\n\nActivity relative to P alone is shown in Figure 1.\n\nIn a second experiment, E + P was introduced into a kidney cell line, where it gave 9 times the activity of P alone. Separately, kidney cells were grown for 3 days with 5-aza-2′-deoxycytidine, which blocks DNA methyltransferases. Treated kidney cells began to make *G* mRNA; untreated cells made none.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "figure": {
+    "kind": "chart",
+    "type": "bar",
+    "categories": [
+     "P",
+     "E + P",
+     "E(rev) + P",
+     "Emut + P",
+     "S + P",
+     "E + S + P"
+    ],
+    "series": [
+     {
+      "name": "Relative activity",
+      "data": [
+       1,
+       12,
+       11,
+       1.3,
+       0.3,
+       3.5
+      ]
+     }
+    ],
+    "x": {
+     "label": "Construct"
+    },
+    "y": {
+     "label": "Firefly / Renilla activity (P alone = 1)",
+     "min": 0,
+     "max": 14,
+     "step": 2
+    },
+    "caption": "Figure 1. Reporter activity in liver cells, mean of three dishes."
+   }
+  },
+  {
+   "id": "mcat-p-lct",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "Lactase, the intestinal enzyme that splits lactose, is made by nearly all infants. In most adults its production falls, but in lactase persistent (LP) people it continues. In Europe and much of Asia, LP is associated with one variant, −13.910:C>T, located 13,910 base pairs upstream of the lactase gene. The T allele causes LP in a dominant manner.\n\nLP is common in Europe today but rare in Central Asia, even though Central Asian herders get much of their summer food energy from dairy products. Researchers genotyped 963 people from 30 Central Asian populations. LP was found in 12.2% of herders (N = 527), 17.5% of farmers (N = 304) and 10.3% of hunter-gatherers (N = 87).\n\nThey also examined the variant in 1,434 ancient Eurasian genomes. The oldest T allele was in a person from Ukraine who lived about 5,960 years before present (BP). Frequencies for two periods are shown in Figure 1. Between 4,000 and 3,000 BP the frequency was 4.6% (13 of 280), with no significant difference between Europe and Central Asia.\n\nThe authors calculated that a selection coefficient of 4%, acting from 3,000 years ago on an allele starting at 5%, would have raised it to 51% today. They noted that Central Asian herders rarely drink raw milk: most is heated, added to tea, or made into fermented drinks, yogurt and other products. Mare's milk, rich in lactose, is drunk fermented by bacteria and yeasts.\n\nSource: Adapted from L. Ségurel et al., \"Why and when was lactase persistence selected for? Insights from Central Asian herders and ancient DNA,\" *PLoS Biology* (2020), CC BY 4.0. doi:10.1371/journal.pbio.3000742",
+   "source": {
+    "name": "L. Ségurel et al.",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "url": "https://doi.org/10.1371/journal.pbio.3000742"
+   },
+   "figure": {
+    "kind": "chart",
+    "type": "bar",
+    "categories": [
+     "5,000–4,000 BP",
+     "3,000 BP to present"
+    ],
+    "series": [
+     {
+      "name": "Europe",
+      "data": [
+       1.2,
+       30.8
+      ]
+     },
+     {
+      "name": "Central Asia",
+      "data": [
+       0,
+       5.6
+      ]
+     }
+    ],
+    "x": {
+     "label": "Period"
+    },
+    "y": {
+     "label": "T allele frequency (%)",
+     "min": 0,
+     "max": 35,
+     "step": 5
+    },
+    "unit": "%",
+    "caption": "Figure 1. Frequency of the −13.910*T allele in ancient genomes. Counts: Europe 3 of 259, then 61 of 198; Central Asia 0 of 64, then 4 of 72."
+   }
+  },
+  {
+   "id": "mcat-p-fabp",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "During a long fast, fatty acids released from adipose tissue fuel the heart, skeletal muscle and liver. Fatty acid binding proteins 4 and 5 (FABP4/5) are abundant in adipocytes and macrophages and are also found in the capillary endothelial cells of the heart and skeletal muscle. In earlier work, mice lacking both proteins (double knockout, DKO) took up less fatty acid into heart and muscle during fasting and used more glucose there instead.\n\nResearchers fasted wild-type (WT) and DKO mice for up to 48 hours. Blood glucose was lower in DKO mice after 24 and 48 hours, with no significant difference in insulin. DKO mice had higher serum non-esterified fatty acids (NEFA), higher β-hydroxybutyrate, a ketone body, and higher glucagon. Uptake of a labeled fatty acid analog into the liver was markedly increased in DKO mice, and after 48 hours their livers had accumulated triglyceride (hepatic steatosis). DKO livers also had lower levels of L-carnitine and coenzyme A.\n\nGluconeogenesis appeared to work early in the fast. To see what limited it later, the researchers measured amino acids in the liver after 48 hours (Figure 1). Blood glucose, NEFA and ketone levels returned toward normal within a day of re-feeding, and liver triglyceride fell by about half.\n\nSource: Adapted from M. R. A. A. Syamsunarno et al., \"A Critical Role of Fatty Acid Binding Protein 4 and 5 (FABP4/5) in the Systemic Response to Fasting,\" *PLoS ONE* (2013), CC BY 4.0. doi:10.1371/journal.pone.0079386",
+   "source": {
+    "name": "M. R. A. A. Syamsunarno et al.",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "url": "https://doi.org/10.1371/journal.pone.0079386"
+   },
+   "figure": {
+    "kind": "chart",
+    "type": "bar",
+    "categories": [
+     "Alanine",
+     "Serine",
+     "Threonine",
+     "Valine",
+     "Lysine",
+     "Leucine",
+     "Glutamate"
+    ],
+    "series": [
+     {
+      "name": "WT",
+      "data": [
+       524.1,
+       344.2,
+       102.1,
+       330.5,
+       254.8,
+       246.4,
+       1130.9
+      ]
+     },
+     {
+      "name": "DKO",
+      "data": [
+       185.3,
+       189.4,
+       61.3,
+       196.4,
+       135.5,
+       196.8,
+       1842.1
+      ]
+     }
+    ],
+    "x": {
+     "label": "Amino acid"
+    },
+    "y": {
+     "label": "Liver content (nmol/g)",
+     "min": 0,
+     "max": 2000,
+     "step": 400
+    },
+    "caption": "Figure 1. Liver amino acids after a 48-hour fast, mean of 7 mice. Every DKO value differs from WT (p < 0.05) except leucine."
+   }
+  },
+  {
+   "id": "mcat-p-resp",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "Researchers studied how electron transport is coupled to ATP synthesis. Mitochondria isolated from rat liver were suspended in 1.0 mL of buffer in a sealed chamber at 30 °C, and the O₂ concentration was recorded with an electrode (Figure 1). The buffer contained phosphate and succinate, along with rotenone, which blocks complex I. The following were then added:\n\n- 2 min: 300 nmol ADP\n- 8 min: oligomycin, which blocks the proton channel of ATP synthase\n- 10 min: FCCP, a lipid-soluble weak acid that carries protons across membranes\n- 12 min: cyanide\n\nBefore ADP was added, O₂ was used slowly. After ADP was added, O₂ use rose sharply, then fell back to near its earlier rate once the ADP had been converted to ATP. The rate of O₂ use with ADP present divided by the rate after the ADP is used up is called the respiratory control ratio; a high ratio shows that electron transport is tightly coupled to ATP synthesis. The slow O₂ use before ADP is added, and after it is used up, mostly reflects protons leaking back across the inner membrane without passing through ATP synthase; a little also supports ATP synthase as ATP-using enzymes in the preparation keep regenerating ADP. Because the chamber is sealed and holds 1.0 mL, a fall of 1 nmol in the chamber equals 1 nmol of O₂ consumed by the mitochondria.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "figure": {
+    "kind": "chart",
+    "type": "line",
+    "categories": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "series": [
+     {
+      "name": "O₂",
+      "data": [
+       230,
+       226,
+       222,
+       197,
+       172,
+       147,
+       122,
+       117,
+       112,
+       110,
+       108,
+       73,
+       38,
+       38,
+       38
+      ]
+     }
+    ],
+    "x": {
+     "label": "Time (min)"
+    },
+    "y": {
+     "label": "O₂ in chamber (nmol)",
+     "min": 0,
+     "max": 250,
+     "step": 50
+    },
+    "caption": "Figure 1. O₂ remaining in the 1.0 mL chamber. Additions: ADP at 2 min, oligomycin at 8 min, FCCP at 10 min, cyanide at 12 min."
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "mcat-bglb-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Enzyme structure and function"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "E164A has a lower $K_\\text{M}$ than wild-type BglB but almost no turnover. These results best support the conclusion that E164 is needed for:",
+   "passage": "mcat-p-bglb",
+   "choices": [
+    {
+     "id": "A",
+     "text": "binding of pNPG, but not for the chemical step."
+    },
+    {
+     "id": "B",
+     "text": "the chemical step, but not for binding of pNPG."
+    },
+    {
+     "id": "C",
+     "text": "both binding of pNPG and the chemical step."
+    },
+    {
+     "id": "D",
+     "text": "folding of BglB into a soluble, stable form."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "A normal or lower $K_\\text{M}$ means pNPG still binds; a $k_\\text{cat}$ below 1 min⁻¹ means the bond is no longer broken.",
+    "trap": "A dead enzyme tempts the reader to blame binding, but $K_\\text{M}$ did not rise.",
+    "full": "Removing the side chain of E164 left $K_\\text{M}$ at 1.01 mM, no worse than wild type, while $k_\\text{cat}$ fell from 880 to under 1 min⁻¹. So the substrate still finds and fills the active site, but the reaction stalls. That fits the passage's role for E164 as the acid–base catalyst, which donates and accepts protons during bond cleavage.",
+    "per_choice": {
+     "A": "If binding were lost, $K_\\text{M}$ would rise. It fell from 5.00 to 1.01 mM.",
+     "C": "Binding is not impaired, so this claims too much. Only turnover collapsed.",
+     "D": "E164A was recovered as soluble protein and gave a measurable $K_\\text{M}$, so it folded."
+    },
+    "refs": [
+     {
+      "name": "D. A. Carlin et al., \"Kinetic Characterization of 100 Glycoside Hydrolase Mutants Enables the Discovery of Structural Features Correlated with Kinetic Constants,\" PLoS ONE (2016), with S1 Table",
+      "url": "https://doi.org/10.1371/journal.pone.0147596",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 6.5 Enzymes",
+      "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-bglb-2",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Control of enzyme activity"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a cell where pNPG-like substrates are present at about 0.05 mM, how would R240A compare with wild-type BglB at the same enzyme concentration?",
+   "passage": "mcat-p-bglb",
+   "choices": [
+    {
+     "id": "A",
+     "text": "About 3 times faster, as $k_\\text{cat}/K_\\text{M}$ sets the rate when substrate is scarce"
+    },
+    {
+     "id": "B",
+     "text": "About 12 times faster, since $k_\\text{cat}$ sets the rate at any substrate level"
+    },
+    {
+     "id": "C",
+     "text": "About 4 times slower, since its higher $K_\\text{M}$ means weaker substrate binding"
+    },
+    {
+     "id": "D",
+     "text": "About the same, since its gain in $k_\\text{cat}$ and loss in $K_\\text{M}$ cancel out"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Far below $K_\\text{M}$, $v \\approx (k_\\text{cat}/K_\\text{M})[\\text{E}][\\text{S}]$, and 565,763 / 176,000 ≈ 3.2.",
+    "trap": "The twelve-fold rise in $k_\\text{cat}$ only shows at saturating substrate.",
+    "full": "At 0.05 mM, substrate is about 100 times below wild type's $K_\\text{M}$ and 400 times below R240A's, so most enzyme is free. The Michaelis–Menten rate then reduces to $(k_\\text{cat}/K_\\text{M})[\\text{E}][\\text{S}]$. R240A's ratio is about 3.2 times wild type's, so it is about three times faster. The higher $K_\\text{M}$ costs less than the higher $k_\\text{cat}$ gains.",
+    "per_choice": {
+     "B": "The ratio of $k_\\text{cat}$ values, 12.5, applies only when both enzymes are saturated, which they are not at 0.05 mM.",
+     "C": "This looks only at $K_\\text{M}$. The much larger $k_\\text{cat}$ more than makes up for it.",
+     "D": "The changes do not cancel. $k_\\text{cat}$ rose 12.5-fold and $K_\\text{M}$ 3.9-fold."
+    },
+    "refs": [
+     {
+      "name": "D. A. Carlin et al., \"Kinetic Characterization of 100 Glycoside Hydrolase Mutants Enables the Discovery of Structural Features Correlated with Kinetic Constants,\" PLoS ONE (2016), with S1 Table",
+      "url": "https://doi.org/10.1371/journal.pone.0147596",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 6.3 Kinetics with Enzymes",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.03%3A_Kinetics_with_Enzymes",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-bglb-3",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Amino acids"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which conclusion about the side chain at position 120 do the W120 results best support?",
+   "passage": "mcat-p-bglb",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A large hydrophobic ring matters more there than the ring's N–H hydrogen-bond donor."
+    },
+    {
+     "id": "B",
+     "text": "The ring's N–H hydrogen-bond donor matters more there than a large hydrophobic ring."
+    },
+    {
+     "id": "C",
+     "text": "Any side chain with a hydrogen-bond donor can take the place of tryptophan there."
+    },
+    {
+     "id": "D",
+     "text": "Removing the side chain there harms activity less than replacing it with another."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Phenylalanine, a large hydrophobic ring with no N–H, keeps the most activity; histidine, with N–H donors, keeps little.",
+    "trap": "Histidine has a ring too, but it is smaller and polar, so it does not test the ring alone.",
+    "full": "Tryptophan's indole is a large, mostly hydrophobic ring with one N–H. W120F keeps the large ring but loses the N–H, and keeps about 17% of wild-type $k_\\text{cat}/K_\\text{M}$. W120H keeps polar N–H groups on a small ring and falls below 1%, and W120A, with no ring, is below detection. So bulk and hydrophobic surface at position 120 matter more than hydrogen bonding through the ring N–H.",
+    "per_choice": {
+     "B": "W120F has no N–H yet is the most active of the three mutants, which argues the other way.",
+     "C": "W120H keeps hydrogen-bond donors but has only 943 M⁻¹ min⁻¹, far below W120F.",
+     "D": "W120A, with the side chain cut back to a methyl group, is the least active of all."
+    },
+    "refs": [
+     {
+      "name": "D. A. Carlin et al., \"Kinetic Characterization of 100 Glycoside Hydrolase Mutants Enables the Discovery of Structural Features Correlated with Kinetic Constants,\" PLoS ONE (2016), with S1 Table",
+      "url": "https://doi.org/10.1371/journal.pone.0147596",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 3.1 Amino Acids and Peptides",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/03%3A_Amino_Acids_Peptides_and_Proteins/3.01%3A_Amino_Acids_and_Peptides",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-bglb-4",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1a",
+   "skills": [
+    "Skill 3: reasoning about the design and execution of research",
+    "Protein structure"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "No activity was detected for W407A. Why can the researchers NOT conclude from this that W407 takes part in catalysis?",
+   "passage": "mcat-p-bglb",
+   "choices": [
+    {
+     "id": "A",
+     "text": "pNPG differs from the enzyme's natural substrates, so it may not reveal a catalytic role."
+    },
+    {
+     "id": "B",
+     "text": "No soluble protein was recovered, so the change may have blocked folding, not catalysis."
+    },
+    {
+     "id": "C",
+     "text": "Absorbance at 420 nm cannot detect product from mutants that are much slower than wild type."
+    },
+    {
+     "id": "D",
+     "text": "Rates at several substrate levels are too few to fit the Michaelis–Menten equation reliably."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "W407A is marked ND: there was no folded, soluble enzyme to test.",
+    "trap": "No activity in a mutant says nothing about the active site unless the protein is present and folded.",
+    "full": "Activity could only be measured on purified, soluble protein. W407A gave none, so its lack of activity may come from misfolding, aggregation or poor expression. A residue can matter for the protein's fold without touching the substrate. To show a catalytic role, one needs a folded mutant that binds substrate but fails to turn it over, as with E164A.",
+    "per_choice": {
+     "A": "The same substrate showed clear effects for other mutants, so it is not the reason here.",
+     "C": "The assay detected values as low as about 10 M⁻¹ min⁻¹ and measured several slow mutants.",
+     "D": "The same fits gave constants for most mutants. W407A was never assayed at all."
+    },
+    "refs": [
+     {
+      "name": "D. A. Carlin et al., \"Kinetic Characterization of 100 Glycoside Hydrolase Mutants Enables the Discovery of Structural Features Correlated with Kinetic Constants,\" PLoS ONE (2016), with S1 Table",
+      "url": "https://doi.org/10.1371/journal.pone.0147596",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 3.4 Proteins",
+      "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-bglb-5",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1d",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Carbohydrates"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "BglB hydrolyzes pNPG, a β-D-glucoside. Which disaccharide is it most likely to hydrolyze?",
+   "passage": "mcat-p-bglb",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Maltose"
+    },
+    {
+     "id": "B",
+     "text": "Sucrose"
+    },
+    {
+     "id": "C",
+     "text": "Cellobiose"
+    },
+    {
+     "id": "D",
+     "text": "Trehalose"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "BglB cuts β-glucosidic bonds, and cellobiose is two glucoses joined β(1→4), the repeat unit of cellulose.",
+    "trap": "Maltose is also two glucoses joined 1→4, but the bond is α.",
+    "full": "Glycosidases are specific for the anomeric configuration of the bond they cut. BglB's test substrate is a β-glucoside, and the passage places the family in cellulose breakdown. Cellulose is glucose joined by β(1→4) bonds, and its two-glucose unit is cellobiose. Maltose, sucrose and trehalose all have their glucose in the α form at the bond.",
+    "per_choice": {
+     "A": "Maltose's glucose–glucose bond is α(1→4), the bond of starch, not cellulose.",
+     "B": "Sucrose joins α-glucose to fructose, a different bond from a β-glucoside.",
+     "D": "Trehalose joins two glucoses α(1→1), so neither glucose is a β-glucoside."
+    },
+    "refs": [
+     {
+      "name": "D. A. Carlin et al., \"Kinetic Characterization of 100 Glycoside Hydrolase Mutants Enables the Discovery of Structural Features Correlated with Kinetic Constants,\" PLoS ONE (2016), with S1 Table",
+      "url": "https://doi.org/10.1371/journal.pone.0147596",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 3.2 Carbohydrates",
+      "url": "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-inhib-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1a",
+   "skills": [
+    "Skill 4: data-based and statistical reasoning",
+    "Control of enzyme activity"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Based on Figure 1, compounds A and B are best described as which types of inhibitor?",
+   "passage": "mcat-p-inhib",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A is noncompetitive and B is competitive."
+    },
+    {
+     "id": "B",
+     "text": "A is uncompetitive and B is competitive."
+    },
+    {
+     "id": "C",
+     "text": "A is competitive and B is noncompetitive."
+    },
+    {
+     "id": "D",
+     "text": "A is competitive and B is uncompetitive."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "A raises the substrate level needed for half-maximal rate but approaches the same maximum; B halves the maximum and leaves the half-maximal point at 4 mM.",
+    "trap": "An inhibitor that lowers the maximum rate is not uncompetitive unless the apparent $K_\\text{M}$ also falls.",
+    "full": "Curve A rises more slowly yet climbs toward 120 μmol/min: $V_\\text{max}$ unchanged, apparent $K_\\text{M}$ up, the mark of a competitive inhibitor. Curve B levels off near 60 μmol/min but is still half-maximal near 4 mM: $V_\\text{max}$ down, $K_\\text{M}$ unchanged, the mark of a noncompetitive inhibitor. An uncompetitive inhibitor would lower both.",
+    "per_choice": {
+     "A": "This swaps them. B, not A, lowers the maximum rate.",
+     "B": "A leaves the maximum near 120 μmol/min, which an uncompetitive inhibitor cannot do.",
+     "D": "B's half-maximal point stays at 4 mM; an uncompetitive inhibitor would lower it."
+    },
+    "refs": [
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 6.4 Enzyme Inhibition",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.04%3A_Enzyme_Inhibition",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 6.5 Enzymes",
+      "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-inhib-2",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1a",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Control of enzyme activity"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If the data for no inhibitor and for compound B were replotted as 1/rate against 1/[S], the two lines would:",
+   "passage": "mcat-p-inhib",
+   "choices": [
+    {
+     "id": "A",
+     "text": "meet on the vertical axis, with B's line steeper."
+    },
+    {
+     "id": "B",
+     "text": "run parallel, with B's line shifted upward."
+    },
+    {
+     "id": "C",
+     "text": "meet on the horizontal axis, with B's line steeper."
+    },
+    {
+     "id": "D",
+     "text": "meet on the vertical axis, with B's line less steep."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Same $K_\\text{M}$ gives the same x-intercept, $-1/K_\\text{M}$; lower $V_\\text{max}$ gives a higher y-intercept and a steeper slope.",
+    "trap": "Meeting on the vertical axis is the competitive pattern, which fits A, not B.",
+    "full": "In a double-reciprocal plot the y-intercept is $1/V_\\text{max}$, the x-intercept is $-1/K_\\text{M}$ and the slope is $K_\\text{M}/V_\\text{max}$. B halves $V_\\text{max}$ and leaves $K_\\text{M}$ at 4 mM, so its line starts twice as high on the y-axis, has twice the slope, and crosses the x-axis at the same point, −0.25 mM⁻¹.",
+    "per_choice": {
+     "A": "Lines that meet on the vertical axis share $V_\\text{max}$, as with A, but B halves it.",
+     "B": "Parallel lines mean both $V_\\text{max}$ and $K_\\text{M}$ fall by the same factor, an uncompetitive pattern.",
+     "D": "A smaller slope would mean a lower $K_\\text{M}/V_\\text{max}$, the opposite of what B does."
+    },
+    "refs": [
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 6.4 Enzyme Inhibition",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.04%3A_Enzyme_Inhibition",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-inhib-3",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1a",
+   "skills": [
+    "Skill 3: reasoning about the design and execution of research",
+    "Control of enzyme activity"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which conclusion about compound C is best supported by Experiment 2?",
+   "passage": "mcat-p-inhib",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Unlike A and B, C stays bound or keeps T inactive after dialysis."
+    },
+    {
+     "id": "B",
+     "text": "Like B, C binds enzyme T at a site other than its active site."
+    },
+    {
+     "id": "C",
+     "text": "Like A, C competes with substrate S for the enzyme's active site."
+    },
+    {
+     "id": "D",
+     "text": "C inhibits more strongly than A or B at the concentration used."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Dialysis removed A and B and restored activity; most of C's inhibition remained.",
+    "trap": "Experiment 2 says nothing about where C binds, only whether its effect survives removal of free compound.",
+    "full": "Reversible inhibitors bound by noncovalent forces leave the enzyme when free inhibitor is dialyzed away, as A and B did. C left the enzyme at 31% activity after dialysis, so it either formed a covalent bond or bound so tightly that it did not come off. Experiment 2 was run only at saturating S and gives no kinetic pattern, so it cannot tell where C binds.",
+    "per_choice": {
+     "B": "No kinetic data were collected for C, so its binding site is unknown.",
+     "C": "Competition with S would require rates at several S levels, which were not measured for C.",
+     "D": "Before dialysis all three reduced activity below 10%, so the experiment does not rank their strength."
+    },
+    "refs": [
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 6.4 Enzyme Inhibition",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.04%3A_Enzyme_Inhibition",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 6.7 Enzymes and Protein Regulation",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.07%3A_Enzymes_and_Protein_Regulation",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-inhib-4",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Control of enzyme activity"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "All of the following are consistent with the results for compound B EXCEPT:",
+   "passage": "mcat-p-inhib",
+   "choices": [
+    {
+     "id": "A",
+     "text": "B binds the enzyme–substrate complex as well as the free enzyme."
+    },
+    {
+     "id": "B",
+     "text": "B binds at a site different from the one where S binds."
+    },
+    {
+     "id": "C",
+     "text": "B is removed from the enzyme by dialysis."
+    },
+    {
+     "id": "D",
+     "text": "Raising [S] to 100 mM overcomes most of B's effect."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "B's curve levels off at half the control rate; extra substrate cannot outcompete an inhibitor that does not compete.",
+    "trap": "Overcoming inhibition with more substrate is the test that separates competitive from noncompetitive inhibitors.",
+    "full": "At 100 mM S, Figure 1 shows the control near 115 μmol/min and B near 58, so half the activity is still lost. That is what a noncompetitive inhibitor does: it binds E and ES alike at a site apart from where S binds, so substrate cannot push it off. Experiment 2 shows that B also comes off with dialysis, so it is reversible.",
+    "per_choice": {
+     "A": "Equal binding to E and ES is what leaves $K_\\text{M}$ unchanged while $V_\\text{max}$ falls, as seen.",
+     "B": "B looks nothing like S and its effect is not reversed by S, both signs of a separate site.",
+     "C": "Activity returned to 98% after dialysis, so B did come off."
+    },
+    "refs": [
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 6.4 Enzyme Inhibition",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.04%3A_Enzyme_Inhibition",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 6.5 Enzymes",
+      "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-inhib-5",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Control of enzyme activity"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If Experiment 1 were repeated with compound A at 20 μM instead of 10 μM, its curve would:",
+   "passage": "mcat-p-inhib",
+   "choices": [
+    {
+     "id": "A",
+     "text": "level off at a lower maximum, with half-maximal rate still near 12 mM."
+    },
+    {
+     "id": "B",
+     "text": "look the same, because 10 μM A already fills every enzyme."
+    },
+    {
+     "id": "C",
+     "text": "rise more slowly at low [S] but still approach about 120 μmol/min."
+    },
+    {
+     "id": "D",
+     "text": "rise more slowly at low [S] and level off near 60 μmol/min."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "A competitive inhibitor raises the apparent $K_\\text{M}$ more as its concentration rises, but enough S still reaches $V_\\text{max}$.",
+    "trap": "More inhibitor does not change the type of inhibition, so $V_\\text{max}$ stays where it was.",
+    "full": "For a competitive inhibitor the apparent $K_\\text{M}$ is $K_\\text{M}(1 + [\\text{I}]/K_\\text{I})$, which grows as [I] rises. $V_\\text{max}$ is unchanged because at high enough S the substrate wins the active site. Doubling A would shift the curve further right but leave its ceiling near 120 μmol/min.",
+    "per_choice": {
+     "A": "A lower maximum with an unchanged half-maximal point describes B's kind of inhibition, not A's.",
+     "B": "At 10 μM, A only raised the apparent $K_\\text{M}$ from 4 to 12 mM, so it was far from filling every enzyme.",
+     "D": "A falling ceiling is what B does. A competitive inhibitor cannot lower $V_\\text{max}$."
+    },
+    "refs": [
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 6.4 Enzyme Inhibition",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.04%3A_Enzyme_Inhibition",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-alk1-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1b",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Genetic code"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Why is the c.733A>G allele expected to make little or no working ALK1, although the Ile245Val receptor worked in the reporter test?",
+   "passage": "mcat-p-alk1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Losing 40 nucleotides removes about 13 amino acids from the kinase domain but keeps the frame."
+    },
+    {
+     "id": "B",
+     "text": "The new splice site adds intron sequence that is translated into extra amino acids."
+    },
+    {
+     "id": "C",
+     "text": "Losing 40 nucleotides shifts the frame, so an early stop codon likely leads to mRNA decay."
+    },
+    {
+     "id": "D",
+     "text": "Valine in place of isoleucine at position 245 blocks ATP from binding in the kinase domain."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "40 is not a multiple of 3, so every codon after the cut is read in a new frame.",
+    "trap": "The reporter tested the amino acid change alone; the real damage is to the mRNA.",
+    "full": "Splicing out 40 nucleotides changes the frame, since 40 = 3 × 13 + 1. Downstream codons are misread and a premature stop codon soon appears; such mRNAs are usually destroyed by nonsense-mediated decay. The patient's mutant allele therefore makes little protein, even though the single amino acid change, tested in cDNA, did no harm.",
+    "per_choice": {
+     "A": "A 13-codon deletion would need 39 nucleotides. With 40 the frame shifts.",
+     "B": "The c.733A>G product is shorter, 357 versus 397 bp, so sequence was lost, not added.",
+     "D": "The Ile245Val receptor responded to BMP9 like normal ALK1, so the amino acid change itself was tolerated."
+    },
+    "refs": [
+     {
+      "name": "F. Alaa el Din et al., \"Functional and splicing defect analysis of 23 ACVRL1 mutations in a cohort of patients affected by Hereditary Hemorrhagic Telangiectasia,\" PLOS ONE (2015)",
+      "url": "https://doi.org/10.1371/journal.pone.0132111",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 15.4 RNA Processing in Eukaryotes",
+      "url": "https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-alk1-2",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1b",
+   "skills": [
+    "Skill 3: reasoning about the design and execution of research",
+    "Recombinant DNA and biotechnology"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Why did the reporter experiment fail to detect the defect caused by c.733A>G?",
+   "passage": "mcat-p-alk1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Luciferase reports transcription of a target gene, not the kinase activity of ALK1."
+    },
+    {
+     "id": "B",
+     "text": "The cultured cells lack the spliceosome components that endothelial cells use."
+    },
+    {
+     "id": "C",
+     "text": "BMP9 at the dose used saturates ALK1, which hides a partial loss of function."
+    },
+    {
+     "id": "D",
+     "text": "The receptor was made from cDNA, which has no introns, so no splicing took place."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "A splicing defect can only show up when the gene is expressed with its introns.",
+    "trap": "A test of the protein's amino acid sequence cannot see an error in how its mRNA is made.",
+    "full": "Site-directed mutagenesis put each change into a cDNA copy, which already has the introns removed. The cell makes mRNA from it without splicing, so the new splice site created by c.733A>G is never used and the protein has only the Ile-to-Val change. The minigene, which keeps exon 6 with its flanking introns, does go through splicing and revealed the defect.",
+    "per_choice": {
+     "A": "Luciferase does report ALK1 signaling, and it detected most of the defective variants.",
+     "B": "Splicing machinery is common to cells; HeLa cells spliced the minigenes normally and abnormally.",
+     "C": "A saturating dose does not explain why most variants failed and this one passed."
+    },
+    "refs": [
+     {
+      "name": "F. Alaa el Din et al., \"Functional and splicing defect analysis of 23 ACVRL1 mutations in a cohort of patients affected by Hereditary Hemorrhagic Telangiectasia,\" PLOS ONE (2015)",
+      "url": "https://doi.org/10.1371/journal.pone.0132111",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 17.1 Biotechnology",
+      "url": "https://openstax.org/books/biology-2e/pages/17-1-biotechnology",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-alk1-3",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1a",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Protein structure"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Glu111Asp, also in the extracellular domain, reached the cell surface. Which statement best explains why the cysteine variants did not?",
+   "passage": "mcat-p-alk1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Each changes a residue in the extracellular domain, which folds in the ER lumen."
+    },
+    {
+     "id": "B",
+     "text": "Each loses a cysteine that would pair in a disulfide bond, so the domain misfolds."
+    },
+    {
+     "id": "C",
+     "text": "Each makes a receptor that cannot respond to BMP9 in the reporter test."
+    },
+    {
+     "id": "D",
+     "text": "Each changes a protein that calnexin binds while it is in the ER."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "What sets the cysteine variants apart from Glu111Asp is the loss of a disulfide-forming cysteine.",
+    "trap": "A statement true of every extracellular variant cannot explain why only some are retained.",
+    "full": "Extracellular domains fold in the ER lumen, where pairs of cysteines are oxidized to disulfide bonds that hold the tertiary structure. Removing one cysteine leaves its partner unpaired and the domain unstable, and ER quality control, with chaperones such as calnexin, keeps misfolded proteins from moving on. Glu111Asp swaps one acidic residue for a similar one and leaves the disulfides intact, so it folds and reaches the surface.",
+    "per_choice": {
+     "A": "Glu111Asp is also in the extracellular domain and also folds in the ER lumen, yet it left the ER.",
+     "C": "Most variants failed to signal, including ones in the kinase domain inside the cell; failing to signal does not say where a receptor is held.",
+     "D": "Calnexin meets every new receptor in the ER, including normal ALK1 and Glu111Asp, which leave."
+    },
+    "refs": [
+     {
+      "name": "F. Alaa el Din et al., \"Functional and splicing defect analysis of 23 ACVRL1 mutations in a cohort of patients affected by Hereditary Hemorrhagic Telangiectasia,\" PLOS ONE (2015)",
+      "url": "https://doi.org/10.1371/journal.pone.0132111",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 3.4 Proteins",
+      "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 4.4 The Endomembrane System and Proteins",
+      "url": "https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-alk1-4",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1c",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Mendelian concepts"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Patients carry one mutant and one normal allele. Which model of dominance do the mRNA decay and ER retention findings best support?",
+   "passage": "mcat-p-alk1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Mutant receptors at the cell surface block the normal receptors from signaling."
+    },
+    {
+     "id": "B",
+     "text": "Half the usual amount of working receptor is not enough for normal vessels."
+    },
+    {
+     "id": "C",
+     "text": "Mutant receptors signal even without BMP9, overstimulating the cells."
+    },
+    {
+     "id": "D",
+     "text": "Both alleles must lose function in a cell before any effect appears."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Mutant alleles make no protein at the cell surface, so they cannot interfere; the disease must come from too little normal receptor.",
+    "trap": "A dominant disorder is not always caused by a harmful protein; losing half the dose can be enough.",
+    "full": "If mutant mRNA is degraded and misfolded mutant protein is kept in the ER, the only receptors at the surface come from the normal allele. A dominant phenotype then means one normal copy cannot supply enough receptor, a situation called haploinsufficiency. Interference would need mutant protein at the surface, and a gain of function would need signaling, which most variants lacked.",
+    "per_choice": {
+     "A": "Interference requires mutant receptor at the cell surface, but most mutant protein stayed in the ER or was never made.",
+     "C": "Most variants gave no response at all to BMP9 in the reporter test, the opposite of overactivity.",
+     "D": "This describes recessive inheritance, but HHT appears with one mutant allele."
+    },
+    "refs": [
+     {
+      "name": "F. Alaa el Din et al., \"Functional and splicing defect analysis of 23 ACVRL1 mutations in a cohort of patients affected by Hereditary Hemorrhagic Telangiectasia,\" PLOS ONE (2015)",
+      "url": "https://doi.org/10.1371/journal.pone.0132111",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "MedlinePlus Genetics, What are the different ways a genetic condition can be inherited?",
+      "url": "https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-alk1-5",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1b",
+   "skills": [
+    "Skill 3: reasoning about the design and execution of research",
+    "Recombinant DNA and biotechnology"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Pro378Pro gave a normal response in the reporter test. Which further test would best show whether it is harmless?",
+   "passage": "mcat-p-alk1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A reporter test with a higher dose of BMP9"
+    },
+    {
+     "id": "B",
+     "text": "A minigene test of exon 8 with and without the change"
+    },
+    {
+     "id": "C",
+     "text": "Microscopy to see whether the receptor reaches the cell surface"
+    },
+    {
+     "id": "D",
+     "text": "Sequencing the cDNA construct to confirm the change is present"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "A change that keeps the amino acid can still matter only through the mRNA, as c.733A>G did.",
+    "trap": "Tests of the protein cannot detect a change that alters splicing but not the amino acid.",
+    "full": "A synonymous change leaves the protein made from cDNA identical to normal, so every protein test will look normal. Its only possible effects are on the pre-mRNA, such as creating or weakening a splice site. A minigene carrying the exon with its introns is the test that can reveal such an effect, just as it did for c.733A>G.",
+    "per_choice": {
+     "A": "The protein made from this cDNA is identical to normal ALK1, so no BMP9 dose can reveal a difference.",
+     "C": "The protein sequence is unchanged, so its trafficking will match normal ALK1.",
+     "D": "Confirming the construct does not test what the change does in the patient's pre-mRNA."
+    },
+    "refs": [
+     {
+      "name": "F. Alaa el Din et al., \"Functional and splicing defect analysis of 23 ACVRL1 mutations in a cohort of patients affected by Hereditary Hemorrhagic Telangiectasia,\" PLOS ONE (2015)",
+      "url": "https://doi.org/10.1371/journal.pone.0132111",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 15.4 RNA Processing in Eukaryotes",
+      "url": "https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-enh-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1b",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Control of gene expression in eukaryotes"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which conclusion about element E is best supported by Figure 1?",
+   "passage": "mcat-p-enh",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It is the core promoter, where RNA polymerase II assembles to start transcription."
+    },
+    {
+     "id": "B",
+     "text": "It raises transcription only when it faces the same way as in the genome."
+    },
+    {
+     "id": "C",
+     "text": "It lowers transcription from P, as a silencer does."
+    },
+    {
+     "id": "D",
+     "text": "It raises transcription from P in either orientation, as an enhancer does."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "E + P and E(rev) + P both give about 11 to 12 times the activity of P alone.",
+    "trap": "Activity with P alone shows that P, not E, is the promoter; E adds to it from a distance.",
+    "full": "P by itself drives a low level of transcription, so it holds the promoter. Adding E raises activity about twelve-fold, and turning E around barely changes that. Working from 3 kb away and in either orientation are the defining features of an enhancer, which binds activator proteins that help assemble the transcription machinery at the promoter.",
+    "per_choice": {
+     "A": "P alone gives transcription, so the core promoter lies in P, not in E.",
+     "B": "E(rev) + P gives 11, almost the same as 12 for E + P.",
+     "C": "Every construct with E is above P alone, so E raises transcription."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 16.4 Eukaryotic Transcriptional Gene Regulation",
+      "url": "https://openstax.org/books/biology-2e/pages/16-4-eukaryotic-transcription-gene-regulation",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-enh-2",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1b",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Control of gene expression in eukaryotes"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The result for Emut + P suggests that the changed 10 bp sequence is most likely:",
+   "passage": "mcat-p-enh",
+   "choices": [
+    {
+     "id": "A",
+     "text": "a binding site for an activator protein needed for E to work."
+    },
+    {
+     "id": "B",
+     "text": "a binding site for a repressor protein that limits E's effect."
+    },
+    {
+     "id": "C",
+     "text": "the TATA box that places RNA polymerase at the start site."
+    },
+    {
+     "id": "D",
+     "text": "a sequence copied into the 5′ untranslated region of the mRNA."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Changing 10 bp drops activity from 12 to 1.3, almost back to P alone.",
+    "trap": "Losing a repressor site would raise activity, not lower it.",
+    "full": "A short sequence whose change wipes out the element's effect is most likely where a protein binds. Because the effect lost is activation, the protein is an activator, a transcription factor with a DNA-binding domain for that sequence. The TATA box lies in the promoter near the start site, and E sits 3 kb upstream, far from both the start site and the mRNA.",
+    "per_choice": {
+     "B": "If a repressor had been unable to bind, Emut + P would be above E + P, not near 1.",
+     "C": "E lies 3 kb upstream and P alone still works, so the TATA box is in P.",
+     "D": "Sequence 3 kb upstream of the start site is not transcribed into this mRNA."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 16.4 Eukaryotic Transcriptional Gene Regulation",
+      "url": "https://openstax.org/books/biology-2e/pages/16-4-eukaryotic-transcription-gene-regulation",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-enh-3",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1b",
+   "skills": [
+    "Skill 3: reasoning about the design and execution of research",
+    "Recombinant DNA and biotechnology"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In one E + P dish, Renilla activity was half that of the other E + P dishes. Had firefly activity not been divided by Renilla, that dish would most likely have:",
+   "passage": "mcat-p-enh",
+   "choices": [
+    {
+     "id": "A",
+     "text": "looked about twice as active, wrongly suggesting a stronger element."
+    },
+    {
+     "id": "B",
+     "text": "looked the same, since Renilla is made from a different promoter."
+    },
+    {
+     "id": "C",
+     "text": "looked about half as active, wrongly suggesting a weaker element."
+    },
+    {
+     "id": "D",
+     "text": "looked more active, since less Renilla leaves more resources for firefly."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Low Renilla means fewer cells took up plasmid, so firefly from that dish is low for the same reason.",
+    "trap": "The two plasmids enter cells together, so they rise and fall together; dividing cancels that shared change.",
+    "full": "The Renilla plasmid's promoter is active in all cells and the same in every dish, so its signal tracks how much DNA got into the cells. Half the Renilla means about half as much plasmid entered, so the firefly signal would also be about half. Dividing one by the other removes this dish-to-dish difference, so the ratio reflects the construct.",
+    "per_choice": {
+     "A": "Fewer cells taking up DNA lowers both signals; nothing would double the firefly signal.",
+     "B": "The Renilla promoter differs, but both plasmids enter the same cells, so uptake changes both.",
+     "D": "Nothing in the setup would make firefly rise when Renilla falls; the simple reading is that fewer cells took up both plasmids."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 16.4 Eukaryotic Transcriptional Gene Regulation",
+      "url": "https://openstax.org/books/biology-2e/pages/16-4-eukaryotic-transcription-gene-regulation",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 17.1 Biotechnology",
+      "url": "https://openstax.org/books/biology-2e/pages/17-1-biotechnology",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-enh-4",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1b",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Control of gene expression in eukaryotes"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Kidney cells transcribe E + P but not their own gene *G*, unless treated with 5-aza-2′-deoxycytidine. These results best support which explanation?",
+   "passage": "mcat-p-enh",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Kidney cells lack an activator that binds element E, so *G* cannot be transcribed in them."
+    },
+    {
+     "id": "B",
+     "text": "Kidney cells have the factors, but their chromosomal *G* is methylated and kept closed."
+    },
+    {
+     "id": "C",
+     "text": "The plasmid becomes methylated in kidney cells, which raises its transcription."
+    },
+    {
+     "id": "D",
+     "text": "Kidney cells make *G* mRNA but degrade it quickly until methylation is blocked."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The plasmid shows the factors are present; blocking methylation is what turns on the chromosomal gene.",
+    "trap": "A tissue that does not express a gene may still have its activators; the block can be in the chromatin.",
+    "full": "E + P is active in kidney cells, so they contain the transcription factors that use E and P. The chromosomal copy is silent until DNA methylation is blocked. Methylated CpG sites in promoters recruit proteins that compact chromatin and keep genes off, so the simplest explanation is that the native *G* is methylated in kidney cells. A newly introduced plasmid has not been methylated in that pattern.",
+    "per_choice": {
+     "A": "E + P gave 9 times P alone in kidney cells, so E's activators are present.",
+     "C": "DNA methylation is linked to silencing, and the plasmid was active, not repressed.",
+     "D": "Untreated cells made no *G* mRNA, and blocking DNA methylation acts on transcription, not RNA stability."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 16.3 Eukaryotic Epigenetic Gene Regulation",
+      "url": "https://openstax.org/books/biology-2e/pages/16-3-eukaryotic-epigenetic-gene-regulation",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 16.4 Eukaryotic Transcriptional Gene Regulation",
+      "url": "https://openstax.org/books/biology-2e/pages/16-4-eukaryotic-transcription-gene-regulation",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-enh-5",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1b",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Control of gene expression in eukaryotes"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which statement about segment S is best supported by Figure 1?",
+   "passage": "mcat-p-enh",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It is needed for E to work, since E + S + P is above S + P."
+    },
+    {
+     "id": "B",
+     "text": "It cancels the effect of E completely when both are present."
+    },
+    {
+     "id": "C",
+     "text": "It acts only through E, since S + P is close to P alone."
+    },
+    {
+     "id": "D",
+     "text": "It lowers transcription from P whether or not E is present."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "S + P is 0.3 against 1 for P, and E + S + P is 3.5 against 12 for E + P.",
+    "trap": "E + S + P is above S + P because E is there, not because S helps E.",
+    "full": "Compare each construct with the matching one lacking S. Without E, S cuts activity from 1 to 0.3. With E, S cuts it from 12 to 3.5. In both cases S reduces transcription to about a third, so S behaves as a silencer acting on the promoter, and E still raises activity when S is present.",
+    "per_choice": {
+     "A": "E + P without S gives 12, so E does not need S.",
+     "B": "E + S + P at 3.5 is still above P alone at 1, so E keeps part of its effect.",
+     "C": "S + P at 0.3 is well below P alone at 1, so S acts even without E."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 16.4 Eukaryotic Transcriptional Gene Regulation",
+      "url": "https://openstax.org/books/biology-2e/pages/16-4-eukaryotic-transcription-gene-regulation",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-lct-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1c",
+   "skills": [
+    "Skill 4: data-based and statistical reasoning",
+    "Analytic methods"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Assume Hardy–Weinberg equilibrium and that the T allele frequency among Central Asian herders today is the 5.6% in Figure 1. Which conclusion follows?",
+   "passage": "mcat-p-lct",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The predicted LP frequency, about 11%, is close to the 12.2% observed."
+    },
+    {
+     "id": "B",
+     "text": "The predicted LP frequency, about 6%, is half that observed, so the allele must be under selection."
+    },
+    {
+     "id": "C",
+     "text": "The predicted LP frequency, about 0.3%, is far below that observed, so another LP variant must be common."
+    },
+    {
+     "id": "D",
+     "text": "The predicted LP frequency, about 89%, is far above that observed, so LP must be selected against."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "With T dominant, LP people are TT plus CT: $1 - (0.944)^2 \\approx 0.11$.",
+    "trap": "Squaring the T frequency gives only TT, which would be right if LP were recessive.",
+    "full": "A dominant phenotype appears in everyone with at least one T, so its frequency is $1 - q_C^2$, where $q_C = 0.944$. That is $1 - 0.891 = 0.109$, about 11%, close to the 12.2% seen in herders. So the modern LP frequency is what this allele frequency predicts, and no second variant or strong selection is needed to explain it.",
+    "per_choice": {
+     "B": "About 6% treats the allele frequency as the phenotype frequency, ignoring heterozygotes.",
+     "C": "About 0.3% is $p_T^2$, the TT share, which would apply only if LP were recessive.",
+     "D": "About 89% is the share of CC people, who are not lactase persistent."
+    },
+    "refs": [
+     {
+      "name": "L. Ségurel et al., \"Why and when was lactase persistence selected for? Insights from Central Asian herders and ancient DNA,\" PLoS Biology (2020)",
+      "url": "https://doi.org/10.1371/journal.pbio.3000742",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 19.2 Population Genetics",
+      "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-lct-2",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1c",
+   "skills": [
+    "Skill 3: reasoning about the design and execution of research",
+    "Evolution"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which finding would most weaken the authors' proposal that fermenting milk removed the advantage of LP in Central Asia?",
+   "passage": "mcat-p-lct",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Herders' fermented drinks still hold most of the milk's original lactose."
+    },
+    {
+     "id": "B",
+     "text": "Central Asian herders also eat large amounts of meat and fat during the long winter."
+    },
+    {
+     "id": "C",
+     "text": "LP is less common among Central Asian hunter-gatherers than among herders."
+    },
+    {
+     "id": "D",
+     "text": "An ancient T allele was found in a person from Kazakhstan dated to about 3,700 BP."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The proposal rests on fermentation removing lactose; if lactose remains, LP would still help.",
+    "trap": "Facts that fit the proposal, or say nothing about lactose, cannot weaken it.",
+    "full": "LP helps only when a person eats lactose. Bacteria and yeasts use lactose as fuel during fermentation, which is why the authors think fermented milk spared nonpersistent herders any symptoms. If the drinks kept most of their lactose, nonpersistent people would still suffer and LP would still be favored, so the proposal would lose its basis.",
+    "per_choice": {
+     "B": "Meat in the winter diet says nothing about whether the dairy eaten carries lactose.",
+     "C": "Fewer LP hunter-gatherers fits the idea that some dairy use matters; it does not touch fermentation.",
+     "D": "An early T allele in Central Asia fits the authors' account that the allele was present but not favored."
+    },
+    "refs": [
+     {
+      "name": "L. Ségurel et al., \"Why and when was lactase persistence selected for? Insights from Central Asian herders and ancient DNA,\" PLoS Biology (2020)",
+      "url": "https://doi.org/10.1371/journal.pbio.3000742",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 19.3 Adaptive Evolution",
+      "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-lct-3",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1c",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Evolution"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which explanation best fits the change between the two periods in Figure 1?",
+   "passage": "mcat-p-lct",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The mutation arose a second, separate time in Europe after 3,000 BP."
+    },
+    {
+     "id": "B",
+     "text": "Natural selection favored the allele in Europe but not in Central Asia."
+    },
+    {
+     "id": "C",
+     "text": "Gene flow from Central Asia into Europe raised the frequency in Europe."
+    },
+    {
+     "id": "D",
+     "text": "The allele reached Europe long after it had become common in Central Asia."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Both regions had the allele at similar low levels by 4,000 to 3,000 BP; only Europe's rose sharply afterward.",
+    "trap": "A rise from about 5% to 31% in Europe needs a force acting there, not a source elsewhere.",
+    "full": "From 4,000 to 3,000 BP the frequency was about 4.6% with no regional difference. After that it climbed to 30.8% in Europe but stayed at 5.6% in Central Asia. When an allele rises steadily in one population from a common starting point, the usual cause is that its carriers left more offspring there, which is natural selection.",
+    "per_choice": {
+     "A": "The oldest T allele dates to 5,960 BP and Europe had it by 5,000–4,000 BP, so no second origin is needed.",
+     "C": "Central Asia stayed near 5%, so migrants from there could not lift Europe to 31%.",
+     "D": "Europe had T alleles at 5,000–4,000 BP while Central Asia had none detected."
+    },
+    "refs": [
+     {
+      "name": "L. Ségurel et al., \"Why and when was lactase persistence selected for? Insights from Central Asian herders and ancient DNA,\" PLoS Biology (2020)",
+      "url": "https://doi.org/10.1371/journal.pbio.3000742",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 19.3 Adaptive Evolution",
+      "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-lct-4",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1c",
+   "skills": [
+    "Skill 4: data-based and statistical reasoning",
+    "Analytic methods"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "No T alleles were found in 64 Central Asians dated 5,000–4,000 BP, against 3 of 259 in Europe, yet the difference was not significant. Why?",
+   "passage": "mcat-p-lct",
+   "choices": [
+    {
+     "id": "A",
+     "text": "At Europe's frequency about 7 would be expected among 64, so 0 shows the allele was missing."
+    },
+    {
+     "id": "B",
+     "text": "At Europe's frequency about 3 would be expected among 64, so 0 is a surprising result."
+    },
+    {
+     "id": "C",
+     "text": "At Europe's frequency about 0.07 would be expected among 64, so 1 would be a surprising result."
+    },
+    {
+     "id": "D",
+     "text": "At Europe's frequency about 0.7 would be expected among 64, so 0 is a likely chance result."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "$64 \\times 3/259 \\approx 0.7$, so a count of zero is close to what Europe's frequency predicts.",
+    "trap": "A zero count sounds decisive, but with small expected counts it carries little weight.",
+    "full": "If Central Asia had Europe's frequency, about 1.2%, then 64 samples would be expected to show only about 0.7 T alleles. Getting 0 instead of 0.7 is a common chance result, so the data cannot show a real difference. A larger sample or a higher frequency would be needed for zero to be telling.",
+    "per_choice": {
+     "A": "This is ten times too many: 64 × 0.0116 is about 0.7, not 7.",
+     "B": "This copies Europe's count of 3, which came from a sample four times larger.",
+     "C": "This is ten times too few: 64 × 0.0116 is about 0.7."
+    },
+    "refs": [
+     {
+      "name": "L. Ségurel et al., \"Why and when was lactase persistence selected for? Insights from Central Asian herders and ancient DNA,\" PLoS Biology (2020)",
+      "url": "https://doi.org/10.1371/journal.pbio.3000742",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-lct-5",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1b",
+   "skills": [
+    "Skill 3: reasoning about the design and execution of research",
+    "Control of gene expression in eukaryotes"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which observation would best show that the −13.910*T allele acts on transcription of the lactase gene?",
+   "passage": "mcat-p-lct",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Lactase from T carriers splits lactose at the same rate per molecule as lactase from CC adults."
+    },
+    {
+     "id": "B",
+     "text": "Adult T carriers digest a test dose of lactose better than CC adults do."
+    },
+    {
+     "id": "C",
+     "text": "The T allele is now far more common in Europe than in Central Asia."
+    },
+    {
+     "id": "D",
+     "text": "Adult intestinal cells of T carriers hold more lactase mRNA than those of CC adults."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Transcription makes mRNA, so a difference in lactase mRNA between genotypes is the most direct sign of it, though mRNA stability could also play a part.",
+    "trap": "Better lactose digestion shows the allele works, not the step at which it works.",
+    "full": "The variant lies 13,910 bp upstream of the gene, where regulatory elements such as enhancers sit. If it changes transcription, adult cells carrying T should make more lactase mRNA than CC cells. Equal activity per enzyme molecule fits the same idea but would also fit a change in translation, and digestion tests or allele frequencies say nothing about mechanism.",
+    "per_choice": {
+     "A": "Equal activity per molecule shows the enzyme is unchanged, but more enzyme could come from translation as well as transcription.",
+     "B": "Better digestion is the phenotype that defines LP; it does not show which step is changed.",
+     "C": "Allele frequencies reflect the history of selection, not how the allele works."
+    },
+    "refs": [
+     {
+      "name": "L. Ségurel et al., \"Why and when was lactase persistence selected for? Insights from Central Asian herders and ancient DNA,\" PLoS Biology (2020)",
+      "url": "https://doi.org/10.1371/journal.pbio.3000742",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 16.4 Eukaryotic Transcriptional Gene Regulation",
+      "url": "https://openstax.org/books/biology-2e/pages/16-4-eukaryotic-transcription-gene-regulation",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-fabp-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1d",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Metabolism of fatty acids and proteins"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which fact best explains why the extra fatty acid reaching DKO livers could not prevent their hypoglycemia?",
+   "passage": "mcat-p-fabp",
+   "choices": [
+    {
+     "id": "A",
+     "text": "β-Oxidation in the liver produces both NADH and FADH₂."
+    },
+    {
+     "id": "B",
+     "text": "Ketone bodies made in the liver can be used as fuel by the brain."
+    },
+    {
+     "id": "C",
+     "text": "Acetyl-CoA from β-oxidation cannot be converted back to pyruvate."
+    },
+    {
+     "id": "D",
+     "text": "Glucagon stimulates gluconeogenesis in the liver during fasting."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Fatty acid carbons end up in acetyl-CoA, which cannot become pyruvate, so they cannot become new glucose.",
+    "trap": "A true fact about fasting metabolism is not an explanation unless it links fat to glucose.",
+    "full": "β-Oxidation cuts fatty acids into acetyl-CoA. Pyruvate dehydrogenase cannot run backward, and each acetyl group entering the citric acid cycle leaves as two CO₂, so no net oxaloacetate is made for glucose. The liver therefore turns surplus acetyl-CoA into ketone bodies, which is why DKO mice had high ketones and low glucose at once.",
+    "per_choice": {
+     "A": "The NADH and FADH₂ give the liver energy, but energy alone does not supply carbon for glucose.",
+     "B": "Ketone bodies spare glucose in the brain, but they do not raise blood glucose.",
+     "D": "Glucagon does push gluconeogenesis, yet glucose still fell; this says nothing about why fat could not help."
+    },
+    "refs": [
+     {
+      "name": "M. R. A. A. Syamsunarno et al., \"A Critical Role of Fatty Acid Binding Protein 4 and 5 (FABP4/5) in the Systemic Response to Fasting,\" PLoS ONE (2013)",
+      "url": "https://doi.org/10.1371/journal.pone.0079386",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "LibreTexts, Biochemistry Free For All 6.1 Metabolism: Sugars",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Book%3A_Biochemistry_Free_For_All_(Ahern_Rajagopal_and_Tan)/06%3A_Metabolism/6.01%3A_Metabolism_-_Sugars",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 17.3 Ketone Bodies",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/17%3A_Fatty_Acid_Catabolism/17.03%3A_Ketone_Bodies",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-fabp-2",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1d",
+   "skills": [
+    "Skill 4: data-based and statistical reasoning",
+    "Glycolysis, gluconeogenesis and the pentose phosphate pathway"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The data in Figure 1 best support which explanation for the worsening hypoglycemia late in the fast?",
+   "passage": "mcat-p-fabp",
+   "choices": [
+    {
+     "id": "A",
+     "text": "DKO livers stopped converting glutamate into glucose, so glutamate built up."
+    },
+    {
+     "id": "B",
+     "text": "DKO livers ran short of leucine, a main source of carbon for new glucose."
+    },
+    {
+     "id": "C",
+     "text": "DKO livers took up fewer amino acids because their glucagon level fell."
+    },
+    {
+     "id": "D",
+     "text": "DKO livers ran short of alanine and other amino acids used to make glucose."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Alanine fell from 524 to 185 nmol/g, and serine, threonine and valine also fell.",
+    "trap": "Leucine did not change significantly, and it is ketogenic, so it cannot explain a glucose shortage.",
+    "full": "Muscle protein breakdown sends alanine and other glucogenic amino acids to the liver, where their carbon skeletons become pyruvate or citric acid cycle intermediates and then glucose. In DKO livers, alanine fell by about two-thirds and several other glucogenic amino acids also fell. With less substrate, gluconeogenesis could not keep up, deepening the hypoglycemia.",
+    "per_choice": {
+     "A": "Glutamate rose, but nothing in the data shows its conversion to glucose stopped, and alanine fell sharply.",
+     "B": "Leucine is purely ketogenic and its level did not change significantly.",
+     "C": "Glucagon was higher in DKO mice, not lower."
+    },
+    "refs": [
+     {
+      "name": "M. R. A. A. Syamsunarno et al., \"A Critical Role of Fatty Acid Binding Protein 4 and 5 (FABP4/5) in the Systemic Response to Fasting,\" PLoS ONE (2013)",
+      "url": "https://doi.org/10.1371/journal.pone.0079386",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 13.3 Gluconeogenesis",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/13%3A_Glycolysis_Gluconeogenesis_and_the_Pentose_Phosphate_Pathway/13.03%3A_Gluconeogenesis",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-fabp-3",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1d",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Hormonal regulation and integration of metabolism"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Higher glucagon in fasting DKO mice would raise blood NEFA mainly through which action?",
+   "passage": "mcat-p-fabp",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Lipolysis of stored triglyceride in adipose tissue"
+    },
+    {
+     "id": "B",
+     "text": "Gluconeogenesis from amino acids in the liver"
+    },
+    {
+     "id": "C",
+     "text": "Breakdown of glycogen in the liver"
+    },
+    {
+     "id": "D",
+     "text": "Synthesis of ketone bodies in the liver"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "NEFA in blood come from triglyceride broken down in adipocytes, which glucagon and epinephrine activate in fasting.",
+    "trap": "Glucagon does all four things here, but only one releases fatty acids into the blood.",
+    "full": "In fasting, glucagon and epinephrine activate lipolysis: stored triacylglycerol in adipose tissue is broken into glycerol and fatty acids, which travel in the blood bound to albumin. That raises NEFA. Glucagon's actions in the liver raise blood glucose or ketone bodies, and ketone synthesis uses up fatty acids rather than adding them to the blood.",
+    "per_choice": {
+     "B": "This raises blood glucose, not fatty acids.",
+     "C": "This releases glucose; glycogen holds no fatty acids.",
+     "D": "Ketone synthesis consumes fatty acids taken up by the liver; it lowers NEFA rather than raising it."
+    },
+    "refs": [
+     {
+      "name": "M. R. A. A. Syamsunarno et al., \"A Critical Role of Fatty Acid Binding Protein 4 and 5 (FABP4/5) in the Systemic Response to Fasting,\" PLoS ONE (2013)",
+      "url": "https://doi.org/10.1371/journal.pone.0079386",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 17.1 Digestion, Mobilization and Transport of Fats",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/17%3A_Fatty_Acid_Catabolism/17.01%3A_Digestion_Mobilization_and_Transport_of_Fats",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-fabp-4",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1d",
+   "skills": [
+    "Skill 3: reasoning about the design and execution of research",
+    "Hormonal regulation and integration of metabolism"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which limitation most weakens the conclusion that losing FABP4/5 in capillary endothelial cells caused these effects?",
+   "passage": "mcat-p-fabp",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Insulin levels did not differ significantly between WT and DKO mice."
+    },
+    {
+     "id": "B",
+     "text": "The changes disappeared within a day after the mice were fed again."
+    },
+    {
+     "id": "C",
+     "text": "The proteins were missing from all cells, adipocytes and macrophages too."
+    },
+    {
+     "id": "D",
+     "text": "The amino acid measurements used only seven mice per group."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "A whole-body knockout cannot assign an effect to one cell type when the protein is also abundant elsewhere.",
+    "trap": "Small groups limit precision, but they do not point to a different cause.",
+    "full": "FABP4/5 are abundant in adipocytes and macrophages as well as endothelium. Because DKO mice lack them everywhere, the effects could come from altered fat release by adipocytes or from macrophages, not only from reduced uptake across capillaries. A knockout limited to endothelial cells would be needed to test the claim.",
+    "per_choice": {
+     "A": "Equal insulin removes one alternative explanation; it does not weaken the endothelial claim.",
+     "B": "Reversal on re-feeding shows the effect depends on fasting; it does not point to another cell type.",
+     "D": "Seven per group limits precision, but the differences were significant and it does not suggest another cell type."
+    },
+    "refs": [
+     {
+      "name": "M. R. A. A. Syamsunarno et al., \"A Critical Role of Fatty Acid Binding Protein 4 and 5 (FABP4/5) in the Systemic Response to Fasting,\" PLoS ONE (2013)",
+      "url": "https://doi.org/10.1371/journal.pone.0079386",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-fabp-5",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1d",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Metabolism of fatty acids and proteins"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which of the following does NOT help explain the triglyceride buildup in DKO livers?",
+   "passage": "mcat-p-fabp",
+   "choices": [
+    {
+     "id": "A",
+     "text": "More fatty acid entered the liver than it could oxidize."
+    },
+    {
+     "id": "B",
+     "text": "Low insulin increased fatty acid synthesis from glucose in the liver."
+    },
+    {
+     "id": "C",
+     "text": "Fatty acids taken up were esterified to glycerol and stored."
+    },
+    {
+     "id": "D",
+     "text": "Lower carnitine and coenzyme A limited fatty acid entry into mitochondria."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Insulin did not differ between groups, and low insulin suppresses, rather than promotes, fat synthesis in the liver.",
+    "trap": "Steatosis can come from too much fat arriving or too little being burned; it does not require new synthesis.",
+    "full": "The liver took up much more fatty acid in DKO mice. Fatty acids that are not oxidized are esterified with glycerol into triglyceride and stored. Fewer carriers to move acyl groups into mitochondria, L-carnitine and coenzyme A, would also leave more fatty acid for storage. Making new fat from glucose is promoted by insulin, which is low in fasting and did not differ between the groups.",
+    "per_choice": {
+     "A": "Fatty acid uptake into DKO livers was markedly increased, so supply outran use.",
+     "C": "Stored triglyceride is made by joining fatty acids to glycerol.",
+     "D": "Carnitine carries acyl groups into mitochondria for β-oxidation, so less of it slows oxidation."
+    },
+    "refs": [
+     {
+      "name": "M. R. A. A. Syamsunarno et al., \"A Critical Role of Fatty Acid Binding Protein 4 and 5 (FABP4/5) in the Systemic Response to Fasting,\" PLoS ONE (2013)",
+      "url": "https://doi.org/10.1371/journal.pone.0079386",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 17.1 Digestion, Mobilization and Transport of Fats",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/17%3A_Fatty_Acid_Catabolism/17.01%3A_Digestion_Mobilization_and_Transport_of_Fats",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-resp-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1d",
+   "skills": [
+    "Skill 4: data-based and statistical reasoning",
+    "Oxidative phosphorylation"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Based on Figure 1, about how many ADP were phosphorylated per oxygen atom reduced while ADP was present?",
+   "passage": "mcat-p-resp",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0.75"
+    },
+    {
+     "id": "B",
+     "text": "2.5"
+    },
+    {
+     "id": "C",
+     "text": "1.5"
+    },
+    {
+     "id": "D",
+     "text": "3.0"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "O₂ fell from 222 to 122 nmol while ADP lasted: 100 nmol O₂ is 200 nmol O atoms, and 300 / 200 = 1.5.",
+    "trap": "Each O₂ molecule is two oxygen atoms, so dividing by O₂ gives twice the true ratio.",
+    "full": "The fast phase runs from 2 to 6 min, when O₂ drops by 100 nmol. That is 200 nmol of oxygen atoms reduced to water while 300 nmol ADP became ATP, an ADP/O ratio of 1.5. This fits electrons from succinate, which enter at complex II and skip the protons pumped by complex I.",
+    "per_choice": {
+     "A": "This divides oxygen atoms by ADP, inverting the ratio.",
+     "B": "About 2.5 is expected for NADH-linked substrates, but these electrons came from succinate and the data give 1.5.",
+     "D": "This divides ADP by O₂ molecules rather than by oxygen atoms."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 7.4 Oxidative Phosphorylation",
+      "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 19.3 Regulation of Oxidative Phosphorylation",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/19%3A_Oxidative_Phosphorylation/19.03%3A_Regulation_of_Oxidative_Phosphorylation",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-resp-2",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1d",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Oxidative phosphorylation"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which fact best explains why O₂ use slowed from about 5 to 2 nmol/min when oligomycin was added?",
+   "passage": "mcat-p-resp",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The ADP had already been converted to ATP before oligomycin was added."
+    },
+    {
+     "id": "B",
+     "text": "Succinate kept supplying electrons to complex II throughout the run."
+    },
+    {
+     "id": "C",
+     "text": "Protons could no longer return through ATP synthase, so the gradient grew."
+    },
+    {
+     "id": "D",
+     "text": "Rotenone kept complex I blocked throughout the run."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Blocking ATP synthase removes a route for protons back into the matrix, and the larger gradient slows pumping and electron flow.",
+    "trap": "The ADP was gone before 8 min, which explains the rate of 5 but not the further fall to 2.",
+    "full": "Complexes I, III and IV pump protons only against a gradient they can overcome. Even with no ADP, a little proton flow through ATP synthase continues; oligomycin blocks it, so protons return only by leaks, the gradient grows, and electron flow to O₂ slows further. FCCP later restored fast O₂ use, showing the chain itself still worked.",
+    "per_choice": {
+     "A": "The ADP ran out at about 6 min, which set the rate of 5 nmol/min; the drop at 8 min needs another cause.",
+     "B": "A steady supply of electrons would keep O₂ use going, not slow it.",
+     "D": "Rotenone was there from the start, so it cannot explain a change at 8 min."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 7.4 Oxidative Phosphorylation",
+      "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 19.3 Regulation of Oxidative Phosphorylation",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/19%3A_Oxidative_Phosphorylation/19.03%3A_Regulation_of_Oxidative_Phosphorylation",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-resp-3",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1d",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Oxidative phosphorylation"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Each of the following would be expected after FCCP was added EXCEPT:",
+   "passage": "mcat-p-resp",
+   "choices": [
+    {
+     "id": "A",
+     "text": "a smaller proton gradient across the inner membrane."
+    },
+    {
+     "id": "B",
+     "text": "more ATP made per O₂ consumed."
+    },
+    {
+     "id": "C",
+     "text": "faster electron flow through complex IV."
+    },
+    {
+     "id": "D",
+     "text": "more energy from succinate oxidation released as heat."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "FCCP carries protons back across the membrane without passing through ATP synthase, so O₂ use rises while ATP made per O₂ falls.",
+    "trap": "Faster O₂ use looks like more work done, but the energy is not captured as ATP.",
+    "full": "An uncoupler gives protons a route back into the matrix that bypasses ATP synthase. The gradient collapses, the pumps no longer work against back-pressure, and electrons flow to O₂ as fast as the chain allows: 35 nmol/min in Figure 1. The energy of the gradient is released as heat instead of being used to make ATP, so ATP per O₂ falls, not rises.",
+    "per_choice": {
+     "A": "Carrying protons across the membrane is exactly what dissipates the gradient.",
+     "C": "O₂ use rose to 35 nmol/min, which requires faster electron transfer to O₂ at complex IV.",
+     "D": "Energy no longer captured in ATP is released as heat, the basis of uncoupling in brown fat."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 7.4 Oxidative Phosphorylation",
+      "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 19.3 Regulation of Oxidative Phosphorylation",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/19%3A_Oxidative_Phosphorylation/19.03%3A_Regulation_of_Oxidative_Phosphorylation",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-resp-4",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1d",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Oxidative phosphorylation"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If the experiment used malate and glutamate, which generate NADH, without rotenone, about how much O₂ would the same 300 nmol ADP use?",
+   "passage": "mcat-p-resp",
+   "choices": [
+    {
+     "id": "A",
+     "text": "About 100 nmol"
+    },
+    {
+     "id": "B",
+     "text": "About 60 nmol"
+    },
+    {
+     "id": "C",
+     "text": "About 120 nmol"
+    },
+    {
+     "id": "D",
+     "text": "About 150 nmol"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "NADH gives about 2.5 ADP per O: 300 / 2.5 = 120 O atoms, or 60 O₂.",
+    "trap": "Counting oxygen atoms instead of O₂ molecules doubles the answer.",
+    "full": "Electrons from NADH enter at complex I and pass through complexes I, III and IV, all of which pump protons, so NADH supports about 2.5 ADP per oxygen atom against about 1.5 for succinate. Phosphorylating 300 nmol ADP then takes about 120 nmol O atoms, which is 60 nmol O₂, less than the 100 nmol used with succinate.",
+    "per_choice": {
+     "A": "This is the 100 nmol seen with succinate, as if the electron source did not matter.",
+     "C": "This is 120 nmol of oxygen atoms; each O₂ holds two.",
+     "D": "This assumes 1 ADP per oxygen atom, below even succinate's yield."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 7.4 Oxidative Phosphorylation",
+      "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 19.3 Regulation of Oxidative Phosphorylation",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/19%3A_Oxidative_Phosphorylation/19.03%3A_Regulation_of_Oxidative_Phosphorylation",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-resp-5",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1d",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Oxidative phosphorylation"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which addition at 12 min, in place of cyanide, would also have stopped O₂ use?",
+   "passage": "mcat-p-resp",
+   "choices": [
+    {
+     "id": "A",
+     "text": "More rotenone, which blocks electron transfer in complex I"
+    },
+    {
+     "id": "B",
+     "text": "More oligomycin, which blocks the proton channel of ATP synthase"
+    },
+    {
+     "id": "C",
+     "text": "More ADP, which ATP synthase converts to ATP"
+    },
+    {
+     "id": "D",
+     "text": "Antimycin A, which blocks electron transfer in complex III"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Electrons from succinate reach O₂ through complex III and complex IV, so blocking complex III stops them.",
+    "trap": "After FCCP, nothing that acts on the gradient or ATP synthase can slow the chain.",
+    "full": "Succinate's electrons enter at complex II, pass through ubiquinone and complex III to cytochrome c, and reach O₂ at complex IV. Antimycin A blocks complex III, so they can no longer reach O₂. Complex I is already bypassed, and with FCCP carrying protons the gradient is gone, so ATP synthase and its substrates no longer limit electron flow.",
+    "per_choice": {
+     "A": "Succinate's electrons enter at complex II and never pass through complex I, which rotenone already blocked.",
+     "B": "With FCCP present, protons return through the membrane, so blocking ATP synthase changes nothing.",
+     "C": "Uncoupled mitochondria already run the chain at full speed; ADP cannot stop it."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 7.4 Oxidative Phosphorylation",
+      "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 19.1 Electron-Transfer Reactions in Mitochondria",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/19%3A_Oxidative_Phosphorylation/19.01%3A_Electron-Transfer_Reactions_in_Mitochondria",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-pep-charge-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1a",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Protein structure"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The peptide Lys–Gly–Asp–Lys–Ala is placed in a gel at pH 7.0 for electrophoresis. Which way does it move?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Toward the cathode, because its net charge is +1"
+    },
+    {
+     "id": "B",
+     "text": "Toward the anode, because its net charge is −1"
+    },
+    {
+     "id": "C",
+     "text": "Toward the cathode, because its net charge is +3"
+    },
+    {
+     "id": "D",
+     "text": "It stays near the well, because its net charge is 0"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "At pH 7: N-terminus +1, two Lys +2, Asp −1, C-terminus −1, net +1.",
+    "trap": "Forgetting the free ends of the chain, or the Asp, gives the wrong total.",
+    "full": "At pH 7 the free α-amino group and both lysine side chains (pKa about 10.5) are protonated, giving +3. The aspartate side chain and the free α-carboxyl group are deprotonated, giving −2. The net charge is +1, so the peptide moves toward the negative electrode, the cathode.",
+    "per_choice": {
+     "B": "This drops the N-terminus or a lysine; the positive groups outnumber the negative ones by one.",
+     "C": "This counts the three positive groups but leaves out the Asp and the C-terminus.",
+     "D": "Three positive and two negative groups do not cancel."
+    },
+    "refs": [
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 3.1 Amino Acids and Peptides",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/03%3A_Amino_Acids_Peptides_and_Proteins/3.01%3A_Amino_Acids_and_Peptides",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 3.4 Proteins",
+      "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-zymogen-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1a",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Control of enzyme activity"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Each of the following is a reversible way to regulate an enzyme's activity EXCEPT:",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "binding of an allosteric effector."
+    },
+    {
+     "id": "B",
+     "text": "phosphorylation by a protein kinase."
+    },
+    {
+     "id": "C",
+     "text": "proteolytic activation of a zymogen."
+    },
+    {
+     "id": "D",
+     "text": "binding of a competitive inhibitor."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Cutting a peptide bond to activate a zymogen cannot be undone; the enzyme must later be inhibited or destroyed.",
+    "trap": "Phosphorylation is a covalent change, but phosphatases remove it, so it is reversible.",
+    "full": "Allosteric effectors and competitive inhibitors bind noncovalently and come off. Phosphate groups added by kinases are removed by phosphatases. A zymogen such as trypsinogen becomes active when a protease cuts part of its chain, and the cut chain cannot be rejoined, so this switch works in one direction only.",
+    "per_choice": {
+     "A": "Allosteric effectors bind noncovalently and leave when their concentration falls.",
+     "B": "Kinases add phosphate groups that phosphatases remove.",
+     "D": "A competitive inhibitor binds noncovalently and is displaced by substrate or lost by dilution."
+    },
+    "refs": [
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 6.7 Enzymes and Protein Regulation",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.07%3A_Enzymes_and_Protein_Regulation",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 6.5 Enzymes",
+      "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-thiamine-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1a",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Enzyme structure and function"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A person with severe thiamine (vitamin B₁) deficiency has high blood lactate after a carbohydrate meal. Which enzyme's activity is most directly reduced?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Pyruvate dehydrogenase"
+    },
+    {
+     "id": "B",
+     "text": "Lactate dehydrogenase"
+    },
+    {
+     "id": "C",
+     "text": "Pyruvate carboxylase"
+    },
+    {
+     "id": "D",
+     "text": "Glyceraldehyde-3-phosphate dehydrogenase"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Thiamine pyrophosphate is the cofactor that decarboxylates pyruvate in the pyruvate dehydrogenase complex.",
+    "trap": "Lactate rises because pyruvate cannot move forward, not because lactate cannot be made or removed.",
+    "full": "Thiamine pyrophosphate (TPP) is required for oxidative decarboxylation of α-keto acids, including pyruvate in the pyruvate dehydrogenase complex. Without it, pyruvate from glycolysis cannot become acetyl-CoA and builds up. Lactate dehydrogenase converts the excess to lactate, which also regenerates NAD⁺ so glycolysis can continue.",
+    "per_choice": {
+     "B": "Lactate dehydrogenase uses NADH, not thiamine, and is what makes the extra lactate.",
+     "C": "Pyruvate carboxylase uses biotin, not thiamine.",
+     "D": "This glycolytic enzyme uses NAD⁺, made from niacin, not thiamine."
+    },
+    "refs": [
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 6.9 Cofactors and Catalysis",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/01%3A_Unit_I-_Structure_and_Catalysis/06%3A_Enzyme_Activity/6.09%3A_Cofactors_and_Catalysis_-_A_Little_Help_From_My_Friends",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "LibreTexts, Fundamentals of Biochemistry 16.1 Production of Acetyl-CoA",
+      "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Fundamentals_of_Biochemistry_(Jakubowski_and_Flatt)/02%3A_Unit_II-_Bioenergetics_and_Metabolism/16%3A_The_Citric_Acid_Cycle/16.01%3A_Production_of_Acetyl-CoA_(Activated_Acetate)",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-suppressor-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1b",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Genetic code"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bacterium has a nonsense mutation, UAC → UAG, in an essential gene. A second mutation restores growth by changing a tyrosine tRNA's anticodon from 5′-GUA-3′ to 5′-CUA-3′. What is most likely true of the double mutant?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "The altered tRNA reads UAC, UAU and UAG, so it inserts tyrosine at all three of these codons."
+    },
+    {
+     "id": "B",
+     "text": "The altered tRNA reads UAG only in the mutant gene, because release factors act first everywhere else."
+    },
+    {
+     "id": "C",
+     "text": "The altered tRNA inserts tyrosine at UAG, so some proteins that end at UAG are made too long."
+    },
+    {
+     "id": "D",
+     "text": "The second mutation changes the gene's UAG back to UAC, so its protein is made normally."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Anticodon 5′-CUA-3′ pairs with codon 5′-UAG-3′, and the tRNA still carries tyrosine.",
+    "trap": "Suppression happens at the level of the tRNA, so it acts on every UAG in the cell, not just the mutant one.",
+    "full": "Codon and anticodon pair antiparallel, so 5′-CUA-3′ pairs with 5′-UAG-3′. The tRNA is still charged with tyrosine, so it now competes with release factors at UAG codons and sometimes inserts tyrosine. That rescues the mutant gene but also lets ribosomes read past natural UAG stop codons in other genes, adding amino acids to the end of their proteins.",
+    "per_choice": {
+     "A": "With C in the first anticodon position the tRNA can no longer pair with UAC or UAU.",
+     "B": "A tRNA cannot tell a mutant UAG from a normal one; it competes with release factors at every UAG.",
+     "D": "The second mutation is in the tRNA gene, not in the essential gene."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 15.1 The Genetic Code",
+      "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 15.5 Ribosomes and Protein Synthesis",
+      "url": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-ligase-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1b",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "DNA replication"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Yeast with a temperature-sensitive DNA ligase are shifted to the high temperature during S phase. Compared with normal cells, the new DNA will contain more:",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "short fragments, from the leading strand."
+    },
+    {
+     "id": "B",
+     "text": "RNA primers still attached to Okazaki fragments."
+    },
+    {
+     "id": "C",
+     "text": "long strands, because fragments cannot be cut apart."
+    },
+    {
+     "id": "D",
+     "text": "short fragments, from the lagging strand."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Ligase seals the nicks between Okazaki fragments, which are made only on the lagging strand.",
+    "trap": "Primer removal and gap filling are done by other enzymes; ligase acts after them.",
+    "full": "The lagging strand is made discontinuously as Okazaki fragments. Their RNA primers are removed and replaced with DNA, and DNA ligase then forms the last phosphodiester bond between neighboring fragments. Without ligase activity, these fragments stay separate. The leading strand is made continuously and has few nicks to seal.",
+    "per_choice": {
+     "A": "The leading strand is made continuously, so it is not left in short pieces.",
+     "B": "Primers are removed and replaced before ligase acts, so ligase failure leaves nicks, not primers.",
+     "C": "Ligase joins DNA; it does not cut it, so losing it cannot lengthen strands."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 14.5 DNA Replication in Eukaryotes",
+      "url": "https://openstax.org/books/biology-2e/pages/14-5-dna-replication-in-eukaryotes",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 14.4 DNA Replication in Prokaryotes",
+      "url": "https://openstax.org/books/biology-2e/pages/14-4-dna-replication-in-prokaryotes",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-mito-inherit-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1c",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Meiosis and other factors affecting genetic variability"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In one family with a rare muscle disorder, all 6 children (4 daughters, 2 sons) of an affected woman are affected, to varying degrees. None of the 5 children (3 daughters, 2 sons) of two affected men are. Which inheritance pattern fits best?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "X-linked dominant"
+    },
+    {
+     "id": "B",
+     "text": "X-linked recessive"
+    },
+    {
+     "id": "C",
+     "text": "Autosomal dominant with incomplete penetrance"
+    },
+    {
+     "id": "D",
+     "text": "Mitochondrial"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Transmission only through the mother, to every child, is the signature of mitochondrial DNA.",
+    "trap": "X-linked dominant also skips father-to-son transmission, but affected fathers pass it to every daughter.",
+    "full": "Mitochondria are passed on through the egg; those from sperm are destroyed after fertilization. So a mitochondrial variant passes from a mother to all or nearly all her children and practically never from a father. Varying severity is common because cells carry different mixes of normal and variant mitochondria. Here, affected men had three daughters, none affected, which rules out X-linked dominant inheritance.",
+    "per_choice": {
+     "A": "An affected father passes his X to every daughter, so all three daughters would be affected.",
+     "B": "An affected woman would pass the trait to all her sons, but her daughters would be only carriers unless their father were affected too, which is unlikely for a rare disorder.",
+     "C": "Affected men would be expected to pass the trait to about half their children."
+    },
+    "refs": [
+     {
+      "name": "MedlinePlus Genetics, What are the different ways a genetic condition can be inherited?",
+      "url": "https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 4.3 Eukaryotic Cells",
+      "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-xxy-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1c",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Meiosis and other factors affecting genetic variability"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A boy with Klinefelter syndrome (47,XXY) has red-green color blindness, an X-linked recessive trait. His mother is a carrier with normal vision, and his father has normal vision. Where did nondisjunction most likely occur?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "In the mother, at meiosis II"
+    },
+    {
+     "id": "B",
+     "text": "In the mother, at meiosis I"
+    },
+    {
+     "id": "C",
+     "text": "In the father, at meiosis I"
+    },
+    {
+     "id": "D",
+     "text": "In the father, at meiosis II"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "To be color-blind he needs two copies of the mother's mutant X, which means sister chromatids failed to separate.",
+    "trap": "An extra X from the father or from homologs separating badly in the mother would bring a normal X.",
+    "full": "The boy must have no normal X. The father's X is normal, so neither X came from him. If the mother's homologs failed to separate at meiosis I, the egg would carry one normal and one mutant X, and he would see normally. Only failure of the mutant X's sister chromatids to separate at meiosis II gives an egg with two mutant X chromosomes.",
+    "per_choice": {
+     "B": "Meiosis I nondisjunction in the mother gives one normal and one mutant X, so he would not be color-blind.",
+     "C": "An XY sperm would bring the father's normal X, so he would not be color-blind.",
+     "D": "Meiosis II failure in the father gives XX or YY sperm; an XX sperm makes a girl, and both its X chromosomes would be normal anyway."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 13.2 Chromosomal Basis of Inherited Disorders",
+      "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-hw-village-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1c",
+   "skills": [
+    "Skill 4: data-based and statistical reasoning",
+    "Analytic methods"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a village where most marriages are between cousins, a gene with alleles A and a shows these counts among 400 adults: AA 220, Aa 120, aa 60. Which explanation fits these data and the village's marriage pattern best?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Heterozygote advantage, which keeps both of the alleles common in the village"
+    },
+    {
+     "id": "B",
+     "text": "Inbreeding, which raises homozygote shares without changing allele frequencies"
+    },
+    {
+     "id": "C",
+     "text": "Random mating, which allele frequencies of 0.7 and 0.3 would show"
+    },
+    {
+     "id": "D",
+     "text": "Genetic drift, which shifts allele frequencies by chance in small populations"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "With $p = 0.7$, Hardy–Weinberg predicts 196, 168 and 36; there are too few heterozygotes and too many of both homozygotes.",
+    "trap": "Allele frequencies alone cannot show random mating; the genotype counts must be compared with $p^2$, $2pq$ and $q^2$.",
+    "full": "The A allele count is $2(220) + 120 = 560$ of 800, so $p = 0.7$ and $q = 0.3$. Random mating would give 196 AA, 168 Aa and 36 aa. The village has 48 fewer heterozygotes and 24 more of each homozygote. Mating between relatives makes it more likely that both alleles at a locus are copies of the same ancestral allele, which is exactly this pattern.",
+    "per_choice": {
+     "A": "Heterozygote advantage would give more heterozygotes than expected, not fewer.",
+     "C": "Random mating predicts 168 heterozygotes, and only 120 are seen.",
+     "D": "Drift changes allele frequencies, but by itself it leaves genotypes in Hardy–Weinberg proportions after one round of random mating."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 19.2 Population Genetics",
+      "url": "https://openstax.org/books/biology-2e/pages/19-2-population-genetics",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-epistasis-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc1",
+   "subtype": "1c",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Mendelian concepts"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In mice, agouti (A) is dominant to solid black (a), and a mouse with genotype cc is albino whatever its A alleles. An albino mouse is crossed with a black mouse, and the offspring are half agouti and half black. Which genotypes fit the parents?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Albino parent heterozygous at A; black parent homozygous dominant at C"
+    },
+    {
+     "id": "B",
+     "text": "Albino parent homozygous dominant at A; black parent homozygous dominant at C"
+    },
+    {
+     "id": "C",
+     "text": "Albino parent heterozygous at A; black parent heterozygous at C"
+    },
+    {
+     "id": "D",
+     "text": "Albino parent homozygous recessive at A; black parent homozygous dominant at C"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "No albino offspring means the black parent is $aaCC$; half agouti means the albino parent is $Aacc$.",
+    "trap": "An albino parent still passes on A or a alleles, which show in pigmented offspring.",
+    "full": "Every offspring is pigmented, so each got a C from the black parent, which must be aaCC. Each offspring also gets a from the black parent, so its coat depends on what the albino parent gives at A. Half agouti and half black means the albino parent gives A half the time: Aacc.",
+    "per_choice": {
+     "B": "An AA albino parent would make every offspring agouti.",
+     "C": "A Cc black parent would give cc, albino, offspring about half the time.",
+     "D": "An aa albino parent would make every offspring black."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 12.3 Laws of Inheritance",
+      "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

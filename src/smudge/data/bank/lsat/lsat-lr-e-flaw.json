@@ -1,0 +1,294 @@
+{
+ "format": 1,
+ "pack": "lsat-lr-e-flaw",
+ "exam": "lsat",
+ "title": "Logical reasoning E: flaws and parallel reasoning",
+ "licence": "CC BY 4.0",
+ "items": [
+  {
+   "id": "lsat-lr-e-checklist-admissions",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.flaw",
+   "subtype": "analogy",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Hospital administrator: Requiring pilots to work through a written checklist before every takeoff has greatly reduced serious errors at airlines. Like a takeoff, the admission of a patient to our emergency department is a procedure that trained staff carry out many times a day under pressure of time. So requiring a written checklist at every admission will greatly reduce serious errors in our emergency department.\n\nThe reasoning in the administrator’s argument is most vulnerable to criticism on the grounds that the argument",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "treats a measure that would be enough to reduce serious errors as though it were the only measure that could do so"
+    },
+    {
+     "id": "B",
+     "text": "draws a conclusion about what is true of airlines in general from evidence about a small number of airlines"
+    },
+    {
+     "id": "C",
+     "text": "fails to consider whether the two procedures it compares differ in ways that affect how useful a checklist would be"
+    },
+    {
+     "id": "D",
+     "text": "infers that one event caused another merely because the first of them took place before the second"
+    },
+    {
+     "id": "E",
+     "text": "presumes that a measure that reduces the number of serious errors will reduce the number of minor errors as well"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The argument carries a result from takeoffs to admissions without asking whether the two differ where it matters.",
+    "trap": "Choice D is the usual complaint about before-and-after evidence, but here the evidence itself says that the checklists cut the errors.",
+    "full": "The conclusion is that a checklist will greatly reduce serious errors at admissions. The evidence is that it did so for takeoffs, and that both are frequent jobs done by trained staff in a hurry. Those likenesses do not show that a checklist would do the same work in both places. Takeoffs are nearly the same every time, while patients may arrive with very different problems that no single list covers. The argument never looks into any such difference.",
+    "per_choice": {
+     "A": "The administrator says that a checklist will work, not that nothing else would.",
+     "B": "The conclusion is about one emergency department, not about airlines.",
+     "D": "The administrator states as evidence that the checklists reduced the errors. That is not inferred from the order of events.",
+     "E": "Evidence and conclusion are both about serious errors. Minor ones never come up."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-e-museum-late-fees",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.flaw",
+   "subtype": "analogy",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Some people say that the Alden Museum should not charge visitors a fee to see the paintings that donors have given it, because the donors gave them for the benefit of everyone. But public libraries quite properly charge borrowers for returning books late, even though the libraries’ books were also acquired for the benefit of everyone. So there is nothing improper in the museum’s charging a fee to see the paintings.\n\nThe argument is most vulnerable to criticism on the grounds that it",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "overlooks the fact that one of the charges it compares can be avoided by someone who makes proper use of what is offered"
+    },
+    {
+     "id": "B",
+     "text": "rejects a view about what is proper by questioning the motives of the people who hold that view"
+    },
+    {
+     "id": "C",
+     "text": "overlooks the possibility that the museum could raise as much money as it needs without charging a fee to visitors"
+    },
+    {
+     "id": "D",
+     "text": "fails to distinguish the purpose for which something was given from the purpose for which it is now being used"
+    },
+    {
+     "id": "E",
+     "text": "takes for granted that a practice is proper as long as most of the people affected by it do not object to it"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "A late fee falls only on those who break the rules, while an entrance fee falls on everyone who wants to look.",
+    "trap": "Choice C raises a sensible practical point, but a fee can be proper or improper whether or not the money is needed.",
+    "full": "The argument concludes that an entrance fee is proper. Its only support is a comparison with library late fees, which are proper although the books are for everyone. But anyone can use a library for nothing by bringing the books back on time. No one could see the paintings for nothing. The critics object to charging for the benefit itself, and the library case does not show that this is proper.",
+    "per_choice": {
+     "B": "Nothing is said about why these people hold their view.",
+     "C": "The argument is about whether a fee would be proper, not whether the museum needs one.",
+     "D": "The argument grants the donors’ purpose. It never says that the paintings are now used for something else.",
+     "E": "It says outright that the library charge is proper. It does not rest this on what people think."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-e-port-ansel-streets",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.flaw",
+   "subtype": "analogy",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "City planner: Merchants here fear that closing Main Street to cars would cost them customers. Merchants in Port Ansel feared the same thing when that city closed its central streets to cars. A careful study has since shown that the closing brought more customers to every one of the shops there within two years. So in the long run our own merchants have nothing to fear from the closing of Main Street.\n\nThe reasoning in the city planner’s argument is most vulnerable to criticism on the grounds that the argument",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "fails to consider that closing the street may cost the merchants a good many customers in the short run"
+    },
+    {
+     "id": "B",
+     "text": "dismisses the merchants’ fear on the grounds that other people have had the same fear in the past"
+    },
+    {
+     "id": "C",
+     "text": "infers that a policy caused a certain change from the mere fact that the change came after the policy"
+    },
+    {
+     "id": "D",
+     "text": "takes for granted that a policy will have the same effect in one place that it has had in another"
+    },
+    {
+     "id": "E",
+     "text": "treats an increase in the number of customers of shops as a group as if every shop had shared in the increase"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Port Ansel may differ from this city in ways that decide what happens when streets are closed.",
+    "trap": "Choice C is a common weakness in arguments about policies, but the study is said to have shown that the closing was the cause.",
+    "full": "The planner concludes that the merchants have nothing to fear in the long run. The evidence is that a similar step brought customers to the shops in Port Ansel. That city may have good trains, many tourists or a large number of people living downtown. If this city has none of these, closing the street could turn out quite differently. The planner never says that the two cities are alike.",
+    "per_choice": {
+     "A": "The conclusion is limited to the long run.",
+     "B": "The planner’s ground is what then happened in Port Ansel, not that the fear is a familiar one.",
+     "C": "The planner cites a careful study which showed that the closing brought the customers. The link is not a guess from the order of events.",
+     "E": "The study found that every one of the shops gained customers."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-e-grammar-adults",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.flaw",
+   "subtype": "analogy",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Every child who learns to speak a first language does so without studying the rules of its grammar. Children simply listen to the people around them, try to speak, and in a few years speak their language fluently. It is clear, therefore, that adults too can become fluent speakers of a second language without studying the rules of its grammar.\n\nThe argument is most vulnerable to criticism on the grounds that it",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "infers from the claim that a kind of study is not needed for a certain purpose that it is of no use for that purpose"
+    },
+    {
+     "id": "B",
+     "text": "overlooks the possibility that some children become fluent in their first language much sooner than others do"
+    },
+    {
+     "id": "C",
+     "text": "takes for granted that adults who learn a second language do so in order to speak it rather than to read it"
+    },
+    {
+     "id": "D",
+     "text": "presumes that a way of acquiring a skill that works for one group will work for a group that may differ from it in relevant ways"
+    },
+    {
+     "id": "E",
+     "text": "fails to distinguish between knowing the rules of a grammar and being able to say what those rules are"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "What works for small children learning a first language may not work for adults learning a second.",
+    "trap": "Choice A would fit if the argument had said that grammar study is a waste of time, but it says only that adults can manage without it.",
+    "full": "The conclusion is that adults can become fluent without studying grammar. The evidence is entirely about children and their first language. Adults may learn in a different way, and they already have one language in their heads. They may also spend far less time listening and talking. The argument treats the two groups as alike without giving any reason to.",
+    "per_choice": {
+     "A": "The conclusion is only that adults can do without grammar study, not that it would be useless to them.",
+     "B": "The argument needs only that children all get there without studying grammar. It allows for differences in speed.",
+     "C": "The conclusion is only about becoming a fluent speaker. Why adults want a second language does not matter.",
+     "E": "The argument speaks only of studying the rules. Whether fluent speakers know them in some sense does not affect it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-e-coast-road-billboards",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.flaw",
+   "subtype": "analogy",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Legislator: It is said that banning billboards along the coast road would be unfair to the businesses there, since they chose their locations expecting to be able to advertise. But when the county banned the burning of coal, the coal merchants too had built up their trade expecting it to remain legal, and that ban was entirely fair, for the smoke was making people ill. Banning the billboards would therefore be fair as well.\n\nThe reasoning in the legislator’s argument is most vulnerable to criticism on the grounds that the argument",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "fails to establish that the businesses along the coast road have in fact made any use of billboards there"
+    },
+    {
+     "id": "B",
+     "text": "relies on a comparison with a measure that was fair for a reason that may not hold for the measure being defended"
+    },
+    {
+     "id": "C",
+     "text": "concludes that people were wrong to expect something from the fact that what they expected did not come about"
+    },
+    {
+     "id": "D",
+     "text": "presumes that a measure to which there was some objection when it was adopted cannot have been a fair one"
+    },
+    {
+     "id": "E",
+     "text": "answers the charge that a measure would be unfair to some people by pointing out that it would benefit most people"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The coal ban was fair because the smoke made people ill, and no one says that billboards do that.",
+    "trap": "Choice E describes a reply that people often make to a charge of unfairness, but the legislator says nothing about any benefit from the ban.",
+    "full": "The conclusion is that a billboard ban would be fair even though businesses had counted on billboards. The support is the coal ban, which was fair even though merchants had counted on coal. But the legislator gives the reason why that ban was fair: the smoke was making people ill. Nothing of the kind is said about billboards. A serious harm may excuse upsetting what people counted on where a lesser reason would not.",
+    "per_choice": {
+     "A": "The point about the businesses’ expectations belongs to the other side, and the legislator grants it.",
+     "C": "The legislator does not say that the merchants or the businesses were wrong to expect what they did.",
+     "D": "The legislator says that the coal ban was fair, whatever the merchants expected.",
+     "E": "Nothing is said about whom the billboard ban would benefit. That silence is close to the real trouble."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

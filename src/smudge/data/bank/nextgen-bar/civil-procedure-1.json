@@ -1,0 +1,3684 @@
+{
+ "format": 1,
+ "pack": "ng-civil-procedure-1",
+ "exam": "nextgen-bar",
+ "title": "Civil procedure 1",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "ng-cp-ap-forgotten-motion",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "appeals",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A patient sued a hospital in federal court. At the close of the evidence, the hospital asked the judge to rule in its favor without sending the case to the jury, because there was too little evidence that its nurse had caused the harm. The judge denied the motion. The jury found for the patient, and judgment was entered.\n\nThe hospital filed no other motion. Twenty days later it filed a notice of appeal. Its only argument is that there was not enough evidence of cause. The three judges of the court of appeals have read the record, and they agree that the evidence was too thin for a reasonable jury to find for the patient.\n\nWhat should the court of appeals do?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Order judgment for the hospital, because the evidence was too thin."
+    },
+    {
+     "id": "B",
+     "text": "Order a new trial, because the hospital had made its motion in time."
+    },
+    {
+     "id": "C",
+     "text": "Affirm, because the hospital filed no motion after the verdict."
+    },
+    {
+     "id": "D",
+     "text": "Affirm, because the jury was free to weigh the evidence of cause."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "A party must repeat its attack on the evidence after the verdict, or the court of appeals cannot act on it.",
+    "trap": "The hospital did make the motion once, and the appellate judges agree with it.",
+    "full": "A motion under Rule 50(a) before the case goes to the jury is only the first step. If it is denied, the party must renew it under Rule 50(b) or move for a new trial under Rule 59 after the verdict. In Unitherm Food Systems v. Swift-Eckrich the Supreme Court held that without such a motion the court of appeals has no basis to review whether the evidence was sufficient. It may not enter judgment for the party, and it may not order a new trial either. The trial judge saw the witnesses and must have the first chance to decide. The hospital filed nothing after the verdict, so its only argument fails, even though the appellate judges agree with it.",
+    "per_choice": {
+     "A": "That could follow if the hospital had renewed its motion after the verdict. Without that, the court has no power to do it.",
+     "B": "The motion before the verdict was only the first step. It does not give the court of appeals a basis for a new trial either.",
+     "D": "A jury may weigh evidence only if there is enough of it. If the hospital had renewed its motion after the verdict, the court could have reversed on this record."
+    },
+    "refs": [
+     {
+      "name": "Unitherm Food Systems, Inc. v. Swift-Eckrich, Inc., 546 U.S. 394 (2006)",
+      "url": "https://static.case.law/us/546/cases/0394-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 50(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-ap-lawyers-letter",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "appeals",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A chemist sued a drug company in federal court. During discovery he asked for a letter that the company's president had sent to its lawyer. The company objected that the letter was protected by the attorney-client privilege. The judge ruled that the company had given up the privilege and ordered it to hand over the letter.\n\nThe company at once filed an appeal from the order. The judge had not certified the order for appeal, and the company did not ask the court of appeals for any other kind of review. The chemist moved to dismiss the appeal. The rest of the case is still in discovery.\n\nShould the court of appeals hear the appeal now?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the judge decided that the privilege had been given up."
+    },
+    {
+     "id": "B",
+     "text": "No, because the company can raise the point after a final judgment."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the letter cannot be made secret again."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the order finally settled the question of privilege."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "An order to hand over privileged papers must normally wait for the final judgment before it is appealed.",
+    "trap": "Once a secret is out, no later ruling can put it back.",
+    "full": "Only final decisions can be appealed under § 1291. The collateral order doctrine makes a small exception for orders that settle an important question apart from the merits and that cannot be reviewed well after the final judgment. In Mohawk Industries v. Carpenter the Supreme Court held that orders against the attorney-client privilege do not fit it. After judgment, the court of appeals can order a new trial in which the letter and what came from it are kept out. A company that cannot wait has other paths: certification under § 1292(b), a petition for mandamus, or refusing to obey and appealing a contempt order. It used none of them.",
+    "per_choice": {
+     "A": "This goes to who is right about the privilege. It does not decide when the ruling can be reviewed.",
+     "C": "That is true, but the Supreme Court found that later remedies protect the privilege well enough. A judge may certify a hard question for early review.",
+     "D": "This is one of the things that an early appeal of this kind needs. The order must also be one that cannot be reviewed well later."
+    },
+    "refs": [
+     {
+      "name": "Mohawk Industries, Inc. v. Carpenter, 558 U.S. 100 (2009)",
+      "url": "https://static.case.law/us/558/cases/0100-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "28 U.S.C. § 1291",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap83-sec1291.htm",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "28 U.S.C. § 1292(b)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap83-sec1292.htm",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-ap-nine-weeks",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "appeals",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A sculptor sued a gallery in federal court. On the first day, without notice to the gallery, the judge signed a paper headed \"Temporary Restraining Order.\" It stopped the gallery from selling 12 statues. The gallery was served that day and asked for a hearing.\n\nThe judge held a hearing in the second week, at which both sides offered evidence. She said that she would rule soon. She signed no new order but told the parties that the first one would stay in force until she ruled. The gallery did not agree to this. Nine weeks after the order was signed, with no ruling, the gallery appealed from it.\n\nMay the court of appeals hear the appeal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the judge has not yet ruled on an injunction."
+    },
+    {
+     "id": "B",
+     "text": "No, because the order is a temporary restraining order."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the order has been in force for nine weeks."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the gallery was not told before the order was signed."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "A temporary restraining order that is kept in force past its time limit is treated as a preliminary injunction, which can be appealed.",
+    "trap": "The heading and the judge's silence both say that nothing final or even preliminary has been decided.",
+    "full": "An order that grants a preliminary injunction can be appealed at once under 28 U.S.C. § 1292(a)(1). A temporary restraining order normally cannot. But under Rule 65(b)(2), an order made without notice expires after no more than 14 days. The court may extend it for a like period for good cause, and for longer only if the other side agrees. In Sampson v. Murray the Supreme Court held that an order kept in force beyond these limits, after a hearing, must be treated as a preliminary injunction. Its name does not control. Nine weeks is far past the limit, and the gallery did not agree. So the appeal may go ahead.",
+    "per_choice": {
+     "A": "If an order has the effect of an injunction, it is treated as one. Otherwise a judge could prevent an appeal by not ruling.",
+     "B": "Such orders normally cannot be appealed. This one kept its name but outlived the limit for its kind.",
+     "D": "This is allowed for a short time if the right showing is made. It does not make an order one that can be appealed. In the first week an appeal would have failed."
+    },
+    "refs": [
+     {
+      "name": "Sampson v. Murray, 415 U.S. 61 (1974)",
+      "url": "https://static.case.law/us/415/cases/0061-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "28 U.S.C. § 1292(a)(1)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap83-sec1292.htm",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 65(b)(2)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-ap-one-of-two-claims",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "appeals",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A fashion designer sued a store and an importer in federal court. She claimed that each had copied a different print. In March the judge granted summary judgment for the importer. In April she granted summary judgment for the store on part of the claim against it. The rest of the claim against the store is set for trial next spring.\n\nThe March order said, \"I direct the entry of a final judgment for the importer. I find that there is no just reason for delay.\" The April order said only, \"Final judgment is entered for the store on this part of the claim.\" The designer filed a notice of appeal within 30 days after each order.\n\nWhich order may the court of appeals review now?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The April order only"
+    },
+    {
+     "id": "B",
+     "text": "Both orders"
+    },
+    {
+     "id": "C",
+     "text": "Neither order"
+    },
+    {
+     "id": "D",
+     "text": "The March order only"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Before the whole case is over, a ruling on one party or claim can be appealed only if the judge expressly finds that there is no just reason for delay.",
+    "trap": "Both orders call themselves final judgments, and both appeals were filed on time.",
+    "full": "Under 28 U.S.C. § 1291, the courts of appeals hear appeals from final decisions, which normally means decisions that end the whole case. Rule 54(b) offers a way to appeal earlier when a case has more than one claim or party. The judge may direct entry of a final judgment on one or more, but not all, of them, but only if she expressly determines that there is no just reason for delay. The March order did this for the importer. The April order did not. An order without that finding does not end the action as to any claim or party and may be changed until the end of the case.",
+    "per_choice": {
+     "A": "It uses the words “final judgment” but lacks the finding that the rule asks for. It also leaves part of the claim against the store open.",
+     "B": "This would be right if the April order had ended a whole claim and had contained the same finding as the March order.",
+     "C": "This would be right if the judge had not made the finding in March, because the case as a whole is not over."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 54(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "28 U.S.C. § 1291",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap83-sec1291.htm",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-ap-sent-back",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "appeals",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An importer sued a shipping company in state court under state law. The shipping company removed the case to federal court and relied on diversity. Ten days later the importer moved to remand. The federal judge found that both parties were citizens of State A. She remanded the case to the state court because the federal court had no subject-matter jurisdiction.\n\nThe shipping company appealed from the remand order right away. Its papers show plainly that the judge misread the record and that the importer is a citizen of State B. The importer moved to dismiss the appeal.\n\nShould the court of appeals dismiss the appeal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because the case was sent back for lack of jurisdiction."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because the shipping company did not first get leave to appeal."
+    },
+    {
+     "id": "C",
+     "text": "No, because the judge was plainly wrong about citizenship."
+    },
+    {
+     "id": "D",
+     "text": "No, because the order ended the case in federal court."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "A remand for lack of subject-matter jurisdiction cannot be reviewed, even if it is wrong.",
+    "trap": "The mistake is plain, and the shipping company has no other way back to federal court.",
+    "full": "Section 1447(d) says that an order remanding a case to the state court from which it was removed is not reviewable on appeal or otherwise. The Supreme Court reads this as covering remands for the reasons in § 1447(c): a lack of subject-matter jurisdiction, or a defect in the removal that was raised in time. The judge sent this case back for the first of these. It does not matter that she was wrong. Congress wanted to end long fights about where a case is heard. There are exceptions, for example for civil rights cases removed under § 1443 and suits against federal officers, but this is an ordinary diversity case.",
+    "per_choice": {
+     "B": "Leave would not help here. A remand on this ground cannot be reviewed with or without it. Leave matters for some class actions.",
+     "C": "Even a clear mistake cannot be reviewed when the ground is a lack of subject-matter jurisdiction.",
+     "D": "This would make most orders final. For remands of this kind a statute takes the appeal away."
+    },
+    "refs": [
+     {
+      "name": "28 U.S.C. § 1447(d)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap89-sec1447.htm",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "28 U.S.C. § 1447(c)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap89-sec1447.htm",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-ap-two-readings",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "appeals",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A widow sued her late husband's business partner in federal court over who owned a warehouse. The only question was whether the husband had meant to give the warehouse to the business or only to lend it. He had never spoken about it to anyone. All of the evidence was in eleven letters.\n\nA judge tried the case without a jury, on the papers alone. She found from the letters that the husband had meant a loan, and she entered judgment for the widow. The partner appealed. The three appellate judges think that the trial judge's reading of the letters is a fair one that a careful judge could reach. But they are all sure that they would have read the letters as showing a gift.\n\nShould the court of appeals reverse?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the partner did not ask for a jury."
+    },
+    {
+     "id": "B",
+     "text": "No, because the trial judge's reading was a fair one."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the appellate judges can read the letters as well as she could."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because all three appellate judges read the letters the other way."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "What a person meant is a fact, and a trial judge's plausible finding of fact stands, even when it comes from documents.",
+    "trap": "Nobody testified, so the trial judge had no advantage over the appellate judges.",
+    "full": "What a person meant is a question of fact. Under Rule 52(a)(6), a judge's findings of fact, whether based on oral or other evidence, must not be set aside unless clearly erroneous. In Anderson v. Bessemer City the Supreme Court explained that if the finding is plausible in light of the whole record, the court of appeals may not reverse it, even though it would have weighed the evidence differently. This holds for findings from documents too. The appellate judges agree that her reading is a fair one, so it stands. If the ruling had been about what a statute covers, they would look at it afresh (de novo), as the Court said in Salve Regina College v. Russell.",
+    "per_choice": {
+     "A": "Doing without a jury does not end the right to challenge the findings. The court could reverse if the judge's reading had no reasonable support.",
+     "C": "They can, but the rule gives the same weight to findings from documents. It would be different if the question were what a statute means.",
+     "D": "Disagreeing is not enough. They must be left with a firm belief that a mistake was made, and a fair reading is not a mistake."
+    },
+    "refs": [
+     {
+      "name": "Anderson v. City of Bessemer City, 470 U.S. 564 (1985)",
+      "url": "https://static.case.law/us/470/cases/0564-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 52(a)(6)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Salve Regina College v. Russell, 499 U.S. 225 (1991)",
+      "url": "https://static.case.law/us/499/cases/0225-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-ds-beam-engineer",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "discovery",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The roof of a leased store fell in. The tenant's lawyer hired two people to help prepare for a lawsuit. An engineer tested the main beam the next day. That night a flood swept the beam away, and no one else had tested it. An accountant worked out the tenant's lost profits from its sales records.\n\nThe tenant sued the landlord in federal court. It gave the landlord copies of all of its sales records. It said that neither the engineer nor the accountant would testify at trial and that other experts would. The landlord asked the court for leave to take the depositions of the engineer and the accountant about what they had found.\n\nWhose deposition should the court allow?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Both depositions"
+    },
+    {
+     "id": "B",
+     "text": "Neither deposition"
+    },
+    {
+     "id": "C",
+     "text": "The engineer's only"
+    },
+    {
+     "id": "D",
+     "text": "The accountant's only"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "An expert who only advises is off limits, unless no one else can now learn what that expert learned.",
+    "trap": "Both were hired for the lawsuit and neither will testify, so it seems that both are protected.",
+    "full": "Under Rule 26(b)(4)(D), a party normally may not use depositions or interrogatories to learn facts or opinions held by an expert whom the other side hired for the lawsuit but does not expect to call. There is an exception for exceptional circumstances under which it is impracticable to obtain facts or opinions on the same subject by other means. The engineer was the only person who tested the beam, and it is gone. The landlord has no other way to learn its condition. The accountant worked from records that the landlord also has, so nothing stops the landlord from getting the same facts through its own expert.",
+    "per_choice": {
+     "A": "This would be right if the sales records had been lost in the flood too.",
+     "B": "This would be right if the beam still lay in the store, where the landlord's own expert could test it.",
+     "D": "The landlord has the same records and can hire its own accountant to work out the profits."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 26(b)(4)(D)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-ds-commuting-witness",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "discovery",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A federal trial in State A will begin on a Thursday. The plaintiff wants two witnesses who are not parties and who both live in State B. One is a piano teacher who lives 180 miles from the courthouse. Every Tuesday she teaches classes in person at a school 25 miles from the courthouse. The other is a carpenter who lives and works 130 miles from the courthouse. He came to State A once, last year, to see the accident at issue in the case.\n\nEach was served at home with a subpoena to testify at the trial and was given the proper fees. Each asked the court to cancel the subpoena because the trial is too far away.\n\nWhich subpoenas should the court enforce?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Both subpoenas"
+    },
+    {
+     "id": "B",
+     "text": "Neither subpoena"
+    },
+    {
+     "id": "C",
+     "text": "The carpenter's only"
+    },
+    {
+     "id": "D",
+     "text": "The teacher's only"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Measure 100 miles from where the witness lives, works or regularly does business in person; any one of them will do.",
+    "trap": "The teacher lives farther away than the carpenter, so distance from home points the wrong way.",
+    "full": "A subpoena may be served at any place in the United States (Rule 45(b)(2)). Where it can make a person appear is a separate question. Under Rule 45(c)(1), a person may be commanded to attend a trial within 100 miles of where the person resides, is employed, or regularly transacts business in person. The teacher works in person every week 25 miles from the courthouse, so she must come, even on a day when she does not teach. The carpenter lives and works 130 miles away in another state and came near the courthouse only once. The court must cancel a subpoena that goes beyond these limits.",
+    "per_choice": {
+     "A": "The carpenter's home and work are both beyond the limit. If he lived 90 miles away, even in State B, his subpoena would be good too.",
+     "B": "The teacher's home is too far, but her regular place of work is close enough.",
+     "C": "He lives closer than she does, but 130 miles is still too far, and one visit is not regular business."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 45(c)(1)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 45(d)(3)(A)(ii)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-ds-late-denials",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "discovery",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A lender sued a borrower in federal court. On April 5 the lender served the borrower with a written request to admit two facts: that he had signed the loan agreement, and that he had made no payments.\n\nOn April 30 the borrower's lawyer served a denial that he had signed the agreement. It did not mention payments. On May 20 the lawyer served a second paper, which denied that no payments had been made. He had not asked the lender or the court for more time. On May 25 the lender moved for summary judgment. The borrower opposed the motion but asked for nothing else. Assume that no deadline fell on a weekend or holiday.\n\nWhich facts should the court treat as admitted?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The signing only"
+    },
+    {
+     "id": "B",
+     "text": "The lack of payments only"
+    },
+    {
+     "id": "C",
+     "text": "Both facts"
+    },
+    {
+     "id": "D",
+     "text": "Neither fact"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "A request to admit that gets no response within 30 days is admitted without any order, and each request is judged alone.",
+    "trap": "The borrower did deny both facts, and he did it before the lender moved for judgment.",
+    "full": "Under Rule 36(a)(3), a matter is admitted unless the other side serves a written answer or objection within 30 days after being served. Leave out April 5 and count 30 days: May 5. The denial about the signing came on April 30, so that fact is in dispute. The denial about payments came on May 20, 15 days late, without an agreement or an order for more time. So the lack of payments is admitted. No order is needed for this. Under Rule 36(b), an admitted matter is settled unless the court, on motion, lets the party withdraw it. The borrower made no such motion.",
+    "per_choice": {
+     "A": "He denied this on April 30, within the time allowed. If that paper had come on May 20 too, both facts would be admitted.",
+     "C": "The first denial was in time, so the signing is still in dispute.",
+     "D": "This would be right if the second denial had been served by May 5."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 36(a)(3)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 6(a)(1)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-ds-policy-copy",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "discovery",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A skater was hurt at an ice rink and sued the rink in federal court. The parties have held their planning conference, and the first exchange of information is due. Neither side has asked the other for anything yet.\n\nThe rink's lawyer has a copy of a liability insurance policy in her files. The insurer may have to pay some of what the skater wins. The rink does not plan to use the policy in the case, and the rules of evidence would not let the skater use it at trial to show that the rink was careless. The lawyer did not mention it in the rink's first disclosures.\n\nShould she have disclosed the policy at this stage?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because she has a copy of the policy in her files."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because the insurer may have to pay part of a judgment."
+    },
+    {
+     "id": "C",
+     "text": "No, because the rink does not plan to use the policy."
+    },
+    {
+     "id": "D",
+     "text": "No, because the skater could not use the policy at trial."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "An insurance policy that may pay the judgment must be disclosed at the start, without a request.",
+    "trap": "The other papers that a party must disclose first are only those that it may use itself.",
+    "full": "Rule 26(a)(1)(A) lists what each party must disclose without waiting for a request. It includes documents that the party may use to support its own claims or defenses. The rink does not plan to use the policy, so that part does not cover it. But the list also includes any insurance agreement under which an insurer may have to pay all or part of a possible judgment. Rule 26(b)(1) says that information need not be admissible in evidence to be discoverable. So the policy had to be disclosed now. A repairman's report that says the ice was badly kept would be different. If the rink did not intend to use it, the skater would have to ask for it.",
+    "per_choice": {
+     "A": "Having a paper does not mean that it must be disclosed now. A repair report that hurts the rink could stay in her files until the skater asked for it.",
+     "C": "That would be right for most papers. An insurance policy that may cover the judgment is listed separately.",
+     "D": "What must be disclosed does not depend on whether it can be used in evidence."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 26(a)(1)(A)(iv)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 26(a)(1)(A)(ii)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 26(b)(1)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-ds-two-statements",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "discovery",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A ladder collapsed in a warehouse and hurt a painter. The painter's lawyer told the warehouse company that he would sue. The company's lawyer then sent an investigator to talk to the only two people who had seen the accident: a night guard and a clerk. The investigator wrote down what each of them said. The guard died a month later. The clerk still works at the warehouse.\n\nThe painter sued in federal court and asked for both written statements. The company objected. The painter's lawyer has not tried to talk to the clerk, who is willing to be questioned.\n\nWhich statements should the court order the company to produce?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The guard's statement only"
+    },
+    {
+     "id": "B",
+     "text": "The clerk's statement only"
+    },
+    {
+     "id": "C",
+     "text": "Both statements"
+    },
+    {
+     "id": "D",
+     "text": "Neither statement"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Papers made to prepare for a lawsuit are protected unless the other side needs them and has no other way to get the same facts.",
+    "trap": "The two papers were made by the same person on the same day for the same reason, so it seems that they must be treated alike.",
+    "full": "Under Rule 26(b)(3), documents that a party or its agent, such as an investigator, prepares for a lawsuit are work product and are normally protected. The other side can still get them by showing a substantial need and that it cannot, without undue hardship, obtain the substantial equivalent by other means. The guard is dead, and he was one of only two witnesses. No one can question him now. The clerk is alive, near and willing, so the painter can simply depose him. If the guard's statement contained the lawyer's or investigator's own opinions, the court would have to protect those parts.",
+    "per_choice": {
+     "B": "The painter can get the clerk's account by asking him. If the clerk had vanished and the guard were alive, this would be right.",
+     "C": "Both were made to prepare for a lawsuit, so the painter must show a real need for each. He can show it for just one.",
+     "D": "The protection is not complete. It gives way for facts that the painter needs and cannot get in another way."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 26(b)(3)(A)(ii)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 26(b)(3)(A)–(B)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, Claude Haiku 5.5 and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer. Claude Haiku 5.5 stood in for GPT-6.2 Sol, which was refusing requests at the time."
+   }
+  },
+  {
+   "id": "ng-cp-ds-wiped-phones",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "discovery",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A sales manager wrote to her employer that she would sue it for unpaid commissions. The employer's lawyer told the company to keep all text messages about her pay. The company's technician forgot to turn off a setting that wiped messages from company phones after 30 days. The messages between her two supervisors were lost. They cannot be recovered, and no one else has copies.\n\nThe manager sued in federal court. The judge found that the technician's mistake had been careless and that the loss had hurt the manager's case. The manager asked the judge to tell the jury that it must presume the messages were bad for the employer.\n\nShould the judge give that instruction?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because the loss of the messages hurt the manager's case."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because the messages cannot be recovered or replaced."
+    },
+    {
+     "id": "C",
+     "text": "No, because the employer lost the messages by mistake."
+    },
+    {
+     "id": "D",
+     "text": "No, because the employer had no duty to keep the messages."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The harshest remedies for lost electronic messages need intent to deprive the other side of them, not carelessness.",
+    "trap": "The employer knew of the suit, broke its duty and hurt her case, so a strong remedy seems fair.",
+    "full": "Rule 37(e) applies when electronic information that should have been kept is lost because a party did not take reasonable steps, and it cannot be replaced. There are two levels. If the loss harms the other side, the judge may order measures no greater than necessary to cure the harm, such as letting her tell the jury about the loss. But a presumption that the messages were unfavorable, an instruction to that effect, a dismissal or a default judgment is allowed only if the party acted with the intent to deprive the other side of the information. The judge found only carelessness.",
+    "per_choice": {
+     "A": "This allows the judge to take steps that repair the harm. A presumption needs a finding that the company meant to keep the messages from her.",
+     "B": "This opens the way to some remedy. It is not enough for this one.",
+     "D": "It did have that duty once it knew that a suit was likely, and it had been told so. If she had never spoken of a suit, this could be right."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 37(e)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, Claude Haiku 5.5 and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer. Claude Haiku 5.5 stood in for GPT-6.2 Sol, which was refusing requests at the time."
+   }
+  },
+  {
+   "id": "ng-cp-erie-door-in-week-three",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "law_applied_by_federal_courts",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A cyclist was hit by a car in State A. One week before the second anniversary of the crash, she filed a complaint against the driver in federal court in State A, with jurisdiction based on diversity. Three weeks after filing, a process server went to the driver's apartment and left the summons and complaint with the driver's adult roommate, who lives there.\n\nState A allows two years for injury claims. Under State A law, a suit counts as begun, for this limit, only when the defendant is served. State A accepts service on an adult who lives in the defendant's home. The driver argues that the claim is too late.\n\nIs the cyclist's claim barred?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the complaint was filed before the two years ended."
+    },
+    {
+     "id": "B",
+     "text": "No, because the driver was served within 90 days after filing."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the papers were left with someone other than the driver."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the driver was served after the two years ended."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "In a diversity case, state law decides what stops the state's own time limit.",
+    "trap": "The federal rules say that a case begins with filing, so it seems natural that filing stops the clock.",
+    "full": "Rule 3 says that a federal civil action is commenced by filing a complaint. But in Walker v. Armco Steel the Supreme Court held that, in a diversity case, Rule 3 does not affect state statutes of limitations. It starts the timing for steps under the federal rules. It says nothing about when a state time limit stops. State A's rule that the clock stops only on service is part of its time limit, so it applies. The complaint was filed a week early, but service came two weeks after the two years had ended. The method of service was fine, but the claim is barred.",
+    "per_choice": {
+     "A": "This would be right for a claim under federal law, or if State A stopped the clock on filing. State A stops it only on service.",
+     "B": "That time limit decides whether the case is dismissed for slow service. It does not lengthen State A's two years.",
+     "C": "Leaving them at his home with an adult who lives there is good service. If they had been left with a visitor, service would have been bad."
+    },
+    "refs": [
+     {
+      "name": "Walker v. Armco Steel Corp., 446 U.S. 740 (1980)",
+      "url": "https://static.case.law/us/446/cases/0740-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 3",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 4(e)(2)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-erie-exam-order",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "law_applied_by_federal_courts",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A dancer sued a theater in federal court in State A, with jurisdiction based on diversity. She claimed that a fall from its stage had left her with a permanent back injury.\n\nA statute of State A says that no judge may order an injured person to have a medical examination, because it offends the right to control one's own body. The theater asked the federal judge to order a named doctor to examine the dancer's back. It gave her notice and showed good cause for the request. The dancer objected and relied on the state statute. Both sides agree that few people would choose a federal court because of this difference.\n\nShould the judge order the examination?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the state statute protects an important personal right."
+    },
+    {
+     "id": "B",
+     "text": "No, because the case is in federal court only because of diversity."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because a federal rule allows such an order."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the difference would not affect the choice of court."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "When a valid federal rule covers the point, a federal court follows it, whatever the state's rule says.",
+    "trap": "The state statute speaks of a right to control one's own body, which sounds like substantive law.",
+    "full": "Rule 35 lets a federal court order a physical examination when a person's condition is in controversy and there is good cause. In Sibbach v. Wilson the Supreme Court upheld it, although the state where that suit was filed did not allow such orders. The test is whether the rule really regulates procedure: how courts enforce rights, not what the rights are. So the state's ban gives way. A state limit on the amount of damages for pain would be different. No federal rule covers that, and how much a person may recover is part of the state's substantive law, as the Court explained in Gasperini. A federal court with diversity jurisdiction would have to apply it.",
+    "per_choice": {
+     "A": "How important the state thinks the right is does not decide it. A valid federal rule on the point applies if it really regulates procedure.",
+     "B": "In a diversity case, state law governs the claim itself, such as a limit on damages for pain. Federal rules still govern the procedure.",
+     "D": "That question matters only when no federal rule covers the point. Here one does, so the judge does not reach it."
+    },
+    "refs": [
+     {
+      "name": "Sibbach v. Wilson & Co., 312 U.S. 1 (1941)",
+      "url": "https://static.case.law/us/312/cases/0001-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 35(a)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Gasperini v. Center for Humanities, Inc., 518 U.S. 415 (1996)",
+      "url": "https://static.case.law/us/518/cases/0415-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-erie-four-caps",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "law_applied_by_federal_courts",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A hiker who lives in State A was hurt in State B when a rope snapped. She sued the rope's manufacturer in federal court in State A, with jurisdiction based on diversity. The jury found for her and set her damages at \\$900,000.\n\nThe states limit damages for injuries in different ways. State A's limit is \\$600,000. State B's limit is \\$250,000. State C, where the manufacturer has its headquarters, has a limit of \\$400,000. State D, where the rope was sold, has no limit. The courts of State A apply the law of the place of injury to accident cases. The courts of the other three states apply the law of the injured person's home.\n\nFor what amount should the court enter judgment?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$250,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$400,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$600,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$900,000"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Ask which state's law the courts of the forum state would pick, and pick the same.",
+    "trap": "It is easy to stop at “use the law of the state where the court sits” and apply State A's own limit.",
+    "full": "A limit on damages is a matter of substance, so a federal court with diversity jurisdiction must use state law. Which state's? In Klaxon v. Stentor the Supreme Court held that the federal court must follow the choice-of-law rules of the state in which it sits. The court sits in State A. State A's courts apply the law of the place of injury. The rope snapped in State B, so State B's limit of \\$250,000 applies. State A's own limit would apply only to injuries in State A, and what the other states' courts would do does not matter.",
+    "per_choice": {
+     "B": "This is the limit of the manufacturer's home state. No rule in the facts leads there.",
+     "C": "This is State A's own limit. State A's courts would not apply it to an injury in another state. They would if the rope had snapped in State A.",
+     "D": "This is what the law of the place of sale would give. If State A's courts looked to the place of sale, it would be right."
+    },
+    "refs": [
+     {
+      "name": "Klaxon Co. v. Stentor Electric Manufacturing Co., 313 U.S. 487 (1941)",
+      "url": "https://static.case.law/us/313/cases/0487-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-erie-second-try",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "law_applied_by_federal_courts",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A designer sued a printer in federal court in State A for breach of contract, with jurisdiction based on diversity. The court found that State A's two-year time limit had passed. It dismissed the case and wrote that the dismissal was \"with prejudice and on the merits.\"\n\nThe designer then filed the same claim against the printer in a court in State B, where the time limit is four years. Under State A law, a dismissal because of a time limit ends the case in State A but does not stop the plaintiff from suing in another state. The printer moved to dismiss the second suit because of the first judgment.\n\nShould the State B court dismiss the suit on that ground?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because State B's four years have not yet passed."
+    },
+    {
+     "id": "B",
+     "text": "No, because State A's courts would allow the second suit."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the first court ruled “on the merits.”"
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the parties and the claim are the same."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The effect of a federal diversity judgment is the effect that the state where that court sits would give its own.",
+    "trap": "The words “with prejudice and on the merits” seem to close the matter for good.",
+    "full": "In Semtek v. Lockheed Martin the Supreme Court held that federal common law decides the claim-preclusive effect of a judgment from a federal court with diversity jurisdiction. That law borrows the rule of the state in which the federal court sits. The first court sat in State A. State A lets a plaintiff whose claim ran out of time sue in another state. So the first judgment does not block the State B suit. Semtek also explains that the words “on the merits” in Rule 41(b) mean only that the plaintiff cannot return to the same federal court with the claim.",
+    "per_choice": {
+     "A": "This shows that the claim is in time in State B. It does not answer the printer's point, which is about the effect of the first judgment.",
+     "C": "Those words stop a second suit in the same federal court. They do not decide what effect the judgment has in other courts.",
+     "D": "This would be right if State A treated such a dismissal as final everywhere. State A does not."
+    },
+    "refs": [
+     {
+      "name": "Semtek International Inc. v. Lockheed Martin Corp., 531 U.S. 497 (2001)",
+      "url": "https://static.case.law/us/531/cases/0497-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 41(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-erie-too-much-money",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "law_applied_by_federal_courts",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A photographer won a verdict of \\$450,000 for lost slides in federal court in State A, with jurisdiction based on diversity. The museum that had lost the slides moved for a new trial because the award was too high.\n\nA State A statute tells courts to order a new trial if an award \"deviates materially\" from what would be reasonable. State A passed it to hold down awards. Federal courts have usually set aside an award only if it \"shocks the conscience,\" which is harder to show. The judge thinks that the award is much higher than those in similar cases but is not shocking. The museum has said that it will appeal if it loses the motion.\n\nWho should first decide whether the award is too high, and by which standard?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The trial judge, using the federal standard"
+    },
+    {
+     "id": "B",
+     "text": "The court of appeals, using the federal standard"
+    },
+    {
+     "id": "C",
+     "text": "The trial judge, using State A's standard"
+    },
+    {
+     "id": "D",
+     "text": "The court of appeals, using State A's standard"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "State law sets how much is too much, and the federal trial judge applies it.",
+    "trap": "New trials look like pure procedure, which would point to the federal standard.",
+    "full": "In Gasperini v. Center for Humanities the Supreme Court split the question in two. How large an award may be is substance: a state rule that holds down awards works much like a cap. If federal courts ignored it, awards for the same claim would differ between state and federal court. So the “deviates materially” standard applies. But who applies it is a federal matter. The trial judge heard the evidence, and the Seventh Amendment limits what appellate judges may do with a verdict. So the trial judge decides first, and the court of appeals looks only for abuse of discretion.",
+    "per_choice": {
+     "A": "The court is right but the standard is wrong. The federal standard would be used if the photographer's claim arose under federal law.",
+     "B": "Neither part fits. The trial judge saw the evidence, and State A's limit on awards is part of its law on damages.",
+     "D": "The standard is right but the court is wrong. The court of appeals only reviews the trial judge's ruling, for abuse of discretion."
+    },
+    "refs": [
+     {
+      "name": "Gasperini v. Center for Humanities, Inc., 518 U.S. 415 (1996)",
+      "url": "https://static.case.law/us/518/cases/0415-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-in-emptying-account",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "injunctions",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A supplier sued a toy company in federal court for \\$2 million owed under a contract. To secure the debt, the contract gave the supplier a lien on the company's molding machines.\n\nThe company is running out of money and has begun to pay its other creditors from its bank account. The supplier waited a month and then moved for a preliminary injunction to stop all payments from the account until the case is decided. It offered to post security and did not rely on any state-law remedy. The judge found that the supplier would almost surely win and that nothing would be left in the account to pay a judgment. A freeze would close the company, and the other creditors have done nothing wrong.\n\nWhat is the company's best argument against the injunction?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The supplier waited a month before it asked for the order."
+    },
+    {
+     "id": "B",
+     "text": "The other creditors have a right to be paid too."
+    },
+    {
+     "id": "C",
+     "text": "The supplier's lien does not cover the bank account."
+    },
+    {
+     "id": "D",
+     "text": "The order would force the company to close."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Before judgment, a federal court may not freeze money in which the plaintiff has no special right.",
+    "trap": "The supplier will almost surely win and the money will be gone, which is exactly what an injunction seems to be for.",
+    "full": "In Grupo Mexicano de Desarrollo v. Alliance Bond Fund the Supreme Court held that a federal court may not issue a preliminary injunction that stops a defendant from disposing of its assets while a claim for money damages is pending, when the plaintiff has no lien or equitable interest in those assets. Courts of equity did not traditionally give this help to a creditor who had not yet won a judgment. That is a limit on power, so it beats arguments that only go into the usual balance described in Winter. The lien covers the machines and not the account. An order to stop the sale of the machines would be possible. For the account, the supplier could look to state remedies under Rule 64.",
+    "per_choice": {
+     "A": "A delay can suggest that the harm is not urgent, but a month is short, and the judge has found that the account will soon be empty.",
+     "B": "The interests of other people count in the balance. A judge could weigh them against the supplier. The lack of a lien ends the matter without any weighing.",
+     "D": "Hardship to the company also counts in the balance, but it does not take away the court's power to give the order."
+    },
+    "refs": [
+     {
+      "name": "Grupo Mexicano de Desarrollo, S.A. v. Alliance Bond Fund, Inc., 527 U.S. 308 (1999)",
+      "url": "https://static.case.law/us/527/cases/0308-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Winter v. Natural Resources Defense Council, Inc., 555 U.S. 7 (2008)",
+      "url": "https://static.case.law/us/555/cases/0007-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-in-october-launch",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "injunctions",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A maker of running shoes learned that a former designer had taken the secret formula for its foam to a rival. It sued the rival in federal court. In March it moved for a preliminary injunction to stop the rival from selling shoes that use the formula.\n\nAt the hearing the judge found that the shoe maker would very likely win and that sales by the rival would do harm that money could not repair. The rival proved that its shoes could not be ready for sale before October and that it would not share the formula with others before then. The trial is set for June, and the judge will decide the case that month. The shoe maker offered to post security.\n\nShould the judge issue the preliminary injunction?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because the shoe maker will very likely win at trial."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because sales by the rival would do harm that money cannot repair."
+    },
+    {
+     "id": "C",
+     "text": "No, because money could make up for the shoe maker's loss."
+    },
+    {
+     "id": "D",
+     "text": "No, because the shoes will not be sold before the case is decided."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The harm must be likely to happen before the final decision, because the order exists only to bridge that time.",
+    "trap": "The case is strong and the harm is of the worst kind, which are the two points that people check first.",
+    "full": "In Winter v. Natural Resources Defense Council the Supreme Court listed what a party must show for a preliminary injunction: that it is likely to succeed, that it is likely to suffer irreparable harm without preliminary relief, that the balance of hardships favors it, and that the order is in the public interest. A mere possibility of harm is not enough. The shoe maker's harm would come only from sales or from a leak of the formula. Neither can happen before October, and the case will be decided in June. If the shoe maker wins, a permanent injunction can stop the sales in time.",
+    "per_choice": {
+     "A": "A strong case is needed but is not enough. With a launch in April, this together with the harm would support the order.",
+     "B": "The kind of harm is right, but its time is wrong. The harm must be likely to come before the court can decide the case.",
+     "C": "The judge found the opposite. If the loss were only a known number of sales, this would be the right reason."
+    },
+    "refs": [
+     {
+      "name": "Winter v. Natural Resources Defense Council, Inc., 555 U.S. 7 (2008)",
+      "url": "https://static.case.law/us/555/cases/0007-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-in-unexplained-silence",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "injunctions",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A painter learned on a Friday night that the new owner of a building would paint over her mural on Saturday at dawn. She filed a complaint in federal court with a sworn statement. It said when the work would start and that the mural could not be restored. She asked for an order that would stop the owner at once.\n\nThe judge was reached at home. The painter's lawyer had the owner's phone number and email address. He told the judge nothing about whether he had tried to reach the owner or why he had not. The painter offered to post any security that the judge might set.\n\nShould the judge issue the order that night?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because the mural would be lost before the owner could be heard."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because the painter offered security and swore to the facts."
+    },
+    {
+     "id": "C",
+     "text": "No, because the lawyer did not explain why the owner had not been told."
+    },
+    {
+     "id": "D",
+     "text": "No, because the owner had no chance to be heard."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "An order without notice needs two things: sworn facts that show immediate harm, and the lawyer's written word on what was done about notice.",
+    "trap": "The danger is real and immediate, and it is sworn to, so the hardest part seems to be done.",
+    "full": "Rule 65(b)(1) lets a court issue a temporary restraining order without notice only if two things are true. First, specific facts in an affidavit or verified complaint clearly show immediate and irreparable injury before the other side can be heard. The painter's sworn statement does this. Second, the lawyer certifies in writing any efforts made to give notice and the reasons why it should not be required. The lawyer gave none, although he could have called or written. The rule guards against orders made in secret for no good reason, so the judge should not issue the order until the lawyer does this.",
+    "per_choice": {
+     "A": "This is the first thing that is needed, and it is shown under oath. A written statement about notice is needed as well.",
+     "B": "Both are needed for such an order. They do not replace the lawyer's statement about notice.",
+     "D": "An order for a short time can be given without hearing the other side. If the lawyer had explained in writing that he had called and got no answer, the judge could have acted."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 65(b)(1)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 65(c)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, Claude Haiku 5.5 and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer. Claude Haiku 5.5 stood in for GPT-6.2 Sol, which was refusing requests at the time."
+   }
+  },
+  {
+   "id": "ng-cp-jn-last-two-claims",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "joinder",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A landowner, a citizen of State A, sued a builder, a citizen of State B, in federal court. She claimed \\$200,000 under state law because a retaining wall had failed. The builder filed a proper third-party complaint against the company that had supplied the concrete. The company is a citizen of State A.\n\nWith the judge's permission, the landowner then amended her complaint to add a claim of her own against the concrete company. She seeks \\$90,000 under state law because its concrete was weak. The concrete company has moved to dismiss her new claim for lack of subject-matter jurisdiction.\n\nShould the court grant the motion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because she is the plaintiff in the case."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because she did not make the claim in her first complaint."
+    },
+    {
+     "id": "C",
+     "text": "No, because all of the claims are about the same wall."
+    },
+    {
+     "id": "D",
+     "text": "No, because the builder had already brought the company into the case."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "In a diversity case, a plaintiff may not use supplemental jurisdiction to sue a third-party defendant from her own state.",
+    "trap": "The claims all come from one wall, and the company is already in the case.",
+    "full": "The landowner and the concrete company are both citizens of State A, so her claim has no basis of its own for federal jurisdiction. It arises from the same wall, so 28 U.S.C. § 1367(a) would cover it. But § 1367(b) takes some claims away when the case rests on diversity alone. It bars claims by plaintiffs against persons made parties under Rule 14, if diversity would be missing. The Supreme Court had reached the same result in Owen Equipment v. Kroger. She chose the federal court and may not get around its limits in this way. A claim by the concrete company against her would be different. Rule 14(a)(2)(D) allows it, and the company is not a plaintiff.",
+    "per_choice": {
+     "B": "A plaintiff may add a claim later with permission. If the concrete company were a citizen of State C, her late claim could be heard.",
+     "C": "That is the test for supplemental jurisdiction in general. In a case based only on diversity, the statute takes it away for claims by a plaintiff like this one.",
+     "D": "That is just the situation in which the statute limits a plaintiff. The builder may keep the company in the case, but she may not use this to sue it."
+    },
+    "refs": [
+     {
+      "name": "28 U.S.C. § 1367(b)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap85-sec1367.htm",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Owen Equipment & Erection Co. v. Kroger, 437 U.S. 365 (1978)",
+      "url": "https://static.case.law/us/437/cases/0365-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 14(a)(2)(D)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "28 U.S.C. § 1367(a)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap85-sec1367.htm",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-jn-missing-maker",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "joinder",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A homeowner, a citizen of State A, sued an installer, a citizen of State B, in federal court. She claimed \\$300,000 because a heater that he had put in started a fire. The installer blamed the heater's maker, a citizen of State A.\n\nUnder state law, each person whose fault helped cause a loss is liable to the injured person for all of it, and may then seek a share from the others. The installer moved to dismiss the case because the maker had not been joined and could not be joined as a defendant without ending diversity.\n\nShould the court dismiss the case?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the homeowner can recover her whole loss from the installer."
+    },
+    {
+     "id": "B",
+     "text": "No, because the homeowner can add the maker without losing federal jurisdiction."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because adding the maker as a defendant would end diversity."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the maker may be the one more at fault."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Ask first whether the absent person is required at all; someone who shares the blame is not.",
+    "trap": "It is true that the maker cannot be added, and that sounds like the end of the case.",
+    "full": "Rule 19 has two steps. First, is the absent person required? Only if so, and only if joining is not possible, does the court ask whether the case can go on. In Temple v. Synthes the Supreme Court held that it is not necessary for all joint tortfeasors (people who together caused one harm) to be sued in one case. Under this state's law the installer owes the whole loss, so the court can give the homeowner full relief without the maker. The installer can bring the maker in as a third-party defendant and ask for a share.",
+    "per_choice": {
+     "B": "She cannot. A plaintiff's claim against a new defendant from her own state would end diversity. If the maker were from State C, she could add it.",
+     "C": "This matters only if the maker is a required party. If the two jointly owned something that the suit would divide, it could be.",
+     "D": "The installer can raise this in his defense and can seek a share from the maker. It does not make the maker's presence necessary."
+    },
+    "refs": [
+     {
+      "name": "Temple v. Synthes Corp., 498 U.S. 5 (1990)",
+      "url": "https://static.case.law/us/498/cases/0005-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 19(a)(1)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 14(a)(1)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, Claude Haiku 5.5 and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer. Claude Haiku 5.5 stood in for GPT-6.2 Sol, which was refusing requests at the time."
+   }
+  },
+  {
+   "id": "ng-cp-jn-second-suit",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "joinder",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A motorist and a trucker collided on a highway. The motorist sued the trucker in federal court for her injuries. The trucker answered and denied fault. He had a broken arm from the same collision, but neither his answer nor any later paper said so. The jury found that the trucker had not been careless, and judgment was entered for him.\n\nSix months later the trucker sued the motorist in federal court for his broken arm. The time limit for his claim had not run out. The motorist moved to dismiss.\n\nShould the court dismiss the trucker's suit?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because he won the first suit."
+    },
+    {
+     "id": "B",
+     "text": "No, because his injury was never mentioned in the first suit."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the jury in the first suit decided who had caused the collision."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because his injury came from the same collision as the first suit."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "A defendant with a claim from the same event must raise it in the first suit or lose it.",
+    "trap": "He won the first case, and no court has ever looked at his broken arm.",
+    "full": "Rule 13(a) makes a counterclaim compulsory if it arises out of the transaction or occurrence that is the subject of the other side's claim and does not need parties whom the court cannot reach. The trucker's broken arm came from the same collision, and he had the claim when he served his answer. The Supreme Court has said that a counterclaim which is compulsory but is not brought is thereafter barred (Baker v. Gold Seal Liquors). It makes no difference that he won or that his time limit is still open. An exception exists for a claim that was already pending in another suit.",
+    "per_choice": {
+     "A": "Winning as a defendant does not save a claim that he had to raise in that suit.",
+     "B": "That is the problem, not the cure. If his claim had come from some other event, he could have kept it for later.",
+     "C": "The jury decided only that he was not careless. That helps him. If it had found that his carelessness alone caused the crash, this would be a good reason."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 13(a)(1)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Baker v. Gold Seal Liquors, Inc., 417 U.S. 467 (1974)",
+      "url": "https://static.case.law/us/417/cases/0467-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 13(a)(2)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, Claude Haiku 5.5 and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer. Claude Haiku 5.5 stood in for GPT-6.2 Sol, which was refusing requests at the time."
+   }
+  },
+  {
+   "id": "ng-cp-jn-two-strangers",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "joinder",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A dog groomer, a citizen of State A, filed one complaint in federal court against two defendants from State B. She claims \\$100,000 from her former landlord, who locked her out of her shop in January. She also claims \\$90,000 from a dealer who sold her a grooming van with a cracked engine in August. The landlord and the dealer do not know each other. Both claims rest on state law.\n\nThe dealer moved to dismiss the entire action because the two claims do not belong in one case. The time limits for both claims will soon run out.\n\nWhat should the court do?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Dismiss the action against the dealer and the landlord"
+    },
+    {
+     "id": "B",
+     "text": "Separate the claim against the dealer and let both claims go on"
+    },
+    {
+     "id": "C",
+     "text": "Keep both claims together because the court has jurisdiction over each"
+    },
+    {
+     "id": "D",
+     "text": "Order the groomer to choose which of the two to sue"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Two defendants may be joined only if the claims share the same events, and the cure for a mistake is to separate them.",
+    "trap": "Each claim has its own federal jurisdiction, so it seems that nothing is wrong.",
+    "full": "Under Rule 20(a)(2), defendants may be joined in one action if the claims against them arise out of the same transaction, occurrence, or series of them, and share a question of law or fact. A lockout in January and a van sale in August by a stranger do not. Rule 18 lets a plaintiff add unrelated claims against one defendant, but it does not help her to join a second defendant. Under Rule 21, misjoinder is not a ground for dismissing an action. The court may drop a party or sever a claim. Severing keeps both claims alive, which matters because the time limits are close.",
+    "per_choice": {
+     "A": "Joining the wrong parties is not a ground for ending the action. Dismissal could cost her both claims.",
+     "C": "Jurisdiction and joinder are separate tests. If both men had taken part in the lockout, she could have sued them together.",
+     "D": "She may sue both. She only has to do it in separate actions."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 20(a)(2)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 21",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 18(a)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, Claude Haiku 5.5 and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer. Claude Haiku 5.5 stood in for GPT-6.2 Sol, which was refusing requests at the time."
+   }
+  },
+  {
+   "id": "ng-cp-ju-change-of-mind",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "jury_trials",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A landlord sued a restaurant in federal court for \\$400,000 in damages for breach of a lease. The landlord's complaint included a demand for a jury trial on all issues. The restaurant's answer did not mention a jury.\n\nOne week before trial, the landlord filed a paper that said, \"The plaintiff withdraws its demand for a jury.\" The restaurant wrote to the judge that it still wanted a jury. The landlord replied that the restaurant had never made a demand and that its time to do so had ended long ago.\n\nShould the judge try the case without a jury?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because the landlord has withdrawn the only demand."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because the restaurant did not make its own demand in time."
+    },
+    {
+     "id": "C",
+     "text": "No, because the landlord made the change too close to the trial."
+    },
+    {
+     "id": "D",
+     "text": "No, because the restaurant has not agreed to the change."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Once one side has properly asked for a jury, both sides must agree before the request can be taken back.",
+    "trap": "The landlord made the only demand, so it seems to be the landlord's to give up.",
+    "full": "A party gives up a jury trial if no proper demand is served in time (Rule 38). But a demand by one party protects the other as well. Rule 38(d) says that a proper demand may be withdrawn only if the parties consent. The restaurant saw a demand for a jury on all issues in the complaint and had no reason to make another. It has told the judge that it wants a jury. So the withdrawal has no effect, and the claim for damages, which is a legal claim, goes to a jury. Rule 39(a) also allows a trial without a jury if both sides agree to it or if there is no right to a jury on an issue.",
+    "per_choice": {
+     "A": "One party cannot do this alone. If neither side had ever made a demand, there would be no jury.",
+     "B": "It did not need to. It could rely on the landlord's demand, which covered all of the issues.",
+     "C": "The date is not what matters. If the restaurant had agreed, even a change on the day of trial would do."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 38(d)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 38(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-ju-demand-date",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "jury_trials",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A carpenter sued a developer in federal court for \\$90,000 in damages for work on a roof. The developer served an answer on May 3. It denied the claim. It also contained a counterclaim for \\$80,000 in damages, because the carpenter's truck had destroyed the developer's crane at a different site a year before. There is diversity.\n\nThe carpenter served her answer to the counterclaim on May 24. On June 4 she served and filed a demand for a jury trial on the roof claim and the crane claim. No one had asked for a jury before. The developer objected that the demand was too late. Assume that no deadline fell on a weekend or holiday.\n\nOn which claims does the carpenter have a right to a jury?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The roof claim only"
+    },
+    {
+     "id": "B",
+     "text": "The crane claim only"
+    },
+    {
+     "id": "C",
+     "text": "Both of the claims"
+    },
+    {
+     "id": "D",
+     "text": "Neither of the claims"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The 14 days are counted for each issue, from the last pleading that deals with that issue.",
+    "trap": "There was one demand on one day, so it seems that it must be on time for everything or for nothing.",
+    "full": "Under Rule 38(b), a party who wants a jury must serve a written demand no later than 14 days after the last pleading directed to the issue is served. The words “directed to the issue” matter here. The last pleading about the roof was the developer's answer on May 3, so that time ended on May 17. The last pleading about the crane was the carpenter's answer to the counterclaim on May 24, so that time ended on June 7. Her demand of June 4 is in time for the crane only. The judge may still order a jury for the roof claim on motion under Rule 39(b), but she has no right to one.",
+    "per_choice": {
+     "A": "The last pleading about the roof was the answer of May 3, so the time for that claim ended on May 17.",
+     "C": "This would be right if both claims had turned on the same facts, because her answer of May 24 would then have dealt with those facts too.",
+     "D": "This would be right if she had waited until June 8. The time for the crane claim ended on June 7."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 38(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 39(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 6(a)(1)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-mo-missing-link",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "motions",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A fish farmer sued a paint factory in federal court. His complaint said that waste from the factory had killed his fish. Discovery has closed. He has shown that the factory put waste into the river and that his fish died that week. He has no expert or other evidence that the waste can harm fish or that it reached his ponds, and he will carry the burden of proof on this at trial.\n\nThe factory moved for summary judgment. It offered no evidence of its own about why the fish had died. It pointed to the farmer's answers in discovery and said that they showed no proof of cause. The farmer answered by pointing to his complaint.\n\nShould the court grant the motion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the factory has not shown that something else killed the fish."
+    },
+    {
+     "id": "B",
+     "text": "No, because the complaint says that the waste killed the fish."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the farmer has no evidence of what killed the fish."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the farmer's complaint did not say how the waste killed the fish."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The party without the burden of proof may win by pointing to a hole in the other side's evidence.",
+    "trap": "The factory moved for judgment but brought no proof, so it seems not to have done its part.",
+    "full": "In Celotex v. Catrett the Supreme Court held that a party who will not carry the burden of proof at trial need not disprove the other side's case. It may point out that there is an absence of evidence on a needed element. Rule 56(c)(1)(B) says the same. The other side must then show evidence from which a jury could find for him. The farmer must prove that the waste killed his fish. He has only the timing and the words of his complaint, which are not evidence. Discovery has closed, and he did not ask for more time. So the court should grant the motion.",
+    "per_choice": {
+     "A": "The factory need not prove this, because the burden of proof is not its own. If it had to prove an affirmative defense, it would need evidence.",
+     "B": "A complaint is not evidence. If he had filed an expert's sworn statement that said this, the motion would fail.",
+     "D": "This is about the wording of the complaint, which a motion to dismiss tests. At this stage the question is what evidence there is."
+    },
+    "refs": [
+     {
+      "name": "Celotex Corp. v. Catrett, 477 U.S. 317 (1986)",
+      "url": "https://static.case.law/us/477/cases/0317-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 56(c)(1)(B)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-mo-needs-depositions",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "motions",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An inventor sued a toy company in federal court. She claimed that it had used an idea that she had shown it in secret. Discovery is open for eight more months. Two months into it, the company moved for summary judgment. Its two designers swore that they had never heard of her idea.\n\nThe inventor had no evidence that they had. She filed a sworn statement. It said that the company had not yet turned over the designers' emails, which she had asked for, and that she had set dates for the designers' depositions in the coming month. It explained what she expected to learn and why it would bear on the motion. She asked the judge to wait.\n\nShould the judge grant summary judgment now?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the time for discovery has not ended."
+    },
+    {
+     "id": "B",
+     "text": "No, because the inventor has shown what she still needs and why."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the inventor has no evidence against the designers."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the designers' statements were made under oath."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "A party who cannot yet answer the motion must say under oath what she needs and why; then the court may wait.",
+    "trap": "On the papers before the judge, all of the evidence is on one side.",
+    "full": "Summary judgment is proper when there is no genuine dispute about a material fact. A defendant may ask for it at any time until 30 days after discovery closes (Rule 56(b)), so the motion was not too early in itself. But Rule 56(d) protects a party who shows by affidavit or declaration that, for specified reasons, she cannot yet present facts essential to her opposition. The court may then put off or deny the motion or allow time for discovery. The inventor named the emails and the depositions, said what she expected to learn, and had been working to get them. It would be wrong to rule against her now.",
+    "per_choice": {
+     "A": "A party may move for summary judgment before discovery ends. If she had pointed only to the calendar, the judge could have ruled at once.",
+     "C": "This would be right if she had asked for nothing, or if discovery had been open to her and she had not used it.",
+     "D": "Sworn statements support a motion. They do not close off a fair chance to test them."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 56(d)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 56(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-mo-three-defenses",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "motions",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A baker sued a restaurant owner in federal court. The owner made no motion. She served an answer on time. It denied the baker's claim and said that the court lacked personal jurisdiction over her.\n\nTwelve days later, before anything else had happened in the case, she served an amended answer without asking for leave. It repeated the first defense and added two new ones: that venue was improper and that the complaint did not state a claim. She had known all of the facts behind them from the start. The baker asked the court to strike the new defenses because they had been raised too late.\n\nWhich of her defenses may the owner still use?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Personal jurisdiction only"
+    },
+    {
+     "id": "B",
+     "text": "Failure to state a claim only"
+    },
+    {
+     "id": "C",
+     "text": "Personal jurisdiction, venue and failure to state a claim"
+    },
+    {
+     "id": "D",
+     "text": "Personal jurisdiction and failure to state a claim, but not venue"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "A defense that was left out of the answer is saved if it is added in the one amendment that needs no leave.",
+    "trap": "Venue is famous for being lost if it is not raised at the first chance.",
+    "full": "Rule 12(h)(1) says when personal jurisdiction, venue, process and service of process are waived. A party who makes no Rule 12 motion keeps them by including them in the answer or in an amendment allowed by Rule 15(a)(1) as a matter of course. An answer to which no reply is needed may be amended once without leave within 21 days after it is served. The owner did so after 12 days. So venue is saved, and personal jurisdiction was in the first answer. Failure to state a claim lasts much longer: under Rule 12(h)(2) it may be raised even at trial.",
+    "per_choice": {
+     "A": "This would follow if an amendment could not add defenses that the first answer had left out. One made without leave in the first 21 days can.",
+     "B": "This would be right if she had first made a motion that left out the other two.",
+     "D": "This would be right if the amended answer had come 30 days after the first one, because she would then have needed leave."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 12(h)(1)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 12(h)(1)(B)(ii)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 15(a)(1)(A)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 12(h)(2)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-pj-across-the-river",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "personal_jurisdiction",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A hotel owner sued two defendants in federal court in State A because a hotel balcony had collapsed: a builder from State A and a surveyor. The builder filed a timely third-party complaint against an ironworker who had made the balcony's brackets.\n\nThe surveyor and the ironworker both live and work in State B, 40 miles from the courthouse. Both were handed their papers at their workplaces. Each did his work for the builder in State B and has never done anything in State A. State A's long-arm statute does not reach either of them. Each has asked the court to dismiss the claim against him for lack of personal jurisdiction.\n\nWhose request should the court grant?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The ironworker's only"
+    },
+    {
+     "id": "B",
+     "text": "The surveyor's only"
+    },
+    {
+     "id": "C",
+     "text": "Both requests"
+    },
+    {
+     "id": "D",
+     "text": "Neither request"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "An added third-party defendant can be reached within 100 miles of the courthouse; an original defendant cannot be reached in this way.",
+    "trap": "The two men live in the same place and did the same kind of thing, so it seems that they must be treated alike.",
+    "full": "A federal court normally reaches only as far as the courts of its state do. State A's long-arm statute does not reach the surveyor, an original defendant, so the claim against him must be dismissed. Rule 4(k)(1)(B) makes an exception for a party who is joined under Rule 14 (a third-party defendant) or Rule 19 (a required party). Such a person can be reached if he is served within a judicial district of the United States and not more than 100 miles from where the summons was issued. The builder joined the ironworker under Rule 14, and he was served 40 miles away.",
+    "per_choice": {
+     "A": "He was brought in by a third-party complaint and was served 40 miles from the courthouse. A special rule reaches him. If he had been served 140 miles away, his request would succeed.",
+     "C": "The two men have the same links with State A, but they came into the case in different ways.",
+     "D": "This would be right if the builder, not the hotel owner, had brought the surveyor in."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 4(k)(1)(B)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 14(a)(1)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-pj-held-sailboat",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "personal_jurisdiction",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A man from State A stored his sailboat at a small marina in State B. The marina's owner lives and works in State B and has never been to State A. When the man came to collect the boat, she refused to hand it over and made up a storage debt. He told her that he needed the boat for his charter business in State A and would lose \\$90,000 there if he did not get it back. She answered that this was his problem.\n\nThe man lost the season's income. He sued her in federal court in State A for keeping the boat, and she was served in State B. State A's long-arm statute reaches as far as the Constitution allows. She has moved to dismiss for lack of personal jurisdiction.\n\nShould the court grant the motion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because she has never set foot in State A."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because her only link to State A is the man himself."
+    },
+    {
+     "id": "C",
+     "text": "No, because she knew that he would lose money in State A."
+    },
+    {
+     "id": "D",
+     "text": "No, because she kept the boat on purpose and not by mistake."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The defendant's own acts must connect her with the state. The plaintiff's home there is not a connection of hers.",
+    "trap": "She acted on purpose and knew exactly where he would lose the money.",
+    "full": "In Walden v. Fiore the Supreme Court held that the plaintiff cannot be the only link between the defendant and the forum. What counts is what the defendant did with or in the forum state. The owner held the boat and made up the debt in State B. State A comes in only because the man lives there and lost his income there. That she knew this does not change it. Calder v. Jones is different, because there the defendants aimed a false story at readers in the forum. If the owner had called the man's customers at their homes in State A and lied to them, a claim about those calls could be heard there, although she had never been to the state.",
+    "per_choice": {
+     "A": "A person need not have been in the state. If she had telephoned his customers there and lied to them about the boat, she could be sued there over the calls.",
+     "C": "Knowing where the plaintiff will feel the harm is not enough. The defendant's own acts must connect her with the state.",
+     "D": "An intentional wrong must still be aimed at the forum state. Everything that she did was done in State B."
+    },
+    "refs": [
+     {
+      "name": "Walden v. Fiore, 571 U.S. 277 (2014)",
+      "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep571/usrep571277/usrep571277.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Calder v. Jones, 465 U.S. 783 (1984)",
+      "url": "https://static.case.law/us/465/cases/0783-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-pj-president-on-holiday",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "personal_jurisdiction",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A winery and a bottle maker made a \\$200,000 contract. The winery is a citizen of State A only. The bottle maker is a corporation formed and based in State B. The contract was signed in State B, and the bottles were to be made and handed over there. The bottle maker has never done business in State A.\n\nThe bottle maker failed to deliver. The winery sued it in federal court in State A. While the bottle maker's president was on a fishing holiday in State A, a process server handed her the summons and complaint for the company. The bottle maker has filed a prompt motion to dismiss.\n\nWhich defense gives the bottle maker the best ground for dismissal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Lack of subject-matter jurisdiction"
+    },
+    {
+     "id": "B",
+     "text": "Failure to state a claim"
+    },
+    {
+     "id": "C",
+     "text": "Lack of personal jurisdiction"
+    },
+    {
+     "id": "D",
+     "text": "Insufficient service of process"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The way the papers were delivered was fine, but the state had no power over the company.",
+    "trap": "A person who is handed papers inside the state can be sued there, so it seems that a company can be reached through its president.",
+    "full": "Service and power are two separate tests. Rule 4(h)(1) allows service on a corporation by delivery to an officer, so the method was good. But the Supreme Court held in James-Dickinson Farm Mortgage v. Harry that a court does not gain jurisdiction over an outside corporation merely by serving an officer who is in the state for a time. The company must have chosen contacts with State A that relate to the claim, or be at home there. The contract was made and to be performed in State B, and the company is based there.",
+    "per_choice": {
+     "A": "The parties are citizens of different states, and \\$200,000 is at stake. If the winery were also based in State B, this defense would work.",
+     "B": "A signed contract and a failure to deliver are enough for a claim. Where the defendant can be sued is another question.",
+     "D": "Handing the papers to an officer is a proper way to serve a corporation. If they had been left with the president's fishing guide, this defense would work."
+    },
+    "refs": [
+     {
+      "name": "James-Dickinson Farm Mortgage Co. v. Harry, 273 U.S. 119 (1927)",
+      "url": "https://static.case.law/us/273/cases/0119-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 4(h)(1)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Daimler AG v. Bauman, 571 U.S. 117 (2014)",
+      "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep571/usrep571117/usrep571117.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-pj-returned-letter",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "personal_jurisdiction",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A city towed a food truck that had been left on a public street. Under a state statute, the city could sell the truck unless the owner paid the towing fee within 60 days. The city sent one certified letter to the owner at her correct home address. The post office returned the letter to the city marked \"unclaimed.\" The city then printed a notice in a local newspaper and sold the truck at auction.\n\nThe owner had been away for work and did not learn of the sale until later. She sued the city in federal court. She claimed that the sale had violated her right to due process because she was not given adequate notice.\n\nWas the notice constitutionally adequate?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the city learned that its letter had not reached her."
+    },
+    {
+     "id": "B",
+     "text": "No, because the owner did not in fact know about the sale."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the city wrote to her at her correct address."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the city also published a notice."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The state must act like someone who really wants to tell the owner, so a returned letter calls for another reasonable try.",
+    "trap": "The city did use the right address and a careful form of mail, which is usually enough.",
+    "full": "Notice must be reasonably calculated, under all the circumstances, to inform the interested person (Mullane). In Jones v. Flowers the Supreme Court held that when a mailed notice of a sale comes back unclaimed, the state must take additional reasonable steps if it is practicable to do so. Regular mail or a note on her door would have been easy. A newspaper notice was not a real try at reaching someone whose address the city had. So the notice fell short because of what the city knew, not because she never heard of the sale.",
+    "per_choice": {
+     "B": "Due process does not require that the owner actually learn of the sale. If the letter had been signed for at her home and she never opened it, the notice would have been good.",
+     "C": "That would be enough if nothing had come back. Once the letter was returned, the city knew that its first try had failed.",
+     "D": "Publication is a fallback for owners whose address cannot be found. The city knew where she lived."
+    },
+    "refs": [
+     {
+      "name": "Jones v. Flowers, 547 U.S. 220 (2006)",
+      "url": "https://static.case.law/us/547/cases/0220-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Mullane v. Central Hanover Bank & Trust Co., 339 U.S. 306 (1950)",
+      "url": "https://static.case.law/us/339/cases/0306-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-pj-secondhand-saw",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "personal_jurisdiction",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A woman who lives in State A bought a used table saw at a yard sale in State B. She took it home to State A. The blade guard broke there, and she lost a finger. She sued the manufacturer in federal court in State A for a design defect.\n\nThe manufacturer was formed in State C and is based there. It first sold this particular saw to a shop in State B. For years it has advertised the same model in State A, sold it through many stores there and kept repair centers for it there. State A's long-arm statute reaches as far as the Constitution allows. The manufacturer moved to dismiss for lack of personal jurisdiction.\n\nShould the court grant the motion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the manufacturer is present in State A all year round."
+    },
+    {
+     "id": "B",
+     "text": "No, because the manufacturer sells and services that model in State A."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the manufacturer sold this saw in State B."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the woman bought the saw second-hand from a stranger in State B."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The company worked to sell this very product in the forum, and the forum resident was hurt there by it.",
+    "trap": "The particular saw reached the state through the buyer, not through the company, and that looks like a missing link.",
+    "full": "Specific jurisdiction needs contacts that the defendant chose to make with the forum, and a claim that arises out of or relates to them. In Ford Motor v. Montana Eighth Judicial District Court (2021) the Supreme Court found this met where a company had systematically served a market in the state for the same product that hurt a resident there, even though that very item was first sold elsewhere. The saw maker advertises, sells and repairs the same model in State A, and the injury happened there. It is not at home in State A, but it does not have to be for this claim.",
+    "per_choice": {
+     "A": "Steady business in a state does not make a company at home there, which is what jurisdiction over any and all claims would need. If State A held its headquarters, this would work.",
+     "C": "The first sale need not be in the forum if the company serves the forum's market for the same product. If it had never sold that model in State A, this would be a strong point.",
+     "D": "This would matter if the woman's own purchase were the only link with State A. The company built its own market for the saw there."
+    },
+    "refs": [
+     {
+      "name": "Ford Motor Co. v. Montana Eighth Judicial District Court, 592 U.S. 351 (2021)",
+      "url": "https://www.supremecourt.gov/opinions/20pdf/19-368_febh.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Daimler AG v. Bauman, 571 U.S. 117 (2014)",
+      "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep571/usrep571117/usrep571117.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-pj-silent-homeowner",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "personal_jurisdiction",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A contractor sued a homeowner in federal court for an unpaid bill. On March 1 the contractor's lawyer mailed her a copy of the complaint, a request to waive service of the summons, two copies of the waiver form and a stamped return envelope.\n\nThe homeowner lives two streets from the courthouse. She read everything and threw it away, because she did not want to make things easy for the contractor. She told a neighbor about the suit. She has not answered or done anything else, and the lawyer took no other steps to serve her.\n\nOn May 20 the contractor asked the clerk to enter her default. He did not tell her about the request.\n\nShould the clerk enter it?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because she has not been served with a summons."
+    },
+    {
+     "id": "B",
+     "text": "No, because she was not told about the request for a default."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because she had no good reason to refuse to sign the waiver."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because she has known about the suit since March."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Refusing to waive service costs money, but the case against her does not start until she is served.",
+    "trap": "She knew all about the suit and refused for a bad reason, so it feels as if she should lose.",
+    "full": "Under Rule 4(d)(2), a defendant in the United States who fails without good cause to return the waiver must pay the costs of formal service and of any motion needed to collect them. That is the whole penalty. The homeowner has not been served and has not waived service. As the Supreme Court said in Murphy Bros. v. Michetti, a person must act as a party only upon service. So her time to answer has not begun, and there is no default. The contractor must now have her served and may ask for those costs. A defendant who had returned the waiver would be in a different position. Under Rule 4(d)(3) she would have had 60 days from March 1 to answer.",
+    "per_choice": {
+     "B": "A clerk may enter a default without notice when a party who was served does nothing. If she had been served in March, this reason would fail.",
+     "C": "That makes her pay the cost of formal service. It does not turn the mailed papers into service.",
+     "D": "Knowing about a suit does not start the time to answer. Service or a signed waiver does. If she had signed and returned the form, she would be in default."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 4(d)(3)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 4(d)(2)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Murphy Bros. v. Michetti Pipe Stringing, Inc., 526 U.S. 344 (1999)",
+      "url": "https://static.case.law/us/526/cases/0344-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-pl-fine-after-settling",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "pleadings",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A software company sued a former employee in federal court. Its complaint said that she had copied a customer list. The company's lawyer had no evidence for this and knew it. The employee's lawyer complained about the claim in a letter but filed no motion.\n\nThe parties settled, and all claims were dismissed by agreement. A week later the judge, who had been troubled by the claim, ordered the company's lawyer to explain why he had not broken his duty to have support for the facts in the complaint. The lawyer responded in writing and admitted that he had none. The judge fined him \\$5,000, payable to the court.\n\nWas the fine proper?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the judge's order came after the settlement."
+    },
+    {
+     "id": "B",
+     "text": "No, because the lawyer did not get 21 days to withdraw the claim."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the lawyer had a chance to explain himself first."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the lawyer knew that he had no evidence."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "A judge who acts alone must order the explanation before the parties settle if the penalty is to be money.",
+    "trap": "The lawyer clearly broke the rule and was heard, so the penalty looks fair.",
+    "full": "Under Rule 11, a lawyer who signs a complaint certifies that its facts have or are likely to have evidence behind them. This lawyer broke that duty. A judge may act without a motion by ordering the lawyer to show cause (to explain why there was no violation). But Rule 11(c)(5)(B) forbids a money penalty on the court's own initiative unless that order came before the voluntary dismissal or settlement of the claims. Here the order came a week after. The case does not end the court's power over the lawyer (Cooter & Gell v. Hartmarx), but the rule limits this kind of penalty.",
+    "per_choice": {
+     "B": "That waiting period protects a lawyer when the other side moves for sanctions. It does not apply when the judge acts alone.",
+     "C": "A chance to respond is needed, but the timing rule must be met too. If the order to explain had come before the settlement, the fine could stand.",
+     "D": "This shows a violation of Rule 11. It does not remove the limit on when a judge acting alone may impose a fine."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 11(c)(5)(B)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Cooter & Gell v. Hartmarx Corp., 496 U.S. 384 (1990)",
+      "url": "https://static.case.law/us/496/cases/0384-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 11(c)(2)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, Claude Haiku 5.5 and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer. Claude Haiku 5.5 stood in for GPT-6.2 Sol, which was refusing requests at the time."
+   }
+  },
+  {
+   "id": "ng-cp-pl-silent-paragraph",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "pleadings",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A pedestrian was hit by a van and sued a flower shop in federal court. Paragraph 6 of her complaint said that the shop owned the van and that the driver was making a delivery for the shop.\n\nThe shop served its answer on time. It denied that the driver had been careless and denied that the crash had caused the pedestrian's injuries. It said nothing about paragraph 6. It never asked to change its answer.\n\nAt trial, the shop offered evidence that the van belonged to someone else. The pedestrian objected. The shop's lawyer said truthfully that he had learned of this a year earlier and had told the pedestrian's lawyer about it on the telephone.\n\nShould the judge admit the evidence?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because the pedestrian's lawyer had been told about it."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because the pedestrian must prove who owned the van."
+    },
+    {
+     "id": "C",
+     "text": "No, because the shop did not raise the point by a motion before its answer."
+    },
+    {
+     "id": "D",
+     "text": "No, because the shop's answer did not mention paragraph 6."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "A fact in the complaint is admitted if the answer does not deny it.",
+    "trap": "The shop fought the case hard, so it seems to have disputed everything, and the other side knew about the point.",
+    "full": "When an answer is required, Rule 8(b)(6) says that an allegation is admitted if it is not denied. There is one exception: an allegation about the amount of damages. The shop's answer denied carelessness and causation. It did not mention paragraph 6, which said that the shop owned the van and that the driver was working for it. So those facts are admitted and need no proof, and the shop may not offer evidence against them. The shop could have asked for leave to amend its answer, which courts should freely give (Rule 15(a)(2)), but it never did. If the silence had been about the amount of her damages, the shop could still dispute it.",
+    "per_choice": {
+     "A": "A telephone call does not take the place of a denial or an amendment. The shop could have asked for leave to amend its answer.",
+     "B": "She would have to prove it if the shop had denied it. An allegation that is admitted needs no proof.",
+     "C": "A defendant does not need a motion to dispute a fact. A plain denial in the answer would have been enough."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 8(b)(6)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 15(a)(2)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-pl-two-clocks",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "pleadings",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A tenant sued her landlord in federal court under a federal housing statute. The landlord was served with the summons and complaint on February 8. On March 1 he served and filed a motion to dismiss for failure to state a claim. Without waiting for a ruling, he served an answer on March 8.\n\nThe tenant has not changed her complaint before. She now wants to add facts that would meet the points in the motion. The landlord will not consent to any change. Assume that no deadline falls on a weekend or holiday.\n\nUntil what day may the tenant serve an amended complaint without the court's leave?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "March 15"
+    },
+    {
+     "id": "B",
+     "text": "March 22"
+    },
+    {
+     "id": "C",
+     "text": "March 29"
+    },
+    {
+     "id": "D",
+     "text": "April 5"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Two events can start the 21 days, and the earlier one controls.",
+    "trap": "The answer came last, so it seems to give the tenant a fresh 21 days.",
+    "full": "Under Rule 15(a)(1)(B), a party may amend once without leave if the pleading needs a response. The limit is 21 days after service of the responsive pleading or 21 days after service of a motion under Rule 12(b), (e) or (f), whichever is earlier. The landlord's motion under Rule 12(b)(6) was served on March 1. Leave out that day and count 21 days: March 22. His later answer does not start a second period. After March 22 the tenant needs his written consent or the court's leave, which should be freely given when justice so requires (Rule 15(a)(2)).",
+    "per_choice": {
+     "A": "This is 14 days after the motion. Fourteen days is the time to answer after a motion is denied, not the time to amend.",
+     "C": "This is 21 days after the answer. It would be right if the landlord had served no motion before his answer.",
+     "D": "This adds 14 days to the right date. No rule gives them."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 15(a)(1)(B)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 15(a)(2)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 6(a)(1)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-pl-two-stories",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "pleadings",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A sculptor delivered a bronze horse to a hotel, which put it in its lobby and has not paid. The parties had talked about a price over the phone, but each remembers the call differently.\n\nThe sculptor sued the hotel in federal court. Count one of her complaint says that the parties made a contract for \\$120,000. Count two says that, if there was no contract, the hotel must pay \\$95,000 as the fair value of the horse. The hotel moved to dismiss. It argued that the sculptor cannot say both that there was a contract and that there was none. Under state law, a person cannot recover on both theories.\n\nWhat should the court do?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Dismiss the count for the contract price"
+    },
+    {
+     "id": "B",
+     "text": "Dismiss the count for fair value"
+    },
+    {
+     "id": "C",
+     "text": "Order the sculptor to choose one count before discovery"
+    },
+    {
+     "id": "D",
+     "text": "Let both counts go forward"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "A complaint may tell two stories that cannot both be true.",
+    "trap": "The two counts do contradict each other, and she can win only one of them.",
+    "full": "Rule 8(d)(2) and (3) let a party state claims in the alternative and state as many separate claims as it has, regardless of consistency. The sculptor does not know what a jury will make of the phone call. If the jury finds a contract, she recovers the price. If it finds none, she may recover the fair value. The state rule against recovering on both theories limits what she can receive at the end. It does not limit what she can plead at the start. Rule 11 is satisfied too, since both versions have some support in the facts.",
+    "per_choice": {
+     "A": "This count states a claim of its own. It would fail only if its facts did not show a contract.",
+     "B": "This count is dropped only if a contract is proved or admitted. The hotel has not admitted one.",
+     "C": "She must end with one recovery, but she need not choose while the facts are in dispute."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 8(d)(2)–(3)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 8(a)(2)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, Claude Haiku 5.5 and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer. Claude Haiku 5.5 stood in for GPT-6.2 Sol, which was refusing requests at the time."
+   }
+  },
+  {
+   "id": "ng-cp-pl-unpleaded-ovens",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "pleadings",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A restaurant sued a kitchen supplier in federal court. The complaint claimed only that the supplier had delivered two ovens three months late. At the jury trial, the restaurant's chef also testified that the ovens did not hold their heat. The supplier did not object. Its lawyer cross-examined the chef about the heat and called an engineer who said that the ovens heated well.\n\nThe chef then began to say that the ovens had filled the kitchen with smoke. The supplier objected at once that this was not in the complaint and that its smoke expert was abroad. The judge let the chef finish but did not rule on the objection. The restaurant never asked to amend. The jury awarded separate damages for the delay, the heat and the smoke.\n\nBesides the damages for the delay, which damages belong in the judgment?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Those for the smoke only"
+    },
+    {
+     "id": "B",
+     "text": "Those for the heat only"
+    },
+    {
+     "id": "C",
+     "text": "Those for the heat and the smoke"
+    },
+    {
+     "id": "D",
+     "text": "Neither of them"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "An unpleaded issue counts only if both sides agreed, openly or by their conduct, to try it.",
+    "trap": "Neither problem was in the complaint, and the jury heard about both.",
+    "full": "Rule 15(b)(2) covers issues that are not in the pleadings but are tried by the parties' express or implied consent. Such an issue must be treated in all respects as if it had been raised in the pleadings. The supplier cross-examined on the heat and called its own expert. That is implied consent, and a failure to amend does not change the result. The smoke is different. The supplier objected and explained why it was not ready. Under Rule 15(b)(1), the restaurant could then have asked to amend, and the judge could have given the supplier more time. It did not ask, so that issue was never properly in the case.",
+    "per_choice": {
+     "A": "The supplier objected to this issue at once and showed that it could not meet it. It never agreed to try it.",
+     "C": "This would be right if the supplier had let the smoke evidence in without objection and had answered it.",
+     "D": "This would be right if the supplier had objected to the evidence about the heat too."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 15(b)(2)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 15(b)(1)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-pl-wrong-name",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "pleadings",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A guest fell on a broken stair at a hotel. Two weeks before the time limit for her claim ran out, she sued \"Harbor Hotels Management\" in federal court. That company runs other hotels. The hotel where she fell is run by its sister company, \"Harbor Hotels Operations.\" Her booking receipt named the right company, but she had not read it closely.\n\nTen days after filing, a lawyer who acts for both companies read the complaint. She told both of them that the guest had named the wrong one. Two months after filing, the guest amended her complaint to name the right company and served it. That company argues that the claim is too late.\n\nDoes the amended complaint relate back to the date of the first one?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because her own receipt told her the name of the right company."
+    },
+    {
+     "id": "B",
+     "text": "No, because the time limit ended before she changed the complaint."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because both complaints describe the same fall."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the right company soon knew that she had meant to sue it."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Look at what the new defendant knew in the time for service, not at what the plaintiff could have found out.",
+    "trap": "She had the right name in her own papers, so the slip seems to be her own fault.",
+    "full": "An amendment that changes the defendant relates back under Rule 15(c)(1)(C) if three things are true. The claim comes from the same events. Within the time for service in Rule 4(m), 90 days, the new party had notice and will not be harmed in its defense. And in that time it knew or should have known that it would have been sued but for a mistake about identity. In Krupski v. Costa Crociere the Supreme Court held that the new party's knowledge is what matters, not the plaintiff's. The operating company learned of the error within ten days.",
+    "per_choice": {
+     "A": "What counts is what the new defendant knew. If she had chosen on purpose to sue only the other company, this could be different.",
+     "B": "Relation back exists for this very case. It would fail if the right company had first heard of the suit a year later.",
+     "C": "The same event is needed but is not enough when the defendant is changed. It would be enough if she had only added a new claim against the company she first sued."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 15(c)(1)(C)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Krupski v. Costa Crociere S.p.A., 560 U.S. 538 (2010)",
+      "url": "https://static.case.law/us/560/cases/0538-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 4(m)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, Claude Haiku 5.5 and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer. Claude Haiku 5.5 stood in for GPT-6.2 Sol, which was refusing requests at the time."
+   }
+  },
+  {
+   "id": "ng-cp-smj-answer-only",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "subject_matter_jurisdiction",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A wholesaler sued a grocer in state court for \\$50,000 owed on past deliveries. Both are citizens of State A. The grocer's answer denied the debt. It also contained a counterclaim that sought \\$400,000 because the wholesaler had fixed prices with its rivals, in violation of a federal antitrust statute. Federal courts have exclusive jurisdiction over suits under that statute.\n\nTwenty days after he was served with the complaint, the grocer removed the case to federal court. The wholesaler promptly moved to remand.\n\nWhat is the best argument for the wholesaler?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The wholesaler and the grocer are citizens of the same state."
+    },
+    {
+     "id": "B",
+     "text": "The wholesaler's claim is for less than \\$75,000."
+    },
+    {
+     "id": "C",
+     "text": "The grocer seeks more money than the wholesaler does."
+    },
+    {
+     "id": "D",
+     "text": "The federal statute first appears in the grocer's answer."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Look only at the plaintiff's own complaint to see whether the case arises under federal law.",
+    "trap": "The federal claim is large, real and exclusive to federal court, so it seems that the case must belong there.",
+    "full": "The grocer's only basis for removal is federal question jurisdiction. Under the well-pleaded complaint rule, a case arises under federal law only if the plaintiff's own complaint shows it. In Holmes Group v. Vornado the Supreme Court held that a counterclaim, which is part of the answer, cannot be the basis for this. The wholesaler's complaint asks for payment of a debt under state law. So the case could not be removed, even though the counterclaim is federal. Shared citizenship and the small claim only show that diversity is missing. They do not meet the grocer's federal-question argument.",
+    "per_choice": {
+     "A": "This rules out diversity, but it would be no answer if the wholesaler's complaint itself had raised a federal claim. So it cannot win the motion alone.",
+     "B": "This is one more reason that diversity is missing. It would not matter if the complaint itself had raised a federal claim, because no minimum amount applies there.",
+     "C": "This is true but decides nothing. Neither side's amount matters when both are citizens of the same state."
+    },
+    "refs": [
+     {
+      "name": "Holmes Group, Inc. v. Vornado Air Circulation Systems, Inc., 535 U.S. 826 (2002)",
+      "url": "https://static.case.law/us/535/cases/0826-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "28 U.S.C. § 1331",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap85-sec1331.htm",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "28 U.S.C. § 1441(a)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap89-sec1441.htm",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-smj-departed-partner",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "subject_matter_jurisdiction",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A caterer, a citizen of State A, sued a limited partnership in federal court for \\$90,000 under state contract law. The partnership was formed in State B, and all of its offices are there. Its general partner and two of its limited partners are citizens of State B. On the day of filing, a third limited partner was a citizen of State A.\n\nOne month later that third partner sold his interest to a citizen of State C and left the partnership. The partnership also paid the caterer \\$20,000 of the debt. It then asked the court to dismiss the case because federal jurisdiction was missing.\n\nShould the court grant the motion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because a limited partner was a citizen of State A at filing."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because the caterer is now owed less than \\$75,000."
+    },
+    {
+     "id": "C",
+     "text": "No, because the partner from State A left before the motion was made."
+    },
+    {
+     "id": "D",
+     "text": "No, because the partnership was formed in State B and is run from there."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "A partnership has the citizenship of all its partners, limited ones too, and it is tested on the day of filing.",
+    "trap": "Two later events, the sale and the payment, pull attention away from the day the suit was filed.",
+    "full": "In Carden v. Arkoma the Supreme Court held that a limited partnership takes the citizenship of all its members, limited partners included. In Grupo Dataflux v. Atlas Global it held that a change in the partners after filing does not cure a lack of diversity, because jurisdiction depends on the facts when the suit was brought. On that day one limited partner shared State A citizenship with the caterer. Complete diversity was missing, so the case must be dismissed. The later payment does not matter for the same reason: the amount is also judged at filing.",
+    "per_choice": {
+     "B": "The amount is measured when the suit is filed, and it was \\$90,000 then. If the \\$20,000 had been paid before filing, this would be a good ground.",
+     "C": "A later change in who the partners are does not repair the problem. If he had sold his share the day before filing, the court would have had jurisdiction.",
+     "D": "That is how the citizenship of a corporation is found. If the business had been a corporation, State B would have been its only citizenship."
+    },
+    "refs": [
+     {
+      "name": "Carden v. Arkoma Associates, 494 U.S. 185 (1990)",
+      "url": "https://static.case.law/us/494/cases/0185-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Grupo Dataflux v. Atlas Global Group, L.P., 541 U.S. 567 (2004)",
+      "url": "https://static.case.law/us/541/cases/0567-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "28 U.S.C. § 1332(a)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap85-sec1332.htm",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-smj-second-notice",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "subject_matter_jurisdiction",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A nurse sued two companies in state court under a federal employment statute: the clinic where she worked and the agency that had placed her there. The clinic was served on March 3 and did nothing about removal. The agency was served on April 20.\n\nOn May 14 the agency filed a notice of removal. The clinic filed a written consent with it. On June 8 the nurse moved to remand the case to state court. She argued only that the removal had come too late. None of these dates or deadlines fell on a weekend or holiday.\n\nShould the federal court remand the case?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the nurse waited more than 30 days after removal to object."
+    },
+    {
+     "id": "B",
+     "text": "No, because the agency removed within 30 days after it was served."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the clinic had let its own 30 days pass."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the agency removed more than 30 days after the nurse began the case."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Each defendant gets its own 30 days from its own service, and an earlier defendant may join in even after its own time has run.",
+    "trap": "It feels as if the first defendant's silence should settle the matter for everyone.",
+    "full": "Under 28 U.S.C. § 1446(b)(2), each defendant has 30 days from its own receipt or service to remove. If defendants are served at different times and a later one removes, an earlier one may consent even though it did not act in its own 30 days. The agency was served on April 20 and removed on May 14, 24 days later. The clinic consented, so all served defendants joined. The nurse's objection was itself in time, because § 1447(c) gives 30 days from the notice of removal, but it fails on the merits.",
+    "per_choice": {
+     "A": "This would be right if she had moved after June 13. She moved on June 8, which is 25 days after the notice of removal.",
+     "C": "The clinic could no longer start a removal itself. But an earlier-served defendant may still consent when a later-served defendant removes in time.",
+     "D": "The clock runs for each defendant from receipt or service on that defendant. If the agency had been served on April 2, its May 14 notice would have been late."
+    },
+    "refs": [
+     {
+      "name": "28 U.S.C. § 1446(b)(2)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap89-sec1446.htm",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "28 U.S.C. § 1447(c)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap89-sec1447.htm",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-smj-three-claims",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "subject_matter_jurisdiction",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A teacher was driving a cook to work when a delivery van hit her car. Both are citizens of State A. The van belonged to a parcel company that is a citizen of State B only. The teacher and the cook sued the company together in federal court. The teacher seeks \\$140,000 for her injuries. The cook seeks \\$30,000 for his.\n\nA florist, also a citizen of State A, joined the same complaint as a third plaintiff. She seeks \\$20,000 because the company lost a shipment of her vases the year before the crash. All three claims rest on state law. The company asked the court to dismiss every claim over which it has no federal jurisdiction.\n\nWhich claims may the court hear?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The teacher's only"
+    },
+    {
+     "id": "B",
+     "text": "The teacher's and the florist's"
+    },
+    {
+     "id": "C",
+     "text": "The teacher's and the cook's"
+    },
+    {
+     "id": "D",
+     "text": "The claims of all three"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "One plaintiff's claim meets the amount, so a smaller claim by another diverse plaintiff may join it if both claims come from the same events.",
+    "trap": "It is tempting to test each plaintiff's amount alone and drop everyone below the line.",
+    "full": "Under 28 U.S.C. § 1367(a), once one claim is properly in federal court, the court may also hear claims that are part of the same case or controversy. In Exxon Mobil v. Allapattah the Supreme Court applied this to co-plaintiffs in a diversity case whose own claims are too small. The teacher's claim is diverse and over \\$75,000. The cook is also diverse from the company, and his claim comes from the same crash, so it has supplemental jurisdiction (it is carried by the teacher's claim). The lost vases have nothing to do with the crash, and \\$20,000 is not enough alone.",
+    "per_choice": {
+     "A": "This would be right if the cook's claim had come from some other event. It came from the same crash, so it can ride along with the teacher's claim.",
+     "B": "The florist's claim is about vases lost a year before the crash, so it is not part of the same case. The cook's claim is.",
+     "D": "The florist's claim would come in if her vases had been in the van when it crashed. A loss a year earlier is another story, and \\$20,000 is too little to stand alone."
+    },
+    "refs": [
+     {
+      "name": "28 U.S.C. § 1367(a)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap85-sec1367.htm",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Exxon Mobil Corp. v. Allapattah Services, Inc., 545 U.S. 546 (2005)",
+      "url": "https://static.case.law/us/545/cases/0546-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "28 U.S.C. § 1332(a)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap85-sec1332.htm",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-smj-trimmed-complaint",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "subject_matter_jurisdiction",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A dog breeder sued a pet-food company in state court. She claimed violations of a federal labeling statute and of a state consumer law. Both sides are citizens of State A. Twenty-five days after it was served, the company removed the case to federal court.\n\nTwo months later the breeder amended her complaint, with the court's leave. She took out the federal claim and kept the state-law claim, which rests on the same labels. She then moved to remand the case to state court. The company opposed the motion.\n\nShould the federal court remand the case?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the complaint that was removed contained a federal claim."
+    },
+    {
+     "id": "B",
+     "text": "No, because the breeder asked for remand more than 30 days after removal."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the amended complaint contains no federal claim."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the company removed the case too late."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "When the plaintiff herself amends away the federal claim, jurisdiction is judged by the new complaint.",
+    "trap": "Many people learned that jurisdiction is fixed at the moment of removal, and here the federal claim was present then.",
+    "full": "In Royal Canin v. Wullschleger (2025) the Supreme Court held that when an amendment after removal takes out the federal claims that allowed the removal, the court loses its supplemental jurisdiction over the state claims. The amended complaint replaces the old one. The breeder's new complaint has only a state claim between two citizens of State A, so there is no federal question and no diversity. The case must go back. The company's timely removal was proper on the day it was made, but it no longer matters. The court has no choice about keeping the claim.",
+    "per_choice": {
+     "A": "That made the removal proper, but it does not keep the case there. Had the judge dismissed the federal claim and the complaint stayed as it was, the court could have chosen to keep the state claim.",
+     "B": "The 30-day limit covers defects in the way a case was removed. It does not cover a lack of subject-matter jurisdiction, which may be raised at any time.",
+     "D": "Removal within 30 days of service is in time, and the company took 25. If it had taken 35, a prompt motion to remand would have worked on this ground."
+    },
+    "refs": [
+     {
+      "name": "Royal Canin U.S.A., Inc. v. Wullschleger, 604 U.S. 22 (2025)",
+      "url": "https://www.supremecourt.gov/opinions/24pdf/23-677_6jgm.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "28 U.S.C. § 1447(c)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap89-sec1447.htm",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "28 U.S.C. § 1331",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap85-sec1331.htm",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-smj-two-debts",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "subject_matter_jurisdiction",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A farmer, a citizen of State A, sued a trucker, a citizen of State B, in federal court. The complaint had two counts under state law. The first sought \\$48,000 because the trucker had not paid for hay. The second sought \\$35,000 because the trucker's dog had killed the farmer's sheep on another occasion.\n\nThe complaint also asked for \\$6,000 in interest that state law adds to unpaid debts for the delay in payment. The trucker moved to dismiss. He argued that the amount in controversy was too small.\n\nWhat amount should the court use when it rules on the motion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$48,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$54,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$83,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$89,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "One plaintiff may add up all of his claims against one defendant, related or not, but leaves out interest and costs.",
+    "trap": "The two claims have nothing to do with each other, so it seems wrong to add them.",
+    "full": "Section 1332(a) requires more than \\$75,000, exclusive of interest and costs. A single plaintiff may aggregate (add together) all his claims against a single defendant, even if they are unrelated. Rule 18(a) also lets him join them in one suit. So the hay and the sheep count together: \\$48,000 plus \\$35,000 is \\$83,000. The \\$6,000 is interest for the delay in paying, which the statute leaves out. The total is still over \\$75,000, the parties are citizens of different states, and the motion should be denied.",
+    "per_choice": {
+     "A": "This takes the larger count alone. It would be right for the farmer if the two claims were against two different people who were not liable together.",
+     "B": "This leaves out the claim for the sheep and adds the interest. Both steps are wrong here.",
+     "D": "This adds the interest. Interest for late payment is left out by the statute. If the extra \\$6,000 had been for hay, it would count."
+    },
+    "refs": [
+     {
+      "name": "28 U.S.C. § 1332(a)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap85-sec1332.htm",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Snyder v. Harris, 394 U.S. 332 (1969)",
+      "url": "https://static.case.law/us/394/cases/0332-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 18(a)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-ven-expired-elsewhere",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "venue",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A singer from State A was hurt when a stage collapsed at a club in State B. One week before the time limit for her claim ran out, she sued the club's owner in federal court in State A. The owner lives in State B and has no links with State A.\n\nThe owner promptly moved to dismiss for improper venue and lack of personal jurisdiction. Both points were correct. By the time the judge took up the motion, the time limit had passed, and a new suit would be barred. The singer asked the judge to send the case to the federal court in State B instead. The owner objected.\n\nMay the judge transfer the case?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because a new suit in State B would now be too late."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because the case could have stayed in State A but fits better in State B."
+    },
+    {
+     "id": "C",
+     "text": "No, because the judge has no power over the owner."
+    },
+    {
+     "id": "D",
+     "text": "No, because the owner asked for dismissal and objects to a transfer."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "A court in the wrong place, even without power over the defendant, may send the case to the right place if justice calls for it.",
+    "trap": "It seems odd that a judge with no power over the defendant can make any order in the case.",
+    "full": "When venue is wrong, 28 U.S.C. § 1406(a) tells the court to dismiss or, in the interest of justice, to transfer to a district where the case could have been brought. In Goldlawr v. Heiman the Supreme Court held that a court may do so whether or not it has personal jurisdiction over the defendant. The accident happened in State B and the owner lives there, so venue and jurisdiction are good in that state. Dismissal would end the singer's claim, because the time limit has passed. Saving a claim from that loss is a classic reason for a transfer.",
+    "per_choice": {
+     "B": "That describes a transfer for convenience from a proper court. Venue in State A was wrong. If the stage had collapsed there, this would be the right idea.",
+     "C": "A judge who lacks personal jurisdiction may not decide the merits, but may still transfer the case to a court where it could have been brought.",
+     "D": "The owner's consent is needed only for a transfer to a place where the case could not have been brought. State B was a proper place from the start."
+    },
+    "refs": [
+     {
+      "name": "28 U.S.C. § 1406(a)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap87-sec1406.htm",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Goldlawr, Inc. v. Heiman, 369 U.S. 463 (1962)",
+      "url": "https://static.case.law/us/369/cases/0463-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-ven-ferry-abroad",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "venue",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A ferry sank in a harbor in a foreign country. All of the passengers were citizens of that country and lived there. The ferry was built, repaired and run there by local companies, and the wreck and nearly all of the witnesses are there.\n\nThe passengers' families sued the maker of the ferry's engine in federal court in State A, where the maker has its headquarters. The maker moved to dismiss so that the case could be heard in the foreign country, and agreed to accept suit there. The foreign courts would allow the claim but do not use juries, and their damages are much lower than those in State A.\n\nShould the federal court dismiss the case?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the foreign courts would award much less money."
+    },
+    {
+     "id": "B",
+     "text": "No, because the maker's headquarters are in State A."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the evidence and the families are in the foreign country."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the maker is not subject to suit in State A."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "A court with full power may still step aside for a much more convenient foreign court, even if its law is worse for the plaintiffs.",
+    "trap": "It seems harsh to send families to a court that will pay them less, especially when the defendant's home is here.",
+    "full": "This is forum non conveniens: a court dismisses because another, usually foreign, court is far more suitable. There must be another court that is open to the claim, and private and public interests must favor it. In Piper Aircraft v. Reyno the Supreme Court held that a change to less favorable law should ordinarily not be given conclusive or even substantial weight. It also gave less deference to foreign plaintiffs who sue here. The maker accepts suit abroad, and a remedy exists there. The wreck, the witnesses, the local companies and the families are all in that country.",
+    "per_choice": {
+     "A": "A less helpful law gets little weight. This would matter if the foreign remedy were so poor that it was no remedy at all.",
+     "B": "This makes the suit possible there, not convenient. If the families had also lived in State A, their choice of court would have counted for much more.",
+     "D": "The maker's headquarters are in State A, so it can be sued there for anything. The doctrine applies only because this court could hear the case."
+    },
+    "refs": [
+     {
+      "name": "Piper Aircraft Co. v. Reyno, 454 U.S. 235 (1981)",
+      "url": "https://static.case.law/us/454/cases/0235-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-ven-four-states",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "venue",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A collector who lives in State D bought an antique car for \\$150,000. She later learned that its odometer had been turned back. She wants to sue two people in federal court under state law. One is the seller, who lives in State A. The other is the mechanic who did the work, who lives in State B.\n\nThe mechanic turned back the odometer at his shop in State C. The seller showed the car, lied about its mileage and took the payment at a fair in State D. The two men had no other dealings with States C or D. Each of the four states has one federal judicial district.\n\nIn which states' federal districts is venue proper?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "State A or State B"
+    },
+    {
+     "id": "B",
+     "text": "State C or State D"
+    },
+    {
+     "id": "C",
+     "text": "State D only"
+    },
+    {
+     "id": "D",
+     "text": "State A, State B, State C or State D"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The defendants live in different states, so only the places where a large part of the events happened are left.",
+    "trap": "Suing a defendant where he lives feels safe, but with two defendants it works only when both live in the same state.",
+    "full": "Under 28 U.S.C. § 1391(b)(1), venue is proper where any defendant resides only if all defendants are residents of that state. The seller and the mechanic live in different states, so this route is closed. Under § 1391(b)(2), venue is proper in a district where a substantial part of the events took place. There can be more than one. The odometer was turned back in State C. The false statements and the sale took place in State D. Both were large parts of the fraud, so either district will do. The buyer's home does not matter in itself.",
+    "per_choice": {
+     "A": "A defendant's home district works when all defendants live in the same state. These two do not. If the mechanic had also lived in State A, State A would be proper.",
+     "C": "The sale there was a large part of the events, but the work on the odometer was too. More than one district can qualify.",
+     "D": "The two home states drop out because the defendants live in different states."
+    },
+    "refs": [
+     {
+      "name": "28 U.S.C. § 1391(b)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap87-sec1391.htm",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "28 U.S.C. § 1391(b)(2)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap87-sec1391.htm",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-ven-removed-suit",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "venue",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A camper from State A bought a stove from a manufacturer that is a citizen of State C. The stove exploded on a trip in State D. The camper sued the manufacturer for \\$300,000 in a state court in his home county in State A. That county is in the Eastern District of State A. The manufacturer sells many stoves in State A and is subject to personal jurisdiction there.\n\nThe manufacturer removed the case to the federal court for the Eastern District. It then moved to dismiss for improper venue. The stove was designed, made and sold in State C, and all of the manufacturer's State A sales are in the Western District.\n\nShould the court dismiss the case for improper venue?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the camper lives in the Eastern District."
+    },
+    {
+     "id": "B",
+     "text": "No, because the state suit was pending in the Eastern District."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the explosion and the sale took place in other states."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the manufacturer's sales in State A are in the other district."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "After removal, venue is fixed by where the state case was pending, not by the general venue statute.",
+    "trap": "The facts are full of the things that the general venue statute looks at, and they all point away from the Eastern District.",
+    "full": "The general venue rules in 28 U.S.C. § 1391 cover cases filed in federal court. A removed case is different. Under 28 U.S.C. § 1441(a), it goes to the district court for the place where the state action is pending, and that court is the proper venue. The camper's state suit was pending in a county in the Eastern District, so the Eastern District is right. It does not matter where the stove was sold or exploded, or where the manufacturer does business. If State C is a better place, the manufacturer can ask for a transfer for convenience under § 1404(a).",
+    "per_choice": {
+     "A": "A plaintiff's home does not make venue proper under the general statute. Had he moved to the Western District before he sued, the answer would be the same.",
+     "C": "This test applies to a case that begins in federal court. If the camper had filed there himself, it would count against the Eastern District.",
+     "D": "This would matter to where the manufacturer resides if the camper had filed in federal court. It does not matter after removal."
+    },
+    "refs": [
+     {
+      "name": "28 U.S.C. § 1441(a)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap89-sec1441.htm",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "28 U.S.C. § 1391(b)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap87-sec1391.htm",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "28 U.S.C. § 1404(a)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap87-sec1404.htm",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-ven-signed-forum",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "venue",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bakery in State A bought ovens from a supplier in State B. The contract had a valid clause under which any suit had to be brought in the federal court in State B. Two years and six months after the ovens failed, the bakery sued the supplier in federal court in State A. Venue was otherwise proper there.\n\nState A allows three years for such a claim, and its courts would apply that limit. State B allows two years, and its courts would apply that limit. The supplier moved to transfer the case to the federal court in State B, for the convenience of the parties and because of the clause. The court granted the motion.\n\nWill the federal court in State B treat the bakery's claim as timely?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because the claim was timely where it was filed."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because the supplier was the one who asked for the transfer."
+    },
+    {
+     "id": "C",
+     "text": "No, because the supplier's business is in State B."
+    },
+    {
+     "id": "D",
+     "text": "No, because the bakery had agreed to sue in State B."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "A plaintiff who breaks a valid forum clause does not carry the first state's law along to the new court.",
+    "trap": "The usual rule is that a transfer changes the courtroom but not the law, and the bakery did file in a proper court.",
+    "full": "After a transfer under 28 U.S.C. § 1404(a), the new court usually applies the law that the first court would have applied (Van Dusen v. Barrack). In Atlantic Marine the Supreme Court made an exception. When a plaintiff bound by a valid forum-selection clause files somewhere else, the transfer does not carry the first court's choice-of-law rules with it. So the State B court will apply what State B's courts would apply, which is a two-year limit. The bakery sued after two and a half years. Its claim is too late, although it would have been in time in State A.",
+    "per_choice": {
+     "A": "This is the usual result after a transfer for convenience. It would be right if the contract had said nothing about where to sue.",
+     "B": "This is the usual reason that the first court's law follows the case. It gives way when the plaintiff broke a promise about where to sue.",
+     "C": "The home of the defendant does not decide which state's law follows the case. Without the clause, State A's three years would have come along."
+    },
+    "refs": [
+     {
+      "name": "Atlantic Marine Construction Co. v. U.S. District Court, 571 U.S. 49 (2013)",
+      "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep571/usrep571049/usrep571049.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Van Dusen v. Barrack, 376 U.S. 612 (1964)",
+      "url": "https://static.case.law/us/376/cases/0612-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "28 U.S.C. § 1404(a)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title28/html/USCODE-2023-title28-partIV-chap87-sec1404.htm",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-vj-clerks-judgment",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "verdicts_and_judgments",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A farm sold vegetables to a caterer and was not paid. It sued her in federal court for \\$31,400, the total of its unpaid invoices. She was properly served.\n\nThe caterer's lawyer filed a formal notice of appearance. He asked the farm's lawyer for two more weeks to answer, and the farm's lawyer refused. No answer was filed. On the day after the time to answer had run out, the farm asked the clerk to enter the caterer's default and filed a sworn statement with the invoices. That same day the clerk entered the default and then a judgment for \\$31,400. The caterer first heard of it a week later and has asked the judge to set the judgment aside.\n\nWas the clerk allowed to enter the judgment?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the caterer's lawyer had filed an appearance."
+    },
+    {
+     "id": "B",
+     "text": "No, because the caterer had asked for more time."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the claim was for a fixed sum."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the time to answer had run out."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The clerk may enter a default judgment only against a defendant who has not appeared.",
+    "trap": "The time had run out and the sum was certain, so the clerk seems to have had nothing to decide.",
+    "full": "A default has two steps. First, the clerk enters the default when a party has failed to plead or otherwise defend (Rule 55(a)). That was right here, because no answer came in time. Second comes the judgment. Under Rule 55(b)(1), the clerk may enter it only if the claim is for a sum certain and the defendant was defaulted for not appearing and is not a minor or incompetent. In all other cases the party must ask the court. Under Rule 55(b)(2), a party who has appeared must get written notice at least 7 days before the hearing. The caterer's lawyer had appeared, so only the judge could enter judgment, and only after notice to her.",
+    "per_choice": {
+     "B": "A request that the other side refuses changes nothing. If she had only telephoned the farm's lawyer and had never appeared in court, the clerk could have entered the judgment.",
+     "C": "That is needed, but it is not all. The clerk may act only against a defendant who is in default for not appearing.",
+     "D": "That allowed the clerk to enter the default. The judgment is a separate step with its own conditions."
+    },
+    "refs": [
+     {
+      "name": "Fed. R. Civ. P. 55(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fed. R. Civ. P. 55(b)(2)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-vj-either-reason",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "verdicts_and_judgments",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A farmer sued a chemical company in federal court because its spray had killed his corn. The company offered two complete defenses: that the spray was not defective, and that the farmer had filed suit too late. Both were tried in full. The jury returned a general verdict for the company, with no written questions, and judgment was entered on it. Nothing in the record shows the jury's reason.\n\nThe next year, corn on another of his fields died after he used spray from the same batch. He sued the company again in federal court for that loss. The company argued that the first case had settled that the spray was not defective.\n\nMay the farmer try to prove in the second suit that the spray was defective?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the farmer had a full chance to prove his point."
+    },
+    {
+     "id": "B",
+     "text": "No, because the first judgment against him was final."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the second suit is about a different field."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the jury may have found only that he sued too late."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "If a verdict could rest on either of two grounds, neither is settled for later cases.",
+    "trap": "He had his day in court on this very point and lost the case.",
+    "full": "Issue preclusion covers only a point that was actually decided and was needed for the judgment. In Russell v. Place the Supreme Court said that it must appear that the precise question was raised and determined in the first suit. If several matters were litigated and the record does not show on which one the judgment was based, the question is open. The first jury may have thought that the spray was defective but that the farmer had sued too late. No one can tell from a general verdict. So the farmer may try again to prove the defect. A special verdict or written questions would have made this clear.",
+    "per_choice": {
+     "A": "A fair chance is needed. It must also be clear that the point was decided.",
+     "B": "It is final as to the first field. What it settled about the spray is not clear.",
+     "C": "A new loss means that the claim itself is not barred. But if the jury had clearly found that the spray was sound, that finding would bind him here."
+    },
+    "refs": [
+     {
+      "name": "Russell v. Place, 94 U.S. 606 (1876)",
+      "url": "https://static.case.law/us/94/cases/0606-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-vj-neighbors-suit",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "verdicts_and_judgments",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A fisherman sued a power company in federal court under a federal clean-water statute that lets any person sue. He claimed that the company's new intake pipe broke the statute. A boat club that uses the same water paid for his suit, chose his lawyer and decided what he would argue. After a full trial the judge found that the pipe was lawful and entered judgment for the company. No one appealed.\n\nThe boat club has now sued the company under the same statute over the same pipe. So has a canoe guide. She is a friend of the fisherman, knew about his suit and has hired the same lawyer. She had no part in the first suit and no agreement with anyone about it.\n\nWhose suit does the first judgment bar?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The boat club's only"
+    },
+    {
+     "id": "B",
+     "text": "The guide's only"
+    },
+    {
+     "id": "C",
+     "text": "Both suits"
+    },
+    {
+     "id": "D",
+     "text": "Neither suit"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "A judgment binds the parties, and also someone who controlled the suit from behind, but not a friend who only knew about it.",
+    "trap": "Neither newcomer was a named party, and both have close links with the fisherman.",
+    "full": "The basic rule is that a person is not bound by a judgment in a case to which that person was not a party. In Taylor v. Sturgell the Supreme Court listed the exceptions. One is for a person who assumed control over the first suit, because that person has already had a chance to present the case (see also Montana v. United States). The boat club paid, chose the lawyer and decided the arguments, so it is bound. The Court refused a wider idea of “virtual representation” based on close links. The guide did not control the suit, did not agree to be bound and does not act for the fisherman, so she may sue.",
+    "per_choice": {
+     "B": "Friendship, knowledge and a shared lawyer do not bind her. If she had run the first suit, she would be bound.",
+     "C": "The guide was not a party and does not fit any of the exceptions.",
+     "D": "Neither one was named as a party. But a person who controls a suit has had a day in court."
+    },
+    "refs": [
+     {
+      "name": "Taylor v. Sturgell, 553 U.S. 880 (2008)",
+      "url": "https://static.case.law/us/553/cases/0880-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Montana v. United States, 440 U.S. 147 (1979)",
+      "url": "https://static.case.law/us/440/cases/0147-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-cp-vj-unopposed-suit",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.civil_procedure",
+   "subtype": "verdicts_and_judgments",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A linen company rents tablecloths to a restaurant under a five-year contract. In its first suit in federal court, it claimed payment for January. The restaurant was served but did nothing, and the court entered a default judgment for the January rent. Under the contract, the rent is owed only if the linen meets a hotel standard of quality.\n\nThe restaurant then failed to pay for June, and the linen company sued it again in federal court. This time the restaurant defended. It said that the linen had never met the standard. The linen company argued that the first judgment had settled this point.\n\nMay the restaurant dispute the quality of the linen in the second suit?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because the first judgment covered another month."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because the point was not contested in the first suit."
+    },
+    {
+     "id": "C",
+     "text": "No, because the first judgment depended on the same point."
+    },
+    {
+     "id": "D",
+     "text": "No, because the first judgment was final and between the same parties."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "A point is settled for later suits only if it was actually fought over and decided, and a default is not a fight.",
+    "trap": "The first judgment could not have been right unless the linen met the standard.",
+    "full": "Issue preclusion stops a party from raising again a point that was actually litigated and decided in an earlier suit, was essential to a valid final judgment, and is the same in both. In Arizona v. California the Supreme Court repeated the general rule that when a judgment is entered by confession, consent or default, none of the issues is actually litigated. The restaurant never appeared in the first suit, so no one argued about the quality of the linen. Claim preclusion does not help the linen company either. The claim for June arose later and was not part of the first suit. The January judgment itself still stands.",
+    "per_choice": {
+     "A": "This is why the June claim itself is not cut off. But a point that was truly fought over in one suit can bind the parties in a later suit about another month.",
+     "C": "The point was necessary to the claim, but no one fought over it. If the restaurant had disputed quality at a trial and lost, this would be right.",
+     "D": "These are two of the things that are needed. The point must also have been actually litigated."
+    },
+    "refs": [
+     {
+      "name": "Arizona v. California, 530 U.S. 392 (2000)",
+      "url": "https://static.case.law/us/530/cases/0392-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "ielts-academic",
+  "name": "IELTS Academic",
+  "full_name": "International English Language Testing System, Academic",
+  "group": "College",
+  "aliases": [
+    "ielts",
+    "english test",
+    "esl"
+  ],
+  "status": "outline",
+  "edition": {
+    "year": "2026",
+    "checked": "2026-12-22"
+  },
+  "body": {
+    "name": "IELTS",
+    "url": "https://ielts.org"
+  },
+  "knowledge": false,
+  "scale": {
+    "kind": "points",
+    "min": 1,
+    "max": 9,
+    "unit": "band, in half bands",
+    "shown": "Each section and the overall result get a band up to 9, in whole or half bands. The overall band is the average of the four sections, rounded to the nearest half. This app shows only your own accuracy and never turns it into a band.",
+    "scored_questions": 85
+  },
+  "sections": [
+    {
+      "id": "listening",
+      "name": "Listening",
+      "short": "Listening",
+      "scored_sections": 1,
+      "questions_per_section": 40,
+      "scored_questions_per_test": 40,
+      "minutes": 30,
+      "seconds_per_question": 45,
+      "blocks": [
+        {
+          "name": "Listening",
+          "questions": 40,
+          "minutes": 30
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "name": "Reading",
+      "short": "Reading",
+      "scored_sections": 1,
+      "questions_per_section": 40,
+      "scored_questions_per_test": 40,
+      "minutes": 60,
+      "seconds_per_question": 90,
+      "blocks": [
+        {
+          "name": "Reading",
+          "questions": 40,
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Writing",
+      "short": "Writing",
+      "scored_sections": 1,
+      "questions_per_section": 2,
+      "scored_questions_per_test": 2,
+      "minutes": 60,
+      "seconds_per_question": 1800,
+      "blocks": [
+        {
+          "name": "Task 1",
+          "questions": 1,
+          "minutes": 20
+        },
+        {
+          "name": "Task 2",
+          "questions": 1,
+          "minutes": 40
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "name": "Speaking",
+      "short": "Speaking",
+      "scored_sections": 1,
+      "questions_per_section": 3,
+      "scored_questions_per_test": 3,
+      "minutes": 13,
+      "seconds_per_question": 260,
+      "blocks": [
+        {
+          "name": "Speaking",
+          "questions": 3,
+          "minutes": 13
+        }
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Listening",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Reading",
+      "minutes": 60
+    },
+    {
+      "kind": "section",
+      "label": "Writing",
+      "minutes": 60
+    },
+    {
+      "kind": "section",
+      "label": "Speaking (may be another time)",
+      "minutes": 13
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Reading questions",
+      "here": "partly",
+      "note": "Choice and true, false or not given questions can be shown. Labeling a diagram and typing in words cannot."
+    },
+    {
+      "name": "Listening questions",
+      "here": "no",
+      "note": "There is no audio here."
+    },
+    {
+      "name": "Writing tasks",
+      "here": "no",
+      "note": "This app cannot grade writing."
+    },
+    {
+      "name": "Speaking interview",
+      "here": "no",
+      "note": "A live talk with an examiner."
+    }
+  ],
+  "missing": [
+    "There are no Smudge questions for this exam yet. This is the outline only: log practice you do elsewhere.",
+    "Only part of the reading section could be practiced here."
+  ],
+  "links": [
+    {
+      "name": "IELTS Academic format",
+      "what": "What each section asks, with links to practice",
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test"
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 90
+}

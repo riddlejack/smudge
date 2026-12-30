@@ -1,0 +1,4727 @@
+{
+ "format": 1,
+ "pack": "act-quant-statistics",
+ "exam": "act",
+ "title": "Statistics & Probability",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "expected value"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table shows the probability distribution of $X$, the number of points scored on one spin of a wheel. What is the expected value of $X$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Multiply each value by its probability and add.",
+    "trap": "Do not divide by the number of values. The probabilities already add to 1.",
+    "full": "4(0.3) + 5(0.1) + 7(0.1) + 9(0.5) = 6.9.",
+    "per_choice": {
+     "A": "An arithmetic slip.",
+     "C": "The middle value.",
+     "D": "Adds the values."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Weighted by probability, then checked with ten equally likely spins."
+   },
+   "family": "t:act-expected-value",
+   "variant": "24",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6.4"
+    },
+    {
+     "id": "B",
+     "text": "6.9"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "25"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "X",
+     "4",
+     "5",
+     "7",
+     "9"
+    ],
+    "rows": [
+     [
+      "P(X)",
+      "0.3",
+      "0.1",
+      "0.1",
+      "0.5"
+     ]
+    ]
+   },
+   "id": "act-expected-value-b418f38d"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "expected value"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table shows the probability distribution of $X$, the number of points scored on one spin of a wheel. What is the expected value of $X$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Multiply each value by its probability and add.",
+    "trap": "Do not divide by the number of values. The probabilities already add to 1.",
+    "full": "1(0.1) + 4(0.2) + 5(0.5) + 10(0.2) = 5.4.",
+    "per_choice": {
+     "A": "Divides by 4 at the end. The probabilities already do that.",
+     "B": "An arithmetic slip.",
+     "C": "Averages the four values and ignores how likely each one is."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Weighted by probability, then checked with ten equally likely spins."
+   },
+   "family": "t:act-expected-value",
+   "variant": "46",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1.35"
+    },
+    {
+     "id": "B",
+     "text": "4.9"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "5.4"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "X",
+     "1",
+     "4",
+     "5",
+     "10"
+    ],
+    "rows": [
+     [
+      "P(X)",
+      "0.1",
+      "0.2",
+      "0.5",
+      "0.2"
+     ]
+    ]
+   },
+   "id": "act-expected-value-d81f0609"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "expected value"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table shows the probability distribution of $X$, the number of points scored on one spin of a wheel. What is the expected value of $X$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Multiply each value by its probability and add.",
+    "trap": "Do not divide by the number of values. The probabilities already add to 1.",
+    "full": "6(0.4) + 8(0.2) + 9(0.2) + 10(0.2) = 7.8.",
+    "per_choice": {
+     "B": "The middle value.",
+     "C": "An arithmetic slip.",
+     "D": "Adds the values."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Weighted by probability, then checked with ten equally likely spins."
+   },
+   "family": "t:act-expected-value",
+   "variant": "58",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7.8"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "8.3"
+    },
+    {
+     "id": "D",
+     "text": "33"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "X",
+     "6",
+     "8",
+     "9",
+     "10"
+    ],
+    "rows": [
+     [
+      "P(X)",
+      "0.4",
+      "0.2",
+      "0.2",
+      "0.2"
+     ]
+    ]
+   },
+   "id": "act-expected-value-d6b0d52c"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "counting",
+   "skills": [
+    "multiply the choices"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An outfit is made up of 1 shirt, 1 hat, and 1 scarf. There are 3 shirts, 4 hats, and 5 scarfs to choose from. How many different outfits are possible?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Multiply the number of choices at each step: 3 × 4 × 5.",
+    "trap": "Each choice can go with every other one, so multiply. Do not add.",
+    "full": "3 × 4 × 5 = 60.",
+    "per_choice": {
+     "A": "Multiplies two of the numbers and adds the third.",
+     "C": "Counts ones with no scarf, which are not allowed.",
+     "D": "Counts each one twice."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the choices, then checked by listing them all."
+   },
+   "family": "t:act-make-a-meal",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "17"
+    },
+    {
+     "id": "B",
+     "text": "60"
+    },
+    {
+     "id": "C",
+     "text": "72"
+    },
+    {
+     "id": "D",
+     "text": "120"
+    }
+   ],
+   "id": "act-make-a-meal-e50d2fd1"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "counting",
+   "skills": [
+    "multiply the choices"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bouquet is made up of 1 rose color, 1 ribbon, and 1 vase, except that the vase may be left out. There are 5 rose colors, 2 ribbons, and 3 vases to choose from. How many different bouquets are possible?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Multiply the number of choices at each step: 5 × 2 × 4.",
+    "trap": "Leaving out the vase is one more choice, so count 4, not 3.",
+    "full": "5 × 2 × 4 = 40.",
+    "per_choice": {
+     "A": "Adds the choices instead of multiplying.",
+     "B": "Multiplies two of the numbers and adds the third.",
+     "C": "Does not count the ones with no vase."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the choices, then checked by listing them all."
+   },
+   "family": "t:act-make-a-meal",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10"
+    },
+    {
+     "id": "B",
+     "text": "13"
+    },
+    {
+     "id": "C",
+     "text": "30"
+    },
+    {
+     "id": "D",
+     "text": "40"
+    }
+   ],
+   "id": "act-make-a-meal-1e8c5610"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "counting",
+   "skills": [
+    "multiply the choices"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An outfit is made up of 1 shirt, 1 hat, and 1 scarf, except that the scarf may be left out. There are 7 shirts, 6 hats, and 3 scarfs to choose from. How many different outfits are possible?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Multiply the number of choices at each step: 7 × 6 × 4.",
+    "trap": "Leaving out the scarf is one more choice, so count 4, not 3.",
+    "full": "7 × 6 × 4 = 168.",
+    "per_choice": {
+     "A": "Multiplies two of the numbers and adds the third.",
+     "B": "An arithmetic slip.",
+     "D": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the choices, then checked by listing them all."
+   },
+   "family": "t:act-make-a-meal",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "45"
+    },
+    {
+     "id": "B",
+     "text": "162"
+    },
+    {
+     "id": "C",
+     "text": "168"
+    },
+    {
+     "id": "D",
+     "text": "175"
+    }
+   ],
+   "id": "act-make-a-meal-043b055f"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "add probabilities of events that cannot happen together"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The whole numbers from 1 through 36 are written on 36 cards, one number on each card. One card is drawn at random. What is the probability that its number is a multiple of 7 or a multiple of 4?",
+   "key": "C",
+   "explanation": {
+    "key_step": "There are 5 multiples of 7 and 9 multiples of 4, and 1 of them is on both lists.",
+    "trap": "Numbers on both lists must be counted once, not twice.",
+    "full": "5 + 9 − 1 = 13 cards, out of 36. The probability is $\\frac{13}{36}$.",
+    "per_choice": {
+     "A": "Counts only the multiples of 7.",
+     "B": "This is the probability of a multiple of both.",
+     "D": "This is the probability that it is a multiple of neither."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added and removed the overlap, then checked all the cards."
+   },
+   "family": "t:act-either-of-two",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{5}{36}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{1}{36}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{13}{36}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{23}{36}$"
+    }
+   ],
+   "id": "act-either-of-two-122279d4"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "add probabilities of events that cannot happen together"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The whole numbers from 1 through 24 are written on 24 cards, one number on each card. One card is drawn at random. What is the probability that its number is a multiple of 4 or a multiple of 5?",
+   "key": "A",
+   "explanation": {
+    "key_step": "There are 6 multiples of 4 and 4 multiples of 5, and 1 of them is on both lists.",
+    "trap": "Numbers on both lists must be counted once, not twice.",
+    "full": "6 + 4 − 1 = 9 cards, out of 24. The probability is $\\frac{3}{8}$.",
+    "per_choice": {
+     "B": "This is the probability that it is a multiple of neither.",
+     "C": "Counts 20 twice.",
+     "D": "Leaves out the numbers that are multiples of both."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added and removed the overlap, then checked all the cards."
+   },
+   "family": "t:act-either-of-two",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{3}{8}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{5}{8}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{5}{12}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{1}{3}$"
+    }
+   ],
+   "id": "act-either-of-two-86447e2c"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "add probabilities of events that cannot happen together"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The whole numbers from 1 through 36 are written on 36 cards, one number on each card. One card is drawn at random. What is the probability that its number is a multiple of 5 or a multiple of 7?",
+   "key": "C",
+   "explanation": {
+    "key_step": "There are 7 multiples of 5 and 5 multiples of 7, and 1 of them is on both lists.",
+    "trap": "Numbers on both lists must be counted once, not twice.",
+    "full": "7 + 5 − 1 = 11 cards, out of 36. The probability is $\\frac{11}{36}$.",
+    "per_choice": {
+     "A": "Leaves out the numbers that are multiples of both.",
+     "B": "Counts 35 twice.",
+     "D": "This is the probability that it is a multiple of neither."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added and removed the overlap, then checked all the cards."
+   },
+   "family": "t:act-either-of-two",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{5}{18}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{1}{3}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{11}{36}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{25}{36}$"
+    }
+   ],
+   "id": "act-either-of-two-1ab424f0"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "read a Venn diagram"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The Venn diagram shows how many of the 56 campers play soccer, play tennis, both, or neither. How many of them do **not** play soccer?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Count everyone outside the Soccer circle.",
+    "trap": "The number outside both circles counts too.",
+    "full": "19 are in Tennis only, and 7 are in neither: 19 + 7 = 26.",
+    "per_choice": {
+     "A": "Counts only those outside both circles.",
+     "B": "Counts only those in the Soccer circle alone.",
+     "C": "Leaves out the 7 outside both circles."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the regions outside, then subtracted the circle from the total."
+   },
+   "family": "t:act-outside-one-circle",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7"
+    },
+    {
+     "id": "B",
+     "text": "17"
+    },
+    {
+     "id": "C",
+     "text": "19"
+    },
+    {
+     "id": "D",
+     "text": "26"
+    }
+   ],
+   "figure": {
+    "kind": "venn",
+    "sets": [
+     {
+      "label": "Soccer"
+     },
+     {
+      "label": "Tennis"
+     }
+    ],
+    "regions": {
+     "0": 17,
+     "1": 19,
+     "01": 13,
+     "none": 7
+    }
+   },
+   "id": "act-outside-one-circle-140ce7ad"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "read a Venn diagram"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The Venn diagram shows how many of the 38 students in a music school play the piano, play the guitar, both, or neither. How many of them do **not** play the piano?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Count everyone outside the Piano circle.",
+    "trap": "The number outside both circles counts too.",
+    "full": "6 are in Guitar only, and 9 are in neither: 6 + 9 = 15.",
+    "per_choice": {
+     "A": "Counts only those outside both circles.",
+     "C": "Counts only those in the Piano circle alone.",
+     "D": "Counts the overlap, which is part of both circles."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the regions outside, then subtracted the circle from the total."
+   },
+   "family": "t:act-outside-one-circle",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "9"
+    },
+    {
+     "id": "B",
+     "text": "15"
+    },
+    {
+     "id": "C",
+     "text": "16"
+    },
+    {
+     "id": "D",
+     "text": "22"
+    }
+   ],
+   "figure": {
+    "kind": "venn",
+    "sets": [
+     {
+      "label": "Piano"
+     },
+     {
+      "label": "Guitar"
+     }
+    ],
+    "regions": {
+     "0": 16,
+     "1": 6,
+     "01": 7,
+     "none": 9
+    }
+   },
+   "id": "act-outside-one-circle-10be94ec"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "read a Venn diagram"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The Venn diagram shows how many of the 62 campers play soccer, play tennis, both, or neither. How many of them do **not** play soccer?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Count everyone outside the Soccer circle.",
+    "trap": "The number outside both circles counts too.",
+    "full": "11 are in Tennis only, and 14 are in neither: 11 + 14 = 25.",
+    "per_choice": {
+     "B": "This is everyone in the Tennis circle.",
+     "C": "This is the number who do.",
+     "D": "Counts the overlap, which is part of both circles."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the regions outside, then subtracted the circle from the total."
+   },
+   "family": "t:act-outside-one-circle",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "25"
+    },
+    {
+     "id": "B",
+     "text": "29"
+    },
+    {
+     "id": "C",
+     "text": "37"
+    },
+    {
+     "id": "D",
+     "text": "43"
+    }
+   ],
+   "figure": {
+    "kind": "venn",
+    "sets": [
+     {
+      "label": "Soccer"
+     },
+     {
+      "label": "Tennis"
+     }
+    ],
+    "regions": {
+     "0": 19,
+     "1": 11,
+     "01": 18,
+     "none": 14
+    }
+   },
+   "id": "act-outside-one-circle-fee305e4"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "counting",
+   "skills": [
+    "choose a group when order does not matter"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In how many different ways can 2 captains be chosen from a group of 6 players if the 2 captains have equal roles?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Order does not matter, so divide the ordered choices by 2.",
+    "trap": "Choosing Ana and Ben is the same as choosing Ben and Ana.",
+    "full": "$6 \\times 5 = 30$ ordered choices, and $30 \\div 2 = 15$.",
+    "per_choice": {
+     "A": "Multiplies the two numbers.",
+     "C": "Counts the same group again for each order of its members.",
+     "D": "Lets the same person be chosen more than once."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the formula, then listed every group."
+   },
+   "family": "t:act-pick-a-team",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12"
+    },
+    {
+     "id": "B",
+     "text": "15"
+    },
+    {
+     "id": "C",
+     "text": "30"
+    },
+    {
+     "id": "D",
+     "text": "36"
+    }
+   ],
+   "id": "act-pick-a-team-e614a31f"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "counting",
+   "skills": [
+    "choose a group when order does not matter"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In how many different ways can 3 class representatives be chosen from a group of 11 students if the 3 class representatives have equal roles?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Order does not matter, so divide the ordered choices by 6.",
+    "trap": "Choosing Ana and Ben is the same as choosing Ben and Ana.",
+    "full": "$11 \\times 10 \\times 9 = 990$ ordered choices, and $990 \\div 6 = 165$.",
+    "per_choice": {
+     "A": "Adds the two numbers.",
+     "B": "Multiplies the two numbers.",
+     "C": "Takes away one choice for each person, but nothing has to be removed."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the formula, then listed every group."
+   },
+   "family": "t:act-pick-a-team",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "14"
+    },
+    {
+     "id": "B",
+     "text": "33"
+    },
+    {
+     "id": "C",
+     "text": "154"
+    },
+    {
+     "id": "D",
+     "text": "165"
+    }
+   ],
+   "id": "act-pick-a-team-1a7fff21"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "counting",
+   "skills": [
+    "choose a group when order does not matter"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In how many different ways can 3 team leaders be chosen from a group of 12 volunteers if the 3 team leaders have equal roles?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Order does not matter, so divide the ordered choices by 6.",
+    "trap": "Choosing Ana and Ben is the same as choosing Ben and Ana.",
+    "full": "$12 \\times 11 \\times 10 = 1{,}320$ ordered choices, and $1{,}320 \\div 6 = 220$.",
+    "per_choice": {
+     "A": "Multiplies the two numbers.",
+     "B": "Chooses from 11 instead of 12.",
+     "D": "Lets the same person be chosen more than once."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the formula, then listed every group."
+   },
+   "family": "t:act-pick-a-team",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "36"
+    },
+    {
+     "id": "B",
+     "text": "165"
+    },
+    {
+     "id": "C",
+     "text": "220"
+    },
+    {
+     "id": "D",
+     "text": "1,728"
+    }
+   ],
+   "id": "act-pick-a-team-9bb6c3fd"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "counting",
+   "skills": [
+    "arrange letters when some repeat"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many different arrangements can be made by using all the letters of the word PUPPY?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Start with 5! = 120, and then divide for the repeated letters.",
+    "trap": "Swapping two equal letters does not make a new arrangement.",
+    "full": "P appears 3 times. So the count is 120 ÷ 6 = 20.",
+    "per_choice": {
+     "B": "Divides by how many letters repeat, not by the number of ways to order them.",
+     "C": "Subtracts the repeats instead of dividing.",
+     "D": "Counts arrangements that look the same as different ones."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used factorials, then listed every arrangement and removed the copies."
+   },
+   "family": "t:act-letters-that-repeat",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20"
+    },
+    {
+     "id": "B",
+     "text": "40"
+    },
+    {
+     "id": "C",
+     "text": "114"
+    },
+    {
+     "id": "D",
+     "text": "120"
+    }
+   ],
+   "id": "act-letters-that-repeat-745f30c7"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "counting",
+   "skills": [
+    "arrange letters when some repeat"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many different arrangements can be made by using all the letters of the word DATA?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Start with 4! = 24, and then divide for the repeated letters.",
+    "trap": "Swapping two equal letters does not make a new arrangement.",
+    "full": "A appears 2 times. So the count is 24 ÷ 2 = 12.",
+    "per_choice": {
+     "A": "Counts arrangements that look the same as different ones.",
+     "B": "Subtracts the repeats instead of dividing.",
+     "D": "Uses each different letter only once."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used factorials, then listed every arrangement and removed the copies."
+   },
+   "family": "t:act-letters-that-repeat",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "24"
+    },
+    {
+     "id": "B",
+     "text": "22"
+    },
+    {
+     "id": "C",
+     "text": "12"
+    },
+    {
+     "id": "D",
+     "text": "6"
+    }
+   ],
+   "id": "act-letters-that-repeat-ed2e830f"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "counting",
+   "skills": [
+    "arrange letters when some repeat"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many different arrangements can be made by using all the letters of the word PEEP?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Start with 4! = 24, and then divide for the repeated letters.",
+    "trap": "Swapping two equal letters does not make a new arrangement.",
+    "full": "P appears 2 times, E appears 2 times. So the count is 24 ÷ 4 = 6.",
+    "per_choice": {
+     "B": "Multiplies 4 by itself.",
+     "C": "Subtracts the repeats instead of dividing.",
+     "D": "Counts arrangements that look the same as different ones."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used factorials, then listed every arrangement and removed the copies."
+   },
+   "family": "t:act-letters-that-repeat",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6"
+    },
+    {
+     "id": "B",
+     "text": "16"
+    },
+    {
+     "id": "C",
+     "text": "20"
+    },
+    {
+     "id": "D",
+     "text": "24"
+    }
+   ],
+   "id": "act-letters-that-repeat-0ca4005b"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "center_spread",
+   "skills": [
+    "a combined mean is weighted"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The mean score of all 25 students who took a test was 72. The mean score of the 15 students in the morning group was 66. What was the mean score of the other 10 students?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Turn means into totals: $25 \\times 72$ and $15 \\times 66$.",
+    "trap": "The groups are not the same size, so the middle of the two means is not the overall mean.",
+    "full": "$1{,}800 - 990 = 810$, and $810 \\div 10 = 81$.",
+    "per_choice": {
+     "A": "The mean of everyone.",
+     "C": "An arithmetic slip.",
+     "D": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted totals, starting from both groups' own scores."
+   },
+   "family": "t:act-other-groups-mean",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "72"
+    },
+    {
+     "id": "B",
+     "text": "81"
+    },
+    {
+     "id": "C",
+     "text": "83"
+    },
+    {
+     "id": "D",
+     "text": "89"
+    }
+   ],
+   "id": "act-other-groups-mean-e0984160"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "center_spread",
+   "skills": [
+    "a combined mean is weighted"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The mean score of all 24 students who took a test was 81. The mean score of the 8 students in the morning group was 77. What was the mean score of the other 16 students?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Turn means into totals: $24 \\times 81$ and $8 \\times 77$.",
+    "trap": "The groups are not the same size, so the middle of the two means is not the overall mean.",
+    "full": "$1{,}944 - 616 = 1328$, and $1328 \\div 16 = 83$.",
+    "per_choice": {
+     "B": "Treats the groups as the same size.",
+     "C": "An arithmetic slip.",
+     "D": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted totals, starting from both groups' own scores."
+   },
+   "family": "t:act-other-groups-mean",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "83"
+    },
+    {
+     "id": "B",
+     "text": "85"
+    },
+    {
+     "id": "C",
+     "text": "88"
+    },
+    {
+     "id": "D",
+     "text": "91"
+    }
+   ],
+   "id": "act-other-groups-mean-9183703c"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "center_spread",
+   "skills": [
+    "a combined mean is weighted"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The mean score of all 34 students who took a test was 88. The mean score of the 10 students in the morning group was 76. What was the mean score of the other 24 students?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Turn means into totals: $34 \\times 88$ and $10 \\times 76$.",
+    "trap": "The groups are not the same size, so the middle of the two means is not the overall mean.",
+    "full": "$2{,}992 - 760 = 2232$, and $2232 \\div 24 = 93$.",
+    "per_choice": {
+     "A": "An arithmetic slip.",
+     "C": "An arithmetic slip.",
+     "D": "Treats the groups as the same size."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted totals, starting from both groups' own scores."
+   },
+   "family": "t:act-other-groups-mean",
+   "variant": "34",
+   "choices": [
+    {
+     "id": "A",
+     "text": "90"
+    },
+    {
+     "id": "B",
+     "text": "93"
+    },
+    {
+     "id": "C",
+     "text": "98"
+    },
+    {
+     "id": "D",
+     "text": "100"
+    }
+   ],
+   "id": "act-other-groups-mean-5d97c932"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "two_variable",
+   "skills": [
+    "a residual is real minus predicted"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A line of best fit for a set of data is $y = 3x + 30$, where $x$ is hours of practice and $y$ is a score. One student practiced 10 hours and scored 64. How many points higher is that than the line predicts?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Put $x = 10$ in the line first.",
+    "trap": "The question is about the gap between the point and the line, not the score itself.",
+    "full": "The line gives $3(10) + 30 = 60$. $64 - 60 = 4$.",
+    "per_choice": {
+     "A": "An arithmetic slip.",
+     "C": "An arithmetic slip.",
+     "D": "The score at zero hours."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted the predicted score, found a second time by search."
+   },
+   "family": "t:act-above-the-line",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "30"
+    }
+   ],
+   "id": "act-above-the-line-72fb96e4"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "two_variable",
+   "skills": [
+    "a residual is real minus predicted"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A line of best fit for a set of data is $y = 3x + 34$, where $x$ is hours of practice and $y$ is a score. One student practiced 12 hours and scored 78. How many points higher is that than the line predicts?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Put $x = 12$ in the line first.",
+    "trap": "The question is about the gap between the point and the line, not the score itself.",
+    "full": "The line gives $3(12) + 34 = 70$. $78 - 70 = 8$.",
+    "per_choice": {
+     "A": "An arithmetic slip.",
+     "C": "An arithmetic slip.",
+     "D": "Leaves out the 34."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted the predicted score, found a second time by search."
+   },
+   "family": "t:act-above-the-line",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "9"
+    },
+    {
+     "id": "D",
+     "text": "42"
+    }
+   ],
+   "id": "act-above-the-line-d1d6a9c7"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "two_variable",
+   "skills": [
+    "a residual is real minus predicted"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A line of best fit for a set of data is $y = 2x + 21$, where $x$ is hours of practice and $y$ is a score. One student practiced 6 hours and scored 37. How many points higher is that than the line predicts?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Put $x = 6$ in the line first.",
+    "trap": "The question is about the gap between the point and the line, not the score itself.",
+    "full": "The line gives $2(6) + 21 = 33$. $37 - 33 = 4$.",
+    "per_choice": {
+     "A": "The predicted score.",
+     "B": "Leaves out the hours.",
+     "D": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted the predicted score, found a second time by search."
+   },
+   "family": "t:act-above-the-line",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "33"
+    },
+    {
+     "id": "B",
+     "text": "16"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "3"
+    }
+   ],
+   "id": "act-above-the-line-7e0ea4bd"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "at least: count what is left out"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A committee of 4 people is chosen from 3 teachers and 4 parents. How many different committees have at least 2 teachers?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Add the cases: exactly 2 teachers, exactly 3, exactly 4.",
+    "trap": "Picking 2 teachers and then anyone counts the same committee more than once.",
+    "full": "$3 \\times 6 + 1 \\times 4 + 0 \\times 1 = 22$.",
+    "per_choice": {
+     "A": "Counts at least 1 teacher.",
+     "B": "Picks 2 teachers, then anyone. That counts some committees more than once.",
+     "C": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the cases, then listed every committee."
+   },
+   "family": "t:act-at-least-two",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "34"
+    },
+    {
+     "id": "B",
+     "text": "30"
+    },
+    {
+     "id": "C",
+     "text": "25"
+    },
+    {
+     "id": "D",
+     "text": "22"
+    }
+   ],
+   "id": "act-at-least-two-adaa2ff7"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "at least: count what is left out"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A committee of 3 people is chosen from 5 teachers and 4 parents. How many different committees have at least 2 teachers?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Add the cases: exactly 2 teachers, exactly 3.",
+    "trap": "Picking 2 teachers and then anyone counts the same committee more than once.",
+    "full": "$10 \\times 4 + 10 \\times 1 = 50$.",
+    "per_choice": {
+     "B": "An arithmetic slip.",
+     "C": "Counts at least 1 teacher.",
+     "D": "Counts every committee."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the cases, then listed every committee."
+   },
+   "family": "t:act-at-least-two",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "50"
+    },
+    {
+     "id": "B",
+     "text": "55"
+    },
+    {
+     "id": "C",
+     "text": "80"
+    },
+    {
+     "id": "D",
+     "text": "84"
+    }
+   ],
+   "id": "act-at-least-two-0c027559"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "at least: count what is left out"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A committee of 3 people is chosen from 3 teachers and 4 parents. How many different committees have at least 2 teachers?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Add the cases: exactly 2 teachers, exactly 3.",
+    "trap": "Picking 2 teachers and then anyone counts the same committee more than once.",
+    "full": "$3 \\times 4 + 1 \\times 1 = 13$.",
+    "per_choice": {
+     "B": "Counts the committees that do not fit.",
+     "C": "Counts at least 1 teacher.",
+     "D": "Counts every committee."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the cases, then listed every committee."
+   },
+   "family": "t:act-at-least-two",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "13"
+    },
+    {
+     "id": "B",
+     "text": "22"
+    },
+    {
+     "id": "C",
+     "text": "31"
+    },
+    {
+     "id": "D",
+     "text": "35"
+    }
+   ],
+   "id": "act-at-least-two-007ce843"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "at least one is 1 minus none"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The probability that it rains on Saturday is $\\frac{1}{4}$. The probability that it rains on Sunday is $\\frac{2}{5}$, whatever happens on Saturday. What is the probability that it rains on at least one of the two days?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Find the chance of no rain: $\\frac{3}{4} \\times \\frac{3}{5}$.",
+    "trap": "Adding the two chances counts a weekend with rain on both days twice.",
+    "full": "$1 - \\frac{9}{20} = \\frac{11}{20}$.",
+    "per_choice": {
+     "A": "Rain on both days.",
+     "B": "Adds the two, which counts rain on both days twice.",
+     "C": "At least one dry day."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took away the chance of none, then added the three ways it can rain."
+   },
+   "family": "t:act-at-least-one",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{1}{10}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{13}{20}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{9}{10}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{11}{20}$"
+    }
+   ],
+   "id": "act-at-least-one-de256d97"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "at least one is 1 minus none"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The probability that it rains on Saturday is $\\frac{2}{3}$. The probability that it rains on Sunday is $\\frac{1}{5}$, whatever happens on Saturday. What is the probability that it rains on at least one of the two days?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Find the chance of no rain: $\\frac{1}{3} \\times \\frac{4}{5}$.",
+    "trap": "Adding the two chances counts a weekend with rain on both days twice.",
+    "full": "$1 - \\frac{4}{15} = \\frac{11}{15}$.",
+    "per_choice": {
+     "A": "Rain on both days.",
+     "B": "The larger one alone.",
+     "D": "Adds the two, which counts rain on both days twice."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took away the chance of none, then added the three ways it can rain."
+   },
+   "family": "t:act-at-least-one",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{2}{15}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{2}{3}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{11}{15}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{13}{15}$"
+    }
+   ],
+   "id": "act-at-least-one-281a157e"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "at least one is 1 minus none"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The probability that it rains on Saturday is $\\frac{1}{4}$. The probability that it rains on Sunday is $\\frac{1}{3}$, whatever happens on Saturday. What is the probability that it rains on at least one of the two days?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Find the chance of no rain: $\\frac{3}{4} \\times \\frac{2}{3}$.",
+    "trap": "Adding the two chances counts a weekend with rain on both days twice.",
+    "full": "$1 - \\frac{1}{2} = \\frac{1}{2}$.",
+    "per_choice": {
+     "A": "Rain on both days.",
+     "C": "Adds the two, which counts rain on both days twice.",
+     "D": "Rain on exactly one day."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took away the chance of none, then added the three ways it can rain."
+   },
+   "family": "t:act-at-least-one",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{1}{12}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{7}{12}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{5}{12}$"
+    }
+   ],
+   "id": "act-at-least-one-f857da25"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "the second draw depends on the first"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bag holds 8 green tickets and 8 yellow tickets. Two tickets are taken out at random, one after the other, and the first is not put back. What is the probability that both are the same color?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Add two cases: both green, or both yellow.",
+    "trap": "After the first draw there is one fewer in the bag, and one fewer of that color.",
+    "full": "$\\frac{1}{2} \\times \\frac{7}{15} + \\frac{1}{2} \\times \\frac{7}{15} = \\frac{7}{15}$.",
+    "per_choice": {
+     "A": "Puts the first one back.",
+     "C": "Both green only.",
+     "D": "Two different colors."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the two cases, then listed every pair."
+   },
+   "family": "t:act-same-color",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{7}{15}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{7}{30}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{8}{15}$"
+    }
+   ],
+   "id": "act-same-color-b0dd75d5"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "the second draw depends on the first"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bag holds 3 green tickets and 6 yellow tickets. Two tickets are taken out at random, one after the other, and the first is not put back. What is the probability that both are the same color?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Add two cases: both green, or both yellow.",
+    "trap": "After the first draw there is one fewer in the bag, and one fewer of that color.",
+    "full": "$\\frac{1}{3} \\times \\frac{1}{4} + \\frac{2}{3} \\times \\frac{5}{8} = \\frac{1}{2}$.",
+    "per_choice": {
+     "B": "Puts the first one back.",
+     "C": "Both green only.",
+     "D": "Both yellow only."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the two cases, then listed every pair."
+   },
+   "family": "t:act-same-color",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{5}{9}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{1}{12}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{5}{12}$"
+    }
+   ],
+   "id": "act-same-color-5a1cd216"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "the second draw depends on the first"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bag holds 8 black socks and 4 gray socks. Two socks are taken out at random, one after the other, and the first is not put back. What is the probability that both are the same color?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Add two cases: both black, or both gray.",
+    "trap": "After the first draw there is one fewer in the bag, and one fewer of that color.",
+    "full": "$\\frac{2}{3} \\times \\frac{7}{11} + \\frac{1}{3} \\times \\frac{3}{11} = \\frac{17}{33}$.",
+    "per_choice": {
+     "A": "Both gray only.",
+     "B": "Puts the first one back.",
+     "D": "Both black only."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the two cases, then listed every pair."
+   },
+   "family": "t:act-same-color",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{1}{11}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{5}{9}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{17}{33}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{14}{33}$"
+    }
+   ],
+   "id": "act-same-color-1561a522"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "counting",
+   "skills": [
+    "count the rows to leave out"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "6 songs, each by a different singer, are put in a playlist. Ana and Dev, two of the 6, may not have songs right after one another. How many different orders are possible?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Count every order, then take away those with Ana and Dev together.",
+    "trap": "Two people together can stand in 2 orders, so count the pairs twice.",
+    "full": "$6! = 720$. Together they act as one, in 2 orders: $2 \\times 5! = 240$. That leaves 480.",
+    "per_choice": {
+     "A": "Places only the others.",
+     "B": "Counts the two as one.",
+     "D": "Leaves out the rule."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took away the orders that break the rule, then listed every order."
+   },
+   "family": "t:act-kept-apart",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "24"
+    },
+    {
+     "id": "B",
+     "text": "120"
+    },
+    {
+     "id": "C",
+     "text": "480"
+    },
+    {
+     "id": "D",
+     "text": "720"
+    }
+   ],
+   "id": "act-kept-apart-6021894f"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "counting",
+   "skills": [
+    "count the rows to leave out"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "4 runners line up for a photo in one row. Dev and Farid, two of the 4, may not stand next to each other. How many different orders are possible?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Count every order, then take away those with Dev and Farid together.",
+    "trap": "Two people together can stand in 2 orders, so count the pairs twice.",
+    "full": "$4! = 24$. Together they act as one, in 2 orders: $2 \\times 3! = 12$. That leaves 12.",
+    "per_choice": {
+     "B": "An arithmetic slip.",
+     "C": "Forgets that the two can be side by side in 2 orders.",
+     "D": "Leaves out the rule."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took away the orders that break the rule, then listed every order."
+   },
+   "family": "t:act-kept-apart",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12"
+    },
+    {
+     "id": "B",
+     "text": "14"
+    },
+    {
+     "id": "C",
+     "text": "18"
+    },
+    {
+     "id": "D",
+     "text": "24"
+    }
+   ],
+   "id": "act-kept-apart-f71ef952"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "counting",
+   "skills": [
+    "count the rows to leave out"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "6 students sit in a row of 6 chairs. Hana and Dev, two of the 6, may not sit next to each other. How many different orders are possible?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Count every order, then take away those with Hana and Dev together.",
+    "trap": "Two people together can stand in 2 orders, so count the pairs twice.",
+    "full": "$6! = 720$. Together they act as one, in 2 orders: $2 \\times 5! = 240$. That leaves 480.",
+    "per_choice": {
+     "A": "Places only the others.",
+     "B": "The orders that break the rule.",
+     "D": "Leaves out the rule."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took away the orders that break the rule, then listed every order."
+   },
+   "family": "t:act-kept-apart",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "24"
+    },
+    {
+     "id": "B",
+     "text": "240"
+    },
+    {
+     "id": "C",
+     "text": "480"
+    },
+    {
+     "id": "D",
+     "text": "720"
+    }
+   ],
+   "id": "act-kept-apart-2941c1b7"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "counting",
+   "skills": [
+    "three groups that overlap"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a class of 42 students, 21 are in the chess club, 18 are in the drama club and 16 are in the garden club. Exactly 9 students are in exactly two of the clubs. 4 students are in none of them. How many students are in all three?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Add the clubs: $21 + 18 + 16 = 55$. Students in two clubs are counted twice, students in three are counted three times.",
+    "trap": "A student in all three clubs is two extra counts, not one.",
+    "full": "$55 - 9 - 2t = 38$, so $t = 4$.",
+    "per_choice": {
+     "B": "An arithmetic slip.",
+     "C": "Takes off the students in all three once. They were counted three times.",
+     "D": "Everyone counted more than once."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the count, starting from a class built part by part."
+   },
+   "family": "t:act-three-clubs",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "13"
+    }
+   ],
+   "id": "act-three-clubs-b81a30bb"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "counting",
+   "skills": [
+    "three groups that overlap"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a class of 42 students, 15 are in the chess club, 18 are in the drama club and 13 are in the garden club. Exactly 8 students are in exactly two of the clubs. 8 students are in none of them. How many students are in all three?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Add the clubs: $15 + 18 + 13 = 46$. Students in two clubs are counted twice, students in three are counted three times.",
+    "trap": "A student in all three clubs is two extra counts, not one.",
+    "full": "$46 - 8 - 2t = 34$, so $t = 2$.",
+    "per_choice": {
+     "A": "An arithmetic slip.",
+     "B": "Takes off the students in all three once. They were counted three times.",
+     "C": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the count, starting from a class built part by part."
+   },
+   "family": "t:act-three-clubs",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "2"
+    }
+   ],
+   "id": "act-three-clubs-f634c8f9"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "counting",
+   "skills": [
+    "three groups that overlap"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a class of 39 students, 14 are in the chess club, 19 are in the drama club and 17 are in the garden club. Exactly 13 students are in exactly two of the clubs. 8 students are in none of them. How many students are in all three?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Add the clubs: $14 + 19 + 17 = 50$. Students in two clubs are counted twice, students in three are counted three times.",
+    "trap": "A student in all three clubs is two extra counts, not one.",
+    "full": "$50 - 13 - 2t = 31$, so $t = 3$.",
+    "per_choice": {
+     "A": "An arithmetic slip.",
+     "C": "An arithmetic slip.",
+     "D": "Takes off the students in all three once. They were counted three times."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the count, starting from a class built part by part."
+   },
+   "family": "t:act-three-clubs",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "6"
+    }
+   ],
+   "id": "act-three-clubs-2ef09d0a"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "work back from a probability to a count"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A box contains 25 pumpkin seeds, 13 melon seeds, and some bean seeds. If one is selected at random, the probability that it is a bean one is $\\frac{3}{5}$. How many bean seeds are in the box?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The other 38 seeds are $\\frac{2}{5}$ of the box.",
+    "trap": "The bean seeds are part of the total, so the total is not 38.",
+    "full": "$\\frac{2}{5}$ of the total is 38, so the total is 95. Then 95 − 38 = 57.",
+    "per_choice": {
+     "A": "The top of the fraction only. The probability gives a share, not a count.",
+     "B": "The bottom of the fraction only.",
+     "C": "The number that are not bean."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the share that is left, then tried every count."
+   },
+   "family": "t:act-count-from-a-chance",
+   "variant": "33",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "38"
+    },
+    {
+     "id": "D",
+     "text": "57"
+    }
+   ],
+   "id": "act-count-from-a-chance-725c6d4d"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "work back from a probability to a count"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A box contains 26 history cards, 16 science cards, and some music cards. If one is selected at random, the probability that it is a music one is $\\frac{3}{5}$. How many music cards are in the box?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The other 42 cards are $\\frac{2}{5}$ of the box.",
+    "trap": "The music cards are part of the total, so the total is not 42.",
+    "full": "$\\frac{2}{5}$ of the total is 42, so the total is 105. Then 105 − 42 = 63.",
+    "per_choice": {
+     "A": "The top of the fraction only. The probability gives a share, not a count.",
+     "B": "The bottom of the fraction only.",
+     "C": "The number that are not music."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the share that is left, then tried every count."
+   },
+   "family": "t:act-count-from-a-chance",
+   "variant": "110",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "42"
+    },
+    {
+     "id": "D",
+     "text": "63"
+    }
+   ],
+   "id": "act-count-from-a-chance-40ec1bd1"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "work back from a probability to a count"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A box contains 18 history cards, 6 science cards, and some music cards. If one is selected at random, the probability that it is a music one is $\\frac{3}{5}$. How many music cards are in the box?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The other 24 cards are $\\frac{2}{5}$ of the box.",
+    "trap": "The music cards are part of the total, so the total is not 24.",
+    "full": "$\\frac{2}{5}$ of the total is 24, so the total is 60. Then 60 − 24 = 36.",
+    "per_choice": {
+     "A": "The top of the fraction only. The probability gives a share, not a count.",
+     "B": "The bottom of the fraction only.",
+     "C": "The number that are not music."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the share that is left, then tried every count."
+   },
+   "family": "t:act-count-from-a-chance",
+   "variant": "181",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "24"
+    },
+    {
+     "id": "D",
+     "text": "36"
+    }
+   ],
+   "id": "act-count-from-a-chance-8484ae04"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "a condition can take in two rows"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table summarizes the distances, in miles, that a group of employees travel to work and how they travel. One employee is selected at random from those in the table. Given that the employee travels at least 10 miles, what is the probability that the employee travels by car?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Two rows fit the condition, with 32 + 26 = 58 people.",
+    "trap": "\"Given that\" sets the bottom number. Use only the rows that fit it.",
+    "full": "In those two rows, 8 + 18 = 26 fit. The probability is $\\frac{26}{58}$.",
+    "per_choice": {
+     "A": "The probability of the other column.",
+     "B": "Ignores the condition.",
+     "D": "Uses only one of the two rows that fit the condition."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the two rows, then counted the cells again."
+   },
+   "family": "t:act-two-rows-at-once",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{32}{58}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{72}{144}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{26}{58}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{18}{26}$"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "",
+     "Car",
+     "Bus",
+     "Total"
+    ],
+    "rows": [
+     [
+      "Less than 5",
+      31,
+      19,
+      50
+     ],
+     [
+      "5 to 9",
+      15,
+      21,
+      36
+     ],
+     [
+      "10 to 19",
+      8,
+      24,
+      32
+     ],
+     [
+      "20 or more",
+      18,
+      8,
+      26
+     ],
+     [
+      "Total",
+      72,
+      72,
+      144
+     ]
+    ]
+   },
+   "id": "act-two-rows-at-once-cd7f4662"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "a condition can take in two rows"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table summarizes the ages of the people at a museum and whether they are members. One person is selected at random from those in the table. Given that the person is at least 40 years old, what is the probability that the person is a member?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Two rows fit the condition, with 73 + 17 = 90 people.",
+    "trap": "\"Given that\" sets the bottom number. Use only the rows that fit it.",
+    "full": "In those two rows, 38 + 11 = 49 fit. The probability is $\\frac{49}{90}$.",
+    "per_choice": {
+     "A": "Divides by everyone, although the condition leaves out two rows.",
+     "B": "The probability of the other column.",
+     "C": "Uses only one of the two rows that fit the condition."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the two rows, then counted the cells again."
+   },
+   "family": "t:act-two-rows-at-once",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{49}{181}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{41}{90}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{11}{17}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{49}{90}$"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "",
+     "Member",
+     "Not a member",
+     "Total"
+    ],
+    "rows": [
+     [
+      "Under 18",
+      33,
+      12,
+      45
+     ],
+     [
+      "18 to 39",
+      27,
+      19,
+      46
+     ],
+     [
+      "40 to 64",
+      38,
+      35,
+      73
+     ],
+     [
+      "65 or older",
+      11,
+      6,
+      17
+     ],
+     [
+      "Total",
+      109,
+      72,
+      181
+     ]
+    ]
+   },
+   "id": "act-two-rows-at-once-008f1d05"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "a condition can take in two rows"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table summarizes the distances, in miles, that a group of employees travel to work and how they travel. One employee is selected at random from those in the table. Given that the employee travels less than 10 miles, what is the probability that the employee travels by bus?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Two rows fit the condition, with 49 + 35 = 84 people.",
+    "trap": "\"Given that\" sets the bottom number. Use only the rows that fit it.",
+    "full": "In those two rows, 25 + 21 = 46 fit. The probability is $\\frac{46}{84}$.",
+    "per_choice": {
+     "A": "Divides by everyone who travels by bus. That answers the question the other way around.",
+     "B": "Ignores the condition.",
+     "D": "The probability of the other column."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the two rows, then counted the cells again."
+   },
+   "family": "t:act-two-rows-at-once",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{46}{62}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{62}{130}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{46}{84}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{38}{84}$"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "",
+     "Car",
+     "Bus",
+     "Total"
+    ],
+    "rows": [
+     [
+      "Less than 5",
+      24,
+      25,
+      49
+     ],
+     [
+      "5 to 9",
+      14,
+      21,
+      35
+     ],
+     [
+      "10 to 19",
+      14,
+      11,
+      25
+     ],
+     [
+      "20 or more",
+      16,
+      5,
+      21
+     ],
+     [
+      "Total",
+      68,
+      62,
+      130
+     ]
+    ]
+   },
+   "id": "act-two-rows-at-once-6beaf264"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "build the table from percentages"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Of the 400 employees at a hospital, 60% work at night and the rest work during the day. Of those who work at night, 60% take the train to work. Of those who work during the day, 15% take the train to work. If one employee who takes the train to work is selected at random, what is the probability that this employee works at night?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Turn the percentages into counts: 144 and 24 employees take the train to work.",
+    "trap": "The two groups are different sizes, so their percentages cannot be compared directly.",
+    "full": "60% of 400 is 240, and 60% of 240 is 144. The other 160 give 15%, or 24. The probability is $\\frac{144}{168} = \\frac{6}{7}$.",
+    "per_choice": {
+     "A": "The probability of the other group.",
+     "B": "Divides by all 400, not by those who take the train to work.",
+     "C": "Compares the two percentages as if the groups were the same size."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built the counts, then listed everyone who fits the condition."
+   },
+   "family": "t:act-table-from-percentages",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{1}{7}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{9}{25}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{4}{5}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{6}{7}$"
+    }
+   ],
+   "id": "act-table-from-percentages-e073f6ab"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "build the table from percentages"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Of the 200 employees at a hospital, 40% work at night and the rest work during the day. Of those who work at night, 70% take the train to work. Of those who work during the day, 35% take the train to work. If one employee who takes the train to work is selected at random, what is the probability that this employee works at night?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Turn the percentages into counts: 56 and 42 employees take the train to work.",
+    "trap": "The two groups are different sizes, so their percentages cannot be compared directly.",
+    "full": "40% of 200 is 80, and 70% of 80 is 56. The other 120 give 35%, or 42. The probability is $\\frac{56}{98} = \\frac{4}{7}$.",
+    "per_choice": {
+     "B": "The probability of the other group.",
+     "C": "Ignores the condition.",
+     "D": "Divides by all 200, not by those who take the train to work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built the counts, then listed everyone who fits the condition."
+   },
+   "family": "t:act-table-from-percentages",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{4}{7}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{3}{7}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{2}{5}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{7}{25}$"
+    }
+   ],
+   "id": "act-table-from-percentages-34bf60be"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "probability",
+   "skills": [
+    "build the table from percentages"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Of the 400 students at a school, 60% are seniors and the rest are not seniors. Of those who are seniors, 20% play a sport. Of those who are not seniors, 50% play a sport. If one student who plays a sport is selected at random, what is the probability that this student is a senior?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Turn the percentages into counts: 48 and 80 students play a sport.",
+    "trap": "The two groups are different sizes, so their percentages cannot be compared directly.",
+    "full": "60% of 400 is 240, and 20% of 240 is 48. The other 160 give 50%, or 80. The probability is $\\frac{48}{128} = \\frac{3}{8}$.",
+    "per_choice": {
+     "A": "Compares the two percentages as if the groups were the same size.",
+     "C": "Ignores the condition.",
+     "D": "The probability of the other group."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built the counts, then listed everyone who fits the condition."
+   },
+   "family": "t:act-table-from-percentages",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{2}{7}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{3}{8}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{3}{5}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{5}{8}$"
+    }
+   ],
+   "id": "act-table-from-percentages-ba9d9c6e"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "center_spread",
+   "skills": [
+    "read a box plot"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The box plots summarize the numbers of loaves two bakeries sold each day last month. Which statement about the two data sets is true?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Read the line inside each box for the median, the ends of the box for the interquartile range, and the ends of the whiskers for the range.",
+    "trap": "A plot that is longer overall can still have the shorter box.",
+    "full": "Medians: 40 and 25. Interquartile ranges: 40 and 25. Ranges: 50 and 55. Each pair is in the order Bakery X, Bakery Y.",
+    "per_choice": {
+     "A": "The interquartile range is 40 for Bakery X and 25 for Bakery Y.",
+     "B": "The interquartile range is 40 for Bakery X and 25 for Bakery Y.",
+     "C": "The range is 50 for Bakery X and 55 for Bakery Y."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Computed all three measures for both plots and tested every choice."
+   },
+   "family": "t:act-two-box-plots",
+   "variant": "13",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The interquartile range is the same for both."
+    },
+    {
+     "id": "B",
+     "text": "The interquartile range for Bakery Y is greater than the interquartile range for Bakery X."
+    },
+    {
+     "id": "C",
+     "text": "The range for Bakery X is greater than the range for Bakery Y."
+    },
+    {
+     "id": "D",
+     "text": "The median for Bakery X is greater than the median for Bakery Y."
+    }
+   ],
+   "figure": {
+    "kind": "chart",
+    "type": "box",
+    "categories": [
+     "Bakery X",
+     "Bakery Y"
+    ],
+    "series": [
+     {
+      "data": [
+       {
+        "min": 15,
+        "q1": 20,
+        "median": 40,
+        "q3": 60,
+        "max": 65
+       },
+       {
+        "min": 5,
+        "q1": 20,
+        "median": 25,
+        "q3": 45,
+        "max": 60
+       }
+      ]
+     }
+    ],
+    "y": {
+     "label": "Loaves",
+     "min": 0,
+     "step": 5
+    }
+   },
+   "id": "act-two-box-plots-d39d068a"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "center_spread",
+   "skills": [
+    "read a box plot"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The box plots summarize the times of trips on two bus routes. Which statement about the two data sets is true?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Read the line inside each box for the median, the ends of the box for the interquartile range, and the ends of the whiskers for the range.",
+    "trap": "A plot that is longer overall can still have the shorter box.",
+    "full": "Medians: 30 and 55. Interquartile ranges: 35 and 25. Ranges: 50 and 60. Each pair is in the order Route 1, Route 2.",
+    "per_choice": {
+     "A": "The interquartile range is 35 for Route 1 and 25 for Route 2.",
+     "B": "The range is 50 for Route 1 and 60 for Route 2.",
+     "D": "The interquartile range is 35 for Route 1 and 25 for Route 2."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Computed all three measures for both plots and tested every choice."
+   },
+   "family": "t:act-two-box-plots",
+   "variant": "26",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The interquartile range for Route 2 is greater than the interquartile range for Route 1."
+    },
+    {
+     "id": "B",
+     "text": "The range for Route 1 is greater than the range for Route 2."
+    },
+    {
+     "id": "C",
+     "text": "The median for Route 2 is greater than the median for Route 1."
+    },
+    {
+     "id": "D",
+     "text": "The interquartile range is the same for both."
+    }
+   ],
+   "figure": {
+    "kind": "chart",
+    "type": "box",
+    "categories": [
+     "Route 1",
+     "Route 2"
+    ],
+    "series": [
+     {
+      "data": [
+       {
+        "min": 10,
+        "q1": 15,
+        "median": 30,
+        "q3": 50,
+        "max": 60
+       },
+       {
+        "min": 20,
+        "q1": 35,
+        "median": 55,
+        "q3": 60,
+        "max": 80
+       }
+      ]
+     }
+    ],
+    "y": {
+     "label": "Minutes",
+     "min": 0,
+     "step": 5
+    }
+   },
+   "id": "act-two-box-plots-b70d5e3e"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "center_spread",
+   "skills": [
+    "read a box plot"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The box plots summarize the scores of two classes on a quiz. Which statement about the two data sets is true?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Read the line inside each box for the median, the ends of the box for the interquartile range, and the ends of the whiskers for the range.",
+    "trap": "A plot that is longer overall can still have the shorter box.",
+    "full": "Medians: 45 and 30. Interquartile ranges: 30 and 25. Ranges: 40 and 65. Each pair is in the order Class P, Class Q.",
+    "per_choice": {
+     "B": "The interquartile range is 30 for Class P and 25 for Class Q.",
+     "C": "The interquartile range is 30 for Class P and 25 for Class Q.",
+     "D": "The range is 40 for Class P and 65 for Class Q."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Computed all three measures for both plots and tested every choice."
+   },
+   "family": "t:act-two-box-plots",
+   "variant": "27",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The median for Class P is greater than the median for Class Q."
+    },
+    {
+     "id": "B",
+     "text": "The interquartile range is the same for both."
+    },
+    {
+     "id": "C",
+     "text": "The interquartile range for Class Q is greater than the interquartile range for Class P."
+    },
+    {
+     "id": "D",
+     "text": "The range for Class P is greater than the range for Class Q."
+    }
+   ],
+   "figure": {
+    "kind": "chart",
+    "type": "box",
+    "categories": [
+     "Class P",
+     "Class Q"
+    ],
+    "series": [
+     {
+      "data": [
+       {
+        "min": 25,
+        "q1": 30,
+        "median": 45,
+        "q3": 60,
+        "max": 65
+       },
+       {
+        "min": 5,
+        "q1": 25,
+        "median": 30,
+        "q3": 50,
+        "max": 70
+       }
+      ]
+     }
+    ],
+    "y": {
+     "label": "Points",
+     "min": 0,
+     "step": 5
+    }
+   },
+   "id": "act-two-box-plots-30f2e973"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "center_spread",
+   "skills": [
+    "standard deviation measures distance from the mean"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The frequency table shows the distributions of two data sets, A and B. Which statement correctly compares the two data sets?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Both sets are symmetric around 14, so both means are 14.",
+    "trap": "Standard deviation depends on how far the values are from the mean, not on how many different values there are.",
+    "full": "In data set A, more of the values are at 12 and 16, the farthest from the mean. That makes its standard deviation greater.",
+    "per_choice": {
+     "A": "Both tables are symmetric around 14, so the means are equal.",
+     "C": "The two data sets have the same values listed, but not the same number of each.",
+     "D": "Most values in this data set are at or near the mean, so its standard deviation is smaller."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared the shapes, then computed both variances."
+   },
+   "family": "t:act-which-spreads-more",
+   "variant": "21",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The mean and the standard deviation of data set A are both greater."
+    },
+    {
+     "id": "B",
+     "text": "The means are equal, and the standard deviation of data set A is greater."
+    },
+    {
+     "id": "C",
+     "text": "The means are equal, and the standard deviations are equal."
+    },
+    {
+     "id": "D",
+     "text": "The means are equal, and the standard deviation of data set B is greater."
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Value",
+     "Frequency in data set A",
+     "Frequency in data set B"
+    ],
+    "rows": [
+     [
+      12,
+      11,
+      1
+     ],
+     [
+      13,
+      4,
+      4
+     ],
+     [
+      14,
+      1,
+      11
+     ],
+     [
+      15,
+      4,
+      4
+     ],
+     [
+      16,
+      11,
+      1
+     ]
+    ]
+   },
+   "id": "act-which-spreads-more-9d10abc3"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "center_spread",
+   "skills": [
+    "standard deviation measures distance from the mean"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The frequency table shows the distributions of two data sets, A and B. Which statement correctly compares the two data sets?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Both sets are symmetric around 39, so both means are 39.",
+    "trap": "Standard deviation depends on how far the values are from the mean, not on how many different values there are.",
+    "full": "In data set A, more of the values are at 29 and 49, the farthest from the mean. That makes its standard deviation greater.",
+    "per_choice": {
+     "B": "Most values in this data set are at or near the mean, so its standard deviation is smaller.",
+     "C": "The two data sets have the same values listed, but not the same number of each.",
+     "D": "Both tables are symmetric around 39, so the means are equal."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared the shapes, then computed both variances."
+   },
+   "family": "t:act-which-spreads-more",
+   "variant": "25",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The means are equal, and the standard deviation of data set A is greater."
+    },
+    {
+     "id": "B",
+     "text": "The means are equal, and the standard deviation of data set B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The means are equal, and the standard deviations are equal."
+    },
+    {
+     "id": "D",
+     "text": "The mean and the standard deviation of data set A are both greater."
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Value",
+     "Frequency in data set A",
+     "Frequency in data set B"
+    ],
+    "rows": [
+     [
+      29,
+      6,
+      3
+     ],
+     [
+      34,
+      4,
+      4
+     ],
+     [
+      39,
+      3,
+      6
+     ],
+     [
+      44,
+      4,
+      4
+     ],
+     [
+      49,
+      6,
+      3
+     ]
+    ]
+   },
+   "id": "act-which-spreads-more-4c81c75d"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "center_spread",
+   "skills": [
+    "standard deviation measures distance from the mean"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The frequency table shows the distributions of two data sets, A and B. Which statement correctly compares the two data sets?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Both sets are symmetric around 10, so both means are 10.",
+    "trap": "Standard deviation depends on how far the values are from the mean, not on how many different values there are.",
+    "full": "In data set B, more of the values are at 6 and 14, the farthest from the mean. That makes its standard deviation greater.",
+    "per_choice": {
+     "A": "The two data sets have the same values listed, but not the same number of each.",
+     "B": "Both tables are symmetric around 10, so the means are equal.",
+     "C": "Most values in this data set are at or near the mean, so its standard deviation is smaller."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Compared the shapes, then computed both variances."
+   },
+   "family": "t:act-which-spreads-more",
+   "variant": "27",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The means are equal, and the standard deviations are equal."
+    },
+    {
+     "id": "B",
+     "text": "The mean and the standard deviation of data set B are both greater."
+    },
+    {
+     "id": "C",
+     "text": "The means are equal, and the standard deviation of data set A is greater."
+    },
+    {
+     "id": "D",
+     "text": "The means are equal, and the standard deviation of data set B is greater."
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Value",
+     "Frequency in data set A",
+     "Frequency in data set B"
+    ],
+    "rows": [
+     [
+      6,
+      2,
+      6
+     ],
+     [
+      8,
+      5,
+      5
+     ],
+     [
+      10,
+      6,
+      2
+     ],
+     [
+      12,
+      5,
+      5
+     ],
+     [
+      14,
+      2,
+      6
+     ]
+    ]
+   },
+   "id": "act-which-spreads-more-20b4aec6"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "center_spread",
+   "skills": [
+    "find the interval that holds the median"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table summarizes the number of teachers for each of the 21 schools in a district. Which of the following could be the median number of teachers for these schools?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The median of 21 values is value number 11 when they are in order.",
+    "trap": "The median is not simply in the middle row. Count down the frequencies.",
+    "full": "Adding the frequencies gives 4, 7, 10, 15. Value number 11 is in the row from 38 to 43, and only 41 is in that row.",
+    "per_choice": {
+     "A": "In this row, fewer than half of the schools have already been counted by the end.",
+     "B": "In this row, fewer than half of the schools have already been counted by the end.",
+     "D": "In the row with the greatest frequency, which is not where the middle value falls."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the frequencies, then listed the row of every value."
+   },
+   "family": "t:act-median-in-an-interval",
+   "variant": "16",
+   "choices": [
+    {
+     "id": "A",
+     "text": "23"
+    },
+    {
+     "id": "B",
+     "text": "29"
+    },
+    {
+     "id": "C",
+     "text": "41"
+    },
+    {
+     "id": "D",
+     "text": "47"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Number of teachers",
+     "Number of schools"
+    ],
+    "rows": [
+     [
+      "20 to 25",
+      4
+     ],
+     [
+      "26 to 31",
+      3
+     ],
+     [
+      "32 to 37",
+      3
+     ],
+     [
+      "38 to 43",
+      5
+     ],
+     [
+      "44 to 49",
+      6
+     ]
+    ]
+   },
+   "id": "act-median-in-an-interval-48cdcdb3"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "center_spread",
+   "skills": [
+    "find the interval that holds the median"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table summarizes the height, in feet, for each of the 37 trees in a grove. Which of the following could be the median height, in feet, for these trees?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The median of 37 values is value number 19 when they are in order.",
+    "trap": "The median is not simply in the middle row. Count down the frequencies.",
+    "full": "Adding the frequencies gives 11, 20. Value number 19 is in the row from 11 to 20, and only 16 is in that row.",
+    "per_choice": {
+     "A": "In the row with the greatest frequency, which is not where the middle value falls.",
+     "C": "In the middle row of the table, but the rows do not hold equal numbers.",
+     "D": "In this row, more than half of the trees have already been counted before it starts."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the frequencies, then listed the row of every value."
+   },
+   "family": "t:act-median-in-an-interval",
+   "variant": "138",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6"
+    },
+    {
+     "id": "B",
+     "text": "16"
+    },
+    {
+     "id": "C",
+     "text": "26"
+    },
+    {
+     "id": "D",
+     "text": "46"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Height (feet)",
+     "Number of trees"
+    ],
+    "rows": [
+     [
+      "1 to 10",
+      11
+     ],
+     [
+      "11 to 20",
+      9
+     ],
+     [
+      "21 to 30",
+      7
+     ],
+     [
+      "31 to 40",
+      8
+     ],
+     [
+      "41 to 50",
+      2
+     ]
+    ]
+   },
+   "id": "act-median-in-an-interval-099fabd1"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "center_spread",
+   "skills": [
+    "find the interval that holds the median"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table summarizes the length, in minutes, for each of the 27 films at a festival. Which of the following could be the median length, in minutes, for these films?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The median of 27 values is value number 14 when they are in order.",
+    "trap": "The median is not simply in the middle row. Count down the frequencies.",
+    "full": "Adding the frequencies gives 11, 19. Value number 14 is in the row from 25 to 29, and only 27 is in that row.",
+    "per_choice": {
+     "A": "In this row, more than half of the films have already been counted before it starts.",
+     "B": "In the middle row of the table, but the rows do not hold equal numbers.",
+     "D": "In the row with the greatest frequency, which is not where the middle value falls."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the frequencies, then listed the row of every value."
+   },
+   "family": "t:act-median-in-an-interval",
+   "variant": "142",
+   "choices": [
+    {
+     "id": "A",
+     "text": "42"
+    },
+    {
+     "id": "B",
+     "text": "32"
+    },
+    {
+     "id": "C",
+     "text": "27"
+    },
+    {
+     "id": "D",
+     "text": "22"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Length (minutes)",
+     "Number of films"
+    ],
+    "rows": [
+     [
+      "20 to 24",
+      11
+     ],
+     [
+      "25 to 29",
+      8
+     ],
+     [
+      "30 to 34",
+      4
+     ],
+     [
+      "35 to 39",
+      2
+     ],
+     [
+      "40 to 44",
+      2
+     ]
+    ]
+   },
+   "id": "act-median-in-an-interval-61d58356"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "two_variable",
+   "skills": [
+    "say what the slope of a model means"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The scatterplot shows the height, in centimeters, of a plant, at eight times, where $x$ is the number of weeks after planting. The line of best fit $y = 2x + 25$ is also shown. What is the best interpretation of 2 in this context?",
+   "key": "A",
+   "explanation": {
+    "key_step": "2 multiplies $x$, so it is the change in $y$ for each increase of 1 in $x$.",
+    "trap": "The slope is a rate. The constant is the starting value.",
+    "full": "When $x$ goes up by 1 week, the predicted value goes up by 2 centimeters.",
+    "per_choice": {
+     "B": "Turns the rate upside down.",
+     "C": "25 is the starting value, not the rate.",
+     "D": "The value when $x = 0$ is the constant, 25."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Named the slope, then checked it from two points on the line."
+   },
+   "family": "t:act-slope-in-words",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The height is predicted to increase by 2 centimeters each week."
+    },
+    {
+     "id": "B",
+     "text": "It is predicted to take 2 weeks for the height to increase by 1 centimeter."
+    },
+    {
+     "id": "C",
+     "text": "The height is predicted to increase by 25 centimeters each week."
+    },
+    {
+     "id": "D",
+     "text": "The height is predicted to be 2 centimeters when $x = 0$."
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "2*x + 25"
+     }
+    ],
+    "points": [
+     {
+      "x": 1,
+      "y": 24
+     },
+     {
+      "x": 2,
+      "y": 31
+     },
+     {
+      "x": 3,
+      "y": 30
+     },
+     {
+      "x": 4,
+      "y": 35
+     },
+     {
+      "x": 5,
+      "y": 36
+     },
+     {
+      "x": 6,
+      "y": 38
+     },
+     {
+      "x": 7,
+      "y": 40
+     },
+     {
+      "x": 8,
+      "y": 38
+     }
+    ],
+    "x": {
+     "min": 0,
+     "max": 9,
+     "step": 1,
+     "label": "Weeks"
+    },
+    "y": {
+     "min": 0,
+     "max": 50,
+     "step": 5,
+     "label": "Height (centimeters)"
+    }
+   },
+   "id": "act-slope-in-words-7f3e091d"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "two_variable",
+   "skills": [
+    "say what the slope of a model means"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The scatterplot shows the daily sales, in hundreds of dollars, at a shop, at eight times, where $x$ is the number of days after opening. The line of best fit $y = 4x + 15$ is also shown. What is the best interpretation of 4 in this context?",
+   "key": "B",
+   "explanation": {
+    "key_step": "4 multiplies $x$, so it is the change in $y$ for each increase of 1 in $x$.",
+    "trap": "The slope is a rate. The constant is the starting value.",
+    "full": "When $x$ goes up by 1 day, the predicted value goes up by 4 hundred dollars.",
+    "per_choice": {
+     "A": "The value when $x = 0$ is the constant, 15.",
+     "C": "15 is the starting value, not the rate.",
+     "D": "Turns the rate upside down."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Named the slope, then checked it from two points on the line."
+   },
+   "family": "t:act-slope-in-words",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The daily sales is predicted to be 4 hundred dollars when $x = 0$."
+    },
+    {
+     "id": "B",
+     "text": "The daily sales is predicted to increase by 4 hundred dollars each day."
+    },
+    {
+     "id": "C",
+     "text": "The daily sales is predicted to increase by 15 hundred dollars each day."
+    },
+    {
+     "id": "D",
+     "text": "It is predicted to take 4 days for the daily sales to increase by 1 hundred dollar."
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "4*x + 15"
+     }
+    ],
+    "points": [
+     {
+      "x": 1,
+      "y": 20
+     },
+     {
+      "x": 2,
+      "y": 24
+     },
+     {
+      "x": 3,
+      "y": 26
+     },
+     {
+      "x": 4,
+      "y": 30
+     },
+     {
+      "x": 5,
+      "y": 36
+     },
+     {
+      "x": 6,
+      "y": 36
+     },
+     {
+      "x": 7,
+      "y": 42
+     },
+     {
+      "x": 8,
+      "y": 50
+     }
+    ],
+    "x": {
+     "min": 0,
+     "max": 9,
+     "step": 1,
+     "label": "Days"
+    },
+    "y": {
+     "min": 0,
+     "max": 60,
+     "step": 10,
+     "label": "Sales (hundreds of dollars)"
+    }
+   },
+   "id": "act-slope-in-words-ac955865"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "two_variable",
+   "skills": [
+    "say what the slope of a model means"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The scatterplot shows the height, in centimeters, of a plant, at eight times, where $x$ is the number of weeks after planting. The line of best fit $y = 4x + 15$ is also shown. What is the best interpretation of 4 in this context?",
+   "key": "D",
+   "explanation": {
+    "key_step": "4 multiplies $x$, so it is the change in $y$ for each increase of 1 in $x$.",
+    "trap": "The slope is a rate. The constant is the starting value.",
+    "full": "When $x$ goes up by 1 week, the predicted value goes up by 4 centimeters.",
+    "per_choice": {
+     "A": "Turns the rate upside down.",
+     "B": "The value when $x = 0$ is the constant, 15.",
+     "C": "15 is the starting value, not the rate."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Named the slope, then checked it from two points on the line."
+   },
+   "family": "t:act-slope-in-words",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It is predicted to take 4 weeks for the height to increase by 1 centimeter."
+    },
+    {
+     "id": "B",
+     "text": "The height is predicted to be 4 centimeters when $x = 0$."
+    },
+    {
+     "id": "C",
+     "text": "The height is predicted to increase by 15 centimeters each week."
+    },
+    {
+     "id": "D",
+     "text": "The height is predicted to increase by 4 centimeters each week."
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "4*x + 15"
+     }
+    ],
+    "points": [
+     {
+      "x": 1,
+      "y": 16
+     },
+     {
+      "x": 2,
+      "y": 25
+     },
+     {
+      "x": 3,
+      "y": 28
+     },
+     {
+      "x": 4,
+      "y": 32
+     },
+     {
+      "x": 5,
+      "y": 33
+     },
+     {
+      "x": 6,
+      "y": 41
+     },
+     {
+      "x": 7,
+      "y": 45
+     },
+     {
+      "x": 8,
+      "y": 44
+     }
+    ],
+    "x": {
+     "min": 0,
+     "max": 9,
+     "step": 1,
+     "label": "Weeks"
+    },
+    "y": {
+     "min": 0,
+     "max": 50,
+     "step": 10,
+     "label": "Height (centimeters)"
+    }
+   },
+   "id": "act-slope-in-words-834c5a0d"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "two_variable",
+   "skills": [
+    "choose a model that fits a scatterplot"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The scatterplot shows the relationship between two variables, $x$ and $y$. Which of the following equations is the most appropriate linear model for the data shown?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The points fall from left to right, so the slope is negative.",
+    "trap": "In these choices the constant comes first. The number next to $x$ is the slope.",
+    "full": "The pattern would meet the $y$-axis near 5.1 and changes by about -0.5 for each step to the right. That is $y = 5.1 - 0.5x$.",
+    "per_choice": {
+     "B": "Swaps the slope and the $y$-intercept.",
+     "C": "Has the slope going the wrong way.",
+     "D": "Swaps the slope and the $y$-intercept, and the slope goes the wrong way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the direction and the intercept, then measured how far every choice is from the points."
+   },
+   "family": "t:act-model-for-the-points",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y = 5.1 - 0.5x$"
+    },
+    {
+     "id": "B",
+     "text": "$y = 0.5 - 5.1x$"
+    },
+    {
+     "id": "C",
+     "text": "$y = 5.1 + 0.5x$"
+    },
+    {
+     "id": "D",
+     "text": "$y = 0.5 + 5.1x$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "points": [
+     {
+      "x": 1,
+      "y": 5.0
+     },
+     {
+      "x": 2,
+      "y": 3.6
+     },
+     {
+      "x": 3,
+      "y": 3.2
+     },
+     {
+      "x": 4,
+      "y": 3.3
+     },
+     {
+      "x": 5,
+      "y": 3.1
+     },
+     {
+      "x": 6,
+      "y": 1.9
+     },
+     {
+      "x": 7,
+      "y": 1.4
+     },
+     {
+      "x": 8,
+      "y": 0.7
+     },
+     {
+      "x": 9,
+      "y": 0.4
+     }
+    ],
+    "x": {
+     "min": 0,
+     "max": 10,
+     "step": 1
+    },
+    "y": {
+     "min": 0,
+     "max": 7,
+     "step": 1
+    }
+   },
+   "id": "act-model-for-the-points-d77b984c"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "two_variable",
+   "skills": [
+    "choose a model that fits a scatterplot"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The scatterplot shows the relationship between two variables, $x$ and $y$. Which of the following equations is the most appropriate linear model for the data shown?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The points rise from left to right, so the slope is positive.",
+    "trap": "In these choices the constant comes first. The number next to $x$ is the slope.",
+    "full": "The pattern would meet the $y$-axis near 2 and changes by about 0.5 for each step to the right. That is $y = 2 + 0.5x$.",
+    "per_choice": {
+     "A": "Has the slope going the wrong way.",
+     "C": "Swaps the slope and the $y$-intercept, and the slope goes the wrong way.",
+     "D": "Swaps the slope and the $y$-intercept."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the direction and the intercept, then measured how far every choice is from the points."
+   },
+   "family": "t:act-model-for-the-points",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y = 2 - 0.5x$"
+    },
+    {
+     "id": "B",
+     "text": "$y = 2 + 0.5x$"
+    },
+    {
+     "id": "C",
+     "text": "$y = 0.5 - 2x$"
+    },
+    {
+     "id": "D",
+     "text": "$y = 0.5 + 2x$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "points": [
+     {
+      "x": 1,
+      "y": 2.7
+     },
+     {
+      "x": 2,
+      "y": 3.2
+     },
+     {
+      "x": 3,
+      "y": 3.3
+     },
+     {
+      "x": 4,
+      "y": 3.6
+     },
+     {
+      "x": 5,
+      "y": 4.3
+     },
+     {
+      "x": 6,
+      "y": 5.2
+     },
+     {
+      "x": 7,
+      "y": 6.0
+     },
+     {
+      "x": 8,
+      "y": 5.8
+     },
+     {
+      "x": 9,
+      "y": 6.0
+     }
+    ],
+    "x": {
+     "min": 0,
+     "max": 10,
+     "step": 1
+    },
+    "y": {
+     "min": 0,
+     "max": 8,
+     "step": 1
+    }
+   },
+   "id": "act-model-for-the-points-f3c09e13"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "two_variable",
+   "skills": [
+    "choose a model that fits a scatterplot"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The scatterplot shows the relationship between two variables, $x$ and $y$. Which of the following equations is the most appropriate linear model for the data shown?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The points fall from left to right, so the slope is negative.",
+    "trap": "In these choices the constant comes first. The number next to $x$ is the slope.",
+    "full": "The pattern would meet the $y$-axis near 8.9 and changes by about -0.9 for each step to the right. That is $y = 8.9 - 0.9x$.",
+    "per_choice": {
+     "A": "Swaps the slope and the $y$-intercept, and the slope goes the wrong way.",
+     "B": "Swaps the slope and the $y$-intercept.",
+     "C": "Has the slope going the wrong way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the direction and the intercept, then measured how far every choice is from the points."
+   },
+   "family": "t:act-model-for-the-points",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y = 0.9 + 8.9x$"
+    },
+    {
+     "id": "B",
+     "text": "$y = 0.9 - 8.9x$"
+    },
+    {
+     "id": "C",
+     "text": "$y = 8.9 + 0.9x$"
+    },
+    {
+     "id": "D",
+     "text": "$y = 8.9 - 0.9x$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "points": [
+     {
+      "x": 1,
+      "y": 7.8
+     },
+     {
+      "x": 2,
+      "y": 7.6
+     },
+     {
+      "x": 3,
+      "y": 6.0
+     },
+     {
+      "x": 4,
+      "y": 5.7
+     },
+     {
+      "x": 5,
+      "y": 4.8
+     },
+     {
+      "x": 6,
+      "y": 3.1
+     },
+     {
+      "x": 7,
+      "y": 2.1
+     },
+     {
+      "x": 8,
+      "y": 2.2
+     },
+     {
+      "x": 9,
+      "y": 1.3
+     }
+    ],
+    "x": {
+     "min": 0,
+     "max": 10,
+     "step": 1
+    },
+    "y": {
+     "min": 0,
+     "max": 9,
+     "step": 1
+    }
+   },
+   "id": "act-model-for-the-points-046e3788"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "two_variable",
+   "skills": [
+    "compare points with a line of best fit"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The scatterplot shows the relationship between two variables, $x$ and $y$. A line of best fit is also shown. For how many of the 9 data points is the actual $y$-value greater than the $y$-value predicted by the line of best fit?",
+   "key": "C",
+   "explanation": {
+    "key_step": "A point above the line has a greater $y$-value than the line predicts.",
+    "trap": "Compare each point with the line straight above or below it.",
+    "full": "5 of the 9 points are above the line.",
+    "per_choice": {
+     "A": "The difference between the two counts.",
+     "B": "Counts the points below the line.",
+     "D": "Counts all the points."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted from the gaps, then compared every point with the line."
+   },
+   "family": "t:act-points-above-the-line",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "9"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "2*x + 6"
+     }
+    ],
+    "points": [
+     {
+      "x": 1,
+      "y": 10
+     },
+     {
+      "x": 2,
+      "y": 8
+     },
+     {
+      "x": 3,
+      "y": 14
+     },
+     {
+      "x": 4,
+      "y": 16
+     },
+     {
+      "x": 5,
+      "y": 12
+     },
+     {
+      "x": 6,
+      "y": 16
+     },
+     {
+      "x": 7,
+      "y": 18
+     },
+     {
+      "x": 8,
+      "y": 24
+     },
+     {
+      "x": 9,
+      "y": 26
+     }
+    ],
+    "x": {
+     "min": 0,
+     "max": 10,
+     "step": 1
+    },
+    "y": {
+     "min": 0,
+     "max": 30,
+     "step": 5
+    }
+   },
+   "id": "act-points-above-the-line-324de6f3"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "two_variable",
+   "skills": [
+    "compare points with a line of best fit"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The scatterplot shows the relationship between two variables, $x$ and $y$. A line of best fit is also shown. For how many of the 11 data points is the actual $y$-value less than the $y$-value predicted by the line of best fit?",
+   "key": "B",
+   "explanation": {
+    "key_step": "A point below the line has a smaller $y$-value than the line predicts.",
+    "trap": "Compare each point with the line straight above or below it.",
+    "full": "5 of the 11 points are below the line.",
+    "per_choice": {
+     "A": "Misses one of the points.",
+     "C": "Counts the points above the line.",
+     "D": "Counts all the points."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted from the gaps, then compared every point with the line."
+   },
+   "family": "t:act-points-above-the-line",
+   "variant": "9",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "11"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "2*x + 10"
+     }
+    ],
+    "points": [
+     {
+      "x": 1,
+      "y": 8
+     },
+     {
+      "x": 2,
+      "y": 16
+     },
+     {
+      "x": 3,
+      "y": 19
+     },
+     {
+      "x": 4,
+      "y": 15
+     },
+     {
+      "x": 5,
+      "y": 22
+     },
+     {
+      "x": 6,
+      "y": 19
+     },
+     {
+      "x": 7,
+      "y": 26
+     },
+     {
+      "x": 8,
+      "y": 30
+     },
+     {
+      "x": 9,
+      "y": 30
+     },
+     {
+      "x": 10,
+      "y": 28
+     },
+     {
+      "x": 11,
+      "y": 29
+     }
+    ],
+    "x": {
+     "min": 0,
+     "max": 12,
+     "step": 1
+    },
+    "y": {
+     "min": 0,
+     "max": 35,
+     "step": 5
+    }
+   },
+   "id": "act-points-above-the-line-103cb25b"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.statistics",
+   "subtype": "two_variable",
+   "skills": [
+    "compare points with a line of best fit"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The scatterplot shows the relationship between two variables, $x$ and $y$. A line of best fit is also shown. For how many of the 11 data points is the actual $y$-value greater than the $y$-value predicted by the line of best fit?",
+   "key": "C",
+   "explanation": {
+    "key_step": "A point above the line has a greater $y$-value than the line predicts.",
+    "trap": "Compare each point with the line straight above or below it.",
+    "full": "5 of the 11 points are above the line.",
+    "per_choice": {
+     "A": "The difference between the two counts.",
+     "B": "Misses one of the points.",
+     "D": "Counts the points below the line."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted from the gaps, then compared every point with the line."
+   },
+   "family": "t:act-points-above-the-line",
+   "variant": "12",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "6"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "1*x + 10"
+     }
+    ],
+    "points": [
+     {
+      "x": 1,
+      "y": 9
+     },
+     {
+      "x": 2,
+      "y": 9
+     },
+     {
+      "x": 3,
+      "y": 17
+     },
+     {
+      "x": 4,
+      "y": 16
+     },
+     {
+      "x": 5,
+      "y": 19
+     },
+     {
+      "x": 6,
+      "y": 13
+     },
+     {
+      "x": 7,
+      "y": 15
+     },
+     {
+      "x": 8,
+      "y": 21
+     },
+     {
+      "x": 9,
+      "y": 16
+     },
+     {
+      "x": 10,
+      "y": 17
+     },
+     {
+      "x": 11,
+      "y": 24
+     }
+    ],
+    "x": {
+     "min": 0,
+     "max": 12,
+     "step": 1
+    },
+    "y": {
+     "min": 0,
+     "max": 25,
+     "step": 5
+    }
+   },
+   "id": "act-points-above-the-line-deb304b8"
+  }
+ ]
+}

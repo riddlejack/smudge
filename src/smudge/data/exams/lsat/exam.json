@@ -1,0 +1,433 @@
+{
+  "id": "lsat",
+  "name": "LSAT",
+  "full_name": "Law School Admission Test",
+  "scale": {
+    "min": 120,
+    "max": 180,
+    "unit": "scaled score",
+    "scored_questions": 77,
+    "shown": "LSAC counts your right answers and turns the count into a score from 120 to 180, using a table made for that test. Every scored question counts the same. This app shows a score only for a whole official test that comes with its table."
+  },
+  "sections": [
+    {
+      "id": "lr",
+      "name": "Logical Reasoning",
+      "short": "LR",
+      "scored_sections": 2,
+      "questions_per_section": 25,
+      "scored_questions_per_test": 50,
+      "minutes": 35,
+      "seconds_per_question": 84,
+      "blocks": [
+        {
+          "name": "Logical Reasoning",
+          "questions": 25,
+          "minutes": 35,
+          "shape": {
+            "says": "Short arguments with one question each. Easier ones tend to come first",
+            "order": "easy_first",
+            "parts": [
+              {
+                "name": "questions",
+                "questions": [
+                  25,
+                  25
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "rc",
+      "name": "Reading Comprehension",
+      "short": "RC",
+      "scored_sections": 1,
+      "questions_per_section": 27,
+      "scored_questions_per_test": 27,
+      "minutes": 35,
+      "seconds_per_question": 78,
+      "blocks": [
+        {
+          "name": "Reading Comprehension",
+          "questions": 27,
+          "minutes": 35,
+          "shape": {
+            "says": "4 passages with 5 to 8 questions each. At most one is a pair of shorter texts",
+            "order": "mixed",
+            "sets": [
+              4,
+              4
+            ],
+            "parts": [
+              {
+                "name": "passages",
+                "kinds": [
+                  "prose"
+                ],
+                "sets": [
+                  3,
+                  4
+                ],
+                "each": [
+                  5,
+                  8
+                ]
+              },
+              {
+                "name": "paired passages",
+                "kinds": [
+                  "paired"
+                ],
+                "sets": [
+                  0,
+                  1
+                ],
+                "each": [
+                  5,
+                  8
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Section 1: Logical Reasoning or Reading Comprehension",
+      "minutes": 35
+    },
+    {
+      "kind": "pause",
+      "label": "Short pause",
+      "minutes": 1
+    },
+    {
+      "kind": "section",
+      "label": "Section 2: Logical Reasoning or Reading Comprehension",
+      "minutes": 35
+    },
+    {
+      "kind": "break",
+      "label": "10-minute break",
+      "minutes": 10
+    },
+    {
+      "kind": "section",
+      "label": "Section 3: Logical Reasoning or Reading Comprehension",
+      "minutes": 35
+    },
+    {
+      "kind": "pause",
+      "label": "Short pause",
+      "minutes": 1
+    },
+    {
+      "kind": "section",
+      "label": "Section 4: Logical Reasoning or Reading Comprehension",
+      "minutes": 35
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "formats": [
+    {
+      "from": "2027-08-01",
+      "sections": [
+        {
+          "id": "lr",
+          "name": "Logical Reasoning",
+          "short": "LR",
+          "scored_sections": 2,
+          "questions_per_section": 32,
+          "scored_questions_per_test": 50,
+          "minutes": 45,
+          "seconds_per_question": 84,
+          "blocks": [
+            {
+              "name": "Logical Reasoning",
+              "questions": 32,
+              "minutes": 45,
+              "shape": {
+                "says": "Short arguments with one question each. Easier ones tend to come first",
+                "order": "easy_first",
+                "parts": [
+                  {
+                    "name": "questions",
+                    "questions": [
+                      32,
+                      32
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "rc",
+          "name": "Reading Comprehension",
+          "short": "RC",
+          "scored_sections": 1,
+          "questions_per_section": 40,
+          "scored_questions_per_test": 27,
+          "minutes": 52,
+          "seconds_per_question": 78,
+          "blocks": [
+            {
+              "name": "Reading Comprehension",
+              "questions": 40,
+              "minutes": 52,
+              "shape": {
+                "says": "6 passages with 5 to 8 questions each. Some may be a pair of shorter texts",
+                "order": "mixed",
+                "sets": [
+                  6,
+                  6
+                ],
+                "parts": [
+                  {
+                    "name": "passages",
+                    "kinds": [
+                      "prose"
+                    ],
+                    "sets": [
+                      4,
+                      6
+                    ],
+                    "each": [
+                      5,
+                      8
+                    ]
+                  },
+                  {
+                    "name": "paired passages",
+                    "kinds": [
+                      "paired"
+                    ],
+                    "sets": [
+                      0,
+                      2
+                    ],
+                    "each": [
+                      5,
+                      8
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "test_day_timer": [
+        {
+          "kind": "section",
+          "label": "Reading Comprehension (40 Q)",
+          "minutes": 52
+        },
+        {
+          "kind": "break",
+          "label": "10-minute break",
+          "minutes": 10
+        },
+        {
+          "kind": "section",
+          "label": "Logical Reasoning (32 Q)",
+          "minutes": 45
+        },
+        {
+          "kind": "break",
+          "label": "10-minute break",
+          "minutes": 10
+        },
+        {
+          "kind": "section",
+          "label": "Logical Reasoning (32 Q)",
+          "minutes": 45
+        }
+      ],
+      "edition": {
+        "year": "2027-2028",
+        "checked": "2026-12-26",
+        "from": "2027-08-01"
+      },
+      "know": [
+        {
+          "text": "Some questions in every section are unscored: 13 in Reading Comprehension and 7 in each Logical Reasoning section. You can't tell which ones.",
+          "url": "https://www.lsac.org/lsat-will-look-little-different-starting-august-2027",
+          "read": "2026-12-26"
+        },
+        {
+          "text": "Everyone starts with Reading Comprehension: six passages in 52 minutes. Two Logical Reasoning sections of 45 minutes follow, with a 10-minute break before each.",
+          "url": "https://www.lsac.org/lsat-will-look-little-different-starting-august-2027",
+          "read": "2026-12-26"
+        },
+        {
+          "text": "Wrong answers cost nothing, so answer every question.",
+          "url": "https://www.lsac.org/lsat/lsat-scoring",
+          "read": "2026-12-26"
+        },
+        {
+          "text": "No score is released until LSAC has your Argumentative Writing sample. It opens eight days before the test, and approval can take three weeks.",
+          "url": "https://www.lsac.org/lsat/lsat-scoring",
+          "read": "2026-12-26"
+        }
+      ],
+      "full_test": {
+        "order": "fixed",
+        "parts": [
+          {
+            "section": "rc"
+          },
+          {
+            "section": "lr"
+          },
+          {
+            "section": "lr"
+          }
+        ],
+        "breaks": [
+          {
+            "after": 1,
+            "minutes": 10
+          },
+          {
+            "after": 2,
+            "minutes": 10
+          }
+        ],
+        "says": "The form that starts in August 2027. The real one has unscored questions mixed into every section."
+      }
+    }
+  ],
+  "group": "Graduate school",
+  "aliases": [
+    "law school",
+    "lsac"
+  ],
+  "family": {
+    "id": "lsat",
+    "name": "LSAT",
+    "order": 1
+  },
+  "edition": {
+    "year": "2026-2027",
+    "checked": "2026-12-26",
+    "until": "2027-07-31",
+    "next": "From August 2027 the test has three longer sections: one of Reading Comprehension, then two of Logical Reasoning, with a 10-minute break after each of the first two. The unscored questions are mixed in with the scored ones. LSAC says practice tests in the new format reach LawHub in February 2027."
+  },
+  "body": {
+    "name": "LSAC",
+    "url": "https://www.lsac.org/lsat"
+  },
+  "links": [
+    {
+      "name": "LawHub practice tests",
+      "what": "Four full official tests on the real test screen",
+      "url": "https://www.lawhub.org/prepare-for-the-lsat/prepare-with-lawhub/official-lsat-practice-tests",
+      "free": true,
+      "account": true
+    },
+    {
+      "name": "LSAC sample questions: Logical Reasoning",
+      "what": "Official questions with LSAC's own explanations",
+      "url": "https://www.lsac.org/lsat/taking-lsat/test-format/logical-reasoning/logical-reasoning-sample-questions",
+      "free": true
+    },
+    {
+      "name": "LSAC sample questions: Reading Comprehension",
+      "what": "Official passages and questions with LSAC's own explanations",
+      "url": "https://www.lsac.org/lsat/taking-lsat/test-format/reading-comprehension/reading-comprehension-sample-questions",
+      "free": true
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Logical Reasoning: a short argument and five choices",
+      "share": "Two of the three scored sections",
+      "here": "yes"
+    },
+    {
+      "name": "Reading Comprehension: a passage, or a pair, and five to eight questions",
+      "share": "One of the three scored sections",
+      "here": "yes"
+    },
+    {
+      "name": "Argumentative Writing: one essay, typed on your own computer",
+      "share": "Not scored, but sent to the law schools you apply to",
+      "here": "no",
+      "note": "This app cannot grade writing. LawHub has a free practice prompt."
+    }
+  ],
+  "missing": [
+    "The questions here are original, not LSAC's. Use the official tests for a real score.",
+    "Which questions are hard is our estimate. Real students have not tried them in numbers yet.",
+    "Argumentative Writing is not practised here. LawHub has a free practice prompt."
+  ],
+  "know": [
+    {
+      "text": "One of the four sections is unscored. It can come anywhere, and you are never told which one it was.",
+      "url": "https://www.lsac.org/lsat/prepare/types-lsat-questions",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "Wrong answers cost nothing, so answer every question.",
+      "url": "https://www.lsac.org/lsat/lsat-scoring",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "No score is released until LSAC has your Argumentative Writing sample. It opens eight days before the test, and approval can take three weeks.",
+      "url": "https://www.lsac.org/lsat/lsat-scoring",
+      "read": "2026-12-26"
+    }
+  ],
+  "start": [
+    "lr.main_conclusion",
+    "lr.role",
+    "lr.must_be_true",
+    "lr.flaw",
+    "lr.weaken",
+    "lr.strengthen",
+    "lr.necessary_assumption",
+    "rc.main_point"
+  ],
+  "full_test": {
+    "order": "any",
+    "parts": [
+      {
+        "section": "lr"
+      },
+      {
+        "section": "lr"
+      },
+      {
+        "section": "rc"
+      },
+      {
+        "section": [
+          "lr",
+          "rc"
+        ],
+        "unscored": true
+      }
+    ],
+    "breaks": [
+      {
+        "after": 2,
+        "minutes": 10
+      }
+    ],
+    "says": "The order changes from test to test. One section is unscored, and you learn which at the end."
+  }
+}

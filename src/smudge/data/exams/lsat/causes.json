@@ -1,0 +1,24 @@
+{
+  "stages": ["reading", "understanding", "prediction", "evaluating_choices", "pacing"],
+  "causes": [
+    {"id": "TERM_SCOPE_SHIFT", "label": "Missed a shift in the wording", "stage": "reading", "sections": ["lr", "rc"], "description": "The choice or the conclusion changed the subject, the group, the time or a qualifier, and it slipped past."},
+    {"id": "DISTORTED_DETAIL", "label": "Remembered the passage wrongly", "stage": "reading", "sections": ["rc"], "description": "Answered from memory instead of going back to the line."},
+    {"id": "POLARITY", "label": "Misread the question", "stage": "reading", "sections": ["lr", "rc"], "description": "Missed EXCEPT, LEAST or NOT, or did the opposite task, such as strengthen for weaken."},
+    {"id": "COND_REVERSAL", "label": "If-then mix-up", "stage": "understanding", "sections": ["lr"], "description": "Read a rule backward, or took what is needed for what is enough."},
+    {"id": "CAUSAL", "label": "Cause and effect mix-up", "stage": "understanding", "sections": ["lr"], "description": "Missed another cause, the reverse order, or that two things only go together."},
+    {"id": "WRONG_VIEWPOINT", "label": "Mixed up whose view it was", "stage": "understanding", "sections": ["lr", "rc"], "description": "Gave the author or a speaker a view that belongs to someone else."},
+    {"id": "NOT_UNDERSTOOD", "label": "Did not understand the text", "stage": "understanding", "sections": ["lr", "rc"], "description": "A sentence, an idea or how the parts fit together was not clear on reading it."},
+    {"id": "UNKNOWN_METHOD", "label": "Did not know how to do this type", "stage": "understanding", "sections": ["lr", "rc"], "description": "Was not sure what this kind of question asks for, or how to test a choice."},
+    {"id": "MISSED_GAP", "label": "No clear prediction", "stage": "prediction", "sections": ["lr", "rc"], "description": "Went to the choices without saying first what the answer had to do, such as fill the gap in the argument."},
+    {"id": "HALF_RIGHT", "label": "Half-right answer", "stage": "evaluating_choices", "sections": ["lr", "rc"], "description": "One part of the choice fits and another part does not. The whole choice has to be right."},
+    {"id": "SURFACE_MATCH", "label": "Picked it for familiar words", "stage": "evaluating_choices", "sections": ["lr", "rc"], "description": "The choice used words from the text but said something else."},
+    {"id": "QUANT_STRENGTH", "label": "Too strong or too weak", "stage": "evaluating_choices", "sections": ["lr", "rc"], "description": "Misread some, most or all, or picked wording stronger or weaker than the question calls for."},
+    {"id": "WRONG_TARGET", "label": "Misidentified the conclusion", "stage": "evaluating_choices", "sections": ["lr"], "description": "Took a premise, background or a smaller claim for the main conclusion, so the answer bore on the wrong thing."},
+    {"id": "ABSTRACT_MISMAP", "label": "Did not decode the abstract wording", "stage": "evaluating_choices", "sections": ["lr", "rc"], "description": "The choice described the argument in general terms, and it was matched to the wrong part of the text."},
+    {"id": "UNSUPPORTED_INFERENCE", "label": "Went beyond the text", "stage": "evaluating_choices", "sections": ["rc", "lr"], "description": "It sounded likely in real life, but the text does not support it."},
+    {"id": "DROPPED_RIGHT", "label": "Crossed off the right answer", "stage": "evaluating_choices", "sections": ["lr", "rc"], "description": "Had it, and turned it down for a reason that does not hold."},
+    {"id": "RUSHED", "label": "Rushed", "stage": "pacing", "sections": ["lr", "rc"], "description": "Picked before testing the choices that were left."},
+    {"id": "OUT_OF_TIME", "label": "Ran out of time", "stage": "pacing", "sections": ["lr", "rc"], "description": "Guessed or left it because the clock ran out."},
+    {"id": "SLIP", "label": "Careless slip", "stage": "pacing", "sections": ["lr", "rc"], "description": "Knew the answer and marked another one."}
+  ]
+}

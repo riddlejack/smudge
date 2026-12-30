@@ -1,0 +1,180 @@
+{
+  "id": "nextgen-bar",
+  "name": "NextGen bar exam",
+  "full_name": "NextGen Uniform Bar Examination",
+  "group": "Law",
+  "family": {
+    "id": "bar-exam",
+    "name": "Bar exam",
+    "order": 2
+  },
+  "aliases": [
+    "bar exam",
+    "bar",
+    "nextgen ube",
+    "next gen bar"
+  ],
+  "status": "starter",
+  "edition": {
+    "year": "2027",
+    "checked": "2026-12-26",
+    "from": "2026-07-01",
+    "until": "2027-02-28",
+    "next": "Family law joins the subjects you must know from July 2028. NCBE publishes any blueprint change a year ahead."
+  },
+  "body": {
+    "name": "NCBE",
+    "url": "https://www.ncbex.org"
+  },
+  "knowledge": true,
+  "scale": {
+    "kind": "points",
+    "min": 500,
+    "max": 750,
+    "unit": "NextGen UBE score",
+    "shown": "Scores run from 500 to 750. Each jurisdiction sets its own passing score. This app shows only your own accuracy and never turns it into a bar score.",
+    "scored_questions": 108
+  },
+  "sections": [
+    {
+      "id": "exam",
+      "name": "NextGen section",
+      "short": "NextGen",
+      "scored_sections": 3,
+      "questions_per_section": 43,
+      "scored_questions_per_test": 108,
+      "minutes": 180,
+      "seconds_per_question": 108,
+      "blocks": [
+        {
+          "name": "Standalone questions",
+          "questions": 40,
+          "minutes": 72
+        },
+        {
+          "name": "Integrated question sets",
+          "questions": 2,
+          "minutes": 48
+        },
+        {
+          "name": "Performance task",
+          "questions": 1,
+          "minutes": 60
+        }
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "NextGen section 1",
+      "minutes": 180
+    },
+    {
+      "kind": "section",
+      "label": "NextGen section 2",
+      "minutes": 180
+    },
+    {
+      "kind": "section",
+      "label": "NextGen section 3",
+      "minutes": 180
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, one of four",
+      "share": "part of the standalone questions, which are 49% of the score",
+      "here": "yes",
+      "note": "NCBE does not say how many of the 120 are of this kind."
+    },
+    {
+      "name": "Multiple choice, two of six",
+      "share": "the rest of that 49%",
+      "here": "no",
+      "note": "The real exam gives part credit for one right pick."
+    },
+    {
+      "name": "Integrated question sets",
+      "share": "21% of the score",
+      "here": "no",
+      "note": "Short and medium written answers on one set of facts."
+    },
+    {
+      "name": "Performance tasks",
+      "share": "30% of the score",
+      "here": "no",
+      "note": "One-hour writing or research tasks from a case file."
+    }
+  ],
+  "missing": [
+    "There are 382 questions of ours, on seven of the eight subjects (business associations, evidence, torts, civil procedure, contracts, constitutional law, criminal law and procedure). The real test has 120 standalone questions. Most were first written for the MBE, and are here only where NCBE lists the same rule for NextGen.",
+    "The real test gives you the statute when it asks about a crime such as burglary, larceny or robbery. Our questions on those use the common law definitions, so read the statute first on the day.",
+    "All of ours ask for one answer out of four. The real test also has questions with two right answers out of six, which are not here.",
+    "About half the score is question sets and performance tasks, which are not here.",
+    "Family law and trusts and estates come up with the law supplied. You are not asked to know them until family law joins the list in July 2028.",
+    "Seven lawyering skills are tested across all formats. This outline does not split them out."
+  ],
+  "links": [
+    {
+      "name": "Sample questions",
+      "what": "Official samples of every kind",
+      "url": "https://www.ncbex.org/exams/nextgen/sample-questions",
+      "free": true
+    },
+    {
+      "name": "Content scope to February 2028",
+      "what": "What is tested, and which topics you must know by heart",
+      "url": "https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf",
+      "free": true
+    },
+    {
+      "name": "Preparing for the exam",
+      "what": "The written-answer guide, software preview and more",
+      "url": "https://www.ncbex.org/exams/nextgen/preparing-nextgen-ube",
+      "free": true
+    },
+    {
+      "name": "Which exam your state gives",
+      "what": "First NextGen date and passing score for each place",
+      "url": "https://www.ncbex.org/exams/nextgen/nextgen-ube-scores-score-portability/nextgen-ube-decisions-jurisdiction",
+      "free": true
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 90,
+  "know": [
+    {
+      "text": "Check that your state gives this exam on your date. Ten places started in July 2026 and twelve more start in July 2027.",
+      "url": "https://www.ncbex.org/exams/nextgen/nextgen-ube-scores-score-portability/nextgen-ube-decisions-jurisdiction",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "Multiple choice is 49% of the score, question sets are 21% and performance tasks are 30%.",
+      "url": "https://www.ncbex.org/sites/default/files/2025-07/NCBE-NextGen-UBE-Blueprint_5.pdf",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "Some topics must be known by heart. For others the exam may give you the law. NCBE's content scope marks which.",
+      "url": "https://www.ncbex.org/sites/default/files/2025-07/NCBE%20NextGen%20UBE%20Content%20Scope-Aug%202025.pdf",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "It tests business associations too, in about one standalone question in eight.",
+      "url": "https://www.ncbex.org/sites/default/files/2025-07/NCBE-NextGen-UBE-Blueprint_5.pdf",
+      "read": "2026-12-26"
+    }
+  ],
+  "start": [
+    "exam.contracts",
+    "exam.torts",
+    "exam.civil_procedure",
+    "exam.business_associations"
+  ]
+}

@@ -1,0 +1,85 @@
+/* Colour, type, space. Components read roles from here and never write a colour of their own.
+   The app is an answer sheet: blue is what is printed, pencil is what the student filled in, red is only for a miss.
+   chatkit reads the same names, so every one it needs must stay. */
+
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  src: url('./fonts/SchibstedGrotesk-VF.woff2') format('woff2');
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --paper: #FCFCFA;            /* the form. One sheet: the sidebar, the tutor and every section are printed on it */
+  --paper-shade: #FCFCFA;
+  --paper-raised: #FFFFFF;     /* things that float */
+  --ink: #1B1C26;
+  --ink-secondary: #45485B;
+  --ink-muted: #5D6176;        /* 6:1. The lightest grey text may be */
+  --ink-faint: #9195AA;        /* marks, never text */
+  --divider: #CDD5F6;          /* a thin printed rule */
+  --hairline: #8E9EEA;         /* control edges */
+  --fill-quiet: #F0F3FE;       /* the tint printed behind every other block */
+  --fill-hover: #E2E8FD;
+  --track: #E2E8FD;
+
+  --accent: #2340DD;           /* the form's ink */
+  --accent-bright: #3C58F2;    /* hover on accent */
+  --accent-wash: color-mix(in srgb, var(--accent) 7%, var(--paper));
+  --accent-wash-strong: color-mix(in srgb, var(--accent) 15%, var(--paper));
+  --on-accent: #FFFFFF;
+  --pencil: #26262B;           /* what the student filled in */
+  --second: #8093F2;           /* the second of two sections */
+  --right: #2340DD;
+  --missed: #D3261C;
+  --missed-wash: color-mix(in srgb, var(--missed) 8%, var(--paper));
+
+  --seq-0: #E2E8FD; --seq-1: #B3C0FA; --seq-2: #8093F2; --seq-3: #526AEB; --seq-4: #2340DD; --seq-5: #172C9E;
+  --cat-1: #2340DD; --cat-2: #8093F2; --cat-3: #8A4FB0; --cat-4: #6F7A1E; --cat-5: #B0508A; --cat-6: #B0761C; --cat-7: #0C8C95; --cat-8: #7C6705;
+
+  --shadow-pop: 0 12px 32px rgba(20, 26, 70, .16), 0 0 0 1.5px var(--accent);
+  --scrim: rgba(20, 24, 50, .34);
+
+  --font-ui: 'Schibsted Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;    /* code and commands only */
+  --t-display: clamp(28px, 2.6vw, 36px);
+  --t-title: 19px;
+  --t-lede: 17px;
+  --t-body: 15px;
+  --t-small: 13.5px;
+  --t-caption: 12.5px;         /* nothing smaller */
+  --t-figure: clamp(36px, 3vw, 44px);
+
+  --radius-control: 4px;
+  --radius-tile: 3px;
+  --control: 36px;
+  --sidebar: 238px;
+  --tabbar: 60px;
+  --measure: 66ch;
+  --gutter: clamp(16px, 4vw, 48px);
+  --gap-section: clamp(40px, 5vw, 64px);
+
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --z-sticky: 20; --z-tip: 30; --z-tabbar: 40; --z-panel: 45; --z-scrim: 58; --z-sheet: 59; --z-pop: 60;
+}
+
+/* Dark, twice: chosen by the system, or chosen here. Keep the two blocks the same. */
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) {
+  color-scheme: dark;
+  --paper: #10121B; --paper-shade: #10121B; --paper-raised: #191C29; --ink: #EEF0F9; --ink-secondary: #B9BED2; --ink-muted: #9CA2BA; --ink-faint: #6C728C;
+  --divider: #2C3352; --hairline: #56629C; --fill-quiet: #181C2C; --fill-hover: #232942; --track: #2A3150;
+  --accent: #93A4FF; --accent-bright: #AAB7FF; --on-accent: #0D1020; --pencil: #E9EAF2; --second: #6A7BD6; --right: #93A4FF; --missed: #FF7A6E;
+  --seq-0: #1C2238; --seq-1: #2A3566; --seq-2: #3D4E9C; --seq-3: #5B6FD0; --seq-4: #93A4FF; --seq-5: #C6CFFF;
+  --cat-1: #93A4FF; --cat-2: #5B6FD0; --cat-3: #C09AE0; --cat-4: #B9C46A; --cat-5: #E08FBC; --cat-6: #E0B563; --cat-7: #4FC3CA; --cat-8: #BFA83F;
+  --shadow-pop: 0 12px 32px rgba(0, 0, 0, .5), 0 0 0 1.5px var(--accent); --scrim: rgba(0, 0, 0, .55);
+} }
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #10121B; --paper-shade: #10121B; --paper-raised: #191C29; --ink: #EEF0F9; --ink-secondary: #B9BED2; --ink-muted: #9CA2BA; --ink-faint: #6C728C;
+  --divider: #2C3352; --hairline: #56629C; --fill-quiet: #181C2C; --fill-hover: #232942; --track: #2A3150;
+  --accent: #93A4FF; --accent-bright: #AAB7FF; --on-accent: #0D1020; --pencil: #E9EAF2; --second: #6A7BD6; --right: #93A4FF; --missed: #FF7A6E;
+  --seq-0: #1C2238; --seq-1: #2A3566; --seq-2: #3D4E9C; --seq-3: #5B6FD0; --seq-4: #93A4FF; --seq-5: #C6CFFF;
+  --cat-1: #93A4FF; --cat-2: #5B6FD0; --cat-3: #C09AE0; --cat-4: #B9C46A; --cat-5: #E08FBC; --cat-6: #E0B563; --cat-7: #4FC3CA; --cat-8: #BFA83F;
+  --shadow-pop: 0 12px 32px rgba(0, 0, 0, .5), 0 0 0 1.5px var(--accent); --scrim: rgba(0, 0, 0, .55);
+}

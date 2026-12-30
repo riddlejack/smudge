@@ -1,0 +1,86 @@
+{
+  "stages": [
+    "reading",
+    "understanding",
+    "setup",
+    "working",
+    "evaluating_choices",
+    "pacing"
+  ],
+  "causes": [
+    {
+      "id": "PASSAGE",
+      "label": "Not in the passage",
+      "stage": "reading",
+      "sections": [
+        "reading",
+        "listening"
+      ],
+      "description": "Answered from memory or a guess, not from what was said or written."
+    },
+    {
+      "id": "WORD",
+      "label": "Word or grammar gap",
+      "stage": "understanding",
+      "sections": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking"
+      ],
+      "description": "A word, phrase or grammar form was not known."
+    },
+    {
+      "id": "ASK",
+      "label": "Missed what was asked",
+      "stage": "reading",
+      "sections": [
+        "reading",
+        "listening"
+      ],
+      "description": "Skipped a word such as first, best, most likely, not or except."
+    },
+    {
+      "id": "HALF",
+      "label": "Picked a half-right choice",
+      "stage": "evaluating_choices",
+      "sections": [
+        "reading",
+        "listening"
+      ],
+      "description": "The choice was true, but did not answer this question or was only partly right."
+    },
+    {
+      "id": "RUSHED",
+      "label": "Ran short of time",
+      "stage": "pacing",
+      "sections": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking"
+      ],
+      "description": "Guessed or hurried because the clock was low."
+    },
+    {
+      "id": "PLAN",
+      "label": "No clear plan",
+      "stage": "setup",
+      "sections": [
+        "writing",
+        "speaking"
+      ],
+      "description": "Started before deciding the point and the order of ideas."
+    },
+    {
+      "id": "SUPPORT",
+      "label": "Thin support",
+      "stage": "working",
+      "sections": [
+        "writing",
+        "speaking"
+      ],
+      "description": "The point was stated without enough reasons, facts or examples."
+    }
+  ]
+}

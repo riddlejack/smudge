@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.pytest_cache/
+.DS_Store
+
+# Student data must live outside the repo (~/.smudge by default)
+/data/
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+*.wav
+*.m4a
+*.mp3
+*.webm
+browser-profile/
+.env
+.env.*
+secrets.json
+student.json
+
+# Web
+node_modules/
+*.tsbuildinfo

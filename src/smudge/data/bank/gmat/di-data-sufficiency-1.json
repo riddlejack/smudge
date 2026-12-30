@@ -1,0 +1,2370 @@
+{
+ "format": 1,
+ "pack": "gmat-di-data-sufficiency-1",
+ "exam": "gmat",
+ "title": "Data Sufficiency 1",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "gmat-ds-divisible-by-12",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "number_properties",
+   "skills": [
+    "factors of a square"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $n$ is a positive integer, is $n$ divisible by 12?\n\n(1) $n$ is divisible by both 4 and 6.\n\n(2) $n^2$ is divisible by 12.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "$12 = 2^2 \\times 3$. Ask whether each statement puts two 2s and a 3 in $n$.",
+    "trap": "D misses that $n = 6$ fits (2): $36$ is divisible by 12, but 6 is not.",
+    "full": "(1) puts two 2s and a 3 in $n$, so the answer is yes. (2) needs only one 2 in $n$, because squaring doubles it. So $n = 6$ gives no and $n = 12$ gives yes.",
+    "per_choice": {
+     "B": "Statement (2) alone allows more than one answer: no (n = 6) and yes (n = 12).",
+     "C": "Statement (1) is already enough by itself.",
+     "D": "Statement (2) alone allows more than one answer: no (n = 6) and yes (n = 12).",
+     "E": "Statement (1) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every integer from 1 to 1,200 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-greatest-of-five",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "statistics",
+   "skills": [
+    "push the free numbers around"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The average (arithmetic mean) of five different positive integers is 8. What is the greatest of the five?\n\n(1) The median of the five integers is 4.\n\n(2) The sum of the two least of the five integers is 3.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "The five add up to 40. See what is still free once the statements are used.",
+    "trap": "C fixes the three least numbers and forgets that the fourth can still move.",
+    "full": "Together the numbers are 1, 2, 4 and two more that add up to 33. They could be 5 and 28 or 6 and 27.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: 28 (1, 2, 4, 5, 28) and 27 (1, 2, 4, 6, 27).",
+     "B": "Statement (2) alone allows more than one answer: 30 (1, 2, 3, 4, 30) and 29 (1, 2, 3, 5, 29).",
+     "C": "Even together the pair allows more than one answer: 28 (1, 2, 4, 5, 28) and 27 (1, 2, 4, 6, 27).",
+     "D": "Statement (1) alone allows more than one answer: 28 (1, 2, 4, 5, 28) and 27 (1, 2, 4, 6, 27)."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every set of five different positive integers that add up to 40 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-part-time-share",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "word_problems",
+   "skills": [
+    "a weighted average needs the weights"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company has only two departments. In sales 40 percent of the employees work part time, and in support 25 percent do. What percent of all the company's employees work part time?\n\n(1) There are 80 employees in sales.\n\n(2) Sales has twice as many employees as support.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "You need the ratio of the two departments, not their sizes.",
+    "trap": "C uses the 80 to find a real count, but the percent does not depend on it.",
+    "full": "With (2), take 2 people in sales for each 1 in support: $(2 \\times 40 + 25) \\div 3 = 35$ percent. (1) gives the size of one department only.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: with 80 people in support it is 32.5 percent, and with 40 it is 35 percent.",
+     "C": "Statement (2) is already enough by itself.",
+     "D": "Statement (1) alone allows more than one answer: with 80 people in support it is 32.5 percent, and with 40 it is 35 percent.",
+     "E": "Statement (2) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of sizes up to 400 that gives whole numbers of people in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-swap-digits",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "number_properties",
+   "skills": [
+    "write the number by its digits"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the two-digit positive integer $N$?\n\n(1) The sum of the digits of $N$ is 9.\n\n(2) Reversing the digits of $N$ gives a two-digit integer that is 27 greater than $N$.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Reversing the digits changes the number by 9 times their difference.",
+    "trap": "B takes (2) to describe one number, but 14, 25 and 36 all fit.",
+    "full": "(2) means that the units digit is 3 more than the tens digit. With a sum of 9, the digits are 3 and 6, so $N = 36$.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: 18 and 27.",
+     "B": "Statement (2) alone allows more than one answer: 14 and 25.",
+     "D": "Statement (1) alone allows more than one answer: 18 and 27.",
+     "E": "Together they leave only one answer."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every integer from 10 to 99 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-crew-days",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "word_problems",
+   "skills": [
+    "fewer workers, more days"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A crew of 10 workers repaired a bridge. All 10 worked every day at the same constant rate. How many days did the repair take?\n\n(1) Each worker did one tenth of the job.\n\n(2) At the same rate, 6 of the workers would have needed 4 more days than the whole crew to do the job.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The job is a fixed number of worker-days.",
+    "trap": "C brings in (1), but (1) only repeats what equal rates already tell you.",
+    "full": "(2) gives $6(d + 4) = 10d$, so $d = 6$. (1) is true for any number of days.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: 1/2 and 1.",
+     "C": "Statement (2) is already enough by itself.",
+     "D": "Statement (1) alone allows more than one answer: 1/2 and 1.",
+     "E": "Statement (2) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every half day up to 100 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-prime-count",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "number_properties",
+   "skills": [
+    "powers add no new primes"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many different prime factors does the positive integer $n$ have?\n\n(1) $4n$ has exactly 3 different prime factors.\n\n(2) $n^3$ has exactly 3 different prime factors.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Multiplying by 4 may bring in the prime 2. Raising to a power brings in nothing.",
+    "trap": "D forgets that the 2 in $4n$ may not be a factor of $n$.",
+    "full": "(1) allows $n = 30$ (three primes) and $n = 15$ (two). (2) says that $n^3$, which has the same primes as $n$, has three.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: 2 (n = 15) and 3 (n = 30).",
+     "C": "Statement (2) is already enough by itself.",
+     "D": "Statement (1) alone allows more than one answer: 2 (n = 15) and 3 (n = 30).",
+     "E": "Statement (2) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every integer from 1 to 1,499 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-two-printers",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "word_problems",
+   "skills": [
+    "throw out the root that cannot be"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two printers, each at its own constant rate, finish a job in 6 hours when they work together. How many hours would the faster printer need to do the job alone?\n\n(1) Alone, the slower printer would need 5 hours more than the faster one.\n\n(2) In an hour, the faster printer does 1.5 times as much as the slower one.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Together they do $\\frac{1}{6}$ of the job in an hour. One more link between them is enough.",
+    "trap": "B worries that (1) leads to a quadratic with two roots, but one of them is negative.",
+    "full": "(1) $\\frac{1}{t} + \\frac{1}{t+5} = \\frac{1}{6}$ gives $t^2 - 7t - 30 = 0$, so $t = 10$ or $-3$, and only 10 is possible. (2) The faster one does $\\frac{3}{5}$ of $\\frac{1}{6}$, or $\\frac{1}{10}$, in an hour. Each gives 10 hours.",
+    "per_choice": {
+     "A": "Statement (2) is enough as well.",
+     "B": "Statement (1) is enough as well.",
+     "C": "Statement (1) is already enough by itself.",
+     "E": "Statement (1) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every time for the faster printer from 6 to 12 hours in steps of an eighth in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-choir-overlap",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "statistics",
+   "skills": [
+    "one group inside another"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A choir has 80 members. How many of them both read music and play an instrument?\n\n(1) 55 of the members read music, and 40 of the members play an instrument.\n\n(2) Every member who plays an instrument reads music.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "(2) says that the overlap is everyone who plays.",
+    "trap": "A assumes that every member does one or the other. Nothing says so.",
+    "full": "(1) allows an overlap from 15 to 40, depending on how many members do neither. (2) says that the overlap equals the number who play, which (1) gives as 40.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: 15 (reads = 55, plays = 40, both = 15) and 16 (reads = 55, plays = 40, both = 16).",
+     "B": "Statement (2) alone allows more than one answer: 0 (reads = 0, plays = 0, both = 0) and 1 (reads = 1, plays = 1, both = 1).",
+     "D": "Statement (1) alone allows more than one answer: 15 (reads = 55, plays = 40, both = 15) and 16 (reads = 55, plays = 40, both = 16).",
+     "E": "Together they leave only one answer."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every split of 80 members in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-odd-power-order",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "algebra",
+   "skills": [
+    "squares hide signs and cubes keep them"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Is $x > y$?\n\n(1) $x^2 > y^2$\n\n(2) $x^3 > y^3$",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Test a negative $x$ in each statement.",
+    "trap": "D takes the larger square to mean the larger number, but $x = -3$ and $y = 1$ fit (1).",
+    "full": "(1) allows $x = 3, y = 1$ (yes) and $x = -3, y = 1$ (no). Cubing keeps order for all numbers, so (2) means $x > y$.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: no (x = -1/2, y = 0) and yes (x = 1/2, y = 0).",
+     "C": "Statement (2) is already enough by itself.",
+     "D": "Statement (1) alone allows more than one answer: no (x = -1/2, y = 0) and yes (x = 1/2, y = 0).",
+     "E": "Statement (2) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of halves from -15 to 15 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-firm-no",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "number_properties",
+   "skills": [
+    "a firm no is an answer"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $n$ is a positive integer, is $n$ odd?\n\n(1) $n$ has an even number of positive factors.\n\n(2) $n(n + 2)$ is divisible by 8.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "A statement that always gives \"no\" is sufficient.",
+    "trap": "E is tempting to anyone who sees that (2) makes $n$ even and reads the answer \"no\" as a failure.",
+    "full": "(1) allows $n = 2$ (no) and $n = 3$ (yes). For (2), an odd $n$ makes $n(n + 2)$ odd, so it cannot be divisible by 8. So $n$ is even and the answer is always no.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: no (n = 2) and yes (n = 3).",
+     "C": "Statement (2) is already enough by itself.",
+     "D": "Statement (1) alone allows more than one answer: no (n = 2) and yes (n = 3).",
+     "E": "Statement (2) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every integer from 1 to 800 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-median-or-mean",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "statistics",
+   "skills": [
+    "compare the two gaps"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $a < b < c$, is the median of $a$, $b$ and $c$ greater than their average (arithmetic mean)?\n\n(1) $c - b = 4$\n\n(2) $b - a > 2$",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "$b$ is above the average when $b - a$ is greater than $c - b$.",
+    "trap": "C sees two facts about the two gaps, but a gap \"over 2\" can be under 4 or over 4.",
+    "full": "$b > \\frac{a + b + c}{3}$ means $2b > a + c$, or $b - a > c - b$. With $c - b = 4$ and $b - a = 3$ the answer is no. With $b - a = 5$ it is yes.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: no (a = -1/2, b = 0, c = 4) and yes (a = -9/2, b = 0, c = 4).",
+     "B": "Statement (2) alone allows more than one answer: yes (a = -5/2, b = 0, c = 1/2) and no (a = -5/2, b = 0, c = 5/2).",
+     "C": "Even together the pair allows more than one answer: no (a = -5/2, b = 0, c = 4) and yes (a = -9/2, b = 0, c = 4).",
+     "D": "Statement (1) alone allows more than one answer: no (a = -1/2, b = 0, c = 4) and yes (a = -9/2, b = 0, c = 4)."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every triple of halves from -15 to 15 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-quotient",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "algebra",
+   "skills": [
+    "simplify the question first"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $x \\ne 0$, what is the value of $\\dfrac{x^2 + 3x}{x}$?\n\n(1) $x + 5 = 13$\n\n(2) $x^2 = 64$",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The fraction simplifies to $x + 3$, so the question is what $x$ is.",
+    "trap": "A square has two roots. B and D forget that $x$ could be $-8$.",
+    "full": "(1) gives $x = 8$, so the value is 11. (2) allows $x = 8$ or $x = -8$, which give 11 or $-5$.",
+    "per_choice": {
+     "B": "Statement (2) alone allows more than one answer: -5 (x = -8) and 11 (x = 8).",
+     "C": "Statement (1) is already enough by itself.",
+     "D": "Statement (2) alone allows more than one answer: -5 (x = -8) and 11 (x = 8).",
+     "E": "Statement (1) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every half from -15 to 15 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-greatest-common",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "number_properties",
+   "skills": [
+    "what the difference tells you"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $a$ and $b$ are positive integers, what is the greatest common factor of $a$ and $b$?\n\n(1) $b$ is a multiple of 6, and $a = b + 6$.\n\n(2) The product $ab$ is 6 times the least common multiple of $a$ and $b$.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Product = greatest common factor × least common multiple.",
+    "trap": "A misses the rule that turns (2) into the answer.",
+    "full": "(1) A common factor of $b$ and $b + 6$ must divide 6, and 6 divides both, so it is 6. (2) The product is always the greatest common factor times the least common multiple, so the factor is 6.",
+    "per_choice": {
+     "A": "Statement (2) is enough as well.",
+     "B": "Statement (1) is enough as well.",
+     "C": "Statement (1) is already enough by itself.",
+     "E": "Statement (1) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of integers up to 240 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-powers-of-two",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "algebra",
+   "skills": [
+    "write both with one base"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the value of $2^a \\times 4^b$?\n\n(1) $a = 3b$\n\n(2) $a = 8 - 2b$",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "$4^b = 2^{2b}$, so the product is $2^{a + 2b}$.",
+    "trap": "C finds $a$ and $b$ separately, though only $a + 2b$ is needed.",
+    "full": "(2) gives $a + 2b = 8$, so the product is $2^8 = 256$. (1) gives $2^{5b}$, which changes with $b$.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: $b = 0$ gives 1 and $b = 1$ gives 32.",
+     "C": "Statement (2) is already enough by itself.",
+     "D": "Statement (1) alone allows more than one answer: $b = 0$ gives 1 and $b = 1$ gives 32.",
+     "E": "Statement (2) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of fifths from -10 to 10, comparing exponents, in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-salt-mix",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "word_problems",
+   "skills": [
+    "a range is not a ratio"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Solution P is 10 percent salt by volume, and solution Q is 30 percent salt by volume. What percent of a mixture of P and Q is salt?\n\n(1) The mixture contains more of P than of Q.\n\n(2) The mixture contains 2 liters of P.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "You need the ratio of P to Q.",
+    "trap": "C has a figure for P and a limit for Q, but Q can still be anything under 2 liters.",
+    "full": "Together, 2 liters of P with 1 liter of Q is $\\frac{0.2 + 0.3}{3}$, about 16.7 percent. With $\\frac{1}{2}$ liter of Q it is $\\frac{0.2 + 0.15}{2.5}$, or 14 percent.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: with twice as much of P as of Q it is about 16.7 percent, and with three times as much it is 15 percent.",
+     "B": "Statement (2) alone allows more than one answer: with 1 liter of Q it is about 16.7 percent, and with 2 liters of Q it is 20 percent.",
+     "C": "Even together the pair allows more than one answer: with 1 liter of Q it is about 16.7 percent, and with half a liter of Q it is 14 percent.",
+     "D": "Statement (1) alone allows more than one answer: with twice as much of P as of Q it is about 16.7 percent, and with three times as much it is 15 percent."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of amounts in half liters up to 20 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-three-unknowns",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "algebra",
+   "skills": [
+    "add the equations before you solve"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the value of $x + y + z$?\n\n(1) $x + 2y + 3z = 30$\n\n(2) $3x + 2y + z = 26$",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Add the two equations and see what you get.",
+    "trap": "E counts three unknowns and two equations, but the question asks only for their sum.",
+    "full": "Adding gives $4x + 4y + 4z = 56$, so the sum is 14. Either statement alone allows many sums.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: 10 (x = 0, y = 0, z = 10) and 11 (x = 0, y = 3, z = 8).",
+     "B": "Statement (2) alone allows more than one answer: 9 (x = 8, y = 1, z = 0) and 10 (x = 6, y = 4, z = 0).",
+     "D": "Statement (1) alone allows more than one answer: 10 (x = 0, y = 0, z = 10) and 11 (x = 0, y = 3, z = 8).",
+     "E": "Together they leave only one answer."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every triple of integers from -20 to 30 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-half-and-half-speed",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "word_problems",
+   "skills": [
+    "equal distances, unequal times"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Rosa drove from Arlo to Brent without stopping. Was her average speed for the trip greater than 60 kilometers per hour?\n\n(1) She drove the first half of the distance at a constant 40 kilometers per hour.\n\n(2) She drove the second half of the distance at a constant 120 kilometers per hour.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Average speed is total distance over total time. It is not the average of the two speeds.",
+    "trap": "A assumes that half a trip at 40 rules out 60, but at 200 for the second half she would average about 67.",
+    "full": "Take 120 km for each half: 3 hours plus 1 hour for 240 km is exactly 60, which is not greater than 60. The answer is no. Either statement alone leaves the other speed open.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: no (first = 40, second = 20) and yes (first = 40, second = 125).",
+     "B": "Statement (2) alone allows more than one answer: no (first = 20, second = 120) and yes (first = 45, second = 120).",
+     "D": "Statement (1) alone allows more than one answer: no (first = 40, second = 20) and yes (first = 40, second = 125).",
+     "E": "Together they leave only one answer."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of speeds in steps of 5 from 20 to 200 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-plus-three",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "algebra",
+   "skills": [
+    "one fact fixes the whole sequence"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a sequence, each term after the first is 3 more than the term before it. What is the 20th term?\n\n(1) The 8th term is 25.\n\n(2) The sum of the first 3 terms is 21.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The step is known, so any one term gives all the others.",
+    "trap": "A doubts that a sum can give a term, but the sum of the first three is three times the second.",
+    "full": "(1) The 20th term is 12 steps after the 8th: $25 + 36 = 61$. (2) The second term is $21 \\div 3 = 7$, and 18 more steps give $7 + 54 = 61$.",
+    "per_choice": {
+     "A": "Statement (2) is enough as well.",
+     "B": "Statement (1) is enough as well.",
+     "C": "Statement (1) is already enough by itself.",
+     "E": "Statement (1) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every half from -15 to 15 as the first term in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-three-in-a-row",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "number_properties",
+   "skills": [
+    "look at the even numbers"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $a$, $b$ and $c$ are consecutive positive integers with $a < b < c$, is $abc$ divisible by 24?\n\n(1) $b$ is odd.\n\n(2) $c$ is a multiple of 8.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "One of any three in a row is a multiple of 3, so you need only a factor of 8.",
+    "trap": "B misses that when $b$ is odd, $a$ and $c$ are neighboring even numbers, and one of them is a multiple of 4.",
+    "full": "(1) makes $a$ and $c$ even, and one is a multiple of 4, so $ac$ has a factor of 8. (2) gives the factor of 8 directly. Each says yes.",
+    "per_choice": {
+     "A": "Statement (2) is enough as well.",
+     "B": "Statement (1) is enough as well.",
+     "C": "Statement (1) is already enough by itself.",
+     "E": "Statement (1) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every run of three from 1 to 801 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-compare-positives",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "algebra",
+   "skills": [
+    "rewrite each as the question"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $x$ and $y$ are positive, is $x > y$?\n\n(1) $\\dfrac{1}{x} < \\dfrac{1}{y}$\n\n(2) $\\dfrac{x}{x + y} > \\dfrac{1}{2}$",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Both numbers are positive, so you may multiply by them without turning the sign.",
+    "trap": "A stops early. (2) becomes $2x > x + y$, which is the same as $x > y$.",
+    "full": "Multiply (1) by $xy$ to get $y < x$. Multiply (2) by $2(x + y)$ to get $2x > x + y$, or $x > y$. Each says yes.",
+    "per_choice": {
+     "A": "Statement (2) is enough as well.",
+     "B": "Statement (1) is enough as well.",
+     "C": "Statement (1) is already enough by itself.",
+     "E": "Statement (1) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of quarters up to 14.75 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-difference-of-squares",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "algebra",
+   "skills": [
+    "factor the question"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the value of $x^2 - y^2$?\n\n(1) $x + y = 7$\n\n(2) $2x - 2y = 6$",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "$x^2 - y^2 = (x + y)(x - y)$.",
+    "trap": "E misses that the two statements are the two factors.",
+    "full": "(1) gives one factor, 7. (2) gives the other, 3. Together the value is 21, and either factor alone leaves it open.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: -49 (x = 0, y = 7) and -42 (x = 1/2, y = 13/2).",
+     "B": "Statement (2) alone allows more than one answer: -9 (x = 0, y = -3) and -6 (x = 1/2, y = -5/2).",
+     "D": "Statement (1) alone allows more than one answer: -49 (x = 0, y = 7) and -42 (x = 1/2, y = 13/2).",
+     "E": "Together they leave only one answer."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of halves from -15 to 15 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-one-root",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "algebra",
+   "skills": [
+    "a square root has two signs"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the value of the constant $k$ in the equation $x^2 - kx + 36 = 0$?\n\n(1) The equation has exactly one solution.\n\n(2) $k^2 > 100$",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "One solution means that $k^2 - 4(36) = 0$.",
+    "trap": "A finds $k = 12$ and forgets $k = -12$.",
+    "full": "(1) gives $k^2 = 144$, so $k$ is 12 or $-12$. Both have a square over 100, so (2) does not help to choose.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: -12 and 12.",
+     "B": "Statement (2) alone allows more than one answer: -21/2 and 21/2.",
+     "C": "Even together the pair allows more than one answer: -12 and 12.",
+     "D": "Statement (1) alone allows more than one answer: -12 and 12."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every half from -30 to 30 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-quiz-score",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "word_problems",
+   "skills": [
+    "every question is right or wrong"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A quiz gives 5 points for each right answer and takes away 2 points for each wrong one. Ana answered all 20 questions. How many did she get right?\n\n(1) Her score was 72.\n\n(2) She got more than 12 questions right.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "She answered all 20, so the number wrong is 20 less the number right.",
+    "trap": "E says that a score can come from different mixes, but with all 20 answered each score comes from only one.",
+    "full": "(1) gives $5r - 2(20 - r) = 72$, so $7r = 112$ and $r = 16$. (2) allows any number from 13 to 20.",
+    "per_choice": {
+     "B": "Statement (2) alone allows more than one answer: 13 and 14.",
+     "C": "Statement (1) is already enough by itself.",
+     "D": "Statement (2) alone allows more than one answer: 13 and 14.",
+     "E": "Statement (1) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every number right from 0 to 20 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-hidden-square",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "number_properties",
+   "skills": [
+    "count each prime's power"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $n$ is a positive integer, is $n$ the square of an integer?\n\n(1) $4n$ is the square of an integer.\n\n(2) $n^3$ is the square of an integer.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "A number is a square when every prime in it appears an even number of times.",
+    "trap": "A doubts (2), but if $3k$ is even then $k$ is even.",
+    "full": "(1) $4$ is a square, so taking it out leaves a square. (2) Cubing multiplies each prime's count by 3, and $3k$ is even only when $k$ is even. Each says yes.",
+    "per_choice": {
+     "A": "Statement (2) is enough as well.",
+     "B": "Statement (1) is enough as well.",
+     "C": "Statement (1) is already enough by itself.",
+     "E": "Statement (1) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every integer from 1 to 5,000 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-two-averages",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "statistics",
+   "skills": [
+    "write each as a sum"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the average (arithmetic mean) of $a$, $b$ and $c$?\n\n(1) The average of $a$ and $b$ is 10.\n\n(2) The average of $b$ and $c$ is 14.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "You need $a + b + c$.",
+    "trap": "C averages the two averages, which counts $b$ twice.",
+    "full": "Together $a + 2b + c = 48$, so $a + b + c = 48 - b$. With $b = 0$ the average is 16, and with $b = 6$ it is 14.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: 20/3 (a = 0, b = 20, c = 0) and 19/3 (a = 0, b = 20, c = -1).",
+     "B": "Statement (2) alone allows more than one answer: 28/3 (a = 0, b = 0, c = 28) and 9 (a = -1, b = 0, c = 28).",
+     "C": "Even together the pair allows more than one answer: 28/3 (a = 0, b = 20, c = 8) and 9 (a = -1, b = 21, c = 7).",
+     "D": "Statement (1) alone allows more than one answer: 20/3 (a = 0, b = 20, c = 0) and 19/3 (a = 0, b = 20, c = -1)."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every triple of integers from -20 to 40 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-pens-and-pads",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "word_problems",
+   "skills": [
+    "look for a multiple of what is asked"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Every pen in a shop costs the same, and so does every pad. Is \\$20 enough to buy 6 pens and 4 pads, with no tax?\n\n(1) 4 pens and 6 pads cost \\$21 in all.\n\n(2) 3 pens and 2 pads cost \\$9.50 in all.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "6 pens and 4 pads is exactly twice 3 pens and 2 pads.",
+    "trap": "C solves for both prices. Doubling (2) gives the total at once.",
+    "full": "(2) doubled is \\$19, so \\$20 is enough. (1) fits a pen at \\$1.50 and a pad at \\$2.50 (total \\$19) and a pen at \\$3 and a pad at \\$1.50 (total \\$24).",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: yes (pen = 3/8, pad = 13/4) and no (pen = 15/8, pad = 9/4).",
+     "C": "Statement (2) is already enough by itself.",
+     "D": "Statement (1) alone allows more than one answer: yes (pen = 3/8, pad = 13/4) and no (pen = 15/8, pad = 9/4).",
+     "E": "Statement (2) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of prices in steps of 12.5 cents in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-gap-from-product",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "algebra",
+   "skills": [
+    "use the square of a difference"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $p$ and $q$ are integers and $p + q = 12$, what is the value of $|p - q|$?\n\n(1) $pq = 32$\n\n(2) $p > q$",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "$(p - q)^2 = (p + q)^2 - 4pq$, so the product is all you need.",
+    "trap": "C is for people who want to know which number is larger. The absolute value makes that unnecessary.",
+    "full": "(1) gives $(p - q)^2 = 144 - 128 = 16$, so $|p - q| = 4$. (2) allows many gaps, such as 2 and 4.",
+    "per_choice": {
+     "B": "Statement (2) alone allows more than one answer: 2 (p = 7, q = 5) and 4 (p = 8, q = 4).",
+     "C": "Statement (1) is already enough by itself.",
+     "D": "Statement (2) alone allows more than one answer: 2 (p = 7, q = 5) and 4 (p = 8, q = 4).",
+     "E": "Statement (1) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every integer p from -60 to 72 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-ratio-hidden",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "algebra",
+   "skills": [
+    "one equation can fix a ratio"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $b \\ne 0$, what is the value of $\\dfrac{a}{b}$?\n\n(1) $3a - 2b = a + 4b$\n\n(2) $a - b = 8$",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "You need the ratio of $a$ to $b$, not either number.",
+    "trap": "C uses both equations to find $a$ and $b$, but you were asked only for the ratio.",
+    "full": "(1) becomes $2a = 6b$, so $a/b = 3$. (2) allows many ratios: $a = 9, b = 1$ gives 9, and $a = 10, b = 2$ gives 5.",
+    "per_choice": {
+     "B": "Statement (2) alone allows more than one answer: 0 (a = 0, b = -8) and -1/15 (a = 1/2, b = -15/2).",
+     "C": "Statement (1) is already enough by itself.",
+     "D": "Statement (2) alone allows more than one answer: 0 (a = 0, b = -8) and -1/15 (a = 1/2, b = -15/2).",
+     "E": "Statement (1) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of halves from -15 to 15 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-divide-by-fraction",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "algebra",
+   "skills": [
+    "the sign of s still matters"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $s$ and $t$ are not zero, is $\\dfrac{s}{t} > s$?\n\n(1) $0 < t < 1$\n\n(2) $s < t$",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Dividing by a positive fraction below 1 makes a number larger in size, whichever sign it has.",
+    "trap": "A assumes that $s$ is positive. Dividing $-1$ by $\\frac{1}{2}$ gives $-2$, which is smaller.",
+    "full": "With both, $t = \\frac{3}{4}$ and $s = \\frac{1}{2}$ gives $\\frac{2}{3} > \\frac{1}{2}$ (yes). $t = \\frac{3}{4}$ and $s = -3$ gives $-4 > -3$ (no).",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: no (s = -1/4, t = 1/4) and yes (s = 1/4, t = 1/4).",
+     "B": "Statement (2) alone allows more than one answer: no (s = -1/4, t = 1/4) and yes (s = -1/2, t = -1/4).",
+     "C": "Even together the pair allows more than one answer: no (s = -1/4, t = 1/4) and yes (s = 1/4, t = 1/2).",
+     "D": "Statement (1) alone allows more than one answer: no (s = -1/4, t = 1/4) and yes (s = 1/4, t = 1/4)."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of quarters from -12 to 12 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-both-by-seven",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "number_properties",
+   "skills": [
+    "combine two divisibility facts"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $a$ and $b$ are positive integers, is $a + b$ divisible by 7?\n\n(1) $ab$ is divisible by 7.\n\n(2) $a - b$ is divisible by 7.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "If 7 divides $ab$, it divides $a$ or $b$, because 7 is prime.",
+    "trap": "E stops at two inconclusive statements without putting them together.",
+    "full": "(1) allows 7 and 1 (no) and 7 and 7 (yes). (2) allows 8 and 1 (no) and 7 and 7 (yes). Together: one of the two is a multiple of 7, and they differ by a multiple of 7, so both are multiples of 7. The answer is yes.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: no (a = 1, b = 7) and yes (a = 7, b = 7).",
+     "B": "Statement (2) alone allows more than one answer: no (a = 1, b = 1) and yes (a = 7, b = 7).",
+     "D": "Statement (1) alone allows more than one answer: no (a = 1, b = 7) and yes (a = 7, b = 7).",
+     "E": "Together they leave only one answer."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of integers from 1 to 98 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-coat-discount",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "word_problems",
+   "skills": [
+    "a percent and an amount give the whole"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A coat was sold at 20 percent off its list price. What was its list price?\n\n(1) The discount was \\$36.\n\n(2) The coat was sold for \\$144.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Each statement gives a known percent of the list price.",
+    "trap": "C adds the two amounts together, but either one alone gives the list price.",
+    "full": "(1) \\$36 is 20 percent of \\$180. (2) \\$144 is 80 percent of \\$180.",
+    "per_choice": {
+     "A": "Statement (2) is enough as well.",
+     "B": "Statement (1) is enough as well.",
+     "C": "Statement (1) is already enough by itself.",
+     "E": "Statement (1) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every price in steps of 50 cents up to $1,000 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-two-languages",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "statistics",
+   "skills": [
+    "someone may do neither"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What fraction of the students in a class study both French and Spanish?\n\n(1) $\\frac{2}{3}$ of the students study French.\n\n(2) $\\frac{3}{4}$ of the students study Spanish.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "The overlap depends on how many students study neither.",
+    "trap": "C takes for granted that every student studies at least one of the two. That is not stated.",
+    "full": "In a class of 12, 8 study French and 9 study Spanish. The overlap is 5 if everyone studies one of them and 8 if everyone who studies French also studies Spanish.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: 0 (French = 2/3, Spanish = 0, both = 0) and 1/12 (French = 2/3, Spanish = 1/12, both = 1/12).",
+     "B": "Statement (2) alone allows more than one answer: 0 (French = 0, Spanish = 3/4, both = 0) and 1/12 (French = 1/12, Spanish = 3/4, both = 1/12).",
+     "C": "Even together the pair allows more than one answer: 5/12 (French = 2/3, Spanish = 3/4, both = 5/12) and 1/2 (French = 2/3, Spanish = 3/4, both = 1/2).",
+     "D": "Statement (1) alone allows more than one answer: 0 (French = 2/3, Spanish = 0, both = 0) and 1/12 (French = 2/3, Spanish = 1/12, both = 1/12)."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every split of a class of 12 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-range-with-n",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "statistics",
+   "skills": [
+    "only the ends matter"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the range of the numbers 4, 9, 15 and $n$?\n\n(1) $n > 4$\n\n(2) $n < 15$",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The range changes only if $n$ is outside the present ends, 4 and 15.",
+    "trap": "E looks for the value of $n$, which you do not need.",
+    "full": "(1) lets $n$ be 20, which makes the range 16. (2) lets $n$ be 0, which makes it 15. Together $n$ is between 4 and 15, so the range is 11.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: 11 (n = 9/2) and 23/2 (n = 31/2).",
+     "B": "Statement (2) alone allows more than one answer: 15 (n = 0) and 31/2 (n = -1/2).",
+     "D": "Statement (1) alone allows more than one answer: 11 (n = 9/2) and 23/2 (n = 31/2).",
+     "E": "Together they leave only one answer."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every half from -10 to 30 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-two-prices",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "word_problems",
+   "skills": [
+    "whole numbers limit the choices"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A stall sells only small boxes at \\$4 each and large boxes at \\$7 each. How many large boxes did it sell on Monday?\n\n(1) The stall took in exactly \\$41 for boxes on Monday.\n\n(2) The stall sold 8 boxes on Monday.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Boxes come in whole numbers, so try each number of large boxes.",
+    "trap": "C treats this as two unknowns that need two equations. Whole numbers make one equation enough.",
+    "full": "For (1), $41 - 7L$ must be a multiple of 4. $L = 0, 1, 2, 3, 4, 5$ leave 41, 34, 27, 20, 13, 6, and only 20 works. So $L = 3$. (2) allows any number from 0 to 8.",
+    "per_choice": {
+     "B": "Statement (2) alone allows more than one answer: 8 (small = 0, large = 8) and 7 (small = 1, large = 7).",
+     "C": "Statement (1) is already enough by itself.",
+     "D": "Statement (2) alone allows more than one answer: 8 (small = 0, large = 8) and 7 (small = 1, large = 7).",
+     "E": "Statement (1) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of whole numbers up to 39 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-units-of-three",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "number_properties",
+   "skills": [
+    "follow the cycle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $k$ is a positive integer, what is the units digit of $3^k$?\n\n(1) $k$ is even.\n\n(2) $k$ is divisible by 3.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "The units digits of powers of 3 repeat in fours: 3, 9, 7, 1.",
+    "trap": "C puts the statements together to get multiples of 6, but 6 and 12 fall at different places in the cycle.",
+    "full": "Together $k$ is a multiple of 6. $3^6 = 729$ ends in 9, and $3^{12}$ ends in 1, because 12 is a multiple of 4.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: 9 (k = 2) and 1 (k = 4).",
+     "B": "Statement (2) alone allows more than one answer: 7 (k = 3) and 9 (k = 6).",
+     "C": "Even together the pair allows more than one answer: 9 (k = 6) and 1 (k = 12).",
+     "D": "Statement (1) alone allows more than one answer: 9 (k = 2) and 1 (k = 4)."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every k from 1 to 240 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-remainder-six",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "number_properties",
+   "skills": [
+    "turn divisibility into a remainder"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $n$ is a positive integer, what is the remainder when $n$ is divided by 6?\n\n(1) $n + 9$ is divisible by 6.\n\n(2) $n$ is divisible by 3.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Take 9 away from a multiple of 6 and look at what is left.",
+    "trap": "D treats \"divisible by 3\" as if it settled the remainder, but multiples of 3 leave 0 or 3.",
+    "full": "(1) means that $n$ is 9 less than a multiple of 6, so the remainder is 3. (2) allows $n = 3$ (remainder 3) and $n = 6$ (remainder 0).",
+    "per_choice": {
+     "B": "Statement (2) alone allows more than one answer: 3 and 0 (n = 6).",
+     "C": "Statement (1) is already enough by itself.",
+     "D": "Statement (2) alone allows more than one answer: 3 and 0 (n = 6).",
+     "E": "Statement (1) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every integer from 1 to 600 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-line-midpoint",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "algebra",
+   "skills": [
+    "a sum can hide the value you need"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The function $f$ has the form $f(x) = ax + b$. What is $f(5)$?\n\n(1) $f(2) + f(8) = 30$\n\n(2) $f(8) - f(2) = 12$",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Write everything in $a$ and $b$. You need $5a + b$.",
+    "trap": "C finds $a$ and $b$ from both statements, which is more work than the question needs.",
+    "full": "(1) says $10a + 2b = 30$, so $5a + b = 15$. (2) says $6a = 12$, which gives $a$ but leaves $b$ free.",
+    "per_choice": {
+     "B": "Statement (2) alone allows more than one answer: 10 (a = 2, b = 0) and 19/2 (a = 2, b = -1/2).",
+     "C": "Statement (1) is already enough by itself.",
+     "D": "Statement (2) alone allows more than one answer: 10 (a = 2, b = 0) and 19/2 (a = 2, b = -1/2).",
+     "E": "Statement (1) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every pair of halves from -15 to 15 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-prime-plus-eleven",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "number_properties",
+   "skills": [
+    "2 is the only even prime"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $p$ is a prime number, what is the value of $p$?\n\n(1) $p + 11$ is a prime number.\n\n(2) $5p + 4$ is an even number.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Every prime but 2 is odd. See what each statement does to an odd $p$.",
+    "trap": "B sees that (2) makes $p$ even but misses that (1) does too: odd plus 11 is even and larger than 2.",
+    "full": "For an odd $p$, $p + 11$ is even and not prime, so (1) leaves only 2, and 13 is prime. (2) needs $5p$ to be even, so $p = 2$.",
+    "per_choice": {
+     "A": "Statement (2) is enough as well.",
+     "B": "Statement (1) is enough as well.",
+     "C": "Statement (1) is already enough by itself.",
+     "E": "Statement (1) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every prime below 3,000 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-near-three",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "algebra",
+   "skills": [
+    "turn an absolute value into a range"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Is $|x - 3| < 5$?\n\n(1) $x^2 < 64$\n\n(2) $|x| < 2$",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The question asks whether $-2 < x < 8$.",
+    "trap": "D checks only the upper end of (1). At the lower end, $x = -7$ fails.",
+    "full": "(1) means $-8 < x < 8$, which includes $-7$ (no) and 0 (yes). (2) means $-2 < x < 2$, which lies inside the range, so the answer is yes.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: yes (x = 0) and no (x = -2).",
+     "C": "Statement (2) is already enough by itself.",
+     "D": "Statement (1) alone allows more than one answer: yes (x = 0) and no (x = -2).",
+     "E": "Statement (2) is already enough by itself."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every quarter from -12 to 12 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  },
+  {
+   "id": "gmat-ds-remainder-twelve",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.data_sufficiency",
+   "subtype": "number_properties",
+   "skills": [
+    "join two remainders"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the remainder when the positive integer $n$ is divided by 12?\n\n(1) When $n$ is divided by 4, the remainder is 3.\n\n(2) When $n$ is divided by 3, the remainder is 1.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient."
+    },
+    {
+     "id": "B",
+     "text": "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient."
+    },
+    {
+     "id": "C",
+     "text": "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient."
+    },
+    {
+     "id": "D",
+     "text": "EACH statement ALONE is sufficient."
+    },
+    {
+     "id": "E",
+     "text": "Statements (1) and (2) TOGETHER are NOT sufficient."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "List what each statement allows from 0 to 11.",
+    "trap": "E expects the two lists to share several values. They share one, because 3 and 4 have no common factor but 1.",
+    "full": "(1) allows remainders 3, 7 and 11. (2) allows 1, 4, 7 and 10. Only 7 is on both lists.",
+    "per_choice": {
+     "A": "Statement (1) alone allows more than one answer: 3 and 7.",
+     "B": "Statement (2) alone allows more than one answer: 1 and 4.",
+     "D": "Statement (1) alone allows more than one answer: 3 and 7.",
+     "E": "Together they leave only one answer."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Tried every integer from 1 to 1,200 in code. Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026, and all agreed."
+   }
+  }
+ ]
+}

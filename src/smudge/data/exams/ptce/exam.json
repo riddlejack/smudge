@@ -1,0 +1,83 @@
+{
+  "id": "ptce",
+  "name": "PTCE",
+  "full_name": "Pharmacy Technician Certification Exam",
+  "group": "Medicine and health",
+  "aliases": [
+    "pharmacy technician",
+    "ptcb",
+    "cpht",
+    "pharmacy tech"
+  ],
+  "status": "outline",
+  "edition": {
+    "year": "2026",
+    "checked": "2026-12-22",
+    "from": "2026-01-06"
+  },
+  "body": {
+    "name": "PTCB",
+    "url": "https://www.ptcb.org/credentials/certified-pharmacy-technician"
+  },
+  "knowledge": true,
+  "scale": {
+    "kind": "points",
+    "min": 1000,
+    "max": 1600,
+    "unit": "scaled score",
+    "shown": "Scores run from 1,000 to 1,600 and 1,400 passes. This app shows only your own accuracy and never turns it into a scaled score.",
+    "pass": 1400,
+    "scored_questions": 80
+  },
+  "sections": [
+    {
+      "id": "ptce",
+      "name": "PTCE",
+      "short": "PTCE",
+      "scored_sections": 1,
+      "questions_per_section": 90,
+      "scored_questions_per_test": 80,
+      "minutes": 110,
+      "seconds_per_question": 73,
+      "blocks": [
+        {
+          "name": "PTCE",
+          "questions": 90,
+          "minutes": 110
+        }
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "PTCE",
+      "minutes": 110
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, one answer",
+      "here": "yes"
+    }
+  ],
+  "missing": [
+    "There are no Smudge questions for this exam yet. This is the outline only: log practice you do elsewhere.",
+    "State rules are not on this exam, but your state may test them. Check with its board of pharmacy."
+  ],
+  "links": [
+    {
+      "name": "PTCB certification page",
+      "what": "The outline, rules and PTCB's own prep",
+      "url": "https://www.ptcb.org/credentials/certified-pharmacy-technician"
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 90
+}

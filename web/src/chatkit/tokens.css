@@ -1,0 +1,46 @@
+/* The house's palette, light and dark. An app that already defines these names can leave this file out. */
+@font-face { font-family: 'Schibsted Grotesk'; src: url('./fonts/SchibstedGrotesk-VF.woff2') format('woff2'); font-weight: 400 900; font-style: normal; font-display: swap; }
+
+:root {
+  color-scheme: light;
+  --paper: #FAFAF7; --paper-shade: #F3F4F0; --paper-raised: #FFFFFF;
+  --ink: #151A18; --ink-secondary: #545C59; --ink-muted: #636B69; --ink-faint: #959C99;
+  --divider: #E3E6E2; --hairline: #CDD2CE; --fill-quiet: #F1F3EF; --fill-hover: #ECEEEA;
+  --accent: #046641; --accent-bright: #17754E; --on-accent: #FAFAF7;
+  --second: #3D9E71; --right: #228F61; --missed: #AC281B;
+  --accent-wash: color-mix(in srgb, var(--accent) 8%, var(--paper)); --accent-wash-strong: color-mix(in srgb, var(--accent) 14%, var(--paper));
+  --missed-wash: color-mix(in srgb, var(--missed) 9%, var(--paper));
+  --cat-1: #046641; --cat-2: #3D9E71; --cat-3: #78579A; --cat-4: #7E8834; --cat-5: #9D5680; --cat-6: #B58A3A; --cat-7: #0C989F; --cat-8: #7C6705;
+  --shadow-pop: 0 12px 32px rgba(21, 26, 24, .14), 0 1px 2px rgba(21, 26, 24, .06);
+  --scrim: rgba(21, 26, 24, .28);
+  --font-ui: 'Schibsted Grotesk', -apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
+  --radius-control: 8px; --radius-tile: 6px;
+  --z-panel: 45; --z-sheet: 59; --z-pop: 60;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #121514; --paper-shade: #0D100F; --paper-raised: #1B1F1D;
+  --ink: #ECEFEC; --ink-secondary: #B4BBB7; --ink-muted: #929A96; --ink-faint: #6A726E;
+  --divider: #262B29; --hairline: #3A413E; --fill-quiet: #1C201E; --fill-hover: #242927;
+  --accent: #44B582; --accent-bright: #5AC795; --on-accent: #08120D;
+  --second: #8CD3B0; --right: #44B582; --missed: #F06D5E;
+  --cat-1: #44B582; --cat-2: #A3DCC0; --cat-3: #B695D6; --cat-4: #B3BD62; --cat-5: #D58DB6; --cat-6: #DDB260; --cat-7: #45BFC6; --cat-8: #BBA545;
+  --shadow-pop: 0 16px 40px rgba(0, 0, 0, .5), 0 0 0 1px rgba(255, 255, 255, .06);
+  --scrim: rgba(0, 0, 0, .55);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']):not([data-theme='dark']) {
+    color-scheme: dark;
+    --paper: #121514; --paper-shade: #0D100F; --paper-raised: #1B1F1D;
+    --ink: #ECEFEC; --ink-secondary: #B4BBB7; --ink-muted: #929A96; --ink-faint: #6A726E;
+    --divider: #262B29; --hairline: #3A413E; --fill-quiet: #1C201E; --fill-hover: #242927;
+    --accent: #44B582; --accent-bright: #5AC795; --on-accent: #08120D;
+    --second: #8CD3B0; --right: #44B582; --missed: #F06D5E;
+    --cat-1: #44B582; --cat-2: #A3DCC0; --cat-3: #B695D6; --cat-4: #B3BD62; --cat-5: #D58DB6; --cat-6: #DDB260; --cat-7: #45BFC6; --cat-8: #BBA545;
+    --shadow-pop: 0 16px 40px rgba(0, 0, 0, .5), 0 0 0 1px rgba(255, 255, 255, .06);
+    --scrim: rgba(0, 0, 0, .55);
+  }
+}

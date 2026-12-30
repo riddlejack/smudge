@@ -1,0 +1,5460 @@
+{
+ "format": 1,
+ "pack": "sat-quant-advanced-math",
+ "exam": "sat",
+ "title": "Advanced Math",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "a line touches a parabola when the discriminant is 0"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the $xy$-plane, the line $y = 5x + k$ and the parabola $y = 3x^2 - x + 21$ meet at exactly one point. What is the value of $k$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Set them equal: $3x^2 - 6x + 21 = k$ must have exactly one solution, so its discriminant is 0.",
+    "trap": "One meeting point does not mean the vertex: the line is not flat.",
+    "full": "$(-6)^2 - 4(3)(21 - k) = 0$ gives $21 - k = 3$, so $k = 18$.",
+    "per_choice": {
+     "B": "Adds the $x$-coordinate.",
+     "C": "The parabola's own constant.",
+     "D": "A sign slip in the discriminant."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the discriminant, then tried every whole number."
+   },
+   "family": "t:sat-touches-once",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "18"
+    },
+    {
+     "id": "B",
+     "text": "19"
+    },
+    {
+     "id": "C",
+     "text": "21"
+    },
+    {
+     "id": "D",
+     "text": "24"
+    }
+   ],
+   "id": "sat-touches-once-117693d1"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "a line touches a parabola when the discriminant is 0"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the $xy$-plane, the line $y = -4x + k$ and the parabola $y = 3x^2 - 10x + 7$ meet at exactly one point. What is the value of $k$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Set them equal: $3x^2 - 6x + 7 = k$ must have exactly one solution, so its discriminant is 0.",
+    "trap": "One meeting point does not mean the vertex: the line is not flat.",
+    "full": "$(-6)^2 - 4(3)(7 - k) = 0$ gives $7 - k = 3$, so $k = 4$.",
+    "per_choice": {
+     "A": "The $x$-coordinate of the point where they meet.",
+     "C": "Adds the $x$-coordinate.",
+     "D": "The parabola's own constant."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the discriminant, then tried every whole number."
+   },
+   "family": "t:sat-touches-once",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    }
+   ],
+   "id": "sat-touches-once-cdde660f"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "a line touches a parabola when the discriminant is 0"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the $xy$-plane, the line $y = -5x + k$ and the parabola $y = 2x^2 - 25x + 66$ meet at exactly one point. What is the value of $k$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Set them equal: $2x^2 - 20x + 66 = k$ must have exactly one solution, so its discriminant is 0.",
+    "trap": "One meeting point does not mean the vertex: the line is not flat.",
+    "full": "$(-20)^2 - 4(2)(66 - k) = 0$ gives $66 - k = 50$, so $k = 16$.",
+    "per_choice": {
+     "A": "The parabola's own constant.",
+     "B": "The amount to take from 66.",
+     "C": "Adds the $x$-coordinate."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the discriminant, then tried every whole number."
+   },
+   "family": "t:sat-touches-once",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "66"
+    },
+    {
+     "id": "B",
+     "text": "50"
+    },
+    {
+     "id": "C",
+     "text": "21"
+    },
+    {
+     "id": "D",
+     "text": "16"
+    }
+   ],
+   "id": "sat-touches-once-53de11a7"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "sum and product of roots"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the equation $x^2 - 16x + k = 0$, $k$ is a constant and one solution is three times the other. What is the value of $k$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The solutions add up to 16 and multiply to $k$.",
+    "trap": "$k$ is the product of the solutions, not one of them.",
+    "full": "The solutions are $p$ and $3p$, so $4p = 16$ and $p = 4$. The other is 12, and $k = 4 \\times 12 = 48$.",
+    "per_choice": {
+     "A": "The larger solution.",
+     "B": "Squares the smaller solution.",
+     "D": "Squares the larger solution."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the sum and product of the roots, then tried every pair with that sum."
+   },
+   "family": "t:sat-one-root-a-multiple",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12"
+    },
+    {
+     "id": "B",
+     "text": "16"
+    },
+    {
+     "id": "C",
+     "text": "48"
+    },
+    {
+     "id": "D",
+     "text": "144"
+    }
+   ],
+   "id": "sat-one-root-a-multiple-54621be8"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "sum and product of roots"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the equation $x^2 - 35x + k = 0$, $k$ is a constant and one solution is four times the other. What is the value of $k$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The solutions add up to 35 and multiply to $k$.",
+    "trap": "$k$ is the product of the solutions, not one of them.",
+    "full": "The solutions are $p$ and $4p$, so $5p = 35$ and $p = 7$. The other is 28, and $k = 7 \\times 28 = 196$.",
+    "per_choice": {
+     "B": "An arithmetic slip.",
+     "C": "Adds the sum of the solutions.",
+     "D": "Squares the larger solution."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the sum and product of the roots, then tried every pair with that sum."
+   },
+   "family": "t:sat-one-root-a-multiple",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "196"
+    },
+    {
+     "id": "B",
+     "text": "200"
+    },
+    {
+     "id": "C",
+     "text": "231"
+    },
+    {
+     "id": "D",
+     "text": "784"
+    }
+   ],
+   "id": "sat-one-root-a-multiple-bd4abf21"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "sum and product of roots"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the equation $x^2 - 21x + k = 0$, $k$ is a constant and one solution is twice the other. What is the value of $k$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The solutions add up to 21 and multiply to $k$.",
+    "trap": "$k$ is the product of the solutions, not one of them.",
+    "full": "The solutions are $p$ and $2p$, so $3p = 21$ and $p = 7$. The other is 14, and $k = 7 \\times 14 = 98$.",
+    "per_choice": {
+     "A": "The larger solution.",
+     "C": "An arithmetic slip.",
+     "D": "Squares the larger solution."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the sum and product of the roots, then tried every pair with that sum."
+   },
+   "family": "t:sat-one-root-a-multiple",
+   "variant": "11",
+   "choices": [
+    {
+     "id": "A",
+     "text": "14"
+    },
+    {
+     "id": "B",
+     "text": "98"
+    },
+    {
+     "id": "C",
+     "text": "100"
+    },
+    {
+     "id": "D",
+     "text": "196"
+    }
+   ],
+   "id": "sat-one-root-a-multiple-d98b76d1"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "squaring can add a false solution"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the solution to the equation $\\sqrt{x + 14} = x - 6$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Square both sides, solve, then test each solution in the original.",
+    "trap": "$2$ solves the squared equation too, but it would make a square root negative.",
+    "full": "Squaring gives $x^2 - 13x + 22 = 0$, so $x = 11$ or $x = 2$. Only 11 works: $\\sqrt{25} = 5$.",
+    "per_choice": {
+     "A": "Solves the squared equation but makes the right side negative.",
+     "B": "The value of each side, not of $x$.",
+     "C": "Subtracts without squaring."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the squared equation, then tested every whole number in the original."
+   },
+   "family": "t:sat-root-that-fails",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "11"
+    }
+   ],
+   "id": "sat-root-that-fails-726ec7da"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "squaring can add a false solution"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the solution to the equation $\\sqrt{x + 3} = x - 3$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Square both sides, solve, then test each solution in the original.",
+    "trap": "$1$ solves the squared equation too, but it would make a square root negative.",
+    "full": "Squaring gives $x^2 - 7x + 6 = 0$, so $x = 6$ or $x = 1$. Only 6 works: $\\sqrt{9} = 3$.",
+    "per_choice": {
+     "A": "Solves the squared equation but makes the right side negative.",
+     "B": "The value of each side, not of $x$.",
+     "D": "Subtracts without squaring."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the squared equation, then tested every whole number in the original."
+   },
+   "family": "t:sat-root-that-fails",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "9"
+    }
+   ],
+   "id": "sat-root-that-fails-6c5ec282"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "squaring can add a false solution"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the solution to the equation $\\sqrt{x + 5} = x - 1$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Square both sides, solve, then test each solution in the original.",
+    "trap": "$-1$ solves the squared equation too, but it would make a square root negative.",
+    "full": "Squaring gives $x^2 - 3x - 4 = 0$, so $x = 4$ or $x = -1$. Only 4 works: $\\sqrt{9} = 3$.",
+    "per_choice": {
+     "A": "Drops the square root.",
+     "B": "An arithmetic slip.",
+     "D": "The value of each side, not of $x$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the squared equation, then tested every whole number in the original."
+   },
+   "family": "t:sat-root-that-fails",
+   "variant": "11",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "3"
+    }
+   ],
+   "id": "sat-root-that-fails-f33b09a7"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "a factor means a zero"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The polynomial $x^3 - 3x^2 + kx - 18$ has $x - 2$ as a factor, and $k$ is a constant. What is the value of $k$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The polynomial must equal 0 at $x = 2$.",
+    "trap": "$x - 2$ is zero at 2, not -2.",
+    "full": "At $x = 2$: $8 - 12 + (2)k - 18 = 0$, so $k = 11$.",
+    "per_choice": {
+     "A": "Leaves out the first two terms.",
+     "C": "An arithmetic slip.",
+     "D": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Set the polynomial to 0 at the zero of its factor, and rebuilt the constant the other way."
+   },
+   "family": "t:sat-factor-fixes-a-constant",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "9"
+    },
+    {
+     "id": "B",
+     "text": "11"
+    },
+    {
+     "id": "C",
+     "text": "12"
+    },
+    {
+     "id": "D",
+     "text": "13"
+    }
+   ],
+   "id": "sat-factor-fixes-a-constant-d612409f"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "a factor means a zero"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The polynomial $x^3 - x^2 + kx + 30$ has $x + 2$ as a factor, and $k$ is a constant. What is the value of $k$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The polynomial must equal 0 at $x = -2$.",
+    "trap": "$x + 2$ is zero at -2, not 2.",
+    "full": "At $x = -2$: $-8 - 4 + (-2)k + 30 = 0$, so $k = 9$.",
+    "per_choice": {
+     "A": "Forgets to divide by 2.",
+     "B": "An arithmetic slip.",
+     "C": "Adds the other coefficient."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Set the polynomial to 0 at the zero of its factor, and rebuilt the constant the other way."
+   },
+   "family": "t:sat-factor-fixes-a-constant",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "18"
+    },
+    {
+     "id": "B",
+     "text": "11"
+    },
+    {
+     "id": "C",
+     "text": "10"
+    },
+    {
+     "id": "D",
+     "text": "9"
+    }
+   ],
+   "id": "sat-factor-fixes-a-constant-a62e837c"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "a factor means a zero"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The polynomial $x^3 + 5x^2 + kx + 15$ has $x + 3$ as a factor, and $k$ is a constant. What is the value of $k$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The polynomial must equal 0 at $x = -3$.",
+    "trap": "$x + 3$ is zero at -3, not 3.",
+    "full": "At $x = -3$: $-27 + 45 + (-3)k + 15 = 0$, so $k = 11$.",
+    "per_choice": {
+     "B": "The constant term.",
+     "C": "Adds the other coefficient.",
+     "D": "Forgets to divide by 3."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Set the polynomial to 0 at the zero of its factor, and rebuilt the constant the other way."
+   },
+   "family": "t:sat-factor-fixes-a-constant",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "11"
+    },
+    {
+     "id": "B",
+     "text": "15"
+    },
+    {
+     "id": "C",
+     "text": "16"
+    },
+    {
+     "id": "D",
+     "text": "33"
+    }
+   ],
+   "id": "sat-factor-fixes-a-constant-e617fc3f"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "vertex form from a vertex and a point"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of the quadratic function $f$ has its vertex at $(4, -3)$ and passes through $(6, -11)$. What is the value of $f(9)$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Write $f(x) = a(x - 4)^2 - 3$ and find $a$ from the point.",
+    "trap": "Equal steps in $x$ do not give equal steps in $f(x)$.",
+    "full": "$-11 = a(2)^2 - 3$ gives $a = -2$. Then $f(9) = -2(5)^2 - 3 = -53$.",
+    "per_choice": {
+     "A": "Leaves out the stretch.",
+     "B": "An arithmetic slip.",
+     "D": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used vertex form, then the expanded form."
+   },
+   "family": "t:sat-parabola-from-vertex",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "22"
+    },
+    {
+     "id": "B",
+     "text": "$-51$"
+    },
+    {
+     "id": "C",
+     "text": "$-53$"
+    },
+    {
+     "id": "D",
+     "text": "$-55$"
+    }
+   ],
+   "id": "sat-parabola-from-vertex-1f87e62e"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "vertex form from a vertex and a point"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of the quadratic function $f$ has its vertex at $(3, 8)$ and passes through $(6, -19)$. What is the value of $f(7)$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Write $f(x) = a(x - 3)^2 + 8$ and find $a$ from the point.",
+    "trap": "Equal steps in $x$ do not give equal steps in $f(x)$.",
+    "full": "$-19 = a(3)^2 + 8$ gives $a = -3$. Then $f(7) = -3(4)^2 + 8 = -40$.",
+    "per_choice": {
+     "A": "An arithmetic slip.",
+     "C": "An arithmetic slip.",
+     "D": "Leaves out the stretch."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used vertex form, then the expanded form."
+   },
+   "family": "t:sat-parabola-from-vertex",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-43$"
+    },
+    {
+     "id": "B",
+     "text": "$-40$"
+    },
+    {
+     "id": "C",
+     "text": "$-37$"
+    },
+    {
+     "id": "D",
+     "text": "24"
+    }
+   ],
+   "id": "sat-parabola-from-vertex-173d5432"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "vertex form from a vertex and a point"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of the quadratic function $f$ has its vertex at $(5, -2)$ and passes through $(7, -10)$. What is the value of $f(10)$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Write $f(x) = a(x - 5)^2 - 2$ and find $a$ from the point.",
+    "trap": "Equal steps in $x$ do not give equal steps in $f(x)$.",
+    "full": "$-10 = a(2)^2 - 2$ gives $a = -2$. Then $f(10) = -2(5)^2 - 2 = -52$.",
+    "per_choice": {
+     "A": "Opens the graph the wrong way.",
+     "B": "Treats the graph as a straight line.",
+     "C": "Leaves out the vertex's height."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used vertex form, then the expanded form."
+   },
+   "family": "t:sat-parabola-from-vertex",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "48"
+    },
+    {
+     "id": "B",
+     "text": "$-21$"
+    },
+    {
+     "id": "C",
+     "text": "$-50$"
+    },
+    {
+     "id": "D",
+     "text": "$-52$"
+    }
+   ],
+   "id": "sat-parabola-from-vertex-3116aea6"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "an absolute value has two solutions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the positive difference between the two solutions of $|5x - 25| = 20$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Solve $5x - 25 = 20$ and $5x - 25 = -20$.",
+    "trap": "It asks for the distance between the solutions, not for one of them.",
+    "full": "The solutions are 9 and $1$, which are 8 apart.",
+    "per_choice": {
+     "A": "Stops at $5x = 45$.",
+     "B": "The right side of the equation.",
+     "C": "The sum of the solutions."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved both cases, then listed every solution."
+   },
+   "family": "t:sat-absolute-value-gap",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "45"
+    },
+    {
+     "id": "B",
+     "text": "20"
+    },
+    {
+     "id": "C",
+     "text": "10"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    }
+   ],
+   "id": "sat-absolute-value-gap-4b0bc8b0"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "an absolute value has two solutions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the positive difference between the two solutions of $|3x - 12| = 15$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Solve $3x - 12 = 15$ and $3x - 12 = -15$.",
+    "trap": "It asks for the distance between the solutions, not for one of them.",
+    "full": "The solutions are 9 and $-1$, which are 10 apart.",
+    "per_choice": {
+     "A": "The sum of the solutions.",
+     "C": "The right side of the equation.",
+     "D": "Stops at $3x = 27$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved both cases, then listed every solution."
+   },
+   "family": "t:sat-absolute-value-gap",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8"
+    },
+    {
+     "id": "B",
+     "text": "10"
+    },
+    {
+     "id": "C",
+     "text": "15"
+    },
+    {
+     "id": "D",
+     "text": "27"
+    }
+   ],
+   "id": "sat-absolute-value-gap-8a62f12c"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "an absolute value has two solutions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the positive difference between the two solutions of $|2x - 10| = 4$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Solve $2x - 10 = 4$ and $2x - 10 = -4$.",
+    "trap": "It asks for the distance between the solutions, not for one of them.",
+    "full": "The solutions are 7 and $3$, which are 4 apart.",
+    "per_choice": {
+     "A": "The sum of the solutions.",
+     "B": "Forgets to divide by 2.",
+     "C": "The larger solution."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved both cases, then listed every solution."
+   },
+   "family": "t:sat-absolute-value-gap",
+   "variant": "9",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "7"
+    },
+    {
+     "id": "D",
+     "text": "4"
+    }
+   ],
+   "id": "sat-absolute-value-gap-c9005227"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "write both sides with the same base"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $4^{x + 2} = 2^{3x - 3}$, what is the value of $x$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "$4 = 2^2$, so the left side is $2^{2(x + 2)}$.",
+    "trap": "The 2 multiplies the whole exponent, $x + 2$.",
+    "full": "$2x + 4 = 3x - 3$, so $x = 7$.",
+    "per_choice": {
+     "B": "An arithmetic slip.",
+     "C": "An arithmetic slip.",
+     "D": "The value of each exponent."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the exponents, then tried whole numbers."
+   },
+   "family": "t:sat-exponents-must-match",
+   "variant": "33",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "14"
+    },
+    {
+     "id": "D",
+     "text": "18"
+    }
+   ],
+   "id": "sat-exponents-must-match-6e0ae689"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "write both sides with the same base"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $8^{x + 2} = 2^{4x + 1}$, what is the value of $x$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "$8 = 2^3$, so the left side is $2^{3(x + 2)}$.",
+    "trap": "The 3 multiplies the whole exponent, $x + 2$.",
+    "full": "$3x + 6 = 4x + 1$, so $x = 5$.",
+    "per_choice": {
+     "A": "The value of each exponent.",
+     "B": "An arithmetic slip.",
+     "C": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the exponents, then tried whole numbers."
+   },
+   "family": "t:sat-exponents-must-match",
+   "variant": "34",
+   "choices": [
+    {
+     "id": "A",
+     "text": "21"
+    },
+    {
+     "id": "B",
+     "text": "10"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "5"
+    }
+   ],
+   "id": "sat-exponents-must-match-b14b4ec4"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "write both sides with the same base"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $25^{x + 2} = 5^{3x - 5}$, what is the value of $x$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "$25 = 5^2$, so the left side is $5^{2(x + 2)}$.",
+    "trap": "The 2 multiplies the whole exponent, $x + 2$.",
+    "full": "$2x + 4 = 3x - 5$, so $x = 9$.",
+    "per_choice": {
+     "A": "The value of each exponent.",
+     "B": "An arithmetic slip.",
+     "D": "Leaves out the brackets."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the exponents, then tried whole numbers."
+   },
+   "family": "t:sat-exponents-must-match",
+   "variant": "36",
+   "choices": [
+    {
+     "id": "A",
+     "text": "22"
+    },
+    {
+     "id": "B",
+     "text": "10"
+    },
+    {
+     "id": "C",
+     "text": "9"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    }
+   ],
+   "id": "sat-exponents-must-match-eacee1c2"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "no real solutions means a negative discriminant"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$4x^2 - 5x + c = 0$\n\nIn the given equation, $c$ is a constant. The equation has no real solutions. What is the least possible integer value of $c$?",
+   "key": {
+    "value": "2",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "No real solutions means a negative discriminant: $5^2 - 4(4)c < 0$.",
+    "trap": "A discriminant of exactly 0 gives one real solution, so it does not count.",
+    "full": "$25 < 16c$, so $c > \\frac{25}{16}$, which is about 1.56. The least integer greater than that is 2."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the discriminant, then checked the lowest point of the parabola for each integer."
+   },
+   "family": "t:sat-smallest-with-no-solution",
+   "variant": "0",
+   "id": "sat-smallest-with-no-solution-0dfa541e"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "no real solutions means a negative discriminant"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$x^2 - 19x + c = 0$\n\nIn the given equation, $c$ is a constant. The equation has no real solutions. What is the least possible integer value of $c$?",
+   "key": {
+    "value": "91",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "No real solutions means a negative discriminant: $19^2 - 4(1)c < 0$.",
+    "trap": "A discriminant of exactly 0 gives one real solution, so it does not count.",
+    "full": "$361 < 4c$, so $c > \\frac{361}{4}$, which is about 90.25. The least integer greater than that is 91."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the discriminant, then checked the lowest point of the parabola for each integer."
+   },
+   "family": "t:sat-smallest-with-no-solution",
+   "variant": "1",
+   "id": "sat-smallest-with-no-solution-20f18fd6"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "no real solutions means a negative discriminant"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$2x^2 - 27x + c = 0$\n\nIn the given equation, $c$ is a constant. The equation has no real solutions. What is the least possible integer value of $c$?",
+   "key": {
+    "value": "92",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "No real solutions means a negative discriminant: $27^2 - 4(2)c < 0$.",
+    "trap": "A discriminant of exactly 0 gives one real solution, so it does not count.",
+    "full": "$729 < 8c$, so $c > \\frac{729}{8}$, which is about 91.12. The least integer greater than that is 92."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the discriminant, then checked the lowest point of the parabola for each integer."
+   },
+   "family": "t:sat-smallest-with-no-solution",
+   "variant": "3",
+   "id": "sat-smallest-with-no-solution-6e490303"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "find the multiplier when a step is skipped"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "The function $f$ is defined by $f(x) = ab^x$, where $a$ and $b$ are positive constants. If $f(2) = 16$ and $f(4) = 256$, what is the value of $f(1)$?",
+   "key": {
+    "value": "4",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "From $x = 2$ to $x = 4$ there are 2 steps, so $b^{2} = 16$ and $b = 4$.",
+    "trap": "The factor you get by dividing covers more than one step.",
+    "full": "Go back one step from $x = 2$: $16 \\div 4 = 4$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the constants, then stepped from one given value to the other."
+   },
+   "family": "t:sat-skip-a-step",
+   "variant": "1",
+   "id": "sat-skip-a-step-ba1f6b51"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "find the multiplier when a step is skipped"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "The function $f$ is defined by $f(x) = ab^x$, where $a$ and $b$ are positive constants. If $f(1) = 20$ and $f(4) = 1{,}280$, what is the value of $f(5)$?",
+   "key": {
+    "value": "5120",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "From $x = 1$ to $x = 4$ there are 3 steps, so $b^{3} = 64$ and $b = 4$.",
+    "trap": "The factor you get by dividing covers more than one step.",
+    "full": "Multiply by 4 for each step after $x = 4$: $1{,}280 \\times 4 = 5{,}120$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the constants, then stepped from one given value to the other."
+   },
+   "family": "t:sat-skip-a-step",
+   "variant": "2",
+   "id": "sat-skip-a-step-5f08c8e9"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "find the multiplier when a step is skipped"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "The function $f$ is defined by $f(x) = ab^x$, where $a$ and $b$ are positive constants. If $f(1) = 18$ and $f(3) = 162$, what is the value of $f(4)$?",
+   "key": {
+    "value": "486",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "From $x = 1$ to $x = 3$ there are 2 steps, so $b^{2} = 9$ and $b = 3$.",
+    "trap": "The factor you get by dividing covers more than one step.",
+    "full": "Multiply by 3 for each step after $x = 3$: $162 \\times 3 = 486$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the constants, then stepped from one given value to the other."
+   },
+   "family": "t:sat-skip-a-step",
+   "variant": "4",
+   "id": "sat-skip-a-step-c4e7b729"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "subtract every term"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which expression is equivalent to $(5x^2 - 8x - 6) - (4x^2 + 5x + 6)$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Change the sign of every term in the second set of parentheses, then combine like terms.",
+    "trap": "The minus sign applies to all three terms, not only the first.",
+    "full": "$5x^2 - 8x - 6 - 4x^2 - 5x - 6$ combines to $x^2 - 13x - 12$.",
+    "per_choice": {
+     "A": "Forgets to change the sign of the last term.",
+     "C": "Forgets to change the sign of the middle term.",
+     "D": "Takes the minus sign to the first term only."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Combined like terms, then checked every choice at seven values of x."
+   },
+   "family": "t:sat-subtract-polynomials",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x^2 - 13x$"
+    },
+    {
+     "id": "B",
+     "text": "$x^2 - 13x - 12$"
+    },
+    {
+     "id": "C",
+     "text": "$x^2 - 3x - 12$"
+    },
+    {
+     "id": "D",
+     "text": "$x^2 - 3x$"
+    }
+   ],
+   "id": "sat-subtract-polynomials-13e384b8"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "subtract every term"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which expression is equivalent to $(10x^2 - 7x - 7) - (2x^2 + 6x - 7)$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Change the sign of every term in the second set of parentheses, then combine like terms.",
+    "trap": "The minus sign applies to all three terms, not only the first.",
+    "full": "$10x^2 - 7x - 7 - 2x^2 - 6x + 7$ combines to $8x^2 - 13x$.",
+    "per_choice": {
+     "B": "Forgets to change the sign of the last term.",
+     "C": "Subtracts in the wrong order.",
+     "D": "Forgets to change the sign of the middle term."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Combined like terms, then checked every choice at seven values of x."
+   },
+   "family": "t:sat-subtract-polynomials",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$8x^2 - 13x$"
+    },
+    {
+     "id": "B",
+     "text": "$8x^2 - 13x - 14$"
+    },
+    {
+     "id": "C",
+     "text": "$-8x^2 + 13x$"
+    },
+    {
+     "id": "D",
+     "text": "$8x^2 - x$"
+    }
+   ],
+   "id": "sat-subtract-polynomials-9f8206a7"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "subtract every term"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which expression is equivalent to $(7x^2 - 5x + 2) - (8x^2 - 6x + 8)$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Change the sign of every term in the second set of parentheses, then combine like terms.",
+    "trap": "The minus sign applies to all three terms, not only the first.",
+    "full": "$7x^2 - 5x + 2 - 8x^2 + 6x - 8$ combines to $-x^2 + x - 6$.",
+    "per_choice": {
+     "B": "Subtracts in the wrong order.",
+     "C": "Takes the minus sign to the first term only.",
+     "D": "Forgets to change the sign of the middle term."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Combined like terms, then checked every choice at seven values of x."
+   },
+   "family": "t:sat-subtract-polynomials",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-x^2 + x - 6$"
+    },
+    {
+     "id": "B",
+     "text": "$x^2 - x + 6$"
+    },
+    {
+     "id": "C",
+     "text": "$-x^2 - 11x + 10$"
+    },
+    {
+     "id": "D",
+     "text": "$-x^2 - 11x - 6$"
+    }
+   ],
+   "id": "sat-subtract-polynomials-e5101dbc"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "factor and cancel"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which expression is equivalent to $\\frac{2x^2 + 2x - 60}{x^2 + 10x + 24}$, where $x > 6$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Factor both: $\\frac{2(x + 6)(x - 5)}{(x + 6)(x + 4)}$.",
+    "trap": "Only whole factors cancel. Single terms like $x^2$ do not.",
+    "full": "The factor $x + 6$ is in the top and the bottom, so it cancels and leaves $\\frac{2x - 10}{x + 4}$.",
+    "per_choice": {
+     "A": "Cancels the wrong factor in the bottom.",
+     "B": "Reads the zeros of the factors with the wrong signs.",
+     "D": "Cancels the $x^2$ terms, which are parts of sums and not factors."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored, then checked every choice at five values of x."
+   },
+   "family": "t:sat-cancel-a-factor",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{2x - 10}{x + 6}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{2x + 10}{x - 4}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{2x - 10}{x + 4}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{2x - 60}{10x + 24}$"
+    }
+   ],
+   "id": "sat-cancel-a-factor-62067393"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "factor and cancel"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which expression is equivalent to $\\frac{x^2 + 9x + 8}{x^2 - x - 72}$, where $x > 9$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Factor both: $\\frac{(x + 8)(x + 1)}{(x + 8)(x - 9)}$.",
+    "trap": "Only whole factors cancel. Single terms like $x^2$ do not.",
+    "full": "The factor $x + 8$ is in the top and the bottom, so it cancels and leaves $\\frac{x + 1}{x - 9}$.",
+    "per_choice": {
+     "A": "Cancels the $x^2$ terms, which are parts of sums and not factors.",
+     "B": "Upside down.",
+     "C": "Reads the zeros of the factors with the wrong signs."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored, then checked every choice at five values of x."
+   },
+   "family": "t:sat-cancel-a-factor",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{9x + 8}{-x - 72}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{x - 9}{x + 1}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{x - 1}{x + 9}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{x + 1}{x - 9}$"
+    }
+   ],
+   "id": "sat-cancel-a-factor-d7832e52"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "factor and cancel"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which expression is equivalent to $\\frac{2x^2 - 6x - 8}{x^2 + 5x + 4}$, where $x > 4$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Factor both: $\\frac{2(x + 1)(x - 4)}{(x + 1)(x + 4)}$.",
+    "trap": "Only whole factors cancel. Single terms like $x^2$ do not.",
+    "full": "The factor $x + 1$ is in the top and the bottom, so it cancels and leaves $\\frac{2x - 8}{x + 4}$.",
+    "per_choice": {
+     "A": "Cancels the $x^2$ terms, which are parts of sums and not factors.",
+     "C": "Cancels the wrong factor in the bottom.",
+     "D": "Reads the zeros of the factors with the wrong signs."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored, then checked every choice at five values of x."
+   },
+   "family": "t:sat-cancel-a-factor",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{-6x - 8}{5x + 4}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{2x - 8}{x + 4}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{2x - 8}{x + 1}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{2x + 8}{x - 4}$"
+    }
+   ],
+   "id": "sat-cancel-a-factor-bd1ffafe"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "one solution means a zero discriminant"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$5x^2 + 50x + k = 7$\n\nIn the given equation, $k$ is a constant. The equation has exactly one distinct real solution. What is the value of $k$?",
+   "key": {
+    "value": "132",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Set the discriminant $b^2 - 4ac$ equal to 0.",
+    "trap": "Move the 7 over first. In $ax^2 + bx + c = 0$, $c$ is $k - 7$.",
+    "full": "$(50)^2 - 4(5)(k - 7) = 0$ gives $k - 7 = \\frac{2500}{20} = 125$, so $k = 132$. The equation is then $5(x + 5)^2 = 0$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the discriminant, then checked whole-number values of k by counting solutions."
+   },
+   "family": "t:sat-exactly-one-solution",
+   "variant": "0",
+   "id": "sat-exactly-one-solution-6d18e563"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "one solution means a zero discriminant"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$5x^2 + 10x + k = 0$\n\nIn the given equation, $k$ is a constant. The equation has exactly one distinct real solution. What is the value of $k$?",
+   "key": {
+    "value": "5",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Set the discriminant $b^2 - 4ac$ equal to 0.",
+    "trap": "One distinct solution means $b^2 - 4ac$ is exactly 0. Positive gives two solutions and negative gives none.",
+    "full": "$(10)^2 - 4(5)(k) = 0$ gives $k = \\frac{100}{20} = 5$. The equation is then $5(x + 1)^2 = 0$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the discriminant, then checked whole-number values of k by counting solutions."
+   },
+   "family": "t:sat-exactly-one-solution",
+   "variant": "1",
+   "id": "sat-exactly-one-solution-4a49fe7c"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "one solution means a zero discriminant"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$2x^2 + 24x + k = 0$\n\nIn the given equation, $k$ is a constant. The equation has exactly one distinct real solution. What is the value of $k$?",
+   "key": {
+    "value": "72",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Set the discriminant $b^2 - 4ac$ equal to 0.",
+    "trap": "One distinct solution means $b^2 - 4ac$ is exactly 0. Positive gives two solutions and negative gives none.",
+    "full": "$(24)^2 - 4(2)(k) = 0$ gives $k = \\frac{576}{8} = 72$. The equation is then $2(x + 6)^2 = 0$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the discriminant, then checked whole-number values of k by counting solutions."
+   },
+   "family": "t:sat-exactly-one-solution",
+   "variant": "2",
+   "id": "sat-exactly-one-solution-aa18f77e"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "solve by factoring"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$x^2 + 2x = 120$\n\nWhat is the positive solution to the given equation?",
+   "key": {
+    "value": "10",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Bring everything to one side and factor: $(x - 10)(x + 12) = 0$.",
+    "trap": "Set the equation equal to 0 before you factor. Setting each factor equal to the old right side does not work.",
+    "full": "The solutions are $x = 10$ and $x = -12$. The positive one is $10$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the quadratic formula, then checked by searching in steps of one sixth."
+   },
+   "family": "t:sat-positive-solution",
+   "variant": "0",
+   "id": "sat-positive-solution-1eff9bc1"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "solve by factoring"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$x^2 - 6x = 27$\n\nWhat is the positive solution to the given equation?",
+   "key": {
+    "value": "9",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Bring everything to one side and factor: $(x - 9)(x + 3) = 0$.",
+    "trap": "Set the equation equal to 0 before you factor. Setting each factor equal to the old right side does not work.",
+    "full": "The solutions are $x = 9$ and $x = -3$. The positive one is $9$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the quadratic formula, then checked by searching in steps of one sixth."
+   },
+   "family": "t:sat-positive-solution",
+   "variant": "2",
+   "id": "sat-positive-solution-76f7c3b3"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "solve by factoring"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$2x^2 + 13x = 24$\n\nWhat is the positive solution to the given equation?",
+   "key": {
+    "value": "1.5",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Bring everything to one side and factor: $(2x - 3)(x + 8) = 0$.",
+    "trap": "Set the equation equal to 0 before you factor. Setting each factor equal to the old right side does not work.",
+    "full": "The solutions are $x = \\frac{3}{2}$ and $x = -8$. The positive one is $\\frac{3}{2}$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the quadratic formula, then checked by searching in steps of one sixth."
+   },
+   "family": "t:sat-positive-solution",
+   "variant": "4",
+   "id": "sat-positive-solution-8b063e93"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "complete the square to find a minimum"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$f(x) = 2x^2 + 24x + 57$\n\nWhat is the minimum value of the given function?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The lowest point is at $x = -\\frac{b}{2a} = -6$.",
+    "trap": "Read the question twice. The place where the minimum happens and the minimum value are different numbers.",
+    "full": "In vertex form, $f(x) = 2(x + 6)^2 - 15$. The square is never negative, so the least value is $-15$, at $x = -6$.",
+    "per_choice": {
+     "B": "The value of $x$ where the minimum happens, not the minimum itself.",
+     "C": "Has the sign of $x$ backward.",
+     "D": "Loses a sign."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the vertex formula, then checked integers from -40 to 40."
+   },
+   "family": "t:sat-lowest-value",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-15$"
+    },
+    {
+     "id": "B",
+     "text": "$-6$"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "15"
+    }
+   ],
+   "id": "sat-lowest-value-f9abe447"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "complete the square to find a minimum"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$f(x) = 3x^2 + 18x + 17$\n\nFor what value of $x$ does the given function reach its minimum?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The lowest point is at $x = -\\frac{b}{2a} = -3$.",
+    "trap": "Read the question twice. The place where the minimum happens and the minimum value are different numbers.",
+    "full": "In vertex form, $f(x) = 3(x + 3)^2 - 10$. The square is never negative, so the least value is $-10$, at $x = -3$.",
+    "per_choice": {
+     "A": "The minimum value, not where it happens.",
+     "C": "One step away from the lowest point.",
+     "D": "Has the sign of $x$ backward."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the vertex formula, then checked integers from -40 to 40."
+   },
+   "family": "t:sat-lowest-value",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-10$"
+    },
+    {
+     "id": "B",
+     "text": "$-3$"
+    },
+    {
+     "id": "C",
+     "text": "$-2$"
+    },
+    {
+     "id": "D",
+     "text": "3"
+    }
+   ],
+   "id": "sat-lowest-value-71b0bfcd"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "complete the square to find a minimum"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$f(x) = x^2 - 14x + 42$\n\nFor what value of $x$ does the given function reach its minimum?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The lowest point is at $x = -\\frac{b}{2a} = 7$.",
+    "trap": "Read the question twice. The place where the minimum happens and the minimum value are different numbers.",
+    "full": "In vertex form, $f(x) = (x - 7)^2 - 7$. The square is never negative, so the least value is $-7$, at $x = 7$.",
+    "per_choice": {
+     "A": "Puts in the opposite value of $x$.",
+     "B": "The value when $x = 0$.",
+     "C": "One step away from the lowest point."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the vertex formula, then checked integers from -40 to 40."
+   },
+   "family": "t:sat-lowest-value",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "189"
+    },
+    {
+     "id": "B",
+     "text": "42"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    }
+   ],
+   "id": "sat-lowest-value-eb2e5975"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "build an exponential model"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The number of bees in a hive is 2,000 now and is expected to increase by 2% every 3 years. Which function gives the expected number $t$ years from now?",
+   "key": "C",
+   "explanation": {
+    "key_step": "An increase of 2% multiplies the amount by 1.02.",
+    "trap": "The number in parentheses is the whole factor, not the percent. And $t$ years holds $\\frac{t}{3}$ of the 3-year steps.",
+    "full": "Start at 2,000 and multiply by 1.02 every 3 years. After $t$ years that has happened $\\frac{t}{3}$ times, so the function is $f(t) = 2{,}000(1.02)^{\\frac{t}{3}}$.",
+    "per_choice": {
+     "A": "Multiplies the exponent by 3 instead of dividing. The change would come far too often.",
+     "B": "Applies the change every year, not every 3.",
+     "D": "Multiplies by only 2 percent each time, which would wipe out nearly everything."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built the model, then checked each choice against two steps worked by hand."
+   },
+   "family": "t:sat-exponential-model",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(t) = 2{,}000(1.02)^{3t}$"
+    },
+    {
+     "id": "B",
+     "text": "$f(t) = 2{,}000(1.02)^{t}$"
+    },
+    {
+     "id": "C",
+     "text": "$f(t) = 2{,}000(1.02)^{\\frac{t}{3}}$"
+    },
+    {
+     "id": "D",
+     "text": "$f(t) = 2{,}000(0.02)^{\\frac{t}{3}}$"
+    }
+   ],
+   "id": "sat-exponential-model-a831e9ab"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "build an exponential model"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The number of bees in a hive is 5,550 now and is expected to increase by 6% every 10 years. Which function gives the expected number $t$ years from now?",
+   "key": "B",
+   "explanation": {
+    "key_step": "An increase of 6% multiplies the amount by 1.06.",
+    "trap": "The number in parentheses is the whole factor, not the percent. And $t$ years holds $\\frac{t}{10}$ of the 10-year steps.",
+    "full": "Start at 5,550 and multiply by 1.06 every 10 years. After $t$ years that has happened $\\frac{t}{10}$ times, so the function is $f(t) = 5{,}550(1.06)^{\\frac{t}{10}}$.",
+    "per_choice": {
+     "A": "Multiplies the exponent by 10 instead of dividing. The change would come far too often.",
+     "C": "Applies the change every year, not every 10.",
+     "D": "Has the amount shrinking."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built the model, then checked each choice against two steps worked by hand."
+   },
+   "family": "t:sat-exponential-model",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(t) = 5{,}550(1.06)^{10t}$"
+    },
+    {
+     "id": "B",
+     "text": "$f(t) = 5{,}550(1.06)^{\\frac{t}{10}}$"
+    },
+    {
+     "id": "C",
+     "text": "$f(t) = 5{,}550(1.06)^{t}$"
+    },
+    {
+     "id": "D",
+     "text": "$f(t) = 5{,}550(0.94)^{\\frac{t}{10}}$"
+    }
+   ],
+   "id": "sat-exponential-model-16303377"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "build an exponential model"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The population of a rare bird is 8,000 now and is expected to decrease by 4% each year. Which function gives the expected number $t$ years from now?",
+   "key": "A",
+   "explanation": {
+    "key_step": "A decrease of 4% multiplies the amount by 0.96.",
+    "trap": "The number in parentheses is the whole factor, not the percent.",
+    "full": "Start at 8,000 and multiply by 0.96 each year. After $t$ years that has happened $t$ times, so the function is $f(t) = 8{,}000(0.96)^{t}$.",
+    "per_choice": {
+     "B": "4 percent is 0.04, not 0.4.",
+     "C": "Has the amount growing.",
+     "D": "Multiplies by only 4 percent each time, which would wipe out nearly everything."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Built the model, then checked each choice against two steps worked by hand."
+   },
+   "family": "t:sat-exponential-model",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(t) = 8{,}000(0.96)^{t}$"
+    },
+    {
+     "id": "B",
+     "text": "$f(t) = 8{,}000(1.4)^{t}$"
+    },
+    {
+     "id": "C",
+     "text": "$f(t) = 8{,}000(1.04)^{t}$"
+    },
+    {
+     "id": "D",
+     "text": "$f(t) = 8{,}000(0.04)^{t}$"
+    }
+   ],
+   "id": "sat-exponential-model-f66ba59b"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "where a line meets a parabola"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$y = x^2 - 4x + 9$\n\n$y = 3x - 3$\n\nIn the $xy$-plane, the graphs of the given equations meet at two points. What is the greater of the two $x$-coordinates?",
+   "key": {
+    "value": "4",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Set them equal: $x^2 - 7x + 12 = 0$.",
+    "trap": "Take the line away from both sides first. The parabola's own roots are not the answer.",
+    "full": "$x^2 - 7x + 12 = (x - 4)(x - 3)$, so the graphs meet at $x = 4$ and $x = 3$. The answer is $4$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Set the two equal, then checked every integer from -50 to 50."
+   },
+   "family": "t:sat-line-meets-parabola",
+   "variant": "0",
+   "id": "sat-line-meets-parabola-188306cb"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "where a line meets a parabola"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$y = x^2 + 12x + 22$\n\n$y = 2x - 2$\n\nIn the $xy$-plane, the graphs of the given equations meet at two points. What is the sum of the $x$-coordinates of the two points?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Set them equal: $x^2 + 10x + 24 = 0$.",
+    "trap": "Take the line away from both sides first. The parabola's own roots are not the answer.",
+    "full": "$x^2 + 10x + 24 = (x + 4)(x + 6)$, so the graphs meet at $x = -4$ and $x = -6$. The answer is $-10$.",
+    "per_choice": {
+     "A": "Reads the constant of the parabola and ignores the line.",
+     "B": "The lesser $x$-coordinate.",
+     "C": "An arithmetic slip of 1."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Set the two equal, then checked every integer from -50 to 50."
+   },
+   "family": "t:sat-line-meets-parabola",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "22"
+    },
+    {
+     "id": "B",
+     "text": "$-6$"
+    },
+    {
+     "id": "C",
+     "text": "$-9$"
+    },
+    {
+     "id": "D",
+     "text": "$-10$"
+    }
+   ],
+   "id": "sat-line-meets-parabola-4ea04ee2"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "where a line meets a parabola"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$y = x^2 + 6x - 16$\n\n$y = 3x + 2$\n\nIn the $xy$-plane, the graphs of the given equations meet at two points. What is the greater of the two $x$-coordinates?",
+   "key": {
+    "value": "3",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Set them equal: $x^2 + 3x - 18 = 0$.",
+    "trap": "Take the line away from both sides first. The parabola's own roots are not the answer.",
+    "full": "$x^2 + 3x - 18 = (x - 3)(x + 6)$, so the graphs meet at $x = 3$ and $x = -6$. The answer is $3$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Set the two equal, then checked every integer from -50 to 50."
+   },
+   "family": "t:sat-line-meets-parabola",
+   "variant": "4",
+   "id": "sat-line-meets-parabola-101b605f"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "rational exponents"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which expression is equivalent to $\\sqrt[4]{x} \\cdot \\sqrt[3]{x^{2}}$, where $x > 0$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Rewrite with fractions: $x^{\\frac{1}{4}}$ and $x^{\\frac{2}{3}}$.",
+    "trap": "In $\\sqrt[n]{x^m}$ the root goes in the bottom of the fraction.",
+    "full": "Multiplying adds the exponents: $\\frac{1}{4} + \\frac{2}{3} = \\frac{11}{12}$. The result is $x^{\\frac{11}{12}}$.",
+    "per_choice": {
+     "A": "Turns each exponent upside down.",
+     "B": "Subtracts the exponents, but multiplication adds them.",
+     "D": "Adds the tops without a common denominator."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Combined the exponents, then checked with x = 2 to the power 12, where both roots are whole."
+   },
+   "family": "t:sat-fractional-powers",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x^{\\frac{11}{2}}$"
+    },
+    {
+     "id": "B",
+     "text": "$x^{\\frac{5}{12}}$"
+    },
+    {
+     "id": "C",
+     "text": "$x^{\\frac{11}{12}}$"
+    },
+    {
+     "id": "D",
+     "text": "$x^{\\frac{1}{4}}$"
+    }
+   ],
+   "id": "sat-fractional-powers-ef2adf47"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "rational exponents"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which expression is equivalent to $\\sqrt[4]{x^{7}} \\cdot \\sqrt[3]{x^{5}}$, where $x > 0$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Rewrite with fractions: $x^{\\frac{7}{4}}$ and $x^{\\frac{5}{3}}$.",
+    "trap": "In $\\sqrt[n]{x^m}$ the root goes in the bottom of the fraction.",
+    "full": "Multiplying adds the exponents: $\\frac{7}{4} + \\frac{5}{3} = \\frac{41}{12}$. The result is $x^{\\frac{41}{12}}$.",
+    "per_choice": {
+     "A": "Multiplies the exponents.",
+     "C": "Subtracts the exponents, but multiplication adds them.",
+     "D": "Turns each exponent upside down."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Combined the exponents, then checked with x = 2 to the power 12, where both roots are whole."
+   },
+   "family": "t:sat-fractional-powers",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x^{\\frac{35}{12}}$"
+    },
+    {
+     "id": "B",
+     "text": "$x^{\\frac{41}{12}}$"
+    },
+    {
+     "id": "C",
+     "text": "$x^{\\frac{1}{12}}$"
+    },
+    {
+     "id": "D",
+     "text": "$x^{\\frac{41}{35}}$"
+    }
+   ],
+   "id": "sat-fractional-powers-95680d8e"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "rational exponents"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which expression is equivalent to $\\sqrt{x^{7}} \\cdot \\sqrt[6]{x}$, where $x > 0$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Rewrite with fractions: $x^{\\frac{7}{2}}$ and $x^{\\frac{1}{6}}$.",
+    "trap": "In $\\sqrt[n]{x^m}$ the root goes in the bottom of the fraction.",
+    "full": "Multiplying adds the exponents: $\\frac{7}{2} + \\frac{1}{6} = \\frac{11}{3}$. The result is $x^{\\frac{11}{3}}$.",
+    "per_choice": {
+     "A": "Adds the tops and the bottoms separately.",
+     "B": "Turns each exponent upside down.",
+     "C": "Subtracts the exponents, but multiplication adds them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Combined the exponents, then checked with x = 2 to the power 12, where both roots are whole."
+   },
+   "family": "t:sat-fractional-powers",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x^{1}$"
+    },
+    {
+     "id": "B",
+     "text": "$x^{\\frac{44}{7}}$"
+    },
+    {
+     "id": "C",
+     "text": "$x^{\\frac{10}{3}}$"
+    },
+    {
+     "id": "D",
+     "text": "$x^{\\frac{11}{3}}$"
+    }
+   ],
+   "id": "sat-fractional-powers-c3bf1abf"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "zeros, factors and values"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The function $f$ is defined by $f(x) = 2(x - 5)(x + 6)(x - 6)$. Which of the following is an $x$-intercept of the graph of $y = f(x)$ in the $xy$-plane?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The graph meets the $x$-axis where a factor equals 0.",
+    "trap": "The factor $x - 5$ is zero at $x = 5$. Its sign is the opposite of the one you see.",
+    "full": "The zeros are $5$, $-6$ and $6$. Of these, only $(5, 0)$ is listed.",
+    "per_choice": {
+     "B": "The function is not zero at $x = 0$.",
+     "C": "The value of $f(0)$, which belongs on the $y$-axis.",
+     "D": "Has the wrong sign. The factor is zero when $x$ cancels the number in it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Set each factor to zero, then checked every integer from -20 to 20."
+   },
+   "family": "t:sat-factored-cubic",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(5, 0)$"
+    },
+    {
+     "id": "B",
+     "text": "$(0, 0)$"
+    },
+    {
+     "id": "C",
+     "text": "$(360, 0)$"
+    },
+    {
+     "id": "D",
+     "text": "$(-5, 0)$"
+    }
+   ],
+   "id": "sat-factored-cubic-62b2015f"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "zeros, factors and values"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The function $f$ is defined by $f(x) = 3(x - 5)(x - 2)(x - 4)$. Which of the following is an $x$-intercept of the graph of $y = f(x)$ in the $xy$-plane?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The graph meets the $x$-axis where a factor equals 0.",
+    "trap": "The factor $x - 5$ is zero at $x = 5$. Its sign is the opposite of the one you see.",
+    "full": "The zeros are $5$, $2$ and $4$. Of these, only $(5, 0)$ is listed.",
+    "per_choice": {
+     "A": "Has the wrong sign. The factor is zero when $x$ cancels the number in it.",
+     "B": "The value of $f(0)$, which belongs on the $y$-axis.",
+     "D": "Has the wrong sign. The factor is zero when $x$ cancels the number in it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Set each factor to zero, then checked every integer from -20 to 20."
+   },
+   "family": "t:sat-factored-cubic",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(-2, 0)$"
+    },
+    {
+     "id": "B",
+     "text": "$(-120, 0)$"
+    },
+    {
+     "id": "C",
+     "text": "$(5, 0)$"
+    },
+    {
+     "id": "D",
+     "text": "$(-4, 0)$"
+    }
+   ],
+   "id": "sat-factored-cubic-b95c0a3d"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "zeros, factors and values"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The function $f$ is defined by $f(x) = 3(x + 5)(x - 1)(x - 6)$. Which of the following is an $x$-intercept of the graph of $y = f(x)$ in the $xy$-plane?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The graph meets the $x$-axis where a factor equals 0.",
+    "trap": "The factor $x + 5$ is zero at $x = -5$. Its sign is the opposite of the one you see.",
+    "full": "The zeros are $-5$, $1$ and $6$. Of these, only $(-5, 0)$ is listed.",
+    "per_choice": {
+     "A": "The value of $f(0)$, which belongs on the $y$-axis.",
+     "B": "Has the wrong sign. The factor is zero when $x$ cancels the number in it.",
+     "C": "The function is not zero at $x = 0$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Set each factor to zero, then checked every integer from -20 to 20."
+   },
+   "family": "t:sat-factored-cubic",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(90, 0)$"
+    },
+    {
+     "id": "B",
+     "text": "$(-6, 0)$"
+    },
+    {
+     "id": "C",
+     "text": "$(0, 0)$"
+    },
+    {
+     "id": "D",
+     "text": "$(-5, 0)$"
+    }
+   ],
+   "id": "sat-factored-cubic-176befa1"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "match a parabola to its equation"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of $y = f(x)$ is shown in the $xy$-plane, where $f$ is a quadratic function. Which equation could define the graph?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The vertex is $(3, 1)$, so the equation has the form $y = a(x - 3)^2 + 1$.",
+    "trap": "In $(x - h)^2$ the sign inside is the opposite of the vertex's $x$-coordinate.",
+    "full": "It opens up, so $a$ is positive. One step to the right of the vertex, $y$ changes by $2$, so $a = 2$.",
+    "per_choice": {
+     "A": "Swaps the coordinates of the vertex.",
+     "B": "Opens the wrong way.",
+     "D": "Opens the wrong way, with the vertex on the wrong side."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the vertex, then checked every choice against three points on the graph."
+   },
+   "family": "t:sat-parabola-on-a-graph",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y = 2(x - 1)^2 + 3$"
+    },
+    {
+     "id": "B",
+     "text": "$y = -2(x - 3)^2 + 1$"
+    },
+    {
+     "id": "C",
+     "text": "$y = 2(x - 3)^2 + 1$"
+    },
+    {
+     "id": "D",
+     "text": "$y = -2(x + 3)^2 + 1$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "2*(x - 3)^2 + 1"
+     }
+    ],
+    "points": [
+     {
+      "x": 3,
+      "y": 1,
+      "label": "(3, 1)"
+     },
+     {
+      "x": 4,
+      "y": 3,
+      "label": "(4, 3)"
+     }
+    ],
+    "x": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "y": {
+     "min": -8,
+     "max": 8,
+     "step": 2
+    }
+   },
+   "id": "sat-parabola-on-a-graph-7bf557d0"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "match a parabola to its equation"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of $y = f(x)$ is shown in the $xy$-plane, where $f$ is a quadratic function. Which equation could define the graph?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The vertex is $(3, -2)$, so the equation has the form $y = a(x - 3)^2 - 2$.",
+    "trap": "In $(x - h)^2$ the sign inside is the opposite of the vertex's $x$-coordinate.",
+    "full": "It opens down, so $a$ is negative. One step to the right of the vertex, $y$ changes by $-1$, so $a = -1$.",
+    "per_choice": {
+     "B": "Opens the wrong way, with the vertex on the wrong side.",
+     "C": "The vertex would be on the other side of the $x$-axis.",
+     "D": "Swaps the coordinates of the vertex."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the vertex, then checked every choice against three points on the graph."
+   },
+   "family": "t:sat-parabola-on-a-graph",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y = -(x - 3)^2 - 2$"
+    },
+    {
+     "id": "B",
+     "text": "$y = (x + 3)^2 - 2$"
+    },
+    {
+     "id": "C",
+     "text": "$y = -(x - 3)^2 + 2$"
+    },
+    {
+     "id": "D",
+     "text": "$y = -(x + 2)^2 + 3$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "-1*(x - 3)^2 - 2"
+     }
+    ],
+    "points": [
+     {
+      "x": 3,
+      "y": -2,
+      "label": "(3, -2)"
+     },
+     {
+      "x": 4,
+      "y": -3,
+      "label": "(4, -3)"
+     }
+    ],
+    "x": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "y": {
+     "min": -8,
+     "max": 8,
+     "step": 2
+    }
+   },
+   "id": "sat-parabola-on-a-graph-c7803a2d"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "match a parabola to its equation"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of $y = f(x)$ is shown in the $xy$-plane, where $f$ is a quadratic function. Which equation could define the graph?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The vertex is $(-1, 2)$, so the equation has the form $y = a(x + 1)^2 + 2$.",
+    "trap": "In $(x - h)^2$ the sign inside is the opposite of the vertex's $x$-coordinate.",
+    "full": "It opens down, so $a$ is negative. One step to the right of the vertex, $y$ changes by $-1$, so $a = -1$.",
+    "per_choice": {
+     "A": "Opens the wrong way, with the vertex on the wrong side.",
+     "C": "The vertex would be on the other side of the $x$-axis.",
+     "D": "Opens the wrong way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the vertex, then checked every choice against three points on the graph."
+   },
+   "family": "t:sat-parabola-on-a-graph",
+   "variant": "19",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y = (x - 1)^2 + 2$"
+    },
+    {
+     "id": "B",
+     "text": "$y = -(x + 1)^2 + 2$"
+    },
+    {
+     "id": "C",
+     "text": "$y = -(x + 1)^2 - 2$"
+    },
+    {
+     "id": "D",
+     "text": "$y = (x + 1)^2 + 2$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "-1*(x + 1)^2 + 2"
+     }
+    ],
+    "points": [
+     {
+      "x": -1,
+      "y": 2,
+      "label": "(-1, 2)"
+     },
+     {
+      "x": 0,
+      "y": 1,
+      "label": "(0, 1)"
+     }
+    ],
+    "x": {
+     "min": -7,
+     "max": 7,
+     "step": 1
+    },
+    "y": {
+     "min": -8,
+     "max": 8,
+     "step": 2
+    }
+   },
+   "id": "sat-parabola-on-a-graph-e3251261"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "sum of the solutions without solving"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "What is the sum of the solutions to the equation $5x^2 - 33x - 56 = 0$?",
+   "key": {
+    "value": "6.6",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "For $ax^2 + bx + c = 0$, the solutions add to $-\\frac{b}{a}$.",
+    "trap": "The solutions themselves are messy. The question needs only their sum.",
+    "full": "$-\\frac{b}{a} = -\\frac{-33}{5} = \\frac{33}{5}$. (The quadratic formula shows why: the square root is added in one solution and subtracted in the other, so it cancels.)"
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the coefficients, then checked with the graph's line of symmetry."
+   },
+   "family": "t:sat-sum-of-solutions",
+   "variant": "1",
+   "id": "sat-sum-of-solutions-f56a4a0b"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "sum of the solutions without solving"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "What is the sum of the solutions to the equation $6x^2 - 32x - 58 = 0$?",
+   "key": {
+    "value": "16/3",
+    "accept": [
+     "5.333",
+     "5.3333"
+    ]
+   },
+   "explanation": {
+    "key_step": "For $ax^2 + bx + c = 0$, the solutions add to $-\\frac{b}{a}$.",
+    "trap": "The solutions themselves are messy. The question needs only their sum.",
+    "full": "$-\\frac{b}{a} = -\\frac{-32}{6} = \\frac{16}{3}$. (The quadratic formula shows why: the square root is added in one solution and subtracted in the other, so it cancels.)"
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the coefficients, then checked with the graph's line of symmetry."
+   },
+   "family": "t:sat-sum-of-solutions",
+   "variant": "5",
+   "id": "sat-sum-of-solutions-a80d70d0"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "sum of the solutions without solving"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "What is the sum of the solutions to the equation $2x^2 - 5x - 52 = 0$?",
+   "key": {
+    "value": "2.5",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "For $ax^2 + bx + c = 0$, the solutions add to $-\\frac{b}{a}$.",
+    "trap": "The solutions themselves are messy. The question needs only their sum.",
+    "full": "$-\\frac{b}{a} = -\\frac{-5}{2} = \\frac{5}{2}$. (The quadratic formula shows why: the square root is added in one solution and subtracted in the other, so it cancels.)"
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the coefficients, then checked with the graph's line of symmetry."
+   },
+   "family": "t:sat-sum-of-solutions",
+   "variant": "7",
+   "id": "sat-sum-of-solutions-c327fca7"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "solve a formula for one letter"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$E = \\frac{2}{3}qr + 2s$\n\nThe given equation relates the positive numbers $E$, $q$, $r$, and $s$. Which equation correctly gives $q$ in terms of $E$, $r$, and $s$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Subtract $2s$ first, then undo the multiplication.",
+    "trap": "Dividing by $\\frac{2}{3}$ is multiplying by $\\frac{3}{2}$.",
+    "full": "$E - 2s = \\frac{2}{3}qr$. Multiply by $\\frac{3}{2}$ and divide by $r$: $q = \\frac{3(E - 2s)}{2r}$.",
+    "per_choice": {
+     "A": "Subtracts $2s$ last. It has to go first, before dividing.",
+     "B": "Upside down.",
+     "C": "Multiplies by $\\frac{2}{3}$ where it should divide."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Rearranged the formula, then checked every choice with real numbers."
+   },
+   "family": "t:sat-solve-the-formula",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$q = \\frac{3E}{2r} - 2s$"
+    },
+    {
+     "id": "B",
+     "text": "$q = \\frac{2r}{3(E - 2s)}$"
+    },
+    {
+     "id": "C",
+     "text": "$q = \\frac{2(E - 2s)}{3r}$"
+    },
+    {
+     "id": "D",
+     "text": "$q = \\frac{3(E - 2s)}{2r}$"
+    }
+   ],
+   "id": "sat-solve-the-formula-b21b5a00"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "solve a formula for one letter"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$T = \\frac{1}{2}na + 9v$\n\nThe given equation relates the positive numbers $T$, $n$, $a$, and $v$. Which equation correctly gives $n$ in terms of $T$, $a$, and $v$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Subtract $9v$ first, then undo the multiplication.",
+    "trap": "Dividing by $\\frac{1}{2}$ is multiplying by $2$.",
+    "full": "$T - 9v = \\frac{1}{2}na$. Multiply by $2$ and divide by $a$: $n = \\frac{2(T - 9v)}{a}$.",
+    "per_choice": {
+     "B": "Multiplies by $\\frac{1}{2}$ where it should divide.",
+     "C": "Upside down.",
+     "D": "Adds $9v$ instead of subtracting it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Rearranged the formula, then checked every choice with real numbers."
+   },
+   "family": "t:sat-solve-the-formula",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$n = \\frac{2(T - 9v)}{a}$"
+    },
+    {
+     "id": "B",
+     "text": "$n = \\frac{T - 9v}{2a}$"
+    },
+    {
+     "id": "C",
+     "text": "$n = \\frac{a}{2(T - 9v)}$"
+    },
+    {
+     "id": "D",
+     "text": "$n = \\frac{2(T + 9v)}{a}$"
+    }
+   ],
+   "id": "sat-solve-the-formula-cbb27f94"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "solve a formula for one letter"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$E = \\frac{3}{4}qr + 8s$\n\nThe given equation relates the positive numbers $E$, $q$, $r$, and $s$. Which equation correctly gives $q$ in terms of $E$, $r$, and $s$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Subtract $8s$ first, then undo the multiplication.",
+    "trap": "Dividing by $\\frac{3}{4}$ is multiplying by $\\frac{4}{3}$.",
+    "full": "$E - 8s = \\frac{3}{4}qr$. Multiply by $\\frac{4}{3}$ and divide by $r$: $q = \\frac{4(E - 8s)}{3r}$.",
+    "per_choice": {
+     "A": "Upside down.",
+     "C": "Multiplies by $\\frac{3}{4}$ where it should divide.",
+     "D": "Subtracts $8s$ last. It has to go first, before dividing."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Rearranged the formula, then checked every choice with real numbers."
+   },
+   "family": "t:sat-solve-the-formula",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$q = \\frac{3r}{4(E - 8s)}$"
+    },
+    {
+     "id": "B",
+     "text": "$q = \\frac{4(E - 8s)}{3r}$"
+    },
+    {
+     "id": "C",
+     "text": "$q = \\frac{3(E - 8s)}{4r}$"
+    },
+    {
+     "id": "D",
+     "text": "$q = \\frac{4E}{3r} - 8s$"
+    }
+   ],
+   "id": "sat-solve-the-formula-78ce68b8"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "shift a graph"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of $y = f(x)$ passes through the point $(5, -1)$. If $g(x) = f(x + 3) - 4$, which point must be on the graph of $y = g(x)$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "You know $f(5)$, so choose the input that makes $x + 3 = 5$.",
+    "trap": "A number added inside the parentheses moves the graph the opposite way from its sign.",
+    "full": "$x + 3 = 5$ when $x = 2$. Then $g(2) = f(5) - 4 = -5$.",
+    "per_choice": {
+     "A": "Swaps the two shifts.",
+     "B": "Leaves out the sideways shift.",
+     "D": "Moves both ways backward."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for the input, then checked every integer input from -30 to 30."
+   },
+   "family": "t:sat-moved-point",
+   "variant": "12",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(1, 2)$"
+    },
+    {
+     "id": "B",
+     "text": "$(5, -5)$"
+    },
+    {
+     "id": "C",
+     "text": "$(2, -5)$"
+    },
+    {
+     "id": "D",
+     "text": "$(8, 3)$"
+    }
+   ],
+   "id": "sat-moved-point-4529f1d8"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "shift a graph"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of $y = f(x)$ passes through the point $(1, 2)$. If $g(x) = f(x + 4) + 6$, which point must be on the graph of $y = g(x)$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "You know $f(1)$, so choose the input that makes $x + 4 = 1$.",
+    "trap": "A number added inside the parentheses moves the graph the opposite way from its sign.",
+    "full": "$x + 4 = 1$ when $x = -3$. Then $g(-3) = f(1) + 6 = 8$.",
+    "per_choice": {
+     "A": "Leaves out the sideways shift.",
+     "C": "Moves both ways backward.",
+     "D": "Swaps the two shifts."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for the input, then checked every integer input from -30 to 30."
+   },
+   "family": "t:sat-moved-point",
+   "variant": "13",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(1, 8)$"
+    },
+    {
+     "id": "B",
+     "text": "$(-3, 8)$"
+    },
+    {
+     "id": "C",
+     "text": "$(5, -4)$"
+    },
+    {
+     "id": "D",
+     "text": "$(7, 6)$"
+    }
+   ],
+   "id": "sat-moved-point-af32f107"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "shift a graph"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of $y = f(x)$ passes through the point $(5, -4)$. If $g(x) = f(x - 3) + 3$, which point must be on the graph of $y = g(x)$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "You know $f(5)$, so choose the input that makes $x - 3 = 5$.",
+    "trap": "A number added inside the parentheses moves the graph the opposite way from its sign.",
+    "full": "$x - 3 = 5$ when $x = 8$. Then $g(8) = f(5) + 3 = -1$.",
+    "per_choice": {
+     "A": "Moves both ways backward.",
+     "B": "Moves the graph the wrong way up or down.",
+     "D": "Leaves out the sideways shift."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for the input, then checked every integer input from -30 to 30."
+   },
+   "family": "t:sat-moved-point",
+   "variant": "15",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$(2, -7)$"
+    },
+    {
+     "id": "B",
+     "text": "$(8, -7)$"
+    },
+    {
+     "id": "C",
+     "text": "$(8, -1)$"
+    },
+    {
+     "id": "D",
+     "text": "$(5, -1)$"
+    }
+   ],
+   "id": "sat-moved-point-e6b3c8d5"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "expand and combine"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which expression is equivalent to $2(x^2 + 4) + (x + 5)(x + 6)$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Distribute the 2, multiply the binomials, and then combine like terms.",
+    "trap": "Multiplying two binomials gives four terms, and two of them have an $x$.",
+    "full": "$2x^2 + 8 + x^2 + 11x + 30 = 3x^2 + 11x + 38$.",
+    "per_choice": {
+     "B": "Adds the constants of the binomials instead of multiplying them.",
+     "C": "Multiplies only $x^2$ by 2, not the 4.",
+     "D": "Loses the $x^2$ from the product of the binomials."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied out, then rebuilt the expression from its values at −1, 0 and 1."
+   },
+   "family": "t:sat-expand-then-combine",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$3x^2 + 11x + 38$"
+    },
+    {
+     "id": "B",
+     "text": "$3x^2 + 11x + 19$"
+    },
+    {
+     "id": "C",
+     "text": "$3x^2 + 11x + 34$"
+    },
+    {
+     "id": "D",
+     "text": "$2x^2 + 11x + 38$"
+    }
+   ],
+   "id": "sat-expand-then-combine-27da382d"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "expand and combine"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which expression is equivalent to $4(x^2 + 5) + (x + 6)(x - 8)$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Distribute the 4, multiply the binomials, and then combine like terms.",
+    "trap": "Multiplying two binomials gives four terms, and two of them have an $x$.",
+    "full": "$4x^2 + 20 + x^2 - 2x - 48 = 5x^2 - 2x - 28$.",
+    "per_choice": {
+     "A": "Adds the constants of the binomials instead of multiplying them.",
+     "B": "Leaves out the middle terms when multiplying the two binomials.",
+     "C": "Has the wrong sign on one of the middle terms."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied out, then rebuilt the expression from its values at −1, 0 and 1."
+   },
+   "family": "t:sat-expand-then-combine",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$5x^2 - 2x + 18$"
+    },
+    {
+     "id": "B",
+     "text": "$5x^2 - 28$"
+    },
+    {
+     "id": "C",
+     "text": "$5x^2 + 14x - 28$"
+    },
+    {
+     "id": "D",
+     "text": "$5x^2 - 2x - 28$"
+    }
+   ],
+   "id": "sat-expand-then-combine-6655ed98"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "expand and combine"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which expression is equivalent to $3(x^2 - 6) + (x + 6)(x - 7)$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Distribute the 3, multiply the binomials, and then combine like terms.",
+    "trap": "Multiplying two binomials gives four terms, and two of them have an $x$.",
+    "full": "$3x^2 - 18 + x^2 - x - 42 = 4x^2 - x - 60$.",
+    "per_choice": {
+     "A": "Has the wrong sign on one of the middle terms.",
+     "B": "Loses the $x^2$ from the product of the binomials.",
+     "D": "Adds the constants of the binomials instead of multiplying them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied out, then rebuilt the expression from its values at −1, 0 and 1."
+   },
+   "family": "t:sat-expand-then-combine",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$4x^2 + 13x - 60$"
+    },
+    {
+     "id": "B",
+     "text": "$3x^2 - x - 60$"
+    },
+    {
+     "id": "C",
+     "text": "$4x^2 - x - 60$"
+    },
+    {
+     "id": "D",
+     "text": "$4x^2 - x - 19$"
+    }
+   ],
+   "id": "sat-expand-then-combine-bdd7b7cc"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "add fractions with different denominators"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which expression is equivalent to $\\frac{6}{x - 6} + \\frac{2}{x + 5}$, where $x > 6$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Write both fractions over $(x - 6)(x + 5)$.",
+    "trap": "Each numerator is multiplied by the denominator of the other fraction.",
+    "full": "$\\frac{6(x + 5) + 2(x - 6)}{(x - 6)(x + 5)} = \\frac{8x + 18}{(x - 6)(x + 5)}$.",
+    "per_choice": {
+     "B": "Adds the numerators without changing them to match the new denominator.",
+     "C": "Multiplies each numerator by its own denominator instead of the other one.",
+     "D": "Adds the numerators and adds the denominators."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used a common denominator, then compared both sides at four values of $x$."
+   },
+   "family": "t:sat-add-two-fractions",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{8x + 18}{(x - 6)(x + 5)}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{8}{(x - 6)(x + 5)}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{8x - 26}{(x - 6)(x + 5)}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{8}{2x - 1}$"
+    }
+   ],
+   "id": "sat-add-two-fractions-0ff1e5e0"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "add fractions with different denominators"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which expression is equivalent to $\\frac{7}{x - 3} + \\frac{2}{x + 2}$, where $x > 3$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Write both fractions over $(x - 3)(x + 2)$.",
+    "trap": "Each numerator is multiplied by the denominator of the other fraction.",
+    "full": "$\\frac{7(x + 2) + 2(x - 3)}{(x - 3)(x + 2)} = \\frac{9x + 8}{(x - 3)(x + 2)}$.",
+    "per_choice": {
+     "A": "Loses the minus sign in $x - 3$.",
+     "C": "Adds the numerators without changing them to match the new denominator.",
+     "D": "Adds the numerators and adds the denominators."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used a common denominator, then compared both sides at four values of $x$."
+   },
+   "family": "t:sat-add-two-fractions",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{9x + 20}{(x - 3)(x + 2)}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{9x + 8}{(x - 3)(x + 2)}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{9}{(x - 3)(x + 2)}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{9}{2x - 1}$"
+    }
+   ],
+   "id": "sat-add-two-fractions-d9d4f8f7"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "add fractions with different denominators"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which expression is equivalent to $\\frac{3}{x - 3} + \\frac{2}{x + 4}$, where $x > 3$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Write both fractions over $(x - 3)(x + 4)$.",
+    "trap": "Each numerator is multiplied by the denominator of the other fraction.",
+    "full": "$\\frac{3(x + 4) + 2(x - 3)}{(x - 3)(x + 4)} = \\frac{5x + 6}{(x - 3)(x + 4)}$.",
+    "per_choice": {
+     "A": "Multiplies each numerator by its own denominator instead of the other one.",
+     "B": "Loses the minus sign in $x - 3$.",
+     "C": "Adds the numerators without changing them to match the new denominator."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used a common denominator, then compared both sides at four values of $x$."
+   },
+   "family": "t:sat-add-two-fractions",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{5x - 1}{(x - 3)(x + 4)}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{5x + 18}{(x - 3)(x + 4)}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{5}{(x - 3)(x + 4)}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{5x + 6}{(x - 3)(x + 4)}$"
+    }
+   ],
+   "id": "sat-add-two-fractions-14d8a4af"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "match coefficients of two equal expressions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$(4x + 6)(3x - c) = 12x^2 + 2x - 24$\n\nThe given equation is true for all values of $x$, where $c$ is a constant. What is the value of $c$?",
+   "key": {
+    "value": "4",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Both sides are the same expression, so the constant terms are equal.",
+    "trap": "Matching the constant terms is quicker than multiplying everything out, but check it with the $x$ terms.",
+    "full": "The constant terms give $-6c = -24$, so $c = 4$. The $x$ terms agree: $18 - 16 = 2$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the constants, then checked the coefficient of x."
+   },
+   "family": "t:sat-match-the-coefficients",
+   "variant": "0",
+   "id": "sat-match-the-coefficients-42ef4c5f"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "match coefficients of two equal expressions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$(4x + 7)(2x - c) = 8x^2 - 14x - 49$\n\nThe given equation is true for all values of $x$, where $c$ is a constant. What is the value of $c$?",
+   "key": {
+    "value": "7",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Both sides are the same expression, so the constant terms are equal.",
+    "trap": "Matching the constant terms is quicker than multiplying everything out, but check it with the $x$ terms.",
+    "full": "The constant terms give $-7c = -49$, so $c = 7$. The $x$ terms agree: $14 - 28 = -14$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the constants, then checked the coefficient of x."
+   },
+   "family": "t:sat-match-the-coefficients",
+   "variant": "2",
+   "id": "sat-match-the-coefficients-c9ec23fb"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "equivalent",
+   "skills": [
+    "match coefficients of two equal expressions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$(5x + 2)(6x - c) = 30x^2 - 3x - 6$\n\nThe given equation is true for all values of $x$, where $c$ is a constant. What is the value of $c$?",
+   "key": {
+    "value": "3",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Both sides are the same expression, so the constant terms are equal.",
+    "trap": "Matching the constant terms is quicker than multiplying everything out, but check it with the $x$ terms.",
+    "full": "The constant terms give $-2c = -6$, so $c = 3$. The $x$ terms agree: $12 - 15 = -3$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the constants, then checked the coefficient of x."
+   },
+   "family": "t:sat-match-the-coefficients",
+   "variant": "3",
+   "id": "sat-match-the-coefficients-06fb3f72"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "solve a quadratic that does not factor"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$x^2 - 4x - 11 = 0$\n\nWhich of the following is a solution to the given equation?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Complete the square: $(x - 2)^2 = 15$.",
+    "trap": "In the quadratic formula, the 2 divides both parts of the top.",
+    "full": "$x - 2 = \\pm \\sqrt{15}$, so $x = 2 \\pm \\sqrt{15}$.",
+    "per_choice": {
+     "B": "Divides the radical by 2, but not the first term.",
+     "C": "Does not divide by 2.",
+     "D": "Divides the first term by 2, but not the radical."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Completed the square, then used the quadratic formula."
+   },
+   "family": "t:sat-roots-with-a-radical",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$2 + \\sqrt{15}$"
+    },
+    {
+     "id": "B",
+     "text": "$4 + \\sqrt{15}$"
+    },
+    {
+     "id": "C",
+     "text": "$4 + 2\\sqrt{15}$"
+    },
+    {
+     "id": "D",
+     "text": "$2 + 2\\sqrt{15}$"
+    }
+   ],
+   "id": "sat-roots-with-a-radical-2a5abfba"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "solve a quadratic that does not factor"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$x^2 - 16x + 62 = 0$\n\nWhich of the following is a solution to the given equation?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Complete the square: $(x - 8)^2 = 2$.",
+    "trap": "In the quadratic formula, the 2 divides both parts of the top.",
+    "full": "$x - 8 = \\pm \\sqrt{2}$, so $x = 8 \\pm \\sqrt{2}$.",
+    "per_choice": {
+     "A": "Divides the radical by 2, but not the first term.",
+     "B": "Has the wrong sign on the first term. The formula starts with $-b$.",
+     "D": "Divides the first term by 2, but not the radical."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Completed the square, then used the quadratic formula."
+   },
+   "family": "t:sat-roots-with-a-radical",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$16 + \\sqrt{2}$"
+    },
+    {
+     "id": "B",
+     "text": "$-8 + \\sqrt{2}$"
+    },
+    {
+     "id": "C",
+     "text": "$8 + \\sqrt{2}$"
+    },
+    {
+     "id": "D",
+     "text": "$8 + 2\\sqrt{2}$"
+    }
+   ],
+   "id": "sat-roots-with-a-radical-d15183b6"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "solve a quadratic that does not factor"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$x^2 + 12x + 16 = 0$\n\nWhich of the following is a solution to the given equation?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Complete the square: $(x + 6)^2 = 20$.",
+    "trap": "In the quadratic formula, the 2 divides both parts of the top.",
+    "full": "$x + 6 = \\pm 2\\sqrt{5}$, so $x = -6 \\pm 2\\sqrt{5}$.",
+    "per_choice": {
+     "A": "Does not divide by 2.",
+     "C": "Divides the radical by 2, but not the first term.",
+     "D": "Divides the first term by 2, but not the radical."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Completed the square, then used the quadratic formula."
+   },
+   "family": "t:sat-roots-with-a-radical",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-12 + 4\\sqrt{5}$"
+    },
+    {
+     "id": "B",
+     "text": "$-6 + 2\\sqrt{5}$"
+    },
+    {
+     "id": "C",
+     "text": "$-12 + 2\\sqrt{5}$"
+    },
+    {
+     "id": "D",
+     "text": "$-6 + 4\\sqrt{5}$"
+    }
+   ],
+   "id": "sat-roots-with-a-radical-bfd3e50f"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "use the discriminant to count solutions"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$x^2 - 4x + 4 = 0$\n\nHow many distinct real solutions does the given equation have?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The discriminant is $b^2 - 4ac = 16 - 16 = 0$.",
+    "trap": "You do not need the solutions, only the sign of the discriminant.",
+    "full": "The discriminant is 0, so there is exactly one real solution.",
+    "per_choice": {
+     "A": "This needs a positive discriminant.",
+     "C": "This needs a negative discriminant.",
+     "D": "This happens only when both sides are the same expression."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the discriminant, then the height of the lowest point of the parabola."
+   },
+   "family": "t:sat-how-many-solutions",
+   "variant": "400",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Exactly two"
+    },
+    {
+     "id": "B",
+     "text": "Exactly one"
+    },
+    {
+     "id": "C",
+     "text": "Zero"
+    },
+    {
+     "id": "D",
+     "text": "Infinitely many"
+    }
+   ],
+   "id": "sat-how-many-solutions-fee60a6f"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "use the discriminant to count solutions"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$x^2 - 2x + 1 = 0$\n\nHow many distinct real solutions does the given equation have?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The discriminant is $b^2 - 4ac = 4 - 4 = 0$.",
+    "trap": "You do not need the solutions, only the sign of the discriminant.",
+    "full": "The discriminant is 0, so there is exactly one real solution.",
+    "per_choice": {
+     "A": "This needs a positive discriminant.",
+     "C": "This needs a negative discriminant.",
+     "D": "This happens only when both sides are the same expression."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the discriminant, then the height of the lowest point of the parabola."
+   },
+   "family": "t:sat-how-many-solutions",
+   "variant": "401",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Exactly two"
+    },
+    {
+     "id": "B",
+     "text": "Exactly one"
+    },
+    {
+     "id": "C",
+     "text": "Zero"
+    },
+    {
+     "id": "D",
+     "text": "Infinitely many"
+    }
+   ],
+   "id": "sat-how-many-solutions-b7bc4358"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "use the discriminant to count solutions"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$x^2 + 6x + 3 = 0$\n\nHow many distinct real solutions does the given equation have?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The discriminant is $b^2 - 4ac = 36 - 12 = 24$.",
+    "trap": "You do not need the solutions, only the sign of the discriminant.",
+    "full": "The discriminant is positive, so there are two real solutions.",
+    "per_choice": {
+     "B": "This needs a discriminant of 0.",
+     "C": "This needs a negative discriminant.",
+     "D": "This happens only when both sides are the same expression."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the discriminant, then the height of the lowest point of the parabola."
+   },
+   "family": "t:sat-how-many-solutions",
+   "variant": "402",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Exactly two"
+    },
+    {
+     "id": "B",
+     "text": "Exactly one"
+    },
+    {
+     "id": "C",
+     "text": "Zero"
+    },
+    {
+     "id": "D",
+     "text": "Infinitely many"
+    }
+   ],
+   "id": "sat-how-many-solutions-d72d1ece"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "clear a fraction, then check the solution"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$\\frac{40}{x} = x - 3$\n\nWhat is the positive solution to the given equation?",
+   "key": {
+    "value": "8",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Multiply both sides by $x$: $40 = x^2 - 3x$.",
+    "trap": "Multiply every term on the right by $x$, not only the first.",
+    "full": "$x^2 - 3x - 40 = 0$ factors as $(x - 8)(x + 5) = 0$. The positive solution is 8."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the quadratic, then tried every whole number in the original equation."
+   },
+   "family": "t:sat-solve-with-a-fraction",
+   "variant": "0",
+   "id": "sat-solve-with-a-fraction-43695c29"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "clear a fraction, then check the solution"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$\\frac{63}{x} = x - 2$\n\nWhat is the positive solution to the given equation?",
+   "key": {
+    "value": "9",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Multiply both sides by $x$: $63 = x^2 - 2x$.",
+    "trap": "Multiply every term on the right by $x$, not only the first.",
+    "full": "$x^2 - 2x - 63 = 0$ factors as $(x - 9)(x + 7) = 0$. The positive solution is 9."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the quadratic, then tried every whole number in the original equation."
+   },
+   "family": "t:sat-solve-with-a-fraction",
+   "variant": "2",
+   "id": "sat-solve-with-a-fraction-3c8e4574"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_equations",
+   "skills": [
+    "clear a fraction, then check the solution"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "$\\frac{18}{x} = x - 7$\n\nWhat is the positive solution to the given equation?",
+   "key": {
+    "value": "9",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "Multiply both sides by $x$: $18 = x^2 - 7x$.",
+    "trap": "Multiply every term on the right by $x$, not only the first.",
+    "full": "$x^2 - 7x - 18 = 0$ factors as $(x - 9)(x + 2) = 0$. The positive solution is 9."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the quadratic, then tried every whole number in the original equation."
+   },
+   "family": "t:sat-solve-with-a-fraction",
+   "variant": "3",
+   "id": "sat-solve-with-a-fraction-993f6bc2"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "the starting value of an exponential model"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$f(t) = 2{,}150(1.04)^t$\n\nThe function $f$ models the number of members of a club $t$ years after the club opened. What is the best interpretation of 2,150 in this context?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Put in $t = 0$: any positive number to the power 0 is 1, so $f(0) = 2{,}150$.",
+    "trap": "In a model like this, the number in front is the start, and the base gives the rate.",
+    "full": "$t = 0$ is the moment the club opened, and $f(0) = 2{,}150(1) = 2{,}150$.",
+    "per_choice": {
+     "A": "2,150 is the value when $t = 0$.",
+     "B": "This is the value after 1 year.",
+     "C": "The increase each year is 4% of the current value."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the form of the function, then evaluated it at 0."
+   },
+   "family": "t:sat-start-of-a-model",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The number of members of the club was 2,150 after 4 years."
+    },
+    {
+     "id": "B",
+     "text": "The number of members of the club was about 2,236 when the club opened."
+    },
+    {
+     "id": "C",
+     "text": "The number of members of the club increases by 2,150 each year."
+    },
+    {
+     "id": "D",
+     "text": "The number of members of the club was 2,150 when the club opened."
+    }
+   ],
+   "id": "sat-start-of-a-model-f944bd08"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "the starting value of an exponential model"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$f(t) = 1{,}150(1.12)^t$\n\nThe function $f$ models the number of deer in a park $t$ years after a study began. What is the best interpretation of 1,150 in this context?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Put in $t = 0$: any positive number to the power 0 is 1, so $f(0) = 1{,}150$.",
+    "trap": "In a model like this, the number in front is the start, and the base gives the rate.",
+    "full": "$t = 0$ is the moment the study began, and $f(0) = 1{,}150(1) = 1{,}150$.",
+    "per_choice": {
+     "A": "This is the value after 1 year.",
+     "B": "1,150 is the value when $t = 0$.",
+     "C": "The increase each year is 12% of the current value."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the form of the function, then evaluated it at 0."
+   },
+   "family": "t:sat-start-of-a-model",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The number of deer in the park was about 1,288 when the study began."
+    },
+    {
+     "id": "B",
+     "text": "The number of deer in the park was 1,150 after 12 years."
+    },
+    {
+     "id": "C",
+     "text": "The number of deer in the park increases by 1,150 each year."
+    },
+    {
+     "id": "D",
+     "text": "The number of deer in the park was 1,150 when the study began."
+    }
+   ],
+   "id": "sat-start-of-a-model-d900f9cf"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "the starting value of an exponential model"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$f(t) = 1{,}750(1.06)^t$\n\nThe function $f$ models the number of deer in a park $t$ years after a study began. What is the best interpretation of 1,750 in this context?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Put in $t = 0$: any positive number to the power 0 is 1, so $f(0) = 1{,}750$.",
+    "trap": "In a model like this, the number in front is the start, and the base gives the rate.",
+    "full": "$t = 0$ is the moment the study began, and $f(0) = 1{,}750(1) = 1{,}750$.",
+    "per_choice": {
+     "A": "The increase each year is 6% of the current value.",
+     "B": "1,750 is the value when $t = 0$.",
+     "D": "This is the value after 1 year."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the form of the function, then evaluated it at 0."
+   },
+   "family": "t:sat-start-of-a-model",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The number of deer in the park increases by 1,750 each year."
+    },
+    {
+     "id": "B",
+     "text": "The number of deer in the park was 1,750 after 6 years."
+    },
+    {
+     "id": "C",
+     "text": "The number of deer in the park was 1,750 when the study began."
+    },
+    {
+     "id": "D",
+     "text": "The number of deer in the park was about 1,855 when the study began."
+    }
+   ],
+   "id": "sat-start-of-a-model-a8582157"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "say what a value of a model means"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The function $f(x) = 2{,}075(1.03)^x$ models the number of visitors to a garden each year, where $x$ is the number of years after 2006. Which of the following is the best interpretation of \"$f(7)$ is approximately equal to 2,552\" in this context?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The input, 7, is the number of years after 2006, and the output is the value of the model then.",
+    "trap": "$f(x) = y$ pairs one time with one value. It does not describe a change.",
+    "full": "2006 + 7 = 2013, so the model estimates about 2,552 visitors in 2013.",
+    "per_choice": {
+     "B": "2,552 is the whole value at that time, not the change.",
+     "C": "7 is the number of years, not a multiplier.",
+     "D": "7 is the number of years, not a change in the value."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the input and the output to the words that define them."
+   },
+   "family": "t:sat-value-in-words",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The number of visitors to the garden each year is estimated to be about 2,552 in 2013."
+    },
+    {
+     "id": "B",
+     "text": "The number of visitors to the garden each year is estimated to increase by about 2,552 every 7 years."
+    },
+    {
+     "id": "C",
+     "text": "The number of visitors to the garden each year is estimated to be about 7 times as great in 2013 as in 2006."
+    },
+    {
+     "id": "D",
+     "text": "The number of visitors to the garden each year is estimated to be about 7 greater in 2013 than in 2006."
+    }
+   ],
+   "id": "sat-value-in-words-345145f5"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "say what a value of a model means"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The function $f(x) = 1{,}075(1.02)^x$ models the number of trees in an orchard, where $x$ is the number of years after 1995. Which of the following is the best interpretation of \"$f(7)$ is approximately equal to 1,235\" in this context?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The input, 7, is the number of years after 1995, and the output is the value of the model then.",
+    "trap": "$f(x) = y$ pairs one time with one value. It does not describe a change.",
+    "full": "1995 + 7 = 2002, so the model estimates about 1,235 trees in 2002.",
+    "per_choice": {
+     "A": "7 is the number of years, not a multiplier.",
+     "B": "7 is the number of years, not a change in the value.",
+     "D": "1,235 is the whole value at that time, not the change."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the input and the output to the words that define them."
+   },
+   "family": "t:sat-value-in-words",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The number of trees in the orchard is estimated to be about 7 times as great in 2002 as in 1995."
+    },
+    {
+     "id": "B",
+     "text": "The number of trees in the orchard is estimated to be about 7 greater in 2002 than in 1995."
+    },
+    {
+     "id": "C",
+     "text": "The number of trees in the orchard is estimated to be about 1,235 in 2002."
+    },
+    {
+     "id": "D",
+     "text": "The number of trees in the orchard is estimated to increase by about 1,235 every 7 years."
+    }
+   ],
+   "id": "sat-value-in-words-16767098"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "say what a value of a model means"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The function $f(x) = 1{,}625(1.03)^x$ models the population of a village, where $x$ is the number of years after 2003. Which of the following is the best interpretation of \"$f(5)$ is approximately equal to 1,884\" in this context?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The input, 5, is the number of years after 2003, and the output is the value of the model then.",
+    "trap": "$f(x) = y$ pairs one time with one value. It does not describe a change.",
+    "full": "2003 + 5 = 2008, so the model estimates about 1,884 people in 2008.",
+    "per_choice": {
+     "A": "5 is the number of years, not a change in the value.",
+     "B": "5 is the number of years, not a multiplier.",
+     "C": "1,884 is the whole value at that time, not the change."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the input and the output to the words that define them."
+   },
+   "family": "t:sat-value-in-words",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The population of the village is estimated to be about 5 greater in 2008 than in 2003."
+    },
+    {
+     "id": "B",
+     "text": "The population of the village is estimated to be about 5 times as great in 2008 as in 2003."
+    },
+    {
+     "id": "C",
+     "text": "The population of the village is estimated to increase by about 1,884 every 5 years."
+    },
+    {
+     "id": "D",
+     "text": "The population of the village is estimated to be about 1,884 in 2008."
+    }
+   ],
+   "id": "sat-value-in-words-dd2053b8"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "the vertex answers most and when"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "The function $h(t) = -5t^2 + 70t + 15$ models the height, in meters, of a ball above the ground $t$ seconds after it is launched. According to the model, what is the maximum height, in meters, of the ball?",
+   "key": {
+    "value": "260",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The graph opens down, so the maximum is at the vertex, where $t = \\frac{-b}{2a} = \\frac{70}{10} = 7$.",
+    "trap": "The constant 15 is the height at launch, not the greatest height.",
+    "full": "At $t = 7$, the height is $-5(49) + 70(7) + 15 = 260$ meters."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the vertex, then compared the heights at every half second."
+   },
+   "family": "t:sat-when-it-is-highest",
+   "variant": "0",
+   "id": "sat-when-it-is-highest-e953017c"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "the vertex answers most and when"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "The function $h(t) = -5t^2 + 40t + 6$ models the height, in meters, of a ball above the ground $t$ seconds after it is launched. According to the model, how many seconds after it is launched does the ball reach its maximum height?",
+   "key": {
+    "value": "4",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The graph opens down, so the maximum is at the vertex, where $t = \\frac{-b}{2a} = \\frac{40}{10} = 4$.",
+    "trap": "The constant 6 is the height at launch, not the greatest height.",
+    "full": "At $t = 4$, the height is $-5(16) + 40(4) + 6 = 86$ meters."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the vertex, then compared the heights at every half second."
+   },
+   "family": "t:sat-when-it-is-highest",
+   "variant": "1",
+   "id": "sat-when-it-is-highest-4a704551"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "the vertex answers most and when"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "The function $h(t) = -16t^2 + 160t + 5$ models the height, in feet, of a ball above the ground $t$ seconds after it is launched. According to the model, how many seconds after it is launched does the ball reach its maximum height?",
+   "key": {
+    "value": "5",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The graph opens down, so the maximum is at the vertex, where $t = \\frac{-b}{2a} = \\frac{160}{32} = 5$.",
+    "trap": "The constant 5 is the height at launch, not the greatest height.",
+    "full": "At $t = 5$, the height is $-16(25) + 160(5) + 5 = 405$ feet."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the vertex, then compared the heights at every half second."
+   },
+   "family": "t:sat-when-it-is-highest",
+   "variant": "2",
+   "id": "sat-when-it-is-highest-7f1a98b8"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "build an exponential function from a table"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table shows four values of $x$ and their corresponding values of $f(x)$. Which equation could define $f$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Each value of $f(x)$ is $\\frac{1}{2}$ times the one before, and $f(0) = 64$.",
+    "trap": "Check a choice against more than one or two columns of the table.",
+    "full": "A constant multiplier of $\\frac{1}{2}$ and a start of 64 give $f(x) = 64(\\frac{1}{2})^x$. For $x = 3$ that is 8, as in the table.",
+    "per_choice": {
+     "B": "Changes in the wrong direction.",
+     "C": "Swaps the starting value and the multiplier.",
+     "D": "Fits the first two rows only. The change is not the same each time."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the multiplier, then tested every choice in every column."
+   },
+   "family": "t:sat-table-to-exponential",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(x) = 64(\\frac{1}{2})^x$"
+    },
+    {
+     "id": "B",
+     "text": "$f(x) = 64(2)^x$"
+    },
+    {
+     "id": "C",
+     "text": "$f(x) = \\frac{1}{2}(64)^x$"
+    },
+    {
+     "id": "D",
+     "text": "$f(x) = -32x + 64$"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "x",
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "rows": [
+     [
+      "f(x)",
+      64,
+      32,
+      16,
+      8
+     ]
+    ]
+   },
+   "id": "sat-table-to-exponential-e97a70c7"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "build an exponential function from a table"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table shows four values of $x$ and their corresponding values of $f(x)$. Which equation could define $f$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Each value of $f(x)$ is $3$ times the one before, and $f(0) = 12$.",
+    "trap": "Check a choice against more than one or two columns of the table.",
+    "full": "A constant multiplier of $3$ and a start of 12 give $f(x) = 12(3)^x$. For $x = 3$ that is 324, as in the table.",
+    "per_choice": {
+     "A": "Uses the value at $x = 1$ as the starting value.",
+     "B": "Fits the first two rows only. The change is not the same each time.",
+     "C": "Swaps the starting value and the multiplier."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the multiplier, then tested every choice in every column."
+   },
+   "family": "t:sat-table-to-exponential",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(x) = 36(3)^x$"
+    },
+    {
+     "id": "B",
+     "text": "$f(x) = 24x + 12$"
+    },
+    {
+     "id": "C",
+     "text": "$f(x) = 3(12)^x$"
+    },
+    {
+     "id": "D",
+     "text": "$f(x) = 12(3)^x$"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "x",
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "rows": [
+     [
+      "f(x)",
+      12,
+      36,
+      108,
+      324
+     ]
+    ]
+   },
+   "id": "sat-table-to-exponential-3af827b0"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "build an exponential function from a table"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table shows four values of $x$ and their corresponding values of $f(x)$. Which equation could define $f$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Each value of $f(x)$ is $2$ times the one before, and $f(0) = 4$.",
+    "trap": "Check a choice against more than one or two columns of the table.",
+    "full": "A constant multiplier of $2$ and a start of 4 give $f(x) = 4(2)^x$. For $x = 3$ that is 32, as in the table.",
+    "per_choice": {
+     "A": "Changes in the wrong direction.",
+     "C": "Uses the value at $x = 1$ as the starting value.",
+     "D": "Fits the first two rows only. The change is not the same each time."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the multiplier, then tested every choice in every column."
+   },
+   "family": "t:sat-table-to-exponential",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(x) = 4(\\frac{1}{2})^x$"
+    },
+    {
+     "id": "B",
+     "text": "$f(x) = 4(2)^x$"
+    },
+    {
+     "id": "C",
+     "text": "$f(x) = 8(2)^x$"
+    },
+    {
+     "id": "D",
+     "text": "$f(x) = 4x + 4$"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "x",
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "rows": [
+     [
+      "f(x)",
+      4,
+      8,
+      16,
+      32
+     ]
+    ]
+   },
+   "id": "sat-table-to-exponential-d7d73c80"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "choose the form that shows a feature"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The four equations below all define the same quadratic function $f$. Which one displays the minimum value of $f$ as a constant or coefficient?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Vertex form, $a(x - h)^2 + k$, shows the minimum value, $k$.",
+    "trap": "All four are correct equations for $f$. The question is which number you can read without more work.",
+    "full": "The minimum value is $-8$, at $x = 3$. Only this form shows that number.",
+    "per_choice": {
+     "A": "This form shows that $f(0)$ and $f(6)$ are both 10.",
+     "B": "This form shows the $x$-intercepts, 1 and 5. The minimum value still has to be worked out.",
+     "D": "This form shows the $y$-intercept, 10."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the feature, then checked which form has that number in it."
+   },
+   "family": "t:sat-form-that-shows",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(x) = 2x(x - 6) + 10$"
+    },
+    {
+     "id": "B",
+     "text": "$f(x) = 2(x - 1)(x - 5)$"
+    },
+    {
+     "id": "C",
+     "text": "$f(x) = 2(x - 3)^2 - 8$"
+    },
+    {
+     "id": "D",
+     "text": "$f(x) = 2x^2 - 12x + 10$"
+    }
+   ],
+   "id": "sat-form-that-shows-f9a3e26d"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "choose the form that shows a feature"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The four equations below all define the same quadratic function $f$. Which one displays the minimum value of $f$ as a constant or coefficient?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Vertex form, $a(x - h)^2 + k$, shows the minimum value, $k$.",
+    "trap": "All four are correct equations for $f$. The question is which number you can read without more work.",
+    "full": "The minimum value is $-12$, at $x = 11$. Only this form shows that number.",
+    "per_choice": {
+     "B": "This form shows the $x$-intercepts, 9 and 13. The minimum value still has to be worked out.",
+     "C": "This form shows the $y$-intercept, 351.",
+     "D": "This form shows that $f(0)$ and $f(22)$ are both 351."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the feature, then checked which form has that number in it."
+   },
+   "family": "t:sat-form-that-shows",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(x) = 3(x - 11)^2 - 12$"
+    },
+    {
+     "id": "B",
+     "text": "$f(x) = 3(x - 9)(x - 13)$"
+    },
+    {
+     "id": "C",
+     "text": "$f(x) = 3x^2 - 66x + 351$"
+    },
+    {
+     "id": "D",
+     "text": "$f(x) = 3x(x - 22) + 351$"
+    }
+   ],
+   "id": "sat-form-that-shows-5ab422e4"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "choose the form that shows a feature"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The four equations below all define the same quadratic function $f$. Which one displays the minimum value of $f$ as a constant or coefficient?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Vertex form, $a(x - h)^2 + k$, shows the minimum value, $k$.",
+    "trap": "All four are correct equations for $f$. The question is which number you can read without more work.",
+    "full": "The minimum value is $-9$, at $x = 4$. Only this form shows that number.",
+    "per_choice": {
+     "A": "This form shows the $y$-intercept, 7.",
+     "B": "This form shows the $x$-intercepts, 1 and 7. The minimum value still has to be worked out.",
+     "D": "This form shows that $f(0)$ and $f(8)$ are both 7."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the feature, then checked which form has that number in it."
+   },
+   "family": "t:sat-form-that-shows",
+   "variant": "10",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(x) = x^2 - 8x + 7$"
+    },
+    {
+     "id": "B",
+     "text": "$f(x) = (x - 1)(x - 7)$"
+    },
+    {
+     "id": "C",
+     "text": "$f(x) = (x - 4)^2 - 9$"
+    },
+    {
+     "id": "D",
+     "text": "$f(x) = x(x - 8) + 7$"
+    }
+   ],
+   "id": "sat-form-that-shows-3531cd82"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "rewrite growth for a different length of time"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The number of bees in a hive is 1,600 at the start of a study and increases by 20% every 4 months. Which function gives the number $t$ years after the start of the study?",
+   "key": "B",
+   "explanation": {
+    "key_step": "A year holds 3 periods of 4 months, so in $t$ years there are $3t$ increases.",
+    "trap": "Growth of 20% three times a year is more than 60% a year.",
+    "full": "$P(t) = 1{,}600(1.2)^{3t}$, and $(1.2)^3 = 1.728$, so $P(t) = 1{,}600(1.728)^t$.",
+    "per_choice": {
+     "A": "Leaves out the 100% that is already there, so the number would go down.",
+     "C": "Adds 20% three times. Each increase also applies to the earlier increases.",
+     "D": "Uses the growth for 4 months as the growth for a whole year."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Rewrote the exponent, then grew one year step by step."
+   },
+   "family": "t:sat-growth-over-another-time",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$P(t) = 1{,}600(0.2)^{t}$"
+    },
+    {
+     "id": "B",
+     "text": "$P(t) = 1{,}600(1.728)^{t}$"
+    },
+    {
+     "id": "C",
+     "text": "$P(t) = 1{,}600(1.6)^{t}$"
+    },
+    {
+     "id": "D",
+     "text": "$P(t) = 1{,}600(1.2)^{t}$"
+    }
+   ],
+   "id": "sat-growth-over-another-time-776819c7"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "rewrite growth for a different length of time"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The number of bees in a hive is 1,950 at the start of a study and increases by 30% every 4 months. Which function gives the number $t$ years after the start of the study?",
+   "key": "D",
+   "explanation": {
+    "key_step": "A year holds 3 periods of 4 months, so in $t$ years there are $3t$ increases.",
+    "trap": "Growth of 30% three times a year is more than 90% a year.",
+    "full": "$P(t) = 1{,}950(1.3)^{3t}$, and $(1.3)^3 = 2.197$, so $P(t) = 1{,}950(2.197)^t$.",
+    "per_choice": {
+     "A": "Adds 30% three times. Each increase also applies to the earlier increases.",
+     "B": "Leaves out the 100% that is already there, so the number would go down.",
+     "C": "Has one increase every 3 years instead of 3 increases every year."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Rewrote the exponent, then grew one year step by step."
+   },
+   "family": "t:sat-growth-over-another-time",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$P(t) = 1{,}950(1.9)^{t}$"
+    },
+    {
+     "id": "B",
+     "text": "$P(t) = 1{,}950(0.3)^{t}$"
+    },
+    {
+     "id": "C",
+     "text": "$P(t) = 1{,}950(1.3)^{\\frac{t}{3}}$"
+    },
+    {
+     "id": "D",
+     "text": "$P(t) = 1{,}950(2.197)^{t}$"
+    }
+   ],
+   "id": "sat-growth-over-another-time-b98d86c3"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "rewrite growth for a different length of time"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The number of bacteria in a pond sample is 1,150 at the start of a study and increases by 30% every 4 months. Which function gives the number $t$ years after the start of the study?",
+   "key": "B",
+   "explanation": {
+    "key_step": "A year holds 3 periods of 4 months, so in $t$ years there are $3t$ increases.",
+    "trap": "Growth of 30% three times a year is more than 90% a year.",
+    "full": "$P(t) = 1{,}150(1.3)^{3t}$, and $(1.3)^3 = 2.197$, so $P(t) = 1{,}150(2.197)^t$.",
+    "per_choice": {
+     "A": "Leaves out the 100% that is already there, so the number would go down.",
+     "C": "Uses the growth for 4 months as the growth for a whole year.",
+     "D": "Has one increase every 3 years instead of 3 increases every year."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Rewrote the exponent, then grew one year step by step."
+   },
+   "family": "t:sat-growth-over-another-time",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$P(t) = 1{,}150(0.3)^{t}$"
+    },
+    {
+     "id": "B",
+     "text": "$P(t) = 1{,}150(2.197)^{t}$"
+    },
+    {
+     "id": "C",
+     "text": "$P(t) = 1{,}150(1.3)^{t}$"
+    },
+    {
+     "id": "D",
+     "text": "$P(t) = 1{,}150(1.3)^{\\frac{t}{3}}$"
+    }
+   ],
+   "id": "sat-growth-over-another-time-165237e8"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "a parabola's symmetry gives a second point"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "In the $xy$-plane, the graph of the quadratic function $f$ passes through the points $(-1, 55)$, $(9, 55)$, and $(4, -20)$. What is the value of $f(5)$?",
+   "key": {
+    "value": "-17",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The first two points have the same height, so the vertex is halfway between them, at $x = 4$.",
+    "trap": "Once you see the vertex, there is no need for a system of three equations.",
+    "full": "$f(x) = a(x - 4)^2 - 20$. The point $(9, 55)$ gives $25a - 20 = 55$, so $a = 3$. Then $f(5) = 3(1)^2 - 20 = -17$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the vertex form, then the expanded form."
+   },
+   "family": "t:sat-same-height-twice",
+   "variant": "0",
+   "id": "sat-same-height-twice-1d5ef66e"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "a parabola's symmetry gives a second point"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "In the $xy$-plane, the graph of the quadratic function $f$ passes through the points $(1, 9)$, $(11, 9)$, and $(6, -16)$. What is the value of $f(10)$?",
+   "key": {
+    "value": "0",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The first two points have the same height, so the vertex is halfway between them, at $x = 6$.",
+    "trap": "Once you see the vertex, there is no need for a system of three equations.",
+    "full": "$f(x) = a(x - 6)^2 - 16$. The point $(11, 9)$ gives $25a - 16 = 9$, so $a = 1$. Then $f(10) = (4)^2 - 16 = 0$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the vertex form, then the expanded form."
+   },
+   "family": "t:sat-same-height-twice",
+   "variant": "3",
+   "id": "sat-same-height-twice-15e5fd93"
+  },
+  {
+   "exam": "sat",
+   "section": "math",
+   "type": "math.advanced_math",
+   "subtype": "nonlinear_functions",
+   "skills": [
+    "a parabola's symmetry gives a second point"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "In the $xy$-plane, the graph of the quadratic function $f$ passes through the points $(4, 11)$, $(10, 11)$, and $(7, -7)$. What is the value of $f(8)$?",
+   "key": {
+    "value": "-5",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "The first two points have the same height, so the vertex is halfway between them, at $x = 7$.",
+    "trap": "Once you see the vertex, there is no need for a system of three equations.",
+    "full": "$f(x) = a(x - 7)^2 - 7$. The point $(10, 11)$ gives $9a - 7 = 11$, so $a = 2$. Then $f(8) = 2(1)^2 - 7 = -5$."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the vertex form, then the expanded form."
+   },
+   "family": "t:sat-same-height-twice",
+   "variant": "4",
+   "id": "sat-same-height-twice-fad8cec4"
+  }
+ ]
+}

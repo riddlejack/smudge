@@ -1,0 +1,658 @@
+{
+ "format": 1,
+ "pack": "gmat-quant-table-graph",
+ "exam": "gmat",
+ "title": "Table & Graphics Interpretation",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.table_analysis",
+   "skills": [
+    "true or false from a table"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "a",
+      "label": "The hotel with the highest price also has the highest rating."
+     },
+     {
+      "id": "b",
+      "label": "More than half of the hotels charge over \\$300."
+     },
+     {
+      "id": "c",
+      "label": "Elm has more rooms than the median hotel."
+     }
+    ]
+   },
+   "stem": "The table gives the number of rooms, the price of one night, and the average guest rating (out of 5) for five hotels.\n\nFor each statement, select True if the table shows it is true. Otherwise select False.",
+   "key": {
+    "a": "F",
+    "b": "T",
+    "c": "T"
+   },
+   "explanation": {
+    "key_step": "Sort by one column at a time.",
+    "trap": "The median of five is the 3rd value after you put them in order, not the middle row of the table.",
+    "full": "Hazel is first for the first part of the statement, and Cedar for the second. Over \\$300: 5 of 5. Rooms in order: 20, 32, 36, 46, 47, so the median is 36, and Elm has 46."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read each column, then checked by sorting it another way."
+   },
+   "family": "t:gmat-table-true-or-false",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "T",
+     "text": "True"
+    },
+    {
+     "id": "F",
+     "text": "False"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Hotel",
+     "Rooms",
+     "Price ($)",
+     "Rating"
+    ],
+    "rows": [
+     [
+      "Hazel",
+      47,
+      440,
+      3.0
+     ],
+     [
+      "Cedar",
+      36,
+      400,
+      4.2
+     ],
+     [
+      "Maple",
+      32,
+      340,
+      3.1
+     ],
+     [
+      "Elm",
+      46,
+      420,
+      3.8
+     ],
+     [
+      "Rowan",
+      20,
+      390,
+      3.5
+     ]
+    ]
+   },
+   "id": "gmat-table-true-or-false-b50eeaa0"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.table_analysis",
+   "skills": [
+    "true or false from a table"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "a",
+      "label": "The hotel with the highest price also has the highest rating."
+     },
+     {
+      "id": "b",
+      "label": "More than half of the hotels charge over \\$350."
+     },
+     {
+      "id": "c",
+      "label": "Maple has more rooms than the median hotel."
+     }
+    ]
+   },
+   "stem": "The table gives the number of rooms, the price of one night, and the average guest rating (out of 5) for five hotels.\n\nFor each statement, select True if the table shows it is true. Otherwise select False.",
+   "key": {
+    "a": "T",
+    "b": "F",
+    "c": "T"
+   },
+   "explanation": {
+    "key_step": "Sort by one column at a time.",
+    "trap": "The median of five is the 3rd value after you put them in order, not the middle row of the table.",
+    "full": "Birch is first for the first part of the statement, and Birch for the second. Over \\$350: 1 of 5. Rooms in order: 50, 66, 67, 70, 85, so the median is 67, and Maple has 70."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read each column, then checked by sorting it another way."
+   },
+   "family": "t:gmat-table-true-or-false",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "T",
+     "text": "True"
+    },
+    {
+     "id": "F",
+     "text": "False"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Hotel",
+     "Rooms",
+     "Price ($)",
+     "Rating"
+    ],
+    "rows": [
+     [
+      "Maple",
+      70,
+      220,
+      4.4
+     ],
+     [
+      "Hazel",
+      67,
+      160,
+      4.1
+     ],
+     [
+      "Elm",
+      66,
+      150,
+      3.8
+     ],
+     [
+      "Cedar",
+      50,
+      270,
+      4.6
+     ],
+     [
+      "Birch",
+      85,
+      420,
+      4.8
+     ]
+    ]
+   },
+   "id": "gmat-table-true-or-false-66cf82f1"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.table_analysis",
+   "skills": [
+    "true or false from a table"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "a",
+      "label": "The hotel with the highest price also has the highest rating."
+     },
+     {
+      "id": "b",
+      "label": "More than half of the hotels charge over \\$200."
+     },
+     {
+      "id": "c",
+      "label": "Maple has more rooms than the median hotel."
+     }
+    ]
+   },
+   "stem": "The table gives the number of rooms, the price of one night, and the average guest rating (out of 5) for five hotels.\n\nFor each statement, select True if the table shows it is true. Otherwise select False.",
+   "key": {
+    "a": "T",
+    "b": "T",
+    "c": "F"
+   },
+   "explanation": {
+    "key_step": "Sort by one column at a time.",
+    "trap": "The median of five is the 3rd value after you put them in order, not the middle row of the table.",
+    "full": "Cedar is first for the first part of the statement, and Cedar for the second. Over \\$200: 4 of 5. Rooms in order: 22, 39, 48, 57, 58, so the median is 48, and Maple has 39."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read each column, then checked by sorting it another way."
+   },
+   "family": "t:gmat-table-true-or-false",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "T",
+     "text": "True"
+    },
+    {
+     "id": "F",
+     "text": "False"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Hotel",
+     "Rooms",
+     "Price ($)",
+     "Rating"
+    ],
+    "rows": [
+     [
+      "Rowan",
+      58,
+      190,
+      3.5
+     ],
+     [
+      "Maple",
+      39,
+      240,
+      3.2
+     ],
+     [
+      "Hazel",
+      48,
+      280,
+      4.0
+     ],
+     [
+      "Cedar",
+      57,
+      290,
+      4.8
+     ],
+     [
+      "Alder",
+      22,
+      210,
+      4.2
+     ]
+    ]
+   },
+   "id": "gmat-table-true-or-false-e6f83499"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.graphics",
+   "skills": [
+    "complete two statements from a chart"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "blanks",
+    "slots": [
+     {
+      "id": "i",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Q1"
+       },
+       {
+        "id": "B",
+        "text": "Q2"
+       },
+       {
+        "id": "C",
+        "text": "Q3"
+       },
+       {
+        "id": "D",
+        "text": "Q4"
+       }
+      ]
+     },
+     {
+      "id": "ii",
+      "choices": [
+       {
+        "id": "A",
+        "text": "25% decrease"
+       },
+       {
+        "id": "B",
+        "text": "20% decrease"
+       },
+       {
+        "id": "C",
+        "text": "25% increase"
+       },
+       {
+        "id": "D",
+        "text": "75% increase"
+       }
+      ]
+     }
+    ]
+   },
+   "stem": "The chart shows the number of orders, in thousands, at two branches of a company in each quarter of one year.\n\nThe quarter with the greatest difference between the two branches was {{i}}.\n\nFrom Q1 to Q2, the number of East orders had a {{ii}}.",
+   "key": {
+    "i": "D",
+    "ii": "A"
+   },
+   "explanation": {
+    "key_step": "For the first blank compare the gaps between bars. For the second, divide the change by where it started.",
+    "trap": "The change in thousands, 20, is not the percent change.",
+    "full": "Gaps: Q1 0, Q2 30, Q3 30, Q4 40. East went from 80 to 60, and 20 ÷ 80 is a 25% decrease."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the bars, then checked by sorting the gaps and using the ratio."
+   },
+   "family": "t:gmat-graph-two-blanks",
+   "variant": "0",
+   "figure": {
+    "kind": "chart",
+    "type": "bar",
+    "categories": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "series": [
+     {
+      "name": "East",
+      "data": [
+       80,
+       60,
+       80,
+       20
+      ]
+     },
+     {
+      "name": "West",
+      "data": [
+       80,
+       30,
+       50,
+       60
+      ]
+     }
+    ],
+    "y": {
+     "min": 0,
+     "step": 10,
+     "label": "Orders (thousands)"
+    }
+   },
+   "id": "gmat-graph-two-blanks-0408e450",
+   "subtype": "bars_lines"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.graphics",
+   "skills": [
+    "complete two statements from a chart"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "blanks",
+    "slots": [
+     {
+      "id": "i",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Q1"
+       },
+       {
+        "id": "B",
+        "text": "Q2"
+       },
+       {
+        "id": "C",
+        "text": "Q3"
+       },
+       {
+        "id": "D",
+        "text": "Q4"
+       }
+      ]
+     },
+     {
+      "id": "ii",
+      "choices": [
+       {
+        "id": "A",
+        "text": "25% decrease"
+       },
+       {
+        "id": "B",
+        "text": "10% decrease"
+       },
+       {
+        "id": "C",
+        "text": "25% increase"
+       },
+       {
+        "id": "D",
+        "text": "75% increase"
+       }
+      ]
+     }
+    ]
+   },
+   "stem": "The chart shows the number of orders, in thousands, at two branches of a company in each quarter of one year.\n\nThe quarter with the greatest difference between the two branches was {{i}}.\n\nFrom Q2 to Q3, the number of Harbor orders had a {{ii}}.",
+   "key": {
+    "i": "C",
+    "ii": "A"
+   },
+   "explanation": {
+    "key_step": "For the first blank compare the gaps between bars. For the second, divide the change by where it started.",
+    "trap": "The change in thousands, 10, is not the percent change.",
+    "full": "Gaps: Q1 30, Q2 30, Q3 50, Q4 10. Harbor went from 40 to 30, and 10 ÷ 40 is a 25% decrease."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the bars, then checked by sorting the gaps and using the ratio."
+   },
+   "family": "t:gmat-graph-two-blanks",
+   "variant": "1",
+   "figure": {
+    "kind": "chart",
+    "type": "bar",
+    "categories": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "series": [
+     {
+      "name": "Harbor",
+      "data": [
+       50,
+       40,
+       30,
+       50
+      ]
+     },
+     {
+      "name": "Midtown",
+      "data": [
+       20,
+       70,
+       80,
+       40
+      ]
+     }
+    ],
+    "y": {
+     "min": 0,
+     "step": 10,
+     "label": "Orders (thousands)"
+    }
+   },
+   "id": "gmat-graph-two-blanks-991654e4",
+   "subtype": "bars_lines"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.graphics",
+   "skills": [
+    "complete two statements from a chart"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "blanks",
+    "slots": [
+     {
+      "id": "i",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Q1"
+       },
+       {
+        "id": "B",
+        "text": "Q2"
+       },
+       {
+        "id": "C",
+        "text": "Q3"
+       },
+       {
+        "id": "D",
+        "text": "Q4"
+       }
+      ]
+     },
+     {
+      "id": "ii",
+      "choices": [
+       {
+        "id": "A",
+        "text": "50% decrease"
+       },
+       {
+        "id": "B",
+        "text": "10% increase"
+       },
+       {
+        "id": "C",
+        "text": "50% increase"
+       },
+       {
+        "id": "D",
+        "text": "150% increase"
+       }
+      ]
+     }
+    ]
+   },
+   "stem": "The chart shows the number of orders, in thousands, at two branches of a company in each quarter of one year.\n\nThe quarter with the greatest difference between the two branches was {{i}}.\n\nFrom Q1 to Q2, the number of Online orders had a {{ii}}.",
+   "key": {
+    "i": "D",
+    "ii": "C"
+   },
+   "explanation": {
+    "key_step": "For the first blank compare the gaps between bars. For the second, divide the change by where it started.",
+    "trap": "The change in thousands, 10, is not the percent change.",
+    "full": "Gaps: Q1 0, Q2 10, Q3 0, Q4 60. Online went from 20 to 30, and 10 ÷ 20 is a 50% increase."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the bars, then checked by sorting the gaps and using the ratio."
+   },
+   "family": "t:gmat-graph-two-blanks",
+   "variant": "3",
+   "figure": {
+    "kind": "chart",
+    "type": "bar",
+    "categories": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ],
+    "series": [
+     {
+      "name": "Online",
+      "data": [
+       20,
+       30,
+       50,
+       80
+      ]
+     },
+     {
+      "name": "In store",
+      "data": [
+       20,
+       40,
+       50,
+       20
+      ]
+     }
+    ],
+    "y": {
+     "min": 0,
+     "step": 10,
+     "label": "Orders (thousands)"
+    }
+   },
+   "id": "gmat-graph-two-blanks-483bf176",
+   "subtype": "bars_lines"
+  }
+ ]
+}

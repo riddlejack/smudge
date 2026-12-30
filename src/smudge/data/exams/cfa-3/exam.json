@@ -1,0 +1,148 @@
+{
+  "id": "cfa-3",
+  "name": "CFA Level III",
+  "full_name": "CFA Program Level III exam",
+  "group": "Finance",
+  "family": {
+    "id": "cfa",
+    "name": "CFA Program",
+    "order": 3
+  },
+  "aliases": [
+    "chartered financial analyst",
+    "cfa level 3",
+    "cfa level three",
+    "cfa 3",
+    "portfolio management pathway",
+    "private markets pathway",
+    "private wealth pathway"
+  ],
+  "status": "outline",
+  "knowledge": true,
+  "edition": {
+    "year": "2027",
+    "checked": "2026-12-22"
+  },
+  "body": {
+    "name": "CFA Institute",
+    "url": "https://www.cfainstitute.org/programs/cfa-program"
+  },
+  "links": [
+    {
+      "name": "Level III sample item sets",
+      "what": "CFA Institute's example item sets (PDF)",
+      "url": "https://www.cfainstitute.org/-/media/documents/support/programs/cfa/sample-level-III-itemset-questions.pdf",
+      "free": true
+    },
+    {
+      "name": "2027 outline: Portfolio Management pathway",
+      "what": "The core topics and this pathway's learning outcomes (PDF)",
+      "url": "https://www.cfainstitute.org/sites/default/files/2027leveliii-portfolio-management-pathwaytopicoutline_online.pdf",
+      "free": true
+    },
+    {
+      "name": "2027 outline: Private Markets pathway",
+      "what": "The core topics and this pathway's learning outcomes (PDF)",
+      "url": "https://www.cfainstitute.org/sites/default/files/2027leveliii-private-markets-pathwaytopicoutline_online.pdf",
+      "free": true
+    },
+    {
+      "name": "2027 outline: Private Wealth pathway",
+      "what": "The core topics and this pathway's learning outcomes (PDF)",
+      "url": "https://www.cfainstitute.org/sites/default/files/2027leveliii-private-wealth-pathwaytopicoutline_online.pdf",
+      "free": true
+    },
+    {
+      "name": "CFA Program Learning Ecosystem",
+      "what": "The curriculum, practice questions and mock exams with scoring guides. For registered candidates",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam",
+      "free": false,
+      "account": true
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Essay sets: a vignette with questions you answer in writing",
+      "share": "about 50%",
+      "here": "no",
+      "note": "The app can take a written answer but cannot grade it, and we have written none for this exam."
+    },
+    {
+      "name": "Item sets: a vignette with four multiple-choice questions",
+      "share": "about 50%",
+      "here": "no",
+      "note": "The app can show questions about a passage, but we have written none for this exam."
+    },
+    {
+      "name": "Practical Skills Module",
+      "here": "no",
+      "note": "Not part of the exam, but you must finish one at each level before your result is released. It is done on CFA Institute's site."
+    }
+  ],
+  "missing": [
+    "There are no questions of ours for this exam yet, only its outline.",
+    "You choose one of three pathways: Portfolio Management, Private Markets or Private Wealth. It is 30-35% of the exam. The app lists the topics of all three and cannot hide the two you did not choose.",
+    "Half of the exam is written answers, which this app cannot grade.",
+    "There are no lessons. You need the CFA Institute curriculum or another course as well."
+  ],
+  "scale": {
+    "kind": "points",
+    "min": 3000,
+    "max": 3900,
+    "pass": 3600,
+    "unit": "scale score",
+    "shown": "CFA Institute reports pass or did not pass on a scale from 3000 to 3900 with 3600 to pass. People who pass Level III are told only that they passed; people who do not also see their score and results by topic. This app cannot work out that score or say whether you will pass.",
+    "scored_questions": 20
+  },
+  "sections": [
+    {
+      "id": "exam",
+      "name": "Level III exam",
+      "short": "Level III exam",
+      "scored_sections": 1,
+      "questions_per_section": 22,
+      "scored_questions_per_test": 20,
+      "minutes": 264,
+      "seconds_per_question": 720,
+      "blocks": [
+        {
+          "name": "Session 1",
+          "questions": 11,
+          "minutes": 132
+        },
+        {
+          "name": "Session 2",
+          "questions": 11,
+          "minutes": 132
+        }
+      ],
+      "tools": [
+        "calculator"
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Session 1 (11 sets)",
+      "minutes": 132
+    },
+    {
+      "kind": "break",
+      "label": "Optional break",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Session 2 (11 sets)",
+      "minutes": 132
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4
+}

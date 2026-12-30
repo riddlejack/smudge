@@ -1,0 +1,4936 @@
+{
+ "format": 1,
+ "pack": "act-quant-essential",
+ "exam": "act",
+ "title": "Integrating Essential Skills",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "measurement",
+   "skills": [
+    "split a shape into rectangles"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The figure shows the floor of a room. All angles are right angles, and lengths are in feet. What is the perimeter of the floor, in feet?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Push the two inner walls out to the corner. The distance around does not change.",
+    "trap": "Find the two missing side lengths before you add.",
+    "full": "The two unlabeled sides are 18 − 3 = 15 and 10 − 4 = 6. All six add to 56, the same as 2(18 + 10).",
+    "per_choice": {
+     "A": "Adds the corner instead of taking it away.",
+     "B": "Finds only the lower rectangle.",
+     "C": "Counts the notch twice."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took out the corner, then checked from the coordinates of the six corners."
+   },
+   "family": "t:act-l-shaped-room",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "192"
+    },
+    {
+     "id": "B",
+     "text": "108"
+    },
+    {
+     "id": "C",
+     "text": "64"
+    },
+    {
+     "id": "D",
+     "text": "56"
+    }
+   ],
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "A": [
+      0,
+      0
+     ],
+     "B": [
+      18,
+      0
+     ],
+     "C": [
+      18,
+      6
+     ],
+     "D": [
+      15,
+      6
+     ],
+     "E": [
+      15,
+      10
+     ],
+     "F": [
+      0,
+      10
+     ]
+    },
+    "polygons": [
+     {
+      "points": [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F"
+      ],
+      "fill": "quiet"
+     }
+    ],
+    "segments": [
+     {
+      "ends": [
+       "A",
+       "B"
+      ],
+      "label": "18"
+     },
+     {
+      "ends": [
+       "C",
+       "D"
+      ],
+      "label": "3"
+     },
+     {
+      "ends": [
+       "D",
+       "E"
+      ],
+      "label": "4"
+     },
+     {
+      "ends": [
+       "F",
+       "A"
+      ],
+      "label": "10"
+     }
+    ],
+    "marks": [
+     {
+      "point": "A",
+      "label": false
+     },
+     {
+      "point": "B",
+      "label": false
+     },
+     {
+      "point": "C",
+      "label": false
+     },
+     {
+      "point": "D",
+      "label": false
+     },
+     {
+      "point": "E",
+      "label": false
+     },
+     {
+      "point": "F",
+      "label": false
+     }
+    ]
+   },
+   "id": "act-l-shaped-room-ef4032f9"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "measurement",
+   "skills": [
+    "split a shape into rectangles"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The figure shows the floor of a room. All angles are right angles, and lengths are in feet. What is the perimeter of the floor, in feet?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Push the two inner walls out to the corner. The distance around does not change.",
+    "trap": "Find the two missing side lengths before you add.",
+    "full": "The two unlabeled sides are 10 − 6 = 4 and 19 − 7 = 12. All six add to 58, the same as 2(10 + 19).",
+    "per_choice": {
+     "A": "Adds only the four numbers printed.",
+     "C": "Counts the notch twice.",
+     "D": "The area, not the perimeter."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took out the corner, then checked from the coordinates of the six corners."
+   },
+   "family": "t:act-l-shaped-room",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "42"
+    },
+    {
+     "id": "B",
+     "text": "58"
+    },
+    {
+     "id": "C",
+     "text": "72"
+    },
+    {
+     "id": "D",
+     "text": "148"
+    }
+   ],
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "A": [
+      0,
+      0
+     ],
+     "B": [
+      10,
+      0
+     ],
+     "C": [
+      10,
+      12
+     ],
+     "D": [
+      4,
+      12
+     ],
+     "E": [
+      4,
+      19
+     ],
+     "F": [
+      0,
+      19
+     ]
+    },
+    "polygons": [
+     {
+      "points": [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F"
+      ],
+      "fill": "quiet"
+     }
+    ],
+    "segments": [
+     {
+      "ends": [
+       "A",
+       "B"
+      ],
+      "label": "10"
+     },
+     {
+      "ends": [
+       "C",
+       "D"
+      ],
+      "label": "6"
+     },
+     {
+      "ends": [
+       "D",
+       "E"
+      ],
+      "label": "7"
+     },
+     {
+      "ends": [
+       "F",
+       "A"
+      ],
+      "label": "19"
+     }
+    ],
+    "marks": [
+     {
+      "point": "A",
+      "label": false
+     },
+     {
+      "point": "B",
+      "label": false
+     },
+     {
+      "point": "C",
+      "label": false
+     },
+     {
+      "point": "D",
+      "label": false
+     },
+     {
+      "point": "E",
+      "label": false
+     },
+     {
+      "point": "F",
+      "label": false
+     }
+    ]
+   },
+   "id": "act-l-shaped-room-5dcf78c9"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "measurement",
+   "skills": [
+    "split a shape into rectangles"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The figure shows the floor of a room. All angles are right angles, and lengths are in feet. What is the perimeter of the floor, in feet?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Push the two inner walls out to the corner. The distance around does not change.",
+    "trap": "Find the two missing side lengths before you add.",
+    "full": "The two unlabeled sides are 25 − 9 = 16 and 19 − 6 = 13. All six add to 88, the same as 2(25 + 19).",
+    "per_choice": {
+     "B": "Counts the notch twice.",
+     "C": "An arithmetic slip.",
+     "D": "The area, not the perimeter."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took out the corner, then checked from the coordinates of the six corners."
+   },
+   "family": "t:act-l-shaped-room",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "88"
+    },
+    {
+     "id": "B",
+     "text": "100"
+    },
+    {
+     "id": "C",
+     "text": "412"
+    },
+    {
+     "id": "D",
+     "text": "421"
+    }
+   ],
+   "figure": {
+    "kind": "geometry",
+    "points": {
+     "A": [
+      0,
+      0
+     ],
+     "B": [
+      25,
+      0
+     ],
+     "C": [
+      25,
+      13
+     ],
+     "D": [
+      16,
+      13
+     ],
+     "E": [
+      16,
+      19
+     ],
+     "F": [
+      0,
+      19
+     ]
+    },
+    "polygons": [
+     {
+      "points": [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E",
+       "F"
+      ],
+      "fill": "quiet"
+     }
+    ],
+    "segments": [
+     {
+      "ends": [
+       "A",
+       "B"
+      ],
+      "label": "25"
+     },
+     {
+      "ends": [
+       "C",
+       "D"
+      ],
+      "label": "9"
+     },
+     {
+      "ends": [
+       "D",
+       "E"
+      ],
+      "label": "6"
+     },
+     {
+      "ends": [
+       "F",
+       "A"
+      ],
+      "label": "19"
+     }
+    ],
+    "marks": [
+     {
+      "point": "A",
+      "label": false
+     },
+     {
+      "point": "B",
+      "label": false
+     },
+     {
+      "point": "C",
+      "label": false
+     },
+     {
+      "point": "D",
+      "label": false
+     },
+     {
+      "point": "E",
+      "label": false
+     },
+     {
+      "point": "F",
+      "label": false
+     }
+    ]
+   },
+   "id": "act-l-shaped-room-920c0915"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "find the whole from a percent"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If 60% of a number is 216, what is 45% of the number?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Find the number first: 216 ÷ 0.6 = 360.",
+    "trap": "The 45% is of the whole number, not of 216.",
+    "full": "The number is 360, and 45% of 360 is 162.",
+    "per_choice": {
+     "B": "An arithmetic slip of 1.",
+     "C": "Adds the difference in the percents.",
+     "D": "Doubles the answer."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled one percent to the other, then checked every whole number."
+   },
+   "family": "t:act-percent-of-what",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "162"
+    },
+    {
+     "id": "B",
+     "text": "163"
+    },
+    {
+     "id": "C",
+     "text": "201"
+    },
+    {
+     "id": "D",
+     "text": "324"
+    }
+   ],
+   "id": "act-percent-of-what-f43bc630"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "find the whole from a percent"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If 10% of a number is 32, what is 20% of the number?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Find the number first: 32 ÷ 0.1 = 320.",
+    "trap": "The 20% is of the whole number, not of 32.",
+    "full": "The number is 320, and 20% of 320 is 64.",
+    "per_choice": {
+     "A": "Sets up the ratio upside down.",
+     "B": "Adds the difference in the percents.",
+     "C": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled one percent to the other, then checked every whole number."
+   },
+   "family": "t:act-percent-of-what",
+   "variant": "10",
+   "choices": [
+    {
+     "id": "A",
+     "text": "16"
+    },
+    {
+     "id": "B",
+     "text": "42"
+    },
+    {
+     "id": "C",
+     "text": "62"
+    },
+    {
+     "id": "D",
+     "text": "64"
+    }
+   ],
+   "id": "act-percent-of-what-6ca73f01"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "find the whole from a percent"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If 75% of a number is 60, what is 50% of the number?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Find the number first: 60 ÷ 0.75 = 80.",
+    "trap": "The 50% is of the whole number, not of 60.",
+    "full": "The number is 80, and 50% of 80 is 40.",
+    "per_choice": {
+     "A": "Adds the difference in the percents.",
+     "B": "An arithmetic slip of 1.",
+     "D": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled one percent to the other, then checked every whole number."
+   },
+   "family": "t:act-percent-of-what",
+   "variant": "11",
+   "choices": [
+    {
+     "id": "A",
+     "text": "35"
+    },
+    {
+     "id": "B",
+     "text": "39"
+    },
+    {
+     "id": "C",
+     "text": "40"
+    },
+    {
+     "id": "D",
+     "text": "42"
+    }
+   ],
+   "id": "act-percent-of-what-579be949"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "average_median",
+   "skills": [
+    "the score you need for an average"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Tomas scored 80, 77, and 94 on his first 3 tests. What score does he need on the 4th test for the average of all 4 to be exactly 86?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The 4 scores must add to 4 × 86 = 344.",
+    "trap": "The new test counts once. The earlier average counts for all the earlier tests.",
+    "full": "The first 3 add to 251, so the last must be 344 − 251 = 93.",
+    "per_choice": {
+     "B": "An arithmetic slip.",
+     "C": "The average itself.",
+     "D": "The average so far."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked from the total, then checked every score from 0 to 100."
+   },
+   "family": "t:act-score-needed",
+   "variant": "12",
+   "choices": [
+    {
+     "id": "A",
+     "text": "93"
+    },
+    {
+     "id": "B",
+     "text": "90"
+    },
+    {
+     "id": "C",
+     "text": "86"
+    },
+    {
+     "id": "D",
+     "text": "84"
+    }
+   ],
+   "id": "act-score-needed-a15b7677"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "average_median",
+   "skills": [
+    "the score you need for an average"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Carla scored 86, 85, 85, and 95 on her first 4 tests. What score does she need on the 5th test for the average of all 5 to be exactly 85?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The 5 scores must add to 5 × 85 = 425.",
+    "trap": "The new test counts once. The earlier average counts for all the earlier tests.",
+    "full": "The first 4 add to 351, so the last must be 425 − 351 = 74.",
+    "per_choice": {
+     "B": "An arithmetic slip.",
+     "C": "Averages the old average with the new score, as if they counted equally.",
+     "D": "The average so far."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked from the total, then checked every score from 0 to 100."
+   },
+   "family": "t:act-score-needed",
+   "variant": "14",
+   "choices": [
+    {
+     "id": "A",
+     "text": "74"
+    },
+    {
+     "id": "B",
+     "text": "77"
+    },
+    {
+     "id": "C",
+     "text": "82"
+    },
+    {
+     "id": "D",
+     "text": "88"
+    }
+   ],
+   "id": "act-score-needed-b1aaec9b"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "average_median",
+   "skills": [
+    "the score you need for an average"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Priya scored 86, 78, 74, and 70 on her first 4 tests. What score does she need on the 5th test for the average of all 5 to be exactly 81?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The 5 scores must add to 5 × 81 = 405.",
+    "trap": "The new test counts once. The earlier average counts for all the earlier tests.",
+    "full": "The first 4 add to 308, so the last must be 405 − 308 = 97.",
+    "per_choice": {
+     "A": "An arithmetic slip.",
+     "C": "An arithmetic slip.",
+     "D": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked from the total, then checked every score from 0 to 100."
+   },
+   "family": "t:act-score-needed",
+   "variant": "24",
+   "choices": [
+    {
+     "id": "A",
+     "text": "94"
+    },
+    {
+     "id": "B",
+     "text": "97"
+    },
+    {
+     "id": "C",
+     "text": "100"
+    },
+    {
+     "id": "D",
+     "text": "102"
+    }
+   ],
+   "id": "act-score-needed-ca44d166"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "number_forms",
+   "skills": [
+    "greatest common factor in context"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A volunteer has 63 bolts and 45 washers and wants to make identical kits with nothing left over. What is the greatest number of kits that can be made?",
+   "key": "B",
+   "explanation": {
+    "key_step": "You need the greatest number that divides both 63 and 45.",
+    "trap": "A common factor is not enough. It must be the greatest one.",
+    "full": "63 = 9 × 7 and 45 = 9 × 5, and 7 and 5 share no factor. So 9 kits, each with 7 bolts and 5 washers.",
+    "per_choice": {
+     "A": "Divides both, but a larger number does too.",
+     "C": "Does not divide both numbers.",
+     "D": "The least common multiple."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the greatest common factor, then checked every smaller number."
+   },
+   "family": "t:act-largest-equal-share",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "9"
+    },
+    {
+     "id": "C",
+     "text": "11"
+    },
+    {
+     "id": "D",
+     "text": "315"
+    }
+   ],
+   "id": "act-largest-equal-share-ff37a875"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "number_forms",
+   "skills": [
+    "greatest common factor in context"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A volunteer has 20 bolts and 25 washers and wants to make identical kits with nothing left over. What is the greatest number of kits that can be made?",
+   "key": "A",
+   "explanation": {
+    "key_step": "You need the greatest number that divides both 20 and 25.",
+    "trap": "A common factor is not enough. It must be the greatest one.",
+    "full": "20 = 5 × 4 and 25 = 5 × 5, and 4 and 5 share no factor. So 5 kits, each with 4 bolts and 5 washers.",
+    "per_choice": {
+     "B": "Does not divide both numbers.",
+     "C": "The number of things in each one, not the number of kits.",
+     "D": "Uses up the bolts, but the rest does not divide evenly."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the greatest common factor, then checked every smaller number."
+   },
+   "family": "t:act-largest-equal-share",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "text": "7"
+    },
+    {
+     "id": "C",
+     "text": "9"
+    },
+    {
+     "id": "D",
+     "text": "20"
+    }
+   ],
+   "id": "act-largest-equal-share-5b717234"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "number_forms",
+   "skills": [
+    "greatest common factor in context"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A volunteer has 12 bolts and 18 washers and wants to make identical kits with nothing left over. What is the greatest number of kits that can be made?",
+   "key": "C",
+   "explanation": {
+    "key_step": "You need the greatest number that divides both 12 and 18.",
+    "trap": "A common factor is not enough. It must be the greatest one.",
+    "full": "12 = 6 × 2 and 18 = 6 × 3, and 2 and 3 share no factor. So 6 kits, each with 2 bolts and 3 washers.",
+    "per_choice": {
+     "A": "Divides both, but a larger number does too.",
+     "B": "The number of things in each one, not the number of kits.",
+     "D": "Uses up the bolts, but the rest does not divide evenly."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the greatest common factor, then checked every smaller number."
+   },
+   "family": "t:act-largest-equal-share",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "12"
+    }
+   ],
+   "id": "act-largest-equal-share-0b504e4a"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "proportions",
+   "skills": [
+    "scale on a map"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "On a trail map, $\\frac{1}{2}$ inch represents 18 miles. Two campsites are 1.5 inches apart on the map. What is the actual distance, in miles, between them?",
+   "key": "A",
+   "explanation": {
+    "key_step": "There are $\\frac{3}{2} \\div \\frac{1}{2} = 3$ steps of $\\frac{1}{2}$ inch, and each is 18 miles.",
+    "trap": "18 miles goes with $\\frac{1}{2}$ inch, not with 1 inch.",
+    "full": "$3$ × 18 = 54 miles.",
+    "per_choice": {
+     "B": "The miles in 1 inch.",
+     "C": "Treats 1 inch as 18 miles.",
+     "D": "The number of $\\frac{1}{2}$-inch steps, not the miles."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the distance, then checked every whole number of miles."
+   },
+   "family": "t:act-map-scale",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "54"
+    },
+    {
+     "id": "B",
+     "text": "36"
+    },
+    {
+     "id": "C",
+     "text": "27"
+    },
+    {
+     "id": "D",
+     "text": "3"
+    }
+   ],
+   "id": "act-map-scale-29fa4a30"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "proportions",
+   "skills": [
+    "scale on a map"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "On a trail map, $\\frac{1}{4}$ inch represents 27 miles. Two campsites are 2 inches apart on the map. What is the actual distance, in miles, between them?",
+   "key": "B",
+   "explanation": {
+    "key_step": "There are $2 \\div \\frac{1}{4} = 8$ steps of $\\frac{1}{4}$ inch, and each is 27 miles.",
+    "trap": "27 miles goes with $\\frac{1}{4}$ inch, not with 1 inch.",
+    "full": "$8$ × 27 = 216 miles.",
+    "per_choice": {
+     "A": "Counts one step too many.",
+     "C": "Treats 1 inch as 27 miles.",
+     "D": "The number of $\\frac{1}{4}$-inch steps, not the miles."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the distance, then checked every whole number of miles."
+   },
+   "family": "t:act-map-scale",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "243"
+    },
+    {
+     "id": "B",
+     "text": "216"
+    },
+    {
+     "id": "C",
+     "text": "54"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    }
+   ],
+   "id": "act-map-scale-4c1633dc"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "proportions",
+   "skills": [
+    "scale on a map"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "On a trail map, $\\frac{1}{2}$ inch represents 3 miles. Two campsites are 3 inches apart on the map. What is the actual distance, in miles, between them?",
+   "key": "C",
+   "explanation": {
+    "key_step": "There are $3 \\div \\frac{1}{2} = 6$ steps of $\\frac{1}{2}$ inch, and each is 3 miles.",
+    "trap": "3 miles goes with $\\frac{1}{2}$ inch, not with 1 inch.",
+    "full": "$6$ × 3 = 18 miles.",
+    "per_choice": {
+     "A": "Multiplies by $\\frac{1}{2}$ instead of dividing.",
+     "B": "The miles in 1 inch.",
+     "D": "Counts one step too many."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Scaled the distance, then checked every whole number of miles."
+   },
+   "family": "t:act-map-scale",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{9}{2}$"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "18"
+    },
+    {
+     "id": "D",
+     "text": "21"
+    }
+   ],
+   "id": "act-map-scale-334e27e6"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "average_median",
+   "skills": [
+    "median and range together"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The median of the 7 numbers 18, 32, 39, 26, $n$, 40, 24 is 31. What is the mean of the 7 numbers?",
+   "key": "D",
+   "explanation": {
+    "key_step": "None of the known numbers is 31, so $n$ must be the median itself: $n = 31$.",
+    "trap": "Put the numbers in order before you decide which one is in the middle.",
+    "full": "In order: 18, 24, 26, 31, 32, 39, 40. They add to 210, and 210 ÷ 7 = 30.",
+    "per_choice": {
+     "A": "The range.",
+     "B": "An arithmetic slip.",
+     "C": "Averages only the smallest and the largest."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Placed the unknown in the middle, then checked every whole number for it."
+   },
+   "family": "t:act-fill-the-gap",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "22"
+    },
+    {
+     "id": "B",
+     "text": "28"
+    },
+    {
+     "id": "C",
+     "text": "29"
+    },
+    {
+     "id": "D",
+     "text": "30"
+    }
+   ],
+   "id": "act-fill-the-gap-0c56780a"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "average_median",
+   "skills": [
+    "median and range together"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The median of the 7 numbers 51, 36, 42, 52, 21, $n$, 58 is 48. What is the mean of the 7 numbers?",
+   "key": "C",
+   "explanation": {
+    "key_step": "None of the known numbers is 48, so $n$ must be the median itself: $n = 48$.",
+    "trap": "Put the numbers in order before you decide which one is in the middle.",
+    "full": "In order: 21, 36, 42, 48, 51, 52, 58. They add to 308, and 308 ÷ 7 = 44.",
+    "per_choice": {
+     "A": "The range.",
+     "B": "An arithmetic slip.",
+     "D": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Placed the unknown in the middle, then checked every whole number for it."
+   },
+   "family": "t:act-fill-the-gap",
+   "variant": "22",
+   "choices": [
+    {
+     "id": "A",
+     "text": "37"
+    },
+    {
+     "id": "B",
+     "text": "42"
+    },
+    {
+     "id": "C",
+     "text": "44"
+    },
+    {
+     "id": "D",
+     "text": "46"
+    }
+   ],
+   "id": "act-fill-the-gap-444a233f"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "average_median",
+   "skills": [
+    "median and range together"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The median of the 7 numbers 16, $n$, 48, 45, 33, 41, 30 is 39. What is the mean of the 7 numbers?",
+   "key": "D",
+   "explanation": {
+    "key_step": "None of the known numbers is 39, so $n$ must be the median itself: $n = 39$.",
+    "trap": "Put the numbers in order before you decide which one is in the middle.",
+    "full": "In order: 16, 30, 33, 39, 41, 45, 48. They add to 252, and 252 ÷ 7 = 36.",
+    "per_choice": {
+     "A": "Averages only the smallest and the largest.",
+     "B": "An arithmetic slip.",
+     "C": "An arithmetic slip of 1."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Placed the unknown in the middle, then checked every whole number for it."
+   },
+   "family": "t:act-fill-the-gap",
+   "variant": "25",
+   "choices": [
+    {
+     "id": "A",
+     "text": "32"
+    },
+    {
+     "id": "B",
+     "text": "34"
+    },
+    {
+     "id": "C",
+     "text": "35"
+    },
+    {
+     "id": "D",
+     "text": "36"
+    }
+   ],
+   "id": "act-fill-the-gap-eb625c92"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "two parts of a trip at different speeds"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Tomas drove 90 miles from home to a lake at an average speed of 30 miles per hour and returned along the same route at an average speed of 45 miles per hour. What was his average speed, in miles per hour, for the whole trip?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Average speed is the total distance divided by the total time.",
+    "trap": "The average of the two speeds is right only when the two times are equal.",
+    "full": "The two times, in hours, are 3 and 2, which add to 5. Then 180 ÷ 5 = 36.",
+    "per_choice": {
+     "A": "Subtracts the two speeds.",
+     "B": "Uses the distance one way with the time for both ways.",
+     "C": "This is the lower of the two speeds."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the total time, then tried every whole number speed."
+   },
+   "family": "t:act-whole-trip-speed",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "15"
+    },
+    {
+     "id": "B",
+     "text": "18"
+    },
+    {
+     "id": "C",
+     "text": "30"
+    },
+    {
+     "id": "D",
+     "text": "36"
+    }
+   ],
+   "id": "act-whole-trip-speed-ee24f9c4"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "two parts of a trip at different speeds"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Dev drove 150 miles from home to a lake at an average speed of 60 miles per hour and returned along the same route at an average speed of 40 miles per hour. What was his average speed, in miles per hour, for the whole trip?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Average speed is the total distance divided by the total time.",
+    "trap": "The average of the two speeds is right only when the two times are equal.",
+    "full": "The two times, in hours, are 2.5 and 3.75, which add to 6.25. Then 300 ÷ 6.25 = 48.",
+    "per_choice": {
+     "A": "Uses the distance one way with the time for both ways.",
+     "C": "Averages the two speeds. More time is spent at the lower speed, so it counts for more.",
+     "D": "This is the higher of the two speeds."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the total time, then tried every whole number speed."
+   },
+   "family": "t:act-whole-trip-speed",
+   "variant": "24",
+   "choices": [
+    {
+     "id": "A",
+     "text": "24"
+    },
+    {
+     "id": "B",
+     "text": "48"
+    },
+    {
+     "id": "C",
+     "text": "50"
+    },
+    {
+     "id": "D",
+     "text": "60"
+    }
+   ],
+   "id": "act-whole-trip-speed-b2746ce2"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "two parts of a trip at different speeds"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Kofi drove 90 miles from home to a lake at an average speed of 30 miles per hour and returned along the same route at an average speed of 60 miles per hour. What was his average speed, in miles per hour, for the whole trip?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Average speed is the total distance divided by the total time.",
+    "trap": "The average of the two speeds is right only when the two times are equal.",
+    "full": "The two times, in hours, are 3 and 1.5, which add to 4.5. Then 180 ÷ 4.5 = 40.",
+    "per_choice": {
+     "A": "Uses the distance one way with the time for both ways.",
+     "B": "This is the lower of the two speeds.",
+     "D": "Averages the two speeds. More time is spent at the lower speed, so it counts for more."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the total time, then tried every whole number speed."
+   },
+   "family": "t:act-whole-trip-speed",
+   "variant": "39",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20"
+    },
+    {
+     "id": "B",
+     "text": "30"
+    },
+    {
+     "id": "C",
+     "text": "40"
+    },
+    {
+     "id": "D",
+     "text": "45"
+    }
+   ],
+   "id": "act-whole-trip-speed-4761baa9"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "proportions",
+   "skills": [
+    "split a total in a given ratio"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Three partners share a profit of \\$300 in the ratio 3:5:7. How many dollars does the partner with the least share receive?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The ratio has 3 + 5 + 7 = 15 equal parts.",
+    "trap": "Divide by the total number of parts, not by 3.",
+    "full": "300 ÷ 15 = 20 for each part, and 3 × 20 = 60.",
+    "per_choice": {
+     "A": "This is the size of one part of the ratio.",
+     "C": "This is the middle share.",
+     "D": "This is the greatest share."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found one part, then searched for the size that gives the total."
+   },
+   "family": "t:act-share-in-a-ratio",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20"
+    },
+    {
+     "id": "B",
+     "text": "60"
+    },
+    {
+     "id": "C",
+     "text": "100"
+    },
+    {
+     "id": "D",
+     "text": "140"
+    }
+   ],
+   "id": "act-share-in-a-ratio-bbf10771"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "proportions",
+   "skills": [
+    "split a total in a given ratio"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A rope 204 inches long is cut into 3 pieces with lengths in the ratio 4:6:7. How many inches long is the shortest piece?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The ratio has 4 + 6 + 7 = 17 equal parts.",
+    "trap": "Divide by the total number of parts, not by 3.",
+    "full": "204 ÷ 17 = 12 for each part, and 4 × 12 = 48.",
+    "per_choice": {
+     "A": "This is the greatest share.",
+     "B": "Splits the total into 3 equal shares.",
+     "C": "Divides the total by 4 instead of by all the parts."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found one part, then searched for the size that gives the total."
+   },
+   "family": "t:act-share-in-a-ratio",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "84"
+    },
+    {
+     "id": "B",
+     "text": "68"
+    },
+    {
+     "id": "C",
+     "text": "51"
+    },
+    {
+     "id": "D",
+     "text": "48"
+    }
+   ],
+   "id": "act-share-in-a-ratio-0734e5fd"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "proportions",
+   "skills": [
+    "split a total in a given ratio"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Three partners share a profit of \\$231 in the ratio 8:7:6. How many dollars does the partner with the least share receive?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The ratio has 8 + 7 + 6 = 21 equal parts.",
+    "trap": "Divide by the total number of parts, not by 3.",
+    "full": "231 ÷ 21 = 11 for each part, and 6 × 11 = 66.",
+    "per_choice": {
+     "A": "This is the greatest share.",
+     "B": "This is the middle share.",
+     "D": "This is the size of one part of the ratio."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found one part, then searched for the size that gives the total."
+   },
+   "family": "t:act-share-in-a-ratio",
+   "variant": "17",
+   "choices": [
+    {
+     "id": "A",
+     "text": "88"
+    },
+    {
+     "id": "B",
+     "text": "77"
+    },
+    {
+     "id": "C",
+     "text": "66"
+    },
+    {
+     "id": "D",
+     "text": "11"
+    }
+   ],
+   "id": "act-share-in-a-ratio-05785601"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "proportions",
+   "skills": [
+    "a ratio with two different units"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The directions on a bottle of plant food say to mix it with water in a ratio of 5 parts plant food to 32 parts water. How many **cups** of plant food should be mixed with 6 gallons of water? (Note: 4 cups = 1 quart, and 4 quarts = 1 gallon.)",
+   "key": "D",
+   "explanation": {
+    "key_step": "Change the water to cups first: 6 × 16 = 96 cups.",
+    "trap": "The answer is in cups, and the water is given in gallons.",
+    "full": "$\\frac{5}{32} \\times 96 = 15$ cups.",
+    "per_choice": {
+     "A": "Leaves out the first number of the ratio.",
+     "B": "Uses 4 cups to a gallon. There are 4 cups in a quart and 16 in a gallon.",
+     "C": "Uses 8 cups to a gallon."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Changed the units and scaled, then tried every quarter cup."
+   },
+   "family": "t:act-mixing-with-units",
+   "variant": "15",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "3.75"
+    },
+    {
+     "id": "C",
+     "text": "7.5"
+    },
+    {
+     "id": "D",
+     "text": "15"
+    }
+   ],
+   "id": "act-mixing-with-units-d968e6ed"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "proportions",
+   "skills": [
+    "a ratio with two different units"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The directions on a bottle of floor cleaner say to mix it with water in a ratio of 3 parts floor cleaner to 32 parts water. How many **cups** of floor cleaner should be mixed with 6 gallons of water? (Note: 4 cups = 1 quart, and 4 quarts = 1 gallon.)",
+   "key": "B",
+   "explanation": {
+    "key_step": "Change the water to cups first: 6 × 16 = 96 cups.",
+    "trap": "The answer is in cups, and the water is given in gallons.",
+    "full": "$\\frac{3}{32} \\times 96 = 9$ cups.",
+    "per_choice": {
+     "A": "This is the number of cups of water.",
+     "C": "Uses 8 cups to a gallon.",
+     "D": "Uses 4 cups to a gallon. There are 4 cups in a quart and 16 in a gallon."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Changed the units and scaled, then tried every quarter cup."
+   },
+   "family": "t:act-mixing-with-units",
+   "variant": "53",
+   "choices": [
+    {
+     "id": "A",
+     "text": "96"
+    },
+    {
+     "id": "B",
+     "text": "9"
+    },
+    {
+     "id": "C",
+     "text": "4.5"
+    },
+    {
+     "id": "D",
+     "text": "2.25"
+    }
+   ],
+   "id": "act-mixing-with-units-124c2ac0"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "proportions",
+   "skills": [
+    "a ratio with two different units"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The directions on a bottle of lemon concentrate say to mix it with water in a ratio of 1 part lemon concentrate to 24 parts water. How many **cups** of lemon concentrate should be mixed with 6 gallons of water? (Note: 4 cups = 1 quart, and 4 quarts = 1 gallon.)",
+   "key": "C",
+   "explanation": {
+    "key_step": "Change the water to cups first: 6 × 16 = 96 cups.",
+    "trap": "The answer is in cups, and the water is given in gallons.",
+    "full": "$\\frac{1}{24} \\times 96 = 4$ cups.",
+    "per_choice": {
+     "A": "Uses 4 cups to a gallon. There are 4 cups in a quart and 16 in a gallon.",
+     "B": "Uses 8 cups to a gallon.",
+     "D": "This is the number of cups of water."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Changed the units and scaled, then tried every quarter cup."
+   },
+   "family": "t:act-mixing-with-units",
+   "variant": "86",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "96"
+    }
+   ],
+   "id": "act-mixing-with-units-d561a72a"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "average_median",
+   "skills": [
+    "how one new value moves an average"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The average of 6 quiz scores is 65. After one more quiz, the average of all 7 scores is 68. What was the score on the last quiz?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Work with totals: 6 × 65 = 390 before, and 7 × 68 = 476 after.",
+    "trap": "An average is not a value you can average again. Use totals.",
+    "full": "476 − 390 = 86.",
+    "per_choice": {
+     "B": "Moves the average by 1 for each of the 6 earlier values, but the change is 3.",
+     "C": "This would leave the average the same.",
+     "D": "This is the total change, not the new value."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted the totals, then tried every whole number."
+   },
+   "family": "t:act-average-after-a-change",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "86"
+    },
+    {
+     "id": "B",
+     "text": "74"
+    },
+    {
+     "id": "C",
+     "text": "65"
+    },
+    {
+     "id": "D",
+     "text": "18"
+    }
+   ],
+   "id": "act-average-after-a-change-2942f374"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "average_median",
+   "skills": [
+    "how one new value moves an average"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The average of 5 quiz scores is 69. After one more quiz, the average of all 6 scores is 72. What was the score on the last quiz?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Work with totals: 5 × 69 = 345 before, and 6 × 72 = 432 after.",
+    "trap": "An average is not a value you can average again. Use totals.",
+    "full": "432 − 345 = 87.",
+    "per_choice": {
+     "A": "This would leave the average the same.",
+     "B": "A new value equal to the new average would not be enough to move it that far.",
+     "C": "Moves the average by 1 for each of the 5 earlier values, but the change is 3."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted the totals, then tried every whole number."
+   },
+   "family": "t:act-average-after-a-change",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "69"
+    },
+    {
+     "id": "B",
+     "text": "72"
+    },
+    {
+     "id": "C",
+     "text": "77"
+    },
+    {
+     "id": "D",
+     "text": "87"
+    }
+   ],
+   "id": "act-average-after-a-change-842206d0"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "average_median",
+   "skills": [
+    "how one new value moves an average"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The average of 9 quiz scores is 60. After one more quiz, the average of all 10 scores is 62. What was the score on the last quiz?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Work with totals: 9 × 60 = 540 before, and 10 × 62 = 620 after.",
+    "trap": "An average is not a value you can average again. Use totals.",
+    "full": "620 − 540 = 80.",
+    "per_choice": {
+     "A": "A new value equal to the new average would not be enough to move it that far.",
+     "B": "Moves the average by 1 for each of the 9 earlier values, but the change is 2.",
+     "D": "Counts one value too many."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted the totals, then tried every whole number."
+   },
+   "family": "t:act-average-after-a-change",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "62"
+    },
+    {
+     "id": "B",
+     "text": "71"
+    },
+    {
+     "id": "C",
+     "text": "80"
+    },
+    {
+     "id": "D",
+     "text": "82"
+    }
+   ],
+   "id": "act-average-after-a-change-24644145"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "measurement",
+   "skills": [
+    "area, then cost, with leftover"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A rectangular floor is 18 feet long and 15 feet wide. It will be covered with square tiles that are 6 inches on each side, with no gaps or overlaps. How many tiles are needed?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Count the tiles along each side: 216 ÷ 6 = 36 and 180 ÷ 6 = 30.",
+    "trap": "Use the same unit for the floor and the tiles. A foot is 12 inches.",
+    "full": "36 × 30 = 1,080.",
+    "per_choice": {
+     "B": "Converts only one of the two dimensions of a tile.",
+     "C": "Finds the tiles needed around the edge.",
+     "D": "Divides square feet by inches."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted rows and columns, then divided the areas in square inches."
+   },
+   "family": "t:act-tiles-for-a-floor",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1,080"
+    },
+    {
+     "id": "B",
+     "text": "540"
+    },
+    {
+     "id": "C",
+     "text": "132"
+    },
+    {
+     "id": "D",
+     "text": "45"
+    }
+   ],
+   "id": "act-tiles-for-a-floor-c81d9924"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "measurement",
+   "skills": [
+    "area, then cost, with leftover"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A rectangular floor is 18 feet long and 14 feet wide. It will be covered with square tiles that are 6 inches on each side, with no gaps or overlaps. How many tiles are needed?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Count the tiles along each side: 216 ÷ 6 = 36 and 168 ÷ 6 = 28.",
+    "trap": "Use the same unit for the floor and the tiles. A foot is 12 inches.",
+    "full": "36 × 28 = 1,008.",
+    "per_choice": {
+     "A": "Divides by 6 once. Each tile covers 6 × 6 square inches.",
+     "C": "Converts only one of the two dimensions of a tile.",
+     "D": "Finds the tiles needed around the edge."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted rows and columns, then divided the areas in square inches."
+   },
+   "family": "t:act-tiles-for-a-floor",
+   "variant": "14",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6,048"
+    },
+    {
+     "id": "B",
+     "text": "1,008"
+    },
+    {
+     "id": "C",
+     "text": "504"
+    },
+    {
+     "id": "D",
+     "text": "128"
+    }
+   ],
+   "id": "act-tiles-for-a-floor-da559d1f"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "measurement",
+   "skills": [
+    "area, then cost, with leftover"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A rectangular floor is 16 feet long and 6 feet wide. It will be covered with square tiles that are 6 inches on each side, with no gaps or overlaps. How many tiles are needed?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Count the tiles along each side: 192 ÷ 6 = 32 and 72 ÷ 6 = 12.",
+    "trap": "Use the same unit for the floor and the tiles. A foot is 12 inches.",
+    "full": "32 × 12 = 384.",
+    "per_choice": {
+     "A": "Divides square feet by inches.",
+     "B": "This is the area in square feet, as if each tile covered 1 square foot.",
+     "D": "Divides by 6 once. Each tile covers 6 × 6 square inches."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted rows and columns, then divided the areas in square inches."
+   },
+   "family": "t:act-tiles-for-a-floor",
+   "variant": "17",
+   "choices": [
+    {
+     "id": "A",
+     "text": "16"
+    },
+    {
+     "id": "B",
+     "text": "96"
+    },
+    {
+     "id": "C",
+     "text": "384"
+    },
+    {
+     "id": "D",
+     "text": "2,304"
+    }
+   ],
+   "id": "act-tiles-for-a-floor-05f89f5e"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "measurement",
+   "skills": [
+    "a rise in water level shows a volume"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A fish tank is a right rectangular prism with a base that is 16 inches long and 12 inches wide. The water in the tank is 20 inches deep. When 12 identical stones are placed in the tank, all of them under water, the water level rises 3 inches. What is the volume, in cubic inches, of 1 stone?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The stones push up a layer of water that is 16 by 12 by 3, in inches.",
+    "trap": "The depth of the water does not matter. Only the rise does.",
+    "full": "16 × 12 × 3 = 576 cubic inches for all 12 stones, and 576 ÷ 12 = 48.",
+    "per_choice": {
+     "B": "Uses the depth of the water instead of the rise.",
+     "C": "Uses the new depth of the water.",
+     "D": "Multiplies by 12 instead of dividing."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the volume of the layer, then shared it."
+   },
+   "family": "t:act-water-level-rises",
+   "variant": "21",
+   "choices": [
+    {
+     "id": "A",
+     "text": "48"
+    },
+    {
+     "id": "B",
+     "text": "320"
+    },
+    {
+     "id": "C",
+     "text": "368"
+    },
+    {
+     "id": "D",
+     "text": "6,912"
+    }
+   ],
+   "id": "act-water-level-rises-0162188b"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "measurement",
+   "skills": [
+    "a rise in water level shows a volume"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A fish tank is a right rectangular prism with a base that is 13 inches long and 8 inches wide. The water in the tank is 11 inches deep. When 8 identical stones are placed in the tank, all of them under water, the water level rises 2 inches. What is the volume, in cubic inches, of 1 stone?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The stones push up a layer of water that is 13 by 8 by 2, in inches.",
+    "trap": "The depth of the water does not matter. Only the rise does.",
+    "full": "13 × 8 × 2 = 208 cubic inches for all 8 stones, and 208 ÷ 8 = 26.",
+    "per_choice": {
+     "A": "Multiplies by 8 instead of dividing.",
+     "B": "Uses the new depth of the water.",
+     "C": "Uses the depth of the water instead of the rise."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the volume of the layer, then shared it."
+   },
+   "family": "t:act-water-level-rises",
+   "variant": "69",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1,664"
+    },
+    {
+     "id": "B",
+     "text": "169"
+    },
+    {
+     "id": "C",
+     "text": "143"
+    },
+    {
+     "id": "D",
+     "text": "26"
+    }
+   ],
+   "id": "act-water-level-rises-11966242"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "measurement",
+   "skills": [
+    "a rise in water level shows a volume"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A fish tank is a right rectangular prism with a base that is 26 inches long and 18 inches wide. The water in the tank is 18 inches deep. When 6 identical stones are placed in the tank, all of them under water, the water level rises 2 inches. What is the volume, in cubic inches, of 1 stone?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The stones push up a layer of water that is 26 by 18 by 2, in inches.",
+    "trap": "The depth of the water does not matter. Only the rise does.",
+    "full": "26 × 18 × 2 = 936 cubic inches for all 6 stones, and 936 ÷ 6 = 156.",
+    "per_choice": {
+     "A": "Uses the area of the base without the rise.",
+     "C": "Uses the new depth of the water.",
+     "D": "Multiplies by 6 instead of dividing."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the volume of the layer, then shared it."
+   },
+   "family": "t:act-water-level-rises",
+   "variant": "191",
+   "choices": [
+    {
+     "id": "A",
+     "text": "78"
+    },
+    {
+     "id": "B",
+     "text": "156"
+    },
+    {
+     "id": "C",
+     "text": "1,560"
+    },
+    {
+     "id": "D",
+     "text": "5,616"
+    }
+   ],
+   "id": "act-water-level-rises-423287b7"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "measurement",
+   "skills": [
+    "work back from cost to a dimension"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A rectangular garden is 3 times as long as it is wide. A fence around the whole garden costs \\$8 per foot, and the total cost of the fence is \\$1,856. What is the area, in square feet, of the garden?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The fence is \\$1,856 ÷ \\$8 = 232 feet long.",
+    "trap": "The perimeter has two lengths and two widths, which is 8 widths.",
+    "full": "232 ÷ 8 = 29 feet wide, so the garden is 87 feet long. Its area is 29 × 87 = 2,523.",
+    "per_choice": {
+     "A": "This is the perimeter, in feet.",
+     "B": "Uses the width for both sides.",
+     "D": "Finds the area of a square with this perimeter."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked back step by step, then tried every whole number width."
+   },
+   "family": "t:act-fence-from-a-budget",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "232"
+    },
+    {
+     "id": "B",
+     "text": "841"
+    },
+    {
+     "id": "C",
+     "text": "2,523"
+    },
+    {
+     "id": "D",
+     "text": "3,364"
+    }
+   ],
+   "id": "act-fence-from-a-budget-6908cc35"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "measurement",
+   "skills": [
+    "work back from cost to a dimension"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A rectangular garden is 3 times as long as it is wide. A fence around the whole garden costs \\$6 per foot, and the total cost of the fence is \\$576. What is the area, in square feet, of the garden?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The fence is \\$576 ÷ \\$6 = 96 feet long.",
+    "trap": "The perimeter has two lengths and two widths, which is 8 widths.",
+    "full": "96 ÷ 8 = 12 feet wide, so the garden is 36 feet long. Its area is 12 × 36 = 432.",
+    "per_choice": {
+     "A": "This is the length, in feet.",
+     "B": "This is the perimeter, in feet.",
+     "C": "Uses the width for both sides."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked back step by step, then tried every whole number width."
+   },
+   "family": "t:act-fence-from-a-budget",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "36"
+    },
+    {
+     "id": "B",
+     "text": "96"
+    },
+    {
+     "id": "C",
+     "text": "144"
+    },
+    {
+     "id": "D",
+     "text": "432"
+    }
+   ],
+   "id": "act-fence-from-a-budget-5f6171ef"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "measurement",
+   "skills": [
+    "work back from cost to a dimension"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A rectangular garden is 3 times as long as it is wide. A fence around the whole garden costs \\$8 per foot, and the total cost of the fence is \\$1,728. What is the area, in square feet, of the garden?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The fence is \\$1,728 ÷ \\$8 = 216 feet long.",
+    "trap": "The perimeter has two lengths and two widths, which is 8 widths.",
+    "full": "216 ÷ 8 = 27 feet wide, so the garden is 81 feet long. Its area is 27 × 81 = 2,187.",
+    "per_choice": {
+     "A": "This is the length, in feet.",
+     "C": "Finds the area of a square with this perimeter.",
+     "D": "Uses the length for both sides."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked back step by step, then tried every whole number width."
+   },
+   "family": "t:act-fence-from-a-budget",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "81"
+    },
+    {
+     "id": "B",
+     "text": "2,187"
+    },
+    {
+     "id": "C",
+     "text": "2,916"
+    },
+    {
+     "id": "D",
+     "text": "6,561"
+    }
+   ],
+   "id": "act-fence-from-a-budget-e263e3ce"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "number_forms",
+   "skills": [
+    "count whole numbers between two fractions"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many integers are between $-\\frac{57}{4}$ and $\\frac{89}{5}$ on the real number line?",
+   "key": "A",
+   "explanation": {
+    "key_step": "$-\\frac{57}{4}$ is between $-15$ and $-14$, and $\\frac{89}{5}$ is between 17 and 18.",
+    "trap": "Zero is an integer too.",
+    "full": "There are 14 negative integers, 0, and 17 positive integers: 14 + 1 + 17 = 32.",
+    "per_choice": {
+     "B": "Leaves out 0.",
+     "C": "Counts only the positive integers.",
+     "D": "Subtracts the two counts instead of adding them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted the two sides and 0, then checked each integer."
+   },
+   "family": "t:act-integers-between",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "32"
+    },
+    {
+     "id": "B",
+     "text": "31"
+    },
+    {
+     "id": "C",
+     "text": "17"
+    },
+    {
+     "id": "D",
+     "text": "3"
+    }
+   ],
+   "id": "act-integers-between-2a6c9143"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "number_forms",
+   "skills": [
+    "count whole numbers between two fractions"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many integers are between $-\\frac{37}{6}$ and $\\frac{88}{5}$ on the real number line?",
+   "key": "B",
+   "explanation": {
+    "key_step": "$-\\frac{37}{6}$ is between $-7$ and $-6$, and $\\frac{88}{5}$ is between 17 and 18.",
+    "trap": "Zero is an integer too.",
+    "full": "There are 6 negative integers, 0, and 17 positive integers: 6 + 1 + 17 = 24.",
+    "per_choice": {
+     "A": "Leaves out 0.",
+     "C": "Rounds one of the ends away from 0, which counts an integer outside the interval.",
+     "D": "Rounds both ends away from 0, which counts two integers outside the interval."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted the two sides and 0, then checked each integer."
+   },
+   "family": "t:act-integers-between",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "23"
+    },
+    {
+     "id": "B",
+     "text": "24"
+    },
+    {
+     "id": "C",
+     "text": "25"
+    },
+    {
+     "id": "D",
+     "text": "26"
+    }
+   ],
+   "id": "act-integers-between-39ac0de7"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "number_forms",
+   "skills": [
+    "count whole numbers between two fractions"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many integers are between $-\\frac{23}{6}$ and $\\frac{43}{2}$ on the real number line?",
+   "key": "C",
+   "explanation": {
+    "key_step": "$-\\frac{23}{6}$ is between $-4$ and $-3$, and $\\frac{43}{2}$ is between 21 and 22.",
+    "trap": "Zero is an integer too.",
+    "full": "There are 3 negative integers, 0, and 21 positive integers: 3 + 1 + 21 = 25.",
+    "per_choice": {
+     "A": "Subtracts the two counts instead of adding them.",
+     "B": "Leaves out 0.",
+     "D": "Rounds both ends away from 0, which counts two integers outside the interval."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted the two sides and 0, then checked each integer."
+   },
+   "family": "t:act-integers-between",
+   "variant": "26",
+   "choices": [
+    {
+     "id": "A",
+     "text": "18"
+    },
+    {
+     "id": "B",
+     "text": "24"
+    },
+    {
+     "id": "C",
+     "text": "25"
+    },
+    {
+     "id": "D",
+     "text": "27"
+    }
+   ],
+   "id": "act-integers-between-465cf9bd"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "number_forms",
+   "skills": [
+    "least common multiple in context"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "One lighthouse flashes every 8 seconds, and another flashes every 14 seconds. They have just flashed at the same time. In how many seconds will they next flash at the same time?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Find the least number that is a multiple of both 8 and 14.",
+    "trap": "Multiplying the two numbers gives a common multiple, but not always the least one.",
+    "full": "$8 \\times 14 \\div 2 = 56$, because 2 is the greatest common factor.",
+    "per_choice": {
+     "B": "Adds the two times.",
+     "C": "Subtracts the two times.",
+     "D": "This is the greatest common factor."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the greatest common factor, then counted up to the first match."
+   },
+   "family": "t:act-both-at-once",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "56"
+    },
+    {
+     "id": "B",
+     "text": "22"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "2"
+    }
+   ],
+   "id": "act-both-at-once-5bb6813d"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "number_forms",
+   "skills": [
+    "least common multiple in context"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "One bus leaves a station every 6 minutes, and another bus leaves the same station every 9 minutes. Both have just left at the same time. In how many minutes will they next leave at the same time?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Find the least number that is a multiple of both 6 and 9.",
+    "trap": "Multiplying the two numbers gives a common multiple, but not always the least one.",
+    "full": "$6 \\times 9 \\div 3 = 18$, because 3 is the greatest common factor.",
+    "per_choice": {
+     "A": "This is the greatest common factor.",
+     "B": "Only one of the two happens then.",
+     "C": "Adds the two times."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the greatest common factor, then counted up to the first match."
+   },
+   "family": "t:act-both-at-once",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "9"
+    },
+    {
+     "id": "C",
+     "text": "15"
+    },
+    {
+     "id": "D",
+     "text": "18"
+    }
+   ],
+   "id": "act-both-at-once-6e2dd5d8"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "number_forms",
+   "skills": [
+    "least common multiple in context"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "One bus leaves a station every 24 minutes, and another bus leaves the same station every 20 minutes. Both have just left at the same time. In how many minutes will they next leave at the same time?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Find the least number that is a multiple of both 24 and 20.",
+    "trap": "Multiplying the two numbers gives a common multiple, but not always the least one.",
+    "full": "$24 \\times 20 \\div 4 = 120$, because 4 is the greatest common factor.",
+    "per_choice": {
+     "A": "Only one of the two happens then.",
+     "C": "This is the second time that both happen.",
+     "D": "This is a time when both happen, but not the first one."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the greatest common factor, then counted up to the first match."
+   },
+   "family": "t:act-both-at-once",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "24"
+    },
+    {
+     "id": "B",
+     "text": "120"
+    },
+    {
+     "id": "C",
+     "text": "240"
+    },
+    {
+     "id": "D",
+     "text": "480"
+    }
+   ],
+   "id": "act-both-at-once-c80b42e7"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "number_forms",
+   "skills": [
+    "find the whole from the part that is left"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A garden has only 3 kinds of flowers. Of the flowers, $\\frac{2}{5}$ are roses, $\\frac{1}{4}$ are tulips, and the other 28 are daisies. How many flowers are there in all?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The last kind is $1 - \\frac{2}{5} - \\frac{1}{4} = \\frac{7}{20}$ of the whole.",
+    "trap": "The 28 is a fraction of the whole. The whole is not 28.",
+    "full": "$\\frac{7}{20}$ of the total is 28, so the total is $28 \\div \\frac{7}{20} = 80$.",
+    "per_choice": {
+     "A": "This is the number of tulips.",
+     "B": "This is the number of roses.",
+     "C": "Leaves out the 28."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided by the share that is left, then tried every whole number."
+   },
+   "family": "t:act-what-is-left-over",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20"
+    },
+    {
+     "id": "B",
+     "text": "32"
+    },
+    {
+     "id": "C",
+     "text": "52"
+    },
+    {
+     "id": "D",
+     "text": "80"
+    }
+   ],
+   "id": "act-what-is-left-over-376a3473"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "number_forms",
+   "skills": [
+    "find the whole from the part that is left"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A shelf holds only 3 kinds of books. Of the books, $\\frac{1}{3}$ are novels, $\\frac{1}{5}$ are poetry, and the other 21 are histories. How many books are there in all?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The last kind is $1 - \\frac{1}{3} - \\frac{1}{5} = \\frac{7}{15}$ of the whole.",
+    "trap": "The 21 is a fraction of the whole. The whole is not 21.",
+    "full": "$\\frac{7}{15}$ of the total is 21, so the total is $21 \\div \\frac{7}{15} = 45$.",
+    "per_choice": {
+     "B": "Leaves out the 21.",
+     "C": "This is the number of novels.",
+     "D": "This is the number of poetry."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided by the share that is left, then tried every whole number."
+   },
+   "family": "t:act-what-is-left-over",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "45"
+    },
+    {
+     "id": "B",
+     "text": "24"
+    },
+    {
+     "id": "C",
+     "text": "15"
+    },
+    {
+     "id": "D",
+     "text": "9"
+    }
+   ],
+   "id": "act-what-is-left-over-92a71459"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "number_forms",
+   "skills": [
+    "find the whole from the part that is left"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A baker sold only 3 kinds of bread. Of the loaves, $\\frac{2}{5}$ were rye, $\\frac{1}{4}$ were wheat, and the other 70 were corn. How many loaves did the baker sell in all?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The last kind is $1 - \\frac{2}{5} - \\frac{1}{4} = \\frac{7}{20}$ of the whole.",
+    "trap": "The 70 is a fraction of the whole. The whole is not 70.",
+    "full": "$\\frac{7}{20}$ of the total is 70, so the total is $70 \\div \\frac{7}{20} = 200$.",
+    "per_choice": {
+     "A": "This is the number of wheat.",
+     "B": "Leaves out the 70.",
+     "D": "Adds the denominators."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided by the share that is left, then tried every whole number."
+   },
+   "family": "t:act-what-is-left-over",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "50"
+    },
+    {
+     "id": "B",
+     "text": "130"
+    },
+    {
+     "id": "C",
+     "text": "200"
+    },
+    {
+     "id": "D",
+     "text": "630"
+    }
+   ],
+   "id": "act-what-is-left-over-3042454b"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "percent of a percent"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The number $x$ is 40% greater than $y$, and $y$ is 30% less than $z$, where $z$ is positive. The number $x$ is what percent of $z$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Let $z = 100$. Then $y = 70$.",
+    "trap": "The 40% is of $y$, which is smaller than $z$.",
+    "full": "$x = 1.4 \\times 70 = 98$ when $z = 100$, so $x$ is 98% of $z$.",
+    "per_choice": {
+     "B": "Adds and subtracts percents of different numbers.",
+     "C": "$x$ as a percent of $y$.",
+     "D": "Takes both as a rise."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used z = 100, then z = 200."
+   },
+   "family": "t:act-percent-chain",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "98%"
+    },
+    {
+     "id": "B",
+     "text": "110%"
+    },
+    {
+     "id": "C",
+     "text": "140%"
+    },
+    {
+     "id": "D",
+     "text": "182%"
+    }
+   ],
+   "id": "act-percent-chain-fde13a51"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "percent of a percent"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The number $x$ is 50% greater than $y$, and $y$ is 20% less than $z$, where $z$ is positive. The number $x$ is what percent of $z$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Let $z = 100$. Then $y = 80$.",
+    "trap": "The 50% is of $y$, which is smaller than $z$.",
+    "full": "$x = 1.5 \\times 80 = 120$ when $z = 100$, so $x$ is 120% of $z$.",
+    "per_choice": {
+     "A": "The change, not the percent of $z$.",
+     "B": "Turns the rise into a fall and the fall into a rise.",
+     "C": "$y$ as a percent of $z$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used z = 100, then z = 200."
+   },
+   "family": "t:act-percent-chain",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20%"
+    },
+    {
+     "id": "B",
+     "text": "60%"
+    },
+    {
+     "id": "C",
+     "text": "80%"
+    },
+    {
+     "id": "D",
+     "text": "120%"
+    }
+   ],
+   "id": "act-percent-chain-d4ad8b43"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "percent of a percent"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The number $x$ is 40% greater than $y$, and $y$ is 10% less than $z$, where $z$ is positive. The number $x$ is what percent of $z$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Let $z = 100$. Then $y = 90$.",
+    "trap": "The 40% is of $y$, which is smaller than $z$.",
+    "full": "$x = 1.4 \\times 90 = 126$ when $z = 100$, so $x$ is 126% of $z$.",
+    "per_choice": {
+     "A": "Multiplies the two percents.",
+     "B": "The change, not the percent of $z$.",
+     "D": "Adds and subtracts percents of different numbers."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used z = 100, then z = 200."
+   },
+   "family": "t:act-percent-chain",
+   "variant": "9",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4%"
+    },
+    {
+     "id": "B",
+     "text": "26%"
+    },
+    {
+     "id": "C",
+     "text": "126%"
+    },
+    {
+     "id": "D",
+     "text": "130%"
+    }
+   ],
+   "id": "act-percent-chain-c63776a0"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "proportions",
+   "skills": [
+    "square units convert twice"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A roll of fabric covers 8 square decimeters. How many square centimeters does it cover? (There are 10 centimeters in 1 decimeter.)",
+   "key": "C",
+   "explanation": {
+    "key_step": "One square decimeter is $10 \\times 10 = 100$ square centimeters.",
+    "trap": "Both sides of the square convert, so the number is squared.",
+    "full": "$8 \\times 100 = 800$.",
+    "per_choice": {
+     "A": "One square unit, not all of them.",
+     "B": "Doubles in place of squaring.",
+     "D": "Converts three times."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Squared the conversion, then converted a strip one side at a time."
+   },
+   "family": "t:act-square-units",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "100"
+    },
+    {
+     "id": "B",
+     "text": "160"
+    },
+    {
+     "id": "C",
+     "text": "800"
+    },
+    {
+     "id": "D",
+     "text": "8,000"
+    }
+   ],
+   "id": "act-square-units-e02eb0c1"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "proportions",
+   "skills": [
+    "square units convert twice"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A roll of tile covers 13 square feet. How many square inches does it cover? (There are 12 inches in 1 foot.)",
+   "key": "D",
+   "explanation": {
+    "key_step": "One square foot is $12 \\times 12 = 144$ square inches.",
+    "trap": "Both sides of the square convert, so the number is squared.",
+    "full": "$13 \\times 144 = 1872$.",
+    "per_choice": {
+     "A": "One square unit, not all of them.",
+     "B": "Converts once. A square unit has two sides to convert.",
+     "C": "Doubles in place of squaring."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Squared the conversion, then converted a strip one side at a time."
+   },
+   "family": "t:act-square-units",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "144"
+    },
+    {
+     "id": "B",
+     "text": "156"
+    },
+    {
+     "id": "C",
+     "text": "312"
+    },
+    {
+     "id": "D",
+     "text": "1,872"
+    }
+   ],
+   "id": "act-square-units-e95b5791"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "proportions",
+   "skills": [
+    "square units convert twice"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A roll of fabric covers 9 square decimeters. How many square centimeters does it cover? (There are 10 centimeters in 1 decimeter.)",
+   "key": "A",
+   "explanation": {
+    "key_step": "One square decimeter is $10 \\times 10 = 100$ square centimeters.",
+    "trap": "Both sides of the square convert, so the number is squared.",
+    "full": "$9 \\times 100 = 900$.",
+    "per_choice": {
+     "B": "Squares the wrong number.",
+     "C": "Doubles in place of squaring.",
+     "D": "One square unit, not all of them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Squared the conversion, then converted a strip one side at a time."
+   },
+   "family": "t:act-square-units",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "900"
+    },
+    {
+     "id": "B",
+     "text": "810"
+    },
+    {
+     "id": "C",
+     "text": "180"
+    },
+    {
+     "id": "D",
+     "text": "100"
+    }
+   ],
+   "id": "act-square-units-f0810ccf"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "proportions",
+   "skills": [
+    "a ratio changes when one part grows"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The ratio of vans to trucks at a parking lot is 5 to 8. After 13 more vans arrive and nothing else changes, the ratio is 6 to 7. How many trucks are there?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Call them $5n$ and $8n$. Then $\\frac{5n + 13}{8n} = \\frac{6}{7}$.",
+    "trap": "The trucks do not change, so write both ratios over the same number of trucks.",
+    "full": "$7(5n + 13) = 6(8n)$ gives $n = 7$, so there are $8 \\times 7 = 56$ trucks.",
+    "per_choice": {
+     "A": "One part of the ratio.",
+     "B": "The vans at the start.",
+     "C": "The vans at the end."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for one part, then tried every possible number."
+   },
+   "family": "t:act-ratio-after-adding",
+   "variant": "12",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7"
+    },
+    {
+     "id": "B",
+     "text": "35"
+    },
+    {
+     "id": "C",
+     "text": "48"
+    },
+    {
+     "id": "D",
+     "text": "56"
+    }
+   ],
+   "id": "act-ratio-after-adding-bab00d92"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "proportions",
+   "skills": [
+    "a ratio changes when one part grows"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The ratio of cats to dogs at a shelter is 4 to 5. After 4 more cats arrive and nothing else changes, the ratio is 8 to 9. How many dogs are there?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Call them $4n$ and $5n$. Then $\\frac{4n + 4}{5n} = \\frac{8}{9}$.",
+    "trap": "The dogs do not change, so write both ratios over the same number of dogs.",
+    "full": "$9(4n + 4) = 8(5n)$ gives $n = 9$, so there are $5 \\times 9 = 45$ dogs.",
+    "per_choice": {
+     "A": "Multiplies the number that arrived by the ratio.",
+     "C": "One part too many.",
+     "D": "Two parts too many."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for one part, then tried every possible number."
+   },
+   "family": "t:act-ratio-after-adding",
+   "variant": "17",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20"
+    },
+    {
+     "id": "B",
+     "text": "45"
+    },
+    {
+     "id": "C",
+     "text": "50"
+    },
+    {
+     "id": "D",
+     "text": "55"
+    }
+   ],
+   "id": "act-ratio-after-adding-6073b794"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "proportions",
+   "skills": [
+    "a ratio changes when one part grows"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The ratio of novels to biographies at a small library is 2 to 3. After 19 more novels arrive and nothing else changes, the ratio is 9 to 4. How many biographies are there?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Call them $2n$ and $3n$. Then $\\frac{2n + 19}{3n} = \\frac{9}{4}$.",
+    "trap": "The biographies do not change, so write both ratios over the same number of biographies.",
+    "full": "$4(2n + 19) = 9(3n)$ gives $n = 4$, so there are $3 \\times 4 = 12$ biographies.",
+    "per_choice": {
+     "A": "One part of the ratio.",
+     "B": "The novels at the start.",
+     "C": "One part too few."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for one part, then tried every possible number."
+   },
+   "family": "t:act-ratio-after-adding",
+   "variant": "23",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "9"
+    },
+    {
+     "id": "D",
+     "text": "12"
+    }
+   ],
+   "id": "act-ratio-after-adding-7f607a6a"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "number_forms",
+   "skills": [
+    "prime factors in a factorial"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $29!$ is the product of the whole numbers from 1 to 29, what is the greatest whole number $k$ for which $3^k$ is a factor of $29!$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Count the multiples of 3 up to 29, then those of 9, and so on.",
+    "trap": "9 holds two 3s, so it counts twice.",
+    "full": "$9 + 3 + 1 = 13$.",
+    "per_choice": {
+     "A": "Counts only multiples of 9.",
+     "B": "Counts each multiple of 3 once. Multiples of 9 give two.",
+     "C": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the multiples, then divided the factorial itself."
+   },
+   "family": "t:act-power-in-factorial",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "9"
+    },
+    {
+     "id": "C",
+     "text": "10"
+    },
+    {
+     "id": "D",
+     "text": "13"
+    }
+   ],
+   "id": "act-power-in-factorial-078d2473"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "number_forms",
+   "skills": [
+    "prime factors in a factorial"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $37!$ is the product of the whole numbers from 1 to 37, what is the greatest whole number $k$ for which $5^k$ is a factor of $37!$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Count the multiples of 5 up to 37, then those of 25, and so on.",
+    "trap": "25 holds two 5s, so it counts twice.",
+    "full": "$7 + 1 = 8$.",
+    "per_choice": {
+     "B": "Two too many.",
+     "C": "An arithmetic slip.",
+     "D": "Counts the numbers that are not multiples of 5."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the multiples, then divided the factorial itself."
+   },
+   "family": "t:act-power-in-factorial",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8"
+    },
+    {
+     "id": "B",
+     "text": "10"
+    },
+    {
+     "id": "C",
+     "text": "12"
+    },
+    {
+     "id": "D",
+     "text": "30"
+    }
+   ],
+   "id": "act-power-in-factorial-686d07a9"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "number_forms",
+   "skills": [
+    "prime factors in a factorial"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $28!$ is the product of the whole numbers from 1 to 28, what is the greatest whole number $k$ for which $3^k$ is a factor of $28!$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Count the multiples of 3 up to 28, then those of 9, and so on.",
+    "trap": "9 holds two 3s, so it counts twice.",
+    "full": "$9 + 3 + 1 = 13$.",
+    "per_choice": {
+     "A": "An arithmetic slip.",
+     "C": "Two too many.",
+     "D": "Counts the numbers that are not multiples of 3."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the multiples, then divided the factorial itself."
+   },
+   "family": "t:act-power-in-factorial",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10"
+    },
+    {
+     "id": "B",
+     "text": "13"
+    },
+    {
+     "id": "C",
+     "text": "15"
+    },
+    {
+     "id": "D",
+     "text": "19"
+    }
+   ],
+   "id": "act-power-in-factorial-b1263189"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "average_median",
+   "skills": [
+    "turn a change in the mean into a total"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The mean of 10 numbers is 24. When two more numbers are added to the list, the mean of all 12 numbers is 26. If one of the two added numbers is 3 times the other, what is the smaller of the two added numbers?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The two added numbers have a sum of $12 \\times 26 - 10 \\times 24 = 72$.",
+    "trap": "Work with totals. Two means cannot be subtracted directly.",
+    "full": "If the smaller is $x$, then $x + 3x = 72$, so $4x = 72$ and $x = 18$.",
+    "per_choice": {
+     "A": "Splits the sum equally, but one number is greater.",
+     "B": "Divides the sum by 3 instead of by 4.",
+     "D": "Uses only the new mean. The two numbers also have to move the mean of the others."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the totals, then tried every whole number."
+   },
+   "family": "t:act-two-more-values",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "36"
+    },
+    {
+     "id": "B",
+     "text": "24"
+    },
+    {
+     "id": "C",
+     "text": "18"
+    },
+    {
+     "id": "D",
+     "text": "13"
+    }
+   ],
+   "id": "act-two-more-values-d66c30bb"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "average_median",
+   "skills": [
+    "turn a change in the mean into a total"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The mean of 14 numbers is 27. When two more numbers are added to the list, the mean of all 16 numbers is 30. If one of the two added numbers is twice the other, what is the smaller of the two added numbers?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The two added numbers have a sum of $16 \\times 30 - 14 \\times 27 = 102$.",
+    "trap": "Work with totals. Two means cannot be subtracted directly.",
+    "full": "If the smaller is $x$, then $x + 2x = 102$, so $3x = 102$ and $x = 34$.",
+    "per_choice": {
+     "A": "This is the new mean.",
+     "C": "This is the larger of the two numbers.",
+     "D": "This is the sum of the two numbers."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the totals, then tried every whole number."
+   },
+   "family": "t:act-two-more-values",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "30"
+    },
+    {
+     "id": "B",
+     "text": "34"
+    },
+    {
+     "id": "C",
+     "text": "68"
+    },
+    {
+     "id": "D",
+     "text": "102"
+    }
+   ],
+   "id": "act-two-more-values-cf64fb81"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "average_median",
+   "skills": [
+    "turn a change in the mean into a total"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The mean of 5 numbers is 47. When two more numbers are added to the list, the mean of all 7 numbers is 46. If one of the two added numbers is twice the other, what is the smaller of the two added numbers?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The two added numbers have a sum of $7 \\times 46 - 5 \\times 47 = 87$.",
+    "trap": "Work with totals. Two means cannot be subtracted directly.",
+    "full": "If the smaller is $x$, then $x + 2x = 87$, so $3x = 87$ and $x = 29$.",
+    "per_choice": {
+     "B": "This is the new mean.",
+     "C": "This is the larger of the two numbers.",
+     "D": "This is the sum of the two numbers."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the totals, then tried every whole number."
+   },
+   "family": "t:act-two-more-values",
+   "variant": "18",
+   "choices": [
+    {
+     "id": "A",
+     "text": "29"
+    },
+    {
+     "id": "B",
+     "text": "46"
+    },
+    {
+     "id": "C",
+     "text": "58"
+    },
+    {
+     "id": "D",
+     "text": "87"
+    }
+   ],
+   "id": "act-two-more-values-01fc43ba"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "write a part as a percent of a whole"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Of the 400 seats in a theater, 120 were filled. What percent of the seats were filled?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Divide the part by the whole: 120 ÷ 400 = 0.3.",
+    "trap": "The number after \"of\" is the whole. It goes on the bottom.",
+    "full": "$\\frac{120}{400} = 0.3$, which is 30%.",
+    "per_choice": {
+     "A": "Moves the decimal point one place too few.",
+     "C": "The percent that is left over.",
+     "D": "This is the count, not the percent."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided, then checked by taking that percent of the whole."
+   },
+   "family": "t:act-what-percent-of",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3%"
+    },
+    {
+     "id": "B",
+     "text": "30%"
+    },
+    {
+     "id": "C",
+     "text": "70%"
+    },
+    {
+     "id": "D",
+     "text": "120%"
+    }
+   ],
+   "id": "act-what-percent-of-f0505710"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "write a part as a percent of a whole"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Of the 120 runners in a race, 42 finished in under an hour. What percent of the runners finished in under an hour?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Divide the part by the whole: 42 ÷ 120 = 0.35.",
+    "trap": "The number after \"of\" is the whole. It goes on the bottom.",
+    "full": "$\\frac{42}{120} = 0.35$, which is 35%.",
+    "per_choice": {
+     "A": "The percent that is left over.",
+     "B": "This is the count, not the percent.",
+     "D": "Treats the whole as 200."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided, then checked by taking that percent of the whole."
+   },
+   "family": "t:act-what-percent-of",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "65%"
+    },
+    {
+     "id": "B",
+     "text": "42%"
+    },
+    {
+     "id": "C",
+     "text": "35%"
+    },
+    {
+     "id": "D",
+     "text": "21%"
+    }
+   ],
+   "id": "act-what-percent-of-0c170724"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "write a part as a percent of a whole"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Of the 120 runners in a race, 78 finished in under an hour. What percent of the runners finished in under an hour?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Divide the part by the whole: 78 ÷ 120 = 0.65.",
+    "trap": "The number after \"of\" is the whole. It goes on the bottom.",
+    "full": "$\\frac{78}{120} = 0.65$, which is 65%.",
+    "per_choice": {
+     "A": "The percent that is left over.",
+     "B": "The number left over, not a percent.",
+     "D": "This is the count, not the percent."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided, then checked by taking that percent of the whole."
+   },
+   "family": "t:act-what-percent-of",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "35%"
+    },
+    {
+     "id": "B",
+     "text": "42%"
+    },
+    {
+     "id": "C",
+     "text": "65%"
+    },
+    {
+     "id": "D",
+     "text": "78%"
+    }
+   ],
+   "id": "act-what-percent-of-0548b483"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "undo a percent change"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "After a discount of 40%, the price of a backpack is \\$138. What was the price, in dollars, before the discount?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The sale price is 60% of the original price.",
+    "trap": "Raising the sale price by 40% does not bring back the original, because 40% of a smaller number is less.",
+    "full": "$0.6p = 138$, so $p = 230$.",
+    "per_choice": {
+     "B": "Adds 40% of the sale price. The 40% was taken from the original price.",
+     "C": "Subtracts 40 dollars.",
+     "D": "Takes the discount off a second time."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided by the share that is left, then tried every whole dollar price."
+   },
+   "family": "t:act-price-before-the-sale",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$230"
+    },
+    {
+     "id": "B",
+     "text": "\\$193.20"
+    },
+    {
+     "id": "C",
+     "text": "\\$98"
+    },
+    {
+     "id": "D",
+     "text": "\\$82.80"
+    }
+   ],
+   "id": "act-price-before-the-sale-04d78f56"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "undo a percent change"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "After a discount of 10%, the price of a desk lamp is \\$54. What was the price, in dollars, before the discount?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The sale price is 90% of the original price.",
+    "trap": "Raising the sale price by 10% does not bring back the original, because 10% of a smaller number is less.",
+    "full": "$0.9p = 54$, so $p = 60$.",
+    "per_choice": {
+     "A": "Adds 10% of the sale price. The 10% was taken from the original price.",
+     "C": "Adds 10 dollars instead of undoing 10 percent.",
+     "D": "Treats \\$54 as the 10% that was taken off."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided by the share that is left, then tried every whole dollar price."
+   },
+   "family": "t:act-price-before-the-sale",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$59.40"
+    },
+    {
+     "id": "B",
+     "text": "\\$60"
+    },
+    {
+     "id": "C",
+     "text": "\\$64"
+    },
+    {
+     "id": "D",
+     "text": "\\$540"
+    }
+   ],
+   "id": "act-price-before-the-sale-c1bb1d9b"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "undo a percent change"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "After a discount of 40%, the price of a desk lamp is \\$132. What was the price, in dollars, before the discount?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The sale price is 60% of the original price.",
+    "trap": "Raising the sale price by 40% does not bring back the original, because 40% of a smaller number is less.",
+    "full": "$0.6p = 132$, so $p = 220$.",
+    "per_choice": {
+     "A": "Treats \\$132 as the 40% that was taken off.",
+     "C": "Adds 40 dollars instead of undoing 40 percent.",
+     "D": "Takes the discount off a second time."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided by the share that is left, then tried every whole dollar price."
+   },
+   "family": "t:act-price-before-the-sale",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$330"
+    },
+    {
+     "id": "B",
+     "text": "\\$220"
+    },
+    {
+     "id": "C",
+     "text": "\\$172"
+    },
+    {
+     "id": "D",
+     "text": "\\$79.20"
+    }
+   ],
+   "id": "act-price-before-the-sale-bb230342"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "combine percentages of groups of different sizes"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Of the vehicles that crossed a bridge one day, 40% were cars and the rest were trucks. If 60% of the cars and 80% of the trucks paid with a pass, what percent of all the vehicles paid with a pass?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Start with 100 vehicles: 40 cars and 60 trucks.",
+    "trap": "The larger group counts for more, so the answer is not halfway between the two percentages.",
+    "full": "60% of 40 is 24, and 80% of 60 is 48. Together that is 72 out of 100, or 72%.",
+    "per_choice": {
+     "A": "Counts only the trucks.",
+     "B": "Matches each percentage with the wrong group.",
+     "C": "Averages the two percentages, as if the groups were the same size."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Weighted the two percentages, then added up 100 cases."
+   },
+   "family": "t:act-percent-of-the-whole-group",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "48%"
+    },
+    {
+     "id": "B",
+     "text": "68%"
+    },
+    {
+     "id": "C",
+     "text": "70%"
+    },
+    {
+     "id": "D",
+     "text": "72%"
+    }
+   ],
+   "id": "act-percent-of-the-whole-group-7e452bee"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "combine percentages of groups of different sizes"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Of the vehicles that crossed a bridge one day, 25% were cars and the rest were trucks. If 15% of the cars and 85% of the trucks paid with a pass, what percent of all the vehicles paid with a pass?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Start with 100 vehicles: 25 cars and 75 trucks.",
+    "trap": "The larger group counts for more, so the answer is not halfway between the two percentages.",
+    "full": "15% of 25 is 3.75, and 85% of 75 is 63.75. Together that is 67.5 out of 100, or 67.5%.",
+    "per_choice": {
+     "B": "Counts only the trucks.",
+     "C": "Averages the two percentages, as if the groups were the same size.",
+     "D": "Matches each percentage with the wrong group."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Weighted the two percentages, then added up 100 cases."
+   },
+   "family": "t:act-percent-of-the-whole-group",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "67.5%"
+    },
+    {
+     "id": "B",
+     "text": "63.75%"
+    },
+    {
+     "id": "C",
+     "text": "50%"
+    },
+    {
+     "id": "D",
+     "text": "32.5%"
+    }
+   ],
+   "id": "act-percent-of-the-whole-group-4397a6cb"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "combine percentages of groups of different sizes"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Of the vehicles that crossed a bridge one day, 70% were cars and the rest were trucks. If 25% of the cars and 60% of the trucks paid with a pass, what percent of all the vehicles paid with a pass?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Start with 100 vehicles: 70 cars and 30 trucks.",
+    "trap": "The larger group counts for more, so the answer is not halfway between the two percentages.",
+    "full": "25% of 70 is 17.5, and 60% of 30 is 18. Together that is 35.5 out of 100, or 35.5%.",
+    "per_choice": {
+     "A": "Counts only the cars.",
+     "B": "Counts only the trucks.",
+     "D": "Matches each percentage with the wrong group."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Weighted the two percentages, then added up 100 cases."
+   },
+   "family": "t:act-percent-of-the-whole-group",
+   "variant": "19",
+   "choices": [
+    {
+     "id": "A",
+     "text": "17.5%"
+    },
+    {
+     "id": "B",
+     "text": "18%"
+    },
+    {
+     "id": "C",
+     "text": "35.5%"
+    },
+    {
+     "id": "D",
+     "text": "49.5%"
+    }
+   ],
+   "id": "act-percent-of-the-whole-group-55b5774c"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "average_median",
+   "skills": [
+    "find a median from frequencies"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The bar graph shows the distribution of the number of pets for the 31 families on a street. What is the median number of pets?",
+   "key": "D",
+   "explanation": {
+    "key_step": "With 31 values in order, the median is the 16th one.",
+    "trap": "Each bar stands for many people. Count through the bars, not along the axis.",
+    "full": "Add the bars from the left until the total reaches 16: 8, 12, 16. That happens at 2.",
+    "per_choice": {
+     "A": "The height of the tallest bar.",
+     "B": "The range of the values.",
+     "C": "The middle of the labels on the axis, without counting the people."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the bars, then wrote out every value and took the middle one."
+   },
+   "family": "t:act-median-from-the-bars",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "2"
+    }
+   ],
+   "figure": {
+    "kind": "chart",
+    "type": "bar",
+    "categories": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "series": [
+     {
+      "data": [
+       8,
+       4,
+       4,
+       7,
+       6,
+       2
+      ]
+     }
+    ],
+    "x": {
+     "label": "Number of pets"
+    },
+    "y": {
+     "label": "Number of families",
+     "min": 0,
+     "step": 1
+    }
+   },
+   "id": "act-median-from-the-bars-1f1143c1"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "average_median",
+   "skills": [
+    "find a median from frequencies"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The bar graph shows the distribution of the number of goals this season for the 31 players on a team. What is the median number of goals this season?",
+   "key": "C",
+   "explanation": {
+    "key_step": "With 31 values in order, the median is the 16th one.",
+    "trap": "Each bar stands for many people. Count through the bars, not along the axis.",
+    "full": "Add the bars from the left until the total reaches 16: 5, 12, 18. That happens at 2.",
+    "per_choice": {
+     "A": "The height of the tallest bar.",
+     "B": "The range of the values.",
+     "D": "The most common value, which is the mode."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the bars, then wrote out every value and took the middle one."
+   },
+   "family": "t:act-median-from-the-bars",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "2"
+    },
+    {
+     "id": "D",
+     "text": "1"
+    }
+   ],
+   "figure": {
+    "kind": "chart",
+    "type": "bar",
+    "categories": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "series": [
+     {
+      "data": [
+       5,
+       7,
+       6,
+       5,
+       6,
+       2
+      ]
+     }
+    ],
+    "x": {
+     "label": "Number of goals this season"
+    },
+    "y": {
+     "label": "Number of players",
+     "min": 0,
+     "step": 1
+    }
+   },
+   "id": "act-median-from-the-bars-5298d25a"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "average_median",
+   "skills": [
+    "find a median from frequencies"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The bar graph shows the distribution of the number of goals this season for the 29 players on a team. What is the median number of goals this season?",
+   "key": "B",
+   "explanation": {
+    "key_step": "With 29 values in order, the median is the 15th one.",
+    "trap": "Each bar stands for many people. Count through the bars, not along the axis.",
+    "full": "Add the bars from the left until the total reaches 15: 5, 11, 14, 16. That happens at 3.",
+    "per_choice": {
+     "A": "The middle of the labels on the axis, without counting the people.",
+     "C": "The most common value, which is the mode.",
+     "D": "The range of the values."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the bars, then wrote out every value and took the middle one."
+   },
+   "family": "t:act-median-from-the-bars",
+   "variant": "10",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "5"
+    }
+   ],
+   "figure": {
+    "kind": "chart",
+    "type": "bar",
+    "categories": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "series": [
+     {
+      "data": [
+       5,
+       6,
+       3,
+       2,
+       7,
+       6
+      ]
+     }
+    ],
+    "x": {
+     "label": "Number of goals this season"
+    },
+    "y": {
+     "label": "Number of players",
+     "min": 0,
+     "step": 1
+    }
+   },
+   "id": "act-median-from-the-bars-af87d80f"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "measurement",
+   "skills": [
+    "use density to connect mass and volume"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A solid block of glass is a rectangular prism with a length of 11 centimeters, a width of 4 centimeters, and a height of 7 centimeters. The density of the glass is 2.5 grams per cubic centimeter. What is the mass, in grams, of the block?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Mass is density times volume.",
+    "trap": "Follow the units: grams per cubic centimeter times cubic centimeters gives grams.",
+    "full": "The volume is 11 × 4 × 7 = 308 cubic centimeters. The mass is 2.5 × 308 = 770 grams.",
+    "per_choice": {
+     "B": "Uses the surface area instead of the volume.",
+     "C": "Uses the area of one face instead of the volume.",
+     "D": "Adds the three lengths instead of multiplying them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied, then added up one cubic centimeter at a time."
+   },
+   "family": "t:act-mass-of-a-block",
+   "variant": "11",
+   "choices": [
+    {
+     "id": "A",
+     "text": "770"
+    },
+    {
+     "id": "B",
+     "text": "745"
+    },
+    {
+     "id": "C",
+     "text": "110"
+    },
+    {
+     "id": "D",
+     "text": "55"
+    }
+   ],
+   "id": "act-mass-of-a-block-86bf93b8"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "measurement",
+   "skills": [
+    "use density to connect mass and volume"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A solid block of ice is a rectangular prism with a length of 7 centimeters, a width of 10 centimeters, and a height of 9 centimeters. The density of the ice is 0.9 grams per cubic centimeter. What is the mass, in grams, of the block?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Mass is density times volume.",
+    "trap": "Follow the units: grams per cubic centimeter times cubic centimeters gives grams.",
+    "full": "The volume is 7 × 10 × 9 = 630 cubic centimeters. The mass is 0.9 × 630 = 567 grams.",
+    "per_choice": {
+     "A": "Uses the area of one face instead of the volume.",
+     "B": "Uses the surface area instead of the volume.",
+     "D": "The volume in cubic centimeters. The density still has to be used."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied, then added up one cubic centimeter at a time."
+   },
+   "family": "t:act-mass-of-a-block",
+   "variant": "12",
+   "choices": [
+    {
+     "id": "A",
+     "text": "63"
+    },
+    {
+     "id": "B",
+     "text": "401.4"
+    },
+    {
+     "id": "C",
+     "text": "567"
+    },
+    {
+     "id": "D",
+     "text": "630"
+    }
+   ],
+   "id": "act-mass-of-a-block-b9a3e8fa"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "measurement",
+   "skills": [
+    "use density to connect mass and volume"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A solid block of concrete is a rectangular prism with a length of 5 centimeters, a width of 4 centimeters, and a height of 10 centimeters. The density of the concrete is 2.4 grams per cubic centimeter. What is the mass, in grams, of the block?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Mass is density times volume.",
+    "trap": "Follow the units: grams per cubic centimeter times cubic centimeters gives grams.",
+    "full": "The volume is 5 × 4 × 10 = 200 cubic centimeters. The mass is 2.4 × 200 = 480 grams.",
+    "per_choice": {
+     "B": "The volume in cubic centimeters. The density still has to be used.",
+     "C": "Uses the area of one face instead of the volume.",
+     "D": "Adds the three lengths instead of multiplying them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied, then added up one cubic centimeter at a time."
+   },
+   "family": "t:act-mass-of-a-block",
+   "variant": "13",
+   "choices": [
+    {
+     "id": "A",
+     "text": "480"
+    },
+    {
+     "id": "B",
+     "text": "200"
+    },
+    {
+     "id": "C",
+     "text": "48"
+    },
+    {
+     "id": "D",
+     "text": "45.6"
+    }
+   ],
+   "id": "act-mass-of-a-block-a0923be0"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "change both units of a rate"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A drone moving at a constant speed covers 99 kilometers in 1 hour. How many meters does it cover each second? (1 kilometer = 1,000 meters)",
+   "key": "D",
+   "explanation": {
+    "key_step": "Change kilometers to meters, and hours to seconds: 1 hour is 3,600 seconds.",
+    "trap": "There are 60 minutes in an hour and 60 seconds in each, so divide by 3,600, not by 60.",
+    "full": "99 × 1,000 = 99,000 meters in an hour. 99,000 ÷ 3,600 = 27.5 meters per second.",
+    "per_choice": {
+     "A": "The distance covered in an hour, not in a second.",
+     "B": "Divides by 360. An hour has 60 × 60 = 3,600 seconds.",
+     "C": "The number of kilometers in an hour, with no units changed."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Converted both units, then checked by converting back."
+   },
+   "family": "t:act-two-units-of-speed",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "99,000"
+    },
+    {
+     "id": "B",
+     "text": "275"
+    },
+    {
+     "id": "C",
+     "text": "99"
+    },
+    {
+     "id": "D",
+     "text": "27.5"
+    }
+   ],
+   "id": "act-two-units-of-speed-9897e133"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "change both units of a rate"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A train moving at a constant speed covers 105 miles in 1 hour. How many feet does it cover each second? (1 mile = 5,280 feet)",
+   "key": "B",
+   "explanation": {
+    "key_step": "Change miles to feet, and hours to seconds: 1 hour is 3,600 seconds.",
+    "trap": "There are 60 minutes in an hour and 60 seconds in each, so divide by 3,600, not by 60.",
+    "full": "105 × 5,280 = 554,400 feet in an hour. 554,400 ÷ 3,600 = 154 feet per second.",
+    "per_choice": {
+     "A": "The number of miles in an hour, with no units changed.",
+     "C": "Divides by 360. An hour has 60 × 60 = 3,600 seconds.",
+     "D": "The distance covered in an hour, not in a second."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Converted both units, then checked by converting back."
+   },
+   "family": "t:act-two-units-of-speed",
+   "variant": "66",
+   "choices": [
+    {
+     "id": "A",
+     "text": "105"
+    },
+    {
+     "id": "B",
+     "text": "154"
+    },
+    {
+     "id": "C",
+     "text": "1,540"
+    },
+    {
+     "id": "D",
+     "text": "554,400"
+    }
+   ],
+   "id": "act-two-units-of-speed-0175d67f"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.essential",
+   "subtype": "rates_percents",
+   "skills": [
+    "change both units of a rate"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A train moving at a constant speed covers 30 miles in 1 hour. How many feet does it cover each second? (1 mile = 5,280 feet)",
+   "key": "B",
+   "explanation": {
+    "key_step": "Change miles to feet, and hours to seconds: 1 hour is 3,600 seconds.",
+    "trap": "There are 60 minutes in an hour and 60 seconds in each, so divide by 3,600, not by 60.",
+    "full": "30 × 5,280 = 158,400 feet in an hour. 158,400 ÷ 3,600 = 44 feet per second.",
+    "per_choice": {
+     "A": "The number of miles in an hour, with no units changed.",
+     "C": "Divides by 360. An hour has 60 × 60 = 3,600 seconds.",
+     "D": "Divides by 60 once. That gives the distance covered in a minute."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Converted both units, then checked by converting back."
+   },
+   "family": "t:act-two-units-of-speed",
+   "variant": "67",
+   "choices": [
+    {
+     "id": "A",
+     "text": "30"
+    },
+    {
+     "id": "B",
+     "text": "44"
+    },
+    {
+     "id": "C",
+     "text": "440"
+    },
+    {
+     "id": "D",
+     "text": "2,640"
+    }
+   ],
+   "id": "act-two-units-of-speed-31e48d20"
+  }
+ ]
+}

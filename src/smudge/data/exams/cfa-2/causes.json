@@ -1,0 +1,75 @@
+{
+  "stages": [
+    "reading",
+    "understanding",
+    "setup",
+    "working",
+    "evaluating_choices",
+    "pacing"
+  ],
+  "causes": [
+    {
+      "id": "READING",
+      "label": "Misread the question",
+      "stage": "reading",
+      "sections": [
+        "exam"
+      ],
+      "description": "Missed a qualifier such as most, least or closest, or used the wrong number from the question."
+    },
+    {
+      "id": "CONCEPT",
+      "label": "Did not know the idea",
+      "stage": "understanding",
+      "sections": [
+        "exam"
+      ],
+      "description": "The rule, definition or concept was not known or was mixed up with another one."
+    },
+    {
+      "id": "FORMULA",
+      "label": "Wrong formula or convention",
+      "stage": "setup",
+      "sections": [
+        "exam"
+      ],
+      "description": "Used the wrong formula, day count, compounding or sign convention."
+    },
+    {
+      "id": "CALCULATION",
+      "label": "Calculator or arithmetic slip",
+      "stage": "working",
+      "sections": [
+        "exam"
+      ],
+      "description": "Set up the problem correctly but made an error in the working."
+    },
+    {
+      "id": "STOPPED_EARLY",
+      "label": "Stopped one step early",
+      "stage": "working",
+      "sections": [
+        "exam"
+      ],
+      "description": "Chose a value from the middle of the working, such as a payoff in place of a profit."
+    },
+    {
+      "id": "TRAP_CHOICE",
+      "label": "Fell for a close choice",
+      "stage": "evaluating_choices",
+      "sections": [
+        "exam"
+      ],
+      "description": "Narrowed it to two choices and took the tempting one."
+    },
+    {
+      "id": "RUSHED",
+      "label": "Ran short of time",
+      "stage": "pacing",
+      "sections": [
+        "exam"
+      ],
+      "description": "Guessed or hurried because of the clock."
+    }
+  ]
+}

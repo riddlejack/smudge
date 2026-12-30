@@ -1,0 +1,1840 @@
+{
+ "format": 1,
+ "pack": "gmat-quant-counting-prob",
+ "exam": "gmat",
+ "title": "Combinatorics & Probability",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "counting",
+   "skills": [
+    "keep two apart"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Seven runners line up for a photo. Two of them, Yusuf and Grace, must not be next to each other. In how many different orders can the seven be arranged?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Glue the two together: 6! orders, times 2 because they can swap. That is 1440.",
+    "trap": "It is easier to count the orders you do not want and subtract.",
+    "full": "All orders: 7! = 5040. Together: 2 × 6! = 1440. Apart: 5040 − 1440 = 3600.",
+    "per_choice": {
+     "B": "Counts the orders in which they are together.",
+     "C": "Treats the two as one person but forgets that they can swap places.",
+     "D": "Fixes the pair in one spot.",
+     "E": "Arranges only the other people."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted by gluing the pair, then checked against a full list of positions."
+   },
+   "family": "t:gmat-not-side-by-side",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3,600"
+    },
+    {
+     "id": "B",
+     "text": "1,440"
+    },
+    {
+     "id": "C",
+     "text": "720"
+    },
+    {
+     "id": "D",
+     "text": "240"
+    },
+    {
+     "id": "E",
+     "text": "120"
+    }
+   ],
+   "id": "gmat-not-side-by-side-e24c432f"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "counting",
+   "skills": [
+    "keep two apart"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Seven actors stand in a line for a bow. Two of them, Emeka and Tomas, must not be next to each other. In how many different orders can the seven be arranged?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Glue the two together: 6! orders, times 2 because they can swap. That is 1440.",
+    "trap": "It is easier to count the orders you do not want and subtract.",
+    "full": "All orders: 7! = 5040. Together: 2 × 6! = 1440. Apart: 5040 − 1440 = 3600.",
+    "per_choice": {
+     "A": "Arranges only the other people.",
+     "B": "Counts the orders in which they are together.",
+     "C": "Miscounts the places for the pair.",
+     "D": "Assumes half the orders work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted by gluing the pair, then checked against a full list of positions."
+   },
+   "family": "t:gmat-not-side-by-side",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "120"
+    },
+    {
+     "id": "B",
+     "text": "1,440"
+    },
+    {
+     "id": "C",
+     "text": "2,160"
+    },
+    {
+     "id": "D",
+     "text": "2,520"
+    },
+    {
+     "id": "E",
+     "text": "3,600"
+    }
+   ],
+   "id": "gmat-not-side-by-side-cf8cbef4"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "counting",
+   "skills": [
+    "keep two apart"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Six speakers sit in a row on a stage. Two of them, Omar and Carla, must be next to each other. In how many different orders can the six be arranged?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Glue the two together: 5! orders, times 2 because they can swap. That is 240.",
+    "trap": "The glued pair can stand in either order, so remember the factor of 2.",
+    "full": "All orders: 6! = 720. Together: 2 × 5! = 240.",
+    "per_choice": {
+     "A": "Arranges only the other people.",
+     "B": "Fixes the pair in one spot.",
+     "C": "Treats the two as one person but forgets that they can swap places.",
+     "E": "Counts the orders in which they are apart."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted by gluing the pair, then checked against a full list of positions."
+   },
+   "family": "t:gmat-not-side-by-side",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "24"
+    },
+    {
+     "id": "B",
+     "text": "48"
+    },
+    {
+     "id": "C",
+     "text": "120"
+    },
+    {
+     "id": "D",
+     "text": "240"
+    },
+    {
+     "id": "E",
+     "text": "480"
+    }
+   ],
+   "id": "gmat-not-side-by-side-d8f9e298"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "counting",
+   "skills": [
+    "fill the most limited place first"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many odd four-digit numbers can be formed from the digits 1, 3, 5, 6, 7, 8, and 9 if no digit is used more than once?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Only the last digit decides odd or not. There are 5 choices for it.",
+    "trap": "Fill the last place first. If you leave it to the end, the number of choices left for it depends on what came before.",
+    "full": "Last digit: 5 choices (1, 3, 5, 7, and 9). The other three places: 6 × 5 × 4. Total: 600.",
+    "per_choice": {
+     "A": "Forgets the choices for the last digit.",
+     "B": "Counts the even ones.",
+     "D": "Close, but no right step leads to it.",
+     "E": "Counts all the numbers, not only the odd ones."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the choices, then checked by listing every number."
+   },
+   "family": "t:gmat-codes",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "120"
+    },
+    {
+     "id": "B",
+     "text": "240"
+    },
+    {
+     "id": "C",
+     "text": "600"
+    },
+    {
+     "id": "D",
+     "text": "605"
+    },
+    {
+     "id": "E",
+     "text": "840"
+    }
+   ],
+   "id": "gmat-codes-2b3e629b"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "counting",
+   "skills": [
+    "fill the most limited place first"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many odd three-digit numbers can be formed from the digits 1, 3, 4, 5, 7, 8, and 9 if no digit is used more than once?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Only the last digit decides odd or not. There are 5 choices for it.",
+    "trap": "Fill the last place first. If you leave it to the end, the number of choices left for it depends on what came before.",
+    "full": "Last digit: 5 choices (1, 3, 5, 7, and 9). The other two places: 6 × 5. Total: 150.",
+    "per_choice": {
+     "A": "Forgets the choices for the last digit.",
+     "C": "Close, but no right step leads to it.",
+     "D": "Counts all the numbers, not only the odd ones.",
+     "E": "Allows repeated digits."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the choices, then checked by listing every number."
+   },
+   "family": "t:gmat-codes",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "30"
+    },
+    {
+     "id": "B",
+     "text": "150"
+    },
+    {
+     "id": "C",
+     "text": "155"
+    },
+    {
+     "id": "D",
+     "text": "210"
+    },
+    {
+     "id": "E",
+     "text": "245"
+    }
+   ],
+   "id": "gmat-codes-5e1bed8c"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "counting",
+   "skills": [
+    "fill the most limited place first"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many even three-digit numbers can be formed from the digits 1, 4, 5, 6, 8, and 9 if digits may be repeated?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Only the last digit decides even or not. There are 3 choices for it.",
+    "trap": "Repeats are allowed, so every other place keeps all its choices.",
+    "full": "Last digit: 3 choices (4, 6, and 8). The other two places: 6 × 6. Total: 108.",
+    "per_choice": {
+     "A": "Forgets the choices for the last digit.",
+     "B": "Does not take the last digit out of the choices for the others.",
+     "D": "Close, but no right step leads to it.",
+     "E": "Counts all the numbers, not only the even ones."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the choices, then checked by listing every number."
+   },
+   "family": "t:gmat-codes",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20"
+    },
+    {
+     "id": "B",
+     "text": "90"
+    },
+    {
+     "id": "C",
+     "text": "108"
+    },
+    {
+     "id": "D",
+     "text": "111"
+    },
+    {
+     "id": "E",
+     "text": "216"
+    }
+   ],
+   "id": "gmat-codes-800c1604"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "probability",
+   "skills": [
+    "at least one means not none"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Priya, Nadia, and Lena each try to solve a puzzle on their own. Their probabilities of solving it are $\\frac{1}{4}$, $\\frac{1}{2}$, and $\\frac{2}{5}$, respectively, and the results are independent. What is the probability that at least one of them solves it?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Find the chance that nobody does: $\\frac{3}{4} \\times \\frac{1}{2} \\times \\frac{3}{5} = \\frac{9}{40}$.",
+    "trap": "Adding the three chances counts the overlaps more than once, and can even pass 1.",
+    "full": "The opposite of \"at least one\" is \"none\". So the probability is $1 - \\frac{9}{40} = \\frac{31}{40}$.",
+    "per_choice": {
+     "A": "One minus the probability that all of them do.",
+     "C": "Leaves out the case where all three do.",
+     "D": "Leaves out the third person.",
+     "E": "Averages the chances."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted from 1, then checked by adding all seven cases."
+   },
+   "family": "t:gmat-at-least-one",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{19}{20}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{31}{40}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{29}{40}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{5}{8}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{23}{60}$"
+    }
+   ],
+   "id": "gmat-at-least-one-691f659e"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "probability",
+   "skills": [
+    "at least one means not none"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Lena, Ben, and Omar each try to solve a puzzle on their own. Their probabilities of solving it are $\\frac{1}{2}$, $\\frac{1}{6}$, and $\\frac{3}{4}$, respectively, and the results are independent. What is the probability that at least one of them solves it?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Find the chance that nobody does: $\\frac{1}{2} \\times \\frac{5}{6} \\times \\frac{1}{4} = \\frac{5}{48}$.",
+    "trap": "Adding the three chances counts the overlaps more than once, and can even pass 1.",
+    "full": "The opposite of \"at least one\" is \"none\". So the probability is $1 - \\frac{5}{48} = \\frac{43}{48}$.",
+    "per_choice": {
+     "B": "Leaves out the case where all three do.",
+     "C": "Leaves out the third person.",
+     "D": "Averages the chances.",
+     "E": "The probability that none of them does."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted from 1, then checked by adding all seven cases."
+   },
+   "family": "t:gmat-at-least-one",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{43}{48}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{5}{6}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{7}{12}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{17}{36}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{5}{48}$"
+    }
+   ],
+   "id": "gmat-at-least-one-479a439a"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "probability",
+   "skills": [
+    "at least one means not none"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Lena, Dev, and Emeka each take one free throw. Their probabilities of making it are $\\frac{3}{5}$, $\\frac{2}{3}$, and $\\frac{1}{3}$, respectively, and the results are independent. What is the probability that at least one of them makes it?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Find the chance that nobody does: $\\frac{2}{5} \\times \\frac{1}{3} \\times \\frac{2}{3} = \\frac{4}{45}$.",
+    "trap": "Adding the three chances counts the overlaps more than once, and can even pass 1.",
+    "full": "The opposite of \"at least one\" is \"none\". So the probability is $1 - \\frac{4}{45} = \\frac{41}{45}$.",
+    "per_choice": {
+     "A": "The probability that all of them do.",
+     "B": "The probability that exactly one does.",
+     "C": "Averages the chances.",
+     "D": "Counts only two or three of them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted from 1, then checked by adding all seven cases."
+   },
+   "family": "t:gmat-at-least-one",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{2}{15}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{16}{45}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{8}{15}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{5}{9}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{41}{45}$"
+    }
+   ],
+   "id": "gmat-at-least-one-23a3f060"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "probability",
+   "skills": [
+    "count the cases that work"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Set $A$ is $\\{3, 4, 10\\}$ and set $B$ is $\\{3, 5, 7, 12\\}$. One number is chosen at random from each set. What is the probability that the sum of the two numbers is greater than 13?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Take each number in $A$ and count the numbers in $B$ that bring the sum above 13.",
+    "trap": "There are 3 × 4 = 12 equally likely pairs. Do not add the sizes of the sets.",
+    "full": "Counting for each number in $A$: 3 gives 1, 4 gives 1, 10 gives 3. That is 5 of the 12 pairs. The probability is $\\frac{5}{12}$.",
+    "per_choice": {
+     "A": "Counts only one of the two ways.",
+     "B": "The probability that both are odd.",
+     "C": "Counts one pair too few.",
+     "E": "Divides by the number of numbers, not the number of pairs."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted by cases, then checked by listing every pair."
+   },
+   "family": "t:gmat-pick-two-sets",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{1}{12}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{1}{4}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{1}{3}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{5}{12}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{5}{7}$"
+    }
+   ],
+   "id": "gmat-pick-two-sets-f319e294"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "probability",
+   "skills": [
+    "count the cases that work"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Set $A$ is $\\{1, 2, 5, 8, 9\\}$ and set $B$ is $\\{2, 6, 9, 11\\}$. One number is chosen at random from each set. What is the probability that the sum of the two numbers is greater than 13?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Take each number in $A$ and count the numbers in $B$ that bring the sum above 13.",
+    "trap": "There are 5 × 4 = 20 equally likely pairs. Do not add the sizes of the sets.",
+    "full": "Counting for each number in $A$: 1 gives 0, 2 gives 0, 5 gives 2, 8 gives 3, 9 gives 3. That is 8 of the 20 pairs. The probability is $\\frac{2}{5}$.",
+    "per_choice": {
+     "A": "Divides by the number of numbers, not the number of pairs.",
+     "B": "The probability that it does not happen.",
+     "C": "Counts one pair too many.",
+     "E": "The probability that both are odd."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted by cases, then checked by listing every pair."
+   },
+   "family": "t:gmat-pick-two-sets",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{8}{9}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{3}{5}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{9}{20}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{2}{5}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{3}{10}$"
+    }
+   ],
+   "id": "gmat-pick-two-sets-a616b0c7"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "probability",
+   "skills": [
+    "count the cases that work"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Set $A$ is $\\{8, 9, 10, 11, 12\\}$ and set $B$ is $\\{5, 9, 10, 11\\}$. One number is chosen at random from each set. What is the probability that the product of the two numbers is even?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The product is odd only when both numbers are odd. Count those and subtract.",
+    "trap": "There are 5 × 4 = 20 equally likely pairs. Do not add the sizes of the sets.",
+    "full": "Both odd: 2 × 3 = 6 of the 20 pairs. The rest, 14, have an even product. The probability is $\\frac{7}{10}$.",
+    "per_choice": {
+     "A": "Counts one pair too many.",
+     "C": "Counts one pair too few.",
+     "D": "Counts two pairs too few.",
+     "E": "Counts only one of the two ways."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted by cases, then checked by listing every pair."
+   },
+   "family": "t:gmat-pick-two-sets",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{3}{4}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{7}{10}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{13}{20}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{3}{5}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{1}{10}$"
+    }
+   ],
+   "id": "gmat-pick-two-sets-b5071e27"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "statistics",
+   "skills": [
+    "push the others down to raise one"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The sizes of five classes at a school are different integers. Their average (arithmetic mean) is 24, and the least of them is 16. What is the greatest possible value of the largest one?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The total is 5 × 24 = 120. To make one as large as possible, make the others as small as the rules allow.",
+    "trap": "The integers are all different, so the small ones cannot all be 16.",
+    "full": "The smallest the other four can be: 16 + 17 + 18 + 19 = 70. The largest is then 120 − 70 = 50.",
+    "per_choice": {
+     "B": "One too many.",
+     "C": "Lets the small ones repeat, but they must all be different.",
+     "D": "Takes away only the smallest one.",
+     "E": "The total of them all."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the smallest allowed values, then checked by searching nearby lists."
+   },
+   "family": "t:gmat-greatest-possible",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "50"
+    },
+    {
+     "id": "B",
+     "text": "51"
+    },
+    {
+     "id": "C",
+     "text": "56"
+    },
+    {
+     "id": "D",
+     "text": "104"
+    },
+    {
+     "id": "E",
+     "text": "120"
+    }
+   ],
+   "id": "gmat-greatest-possible-de8399a4"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "statistics",
+   "skills": [
+    "push the others down to raise one"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The sizes of seven classes at a school are integers. Their average (arithmetic mean) is 29, and the least of them is 19. What is the greatest possible value of the largest one?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The total is 7 × 29 = 203. To make one as large as possible, make the others as small as the rules allow.",
+    "trap": "Nothing says the integers are different, so all the others can be 19.",
+    "full": "The smallest the other six can be: 19 + 19 + 19 + 19 + 19 + 19 = 114. The largest is then 203 − 114 = 89.",
+    "per_choice": {
+     "A": "Balances the least value and ignores the others.",
+     "B": "One too few.",
+     "D": "Close, but no right step leads to it.",
+     "E": "The total of them all."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the smallest allowed values, then checked by searching nearby lists."
+   },
+   "family": "t:gmat-greatest-possible",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "39"
+    },
+    {
+     "id": "B",
+     "text": "88"
+    },
+    {
+     "id": "C",
+     "text": "89"
+    },
+    {
+     "id": "D",
+     "text": "95"
+    },
+    {
+     "id": "E",
+     "text": "203"
+    }
+   ],
+   "id": "gmat-greatest-possible-ccc8ca08"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "statistics",
+   "skills": [
+    "push the others down to raise one"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The sizes of seven classes at a school are integers. Their average (arithmetic mean) is 23, and the least of them is 11. What is the greatest possible value of the largest one?",
+   "key": "E",
+   "explanation": {
+    "key_step": "The total is 7 × 23 = 161. To make one as large as possible, make the others as small as the rules allow.",
+    "trap": "Nothing says the integers are different, so all the others can be 11.",
+    "full": "The smallest the other six can be: 11 + 11 + 11 + 11 + 11 + 11 = 66. The largest is then 161 − 66 = 95.",
+    "per_choice": {
+     "A": "Spreads the values evenly around the average.",
+     "B": "Balances the least value and ignores the others.",
+     "C": "Makes the small ones all different, which the question does not require.",
+     "D": "One too few."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the smallest allowed values, then checked by searching nearby lists."
+   },
+   "family": "t:gmat-greatest-possible",
+   "variant": "10",
+   "choices": [
+    {
+     "id": "A",
+     "text": "29"
+    },
+    {
+     "id": "B",
+     "text": "35"
+    },
+    {
+     "id": "C",
+     "text": "80"
+    },
+    {
+     "id": "D",
+     "text": "94"
+    },
+    {
+     "id": "E",
+     "text": "95"
+    }
+   ],
+   "id": "gmat-greatest-possible-418f882e"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "statistics",
+   "skills": [
+    "a combined mean is weighted"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The mean score of all 44 students who took a test was 82. The mean score of the 20 students in the morning group was 70. What was the mean score of the other 24 students?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Turn means into totals: $44 \\times 82$ and $20 \\times 70$.",
+    "trap": "The groups are not the same size, so the middle of the two means is not the overall mean.",
+    "full": "$3{,}608 - 1400 = 2208$, and $2208 \\div 24 = 92$.",
+    "per_choice": {
+     "A": "The mean of everyone.",
+     "C": "Treats the groups as the same size.",
+     "D": "Close, but put it back into the question and it does not work.",
+     "E": "Close, but put it back into the question and it does not work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted totals, starting from both groups' own scores."
+   },
+   "family": "t:gmat-other-groups-mean",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "82"
+    },
+    {
+     "id": "B",
+     "text": "92"
+    },
+    {
+     "id": "C",
+     "text": "94"
+    },
+    {
+     "id": "D",
+     "text": "97"
+    },
+    {
+     "id": "E",
+     "text": "100"
+    }
+   ],
+   "id": "gmat-other-groups-mean-39c8cfb4"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "statistics",
+   "skills": [
+    "a combined mean is weighted"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The mean score of all 40 students who took a test was 80. The mean score of the 10 students in the morning group was 62. What was the mean score of the other 30 students?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Turn means into totals: $40 \\times 80$ and $10 \\times 62$.",
+    "trap": "The groups are not the same size, so the middle of the two means is not the overall mean.",
+    "full": "$3{,}200 - 620 = 2580$, and $2580 \\div 30 = 86$.",
+    "per_choice": {
+     "B": "Close, but put it back into the question and it does not work.",
+     "C": "Close, but put it back into the question and it does not work.",
+     "D": "Close, but put it back into the question and it does not work.",
+     "E": "Treats the groups as the same size."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted totals, starting from both groups' own scores."
+   },
+   "family": "t:gmat-other-groups-mean",
+   "variant": "18",
+   "choices": [
+    {
+     "id": "A",
+     "text": "86"
+    },
+    {
+     "id": "B",
+     "text": "88"
+    },
+    {
+     "id": "C",
+     "text": "91"
+    },
+    {
+     "id": "D",
+     "text": "94"
+    },
+    {
+     "id": "E",
+     "text": "98"
+    }
+   ],
+   "id": "gmat-other-groups-mean-49d19391"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "statistics",
+   "skills": [
+    "a combined mean is weighted"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The mean score of all 40 students who took a test was 86. The mean score of the 15 students in the morning group was 76. What was the mean score of the other 25 students?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Turn means into totals: $40 \\times 86$ and $15 \\times 76$.",
+    "trap": "The groups are not the same size, so the middle of the two means is not the overall mean.",
+    "full": "$3{,}440 - 1140 = 2300$, and $2300 \\div 25 = 92$.",
+    "per_choice": {
+     "A": "The mean of everyone.",
+     "B": "Close, but put it back into the question and it does not work.",
+     "D": "Close, but put it back into the question and it does not work.",
+     "E": "Close, but put it back into the question and it does not work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Subtracted totals, starting from both groups' own scores."
+   },
+   "family": "t:gmat-other-groups-mean",
+   "variant": "26",
+   "choices": [
+    {
+     "id": "A",
+     "text": "86"
+    },
+    {
+     "id": "B",
+     "text": "91"
+    },
+    {
+     "id": "C",
+     "text": "92"
+    },
+    {
+     "id": "D",
+     "text": "94"
+    },
+    {
+     "id": "E",
+     "text": "100"
+    }
+   ],
+   "id": "gmat-other-groups-mean-d05246fd"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "counting",
+   "skills": [
+    "at least: add the cases"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A committee of 3 people is chosen from 5 teachers and 6 parents. How many different committees have at least 2 teachers?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Add the cases: exactly 2 teachers, exactly 3.",
+    "trap": "Picking 2 teachers and then anyone counts the same committee more than once.",
+    "full": "$10 \\times 6 + 10 \\times 1 = 70$.",
+    "per_choice": {
+     "A": "Counts every committee.",
+     "B": "Counts at least 1 teacher.",
+     "C": "Counts the committees that do not fit.",
+     "D": "Close, but no right step leads to it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the cases, then listed every committee."
+   },
+   "family": "t:gmat-at-least-two",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "165"
+    },
+    {
+     "id": "B",
+     "text": "145"
+    },
+    {
+     "id": "C",
+     "text": "95"
+    },
+    {
+     "id": "D",
+     "text": "75"
+    },
+    {
+     "id": "E",
+     "text": "70"
+    }
+   ],
+   "id": "gmat-at-least-two-862a5bf4"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "counting",
+   "skills": [
+    "at least: add the cases"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A committee of 4 people is chosen from 6 teachers and 3 parents. How many different committees have at least 2 teachers?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Add the cases: exactly 2 teachers, exactly 3, exactly 4.",
+    "trap": "Picking 2 teachers and then anyone counts the same committee more than once.",
+    "full": "$15 \\times 3 + 20 \\times 3 + 15 \\times 1 = 120$.",
+    "per_choice": {
+     "A": "Counts the committees that do not fit.",
+     "B": "Counts exactly 2 teachers and leaves out more.",
+     "C": "Close, but no right step leads to it.",
+     "E": "Picks 2 teachers, then anyone. That counts some committees more than once."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the cases, then listed every committee."
+   },
+   "family": "t:gmat-at-least-two",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6"
+    },
+    {
+     "id": "B",
+     "text": "45"
+    },
+    {
+     "id": "C",
+     "text": "117"
+    },
+    {
+     "id": "D",
+     "text": "120"
+    },
+    {
+     "id": "E",
+     "text": "315"
+    }
+   ],
+   "id": "gmat-at-least-two-90cfab90"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "counting",
+   "skills": [
+    "at least: add the cases"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A committee of 4 people is chosen from 5 teachers and 4 parents. How many different committees have at least 2 teachers?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Add the cases: exactly 2 teachers, exactly 3, exactly 4.",
+    "trap": "Picking 2 teachers and then anyone counts the same committee more than once.",
+    "full": "$10 \\times 6 + 10 \\times 4 + 5 \\times 1 = 105$.",
+    "per_choice": {
+     "A": "Counts exactly 2 teachers and leaves out more.",
+     "B": "Close, but no right step leads to it.",
+     "D": "Counts every committee.",
+     "E": "Picks 2 teachers, then anyone. That counts some committees more than once."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the cases, then listed every committee."
+   },
+   "family": "t:gmat-at-least-two",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "60"
+    },
+    {
+     "id": "B",
+     "text": "101"
+    },
+    {
+     "id": "C",
+     "text": "105"
+    },
+    {
+     "id": "D",
+     "text": "126"
+    },
+    {
+     "id": "E",
+     "text": "210"
+    }
+   ],
+   "id": "gmat-at-least-two-4e95527b"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "probability",
+   "skills": [
+    "the second draw depends on the first"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bag holds 5 red marbles and 4 blue marbles. Two marbles are taken out at random, one after the other, and the first is not put back. What is the probability that both are the same color?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Add two cases: both red, or both blue.",
+    "trap": "After the first draw there is one fewer in the bag, and one fewer of that color.",
+    "full": "$\\frac{5}{9} \\times \\frac{1}{2} + \\frac{4}{9} \\times \\frac{3}{8} = \\frac{4}{9}$.",
+    "per_choice": {
+     "A": "Both blue only.",
+     "C": "Treats same and different as equally likely.",
+     "D": "Both red only.",
+     "E": "Two different colors."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the two cases, then listed every pair."
+   },
+   "family": "t:gmat-same-color",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{1}{6}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{4}{9}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{5}{18}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{5}{9}$"
+    }
+   ],
+   "id": "gmat-same-color-f3b5bde3"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "probability",
+   "skills": [
+    "the second draw depends on the first"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bag holds 3 black socks and 7 gray socks. Two socks are taken out at random, one after the other, and the first is not put back. What is the probability that both are the same color?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Add two cases: both black, or both gray.",
+    "trap": "After the first draw there is one fewer in the bag, and one fewer of that color.",
+    "full": "$\\frac{3}{10} \\times \\frac{2}{9} + \\frac{7}{10} \\times \\frac{2}{3} = \\frac{8}{15}$.",
+    "per_choice": {
+     "B": "Both gray only.",
+     "C": "Puts the first one back.",
+     "D": "Both black only.",
+     "E": "Treats same and different as equally likely."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the two cases, then listed every pair."
+   },
+   "family": "t:gmat-same-color",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{8}{15}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{7}{15}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{29}{50}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{1}{15}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{1}{2}$"
+    }
+   ],
+   "id": "gmat-same-color-5a409eae"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "probability",
+   "skills": [
+    "the second draw depends on the first"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bag holds 8 red marbles and 4 blue marbles. Two marbles are taken out at random, one after the other, and the first is not put back. What is the probability that both are the same color?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Add two cases: both red, or both blue.",
+    "trap": "After the first draw there is one fewer in the bag, and one fewer of that color.",
+    "full": "$\\frac{2}{3} \\times \\frac{7}{11} + \\frac{1}{3} \\times \\frac{3}{11} = \\frac{17}{33}$.",
+    "per_choice": {
+     "A": "Both blue only.",
+     "B": "Two different colors.",
+     "C": "Puts the first one back.",
+     "D": "Both red only."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the two cases, then listed every pair."
+   },
+   "family": "t:gmat-same-color",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{1}{11}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{16}{33}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{5}{9}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{14}{33}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{17}{33}$"
+    }
+   ],
+   "id": "gmat-same-color-1561a522"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "counting",
+   "skills": [
+    "count the rows to leave out"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "5 runners line up for a photo in one row. Chloe and Ana, two of the 5, may not stand next to each other. How many different orders are possible?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Count every order, then take away those with Chloe and Ana together.",
+    "trap": "Two people together can stand in 2 orders, so count the pairs twice.",
+    "full": "$5! = 120$. Together they act as one, in 2 orders: $2 \\times 4! = 48$. That leaves 72.",
+    "per_choice": {
+     "A": "Places only the others.",
+     "B": "Counts the two as one.",
+     "C": "The orders that break the rule.",
+     "E": "Forgets that the two can be side by side in 2 orders."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took away the orders that break the rule, then listed every order."
+   },
+   "family": "t:gmat-not-side-by-side",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6"
+    },
+    {
+     "id": "B",
+     "text": "24"
+    },
+    {
+     "id": "C",
+     "text": "48"
+    },
+    {
+     "id": "D",
+     "text": "72"
+    },
+    {
+     "id": "E",
+     "text": "96"
+    }
+   ],
+   "id": "gmat-kept-apart-4d6e2ab1"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "counting",
+   "skills": [
+    "count the rows to leave out"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "6 students sit in a row of 6 chairs. Chloe and Dev, two of the 6, may not sit next to each other. How many different orders are possible?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Count every order, then take away those with Chloe and Dev together.",
+    "trap": "Two people together can stand in 2 orders, so count the pairs twice.",
+    "full": "$6! = 720$. Together they act as one, in 2 orders: $2 \\times 5! = 240$. That leaves 480.",
+    "per_choice": {
+     "A": "Places only the others.",
+     "B": "The orders that break the rule.",
+     "D": "Close, but no right step leads to it.",
+     "E": "Leaves out the rule."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took away the orders that break the rule, then listed every order."
+   },
+   "family": "t:gmat-not-side-by-side",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "24"
+    },
+    {
+     "id": "B",
+     "text": "240"
+    },
+    {
+     "id": "C",
+     "text": "480"
+    },
+    {
+     "id": "D",
+     "text": "504"
+    },
+    {
+     "id": "E",
+     "text": "720"
+    }
+   ],
+   "id": "gmat-kept-apart-2941c1b7"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "counting",
+   "skills": [
+    "count the rows to leave out"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "5 students sit in a row of 5 chairs. Hana and Gus, two of the 5, may not sit next to each other. How many different orders are possible?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Count every order, then take away those with Hana and Gus together.",
+    "trap": "Two people together can stand in 2 orders, so count the pairs twice.",
+    "full": "$5! = 120$. Together they act as one, in 2 orders: $2 \\times 4! = 48$. That leaves 72.",
+    "per_choice": {
+     "A": "Places only the others.",
+     "C": "Close, but no right step leads to it.",
+     "D": "Forgets that the two can be side by side in 2 orders.",
+     "E": "Leaves out the rule."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Took away the orders that break the rule, then listed every order."
+   },
+   "family": "t:gmat-not-side-by-side",
+   "variant": "10",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6"
+    },
+    {
+     "id": "B",
+     "text": "72"
+    },
+    {
+     "id": "C",
+     "text": "78"
+    },
+    {
+     "id": "D",
+     "text": "96"
+    },
+    {
+     "id": "E",
+     "text": "120"
+    }
+   ],
+   "id": "gmat-kept-apart-ced1cb2f"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "sets",
+   "skills": [
+    "three groups that overlap"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a class of 37 students, 24 are in the chess club, 20 are in the drama club and 18 are in the garden club. Exactly 11 students are in exactly two of the clubs. Every student is in at least one. How many students are in all three?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Add the clubs: $24 + 20 + 18 = 62$. Students in two clubs are counted twice, students in three are counted three times.",
+    "trap": "A student in all three clubs is two extra counts, not one.",
+    "full": "$62 - 11 - 2t = 37$, so $t = 7$.",
+    "per_choice": {
+     "B": "Close, but put it back into the question and it does not work.",
+     "C": "Close, but put it back into the question and it does not work.",
+     "D": "The students in exactly two.",
+     "E": "Takes off the students in all three once. They were counted three times."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the count, starting from a class built part by part."
+   },
+   "family": "t:gmat-three-clubs",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "10"
+    },
+    {
+     "id": "D",
+     "text": "11"
+    },
+    {
+     "id": "E",
+     "text": "14"
+    }
+   ],
+   "id": "gmat-three-clubs-8828d9d9"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "sets",
+   "skills": [
+    "three groups that overlap"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a class of 38 students, 16 are in the chess club, 16 are in the drama club and 22 are in the garden club. Exactly 14 students are in exactly two of the clubs. 4 students are in none of them. How many students are in all three?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Add the clubs: $16 + 16 + 22 = 54$. Students in two clubs are counted twice, students in three are counted three times.",
+    "trap": "A student in all three clubs is two extra counts, not one.",
+    "full": "$54 - 14 - 2t = 34$, so $t = 3$.",
+    "per_choice": {
+     "A": "Everyone counted more than once.",
+     "B": "The students in exactly two.",
+     "C": "Close, but put it back into the question and it does not work.",
+     "E": "Close, but put it back into the question and it does not work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the count, starting from a class built part by part."
+   },
+   "family": "t:gmat-three-clubs",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "16"
+    },
+    {
+     "id": "B",
+     "text": "14"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "3"
+    },
+    {
+     "id": "E",
+     "text": "2"
+    }
+   ],
+   "id": "gmat-three-clubs-f0f420a2"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "sets",
+   "skills": [
+    "three groups that overlap"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a class of 46 students, 20 are in the chess club, 24 are in the drama club and 25 are in the garden club. Exactly 14 students are in exactly two of the clubs. 5 students are in none of them. How many students are in all three?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Add the clubs: $20 + 24 + 25 = 69$. Students in two clubs are counted twice, students in three are counted three times.",
+    "trap": "A student in all three clubs is two extra counts, not one.",
+    "full": "$69 - 14 - 2t = 41$, so $t = 7$.",
+    "per_choice": {
+     "A": "Everyone counted more than once.",
+     "B": "Takes off the students in all three once. They were counted three times.",
+     "C": "Close, but put it back into the question and it does not work.",
+     "D": "Close, but put it back into the question and it does not work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved the count, starting from a class built part by part."
+   },
+   "family": "t:gmat-three-clubs",
+   "variant": "13",
+   "choices": [
+    {
+     "id": "A",
+     "text": "23"
+    },
+    {
+     "id": "B",
+     "text": "14"
+    },
+    {
+     "id": "C",
+     "text": "10"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    },
+    {
+     "id": "E",
+     "text": "7"
+    }
+   ],
+   "id": "gmat-three-clubs-6192f98e"
+  }
+ ]
+}

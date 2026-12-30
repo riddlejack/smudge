@@ -1,0 +1,5494 @@
+{
+ "format": 1,
+ "pack": "act-quant-functions",
+ "exam": "act",
+ "title": "Functions",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "notation",
+   "skills": [
+    "put a negative number into a function"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $f(x) = 4x^2 + 5x - 4$, what is $f(-2)$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Put $-2$ in parentheses: $4(-2)^2 + 5(-2) - 4$.",
+    "trap": "The square of a negative number is positive.",
+    "full": "$16 - 10 - 4 = 2$.",
+    "per_choice": {
+     "A": "Squares the $4$ as well as the $x$.",
+     "B": "Loses the minus sign in $5(-2)$.",
+     "C": "Leaves off the last term."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Put the number in term by term, then checked with nested multiplication."
+   },
+   "family": "t:act-function-at-a-negative",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "50"
+    },
+    {
+     "id": "B",
+     "text": "22"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "2"
+    }
+   ],
+   "id": "act-function-at-a-negative-81369787"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "notation",
+   "skills": [
+    "put a negative number into a function"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $f(x) = -2x^2 + 6x + 1$, what is $f(-3)$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Put $-3$ in parentheses: $-2(-3)^2 + 6(-3) + 1$.",
+    "trap": "The square of a negative number is positive.",
+    "full": "$-18 - 18 + 1 = -35$.",
+    "per_choice": {
+     "A": "Has the wrong sign on the last term.",
+     "B": "Leaves off the last term.",
+     "D": "Doubles $x$ instead of squaring it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Put the number in term by term, then checked with nested multiplication."
+   },
+   "family": "t:act-function-at-a-negative",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-37$"
+    },
+    {
+     "id": "B",
+     "text": "$-36$"
+    },
+    {
+     "id": "C",
+     "text": "$-35$"
+    },
+    {
+     "id": "D",
+     "text": "$-5$"
+    }
+   ],
+   "id": "act-function-at-a-negative-0fc9848c"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "notation",
+   "skills": [
+    "put a negative number into a function"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $f(x) = -3x^2 + 5x + 11$, what is $f(-3)$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Put $-3$ in parentheses: $-3(-3)^2 + 5(-3) + 11$.",
+    "trap": "The square of a negative number is positive.",
+    "full": "$-27 - 15 + 11 = -31$.",
+    "per_choice": {
+     "A": "Has the wrong sign on the last term.",
+     "C": "Loses the minus sign in $5(-3)$.",
+     "D": "Squares the $-3$ as well as the $x$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Put the number in term by term, then checked with nested multiplication."
+   },
+   "family": "t:act-function-at-a-negative",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-53$"
+    },
+    {
+     "id": "B",
+     "text": "$-31$"
+    },
+    {
+     "id": "C",
+     "text": "$-1$"
+    },
+    {
+     "id": "D",
+     "text": "77"
+    }
+   ],
+   "id": "act-function-at-a-negative-7dbaf454"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "turn a logarithm into a power"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $\\log_{16} x = \\frac{3}{2}$, then $x =$ ?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Rewrite it as a power: $x = 16^{\\frac{3}{2}}$.",
+    "trap": "In a fraction power, the bottom is the root and the top is the power.",
+    "full": "The square root of 16 is 4, and $4^3 = 64$.",
+    "per_choice": {
+     "B": "Multiplies 16 by the fraction.",
+     "C": "Uses the bottom of the fraction as the power.",
+     "D": "Takes the root but not the power."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the root and the power, then checked whole numbers until one fit."
+   },
+   "family": "t:act-log-to-power",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "64"
+    },
+    {
+     "id": "B",
+     "text": "24"
+    },
+    {
+     "id": "C",
+     "text": "16"
+    },
+    {
+     "id": "D",
+     "text": "4"
+    }
+   ],
+   "id": "act-log-to-power-a6eeb26e"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "turn a logarithm into a power"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $\\log_{8} x = \\frac{5}{3}$, then $x =$ ?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Rewrite it as a power: $x = 8^{\\frac{5}{3}}$.",
+    "trap": "In a fraction power, the bottom is the root and the top is the power.",
+    "full": "The cube root of 8 is 2, and $2^5 = 32$.",
+    "per_choice": {
+     "A": "Takes the root but not the power.",
+     "B": "Multiplies by the top of the fraction instead of raising to it.",
+     "D": "Multiplies 8 by 5."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the root and the power, then checked whole numbers until one fit."
+   },
+   "family": "t:act-log-to-power",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "10"
+    },
+    {
+     "id": "C",
+     "text": "32"
+    },
+    {
+     "id": "D",
+     "text": "40"
+    }
+   ],
+   "id": "act-log-to-power-de4f9d30"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "turn a logarithm into a power"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $\\log_{64} x = \\frac{2}{3}$, then $x =$ ?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Rewrite it as a power: $x = 64^{\\frac{2}{3}}$.",
+    "trap": "In a fraction power, the bottom is the root and the top is the power.",
+    "full": "The cube root of 64 is 4, and $4^2 = 16$.",
+    "per_choice": {
+     "A": "Takes the root but not the power.",
+     "C": "Uses the bottom of the fraction as the power.",
+     "D": "Multiplies 64 by 2."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the root and the power, then checked whole numbers until one fit."
+   },
+   "family": "t:act-log-to-power",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "16"
+    },
+    {
+     "id": "C",
+     "text": "64"
+    },
+    {
+     "id": "D",
+     "text": "128"
+    }
+   ],
+   "id": "act-log-to-power-7f63258b"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "notation",
+   "skills": [
+    "put one function inside another"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $f(x) = x^2 - 4$ and $g(x) = 3x - 5$, which of the following expressions is equal to $f(g(x))$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Put all of $g(x)$ where $x$ was: $(3x - 5)^2 - 4$.",
+    "trap": "$(3x - 5)^2$ has a middle term, $-30x$.",
+    "full": "$(3x - 5)^2 = 9x^2 - 30x + 25$. Then $25 - 4 = 21$, which gives $9x^2 - 30x + 21$.",
+    "per_choice": {
+     "A": "Squares each term on its own and loses the middle term.",
+     "C": "Puts $f$ inside $g$, which is the other order.",
+     "D": "Has only half of the middle term."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Expanded the square, then checked every choice at seven values of x."
+   },
+   "family": "t:act-composed-functions",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$9x^2 + 21$"
+    },
+    {
+     "id": "B",
+     "text": "$9x^2 - 30x + 21$"
+    },
+    {
+     "id": "C",
+     "text": "$3x^2 - 17$"
+    },
+    {
+     "id": "D",
+     "text": "$9x^2 - 15x + 21$"
+    }
+   ],
+   "id": "act-composed-functions-9a3cf4bf"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "notation",
+   "skills": [
+    "put one function inside another"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $f(x) = x^2 + 6$ and $g(x) = 4x + 1$, which of the following expressions is equal to $f(g(x))$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Put all of $g(x)$ where $x$ was: $(4x + 1)^2 + 6$.",
+    "trap": "$(4x + 1)^2$ has a middle term, $8x$.",
+    "full": "$(4x + 1)^2 = 16x^2 + 8x + 1$. Then $1 + 6 = 7$, which gives $16x^2 + 8x + 7$.",
+    "per_choice": {
+     "A": "Squares each term on its own and loses the middle term.",
+     "B": "Forgets to square the 4.",
+     "D": "Puts $f$ inside $g$, which is the other order."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Expanded the square, then checked every choice at seven values of x."
+   },
+   "family": "t:act-composed-functions",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$16x^2 + 7$"
+    },
+    {
+     "id": "B",
+     "text": "$4x^2 + 8x + 7$"
+    },
+    {
+     "id": "C",
+     "text": "$16x^2 + 8x + 7$"
+    },
+    {
+     "id": "D",
+     "text": "$4x^2 + 25$"
+    }
+   ],
+   "id": "act-composed-functions-1f8748f2"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "notation",
+   "skills": [
+    "put one function inside another"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $f(x) = x^2 - 1$ and $g(x) = 3x + 4$, which of the following expressions is equal to $f(g(x))$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Put all of $g(x)$ where $x$ was: $(3x + 4)^2 - 1$.",
+    "trap": "$(3x + 4)^2$ has a middle term, $24x$.",
+    "full": "$(3x + 4)^2 = 9x^2 + 24x + 16$. Then $16 - 1 = 15$, which gives $9x^2 + 24x + 15$.",
+    "per_choice": {
+     "A": "Has only half of the middle term.",
+     "B": "Leaves off the $-1$.",
+     "D": "Squares each term on its own and loses the middle term."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Expanded the square, then checked every choice at seven values of x."
+   },
+   "family": "t:act-composed-functions",
+   "variant": "9",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$9x^2 + 12x + 15$"
+    },
+    {
+     "id": "B",
+     "text": "$9x^2 + 24x + 16$"
+    },
+    {
+     "id": "C",
+     "text": "$9x^2 + 24x + 15$"
+    },
+    {
+     "id": "D",
+     "text": "$9x^2 + 15$"
+    }
+   ],
+   "id": "act-composed-functions-e55d0def"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "sequences",
+   "skills": [
+    "geometric sequences"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The first 3 terms of a geometric sequence are $6$, $18$, and $54$. What is the 7th term?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Each term is the one before times $3$.",
+    "trap": "The 7th term takes 6 multiplications, not 7.",
+    "full": "$6 \\times (3)^6 = 4{,}374$. In full: $6$, $18$, $54$, $162$, $486$, $1{,}458$, $4{,}374$.",
+    "per_choice": {
+     "A": "Stops one term early.",
+     "C": "Multiplies by the number of steps instead of repeating the multiplication.",
+     "D": "Goes one term too far."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the formula, then checked by writing out the terms."
+   },
+   "family": "t:act-geometric-term",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$1{,}458$"
+    },
+    {
+     "id": "B",
+     "text": "$4{,}374$"
+    },
+    {
+     "id": "C",
+     "text": "$108$"
+    },
+    {
+     "id": "D",
+     "text": "$13{,}122$"
+    }
+   ],
+   "id": "act-geometric-term-9a9afbf0"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "sequences",
+   "skills": [
+    "geometric sequences"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The first 3 terms of a geometric sequence are $48$, $72$, and $108$. What is the 7th term?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Each term is the one before times $\\frac{3}{2}$.",
+    "trap": "The 7th term takes 6 multiplications, not 7.",
+    "full": "$48 \\times (\\frac{3}{2})^6 = \\frac{2187}{4}$. In full: $48$, $72$, $108$, $162$, $243$, $\\frac{729}{2}$, $\\frac{2187}{4}$.",
+    "per_choice": {
+     "A": "Adds the same number each time, as in an arithmetic sequence.",
+     "B": "Goes one term too far.",
+     "C": "Multiplies by the number of steps instead of repeating the multiplication."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the formula, then checked by writing out the terms."
+   },
+   "family": "t:act-geometric-term",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$192$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{6561}{8}$"
+    },
+    {
+     "id": "C",
+     "text": "$432$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{2187}{4}$"
+    }
+   ],
+   "id": "act-geometric-term-d181a557"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "sequences",
+   "skills": [
+    "geometric sequences"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The first 3 terms of a geometric sequence are $12$, $-6$, and $3$. What is the 6th term?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Each term is the one before times $-\\frac{1}{2}$.",
+    "trap": "The 6th term takes 5 multiplications, not 6.",
+    "full": "$12 \\times (-\\frac{1}{2})^5 = -\\frac{3}{8}$. In full: $12$, $-6$, $3$, $-\\frac{3}{2}$, $\\frac{3}{4}$, $-\\frac{3}{8}$.",
+    "per_choice": {
+     "B": "Goes one term too far.",
+     "C": "Has the wrong sign.",
+     "D": "Stops one term early."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the formula, then checked by writing out the terms."
+   },
+   "family": "t:act-geometric-term",
+   "variant": "16",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-\\frac{3}{8}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{3}{16}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{3}{8}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{3}{4}$"
+    }
+   ],
+   "id": "act-geometric-term-13e64196"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "notation",
+   "skills": [
+    "where a rational function is undefined"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "For what values of $x$ is $\\frac{x + 2}{x^2 + 6x - 16}$ undefined?",
+   "key": "B",
+   "explanation": {
+    "key_step": "A fraction is undefined when its bottom is 0: $(x + 8)(x - 2) = 0$.",
+    "trap": "The top does not matter here. A zero on top just makes the whole thing 0.",
+    "full": "The bottom is 0 at $x = -8$ and at $x = 2$.",
+    "per_choice": {
+     "A": "Has the wrong signs. A factor of $x - a$ is zero at $a$.",
+     "C": "Uses the numbers in the equation, not its solutions.",
+     "D": "That makes the top zero, so the value is 0, not undefined."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored the bottom, then checked every integer from -50 to 50."
+   },
+   "family": "t:act-undefined-values",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-2$ and $8$"
+    },
+    {
+     "id": "B",
+     "text": "$-8$ and $2$"
+    },
+    {
+     "id": "C",
+     "text": "$-16$ and $-6$"
+    },
+    {
+     "id": "D",
+     "text": "$-2$ only"
+    }
+   ],
+   "id": "act-undefined-values-1b6e4c7b"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "notation",
+   "skills": [
+    "where a rational function is undefined"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "For what values of $x$ is $\\frac{x - 4}{x^2 - 6x - 7}$ undefined?",
+   "key": "B",
+   "explanation": {
+    "key_step": "A fraction is undefined when its bottom is 0: $(x + 1)(x - 7) = 0$.",
+    "trap": "The top does not matter here. A zero on top just makes the whole thing 0.",
+    "full": "The bottom is 0 at $x = -1$ and at $x = 7$.",
+    "per_choice": {
+     "A": "Uses the numbers in the equation, not its solutions.",
+     "C": "Mixes a zero of the top with a zero of the bottom.",
+     "D": "That makes the top zero, so the value is 0, not undefined."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored the bottom, then checked every integer from -50 to 50."
+   },
+   "family": "t:act-undefined-values",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-7$ and $6$"
+    },
+    {
+     "id": "B",
+     "text": "$-1$ and $7$"
+    },
+    {
+     "id": "C",
+     "text": "$4$ and $7$"
+    },
+    {
+     "id": "D",
+     "text": "$4$ only"
+    }
+   ],
+   "id": "act-undefined-values-0c234089"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "notation",
+   "skills": [
+    "where a rational function is undefined"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "For what values of $x$ is $\\frac{x + 4}{x^2 + 11x + 30}$ undefined?",
+   "key": "A",
+   "explanation": {
+    "key_step": "A fraction is undefined when its bottom is 0: $(x + 5)(x + 6) = 0$.",
+    "trap": "The top does not matter here. A zero on top just makes the whole thing 0.",
+    "full": "The bottom is 0 at $x = -5$ and at $x = -6$.",
+    "per_choice": {
+     "B": "Uses the numbers in the equation, not its solutions.",
+     "C": "Has the wrong signs. A factor of $x - a$ is zero at $a$.",
+     "D": "Mixes a zero of the top with a zero of the bottom."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored the bottom, then checked every integer from -50 to 50."
+   },
+   "family": "t:act-undefined-values",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-6$ and $-5$"
+    },
+    {
+     "id": "B",
+     "text": "$-11$ and $30$"
+    },
+    {
+     "id": "C",
+     "text": "$5$ and $6$"
+    },
+    {
+     "id": "D",
+     "text": "$-5$ and $-4$"
+    }
+   ],
+   "id": "act-undefined-values-93493067"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "trig_functions",
+   "skills": [
+    "amplitude and period"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the minimum value of the function $y = 2\\sin(3x) + 3$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Sine runs from $-1$ to $1$, so multiply by the amplitude and then shift.",
+    "trap": "Do not stop at the amplitude. The number at the end moves the whole graph.",
+    "full": "$2 \\times (-1) + 3 = 1$.",
+    "per_choice": {
+     "B": "The amplitude. The graph is also shifted up or down.",
+     "C": "Uses the number in front of $x$.",
+     "D": "Multiplies by the number in front of $x$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read it from the formula, then checked by stepping through one full wave."
+   },
+   "family": "t:act-wave-shape",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$1$"
+    },
+    {
+     "id": "B",
+     "text": "$2$"
+    },
+    {
+     "id": "C",
+     "text": "$6$"
+    },
+    {
+     "id": "D",
+     "text": "$9$"
+    }
+   ],
+   "id": "act-wave-shape-556242b0"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "trig_functions",
+   "skills": [
+    "amplitude and period"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the period of the function $y = 2\\sin(6x) + 4$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The number in front of $x$ sets the period: $\\frac{2\\pi}{b}$.",
+    "trap": "A larger number in front of $x$ makes the wave repeat sooner, so the period gets shorter.",
+    "full": "$\\frac{2\\pi}{6}$ is $\\frac{\\pi}{3}$.",
+    "per_choice": {
+     "A": "Multiplies $2\\pi$ by the number instead of dividing.",
+     "B": "Reads the number in front of $x$ as the period.",
+     "C": "The period of plain $\\sin x$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read it from the formula, then checked by stepping through one full wave."
+   },
+   "family": "t:act-wave-shape",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$12\\pi$"
+    },
+    {
+     "id": "B",
+     "text": "$6\\pi$"
+    },
+    {
+     "id": "C",
+     "text": "$2\\pi$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{\\pi}{3}$"
+    }
+   ],
+   "id": "act-wave-shape-1f0a45e6"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "trig_functions",
+   "skills": [
+    "amplitude and period"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the minimum value of the function $y = 3\\sin(6x) + 2$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Sine runs from $-1$ to $1$, so multiply by the amplitude and then shift.",
+    "trap": "Do not stop at the amplitude. The number at the end moves the whole graph.",
+    "full": "$3 \\times (-1) + 2 = -1$.",
+    "per_choice": {
+     "A": "The greatest value.",
+     "B": "The amplitude. The graph is also shifted up or down.",
+     "C": "Leaves out the amplitude."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read it from the formula, then checked by stepping through one full wave."
+   },
+   "family": "t:act-wave-shape",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$5$"
+    },
+    {
+     "id": "B",
+     "text": "$3$"
+    },
+    {
+     "id": "C",
+     "text": "$1$"
+    },
+    {
+     "id": "D",
+     "text": "$-1$"
+    }
+   ],
+   "id": "act-wave-shape-65b3a7d5"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "notation",
+   "skills": [
+    "choose the right piece of a piecewise function"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The function $f$ is defined by $f(x) = \\begin{cases} x^2 - 2 & \\text{for } x < 1 \\\\ 3 - 2x & \\text{for } x \\ge 1 \\end{cases}$. What is $f(0)$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "$0 < 1$, so use the first rule.",
+    "trap": "Check the condition before you substitute.",
+    "full": "$f(0) = (0)^2 - 2 = -2$.",
+    "per_choice": {
+     "B": "Has the wrong sign inside the rule.",
+     "C": "This is the input, not the output.",
+     "D": "Uses the rule for the other part of the domain."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Picked the rule, then tested both conditions."
+   },
+   "family": "t:act-right-piece",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-2$"
+    },
+    {
+     "id": "B",
+     "text": "$2$"
+    },
+    {
+     "id": "C",
+     "text": "$0$"
+    },
+    {
+     "id": "D",
+     "text": "$3$"
+    }
+   ],
+   "id": "act-right-piece-836f8b27"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "notation",
+   "skills": [
+    "choose the right piece of a piecewise function"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The function $f$ is defined by $f(x) = \\begin{cases} x^2 - 5 & \\text{for } x < -1 \\\\ 8 - x & \\text{for } x \\ge -1 \\end{cases}$. What is $f(-1)$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "$-1 \\ge -1$, so use the second rule.",
+    "trap": "The boundary belongs to the piece with $\\ge$.",
+    "full": "$f(-1) = 8 - (-1) = 9$.",
+    "per_choice": {
+     "A": "Adds the values from both rules. Only one rule applies.",
+     "B": "Uses the rule for the other part of the domain.",
+     "C": "Has a sign error with the negative number."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Picked the rule, then tested both conditions."
+   },
+   "family": "t:act-right-piece",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$5$"
+    },
+    {
+     "id": "B",
+     "text": "$-4$"
+    },
+    {
+     "id": "C",
+     "text": "$7$"
+    },
+    {
+     "id": "D",
+     "text": "$9$"
+    }
+   ],
+   "id": "act-right-piece-4c2158cc"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "notation",
+   "skills": [
+    "choose the right piece of a piecewise function"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The function $f$ is defined by $f(x) = \\begin{cases} x^2 - 3 & \\text{for } x < -3 \\\\ 2 - 3x & \\text{for } x \\ge -3 \\end{cases}$. What is $f(-7)$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "$-7 < -3$, so use the first rule.",
+    "trap": "Check the condition before you substitute.",
+    "full": "$f(-7) = (-7)^2 - 3 = 46$.",
+    "per_choice": {
+     "A": "Has a sign error with the negative number.",
+     "B": "This is the input, not the output.",
+     "D": "Uses the rule for the other part of the domain."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Picked the rule, then tested both conditions."
+   },
+   "family": "t:act-right-piece",
+   "variant": "13",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-52$"
+    },
+    {
+     "id": "B",
+     "text": "$-7$"
+    },
+    {
+     "id": "C",
+     "text": "$46$"
+    },
+    {
+     "id": "D",
+     "text": "$23$"
+    }
+   ],
+   "id": "act-right-piece-6cb6c5fb"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "notation",
+   "skills": [
+    "read a composition from a table"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table gives values of $f(x)$ and $g(x)$ for some values of $x$. What is the value of $f(g(1))$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Start inside: $g(1) = 3$.",
+    "trap": "Work from the inside out.",
+    "full": "$g(1) = 3$, and $f(3) = 1$.",
+    "per_choice": {
+     "B": "This is $f(1)$.",
+     "C": "This is $g(f(1))$. The inside function goes first.",
+     "D": "Multiplies the two values. The parentheses mean a function of a function."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the table twice, in order."
+   },
+   "family": "t:act-table-inside-a-table",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "6"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "x",
+     "f(x)",
+     "g(x)"
+    ],
+    "rows": [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      2,
+      3,
+      4
+     ],
+     [
+      3,
+      1,
+      5
+     ],
+     [
+      4,
+      4,
+      1
+     ],
+     [
+      5,
+      5,
+      2
+     ]
+    ]
+   },
+   "id": "act-table-inside-a-table-07635604"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "notation",
+   "skills": [
+    "read a composition from a table"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table gives values of $f(x)$ and $g(x)$ for some values of $x$. What is the value of $f(g(5))$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Start inside: $g(5) = 1$.",
+    "trap": "Work from the inside out.",
+    "full": "$g(5) = 1$, and $f(1) = 1$.",
+    "per_choice": {
+     "A": "Adds the two values.",
+     "B": "This is $f(5)$.",
+     "C": "This is $g(f(5))$. The inside function goes first."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the table twice, in order."
+   },
+   "family": "t:act-table-inside-a-table",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "2"
+    },
+    {
+     "id": "D",
+     "text": "1"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "x",
+     "f(x)",
+     "g(x)"
+    ],
+    "rows": [
+     [
+      1,
+      1,
+      5
+     ],
+     [
+      2,
+      5,
+      4
+     ],
+     [
+      3,
+      4,
+      2
+     ],
+     [
+      4,
+      2,
+      3
+     ],
+     [
+      5,
+      3,
+      1
+     ]
+    ]
+   },
+   "id": "act-table-inside-a-table-ae810692"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "notation",
+   "skills": [
+    "read a composition from a table"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table gives values of $f(x)$ and $g(x)$ for some values of $x$. What is the value of $f(g(1))$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Start inside: $g(1) = 1$.",
+    "trap": "Work from the inside out.",
+    "full": "$g(1) = 1$, and $f(1) = 4$.",
+    "per_choice": {
+     "A": "This is $g(1)$, which still has to go into $f$.",
+     "B": "This is $g(f(1))$. The inside function goes first.",
+     "D": "Adds the two values."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the table twice, in order."
+   },
+   "family": "t:act-table-inside-a-table",
+   "variant": "22",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "5"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "x",
+     "f(x)",
+     "g(x)"
+    ],
+    "rows": [
+     [
+      1,
+      4,
+      1
+     ],
+     [
+      2,
+      1,
+      2
+     ],
+     [
+      3,
+      3,
+      5
+     ],
+     [
+      4,
+      5,
+      3
+     ],
+     [
+      5,
+      2,
+      4
+     ]
+    ]
+   },
+   "id": "act-table-inside-a-table-7b918ed1"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "notation",
+   "skills": [
+    "find an inverse function"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Given that $f(x) = 8x + 9$, which of the following expressions is equal to $f^{-1}(x)$, the inverse function?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Write $y = f(x)$, swap $x$ and $y$, and solve for $y$.",
+    "trap": "$f^{-1}(x)$ means the inverse function. It does not mean 1 over $f(x)$.",
+    "full": "Undo the steps in the opposite order: subtract 9, then divide by 8.",
+    "per_choice": {
+     "A": "Divides $x$ by 8 but not the 9.",
+     "B": "This is the reciprocal, not the inverse.",
+     "C": "This is the opposite of the function, not the inverse."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Undid the steps, then checked that the two functions cancel at three values."
+   },
+   "family": "t:act-undo-the-function",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{x}{8} - 9$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{1}{8x + 9}$"
+    },
+    {
+     "id": "C",
+     "text": "$-8x - 9$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{x - 9}{8}$"
+    }
+   ],
+   "id": "act-undo-the-function-c1615209"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "notation",
+   "skills": [
+    "find an inverse function"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Given that $f(x) = \\sqrt{3x + 6}$ for $x \\ge -2$, which of the following expressions is equal to $f^{-1}(x)$, the inverse function, for $x \\ge 0$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Write $y = f(x)$, swap $x$ and $y$, and solve for $y$.",
+    "trap": "$f^{-1}(x)$ means the inverse function. It does not mean 1 over $f(x)$.",
+    "full": "Undo the steps in the opposite order: square, then subtract 6, then divide by 3.",
+    "per_choice": {
+     "A": "This is the reciprocal, not the inverse.",
+     "B": "Squares the inside. That does not undo the function.",
+     "D": "Divides $x^2$ by 3 but not the 6."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Undid the steps, then checked that the two functions cancel at three values."
+   },
+   "family": "t:act-undo-the-function",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{1}{\\sqrt{3x + 6}}$"
+    },
+    {
+     "id": "B",
+     "text": "$(3x + 6)^2$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{x^2 - 6}{3}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{x^2}{3} - 6$"
+    }
+   ],
+   "id": "act-undo-the-function-46e37595"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "notation",
+   "skills": [
+    "find an inverse function"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Given that $f(x) = x^3 + 6$, which of the following expressions is equal to $f^{-1}(x)$, the inverse function?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Write $y = f(x)$, swap $x$ and $y$, and solve for $y$.",
+    "trap": "$f^{-1}(x)$ means the inverse function. It does not mean 1 over $f(x)$.",
+    "full": "Undo the steps in the opposite order: subtract 6, then take the cube root.",
+    "per_choice": {
+     "A": "Takes the cube root before moving the 6.",
+     "C": "Cubes instead of taking the cube root.",
+     "D": "Has the wrong sign on the constant."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Undid the steps, then checked that the two functions cancel at three values."
+   },
+   "family": "t:act-undo-the-function",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\sqrt[3]{x} - 6$"
+    },
+    {
+     "id": "B",
+     "text": "$\\sqrt[3]{x - 6}$"
+    },
+    {
+     "id": "C",
+     "text": "$(x - 6)^3$"
+    },
+    {
+     "id": "D",
+     "text": "$\\sqrt[3]{x + 6}$"
+    }
+   ],
+   "id": "act-undo-the-function-766e4858"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "graphs",
+   "skills": [
+    "shift a graph up, down, left or right"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Let $f(x) = 5x^2$. In the standard $(x, y)$ coordinate plane, the graph of $y = f(x)$ is changed to the graph of $y = f(x + 7)$. How does the graph move?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The 7 is inside the parentheses, so the graph moves left or right.",
+    "trap": "Inside the parentheses, the direction is the opposite of the sign.",
+    "full": "The vertex moves from $(0, 0)$ to $(-7, 0)$, which is 7 left.",
+    "per_choice": {
+     "B": "The change is inside the parentheses, so the graph moves left or right.",
+     "C": "A change inside the parentheses moves the graph the opposite way from its sign.",
+     "D": "The change is inside the parentheses, so the graph moves left or right."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the rule, then followed the vertex."
+   },
+   "family": "t:act-which-shift",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It moves left 7 coordinate units."
+    },
+    {
+     "id": "B",
+     "text": "It moves up 7 coordinate units."
+    },
+    {
+     "id": "C",
+     "text": "It moves right 7 coordinate units."
+    },
+    {
+     "id": "D",
+     "text": "It moves down 7 coordinate units."
+    }
+   ],
+   "id": "act-which-shift-3442dee9"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "graphs",
+   "skills": [
+    "shift a graph up, down, left or right"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Let $f(x) = -4x^2$. In the standard $(x, y)$ coordinate plane, the graph of $y = f(x)$ is changed to the graph of $y = f(x - 6)$. How does the graph move?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The 6 is inside the parentheses, so the graph moves left or right.",
+    "trap": "Inside the parentheses, the direction is the opposite of the sign.",
+    "full": "The vertex moves from $(0, 0)$ to $(6, 0)$, which is 6 right.",
+    "per_choice": {
+     "B": "The change is inside the parentheses, so the graph moves left or right.",
+     "C": "A change inside the parentheses moves the graph the opposite way from its sign.",
+     "D": "The change is inside the parentheses, so the graph moves left or right."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the rule, then followed the vertex."
+   },
+   "family": "t:act-which-shift",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It moves right 6 coordinate units."
+    },
+    {
+     "id": "B",
+     "text": "It moves up 6 coordinate units."
+    },
+    {
+     "id": "C",
+     "text": "It moves left 6 coordinate units."
+    },
+    {
+     "id": "D",
+     "text": "It moves down 6 coordinate units."
+    }
+   ],
+   "id": "act-which-shift-df08b547"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "graphs",
+   "skills": [
+    "shift a graph up, down, left or right"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Let $f(x) = 3x^2$. In the standard $(x, y)$ coordinate plane, the graph of $y = f(x)$ is changed to the graph of $y = f(x + 4)$. How does the graph move?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The 4 is inside the parentheses, so the graph moves left or right.",
+    "trap": "Inside the parentheses, the direction is the opposite of the sign.",
+    "full": "The vertex moves from $(0, 0)$ to $(-4, 0)$, which is 4 left.",
+    "per_choice": {
+     "A": "The change is inside the parentheses, so the graph moves left or right.",
+     "C": "A change inside the parentheses moves the graph the opposite way from its sign.",
+     "D": "The change is inside the parentheses, so the graph moves left or right."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the rule, then followed the vertex."
+   },
+   "family": "t:act-which-shift",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It moves up 4 coordinate units."
+    },
+    {
+     "id": "B",
+     "text": "It moves left 4 coordinate units."
+    },
+    {
+     "id": "C",
+     "text": "It moves right 4 coordinate units."
+    },
+    {
+     "id": "D",
+     "text": "It moves down 4 coordinate units."
+    }
+   ],
+   "id": "act-which-shift-76982d7d"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "graphs",
+   "skills": [
+    "domain and range from a graph"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The entire graph of the function $y = f(x)$ is shown in the standard $(x, y)$ coordinate plane. What is the domain of $f$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The domain is the set of $x$-values, from left to right.",
+    "trap": "The domain is about $x$. The range is about $y$, and the turning point counts.",
+    "full": "The graph runs from $x = 1$ to $x = 4$.",
+    "per_choice": {
+     "A": "The graph stops at two endpoints.",
+     "B": "This is the range.",
+     "C": "Uses the heights of the two endpoints, not their $x$-values."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the ends and the turning point, then computed heights along the curve."
+   },
+   "family": "t:act-range-of-a-piece",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "All real numbers"
+    },
+    {
+     "id": "B",
+     "text": "$-6 \\le x \\le -2$"
+    },
+    {
+     "id": "C",
+     "text": "$-6 \\le x \\le -3$"
+    },
+    {
+     "id": "D",
+     "text": "$1 \\le x \\le 4$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "-1*(x - 2)^2 - 2",
+      "domain": [
+       1,
+       4
+      ]
+     }
+    ],
+    "points": [
+     {
+      "x": 1,
+      "y": -3
+     },
+     {
+      "x": 4,
+      "y": -6
+     }
+    ],
+    "x": {
+     "min": -6,
+     "max": 6,
+     "step": 1
+    },
+    "y": {
+     "min": -8,
+     "max": 8,
+     "step": 1
+    }
+   },
+   "id": "act-range-of-a-piece-063db185"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "graphs",
+   "skills": [
+    "domain and range from a graph"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The entire graph of the function $y = f(x)$ is shown in the standard $(x, y)$ coordinate plane. What is the range of $f$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The range is the set of $y$-values, from lowest to highest.",
+    "trap": "The domain is about $x$. The range is about $y$, and the turning point counts.",
+    "full": "The highest point is at $y = -2$, and the lowest endpoint is at $y = -6$.",
+    "per_choice": {
+     "A": "This is the domain.",
+     "B": "Uses the heights of the two endpoints and misses the turning point.",
+     "D": "Uses only the turning point as a limit. This graph has two endpoints."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the ends and the turning point, then computed heights along the curve."
+   },
+   "family": "t:act-range-of-a-piece",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$0 \\le y \\le 3$"
+    },
+    {
+     "id": "B",
+     "text": "$-6 \\le y \\le -3$"
+    },
+    {
+     "id": "C",
+     "text": "$-6 \\le y \\le -2$"
+    },
+    {
+     "id": "D",
+     "text": "$y \\le -2$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "-1*(x - 1)^2 - 2",
+      "domain": [
+       0,
+       3
+      ]
+     }
+    ],
+    "points": [
+     {
+      "x": 0,
+      "y": -3
+     },
+     {
+      "x": 3,
+      "y": -6
+     }
+    ],
+    "x": {
+     "min": -6,
+     "max": 6,
+     "step": 1
+    },
+    "y": {
+     "min": -8,
+     "max": 8,
+     "step": 1
+    }
+   },
+   "id": "act-range-of-a-piece-5e1a1df2"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "graphs",
+   "skills": [
+    "domain and range from a graph"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The entire graph of the function $y = f(x)$ is shown in the standard $(x, y)$ coordinate plane. What is the range of $f$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The range is the set of $y$-values, from lowest to highest.",
+    "trap": "The domain is about $x$. The range is about $y$, and the turning point counts.",
+    "full": "The highest point is at $y = -1$, and the lowest endpoint is at $y = -5$.",
+    "per_choice": {
+     "A": "Uses only the turning point as a limit. This graph has two endpoints.",
+     "B": "Uses the coordinates of the turning point.",
+     "D": "The graph stops at two endpoints."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the ends and the turning point, then computed heights along the curve."
+   },
+   "family": "t:act-range-of-a-piece",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y \\le -1$"
+    },
+    {
+     "id": "B",
+     "text": "$-1 \\le y \\le 0$"
+    },
+    {
+     "id": "C",
+     "text": "$-5 \\le y \\le -1$"
+    },
+    {
+     "id": "D",
+     "text": "All real numbers"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "-1*(x - 0)^2 - 1",
+      "domain": [
+       -2,
+       1
+      ]
+     }
+    ],
+    "points": [
+     {
+      "x": -2,
+      "y": -5
+     },
+     {
+      "x": 1,
+      "y": -2
+     }
+    ],
+    "x": {
+     "min": -6,
+     "max": 6,
+     "step": 1
+    },
+    "y": {
+     "min": -8,
+     "max": 8,
+     "step": 1
+    }
+   },
+   "id": "act-range-of-a-piece-64977bc0"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "graphs",
+   "skills": [
+    "asymptotes of a rational function"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the standard $(x, y)$ coordinate plane, what is the horizontal asymptote of the graph of $y = \\frac{5x + 8}{4x - 3}$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "For very large $x$, only the leading terms matter.",
+    "trap": "Vertical comes from a zero in the bottom. Horizontal comes from the leading coefficients.",
+    "full": "$\\frac{5x}{4x} = \\frac{5}{4}$, so the graph levels off at $y = \\frac{5}{4}$.",
+    "per_choice": {
+     "B": "This is the vertical asymptote.",
+     "C": "Turns the ratio of the leading coefficients upside down.",
+     "D": "That happens only when the bottom has a greater degree than the top."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the rule, then evaluated the function at a very large number."
+   },
+   "family": "t:act-lines-it-never-meets",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y = \\frac{5}{4}$"
+    },
+    {
+     "id": "B",
+     "text": "$x = \\frac{3}{4}$"
+    },
+    {
+     "id": "C",
+     "text": "$y = \\frac{4}{5}$"
+    },
+    {
+     "id": "D",
+     "text": "$y = 0$"
+    }
+   ],
+   "id": "act-lines-it-never-meets-5be5a44c"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "graphs",
+   "skills": [
+    "asymptotes of a rational function"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the standard $(x, y)$ coordinate plane, what is the horizontal asymptote of the graph of $y = \\frac{8x + 3}{x + 7}$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "For very large $x$, only the leading terms matter.",
+    "trap": "Vertical comes from a zero in the bottom. Horizontal comes from the leading coefficients.",
+    "full": "$\\frac{8x}{x} = 8$, so the graph levels off at $y = 8$.",
+    "per_choice": {
+     "A": "Uses the two constants. That is the $y$-intercept.",
+     "C": "This is the vertical asymptote.",
+     "D": "Turns the ratio of the leading coefficients upside down."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the rule, then evaluated the function at a very large number."
+   },
+   "family": "t:act-lines-it-never-meets",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y = \\frac{3}{7}$"
+    },
+    {
+     "id": "B",
+     "text": "$y = 8$"
+    },
+    {
+     "id": "C",
+     "text": "$x = -7$"
+    },
+    {
+     "id": "D",
+     "text": "$y = \\frac{1}{8}$"
+    }
+   ],
+   "id": "act-lines-it-never-meets-53125db6"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "graphs",
+   "skills": [
+    "asymptotes of a rational function"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the standard $(x, y)$ coordinate plane, what is the vertical asymptote of the graph of $y = \\frac{8x + 7}{4x - 6}$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "A vertical asymptote is where the bottom is 0: $4x - 6 = 0$.",
+    "trap": "Vertical comes from a zero in the bottom. Horizontal comes from the leading coefficients.",
+    "full": "$4x - 6 = 0$ gives $x = \\frac{3}{2}$, and the top is not 0 there.",
+    "per_choice": {
+     "A": "Uses the two constants. That is the $y$-intercept.",
+     "B": "This is the horizontal asymptote.",
+     "C": "This makes the top 0, so it is an $x$-intercept."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the rule, then evaluated the function near the zero of the bottom."
+   },
+   "family": "t:act-lines-it-never-meets",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x = -\\frac{7}{6}$"
+    },
+    {
+     "id": "B",
+     "text": "$y = 2$"
+    },
+    {
+     "id": "C",
+     "text": "$x = -\\frac{7}{8}$"
+    },
+    {
+     "id": "D",
+     "text": "$x = \\frac{3}{2}$"
+    }
+   ],
+   "id": "act-lines-it-never-meets-c9ee1b3b"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "graphs",
+   "skills": [
+    "match a cubic graph to its factors"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of a polynomial function is shown in the standard $(x, y)$ coordinate plane. Which of the following could be its equation?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The graph crosses the $x$-axis at $-3$, $-2$, and $2$.",
+    "trap": "An intercept at 3 gives the factor $x - 3$. Then check which way the ends point.",
+    "full": "The factors are $(x + 3)$, $(x + 2)$, and $(x - 2)$. The right end goes up, so the leading coefficient is positive.",
+    "per_choice": {
+     "A": "Its $x$-intercepts are the opposites of the ones shown.",
+     "B": "It has the right $x$-intercepts, but its ends point the other way.",
+     "C": "Its $x$-intercepts and its ends are both wrong."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the intercepts, then tested whole numbers and the right end."
+   },
+   "family": "t:act-factors-from-a-graph",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y = \\frac{1}{2}(x + 2)(x - 2)(x - 3)$"
+    },
+    {
+     "id": "B",
+     "text": "$y = -\\frac{1}{2}(x + 3)(x + 2)(x - 2)$"
+    },
+    {
+     "id": "C",
+     "text": "$y = -\\frac{1}{2}(x + 2)(x - 2)(x - 3)$"
+    },
+    {
+     "id": "D",
+     "text": "$y = \\frac{1}{2}(x + 3)(x + 2)(x - 2)$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "0.5*(x + 3)*(x + 2)*(x - 2)"
+     }
+    ],
+    "points": [
+     {
+      "x": -3,
+      "y": 0
+     },
+     {
+      "x": -2,
+      "y": 0
+     },
+     {
+      "x": 2,
+      "y": 0
+     }
+    ],
+    "x": {
+     "min": -6,
+     "max": 6,
+     "step": 1
+    },
+    "y": {
+     "min": -16,
+     "max": 16,
+     "step": 4
+    }
+   },
+   "id": "act-factors-from-a-graph-ffe80314"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "graphs",
+   "skills": [
+    "match a cubic graph to its factors"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of a polynomial function is shown in the standard $(x, y)$ coordinate plane. Which of the following could be its equation?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The graph crosses the $x$-axis at $-2$, $-1$, and $4$.",
+    "trap": "An intercept at 3 gives the factor $x - 3$. Then check which way the ends point.",
+    "full": "The factors are $(x + 2)$, $(x + 1)$, and $(x - 4)$. The right end goes down, so the leading coefficient is negative.",
+    "per_choice": {
+     "A": "It has the right $x$-intercepts, but its ends point the other way.",
+     "B": "It would cross the $x$-axis at $-4$, not at $4$.",
+     "D": "Its $x$-intercepts are the opposites of the ones shown."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the intercepts, then tested whole numbers and the right end."
+   },
+   "family": "t:act-factors-from-a-graph",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y = \\frac{1}{2}(x + 2)(x + 1)(x - 4)$"
+    },
+    {
+     "id": "B",
+     "text": "$y = -\\frac{1}{2}(x + 4)(x + 2)(x + 1)$"
+    },
+    {
+     "id": "C",
+     "text": "$y = -\\frac{1}{2}(x + 2)(x + 1)(x - 4)$"
+    },
+    {
+     "id": "D",
+     "text": "$y = -\\frac{1}{2}(x + 4)(x - 1)(x - 2)$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "-0.5*(x + 2)*(x + 1)*(x - 4)"
+     }
+    ],
+    "points": [
+     {
+      "x": -2,
+      "y": 0
+     },
+     {
+      "x": -1,
+      "y": 0
+     },
+     {
+      "x": 4,
+      "y": 0
+     }
+    ],
+    "x": {
+     "min": -6,
+     "max": 6,
+     "step": 1
+    },
+    "y": {
+     "min": -16,
+     "max": 16,
+     "step": 4
+    }
+   },
+   "id": "act-factors-from-a-graph-a2e15e60"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "graphs",
+   "skills": [
+    "match a cubic graph to its factors"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of a polynomial function is shown in the standard $(x, y)$ coordinate plane. Which of the following could be its equation?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The graph crosses the $x$-axis at $-3$, $-1$, and $3$.",
+    "trap": "An intercept at 3 gives the factor $x - 3$. Then check which way the ends point.",
+    "full": "The factors are $(x + 3)$, $(x + 1)$, and $(x - 3)$. The right end goes down, so the leading coefficient is negative.",
+    "per_choice": {
+     "B": "It has the right $x$-intercepts, but its ends point the other way.",
+     "C": "Its $x$-intercepts and its ends are both wrong.",
+     "D": "Its $x$-intercepts are the opposites of the ones shown."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the intercepts, then tested whole numbers and the right end."
+   },
+   "family": "t:act-factors-from-a-graph",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$y = -\\frac{1}{2}(x + 3)(x + 1)(x - 3)$"
+    },
+    {
+     "id": "B",
+     "text": "$y = \\frac{1}{2}(x + 3)(x + 1)(x - 3)$"
+    },
+    {
+     "id": "C",
+     "text": "$y = \\frac{1}{2}(x + 3)(x - 1)(x - 3)$"
+    },
+    {
+     "id": "D",
+     "text": "$y = -\\frac{1}{2}(x + 3)(x - 1)(x - 3)$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "-0.5*(x + 3)*(x + 1)*(x - 3)"
+     }
+    ],
+    "points": [
+     {
+      "x": -3,
+      "y": 0
+     },
+     {
+      "x": -1,
+      "y": 0
+     },
+     {
+      "x": 3,
+      "y": 0
+     }
+    ],
+    "x": {
+     "min": -6,
+     "max": 6,
+     "step": 1
+    },
+    "y": {
+     "min": -16,
+     "max": 16,
+     "step": 4
+    }
+   },
+   "id": "act-factors-from-a-graph-4632f417"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "combine logarithms"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the value of $\\log_{2} 24 - \\log_{2} 3$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Combine them: $\\log_{2} 24 - \\log_{2} 3 = \\log_{2} 8$.",
+    "trap": "Subtracting logarithms means dividing the numbers inside.",
+    "full": "24 ÷ 3 = 8, and $2^3 = 8$, so the value is 3.",
+    "per_choice": {
+     "A": "$2^2$ is 4, which is too small.",
+     "C": "This is the quotient. The logarithm of it still has to be taken.",
+     "D": "Multiplies by the base instead of finding the exponent."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the rule, then divided by the base again and again."
+   },
+   "family": "t:act-join-the-logs",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "16"
+    }
+   ],
+   "id": "act-join-the-logs-2d33b6e8"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "combine logarithms"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the value of $\\log 2{,}000 - \\log 2$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Combine them: $\\log 2{,}000 - \\log 2 = \\log 1{,}000$.",
+    "trap": "Subtracting logarithms means dividing the numbers inside.",
+    "full": "2,000 ÷ 2 = 1,000, and $10^3 = 1{,}000$, so the value is 3.",
+    "per_choice": {
+     "B": "Divides by 10 instead of finding the exponent.",
+     "C": "This is the quotient. The logarithm of it still has to be taken.",
+     "D": "Subtracts the numbers and leaves out the logarithm."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the rule, then divided by the base again and again."
+   },
+   "family": "t:act-join-the-logs",
+   "variant": "9",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "100"
+    },
+    {
+     "id": "C",
+     "text": "1,000"
+    },
+    {
+     "id": "D",
+     "text": "1,998"
+    }
+   ],
+   "id": "act-join-the-logs-b5366662"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "combine logarithms"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the value of $\\log 900 - \\log 9$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Combine them: $\\log 900 - \\log 9 = \\log 100$.",
+    "trap": "Subtracting logarithms means dividing the numbers inside.",
+    "full": "900 ÷ 9 = 100, and $10^2 = 100$, so the value is 2.",
+    "per_choice": {
+     "A": "Multiplies by the base instead of finding the exponent.",
+     "B": "This is the quotient. The logarithm of it still has to be taken.",
+     "C": "$10^3$ is 1,000, which is too great."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the rule, then divided by the base again and again."
+   },
+   "family": "t:act-join-the-logs",
+   "variant": "11",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1,000"
+    },
+    {
+     "id": "B",
+     "text": "100"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "2"
+    }
+   ],
+   "id": "act-join-the-logs-1cd0740b"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "solve an equation with e"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the real solution of the equation $2e^{2x} = 18$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Divide by 2 first: $e^{2x} = 9$.",
+    "trap": "The 2 is not part of the power, so it has to go before you take a logarithm.",
+    "full": "Taking the natural logarithm gives $2x = \\ln 9$, so $x$ is $\\frac{\\ln 9}{2}$.",
+    "per_choice": {
+     "A": "Raises $e$ to a power instead of taking a logarithm.",
+     "C": "Takes the logarithm first and then divides by 2. The 2 multiplies the power, so it has to go before the logarithm.",
+     "D": "Multiplies by 2 instead of dividing."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved with logarithms, then put the decimal value back."
+   },
+   "family": "t:act-natural-log-solution",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$e^{9}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{\\ln 9}{2}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{\\ln 18}{4}$"
+    },
+    {
+     "id": "D",
+     "text": "$2\\ln 9$"
+    }
+   ],
+   "id": "act-natural-log-solution-bb2cf115"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "solve an equation with e"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the real solution of the equation $5e^{3x} = 45$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Divide by 5 first: $e^{3x} = 9$.",
+    "trap": "The 5 is not part of the power, so it has to go before you take a logarithm.",
+    "full": "Taking the natural logarithm gives $3x = \\ln 9$, so $x$ is $\\frac{\\ln 9}{3}$.",
+    "per_choice": {
+     "A": "Raises $e$ to a power instead of taking a logarithm.",
+     "B": "Multiplies by 3 instead of dividing.",
+     "D": "Takes the logarithm before dividing by 5."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved with logarithms, then put the decimal value back."
+   },
+   "family": "t:act-natural-log-solution",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$e^{9}$"
+    },
+    {
+     "id": "B",
+     "text": "$3\\ln 9$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{\\ln 9}{3}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{\\ln 45}{3}$"
+    }
+   ],
+   "id": "act-natural-log-solution-a9547946"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "solve an equation with e"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the real solution of the equation $7e^x = 42$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Divide by 7 first: $e^x = 6$.",
+    "trap": "The 7 is not part of the power, so it has to go before you take a logarithm.",
+    "full": "Taking the natural logarithm gives $x = \\ln 6$, so $x$ is $\\ln 6$.",
+    "per_choice": {
+     "A": "Leaves out the logarithm.",
+     "B": "Raises $e$ to a power instead of taking a logarithm.",
+     "D": "Takes the logarithm first and then divides by 7. The 7 multiplies the power, so it has to go before the logarithm."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved with logarithms, then put the decimal value back."
+   },
+   "family": "t:act-natural-log-solution",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$6$"
+    },
+    {
+     "id": "B",
+     "text": "$e^{6}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\ln 6$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{\\ln 42}{7}$"
+    }
+   ],
+   "id": "act-natural-log-solution-5f17b2ea"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "sequences",
+   "skills": [
+    "a later term of an arithmetic sequence"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The first 4 terms of an arithmetic sequence are $-2$, $1$, $4$, $7$. What is the 12th term of the sequence?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The common difference is $3$, and there are 11 steps from the 1st term to the 12th.",
+    "trap": "The 12th term is 11 steps from the first, not 12.",
+    "full": "$-2 + 11(3) = 31$.",
+    "per_choice": {
+     "B": "Adds the difference 12 times. From the 1st term to the 12th there are 11 steps.",
+     "C": "Leaves out the first term.",
+     "D": "Starts counting from the 4th term."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the formula, then added the difference one step at a time."
+   },
+   "family": "t:act-arithmetic-term",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$31$"
+    },
+    {
+     "id": "B",
+     "text": "$34$"
+    },
+    {
+     "id": "C",
+     "text": "$36$"
+    },
+    {
+     "id": "D",
+     "text": "$43$"
+    }
+   ],
+   "id": "act-arithmetic-term-dc88b50b"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "sequences",
+   "skills": [
+    "a later term of an arithmetic sequence"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The first 4 terms of an arithmetic sequence are $-4$, $-1$, $2$, $5$. What is the 13th term of the sequence?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The common difference is $3$, and there are 12 steps from the 1st term to the 13th.",
+    "trap": "The 13th term is 12 steps from the first, not 13.",
+    "full": "$-4 + 12(3) = 32$.",
+    "per_choice": {
+     "A": "Adds the difference only 11 times.",
+     "C": "Adds the difference 13 times. From the 1st term to the 13th there are 12 steps.",
+     "D": "Leaves out the first term."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the formula, then added the difference one step at a time."
+   },
+   "family": "t:act-arithmetic-term",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$29$"
+    },
+    {
+     "id": "B",
+     "text": "$32$"
+    },
+    {
+     "id": "C",
+     "text": "$35$"
+    },
+    {
+     "id": "D",
+     "text": "$39$"
+    }
+   ],
+   "id": "act-arithmetic-term-f55b6107"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "sequences",
+   "skills": [
+    "a later term of an arithmetic sequence"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The first 4 terms of an arithmetic sequence are $-2$, $5$, $12$, $19$. What is the 40th term of the sequence?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The common difference is $7$, and there are 39 steps from the 1st term to the 40th.",
+    "trap": "The 40th term is 39 steps from the first, not 40.",
+    "full": "$-2 + 39(7) = 271$.",
+    "per_choice": {
+     "A": "Starts counting from the 4th term.",
+     "B": "Leaves out the first term.",
+     "C": "Adds the difference 40 times. From the 1st term to the 40th there are 39 steps."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the formula, then added the difference one step at a time."
+   },
+   "family": "t:act-arithmetic-term",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$299$"
+    },
+    {
+     "id": "B",
+     "text": "$280$"
+    },
+    {
+     "id": "C",
+     "text": "$278$"
+    },
+    {
+     "id": "D",
+     "text": "$271$"
+    }
+   ],
+   "id": "act-arithmetic-term-1172e078"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "sequences",
+   "skills": [
+    "follow a rule that uses earlier terms"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A sequence is defined by $a_1 = 1$ and $a_n = 2a_{n-1} - 5$ for $n \\ge 2$. What is the value of $a_5$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Work one term at a time: $a_2 = 2(1) - 5 = -3$.",
+    "trap": "Each step uses the term just before it, not the number of the term.",
+    "full": "The terms are $1$, $-3$, $-11$, $-27$, $-59$, so $a_5$ is $-59$.",
+    "per_choice": {
+     "B": "This is $a_4$, one term too early.",
+     "C": "Uses 5 in place of the term before.",
+     "D": "Leaves out the 5 at each step."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Computed term by term, then used a direct formula."
+   },
+   "family": "t:act-rule-from-the-last-term",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-59$"
+    },
+    {
+     "id": "B",
+     "text": "$-27$"
+    },
+    {
+     "id": "C",
+     "text": "$5$"
+    },
+    {
+     "id": "D",
+     "text": "$16$"
+    }
+   ],
+   "id": "act-rule-from-the-last-term-2432bcfe"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "sequences",
+   "skills": [
+    "follow a rule that uses earlier terms"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A sequence is defined by $a_1 = 4$ and $a_n = 2a_{n-1} - 7$ for $n \\ge 2$. What is the value of $a_4$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Work one term at a time: $a_2 = 2(4) - 7 = 1$.",
+    "trap": "Each step uses the term just before it, not the number of the term.",
+    "full": "The terms are $4$, $1$, $-5$, $-17$, so $a_4$ is $-17$.",
+    "per_choice": {
+     "A": "Leaves out the 7 at each step.",
+     "B": "This is $a_3$, one term too early.",
+     "D": "Uses 4 in place of the term before."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Computed term by term, then used a direct formula."
+   },
+   "family": "t:act-rule-from-the-last-term",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$32$"
+    },
+    {
+     "id": "B",
+     "text": "$-5$"
+    },
+    {
+     "id": "C",
+     "text": "$-17$"
+    },
+    {
+     "id": "D",
+     "text": "$1$"
+    }
+   ],
+   "id": "act-rule-from-the-last-term-15094a63"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "sequences",
+   "skills": [
+    "follow a rule that uses earlier terms"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A sequence is defined by $a_1 = 6$ and $a_n = 3a_{n-1} - 6$ for $n \\ge 2$. What is the value of $a_5$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Work one term at a time: $a_2 = 3(6) - 6 = 12$.",
+    "trap": "Each step uses the term just before it, not the number of the term.",
+    "full": "The terms are $6$, $12$, $30$, $84$, $246$, so $a_5$ is $246$.",
+    "per_choice": {
+     "A": "This is $a_6$, one term too far.",
+     "C": "This is $a_4$, one term too early.",
+     "D": "Uses the 6 only once, at the end."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Computed term by term, then used a direct formula."
+   },
+   "family": "t:act-rule-from-the-last-term",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$732$"
+    },
+    {
+     "id": "B",
+     "text": "$246$"
+    },
+    {
+     "id": "C",
+     "text": "$84$"
+    },
+    {
+     "id": "D",
+     "text": "$480$"
+    }
+   ],
+   "id": "act-rule-from-the-last-term-7a910cba"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "sequences",
+   "skills": [
+    "add the terms of an arithmetic sequence"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The first row of a theater has 17 seats. Each row after the first has 5 more seats than the row in front of it. The theater has 16 rows. How many seats are in the theater?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The last row has $17 + 15(5) = 92$.",
+    "trap": "The question asks for the total, not the last term.",
+    "full": "The average of the first and the last is (17 + 92) ÷ 2 = 54.5. Times 16, that is 872.",
+    "per_choice": {
+     "A": "This is the last row only.",
+     "B": "Leaves out the 5 extra each time.",
+     "C": "Adds the total increase only once."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the average of the ends, then added every term."
+   },
+   "family": "t:act-total-of-the-rows",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "92"
+    },
+    {
+     "id": "B",
+     "text": "272"
+    },
+    {
+     "id": "C",
+     "text": "347"
+    },
+    {
+     "id": "D",
+     "text": "872"
+    }
+   ],
+   "id": "act-total-of-the-rows-80cbaeb4"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "sequences",
+   "skills": [
+    "add the terms of an arithmetic sequence"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "On the first day of training, a runner does 18 sit-ups. Each day after that, she does 2 more sit-ups than on the day before. How many sit-ups does she do in all during the first 13 days?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The last day has $18 + 12(2) = 42$.",
+    "trap": "The question asks for the total, not the last term.",
+    "full": "The average of the first and the last is (18 + 42) ÷ 2 = 30. Times 13, that is 390.",
+    "per_choice": {
+     "A": "Leaves out the 2 extra each time.",
+     "B": "Adds the total increase only once.",
+     "D": "Counts 13 increases. There are only 12."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the average of the ends, then added every term."
+   },
+   "family": "t:act-total-of-the-rows",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "234"
+    },
+    {
+     "id": "B",
+     "text": "258"
+    },
+    {
+     "id": "C",
+     "text": "390"
+    },
+    {
+     "id": "D",
+     "text": "403"
+    }
+   ],
+   "id": "act-total-of-the-rows-b4ee7dc9"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "sequences",
+   "skills": [
+    "add the terms of an arithmetic sequence"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The first row of a theater has 8 seats. Each row after the first has 4 more seats than the row in front of it. The theater has 17 rows. How many seats are in the theater?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The last row has $8 + 16(4) = 72$.",
+    "trap": "The question asks for the total, not the last term.",
+    "full": "The average of the first and the last is (8 + 72) ÷ 2 = 40. Times 17, that is 680.",
+    "per_choice": {
+     "B": "Adds the total increase only once.",
+     "C": "Leaves out the 4 extra each time.",
+     "D": "This is the last row only."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the average of the ends, then added every term."
+   },
+   "family": "t:act-total-of-the-rows",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "680"
+    },
+    {
+     "id": "B",
+     "text": "200"
+    },
+    {
+     "id": "C",
+     "text": "136"
+    },
+    {
+     "id": "D",
+     "text": "72"
+    }
+   ],
+   "id": "act-total-of-the-rows-edabccc4"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "trig_functions",
+   "skills": [
+    "sine and cosine on the unit circle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the value of $\\sin\\left(\\frac{4\\pi}{3}\\right)$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "$\\frac{4\\pi}{3}$ is 240°, in quadrant III, with a reference angle of 60°.",
+    "trap": "Cosine goes with $x$ and sine goes with $y$. The quadrant gives the sign.",
+    "full": "$\\sin 60° = \\frac{\\sqrt{3}}{2}$, and sine is negative in quadrant III.",
+    "per_choice": {
+     "A": "Has the wrong sign for quadrant III.",
+     "B": "Has the right sign, but not the value for a reference angle of 60°.",
+     "C": "Has the right sign, but not the value for a reference angle of 60°."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the reference angle, then checked with a decimal value."
+   },
+   "family": "t:act-unit-circle-value",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{\\sqrt{3}}{2}$"
+    },
+    {
+     "id": "B",
+     "text": "$-\\frac{1}{2}$"
+    },
+    {
+     "id": "C",
+     "text": "$-\\frac{\\sqrt{2}}{2}$"
+    },
+    {
+     "id": "D",
+     "text": "$-\\frac{\\sqrt{3}}{2}$"
+    }
+   ],
+   "id": "act-unit-circle-value-751ce40e"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "trig_functions",
+   "skills": [
+    "sine and cosine on the unit circle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the value of $\\sin\\left(\\frac{3\\pi}{4}\\right)$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "$\\frac{3\\pi}{4}$ is 135°, in quadrant II, with a reference angle of 45°.",
+    "trap": "Cosine goes with $x$ and sine goes with $y$. The quadrant gives the sign.",
+    "full": "$\\sin 45° = \\frac{\\sqrt{2}}{2}$, and sine is positive in quadrant II.",
+    "per_choice": {
+     "A": "Has the wrong sign and the wrong reference angle.",
+     "C": "Uses the value for a different reference angle.",
+     "D": "Uses the value for a different reference angle."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the reference angle, then checked with a decimal value."
+   },
+   "family": "t:act-unit-circle-value",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-\\frac{1}{2}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{\\sqrt{2}}{2}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{\\sqrt{3}}{2}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{1}{2}$"
+    }
+   ],
+   "id": "act-unit-circle-value-d05e9578"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "trig_functions",
+   "skills": [
+    "sine and cosine on the unit circle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the value of $\\cos\\left(\\frac{7\\pi}{4}\\right)$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "$\\frac{7\\pi}{4}$ is 315°, in quadrant IV, with a reference angle of 45°.",
+    "trap": "Cosine goes with $x$ and sine goes with $y$. The quadrant gives the sign.",
+    "full": "$\\cos 45° = \\frac{\\sqrt{2}}{2}$, and cosine is positive in quadrant IV.",
+    "per_choice": {
+     "A": "Uses the value for a different reference angle.",
+     "B": "Has the wrong sign and the wrong reference angle.",
+     "D": "Uses the value for a different reference angle."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the reference angle, then checked with a decimal value."
+   },
+   "family": "t:act-unit-circle-value",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "id": "B",
+     "text": "$-\\frac{1}{2}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{\\sqrt{2}}{2}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{\\sqrt{3}}{2}$"
+    }
+   ],
+   "id": "act-unit-circle-value-2f81d050"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "trig_functions",
+   "skills": [
+    "one trig value and the quadrant give the others"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $\\cos \\theta = \\frac{8}{17}$ and $\\frac{3\\pi}{2} < \\theta < 2\\pi$, what is the value of $\\sin \\theta$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "$\\theta$ is in quadrant IV, where $x$ is positive and $y$ is negative.",
+    "trap": "The right triangle gives the size of the ratio. The quadrant gives the sign.",
+    "full": "A right triangle with hypotenuse 17 has legs 8 and 15. Here $y = -15$ and $x = 8$, so $\\sin \\theta = -\\frac{15}{17}$.",
+    "per_choice": {
+     "A": "Turns the ratio upside down.",
+     "C": "Subtracts from 1 without squaring. The rule is $\\sin^2 \\theta + \\cos^2 \\theta = 1$.",
+     "D": "Turns the ratio upside down and has the wrong sign."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the triangle and the quadrant, then the Pythagorean identity."
+   },
+   "family": "t:act-sign-from-the-quadrant",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-\\frac{17}{15}$"
+    },
+    {
+     "id": "B",
+     "text": "$-\\frac{15}{17}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{9}{17}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{17}{15}$"
+    }
+   ],
+   "id": "act-sign-from-the-quadrant-87894025"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "trig_functions",
+   "skills": [
+    "one trig value and the quadrant give the others"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $\\cos \\theta = \\frac{12}{13}$ and $\\frac{3\\pi}{2} < \\theta < 2\\pi$, what is the value of $\\tan \\theta$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "$\\theta$ is in quadrant IV, where $x$ is positive and $y$ is negative.",
+    "trap": "The right triangle gives the size of the ratio. The quadrant gives the sign.",
+    "full": "A right triangle with hypotenuse 13 has legs 5 and 12. Here $y = -5$ and $x = 12$, so $\\tan \\theta = -\\frac{5}{12}$.",
+    "per_choice": {
+     "B": "Subtracts from 1 without squaring. The rule is $\\sin^2 \\theta + \\cos^2 \\theta = 1$.",
+     "C": "Has the wrong sign for quadrant IV.",
+     "D": "Turns the ratio upside down."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the triangle and the quadrant, then the Pythagorean identity."
+   },
+   "family": "t:act-sign-from-the-quadrant",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$-\\frac{5}{12}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{1}{13}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{5}{12}$"
+    },
+    {
+     "id": "D",
+     "text": "$-\\frac{12}{5}$"
+    }
+   ],
+   "id": "act-sign-from-the-quadrant-b5c1e7ba"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "trig_functions",
+   "skills": [
+    "one trig value and the quadrant give the others"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $\\sin \\theta = -\\frac{15}{17}$ and $\\pi < \\theta < \\frac{3\\pi}{2}$, what is the value of $\\cos \\theta$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "$\\theta$ is in quadrant III, where $x$ is negative and $y$ is negative.",
+    "trap": "The right triangle gives the size of the ratio. The quadrant gives the sign.",
+    "full": "A right triangle with hypotenuse 17 has legs 8 and 15. Here $y = -15$ and $x = -8$, so $\\cos \\theta = -\\frac{8}{17}$.",
+    "per_choice": {
+     "A": "Has the wrong sign for quadrant III.",
+     "B": "This is $\\tan \\theta$.",
+     "C": "Turns the ratio upside down and has the wrong sign."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the triangle and the quadrant, then the Pythagorean identity."
+   },
+   "family": "t:act-sign-from-the-quadrant",
+   "variant": "10",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{8}{17}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{15}{8}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{17}{8}$"
+    },
+    {
+     "id": "D",
+     "text": "$-\\frac{8}{17}$"
+    }
+   ],
+   "id": "act-sign-from-the-quadrant-8d657590"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "trig_functions",
+   "skills": [
+    "read amplitude and midline from a graph"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of $y = f(x)$ is shown in the standard $(x, y)$ coordinate plane, where $f$ is a sine function. One highest point and the next lowest point are marked. What is the period of $f$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "From a highest point to the next lowest point is half of a period.",
+    "trap": "A full period runs from one highest point to the next highest point.",
+    "full": "The marked points are $\\pi$ apart, so the period is $2\\pi$.",
+    "per_choice": {
+     "A": "This is one quarter of a cycle, from the midline to a peak.",
+     "B": "This covers two full cycles.",
+     "C": "This is three quarters of a cycle."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the two marked points, then checked the formula behind the graph."
+   },
+   "family": "t:act-wave-on-a-graph",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{\\pi}{2}$"
+    },
+    {
+     "id": "B",
+     "text": "$4\\pi$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{3\\pi}{2}$"
+    },
+    {
+     "id": "D",
+     "text": "$2\\pi$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "4*sin(1*x) + 2"
+     }
+    ],
+    "points": [
+     {
+      "x": 1.5708,
+      "y": 6,
+      "label": "(π/2, 6)"
+     },
+     {
+      "x": 4.7124,
+      "y": -2,
+      "label": "(3π/2, -2)"
+     }
+    ],
+    "x": {
+     "min": -1,
+     "max": 7,
+     "step": 1
+    },
+    "y": {
+     "min": -4,
+     "max": 8,
+     "step": 1
+    }
+   },
+   "id": "act-wave-on-a-graph-2c0c16cf"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "trig_functions",
+   "skills": [
+    "read amplitude and midline from a graph"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of $y = f(x)$ is shown in the standard $(x, y)$ coordinate plane, where $f$ is a sine function. One highest point and the next lowest point are marked. What is the amplitude of $f$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Amplitude is half the distance from the lowest point to the highest.",
+    "trap": "The graph is not centered on the $x$-axis, so the highest value is not the amplitude.",
+    "full": "(2 − (-6)) ÷ 2 = 4.",
+    "per_choice": {
+     "A": "This is the full distance from the lowest point to the highest. Amplitude is half of it.",
+     "C": "This is the greatest value of the function.",
+     "D": "This is the distance from the lowest point to the $x$-axis."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the two marked points, then checked the formula behind the graph."
+   },
+   "family": "t:act-wave-on-a-graph",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$8$"
+    },
+    {
+     "id": "B",
+     "text": "$4$"
+    },
+    {
+     "id": "C",
+     "text": "$2$"
+    },
+    {
+     "id": "D",
+     "text": "$6$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "4*sin(1*x) - 2"
+     }
+    ],
+    "points": [
+     {
+      "x": 1.5708,
+      "y": 2,
+      "label": "(π/2, 2)"
+     },
+     {
+      "x": 4.7124,
+      "y": -6,
+      "label": "(3π/2, -6)"
+     }
+    ],
+    "x": {
+     "min": -1,
+     "max": 7,
+     "step": 1
+    },
+    "y": {
+     "min": -8,
+     "max": 4,
+     "step": 1
+    }
+   },
+   "id": "act-wave-on-a-graph-9992aa7e"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "trig_functions",
+   "skills": [
+    "read amplitude and midline from a graph"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of $y = f(x)$ is shown in the standard $(x, y)$ coordinate plane, where $f$ is a sine function. One highest point and the next lowest point are marked. What is the period of $f$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "From a highest point to the next lowest point is half of a period.",
+    "trap": "A full period runs from one highest point to the next highest point.",
+    "full": "The marked points are $\\frac{\\pi}{2}$ apart, so the period is $\\pi$.",
+    "per_choice": {
+     "B": "This is half of a cycle, from one midline crossing to the next.",
+     "C": "This is three quarters of a cycle.",
+     "D": "This is one quarter of a cycle, from the midline to a peak."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the two marked points, then checked the formula behind the graph."
+   },
+   "family": "t:act-wave-on-a-graph",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\pi$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{\\pi}{2}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{3\\pi}{4}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{\\pi}{4}$"
+    }
+   ],
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "4*sin(2*x) + 1"
+     }
+    ],
+    "points": [
+     {
+      "x": 0.7854,
+      "y": 5,
+      "label": "(π/4, 5)"
+     },
+     {
+      "x": 2.3562,
+      "y": -3,
+      "label": "(3π/4, -3)"
+     }
+    ],
+    "x": {
+     "min": -1,
+     "max": 7,
+     "step": 1
+    },
+    "y": {
+     "min": -5,
+     "max": 7,
+     "step": 1
+    }
+   },
+   "id": "act-wave-on-a-graph-e29699c8"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "graphs",
+   "skills": [
+    "vertex form from a vertex and a point"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of the quadratic function $f$ has its vertex at $(4, 1)$ and passes through $(6, 13)$. What is the value of $f(10)$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Write $f(x) = a(x - 4)^2 + 1$ and find $a$ from the point.",
+    "trap": "Equal steps in $x$ do not give equal steps in $f(x)$.",
+    "full": "$13 = a(2)^2 + 1$ gives $a = 3$. Then $f(10) = 3(6)^2 + 1 = 109$.",
+    "per_choice": {
+     "A": "Leaves out the stretch.",
+     "B": "An arithmetic slip.",
+     "D": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used vertex form, then the expanded form."
+   },
+   "family": "t:act-parabola-from-vertex",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "37"
+    },
+    {
+     "id": "B",
+     "text": "106"
+    },
+    {
+     "id": "C",
+     "text": "109"
+    },
+    {
+     "id": "D",
+     "text": "112"
+    }
+   ],
+   "id": "act-parabola-from-vertex-095f6c72"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "graphs",
+   "skills": [
+    "vertex form from a vertex and a point"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of the quadratic function $f$ has its vertex at $(4, 3)$ and passes through $(6, 15)$. What is the value of $f(10)$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Write $f(x) = a(x - 4)^2 + 3$ and find $a$ from the point.",
+    "trap": "Equal steps in $x$ do not give equal steps in $f(x)$.",
+    "full": "$15 = a(2)^2 + 3$ gives $a = 3$. Then $f(10) = 3(6)^2 + 3 = 111$.",
+    "per_choice": {
+     "B": "Leaves out the vertex's height.",
+     "C": "Leaves out the stretch.",
+     "D": "Forgets to square."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used vertex form, then the expanded form."
+   },
+   "family": "t:act-parabola-from-vertex",
+   "variant": "9",
+   "choices": [
+    {
+     "id": "A",
+     "text": "111"
+    },
+    {
+     "id": "B",
+     "text": "108"
+    },
+    {
+     "id": "C",
+     "text": "39"
+    },
+    {
+     "id": "D",
+     "text": "21"
+    }
+   ],
+   "id": "act-parabola-from-vertex-7e351466"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "graphs",
+   "skills": [
+    "vertex form from a vertex and a point"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The graph of the quadratic function $f$ has its vertex at $(5, -2)$ and passes through $(8, -29)$. What is the value of $f(10)$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Write $f(x) = a(x - 5)^2 - 2$ and find $a$ from the point.",
+    "trap": "Equal steps in $x$ do not give equal steps in $f(x)$.",
+    "full": "$-29 = a(3)^2 - 2$ gives $a = -3$. Then $f(10) = -3(5)^2 - 2 = -77$.",
+    "per_choice": {
+     "A": "Opens the graph the wrong way.",
+     "B": "An arithmetic slip.",
+     "D": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used vertex form, then the expanded form."
+   },
+   "family": "t:act-parabola-from-vertex",
+   "variant": "10",
+   "choices": [
+    {
+     "id": "A",
+     "text": "73"
+    },
+    {
+     "id": "B",
+     "text": "$-74$"
+    },
+    {
+     "id": "C",
+     "text": "$-77$"
+    },
+    {
+     "id": "D",
+     "text": "$-80$"
+    }
+   ],
+   "id": "act-parabola-from-vertex-1f075117"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "write both sides with the same base"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $8^{x + 6} = 2^{4x + 13}$, what is the value of $x$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "$8 = 2^3$, so the left side is $2^{3(x + 6)}$.",
+    "trap": "The 3 multiplies the whole exponent, $x + 6$.",
+    "full": "$3x + 18 = 4x + 13$, so $x = 5$.",
+    "per_choice": {
+     "A": "An arithmetic slip.",
+     "B": "Leaves out the brackets.",
+     "C": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the exponents, then tried whole numbers."
+   },
+   "family": "t:act-exponents-must-match",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "5"
+    }
+   ],
+   "id": "act-exponents-must-match-fff0c6d8"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "write both sides with the same base"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $9^{x + 4} = 3^{4x - 8}$, what is the value of $x$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "$9 = 3^2$, so the left side is $3^{2(x + 4)}$.",
+    "trap": "The 2 multiplies the whole exponent, $x + 4$.",
+    "full": "$2x + 8 = 4x - 8$, so $x = 8$.",
+    "per_choice": {
+     "B": "An arithmetic slip.",
+     "C": "Leaves out the brackets.",
+     "D": "An arithmetic slip."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the exponents, then tried whole numbers."
+   },
+   "family": "t:act-exponents-must-match",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8"
+    },
+    {
+     "id": "B",
+     "text": "9"
+    },
+    {
+     "id": "C",
+     "text": "13"
+    },
+    {
+     "id": "D",
+     "text": "16"
+    }
+   ],
+   "id": "act-exponents-must-match-ef7200a3"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "write both sides with the same base"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $8^{x + 1} = 2^{4x - 5}$, what is the value of $x$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "$8 = 2^3$, so the left side is $2^{3(x + 1)}$.",
+    "trap": "The 3 multiplies the whole exponent, $x + 1$.",
+    "full": "$3x + 3 = 4x - 5$, so $x = 8$.",
+    "per_choice": {
+     "A": "Compares the exponents without rewriting 8.",
+     "C": "The first exponent, not $x$.",
+     "D": "The value of each exponent."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the exponents, then tried whole numbers."
+   },
+   "family": "t:act-exponents-must-match",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "9"
+    },
+    {
+     "id": "D",
+     "text": "27"
+    }
+   ],
+   "id": "act-exponents-must-match-e704c5c9"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "find the multiplier when a step is skipped"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The function $f$ is defined by $f(x) = ab^x$, where $a$ and $b$ are positive constants. If $f(1) = 20$ and $f(3) = 500$, what is the value of $f(4)$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "From $x = 1$ to $x = 3$ there are 2 steps, so $b^{2} = 25$ and $b = 5$.",
+    "trap": "The factor you get by dividing covers more than one step.",
+    "full": "Multiply by 5 for each step after $x = 3$: $500 \\times 5 = 2{,}500$.",
+    "per_choice": {
+     "A": "Uses the factor for 2 steps as the factor for 1 step.",
+     "C": "Uses a constant amount of change. This function changes by a constant factor.",
+     "D": "This is the difference of the two given values."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the constants, then stepped from one given value to the other."
+   },
+   "family": "t:act-skip-a-step",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12,500"
+    },
+    {
+     "id": "B",
+     "text": "2,500"
+    },
+    {
+     "id": "C",
+     "text": "740"
+    },
+    {
+     "id": "D",
+     "text": "480"
+    }
+   ],
+   "id": "act-skip-a-step-d904dfd7"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "find the multiplier when a step is skipped"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The function $f$ is defined by $f(x) = ab^x$, where $a$ and $b$ are positive constants. If $f(1) = 4$ and $f(3) = 64$, what is the value of $f(5)$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "From $x = 1$ to $x = 3$ there are 2 steps, so $b^{2} = 16$ and $b = 4$.",
+    "trap": "The factor you get by dividing covers more than one step.",
+    "full": "Multiply by 4 for each step after $x = 3$: $64 \\times 4 \\times 4 = 1{,}024$.",
+    "per_choice": {
+     "A": "Stops one step too early.",
+     "B": "Multiplies by the factor only once and then by the number of steps.",
+     "D": "Uses the factor for 2 steps as the factor for 1 step."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the constants, then stepped from one given value to the other."
+   },
+   "family": "t:act-skip-a-step",
+   "variant": "10",
+   "choices": [
+    {
+     "id": "A",
+     "text": "256"
+    },
+    {
+     "id": "B",
+     "text": "512"
+    },
+    {
+     "id": "C",
+     "text": "1,024"
+    },
+    {
+     "id": "D",
+     "text": "16,384"
+    }
+   ],
+   "id": "act-skip-a-step-a49f35d6"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "find the multiplier when a step is skipped"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The function $f$ is defined by $f(x) = ab^x$, where $a$ and $b$ are positive constants. If $f(2) = 54$ and $f(4) = 486$, what is the value of $f(1)$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "From $x = 2$ to $x = 4$ there are 2 steps, so $b^{2} = 9$ and $b = 3$.",
+    "trap": "The factor you get by dividing covers more than one step.",
+    "full": "Go back one step from $x = 2$: $54 \\div 3 = 18$.",
+    "per_choice": {
+     "A": "This is the difference of the two given values.",
+     "B": "Divides by the number of steps instead of taking a root.",
+     "C": "Goes one step too far."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the constants, then stepped from one given value to the other."
+   },
+   "family": "t:act-skip-a-step",
+   "variant": "14",
+   "choices": [
+    {
+     "id": "A",
+     "text": "432"
+    },
+    {
+     "id": "B",
+     "text": "243"
+    },
+    {
+     "id": "C",
+     "text": "54"
+    },
+    {
+     "id": "D",
+     "text": "18"
+    }
+   ],
+   "id": "act-skip-a-step-9dfc63fc"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "trig_functions",
+   "skills": [
+    "count the solutions of a trigonometric equation"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many values of $x$, where $0 \\le x < 2\\pi$, satisfy the equation $2\\cos(4x) = -1$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The graph of $y = 2\\cos(4x)$ has 4 full cycles from 0 to $2\\pi$.",
+    "trap": "There is no need to solve for $x$. Count how often the graph crosses one height.",
+    "full": "$-1$ is between $-2$ and $2$, so the graph crosses that height twice in every cycle: $2 \\times 4 = 8$.",
+    "per_choice": {
+     "A": "Leaves out that the graph has 4 full cycles in this interval.",
+     "B": "Counts one solution in each cycle. Every cycle has two.",
+     "D": "Counts one end of the interval as an extra solution."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted by cycles, then counted the crossings numerically."
+   },
+   "family": "t:act-how-many-angles",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "9"
+    }
+   ],
+   "id": "act-how-many-angles-60198b87"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "trig_functions",
+   "skills": [
+    "count the solutions of a trigonometric equation"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many values of $x$, where $0 \\le x < 2\\pi$, satisfy the equation $3\\sin(5x) = 1$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The graph of $y = 3\\sin(5x)$ has 5 full cycles from 0 to $2\\pi$.",
+    "trap": "There is no need to solve for $x$. Count how often the graph crosses one height.",
+    "full": "$1$ is between $-3$ and $3$, so the graph crosses that height twice in every cycle: $2 \\times 5 = 10$.",
+    "per_choice": {
+     "B": "Counts one end of the interval as an extra solution.",
+     "C": "Multiplies the 3 and the 5. The 3 changes the height, not the number of cycles.",
+     "D": "Counts four solutions in each cycle. Every cycle has two."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted by cycles, then counted the crossings numerically."
+   },
+   "family": "t:act-how-many-angles",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10"
+    },
+    {
+     "id": "B",
+     "text": "11"
+    },
+    {
+     "id": "C",
+     "text": "15"
+    },
+    {
+     "id": "D",
+     "text": "20"
+    }
+   ],
+   "id": "act-how-many-angles-a83e7f63"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "trig_functions",
+   "skills": [
+    "count the solutions of a trigonometric equation"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many values of $x$, where $0 \\le x < 2\\pi$, satisfy the equation $2\\cos(2x) = 1$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The graph of $y = 2\\cos(2x)$ has 2 full cycles from 0 to $2\\pi$.",
+    "trap": "There is no need to solve for $x$. Count how often the graph crosses one height.",
+    "full": "$1$ is between $-2$ and $2$, so the graph crosses that height twice in every cycle: $2 \\times 2 = 4$.",
+    "per_choice": {
+     "A": "Counts one solution in each cycle. Every cycle has two.",
+     "C": "Counts one end of the interval as an extra solution.",
+     "D": "Counts four solutions in each cycle. Every cycle has two."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted by cycles, then counted the crossings numerically."
+   },
+   "family": "t:act-how-many-angles",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    }
+   ],
+   "id": "act-how-many-angles-a14949b5"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "sequences",
+   "skills": [
+    "the sum of an endless geometric series"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The sum of an infinite geometric series with first term $a$ and common ratio $r$, where $-1 < r < 1$, is $\\frac{a}{1 - r}$. The first two terms of an infinite geometric series are $36$ and $9$. What is the sum of the series?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The common ratio is $\\frac{9}{36} = \\frac{1}{4}$.",
+    "trap": "Find the ratio by dividing the second term by the first, not the other way around.",
+    "full": "$36 \\div (1 - \\frac{1}{4}) = 36 \\div \\frac{3}{4} = 48$.",
+    "per_choice": {
+     "A": "Leaves out the first term.",
+     "B": "Multiplies by 1 minus the ratio instead of dividing.",
+     "C": "Adds only the first two terms."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the formula, then added 90 terms."
+   },
+   "family": "t:act-endless-sum",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12"
+    },
+    {
+     "id": "B",
+     "text": "27"
+    },
+    {
+     "id": "C",
+     "text": "45"
+    },
+    {
+     "id": "D",
+     "text": "48"
+    }
+   ],
+   "id": "act-endless-sum-d8bfd68c"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "sequences",
+   "skills": [
+    "the sum of an endless geometric series"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The sum of an infinite geometric series with first term $a$ and common ratio $r$, where $-1 < r < 1$, is $\\frac{a}{1 - r}$. The first two terms of an infinite geometric series are $32$ and $24$. What is the sum of the series?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The common ratio is $\\frac{24}{32} = \\frac{3}{4}$.",
+    "trap": "Find the ratio by dividing the second term by the first, not the other way around.",
+    "full": "$32 \\div (1 - \\frac{3}{4}) = 32 \\div \\frac{1}{4} = 128$.",
+    "per_choice": {
+     "A": "Multiplies by 1 minus the ratio instead of dividing.",
+     "B": "Adds only the first three terms.",
+     "C": "Leaves out the first term."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the formula, then added 90 terms."
+   },
+   "family": "t:act-endless-sum",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8"
+    },
+    {
+     "id": "B",
+     "text": "74"
+    },
+    {
+     "id": "C",
+     "text": "96"
+    },
+    {
+     "id": "D",
+     "text": "128"
+    }
+   ],
+   "id": "act-endless-sum-915877ef"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "sequences",
+   "skills": [
+    "the sum of an endless geometric series"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The sum of an infinite geometric series with first term $a$ and common ratio $r$, where $-1 < r < 1$, is $\\frac{a}{1 - r}$. The first two terms of an infinite geometric series are $34$ and $17$. What is the sum of the series?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The common ratio is $\\frac{17}{34} = \\frac{1}{2}$.",
+    "trap": "Find the ratio by dividing the second term by the first, not the other way around.",
+    "full": "$34 \\div (1 - \\frac{1}{2}) = 34 \\div \\frac{1}{2} = 68$.",
+    "per_choice": {
+     "B": "Adds only the first two terms.",
+     "C": "Leaves out the first term.",
+     "D": "Multiplies by 1 minus the ratio instead of dividing."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the formula, then added 90 terms."
+   },
+   "family": "t:act-endless-sum",
+   "variant": "14",
+   "choices": [
+    {
+     "id": "A",
+     "text": "68"
+    },
+    {
+     "id": "B",
+     "text": "51"
+    },
+    {
+     "id": "C",
+     "text": "34"
+    },
+    {
+     "id": "D",
+     "text": "17"
+    }
+   ],
+   "id": "act-endless-sum-301c72b6"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "build an exponential function from a table"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table shows four values of $x$ and their corresponding values of $f(x)$. Which equation could define $f$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Each value of $f(x)$ is $\\frac{1}{2}$ times the one before, and $f(0) = 40$.",
+    "trap": "Check a choice against more than one or two columns of the table.",
+    "full": "A constant multiplier of $\\frac{1}{2}$ and a start of 40 give $f(x) = 40(\\frac{1}{2})^x$. For $x = 3$ that is 5, as in the table.",
+    "per_choice": {
+     "A": "Swaps the starting value and the multiplier.",
+     "C": "Fits the first two rows only. The change is not the same each time.",
+     "D": "Changes in the wrong direction."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the multiplier, then tested every choice in every column."
+   },
+   "family": "t:act-table-to-exponential",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(x) = \\frac{1}{2}(40)^x$"
+    },
+    {
+     "id": "B",
+     "text": "$f(x) = 40(\\frac{1}{2})^x$"
+    },
+    {
+     "id": "C",
+     "text": "$f(x) = -20x + 40$"
+    },
+    {
+     "id": "D",
+     "text": "$f(x) = 40(2)^x$"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "x",
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "rows": [
+     [
+      "f(x)",
+      40,
+      20,
+      10,
+      5
+     ]
+    ]
+   },
+   "id": "act-table-to-exponential-40bd4710"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "build an exponential function from a table"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table shows four values of $x$ and their corresponding values of $f(x)$. Which equation could define $f$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Each value of $f(x)$ is $4$ times the one before, and $f(0) = 5$.",
+    "trap": "Check a choice against more than one or two columns of the table.",
+    "full": "A constant multiplier of $4$ and a start of 5 give $f(x) = 5(4)^x$. For $x = 3$ that is 320, as in the table.",
+    "per_choice": {
+     "A": "Uses the value at $x = 1$ as the starting value.",
+     "B": "Swaps the starting value and the multiplier.",
+     "D": "Fits the first two rows only. The change is not the same each time."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the multiplier, then tested every choice in every column."
+   },
+   "family": "t:act-table-to-exponential",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(x) = 20(4)^x$"
+    },
+    {
+     "id": "B",
+     "text": "$f(x) = 4(5)^x$"
+    },
+    {
+     "id": "C",
+     "text": "$f(x) = 5(4)^x$"
+    },
+    {
+     "id": "D",
+     "text": "$f(x) = 15x + 5$"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "x",
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "rows": [
+     [
+      "f(x)",
+      5,
+      20,
+      80,
+      320
+     ]
+    ]
+   },
+   "id": "act-table-to-exponential-44ca3423"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "build an exponential function from a table"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The table shows four values of $x$ and their corresponding values of $f(x)$. Which equation could define $f$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Each value of $f(x)$ is $2$ times the one before, and $f(0) = 4$.",
+    "trap": "Check a choice against more than one or two columns of the table.",
+    "full": "A constant multiplier of $2$ and a start of 4 give $f(x) = 4(2)^x$. For $x = 3$ that is 32, as in the table.",
+    "per_choice": {
+     "A": "Fits the first two rows only. The change is not the same each time.",
+     "B": "Changes in the wrong direction.",
+     "D": "Swaps the starting value and the multiplier."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Found the multiplier, then tested every choice in every column."
+   },
+   "family": "t:act-table-to-exponential",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$f(x) = 4x + 4$"
+    },
+    {
+     "id": "B",
+     "text": "$f(x) = 4(\\frac{1}{2})^x$"
+    },
+    {
+     "id": "C",
+     "text": "$f(x) = 4(2)^x$"
+    },
+    {
+     "id": "D",
+     "text": "$f(x) = 2(4)^x$"
+    }
+   ],
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "x",
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "rows": [
+     [
+      "f(x)",
+      4,
+      8,
+      16,
+      32
+     ]
+    ]
+   },
+   "id": "act-table-to-exponential-d7d73c80"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "rewrite growth for a different length of time"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The number of followers of a band's page is 2,350 at the start of a study and increases by 30% every 4 months. Which function gives the number $t$ years after the start of the study?",
+   "key": "B",
+   "explanation": {
+    "key_step": "A year holds 3 periods of 4 months, so in $t$ years there are $3t$ increases.",
+    "trap": "Growth of 30% three times a year is more than 90% a year.",
+    "full": "$P(t) = 2{,}350(1.3)^{3t}$, and $(1.3)^3 = 2.197$, so $P(t) = 2{,}350(2.197)^t$.",
+    "per_choice": {
+     "A": "Adds 30% three times. Each increase also applies to the earlier increases.",
+     "C": "Has one increase every 3 years instead of 3 increases every year.",
+     "D": "Leaves out the 100% that is already there, so the number would go down."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Rewrote the exponent, then grew one year step by step."
+   },
+   "family": "t:act-growth-over-another-time",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$P(t) = 2{,}350(1.9)^{t}$"
+    },
+    {
+     "id": "B",
+     "text": "$P(t) = 2{,}350(2.197)^{t}$"
+    },
+    {
+     "id": "C",
+     "text": "$P(t) = 2{,}350(1.3)^{\\frac{t}{3}}$"
+    },
+    {
+     "id": "D",
+     "text": "$P(t) = 2{,}350(0.3)^{t}$"
+    }
+   ],
+   "id": "act-growth-over-another-time-c8e0b197"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "rewrite growth for a different length of time"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The number of bacteria in a pond sample is 2,950 at the start of a study and increases by 10% every 4 months. Which function gives the number $t$ years after the start of the study?",
+   "key": "A",
+   "explanation": {
+    "key_step": "A year holds 3 periods of 4 months, so in $t$ years there are $3t$ increases.",
+    "trap": "Growth of 10% three times a year is more than 30% a year.",
+    "full": "$P(t) = 2{,}950(1.1)^{3t}$, and $(1.1)^3 = 1.331$, so $P(t) = 2{,}950(1.331)^t$.",
+    "per_choice": {
+     "B": "Has one increase every 3 years instead of 3 increases every year.",
+     "C": "Adds 10% three times. Each increase also applies to the earlier increases.",
+     "D": "Leaves out the 100% that is already there, so the number would go down."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Rewrote the exponent, then grew one year step by step."
+   },
+   "family": "t:act-growth-over-another-time",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$P(t) = 2{,}950(1.331)^{t}$"
+    },
+    {
+     "id": "B",
+     "text": "$P(t) = 2{,}950(1.1)^{\\frac{t}{3}}$"
+    },
+    {
+     "id": "C",
+     "text": "$P(t) = 2{,}950(1.3)^{t}$"
+    },
+    {
+     "id": "D",
+     "text": "$P(t) = 2{,}950(0.1)^{t}$"
+    }
+   ],
+   "id": "act-growth-over-another-time-a0bb7524"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "rewrite growth for a different length of time"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The number of followers of a band's page is 2,900 at the start of a study and increases by 10% every 6 months. Which function gives the number $t$ years after the start of the study?",
+   "key": "D",
+   "explanation": {
+    "key_step": "A year holds 2 periods of 6 months, so in $t$ years there are $2t$ increases.",
+    "trap": "Growth of 10% twice a year is more than 20% a year.",
+    "full": "$P(t) = 2{,}900(1.1)^{2t}$, and $(1.1)^2 = 1.21$, so $P(t) = 2{,}900(1.21)^t$.",
+    "per_choice": {
+     "A": "Leaves out the 100% that is already there, so the number would go down.",
+     "B": "Has one increase every 2 years instead of 2 increases every year.",
+     "C": "Adds 10% twice. Each increase also applies to the earlier increases."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Rewrote the exponent, then grew one year step by step."
+   },
+   "family": "t:act-growth-over-another-time",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$P(t) = 2{,}900(0.1)^{t}$"
+    },
+    {
+     "id": "B",
+     "text": "$P(t) = 2{,}900(1.1)^{\\frac{t}{2}}$"
+    },
+    {
+     "id": "C",
+     "text": "$P(t) = 2{,}900(1.2)^{t}$"
+    },
+    {
+     "id": "D",
+     "text": "$P(t) = 2{,}900(1.21)^{t}$"
+    }
+   ],
+   "id": "act-growth-over-another-time-ede88017"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "tell linear change from exponential change"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The population of a town is 3,000 at the start of a study and increases each year by 6% of its value the year before. Which type of function best models the relationship between the population and the number of years since the start of the study?",
+   "key": "B",
+   "explanation": {
+    "key_step": "A constant percent change is exponential.",
+    "trap": "Look at what stays the same each year: the amount or the percent.",
+    "full": "The first few values are 3,000, 3,180, about 3,371, about 3,573. Each is 106% of the one before, so the model is exponential.",
+    "per_choice": {
+     "A": "The value goes up each year.",
+     "C": "The change each year is a percent of the current value, so the amount of change is not constant.",
+     "D": "The value goes up each year, and the kind of change is wrong as well."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the wording, then computed the first values and compared their ratios."
+   },
+   "family": "t:act-linear-or-exponential",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Decreasing exponential"
+    },
+    {
+     "id": "B",
+     "text": "Increasing exponential"
+    },
+    {
+     "id": "C",
+     "text": "Increasing linear"
+    },
+    {
+     "id": "D",
+     "text": "Decreasing linear"
+    }
+   ],
+   "id": "act-linear-or-exponential-aa1ea771"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "tell linear change from exponential change"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The value of a machine is 6,000 dollars at the start of a study and decreases each year by 720 dollars. Which type of function best models the relationship between the value of the machine and the number of years since the start of the study?",
+   "key": "C",
+   "explanation": {
+    "key_step": "A constant amount of change is linear.",
+    "trap": "Look at what stays the same each year: the amount or the percent.",
+    "full": "The first few values are 6,000, 5,280, 4,560, 3,840. Each differs from the one before by 720, so the model is linear.",
+    "per_choice": {
+     "A": "The value goes down each year.",
+     "B": "The change each year is the same amount, so the graph is a line.",
+     "D": "The value goes down each year, and the kind of change is wrong as well."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the wording, then computed the first values and compared their ratios."
+   },
+   "family": "t:act-linear-or-exponential",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Increasing linear"
+    },
+    {
+     "id": "B",
+     "text": "Decreasing exponential"
+    },
+    {
+     "id": "C",
+     "text": "Decreasing linear"
+    },
+    {
+     "id": "D",
+     "text": "Increasing exponential"
+    }
+   ],
+   "id": "act-linear-or-exponential-c5d3c714"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "exponential_log",
+   "skills": [
+    "tell linear change from exponential change"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The number of members of a website is 7,500 at the start of a study and decreases each year by 900 members. Which type of function best models the relationship between the number of members and the number of years since the start of the study?",
+   "key": "D",
+   "explanation": {
+    "key_step": "A constant amount of change is linear.",
+    "trap": "Look at what stays the same each year: the amount or the percent.",
+    "full": "The first few values are 7,500, 6,600, 5,700, 4,800. Each differs from the one before by 900, so the model is linear.",
+    "per_choice": {
+     "A": "The change each year is the same amount, so the graph is a line.",
+     "B": "The value goes down each year.",
+     "C": "The value goes down each year, and the kind of change is wrong as well."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the wording, then computed the first values and compared their ratios."
+   },
+   "family": "t:act-linear-or-exponential",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Decreasing exponential"
+    },
+    {
+     "id": "B",
+     "text": "Increasing linear"
+    },
+    {
+     "id": "C",
+     "text": "Increasing exponential"
+    },
+    {
+     "id": "D",
+     "text": "Decreasing linear"
+    }
+   ],
+   "id": "act-linear-or-exponential-34c5eb9c"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "trig_functions",
+   "skills": [
+    "change degrees and radians"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An angle has a measure of 80°. What is the measure of the angle in radians?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Multiply by $\\frac{\\pi}{180}$.",
+    "trap": "180° is $\\pi$ radians. A full circle, 360°, is $2\\pi$ radians.",
+    "full": "$\\frac{80\\pi}{180}$ is $\\frac{4\\pi}{9}$ in lowest terms.",
+    "per_choice": {
+     "B": "Divides by 90 instead of 180.",
+     "C": "Turns the fraction upside down.",
+     "D": "Divides by 360. A full circle is $2\\pi$ radians, so 180° is $\\pi$ radians."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used 180 degrees, then the share of a full circle."
+   },
+   "family": "t:act-degrees-and-radians",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{4\\pi}{9}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{8\\pi}{9}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{9\\pi}{4}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{2\\pi}{9}$"
+    }
+   ],
+   "id": "act-degrees-and-radians-1a843e2b"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "trig_functions",
+   "skills": [
+    "change degrees and radians"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An angle has a measure of 105°. What is the measure of the angle in radians?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Multiply by $\\frac{\\pi}{180}$.",
+    "trap": "180° is $\\pi$ radians. A full circle, 360°, is $2\\pi$ radians.",
+    "full": "$\\frac{105\\pi}{180}$ is $\\frac{7\\pi}{12}$ in lowest terms.",
+    "per_choice": {
+     "A": "This is the measure of the supplementary angle.",
+     "B": "Divides by 90 instead of 180.",
+     "D": "Turns the fraction upside down."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used 180 degrees, then the share of a full circle."
+   },
+   "family": "t:act-degrees-and-radians",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{5\\pi}{12}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{7\\pi}{6}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{7\\pi}{12}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{12\\pi}{7}$"
+    }
+   ],
+   "id": "act-degrees-and-radians-51d0f647"
+  },
+  {
+   "exam": "act",
+   "section": "math",
+   "type": "math.functions",
+   "subtype": "trig_functions",
+   "skills": [
+    "change degrees and radians"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An angle has a measure of 100°. What is the measure of the angle in radians?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Multiply by $\\frac{\\pi}{180}$.",
+    "trap": "180° is $\\pi$ radians. A full circle, 360°, is $2\\pi$ radians.",
+    "full": "$\\frac{100\\pi}{180}$ is $\\frac{5\\pi}{9}$ in lowest terms.",
+    "per_choice": {
+     "A": "This is the measure of the supplementary angle.",
+     "C": "Turns the fraction upside down.",
+     "D": "Divides by 360. A full circle is $2\\pi$ radians, so 180° is $\\pi$ radians."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used 180 degrees, then the share of a full circle."
+   },
+   "family": "t:act-degrees-and-radians",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{4\\pi}{9}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{5\\pi}{9}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{9\\pi}{5}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{5\\pi}{18}$"
+    }
+   ],
+   "id": "act-degrees-and-radians-0dbd25b1"
+  }
+ ]
+}

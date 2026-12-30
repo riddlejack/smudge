@@ -1,0 +1,3096 @@
+{
+ "format": 1,
+ "pack": "gre-quant-arithmetic",
+ "exam": "gre",
+ "title": "Arithmetic & Number Properties",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "percents",
+   "skills": [
+    "percent change on a changed amount"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Last year the price of a used car went up by 60 percent. This year it came down by 30 percent. The current figure is what percent of the figure before both changes?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Multiply the two factors: $1.6 \\times 0.7$.",
+    "trap": "A 30 percent fall is 30 percent of the raised figure, not of the original.",
+    "full": "Call the original 100. After the 60 percent rise it is 160. The fall then takes 30 percent of 160, which is 48. That leaves 112, so the current figure is 112% of the original.",
+    "per_choice": {
+     "A": "Gives the size of the change, not the percent of the original.",
+     "B": "Turns the rise into a fall and the fall into a rise.",
+     "C": "Uses only the fall.",
+     "D": "Adds the two percents."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the factors, then checked by following an amount of 200 through both changes."
+   },
+   "family": "t:gre-successive-percent",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12%"
+    },
+    {
+     "id": "B",
+     "text": "52%"
+    },
+    {
+     "id": "C",
+     "text": "70%"
+    },
+    {
+     "id": "D",
+     "text": "90%"
+    },
+    {
+     "id": "E",
+     "text": "112%"
+    }
+   ],
+   "id": "gre-successive-percent-1779df57"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "percents",
+   "skills": [
+    "percent change on a changed amount"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Last year a museum's yearly attendance rose by 40 percent. This year it fell by 30 percent. The current figure is what percent of the figure before both changes?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Multiply the two factors: $1.4 \\times 0.7$.",
+    "trap": "A 30 percent fall is 30 percent of the raised figure, not of the original.",
+    "full": "Call the original 100. After the 40 percent rise it is 140. The fall then takes 30 percent of 140, which is 42. That leaves 98, so the current figure is 98% of the original.",
+    "per_choice": {
+     "A": "Uses only the fall.",
+     "B": "Subtracts the rise and adds the fall.",
+     "D": "Adds the two percents, but the second one is taken of a different amount.",
+     "E": "Treats the fall as another rise."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the factors, then checked by following an amount of 200 through both changes."
+   },
+   "family": "t:gre-successive-percent",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "70%"
+    },
+    {
+     "id": "B",
+     "text": "90%"
+    },
+    {
+     "id": "C",
+     "text": "98%"
+    },
+    {
+     "id": "D",
+     "text": "110%"
+    },
+    {
+     "id": "E",
+     "text": "182%"
+    }
+   ],
+   "id": "gre-successive-percent-fde13a51"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "percents",
+   "skills": [
+    "percent change on a changed amount"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Last year the price of a used car went up by 40 percent. This year it came down by 25 percent. The current figure is what percent of the figure before both changes?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Multiply the two factors: $1.4 \\times 0.75$.",
+    "trap": "A 25 percent fall is 25 percent of the raised figure, not of the original.",
+    "full": "Call the original 100. After the 40 percent rise it is 140. The fall then takes 25 percent of 140, which is 35. That leaves 105, so the current figure is 105% of the original.",
+    "per_choice": {
+     "A": "Gives the size of the change, not the percent of the original.",
+     "B": "Adds the two percents.",
+     "C": "Subtracts the rise and adds the fall.",
+     "E": "Adds the two percents, but the second one is taken of a different amount."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the factors, then checked by following an amount of 200 through both changes."
+   },
+   "family": "t:gre-successive-percent",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5%"
+    },
+    {
+     "id": "B",
+     "text": "65%"
+    },
+    {
+     "id": "C",
+     "text": "85%"
+    },
+    {
+     "id": "D",
+     "text": "105%"
+    },
+    {
+     "id": "E",
+     "text": "115%"
+    }
+   ],
+   "id": "gre-successive-percent-0d4671c7"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "percents",
+   "skills": [
+    "work back from the amount after a percent"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number",
+    "before": "$"
+   },
+   "stem": "Priya paid \\$48 for a desk lamp after a discount of 20 percent. What was the price, in dollars, before the discount?",
+   "key": {
+    "value": "60",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "\\$48 is 80 percent of the old price, so divide by 0.8.",
+    "trap": "Adding 20 percent back to \\$48 is wrong: the 20 percent was taken of the larger, older price.",
+    "full": "Let the old price be $p$. Then $0.8p = 48$, so $p = 60$. Check: 20 percent of \\$60 is \\$12, and \\$60 less that is \\$48."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided by the share left, then checked by trying every whole-dollar price."
+   },
+   "family": "t:gre-before-the-discount",
+   "variant": "0",
+   "id": "gre-before-the-discount-928894df"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "percents",
+   "skills": [
+    "work back from the amount after a percent"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number",
+    "before": "$"
+   },
+   "stem": "Yusuf paid \\$132 for a jacket after a discount of 45 percent. What was the price, in dollars, before the discount?",
+   "key": {
+    "value": "240",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "\\$132 is 55 percent of the old price, so divide by 0.55.",
+    "trap": "Adding 45 percent back to \\$132 is wrong: the 45 percent was taken of the larger, older price.",
+    "full": "Let the old price be $p$. Then $0.55p = 132$, so $p = 240$. Check: 45 percent of \\$240 is \\$108, and \\$240 less that is \\$132."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided by the share left, then checked by trying every whole-dollar price."
+   },
+   "family": "t:gre-before-the-discount",
+   "variant": "1",
+   "id": "gre-before-the-discount-576a7bcd"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "percents",
+   "skills": [
+    "work back from the amount after a percent"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number",
+    "before": "$"
+   },
+   "stem": "Dev paid \\$96 for a suitcase after a discount of 20 percent. What was the price, in dollars, before the discount?",
+   "key": {
+    "value": "120",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "\\$96 is 80 percent of the old price, so divide by 0.8.",
+    "trap": "Adding 20 percent back to \\$96 is wrong: the 20 percent was taken of the larger, older price.",
+    "full": "Let the old price be $p$. Then $0.8p = 96$, so $p = 120$. Check: 20 percent of \\$120 is \\$24, and \\$120 less that is \\$96."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Divided by the share left, then checked by trying every whole-dollar price."
+   },
+   "family": "t:gre-before-the-discount",
+   "variant": "2",
+   "id": "gre-before-the-discount-a688eb5f"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "divisibility",
+   "skills": [
+    "write a number from its remainder"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "When the positive integer $n$ is divided by 9, the remainder is 2. What is the remainder when $4n + 5$ is divided by 9?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Try the smallest such number, $n = 2$: then $4n + 5 = 13$.",
+    "trap": "Do not stop at 13. A remainder must be less than 9.",
+    "full": "Write $n = 9q + 2$. Then $4n + 5 = 36q + 13$. The first part is a multiple of 9, so only 13 matters, and 13 divided by 9 leaves 4.",
+    "per_choice": {
+     "A": "Assumes the remainder does not change.",
+     "C": "Keeps only the 5.",
+     "D": "Forgets to multiply by 4.",
+     "E": "Forgets to add 5."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the general form, then checked 60 values of n."
+   },
+   "family": "t:gre-remainder-of-a-multiple",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    },
+    {
+     "id": "E",
+     "text": "8"
+    }
+   ],
+   "id": "gre-remainder-of-a-multiple-f109791a"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "divisibility",
+   "skills": [
+    "write a number from its remainder"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "When the positive integer $n$ is divided by 11, the remainder is 9. What is the remainder when $5n + 4$ is divided by 11?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Try the smallest such number, $n = 9$: then $5n + 4 = 49$.",
+    "trap": "Do not stop at 49. A remainder must be less than 11.",
+    "full": "Write $n = 11q + 9$. Then $5n + 4 = 55q + 49$. The first part is a multiple of 11, so only 49 matters, and 49 divided by 11 leaves 5.",
+    "per_choice": {
+     "B": "Counts how far the number is below the next multiple.",
+     "C": "Adds where it should multiply.",
+     "D": "Assumes the remainder does not change.",
+     "E": "Adds 4 before multiplying."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the general form, then checked 60 values of n."
+   },
+   "family": "t:gre-remainder-of-a-multiple",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "7"
+    },
+    {
+     "id": "D",
+     "text": "9"
+    },
+    {
+     "id": "E",
+     "text": "10"
+    }
+   ],
+   "id": "gre-remainder-of-a-multiple-ba2488ba"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "divisibility",
+   "skills": [
+    "write a number from its remainder"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "When the positive integer $n$ is divided by 9, the remainder is 6. What is the remainder when $6n + 5$ is divided by 9?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Try the smallest such number, $n = 6$: then $6n + 5 = 41$.",
+    "trap": "Do not stop at 41. A remainder must be less than 9.",
+    "full": "Write $n = 9q + 6$. Then $6n + 5 = 54q + 41$. The first part is a multiple of 9, so only 41 matters, and 41 divided by 9 leaves 5.",
+    "per_choice": {
+     "A": "Forgets to multiply by 6.",
+     "B": "Adds 5 before multiplying.",
+     "C": "Subtracts 5 instead of adding it.",
+     "E": "Assumes the remainder does not change."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the general form, then checked 60 values of n."
+   },
+   "family": "t:gre-remainder-of-a-multiple",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "5"
+    },
+    {
+     "id": "E",
+     "text": "6"
+    }
+   ],
+   "id": "gre-remainder-of-a-multiple-3dfeabbb"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "exponents",
+   "skills": [
+    "find the cycle of units digits"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the units digit of $2^{63} + 3^{37}$?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Units digits of powers repeat. For 2 the cycle is 2, 4, 8, 6; for 3 it is 3, 9, 7, 1.",
+    "trap": "When the power divides evenly by the length of the cycle, you want the last digit in the cycle, not the first.",
+    "full": "63 divided by 4 leaves 3, so $2^{63}$ ends in 8. 37 divided by 4 leaves 1, so $3^{37}$ ends in 3. The sum ends in the same digit as $8 + 3 = 11$, which is 1.",
+    "per_choice": {
+     "A": "The units digit of $2^{63}$ alone.",
+     "B": "One step too far along the cycle for 3.",
+     "C": "Adds the bases and ignores the powers.",
+     "D": "The units digit of $3^{37}$ alone."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read off the cycles, then checked by computing the full number."
+   },
+   "family": "t:gre-units-digit",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8"
+    },
+    {
+     "id": "B",
+     "text": "7"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "3"
+    },
+    {
+     "id": "E",
+     "text": "1"
+    }
+   ],
+   "id": "gre-units-digit-21b5d42e"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "exponents",
+   "skills": [
+    "find the cycle of units digits"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the units digit of $7^{85} + 8^{59}$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Units digits of powers repeat. For 7 the cycle is 7, 9, 3, 1; for 8 it is 8, 4, 2, 6.",
+    "trap": "When the power divides evenly by the length of the cycle, you want the last digit in the cycle, not the first.",
+    "full": "85 divided by 4 leaves 1, so $7^{85}$ ends in 7. 59 divided by 4 leaves 3, so $8^{59}$ ends in 2. The sum ends in the same digit as $7 + 2 = 9$, which is 9.",
+    "per_choice": {
+     "B": "The units digit of $7^{85}$ alone.",
+     "C": "One step too far along the cycle for 8.",
+     "D": "The units digit of $8^{59}$ alone.",
+     "E": "One step too far along the cycle for 7."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read off the cycles, then checked by computing the full number."
+   },
+   "family": "t:gre-units-digit",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "9"
+    },
+    {
+     "id": "B",
+     "text": "7"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "2"
+    },
+    {
+     "id": "E",
+     "text": "1"
+    }
+   ],
+   "id": "gre-units-digit-2380415c"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "exponents",
+   "skills": [
+    "find the cycle of units digits"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the units digit of $7^{76} + 4^{59}$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Units digits of powers repeat. For 7 the cycle is 7, 9, 3, 1; for 4 it is 4, 6.",
+    "trap": "When the power divides evenly by the length of the cycle, you want the last digit in the cycle, not the first.",
+    "full": "76 divided by 4 leaves 0, so $7^{76}$ ends in 1. 59 divided by 2 leaves 1, so $4^{59}$ ends in 4. The sum ends in the same digit as $1 + 4 = 5$, which is 5.",
+    "per_choice": {
+     "A": "The units digit of $7^{76}$ alone.",
+     "B": "The units digit of $4^{59}$ alone.",
+     "D": "One step too far along the cycle for 4.",
+     "E": "Multiplies each base by its power."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read off the cycles, then checked by computing the full number."
+   },
+   "family": "t:gre-units-digit",
+   "variant": "35",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    },
+    {
+     "id": "E",
+     "text": "8"
+    }
+   ],
+   "id": "gre-units-digit-114c7572"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "divisibility",
+   "skills": [
+    "least common multiple in context"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two harbor buoys blink at the same moment. After that, one blinks every 16 seconds and the other every 24 seconds. In the 24 minutes that follow, how many more times will they blink at the same moment?",
+   "key": "B",
+   "explanation": {
+    "key_step": "They meet every lcm(16, 24) = 48 seconds.",
+    "trap": "The product, 384, is a common multiple but not the least one, because 16 and 24 share a factor.",
+    "full": "The least common multiple of 16 and 24 is 48. There are 1440 seconds in 24 minutes, and 1440 ÷ 48 = 30. The starting moment is not counted.",
+    "per_choice": {
+     "A": "Drops the last one, which falls exactly at the end.",
+     "C": "Adds the two intervals.",
+     "D": "Counts the other one on its own.",
+     "E": "Counts every time either one goes."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the least common multiple, then checked by stepping through every second."
+   },
+   "family": "t:gre-flashing-together",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "29"
+    },
+    {
+     "id": "B",
+     "text": "30"
+    },
+    {
+     "id": "C",
+     "text": "36"
+    },
+    {
+     "id": "D",
+     "text": "60"
+    },
+    {
+     "id": "E",
+     "text": "150"
+    }
+   ],
+   "id": "gre-flashing-together-934bdc1a"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "divisibility",
+   "skills": [
+    "least common multiple in context"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two harbor buoys blink at the same moment. After that, one blinks every 15 seconds and the other every 18 seconds. In the 12 minutes that follow, how many more times will they blink at the same moment?",
+   "key": "B",
+   "explanation": {
+    "key_step": "They meet every lcm(15, 18) = 90 seconds.",
+    "trap": "The product, 270, is a common multiple but not the least one, because 15 and 18 share a factor.",
+    "full": "The least common multiple of 15 and 18 is 90. There are 720 seconds in 12 minutes, and 720 ÷ 90 = 8. The starting moment is not counted.",
+    "per_choice": {
+     "A": "Drops the last one, which falls exactly at the end.",
+     "C": "Counts the moment at the start, which the question leaves out.",
+     "D": "Counts each shared moment twice.",
+     "E": "Counts every time either one goes."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the least common multiple, then checked by stepping through every second."
+   },
+   "family": "t:gre-flashing-together",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "9"
+    },
+    {
+     "id": "D",
+     "text": "16"
+    },
+    {
+     "id": "E",
+     "text": "88"
+    }
+   ],
+   "id": "gre-flashing-together-85e5d1d5"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "divisibility",
+   "skills": [
+    "least common multiple in context"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two warning lights flash at the same moment. After that, one flashes every 16 seconds and the other every 24 seconds. In the 12 minutes that follow, how many more times will they flash at the same moment?",
+   "key": "A",
+   "explanation": {
+    "key_step": "They meet every lcm(16, 24) = 48 seconds.",
+    "trap": "The product, 384, is a common multiple but not the least one, because 16 and 24 share a factor.",
+    "full": "The least common multiple of 16 and 24 is 48. There are 720 seconds in 12 minutes, and 720 ÷ 48 = 15. The starting moment is not counted.",
+    "per_choice": {
+     "B": "Counts the moment at the start, which the question leaves out.",
+     "C": "Counts the other one on its own.",
+     "D": "Counts one of them on its own.",
+     "E": "Uses the greatest common factor."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the least common multiple, then checked by stepping through every second."
+   },
+   "family": "t:gre-flashing-together",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "15"
+    },
+    {
+     "id": "B",
+     "text": "16"
+    },
+    {
+     "id": "C",
+     "text": "30"
+    },
+    {
+     "id": "D",
+     "text": "45"
+    },
+    {
+     "id": "E",
+     "text": "90"
+    }
+   ],
+   "id": "gre-flashing-together-00bbea60"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "divisibility",
+   "skills": [
+    "count prime factors in a factorial"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $2^{k}$ is a factor of 36!, what is the greatest possible integer value of $k$?\n\n(Note: 36! is the product of all the integers from 1 to 36.)",
+   "key": "C",
+   "explanation": {
+    "key_step": "Count multiples of 2, then of 4, and so on: 18 + 9 + 4 + 2 + 1.",
+    "trap": "4 holds two factors of 2. Counting each multiple of 2 once gives only 18.",
+    "full": "Up to 36 there are 18 multiples of 2. Multiples of 4 add 9 more. Multiples of 8 add 4 more. Multiples of 16 add 2 more. Multiples of 32 add 1 more. The total is 34.",
+    "per_choice": {
+     "A": "Counts only the extra factors.",
+     "B": "Counts the multiples of 2 once each and misses the extra factors in 4 and its multiples.",
+     "D": "One factor too many.",
+     "E": "Doubles the count of multiples."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted the multiples, then checked by dividing the real factorial."
+   },
+   "family": "t:gre-primes-in-a-factorial",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "16"
+    },
+    {
+     "id": "B",
+     "text": "18"
+    },
+    {
+     "id": "C",
+     "text": "34"
+    },
+    {
+     "id": "D",
+     "text": "35"
+    },
+    {
+     "id": "E",
+     "text": "36"
+    }
+   ],
+   "id": "gre-primes-in-a-factorial-d74c7342"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "divisibility",
+   "skills": [
+    "count prime factors in a factorial"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $5^{k}$ is a factor of 33!, what is the greatest possible integer value of $k$?\n\n(Note: 33! is the product of all the integers from 1 to 33.)",
+   "key": "D",
+   "explanation": {
+    "key_step": "Count multiples of 5, then of 25: 6 + 1.",
+    "trap": "25 holds two factors of 5. Counting each multiple of 5 once gives only 6.",
+    "full": "Up to 33 there are 6 multiples of 5. Multiples of 25 add 1 more. The total is 7.",
+    "per_choice": {
+     "A": "Counts the numbers that are not multiples of 5.",
+     "B": "Doubles the count of multiples.",
+     "C": "Counts the higher powers twice.",
+     "E": "Counts only the extra factors."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted the multiples, then checked by dividing the real factorial."
+   },
+   "family": "t:gre-primes-in-a-factorial",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "27"
+    },
+    {
+     "id": "B",
+     "text": "12"
+    },
+    {
+     "id": "C",
+     "text": "9"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    },
+    {
+     "id": "E",
+     "text": "1"
+    }
+   ],
+   "id": "gre-primes-in-a-factorial-2b97ddaa"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "divisibility",
+   "skills": [
+    "count prime factors in a factorial"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $2^{k}$ is a factor of 24!, what is the greatest possible integer value of $k$?\n\n(Note: 24! is the product of all the integers from 1 to 24.)",
+   "key": "E",
+   "explanation": {
+    "key_step": "Count multiples of 2, then of 4, and so on: 12 + 6 + 3 + 1.",
+    "trap": "4 holds two factors of 2. Counting each multiple of 2 once gives only 12.",
+    "full": "Up to 24 there are 12 multiples of 2. Multiples of 4 add 6 more. Multiples of 8 add 3 more. Multiples of 16 add 1 more. The total is 22.",
+    "per_choice": {
+     "A": "Counts only the extra factors.",
+     "B": "Counts the multiples of 2 once each and misses the extra factors in 4 and its multiples.",
+     "C": "Counts the multiples of 2, plus one.",
+     "D": "One factor short."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted the multiples, then checked by dividing the real factorial."
+   },
+   "family": "t:gre-primes-in-a-factorial",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10"
+    },
+    {
+     "id": "B",
+     "text": "12"
+    },
+    {
+     "id": "C",
+     "text": "13"
+    },
+    {
+     "id": "D",
+     "text": "21"
+    },
+    {
+     "id": "E",
+     "text": "22"
+    }
+   ],
+   "id": "gre-primes-in-a-factorial-65851c40"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "fractions",
+   "skills": [
+    "take a fraction of what is left"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Maya spent $\\frac{1}{3}$ of her grant on printing and then $\\frac{2}{5}$ of what was left on postage. What fraction of her grant remained?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Keep what is left each time: $\\frac{2}{3} \\times \\frac{3}{5}$.",
+    "trap": "The $\\frac{2}{5}$ is of what was left, not of the whole grant.",
+    "full": "After printing, $\\frac{2}{3}$ is left. Of that, $\\frac{2}{5}$ goes to postage, so $\\frac{3}{5}$ of it stays: $\\frac{2}{3} \\times \\frac{3}{5} = \\frac{2}{5}$.",
+    "per_choice": {
+     "A": "Multiplies the two shares that were spent.",
+     "B": "Takes $\\frac{2}{5}$ of the whole grant, not of what was left.",
+     "D": "Adds the two fractions.",
+     "E": "Subtracts the product from 1."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the shares left, then checked by spending 720 step by step."
+   },
+   "family": "t:gre-fraction-of-the-rest",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{2}{15}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{4}{15}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{2}{5}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{11}{15}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{13}{15}$"
+    }
+   ],
+   "id": "gre-fraction-of-the-rest-68c26ae9"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "fractions",
+   "skills": [
+    "take a fraction of what is left"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Maya spent $\\frac{1}{5}$ of her pay on rent and then $\\frac{1}{2}$ of what was left on food. What fraction of her pay remained?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Keep what is left each time: $\\frac{4}{5} \\times \\frac{1}{2}$.",
+    "trap": "The $\\frac{1}{2}$ is of what was left, not of the whole pay.",
+    "full": "After rent, $\\frac{4}{5}$ is left. Of that, $\\frac{1}{2}$ goes to food, so $\\frac{1}{2}$ of it stays: $\\frac{4}{5} \\times \\frac{1}{2} = \\frac{2}{5}$.",
+    "per_choice": {
+     "A": "Stops after rent.",
+     "B": "Adds the two fractions.",
+     "C": "Leaves out rent.",
+     "E": "Multiplies the two shares that were spent."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the shares left, then checked by spending 720 step by step."
+   },
+   "family": "t:gre-fraction-of-the-rest",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{4}{5}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{7}{10}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{2}{5}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{1}{10}$"
+    }
+   ],
+   "id": "gre-fraction-of-the-rest-8874ab86"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "fractions",
+   "skills": [
+    "take a fraction of what is left"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Rosa spent $\\frac{1}{5}$ of her grant on printing and then $\\frac{3}{4}$ of what was left on postage. What fraction of her grant remained?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Keep what is left each time: $\\frac{4}{5} \\times \\frac{1}{4}$.",
+    "trap": "The $\\frac{3}{4}$ is of what was left, not of the whole grant.",
+    "full": "After printing, $\\frac{4}{5}$ is left. Of that, $\\frac{3}{4}$ goes to postage, so $\\frac{1}{4}$ of it stays: $\\frac{4}{5} \\times \\frac{1}{4} = \\frac{1}{5}$.",
+    "per_choice": {
+     "A": "Multiplies the two shares that were spent.",
+     "C": "Leaves out printing.",
+     "D": "Stops after printing.",
+     "E": "Subtracts the product from 1."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the shares left, then checked by spending 720 step by step."
+   },
+   "family": "t:gre-fraction-of-the-rest",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{3}{20}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{1}{5}$"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{1}{4}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{4}{5}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{17}{20}$"
+    }
+   ],
+   "id": "gre-fraction-of-the-rest-75ddf1f0"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "exponents",
+   "skills": [
+    "add equal powers"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "| Quantity A | Quantity B |\n|:---:|:---:|\n| $5^{29} + 5^{29} + 5^{29} + 5^{29} + 5^{29} + 5^{29}$ | $5^{30}$ |",
+   "key": "A",
+   "explanation": {
+    "key_step": "Quantity A is $6 \\times 5^{29}$ and Quantity B is $5 \\times 5^{29}$.",
+    "trap": "Adding equal powers does not add the exponents. $5^{29} + 5^{29} + 5^{29} + 5^{29} + 5^{29} + 5^{29}$ is $6 \\times 5^{29}$, not $5^{174}$.",
+    "full": "Factor out $5^{29}$. Quantity A has 6 of them. Quantity B is $5^{30} = 5 \\times 5^{29}$, so it has 5. 6 is more than 5, so Quantity A is greater.",
+    "per_choice": {
+     "B": "There are 6 equal terms, and $5^{30}$ is 5 of them.",
+     "C": "They would be equal with exactly 5 terms. Here there are 6.",
+     "D": "Both quantities are fixed numbers, so one relationship always holds."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored, then checked by computing both numbers in full."
+   },
+   "family": "t:gre-equal-powers",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-equal-powers-21d7892b"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "exponents",
+   "skills": [
+    "add equal powers"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "| Quantity A | Quantity B |\n|:---:|:---:|\n| $3^{22} + 3^{22} + 3^{22} + 3^{22}$ | $3^{23}$ |",
+   "key": "A",
+   "explanation": {
+    "key_step": "Quantity A is $4 \\times 3^{22}$ and Quantity B is $3 \\times 3^{22}$.",
+    "trap": "Adding equal powers does not add the exponents. $3^{22} + 3^{22} + 3^{22} + 3^{22}$ is $4 \\times 3^{22}$, not $3^{88}$.",
+    "full": "Factor out $3^{22}$. Quantity A has 4 of them. Quantity B is $3^{23} = 3 \\times 3^{22}$, so it has 3. 4 is more than 3, so Quantity A is greater.",
+    "per_choice": {
+     "B": "There are 4 equal terms, and $3^{23}$ is 3 of them.",
+     "C": "They would be equal with exactly 3 terms. Here there are 4.",
+     "D": "Both quantities are fixed numbers, so one relationship always holds."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored, then checked by computing both numbers in full."
+   },
+   "family": "t:gre-equal-powers",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-equal-powers-df40e7d2"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "exponents",
+   "skills": [
+    "add equal powers"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "| Quantity A | Quantity B |\n|:---:|:---:|\n| $3^{30} + 3^{30} + 3^{30}$ | $3^{31}$ |",
+   "key": "C",
+   "explanation": {
+    "key_step": "Quantity A is $3 \\times 3^{30}$ and Quantity B is $3 \\times 3^{30}$.",
+    "trap": "Adding equal powers does not add the exponents. $3^{30} + 3^{30} + 3^{30}$ is $3 \\times 3^{30}$, not $3^{90}$.",
+    "full": "Factor out $3^{30}$. Quantity A has 3 of them. Quantity B is $3^{31} = 3 \\times 3^{30}$, so it has 3. The two are equal.",
+    "per_choice": {
+     "A": "There are 3 equal terms, and $3^{31}$ is 3 of them.",
+     "B": "There are 3 equal terms, and $3^{31}$ is 3 of them.",
+     "D": "Both quantities are fixed numbers, so one relationship always holds."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored, then checked by computing both numbers in full."
+   },
+   "family": "t:gre-equal-powers",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-equal-powers-d3588824"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "number_properties",
+   "skills": [
+    "odd and even rules"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "many"
+   },
+   "stem": "$m$ is an odd integer and $n$ is an even integer. Which of the following must be even?\n\nIndicate all such expressions.",
+   "key": [
+    "C",
+    "E"
+   ],
+   "explanation": {
+    "key_step": "Put in one easy pair, $m = 1$ and $n = 2$. Only odd or even matters.",
+    "trap": "Any product with one even factor is even, however many odd factors it has.",
+    "full": "Test each expression with one pair of the right kind: $3m + 2n$ is odd; $m^2 + n$ is odd; $m^2n^2$ is even; $m(n + 1)$ is odd; $3mn$ is even. One test settles it, because odd or even depends only on whether each integer is odd or even.",
+    "per_choice": {
+     "A": "With $m$ odd and $n$ even, this is odd.",
+     "B": "With $m$ odd and $n$ even, this is odd.",
+     "C": "With $m$ odd and $n$ even, this is even.",
+     "D": "With $m$ odd and $n$ even, this is odd.",
+     "E": "With $m$ odd and $n$ even, this is even."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the odd and even rules, then checked every pair of integers from -7 to 8."
+   },
+   "family": "t:gre-must-be-odd",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$3m + 2n$"
+    },
+    {
+     "id": "B",
+     "text": "$m^2 + n$"
+    },
+    {
+     "id": "C",
+     "text": "$m^2n^2$"
+    },
+    {
+     "id": "D",
+     "text": "$m(n + 1)$"
+    },
+    {
+     "id": "E",
+     "text": "$3mn$"
+    }
+   ],
+   "id": "gre-must-be-odd-ebdaf583"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "number_properties",
+   "skills": [
+    "odd and even rules"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "many"
+   },
+   "stem": "$m$ is an odd integer and $n$ is an even integer. Which of the following must be odd?\n\nIndicate all such expressions.",
+   "key": [
+    "C",
+    "D",
+    "E"
+   ],
+   "explanation": {
+    "key_step": "Put in one easy pair, $m = 1$ and $n = 2$. Only odd or even matters.",
+    "trap": "Any product with one even factor is even, however many odd factors it has.",
+    "full": "Test each expression with one pair of the right kind: $2m + n$ is even; $m - n + 1$ is even; $(m + n)^2$ is odd; $m(n + 1)$ is odd; $mn + m$ is odd. One test settles it, because odd or even depends only on whether each integer is odd or even.",
+    "per_choice": {
+     "A": "With $m$ odd and $n$ even, this is even.",
+     "B": "With $m$ odd and $n$ even, this is even.",
+     "C": "With $m$ odd and $n$ even, this is odd.",
+     "D": "With $m$ odd and $n$ even, this is odd.",
+     "E": "With $m$ odd and $n$ even, this is odd."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the odd and even rules, then checked every pair of integers from -7 to 8."
+   },
+   "family": "t:gre-must-be-odd",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$2m + n$"
+    },
+    {
+     "id": "B",
+     "text": "$m - n + 1$"
+    },
+    {
+     "id": "C",
+     "text": "$(m + n)^2$"
+    },
+    {
+     "id": "D",
+     "text": "$m(n + 1)$"
+    },
+    {
+     "id": "E",
+     "text": "$mn + m$"
+    }
+   ],
+   "id": "gre-must-be-odd-65102493"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "number_properties",
+   "skills": [
+    "odd and even rules"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "many"
+   },
+   "stem": "The integers $p$ and $q$ are both odd. Which of the following must be odd?\n\nIndicate all such expressions.",
+   "key": [
+    "A",
+    "C",
+    "E"
+   ],
+   "explanation": {
+    "key_step": "Put in one easy pair, $p = 1$ and $q = 1$. Only odd or even matters.",
+    "trap": "Any product with one even factor is even, however many odd factors it has.",
+    "full": "Test each expression with one pair of the right kind: $3pq$ is odd; $p(q + 1)$ is even; $2p + q$ is odd; $pq + p$ is even; $p^2q^2$ is odd. One test settles it, because odd or even depends only on whether each integer is odd or even.",
+    "per_choice": {
+     "A": "With $p$ odd and $q$ odd, this is odd.",
+     "B": "With $p$ odd and $q$ odd, this is even.",
+     "C": "With $p$ odd and $q$ odd, this is odd.",
+     "D": "With $p$ odd and $q$ odd, this is even.",
+     "E": "With $p$ odd and $q$ odd, this is odd."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the odd and even rules, then checked every pair of integers from -7 to 8."
+   },
+   "family": "t:gre-must-be-odd",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$3pq$"
+    },
+    {
+     "id": "B",
+     "text": "$p(q + 1)$"
+    },
+    {
+     "id": "C",
+     "text": "$2p + q$"
+    },
+    {
+     "id": "D",
+     "text": "$pq + p$"
+    },
+    {
+     "id": "E",
+     "text": "$p^2q^2$"
+    }
+   ],
+   "id": "gre-must-be-odd-9d3a692f"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "fractions",
+   "skills": [
+    "repeating decimals"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the decimal form of $\\frac{7}{13}$, what is the 168th digit to the right of the decimal point?",
+   "key": "E",
+   "explanation": {
+    "key_step": "The digits repeat in blocks of 6: 538461.",
+    "trap": "The remainder tells you the place in the block. A remainder of 0 means the last place.",
+    "full": "Long division gives $\\frac{7}{13}$ $= 0.\\overline{538461}$. Dividing 168 by 6 leaves 0, so the 168th digit is the last one in the block, 1.",
+    "per_choice": {
+     "A": "This digit never appears in the repeating block.",
+     "B": "This digit is in the repeating block, at another place.",
+     "C": "This digit is in the repeating block, at another place.",
+     "D": "This digit never appears in the repeating block."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the repeating block, then checked by computing that many digits."
+   },
+   "family": "t:gre-digit-far-out",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "2"
+    },
+    {
+     "id": "E",
+     "text": "1"
+    }
+   ],
+   "id": "gre-digit-far-out-e540fe7c"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "fractions",
+   "skills": [
+    "repeating decimals"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the decimal form of $\\frac{7}{13}$, what is the 88th digit to the right of the decimal point?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The digits repeat in blocks of 6: 538461.",
+    "trap": "The remainder tells you the place in the block. A remainder of 0 means the last place.",
+    "full": "Long division gives $\\frac{7}{13}$ $= 0.\\overline{538461}$. Dividing 88 by 6 leaves 4, so the 88th digit is the 4th one in the block, 4.",
+    "per_choice": {
+     "A": "This digit is in the repeating block, at another place.",
+     "B": "This digit never appears in the repeating block.",
+     "C": "This digit is in the repeating block, at another place.",
+     "E": "This digit is in the repeating block, at another place."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the repeating block, then checked by computing that many digits."
+   },
+   "family": "t:gre-digit-far-out",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "4"
+    },
+    {
+     "id": "E",
+     "text": "5"
+    }
+   ],
+   "id": "gre-digit-far-out-b61be258"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "fractions",
+   "skills": [
+    "repeating decimals"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the decimal form of $\\frac{2}{7}$, what is the 121st digit to the right of the decimal point?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The digits repeat in blocks of 6: 285714.",
+    "trap": "The remainder tells you the place in the block. A remainder of 0 means the last place.",
+    "full": "Long division gives $\\frac{2}{7}$ $= 0.\\overline{285714}$. Dividing 121 by 6 leaves 1, so the 121st digit is the 1st one in the block, 2.",
+    "per_choice": {
+     "A": "This digit is in the repeating block, at another place.",
+     "C": "This digit never appears in the repeating block.",
+     "D": "This digit is in the repeating block, at another place.",
+     "E": "This digit never appears in the repeating block."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the repeating block, then checked by computing that many digits."
+   },
+   "family": "t:gre-digit-far-out",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    },
+    {
+     "id": "E",
+     "text": "9"
+    }
+   ],
+   "id": "gre-digit-far-out-cd304147"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "number_properties",
+   "skills": [
+    "count integers in a range"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "How many integers from 212 to 694, inclusive, are multiples of both 6 and 10?",
+   "key": {
+    "value": "16",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "A multiple of both 6 and 10 is a multiple of 30.",
+    "trap": "Count the ends with care: the first is 240 and the last is 690. Subtracting and dividing gives the gaps, one fewer than the numbers.",
+    "full": "The least common multiple of 6 and 10 is 30. The first multiple in the range is 8 × 30 = 240 and the last is 23 × 30 = 690. That is 23 − 8 + 1 = 16 numbers."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted by the least common multiple, then checked every integer in the range."
+   },
+   "family": "t:gre-multiples-in-range",
+   "variant": "0",
+   "id": "gre-multiples-in-range-1a14987c"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "number_properties",
+   "skills": [
+    "count integers in a range"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "How many integers from 357 to 970, inclusive, are multiples of both 6 and 8?",
+   "key": {
+    "value": "26",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "A multiple of both 6 and 8 is a multiple of 24.",
+    "trap": "Count the ends with care: the first is 360 and the last is 960. Subtracting and dividing gives the gaps, one fewer than the numbers.",
+    "full": "The least common multiple of 6 and 8 is 24. The first multiple in the range is 15 × 24 = 360 and the last is 40 × 24 = 960. That is 40 − 15 + 1 = 26 numbers."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted by the least common multiple, then checked every integer in the range."
+   },
+   "family": "t:gre-multiples-in-range",
+   "variant": "1",
+   "id": "gre-multiples-in-range-34343cf9"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "number_properties",
+   "skills": [
+    "count integers in a range"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "number"
+   },
+   "stem": "How many integers from 314 to 772, inclusive, are multiples of both 5 and 7?",
+   "key": {
+    "value": "14",
+    "accept": []
+   },
+   "explanation": {
+    "key_step": "A multiple of both 5 and 7 is a multiple of 35.",
+    "trap": "Count the ends with care: the first is 315 and the last is 770. Subtracting and dividing gives the gaps, one fewer than the numbers.",
+    "full": "The least common multiple of 5 and 7 is 35. The first multiple in the range is 9 × 35 = 315 and the last is 22 × 35 = 770. That is 22 − 9 + 1 = 14 numbers."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted by the least common multiple, then checked every integer in the range."
+   },
+   "family": "t:gre-multiples-in-range",
+   "variant": "2",
+   "id": "gre-multiples-in-range-356aefbb"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "number_properties",
+   "skills": [
+    "powers of fractions and negatives"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$0 < x < 1$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $x^{2}$ | $x^{3}$ |",
+   "key": "A",
+   "explanation": {
+    "key_step": "Test one value near 0 and one far from it, inside the condition given.",
+    "trap": "A higher power is not always larger. It is smaller between 0 and 1, and its sign flips with odd powers of a negative number.",
+    "full": "Try two values: $x = \\frac{1}{5}$ gives $\\frac{1}{25}$ and $\\frac{1}{125}$; $x = \\frac{4}{5}$ gives $\\frac{16}{25}$ and $\\frac{64}{125}$. Quantity A is greater both times, and the rule for powers in this range says it always will be.",
+    "per_choice": {
+     "B": "Try $x = \\frac{1}{5}$ and see which is larger.",
+     "C": "They are equal only at $-1$, $0$ or $1$, and the condition rules those out.",
+     "D": "Every $x$ that fits the condition gives the same order. Two very different values are enough to see it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the sign rules for powers, then checked values across the range."
+   },
+   "family": "t:gre-powers-and-size",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-powers-and-size-7d7e3e8f"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "number_properties",
+   "skills": [
+    "powers of fractions and negatives"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$-1 < x < 0$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $x^{3}$ | $x^{4}$ |",
+   "key": "B",
+   "explanation": {
+    "key_step": "Test one value near 0 and one far from it, inside the condition given.",
+    "trap": "A higher power is not always larger. It is smaller between 0 and 1, and its sign flips with odd powers of a negative number.",
+    "full": "Try two values: $x = -\\frac{1}{5}$ gives $-\\frac{1}{125}$ and $\\frac{1}{625}$; $x = -\\frac{4}{5}$ gives $-\\frac{64}{125}$ and $\\frac{256}{625}$. Quantity B is greater both times, and the rule for powers in this range says it always will be.",
+    "per_choice": {
+     "A": "Try $x = -\\frac{1}{5}$ and see which is larger.",
+     "C": "The powers differ, so the values differ for almost every $x$.",
+     "D": "Every $x$ that fits the condition gives the same order. Two very different values are enough to see it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the sign rules for powers, then checked values across the range."
+   },
+   "family": "t:gre-powers-and-size",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-powers-and-size-776c9a21"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "number_properties",
+   "skills": [
+    "powers of fractions and negatives"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$x < 0$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $x^{4}$ | $x^{2}$ |",
+   "key": "D",
+   "explanation": {
+    "key_step": "Test one value near 0 and one far from it, inside the condition given.",
+    "trap": "A higher power is not always larger. It is smaller between 0 and 1, and its sign flips with odd powers of a negative number.",
+    "full": "Try two values: $x = -\\frac{1}{2}$ gives $\\frac{1}{16}$ and $\\frac{1}{4}$; $x = -7$ gives $2{,}401$ and $49$. The order changes, so no single relationship holds.",
+    "per_choice": {
+     "A": "Try $x = -\\frac{1}{2}$ and see which is larger.",
+     "B": "Try $x = -\\frac{1}{2}$ and see which is larger.",
+     "C": "The powers differ, so the values differ for almost every $x$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the sign rules for powers, then checked values across the range."
+   },
+   "family": "t:gre-powers-and-size",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-powers-and-size-2a473627"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "exponents",
+   "skills": [
+    "rewrite with one base"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $27^{x - 3} = 9^{x + 5}$, what is the value of $x$?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Write both sides as powers of 3: $3^{3(x - 3)} = 3^{2(x + 5)}$.",
+    "trap": "Multiply the whole exponent, not only the $x$.",
+    "full": "With the same base the exponents are equal: $3x - 9 = 2x + 10$. Solving, $x = 19$.",
+    "per_choice": {
+     "A": "Loses a sign when collecting terms.",
+     "B": "Sets the exponents equal without matching the bases.",
+     "C": "Multiplies the $5$ but not the $-3$.",
+     "D": "Multiplies the $-3$ but not the $5$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the bases, then checked by trying values in steps of one sixth."
+   },
+   "family": "t:gre-same-base",
+   "variant": "33",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "13"
+    },
+    {
+     "id": "D",
+     "text": "14"
+    },
+    {
+     "id": "E",
+     "text": "19"
+    }
+   ],
+   "id": "gre-same-base-4d9582ac"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "exponents",
+   "skills": [
+    "rewrite with one base"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $9^{x + 6} = 27^{x + 2}$, what is the value of $x$?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Write both sides as powers of 3: $3^{2(x + 6)} = 3^{3(x + 2)}$.",
+    "trap": "Multiply the whole exponent, not only the $x$.",
+    "full": "With the same base the exponents are equal: $2x + 12 = 3x + 6$. Solving, $x = 6$.",
+    "per_choice": {
+     "A": "Loses a sign when collecting terms.",
+     "B": "Doubles the answer.",
+     "C": "Multiplies the $6$ but not the $2$.",
+     "D": "Close, but put it back into the question and it does not work."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the bases, then checked by trying values in steps of one sixth."
+   },
+   "family": "t:gre-same-base",
+   "variant": "46",
+   "choices": [
+    {
+     "id": "A",
+     "text": "18"
+    },
+    {
+     "id": "B",
+     "text": "12"
+    },
+    {
+     "id": "C",
+     "text": "10"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    },
+    {
+     "id": "E",
+     "text": "6"
+    }
+   ],
+   "id": "gre-same-base-5eaeebae"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "exponents",
+   "skills": [
+    "rewrite with one base"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $9^{x - 1} = 3^{x + 2}$, what is the value of $x$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Write both sides as powers of 3: $3^{2(x - 1)} = 3^{x + 2}$.",
+    "trap": "Multiply the whole exponent, not only the $x$.",
+    "full": "With the same base the exponents are equal: $2x - 2 = x + 2$. Solving, $x = 4$.",
+    "per_choice": {
+     "A": "Adds the coefficients of $x$ instead of subtracting.",
+     "B": "Sets the exponents equal without matching the bases.",
+     "D": "Close, but put it back into the question and it does not work.",
+     "E": "Doubles the answer."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Matched the bases, then checked by trying values in steps of one sixth."
+   },
+   "family": "t:gre-same-base",
+   "variant": "55",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{4}{3}$"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "5"
+    },
+    {
+     "id": "E",
+     "text": "8"
+    }
+   ],
+   "id": "gre-same-base-40df8431"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "percents",
+   "skills": [
+    "percent of a percent"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The number $x$ is 60% greater than $y$, and $y$ is 25% less than $z$, where $z$ is positive. The number $x$ is what percent of $z$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Let $z = 100$. Then $y = 75$.",
+    "trap": "The 60% is of $y$, which is smaller than $z$.",
+    "full": "$x = 1.6 \\times 75 = 120$ when $z = 100$, so $x$ is 120% of $z$.",
+    "per_choice": {
+     "B": "$y$ as a percent of $z$.",
+     "C": "Turns the rise into a fall and the fall into a rise.",
+     "D": "The change, not the percent of $z$.",
+     "E": "Multiplies the two percents."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used z = 100, then z = 200."
+   },
+   "family": "t:gre-percent-chain",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "120%"
+    },
+    {
+     "id": "B",
+     "text": "75%"
+    },
+    {
+     "id": "C",
+     "text": "50%"
+    },
+    {
+     "id": "D",
+     "text": "20%"
+    },
+    {
+     "id": "E",
+     "text": "15%"
+    }
+   ],
+   "id": "gre-percent-chain-e6687add"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "percents",
+   "skills": [
+    "percent of a percent"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The number $x$ is 25% greater than $y$, and $y$ is 50% less than $z$, where $z$ is positive. The number $x$ is what percent of $z$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Let $z = 100$. Then $y = 50$.",
+    "trap": "The 25% is of $y$, which is smaller than $z$.",
+    "full": "$x = 1.25 \\times 50 = 62.5$ when $z = 100$, so $x$ is 62.5% of $z$.",
+    "per_choice": {
+     "A": "Multiplies the two percents.",
+     "B": "$y$ as a percent of $z$.",
+     "D": "Adds and subtracts percents of different numbers.",
+     "E": "$x$ as a percent of $y$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used z = 100, then z = 200."
+   },
+   "family": "t:gre-percent-chain",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12.5%"
+    },
+    {
+     "id": "B",
+     "text": "50%"
+    },
+    {
+     "id": "C",
+     "text": "62.5%"
+    },
+    {
+     "id": "D",
+     "text": "75%"
+    },
+    {
+     "id": "E",
+     "text": "125%"
+    }
+   ],
+   "id": "gre-percent-chain-88eccfac"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "percents",
+   "skills": [
+    "percent of a percent"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The number $x$ is 20% greater than $y$, and $y$ is 10% less than $z$, where $z$ is positive. The number $x$ is what percent of $z$?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Let $z = 100$. Then $y = 90$.",
+    "trap": "The 20% is of $y$, which is smaller than $z$.",
+    "full": "$x = 1.2 \\times 90 = 108$ when $z = 100$, so $x$ is 108% of $z$.",
+    "per_choice": {
+     "A": "Multiplies the two percents.",
+     "B": "The change, not the percent of $z$.",
+     "C": "Turns the rise into a fall and the fall into a rise.",
+     "D": "$y$ as a percent of $z$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used z = 100, then z = 200."
+   },
+   "family": "t:gre-percent-chain",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2%"
+    },
+    {
+     "id": "B",
+     "text": "8%"
+    },
+    {
+     "id": "C",
+     "text": "88%"
+    },
+    {
+     "id": "D",
+     "text": "90%"
+    },
+    {
+     "id": "E",
+     "text": "108%"
+    }
+   ],
+   "id": "gre-percent-chain-396cc605"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "divisibility",
+   "skills": [
+    "prime factors in a factorial"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $31!$ is the product of the whole numbers from 1 to 31, what is the greatest whole number $k$ for which $2^k$ is a factor of $31!$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Count the multiples of 2 up to 31, then those of 4, and so on.",
+    "trap": "4 holds two 2s, so it counts twice.",
+    "full": "$15 + 7 + 3 + 1 = 26$.",
+    "per_choice": {
+     "A": "Counts each multiple of 2 once. Multiples of 4 give two.",
+     "B": "Close, but no right step leads to it.",
+     "C": "One too few.",
+     "E": "One too many."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the multiples, then divided the factorial itself."
+   },
+   "family": "t:gre-primes-in-a-factorial",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "15"
+    },
+    {
+     "id": "B",
+     "text": "16"
+    },
+    {
+     "id": "C",
+     "text": "25"
+    },
+    {
+     "id": "D",
+     "text": "26"
+    },
+    {
+     "id": "E",
+     "text": "27"
+    }
+   ],
+   "id": "gre-power-in-factorial-14c16c97"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "divisibility",
+   "skills": [
+    "prime factors in a factorial"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $27!$ is the product of the whole numbers from 1 to 27, what is the greatest whole number $k$ for which $5^k$ is a factor of $27!$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Count the multiples of 5 up to 27, then those of 25, and so on.",
+    "trap": "25 holds two 5s, so it counts twice.",
+    "full": "$5 + 1 = 6$.",
+    "per_choice": {
+     "A": "Counts each multiple of 5 once. Multiples of 25 give two.",
+     "C": "One too many.",
+     "D": "Close, but no right step leads to it.",
+     "E": "Counts the numbers that are not multiples of 5."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the multiples, then divided the factorial itself."
+   },
+   "family": "t:gre-primes-in-a-factorial",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "7"
+    },
+    {
+     "id": "D",
+     "text": "10"
+    },
+    {
+     "id": "E",
+     "text": "22"
+    }
+   ],
+   "id": "gre-power-in-factorial-65315411"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "divisibility",
+   "skills": [
+    "prime factors in a factorial"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $17!$ is the product of the whole numbers from 1 to 17, what is the greatest whole number $k$ for which $2^k$ is a factor of $17!$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Count the multiples of 2 up to 17, then those of 4, and so on.",
+    "trap": "4 holds two 2s, so it counts twice.",
+    "full": "$8 + 4 + 2 + 1 = 15$.",
+    "per_choice": {
+     "A": "Counts each multiple of 2 once. Multiples of 4 give two.",
+     "B": "Close, but no right step leads to it.",
+     "C": "One too few.",
+     "E": "Two too many."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the multiples, then divided the factorial itself."
+   },
+   "family": "t:gre-primes-in-a-factorial",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8"
+    },
+    {
+     "id": "B",
+     "text": "9"
+    },
+    {
+     "id": "C",
+     "text": "14"
+    },
+    {
+     "id": "D",
+     "text": "15"
+    },
+    {
+     "id": "E",
+     "text": "17"
+    }
+   ],
+   "id": "gre-power-in-factorial-1bb15f1a"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "percents",
+   "skills": [
+    "two percents of different numbers"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A price of \\$120 is raised by 50%, and the new price is then cut by 30%.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The final price | \\$120 |",
+   "key": "A",
+   "explanation": {
+    "key_step": "Multiply by $1.5 \\times 0.7$.",
+    "trap": "The cut is a percent of the higher price, so it takes off more than it seems.",
+    "full": "The final price is \\$126. Compare it with \\$120.",
+    "per_choice": {
+     "B": "Quantity B is not larger here. The cut is a percent of the higher price, so it takes off more than it seems.",
+     "C": "One is larger. The cut is a percent of the higher price, so it takes off more than it seems.",
+     "D": "What is given settles it: every allowed case comes out the same way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-up-then-down",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-up-then-down-39832c2e"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "percents",
+   "skills": [
+    "two percents of different numbers"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A price of \\$120 is raised by 20%, and the new price is then cut by 20%.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The final price | \\$120 |",
+   "key": "B",
+   "explanation": {
+    "key_step": "Multiply by $1.2 \\times 0.8$.",
+    "trap": "The cut is a percent of the higher price, so it takes off more than it seems.",
+    "full": "The final price is \\$115.2. Compare it with \\$120.",
+    "per_choice": {
+     "A": "Quantity A is not larger here. The cut is a percent of the higher price, so it takes off more than it seems.",
+     "C": "One is larger. The cut is a percent of the higher price, so it takes off more than it seems.",
+     "D": "What is given settles it: every allowed case comes out the same way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-up-then-down",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-up-then-down-14d23eb8"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "percents",
+   "skills": [
+    "two percents of different numbers"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A price of \\$400 is raised by 25%, and the new price is then cut by 20%.\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| The final price | \\$400 |",
+   "key": "C",
+   "explanation": {
+    "key_step": "Multiply by $1.25 \\times 0.8$.",
+    "trap": "The cut is a percent of the higher price, so it takes off more than it seems.",
+    "full": "The final price is \\$400. Compare it with \\$400.",
+    "per_choice": {
+     "A": "Quantity A is not larger here. The cut is a percent of the higher price, so it takes off more than it seems.",
+     "B": "Quantity B is not larger here. The cut is a percent of the higher price, so it takes off more than it seems.",
+     "D": "What is given settles it: every allowed case comes out the same way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-up-then-down",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-up-then-down-dcb4aed1"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "exponents",
+   "skills": [
+    "compare powers with one exponent"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "| Quantity A | Quantity B |\n|:---:|:---:|\n| $3^{20}$ | $4^{15}$ |",
+   "key": "A",
+   "explanation": {
+    "key_step": "Both exponents are multiples of 5. Write each as something to the power 5.",
+    "trap": "The larger exponent does not always win.",
+    "full": "$(3^4)^{5} = 81^{5}$ and $(4^3)^{5} = 64^{5}$. Compare 81 and 64.",
+    "per_choice": {
+     "B": "Quantity B is not larger here. The larger exponent does not always win.",
+     "C": "One is larger. The larger exponent does not always win.",
+     "D": "What is given settles it: every allowed case comes out the same way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-two-powers",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-two-powers-7f5433f2"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "exponents",
+   "skills": [
+    "compare powers with one exponent"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "| Quantity A | Quantity B |\n|:---:|:---:|\n| $5^{10}$ | $2^{25}$ |",
+   "key": "B",
+   "explanation": {
+    "key_step": "Both exponents are multiples of 5. Write each as something to the power 5.",
+    "trap": "The larger exponent does not always win.",
+    "full": "$(5^2)^{5} = 25^{5}$ and $(2^5)^{5} = 32^{5}$. Compare 25 and 32.",
+    "per_choice": {
+     "A": "Quantity A is not larger here. The larger exponent does not always win.",
+     "C": "One is larger. The larger exponent does not always win.",
+     "D": "What is given settles it: every allowed case comes out the same way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-two-powers",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-two-powers-3eeae60f"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "exponents",
+   "skills": [
+    "compare powers with one exponent"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "| Quantity A | Quantity B |\n|:---:|:---:|\n| $3^{80}$ | $2^{140}$ |",
+   "key": "B",
+   "explanation": {
+    "key_step": "Both exponents are multiples of 20. Write each as something to the power 20.",
+    "trap": "The larger exponent does not always win.",
+    "full": "$(3^4)^{20} = 81^{20}$ and $(2^7)^{20} = 128^{20}$. Compare 81 and 128.",
+    "per_choice": {
+     "A": "Quantity A is not larger here. The larger exponent does not always win.",
+     "C": "One is larger. The larger exponent does not always win.",
+     "D": "What is given settles it: every allowed case comes out the same way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-two-powers",
+   "variant": "400",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-two-powers-709f8079"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "number_properties",
+   "skills": [
+    "an even power hides the sign"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$x^2 = 64$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $x$ | 8 |",
+   "key": "D",
+   "explanation": {
+    "key_step": "List every value $x$ can have.",
+    "trap": "A square has two roots. A cube has one.",
+    "full": "$x$ is $8$ or $-8$. Compare each with 8.",
+    "per_choice": {
+     "A": "True in some cases the question allows, not in all.",
+     "B": "True in some cases the question allows, not in all.",
+     "C": "They are equal in one case at most."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-square-known",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-square-known-bfd696f6"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "number_properties",
+   "skills": [
+    "an even power hides the sign"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$x^2 = 121$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $x$ | 11 |",
+   "key": "D",
+   "explanation": {
+    "key_step": "List every value $x$ can have.",
+    "trap": "A square has two roots. A cube has one.",
+    "full": "$x$ is $11$ or $-11$. Compare each with 11.",
+    "per_choice": {
+     "A": "True in some cases the question allows, not in all.",
+     "B": "True in some cases the question allows, not in all.",
+     "C": "They are equal in one case at most."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-square-known",
+   "variant": "400",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-square-known-275542ac"
+  },
+  {
+   "exam": "gre",
+   "section": "quant",
+   "type": "quant.arithmetic",
+   "subtype": "number_properties",
+   "skills": [
+    "an even power hides the sign"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$x^2 = 4$\n\n| Quantity A | Quantity B |\n|:---:|:---:|\n| $x$ | 4 |",
+   "key": "B",
+   "explanation": {
+    "key_step": "List every value $x$ can have.",
+    "trap": "A square has two roots. A cube has one.",
+    "full": "$x$ is $2$ or $-2$. Compare each with 4.",
+    "per_choice": {
+     "A": "Quantity A is not larger here. A square has two roots. A cube has one.",
+     "C": "One is larger. A square has two roots. A cube has one.",
+     "D": "What is given settles it: every allowed case comes out the same way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Worked out both quantities exactly for every case the question allows."
+   },
+   "family": "t:gre-qc-square-known",
+   "variant": "401",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Quantity A is greater."
+    },
+    {
+     "id": "B",
+     "text": "Quantity B is greater."
+    },
+    {
+     "id": "C",
+     "text": "The two quantities are equal."
+    },
+    {
+     "id": "D",
+     "text": "The relationship cannot be determined from the information given."
+    }
+   ],
+   "id": "gre-qc-square-known-a0fe3188"
+  }
+ ]
+}

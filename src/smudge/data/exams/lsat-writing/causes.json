@@ -1,0 +1,48 @@
+{
+  "stages": [
+    "reading",
+    "understanding",
+    "setup",
+    "working",
+    "evaluating_choices",
+    "pacing"
+  ],
+  "causes": [
+    {
+      "id": "PLAN",
+      "label": "No clear plan",
+      "stage": "setup",
+      "sections": [
+        "writing"
+      ],
+      "description": "Started before deciding the point and the order of ideas."
+    },
+    {
+      "id": "SUPPORT",
+      "label": "Thin support",
+      "stage": "working",
+      "sections": [
+        "writing"
+      ],
+      "description": "The point was stated without enough reasons, facts or examples."
+    },
+    {
+      "id": "FACT",
+      "label": "Missed a fact in the question",
+      "stage": "reading",
+      "sections": [
+        "writing"
+      ],
+      "description": "A detail that changes the answer was read past."
+    },
+    {
+      "id": "RUSHED",
+      "label": "Ran short of time",
+      "stage": "pacing",
+      "sections": [
+        "writing"
+      ],
+      "description": "Guessed or hurried because the clock was low."
+    }
+  ]
+}

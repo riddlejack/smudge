@@ -1,0 +1,360 @@
+{
+ "format": 1,
+ "pack": "gmat-di-two-part-verbal-1",
+ "exam": "gmat",
+ "title": "Two-part analysis: arguments",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "gmat-tpv-truck-fleet",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.two_part",
+   "subtype": "verbal",
+   "skills": [
+    "a reason with its own reason"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "main",
+      "label": "Main conclusion"
+     },
+     {
+      "id": "mid",
+      "label": "Intermediate conclusion"
+     }
+    ]
+   },
+   "stem": "*Memo to the board:* I cannot yet say whether we should sell our trucks, but I am sure that the finance department has not settled the question. It has compared what we spend on the trucks in an ordinary month with what carriers would charge us, and it is right that carriers would be cheaper. But the months in which we ship the most are the months in which every other firm in the valley does so too, and in those months the carriers turn customers away. So if we had no trucks, we would lose orders just when we have the most of them. A comparison that looks only at ordinary months leaves this out.\n\nSelect for *Main conclusion* the statement that best expresses the main conclusion of the memo, and select for *Intermediate conclusion* the statement that the memo both supports with other statements and uses to support its main conclusion. Make only two selections, one in each row.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The company should keep its trucks."
+    },
+    {
+     "id": "B",
+     "text": "Hiring carriers would cost less than running the trucks in an ordinary month."
+    },
+    {
+     "id": "C",
+     "text": "Without its trucks, the company would lose orders in its busiest months."
+    },
+    {
+     "id": "D",
+     "text": "The company's busiest months are also the busiest months of other firms in the valley."
+    },
+    {
+     "id": "E",
+     "text": "The finance department's comparison does not show whether the trucks should be sold."
+    },
+    {
+     "id": "F",
+     "text": "Carriers turn customers away in the months when the company ships the most."
+    }
+   ],
+   "key": {
+    "main": "E",
+    "mid": "C"
+   },
+   "explanation": {
+    "key_step": "Find what the writer is sure of, and then ask which of the reasons for it is itself given a reason.",
+    "trap": "The memo gives a reason for keeping the trucks, but the writer says at the start that this question is still open.",
+    "full": "The writer is sure of one thing: the finance department has not settled the question. The chief reason is that a company without trucks would lose orders in its busiest months, which an ordinary month does not show. That reason rests on two others: all of the firms are busy in the same months, and the carriers then turn customers away. The lower cost of carriers is a point that the memo grants."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-tpv-mill-street",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.two_part",
+   "subtype": "verbal",
+   "skills": [
+    "one statement for each step"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "assume",
+      "label": "Assumption"
+     },
+     {
+      "id": "weaken",
+      "label": "Weakener"
+     }
+    ]
+   },
+   "stem": "*City planner:* A year ago we removed the parking spaces on Orchard Street to make room for a bicycle lane. Since then, even after an allowance is made for higher prices, sales at the shops on Orchard Street have risen by 6 percent. Evidently the loss of the parking spaces did the shops no harm. The shopkeepers on Mill Street, therefore, have nothing to fear from our plan to replace the parking spaces there with a bicycle lane.\n\nSelect for *Assumption* the statement that the planner's argument requires, and select for *Weakener* the statement that, if true, would most seriously weaken the planner's claim that the shops on Orchard Street were not harmed. Make only two selections, one in each row.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Shops on Mill Street are no more dependent than those on Orchard Street on customers who arrive by car."
+    },
+    {
+     "id": "B",
+     "text": "Shops on Mill Street sell goods of the same kinds as those sold on Orchard Street."
+    },
+    {
+     "id": "C",
+     "text": "Two large offices opened on Orchard Street soon after the parking spaces were removed."
+    },
+    {
+     "id": "D",
+     "text": "Prices in the city's shops rose by an average of 9 percent last year."
+    },
+    {
+     "id": "E",
+     "text": "Shopkeepers on Orchard Street were opposed to the bicycle lane before it was built."
+    },
+    {
+     "id": "F",
+     "text": "Most of the people who use the bicycle lane on Orchard Street do not stop at its shops."
+    }
+   ],
+   "key": {
+    "assume": "A",
+    "weaken": "C"
+   },
+   "explanation": {
+    "key_step": "The argument has two steps: from higher sales to no harm on Orchard Street, and from Orchard Street to Mill Street.",
+    "trap": "A rise of 9 percent in prices would be a serious objection if the planner had not already allowed for higher prices.",
+    "full": "*Assumption:* If Mill Street's shops relied more heavily on customers who drive, they could be harmed by a change that did no harm on Orchard Street. The two streets need not sell the same goods.\n\n*Weakener:* The people who work in the new offices may have brought the shops many new customers. If so, sales could have risen by 6 percent even though the loss of the parking spaces drove other customers away."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-tpv-port-gates",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.two_part",
+   "subtype": "verbal",
+   "skills": [
+    "rule out, then connect"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "cause",
+      "label": "Cause"
+     },
+     {
+      "id": "effect",
+      "label": "Effect"
+     }
+    ]
+   },
+   "stem": "Between 2015 and 2020, the number of ships that brought cargo to the port of Aldmere in a year fell by a third, while the total weight of the cargo that they brought did not change. Trucks collected the cargo from the port. The number of trucks that came in a year, the opening hours of the gates and the speed of the cranes all stayed the same. Even so, the average time that a truck spent waiting at the gates doubled. The manager of the port remarked that there was as much work as ever, but that it now came in floods with quiet days between them.\n\nSelect for *Cause* and for *Effect* the two changes at the port such that the information most strongly suggests that the first led to the second. Make only two selections, one in each row.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Trucks waited longer at the port's gates."
+    },
+    {
+     "id": "B",
+     "text": "More trucks came to the port in the course of a year."
+    },
+    {
+     "id": "C",
+     "text": "The port's gates were open for fewer hours."
+    },
+    {
+     "id": "D",
+     "text": "The port's cranes unloaded less cargo in an hour."
+    },
+    {
+     "id": "E",
+     "text": "Cargo reached the port in larger loads at longer intervals."
+    },
+    {
+     "id": "F",
+     "text": "The port handled a smaller total weight of cargo."
+    }
+   ],
+   "key": {
+    "cause": "E",
+    "effect": "A"
+   },
+   "explanation": {
+    "key_step": "Cross out the changes that did not happen, and then join the two that are left by way of the manager's remark.",
+    "trap": "More trucks, shorter hours or slower cranes would each explain longer waits, but the passage says that none of these changed.",
+    "full": "A third fewer ships brought the same total weight, so each ship brought more, and ships came less often. With the same number of trucks in a year, many more of them now came on the days after a ship had arrived, and so they waited longer. This is what the manager means by floods and quiet days."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-tpv-hearing-aids",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.two_part",
+   "subtype": "verbal",
+   "skills": [
+    "how were the groups chosen?"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "up",
+      "label": "Strengthener"
+     },
+     {
+      "id": "down",
+      "label": "Weakener"
+     }
+    ]
+   },
+   "stem": "Last year a company that sells hearing aids studied the customers who had kept a new hearing aid for at least a week. It telephoned about half of them at the end of that week. Of the customers who were telephoned, 8 percent later returned their hearing aids for a refund. Of the others, 17 percent did so. The company concludes that a telephone call makes a customer less likely to return a hearing aid.\n\nSelect for *Strengthener* the statement that, if true, would most strengthen the company's argument, and select for *Weakener* the statement that, if true, would most weaken it. Make only two selections, one in each row.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The customers who were telephoned were those whose order numbers ended in an even digit."
+    },
+    {
+     "id": "B",
+     "text": "The customers who were telephoned were those who still had their hearing aids after a week."
+    },
+    {
+     "id": "C",
+     "text": "The customers who were telephoned were those who had bought hearing aids from the company before."
+    },
+    {
+     "id": "D",
+     "text": "The customers who were telephoned were asked whether they had any questions about their hearing aids."
+    },
+    {
+     "id": "E",
+     "text": "The customers who returned their hearing aids most often said that they had found them uncomfortable."
+    },
+    {
+     "id": "F",
+     "text": "The customers who returned their hearing aids received all of their money back."
+    }
+   ],
+   "key": {
+    "up": "A",
+    "down": "C"
+   },
+   "explanation": {
+    "key_step": "The two groups can be compared only if they were alike before the calls, so ask how the customers to be called were chosen.",
+    "trap": "That the customers who were called had kept their hearing aids for a week is no objection, since the same is true of the customers who were not called.",
+    "full": "*Strengthener:* The last digit of an order number has nothing to do with how a customer feels about a hearing aid. The two groups were in effect chosen at random, so the calls are the likely reason for the difference.\n\n*Weakener:* People who come back to buy a second time already know the company's hearing aids and what it is like to wear one. They would be less likely to return a new one even if nobody had called."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-tpv-rail-bridge",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.two_part",
+   "subtype": "verbal",
+   "skills": [
+    "both must have spoken to it"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "agree",
+      "label": "Agree"
+     },
+     {
+      "id": "disagree",
+      "label": "Disagree"
+     }
+    ]
+   },
+   "stem": "*Ferrante:* The county's monument fund should not pay to repair the old rail bridge. The work would take everything that the fund receives in three years. For the same amount we could look after a dozen other monuments, and doing the most good for the greatest number is what the fund is for.\n\n*Okoye:* It would take all of that, and a dozen monuments would have to wait. But every county in the state has mills and chapels like ours, and none has another bridge like this one. The fund's first duty is to what cannot be found elsewhere, even if that leaves us able to save only a few things.\n\nSelect for *Agree* the statement on which the two speakers' remarks show that they agree, and select for *Disagree* the statement on which their remarks show that they disagree. Make only two selections, one in each row.",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Repairing the bridge would use up the fund's money for three years."
+    },
+    {
+     "id": "B",
+     "text": "The fund's money should be used to help as many monuments as possible."
+    },
+    {
+     "id": "C",
+     "text": "The bridge is the only one of its kind that is left in the state."
+    },
+    {
+     "id": "D",
+     "text": "The county's mills and chapels are like those found in the rest of the state."
+    },
+    {
+     "id": "E",
+     "text": "The bridge could be repaired for less than the amount that has been proposed."
+    },
+    {
+     "id": "F",
+     "text": "The county ought to pay for the bridge out of money other than the fund's."
+    }
+   ],
+   "key": {
+    "agree": "A",
+    "disagree": "B"
+   },
+   "explanation": {
+    "key_step": "For each statement, ask what each speaker has said about it. Both must have taken a position.",
+    "trap": "Only Okoye speaks of what is found elsewhere in the state. Ferrante neither accepts nor denies it, so nothing shows that they agree or disagree about it.",
+    "full": "*Agree:* Ferrante says that the work would take all that the fund receives in three years, and Okoye answers, \"It would take all of that.\"\n\n*Disagree:* Ferrante holds that the fund is for doing good to the greatest number. Okoye holds that it should first save what cannot be found elsewhere, even if it saves only a few things."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

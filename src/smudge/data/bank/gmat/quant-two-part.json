@@ -1,0 +1,226 @@
+{
+ "format": 1,
+ "pack": "gmat-quant-two-part",
+ "exam": "gmat",
+ "title": "Two-Part Analysis",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.two_part",
+   "subtype": "algebra",
+   "skills": [
+    "two unknowns, one table"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "slow",
+      "label": "Slower pump"
+     },
+     {
+      "id": "fast",
+      "label": "Faster pump"
+     }
+    ]
+   },
+   "stem": "Two pumps fill an empty tank that holds 324 liters in 3 hours when both run at their own constant rates. One pump moves 20 liters an hour more than the other.\n\nSelect the rate of the slower pump and the rate of the faster pump, in liters per hour. Make only two selections, one for each pump.",
+   "key": {
+    "slow": "C",
+    "fast": "E"
+   },
+   "explanation": {
+    "key_step": "Together they move 324 ÷ 3 = 108 liters an hour, and the rates differ by 20.",
+    "trap": "108 is the combined rate, not either pump's own.",
+    "full": "Take the extra 20 away: 108 − 20 = 88, and half of that is 44. The faster pump moves 44 + 20 = 64."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for the slower rate, then checked every pair of choices."
+   },
+   "family": "t:gmat-tpa-two-rates",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20"
+    },
+    {
+     "id": "B",
+     "text": "24"
+    },
+    {
+     "id": "C",
+     "text": "44"
+    },
+    {
+     "id": "D",
+     "text": "54"
+    },
+    {
+     "id": "E",
+     "text": "64"
+    },
+    {
+     "id": "F",
+     "text": "84"
+    }
+   ],
+   "id": "gmat-tpa-two-rates-e3310699"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.two_part",
+   "subtype": "algebra",
+   "skills": [
+    "two unknowns, one table"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "slow",
+      "label": "Slower pump"
+     },
+     {
+      "id": "fast",
+      "label": "Faster pump"
+     }
+    ]
+   },
+   "stem": "Two pumps fill an empty tank that holds 1,120 liters in 8 hours when both run at their own constant rates. One pump moves 28 liters an hour more than the other.\n\nSelect the rate of the slower pump and the rate of the faster pump, in liters per hour. Make only two selections, one for each pump.",
+   "key": {
+    "slow": "B",
+    "fast": "D"
+   },
+   "explanation": {
+    "key_step": "Together they move 1,120 ÷ 8 = 140 liters an hour, and the rates differ by 28.",
+    "trap": "140 is the combined rate, not either pump's own.",
+    "full": "Take the extra 28 away: 140 − 28 = 112, and half of that is 56. The faster pump moves 56 + 28 = 84."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for the slower rate, then checked every pair of choices."
+   },
+   "family": "t:gmat-tpa-two-rates",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "28"
+    },
+    {
+     "id": "B",
+     "text": "56"
+    },
+    {
+     "id": "C",
+     "text": "70"
+    },
+    {
+     "id": "D",
+     "text": "84"
+    },
+    {
+     "id": "E",
+     "text": "112"
+    },
+    {
+     "id": "F",
+     "text": "140"
+    }
+   ],
+   "id": "gmat-tpa-two-rates-feb9edf5"
+  },
+  {
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.two_part",
+   "subtype": "algebra",
+   "skills": [
+    "two unknowns, one table"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "slow",
+      "label": "Slower pump"
+     },
+     {
+      "id": "fast",
+      "label": "Faster pump"
+     }
+    ]
+   },
+   "stem": "Two pumps fill an empty tank that holds 432 liters in 4 hours when both run at their own constant rates. One pump moves 28 liters an hour more than the other.\n\nSelect the rate of the slower pump and the rate of the faster pump, in liters per hour. Make only two selections, one for each pump.",
+   "key": {
+    "slow": "C",
+    "fast": "E"
+   },
+   "explanation": {
+    "key_step": "Together they move 432 ÷ 4 = 108 liters an hour, and the rates differ by 28.",
+    "trap": "108 is the combined rate, not either pump's own.",
+    "full": "Take the extra 28 away: 108 − 28 = 80, and half of that is 40. The faster pump moves 40 + 28 = 68."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for the slower rate, then checked every pair of choices."
+   },
+   "family": "t:gmat-tpa-two-rates",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12"
+    },
+    {
+     "id": "B",
+     "text": "28"
+    },
+    {
+     "id": "C",
+     "text": "40"
+    },
+    {
+     "id": "D",
+     "text": "54"
+    },
+    {
+     "id": "E",
+     "text": "68"
+    },
+    {
+     "id": "F",
+     "text": "96"
+    }
+   ],
+   "id": "gmat-tpa-two-rates-dc0cf56c"
+  }
+ ]
+}

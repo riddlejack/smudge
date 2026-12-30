@@ -1,0 +1,801 @@
+{
+ "format": 1,
+ "pack": "gmat-di-multi-source-3",
+ "exam": "gmat",
+ "title": "Multi-source reasoning 3",
+ "licence": "CC BY 4.0",
+ "passages": [
+  {
+   "id": "gmat-ms3-venue",
+   "exam": "gmat",
+   "kind": "tabs",
+   "title": "A place for the spring meeting",
+   "body": "",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "parts": [
+    {
+     "id": "a",
+     "label": "Email 1",
+     "body": "*From Lena Ostrow, events, to Marcus Hale, finance, September 4*\n\nWe should settle on a place for next year's two-day spring meeting. I expect 320 people to register, against 290 last spring. We will need at least 6 small rooms besides the main one.\n\nI would like to stay at the Merrion, where the meeting has been held for three years. Its main room is a little small for 320, but that does not worry me. Last spring there were never more than nine in ten of those who had registered in the main room at one time, and nine-tenths of 320 is 288."
+    },
+    {
+     "id": "b",
+     "label": "Email 2",
+     "body": "*From Marcus Hale to Lena Ostrow, September 5*\n\nWe may spend no more than \\$95,000 on the place and the meals together. We pay for meals on both days for everyone who registers, whether they come to eat or not.\n\nI cannot agree about the main room. Last spring the main talks began at eight in the morning, and next year they will begin at eleven. The main room has to have a seat for everyone who registers. With that rule and your rule about small rooms, we still have a choice, and I leave it to you."
+    },
+    {
+     "id": "c",
+     "label": "Places",
+     "body": "All five are free on the days of the meeting.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Place",
+       "Seats in main room",
+       "Small rooms",
+       "Charge per day ($)",
+       "Meals per person per day ($)"
+      ],
+      "rows": [
+       [
+        "Merrion",
+        300,
+        8,
+        "14,000",
+        88
+       ],
+       [
+        "Dock Hall",
+        340,
+        6,
+        "18,500",
+        90
+       ],
+       [
+        "Fenwick",
+        400,
+        5,
+        "16,000",
+        80
+       ],
+       [
+        "Old Exchange",
+        360,
+        9,
+        "21,000",
+        84
+       ],
+       [
+        "Larkspur",
+        330,
+        7,
+        "17,000",
+        96
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "gmat-ms3-cartons",
+   "exam": "gmat",
+   "kind": "tabs",
+   "title": "Cartons that leak",
+   "body": "",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "parts": [
+    {
+     "id": "a",
+     "label": "Messages",
+     "body": "*From Dana Whitlock, head of quality, May 22*\n\nEvery leaking carton that customers have sent back this month was filled on Line 2, which we started again on May 6 after a repair. The repair must have left its sealing heads at the wrong temperature. Until further notice, no batch that was filled on Line 2 on or after May 6 is to leave the plant.\n\n*From Yusuf Arslan, plant engineer, May 23*\n\nNo carton from Line 1 has been sent back because no customer has received one since April. This month's are being kept for an order in June. I suspect the adhesive, though not all of it. The drums of lot K that we used before May 18 had been left on an unheated dock, and I think that the cold spoiled them. The drums of lot K that we have used since then were kept indoors and should be sound."
+    },
+    {
+     "id": "b",
+     "label": "Tests",
+     "body": "These are all of the batches filled from May 4 to May 20. Each was tested on May 21.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Batch",
+       "Line",
+       "Date filled",
+       "Adhesive lot",
+       "Cartons tested",
+       "Cartons that leaked"
+      ],
+      "rows": [
+       [
+        411,
+        1,
+        "May 4",
+        "J",
+        200,
+        2
+       ],
+       [
+        412,
+        2,
+        "May 6",
+        "J",
+        200,
+        3
+       ],
+       [
+        413,
+        1,
+        "May 9",
+        "K",
+        200,
+        14
+       ],
+       [
+        414,
+        2,
+        "May 9",
+        "K",
+        250,
+        20
+       ],
+       [
+        415,
+        2,
+        "May 14",
+        "J",
+        200,
+        2
+       ],
+       [
+        416,
+        1,
+        "May 16",
+        "K",
+        300,
+        18
+       ],
+       [
+        417,
+        2,
+        "May 20",
+        "K",
+        200,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "id": "c",
+     "label": "Policy",
+     "body": "*What to do with a batch after testing*\n\n- If no more than 2 percent of the cartons tested leaked, the batch may be sold.\n- If more than 2 percent leaked but no more than 7 percent, the batch must be sealed and tested again.\n- If more than 7 percent leaked, the batch must be destroyed."
+    }
+   ]
+  },
+  {
+   "id": "gmat-ms3-map",
+   "exam": "gmat",
+   "kind": "tabs",
+   "title": "When was the map drawn?",
+   "body": "",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "parts": [
+    {
+     "id": "a",
+     "label": "Letter 1",
+     "body": "*From Aldous Finch, dealer in maps, to the Maritime Museum*\n\nThe map of Port Ellery that I am offering you has no date. I would place it in 1804. The mapmaker, Jonas Reeve, did not come to Port Ellery until 1790. The paper bears the mark of a mill that used this mark only from 1794 to 1810. Finally, the title names Josiah Penn as harbor master, and he held that office from 1797 to 1815."
+    },
+    {
+     "id": "b",
+     "label": "Letter 2",
+     "body": "*From Ruth Halloran, curator, to Aldous Finch*\n\nI have no quarrel with what you say of the mill, of Reeve or of Penn. But Reeve engraved his maps on copper and printed copies from the plate for many years afterward, so the paper shows only when your copy was printed. A better guide is the note in the corner of the map, in which Reeve states that he has drawn \"all that now stands in the harbor, and nothing that is only planned.\" We have found him to be reliable in such things. I enclose a list of what stood in the harbor and when."
+    },
+    {
+     "id": "c",
+     "label": "Harbor",
+     "body": "These are the large structures that stood in the harbor of Port Ellery at any time between 1790 and 1815.",
+     "figure": {
+      "kind": "table",
+      "columns": [
+       "Structure",
+       "Year finished",
+       "Year removed",
+       "Shown on the map"
+      ],
+      "rows": [
+       [
+        "Timber bridge",
+        1764,
+        1803,
+        "Yes"
+       ],
+       [
+        "Custom house",
+        1771,
+        "Still stands",
+        "Yes"
+       ],
+       [
+        "Lighthouse",
+        1788,
+        "Still stands",
+        "Yes"
+       ],
+       [
+        "Fish market",
+        1796,
+        1840,
+        "Yes"
+       ],
+       [
+        "Salt pier",
+        1801,
+        1821,
+        "No"
+       ],
+       [
+        "Chapel of St. Anne",
+        1805,
+        "Still stands",
+        "No"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "gmat-ms3-venue-1",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.msr",
+   "subtype": "rules",
+   "skills": [
+    "collect the rules from both emails"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "r1",
+      "label": "Dock Hall"
+     },
+     {
+      "id": "r2",
+      "label": "Fenwick"
+     },
+     {
+      "id": "r3",
+      "label": "Larkspur"
+     }
+    ]
+   },
+   "stem": "For each of the following places, select *Yes* if it meets all of the requirements that Hale states or accepts in his email, for 320 people. Otherwise select *No*.",
+   "passage": "gmat-ms3-venue",
+   "choices": [
+    {
+     "id": "Y",
+     "text": "Yes"
+    },
+    {
+     "id": "N",
+     "text": "No"
+    }
+   ],
+   "key": {
+    "r1": "Y",
+    "r2": "N",
+    "r3": "N"
+   },
+   "explanation": {
+    "key_step": "There are three requirements: 320 seats in the main room, 6 small rooms and a total of no more than \\$95,000 for two days.",
+    "trap": "Fenwick is the cheapest and largest of the three, but it has only 5 small rooms, and Hale accepts Ostrow's rule about those.",
+    "full": "Dock Hall: 340 seats, 6 small rooms, and 2 × \\$18,500 + 2 × 320 × \\$90 = \\$94,600. Yes.\n\nFenwick: 5 small rooms. No.\n\nLarkspur: 2 × \\$17,000 + 2 × 320 × \\$96 = \\$95,440, which is over the limit. No."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-ms3-venue-2",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.msr",
+   "subtype": "infer",
+   "skills": [
+    "the exact point in dispute"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The two emails most strongly support the claim that Ostrow and Hale disagree about how many",
+   "passage": "gmat-ms3-venue",
+   "choices": [
+    {
+     "id": "A",
+     "text": "people are likely to register for the meeting"
+    },
+    {
+     "id": "B",
+     "text": "seats in the main room will be needed at one time"
+    },
+    {
+     "id": "C",
+     "text": "small rooms will be needed besides the main one"
+    },
+    {
+     "id": "D",
+     "text": "people came to the main talks last spring"
+    },
+    {
+     "id": "E",
+     "text": "meals the company will have to pay for"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Find the step in Ostrow's reasoning that Hale's remark about the hour of the talks is meant to block.",
+    "trap": "Ostrow's figure for last spring is where the dispute begins, but both of them accept it.",
+    "full": "Ostrow uses last spring's figure of nine in ten to predict that no more than 288 people will be in the main room at one time. Hale answers that the talks will begin at eleven and not at eight, and he wants a seat for everyone who registers, which is 320.",
+    "per_choice": {
+     "A": "Ostrow expects 320, and Hale does not question it.",
+     "C": "Hale accepts Ostrow's figure and calls it \"your rule about small rooms.\"",
+     "D": "Hale does not question Ostrow's figure. He says why it may not hold again.",
+     "E": "Only Hale speaks of this, so the emails do not show that Ostrow would say otherwise."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-ms3-venue-3",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.msr",
+   "subtype": "rules",
+   "skills": [
+    "change one number, check again"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If only 310 people were expected to register, which of the places would meet all of the requirements that Hale states or accepts in his email?",
+   "passage": "gmat-ms3-venue",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Dock Hall only"
+    },
+    {
+     "id": "B",
+     "text": "Dock Hall and Larkspur only"
+    },
+    {
+     "id": "C",
+     "text": "Dock Hall, Fenwick and Larkspur only"
+    },
+    {
+     "id": "D",
+     "text": "Dock Hall, Larkspur and Old Exchange only"
+    },
+    {
+     "id": "E",
+     "text": "Dock Hall, Larkspur, Merrion and Old Exchange only"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Seats and small rooms rule out the same two places as before, so work out the new cost of the other three.",
+    "trap": "Old Exchange has the highest charge per day, but its meals are cheaper than those at Dock Hall and Larkspur.",
+    "full": "The Merrion has 300 seats and Fenwick has 5 small rooms, so both are out. For 310 people, Dock Hall costs \\$92,800, Larkspur \\$93,520 and Old Exchange \\$94,080. All three are within \\$95,000.",
+    "per_choice": {
+     "A": "This is the answer for 320 people. With 310, two more places come within the limit.",
+     "B": "Old Exchange would cost 2 × \\$21,000 + 2 × 310 × \\$84 = \\$94,080, which is within the limit.",
+     "C": "Fenwick has only 5 small rooms, however many people come.",
+     "E": "The Merrion has 300 seats in its main room, which is still too few."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-ms3-cartons-1",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.msr",
+   "subtype": "rules",
+   "skills": [
+    "one table of percentages, three tests"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "r1",
+      "label": "Whitlock's instruction holds back at least one batch that the policy would allow to be sold."
+     },
+     {
+      "id": "r2",
+      "label": "The policy would allow every batch that was sealed with adhesive from lot J to be sold."
+     },
+     {
+      "id": "r3",
+      "label": "The policy requires at least one batch that was filled on Line 1 to be destroyed."
+     }
+    ]
+   },
+   "stem": "For each of the following statements, select *Yes* if the statement is true according to the information in the three sources. Otherwise select *No*.",
+   "passage": "gmat-ms3-cartons",
+   "choices": [
+    {
+     "id": "Y",
+     "text": "Yes"
+    },
+    {
+     "id": "N",
+     "text": "No"
+    }
+   ],
+   "key": {
+    "r1": "Y",
+    "r2": "Y",
+    "r3": "N"
+   },
+   "explanation": {
+    "key_step": "Work out the percentage for each batch once, and then test each statement against all of the batches that it covers.",
+    "trap": "In batch 413, exactly 7 percent of the cartons leaked, and a batch is destroyed only if more than 7 percent did.",
+    "full": "First statement: Batches 412, 415 and 417 were filled on Line 2 on or after May 6, and at most 1.5 percent of their cartons leaked. Yes.\n\nSecond statement: The three batches sealed with lot J are 411 (1 percent), 412 (1.5 percent) and 415 (1 percent). All may be sold. Yes.\n\nThird statement: On Line 1, the highest figure is 7 percent, for batch 413. That batch must be sealed and tested again, not destroyed. No."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-ms3-cartons-2",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.msr",
+   "subtype": "infer",
+   "skills": [
+    "test the theory where it should fail"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which of the following facts is hardest to reconcile with Whitlock's explanation of the leaks?",
+   "passage": "gmat-ms3-cartons",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A larger share of cartons leaked in batch 412 than in batch 411."
+    },
+    {
+     "id": "B",
+     "text": "A larger share of cartons leaked in batch 414 than in batch 411."
+    },
+    {
+     "id": "C",
+     "text": "A larger share of cartons leaked in batch 414 than in batch 413."
+    },
+    {
+     "id": "D",
+     "text": "A larger share of cartons leaked in batch 416 than in batch 415."
+    },
+    {
+     "id": "E",
+     "text": "A larger share of cartons leaked in batch 414 than in batch 416."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Whitlock blames the sealing heads on Line 2, so look for a pair in which Line 1 did worse than Line 2.",
+    "trap": "The gap between batches 414 and 411 is the largest, but it is Line 2 that did worse, so it fits the explanation.",
+    "full": "Batch 416 was filled on Line 1, which was not repaired, and 6 percent of its cartons leaked. Batch 415 was filled on Line 2 after the repair, and only 1 percent of its cartons leaked. If the heads on Line 2 were to blame, it should have been the other way round.",
+    "per_choice": {
+     "A": "Batch 412 was filled on Line 2 and batch 411 on Line 1, so this is what Whitlock would expect.",
+     "B": "Batch 414 was filled on Line 2 and batch 411 on Line 1, so this too is what Whitlock would expect.",
+     "C": "Both were filled on May 9, and the one from Line 2 did worse, just as Whitlock would expect.",
+     "E": "Batch 414 was filled on Line 2 and batch 416 on Line 1, so this is no trouble for Whitlock."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-ms3-cartons-3",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.msr",
+   "subtype": "look_up",
+   "skills": [
+    "define the group first"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Consider only the batches that were sealed with the adhesive that Arslan suspects. Taking the cartons tested from those batches together, approximately what percentage leaked?",
+   "passage": "gmat-ms3-cartons",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3.3 percent"
+    },
+    {
+     "id": "B",
+     "text": "4.0 percent"
+    },
+    {
+     "id": "C",
+     "text": "5.8 percent"
+    },
+    {
+     "id": "D",
+     "text": "6.9 percent"
+    },
+    {
+     "id": "E",
+     "text": "7.5 percent"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Arslan suspects only the drums of lot K that were used before May 18.",
+    "trap": "Batch 417 was sealed with lot K too, but on May 20, from drums that had been kept indoors.",
+    "full": "The batches are 413, 414 and 416. Of 200 + 250 + 300 = 750 cartons tested, 14 + 20 + 18 = 52 leaked, and 52 ÷ 750 is about 6.9 percent.",
+    "per_choice": {
+     "A": "This is the figure for Line 2, which is what Whitlock suspects.",
+     "B": "This is the figure for all seven batches.",
+     "C": "This includes batch 417. It was sealed with lot K, but from drums that had been kept indoors.",
+     "E": "This is the average for batches 413 and 414. Batch 416 was also sealed with lot K before May 18."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-ms3-map-1",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.msr",
+   "subtype": "infer",
+   "skills": [
+    "limits from both sides"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "grid",
+    "slots": [
+     {
+      "id": "r1",
+      "label": "1798"
+     },
+     {
+      "id": "r2",
+      "label": "1800"
+     },
+     {
+      "id": "r3",
+      "label": "1802"
+     }
+    ]
+   },
+   "stem": "For each of the following years, select *Yes* if the map could have been drawn in that year, given the information in the three sources and Reeve's note in the corner of the map. Otherwise select *No*.",
+   "passage": "gmat-ms3-map",
+   "choices": [
+    {
+     "id": "Y",
+     "text": "Yes"
+    },
+    {
+     "id": "N",
+     "text": "No"
+    }
+   ],
+   "key": {
+    "r1": "Y",
+    "r2": "Y",
+    "r3": "N"
+   },
+   "explanation": {
+    "key_step": "What the map shows sets a limit in one direction, and what it leaves out sets a limit in the other.",
+    "trap": "In 1802 everything that the map shows was standing, but so was the salt pier, which the map leaves out.",
+    "full": "The map can be no earlier than 1797, when Penn became harbor master. By then the fish market, the last of the structures that it shows, was finished. As Reeve drew everything that stood in the harbor and the salt pier is missing, the map can be no later than 1801, when the pier was finished.\n\n1798: Yes.\n\n1800: Yes.\n\n1802: No."
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-ms3-map-2",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.msr",
+   "subtype": "infer",
+   "skills": [
+    "accept the fact, reject the use"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The letters most strongly support the claim that Halloran would disagree with Finch about whether",
+   "passage": "gmat-ms3-map",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the paper of Finch's copy was made in the years between 1794 and 1810"
+    },
+    {
+     "id": "B",
+     "text": "the map was drawn after Penn had become harbor master"
+    },
+    {
+     "id": "C",
+     "text": "Reeve made maps of the harbor for several years after coming to Port Ellery"
+    },
+    {
+     "id": "D",
+     "text": "the map could have been drawn after the timber bridge was removed"
+    },
+    {
+     "id": "E",
+     "text": "Finch's copy of the map could have been printed after 1801"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Put Finch's date beside the list that Halloran enclosed.",
+    "trap": "The paper is where she corrects him, but she accepts the years that he gives for it.",
+    "full": "Finch places the map in 1804, a year after the bridge was removed. Halloran trusts Reeve's statement that he drew only what was standing, and the map shows the bridge. So she would say that it was drawn while the bridge was still there.",
+    "per_choice": {
+     "A": "She has \"no quarrel\" with what he says of the mill. She denies only that it dates the drawing.",
+     "B": "Finch's date of 1804 implies this, and she accepts what he says of Penn.",
+     "C": "Neither of them says anything that would lead them to disagree about this.",
+     "E": "She says that copies were printed for many years, and Finch would place the map itself in 1804."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "gmat-ms3-map-3",
+   "exam": "gmat",
+   "section": "di",
+   "type": "di.msr",
+   "subtype": "infer",
+   "skills": [
+    "remove one clue, find the next"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Suppose it were discovered that Reeve added Penn's name to the copper plate some years after he had drawn the map. If all of the other information in the sources is accurate, what is the earliest year in which the map could have been drawn?",
+   "passage": "gmat-ms3-map",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1788"
+    },
+    {
+     "id": "B",
+     "text": "1790"
+    },
+    {
+     "id": "C",
+     "text": "1794"
+    },
+    {
+     "id": "D",
+     "text": "1796"
+    },
+    {
+     "id": "E",
+     "text": "1797"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Take away the limit that depends on Penn, and look for the next latest thing that the map requires.",
+    "trap": "The paper would give 1794, but Halloran explains that it dates the copy and not the drawing.",
+    "full": "Without Penn, the limits are Reeve's arrival in 1790 and the structures that the map shows. The last of these to be finished was the fish market, in 1796.",
+    "per_choice": {
+     "A": "This is when the lighthouse was finished, but Reeve did not come to Port Ellery until 1790.",
+     "B": "This is when Reeve arrived. The map shows the fish market, which was finished later.",
+     "C": "This is the first year for the paper, which shows only when the copy was printed.",
+     "E": "This is when Penn took office, which no longer matters if his name was added later."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+  "id": "usmle-3",
+  "name": "USMLE Step 3",
+  "full_name": "United States Medical Licensing Examination Step 3",
+  "group": "Medicine and health",
+  "family": {
+    "id": "usmle",
+    "name": "USMLE",
+    "order": 3
+  },
+  "aliases": [
+    "usmle",
+    "step 3",
+    "medical boards",
+    "residency"
+  ],
+  "status": "outline",
+  "edition": {
+    "year": "2026",
+    "checked": "2026-12-22"
+  },
+  "body": {
+    "name": "USMLE",
+    "url": "https://www.usmle.org"
+  },
+  "knowledge": true,
+  "scale": {
+    "kind": "points",
+    "min": 1,
+    "max": 300,
+    "unit": "three-digit score",
+    "shown": "USMLE reports a three-digit score and pass or fail. The pass mark is 200 for tests from January 1, 2024. This app shows only your own accuracy and never turns it into a Step score.",
+    "pass": 200,
+    "scored_questions": 425
+  },
+  "sections": [
+    {
+      "id": "mcq",
+      "name": "Multiple choice",
+      "short": "Questions",
+      "scored_sections": 21,
+      "questions_per_section": 20,
+      "scored_questions_per_test": 412,
+      "minutes": 30,
+      "seconds_per_question": 90,
+      "blocks": [
+        {
+          "name": "Multiple choice",
+          "questions": 20,
+          "minutes": 30
+        }
+      ]
+    },
+    {
+      "id": "ccs",
+      "name": "Case simulations",
+      "short": "Cases",
+      "scored_sections": 13,
+      "questions_per_section": 1,
+      "scored_questions_per_test": 13,
+      "minutes": 20,
+      "seconds_per_question": 1200,
+      "blocks": [
+        {
+          "name": "Case simulations",
+          "questions": 1,
+          "minutes": 20
+        }
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Multiple choice 1",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 2",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 3",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 4",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 5",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 6",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 7",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 8",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 9",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 10",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 11",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 12",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 13",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 14",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 15",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 16",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 17",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 18",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 19",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 20",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Multiple choice 21",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Case simulations 1",
+      "minutes": 20
+    },
+    {
+      "kind": "section",
+      "label": "Case simulations 2",
+      "minutes": 20
+    },
+    {
+      "kind": "section",
+      "label": "Case simulations 3",
+      "minutes": 20
+    },
+    {
+      "kind": "section",
+      "label": "Case simulations 4",
+      "minutes": 20
+    },
+    {
+      "kind": "section",
+      "label": "Case simulations 5",
+      "minutes": 20
+    },
+    {
+      "kind": "section",
+      "label": "Case simulations 6",
+      "minutes": 20
+    },
+    {
+      "kind": "section",
+      "label": "Case simulations 7",
+      "minutes": 20
+    },
+    {
+      "kind": "section",
+      "label": "Case simulations 8",
+      "minutes": 20
+    },
+    {
+      "kind": "section",
+      "label": "Case simulations 9",
+      "minutes": 20
+    },
+    {
+      "kind": "section",
+      "label": "Case simulations 10",
+      "minutes": 20
+    },
+    {
+      "kind": "section",
+      "label": "Case simulations 11",
+      "minutes": 20
+    },
+    {
+      "kind": "section",
+      "label": "Case simulations 12",
+      "minutes": 20
+    },
+    {
+      "kind": "section",
+      "label": "Case simulations 13",
+      "minutes": 20
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, one answer",
+      "here": "yes"
+    },
+    {
+      "name": "Scientific abstracts and drug advertisements",
+      "here": "partly",
+      "note": "Can be written as a passage with questions. There are none here."
+    },
+    {
+      "name": "Case simulations",
+      "share": "13 to 14 cases on day 2",
+      "here": "no",
+      "note": "You manage a patient by typing orders as time passes. Use the official practice cases."
+    }
+  ],
+  "missing": [
+    "There are no Smudge questions for this exam yet. This is the outline only: log practice you do elsewhere.",
+    "The case simulations cannot be practiced here. Use the free official cases.",
+    "The real test takes two days."
+  ],
+  "links": [
+    {
+      "name": "USMLE practice materials",
+      "what": "Free sample questions in the real test software",
+      "url": "https://www.usmle.org/exam-resources",
+      "free": true
+    },
+    {
+      "name": "Step 3 formats and cases",
+      "what": "Free practice cases in the real software",
+      "url": "https://www.usmle.org/exam-resources/step-3-materials/step-3-formats-questions",
+      "free": true
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 90
+}

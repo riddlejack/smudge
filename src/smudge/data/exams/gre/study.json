@@ -1,0 +1,3509 @@
+{
+  "format": 1,
+  "ways": {
+    "quant.arithmetic": [
+      "cards",
+      "spot",
+      "lesson"
+    ],
+    "quant.algebra": [
+      "lesson",
+      "spot",
+      "cards"
+    ],
+    "quant.geometry": [
+      "cards",
+      "spot",
+      "lesson"
+    ],
+    "quant.data_analysis": [
+      "spot",
+      "lesson",
+      "cards"
+    ],
+    "quant.word_problems": [
+      "lesson",
+      "spot",
+      "cards"
+    ],
+    "verbal.rc": [
+      "lesson",
+      "tutor",
+      "spot"
+    ],
+    "verbal.tc_single": [
+      "spot",
+      "lesson",
+      "timed"
+    ],
+    "verbal.tc_multi": [
+      "lesson",
+      "spot",
+      "tutor"
+    ],
+    "verbal.se": [
+      "spot",
+      "lesson",
+      "cards"
+    ]
+  },
+  "cards": [
+    {
+      "id": "gre-card-divisor-count",
+      "scope": "quant.arithmetic.divisibility",
+      "kind": "formula",
+      "front": "How do you count the positive divisors of a number from its prime factors?",
+      "back": "Add 1 to each exponent, then multiply.",
+      "example": "$72 = 2^3 \\times 3^2$ has $4 \\times 3 = 12$"
+    },
+    {
+      "id": "gre-card-lcm-primes",
+      "scope": "quant.arithmetic.divisibility",
+      "kind": "rule",
+      "front": "How do you build the least common multiple of two numbers from their primes?",
+      "back": "Take every prime at its highest power in either number.",
+      "example": "$12 = 2^2 \\times 3$ and $18 = 2 \\times 3^2$ give $2^2 \\times 3^2 = 36$"
+    },
+    {
+      "id": "gre-card-gcf-primes",
+      "scope": "quant.arithmetic.divisibility",
+      "kind": "rule",
+      "front": "How do you build the greatest common factor of two numbers from their primes?",
+      "back": "Take only the primes they share, each at its lowest power.",
+      "example": "$12 = 2^2 \\times 3$ and $18 = 2 \\times 3^2$ give $2 \\times 3 = 6$"
+    },
+    {
+      "id": "gre-card-digit-sum-3-9",
+      "scope": "quant.arithmetic.divisibility",
+      "kind": "rule",
+      "front": "How can you tell from its digits that a number is divisible by 3? By 9?",
+      "back": "Add the digits. For 3, the sum must be divisible by 3. For 9, the sum must be divisible by 9.",
+      "example": "471: $4 + 7 + 1 = 12$, so by 3 but not by 9"
+    },
+    {
+      "id": "gre-card-remainder-range",
+      "scope": "quant.arithmetic.divisibility",
+      "kind": "rule",
+      "front": "You divide by a positive integer $n$. Which remainders are possible?",
+      "back": "0 up to $n - 1$. A remainder is never negative and always less than the number you divide by.",
+      "example": "4 divided by 9 is 0, remainder 4"
+    },
+    {
+      "id": "gre-card-divisible-by-both",
+      "scope": "quant.arithmetic.divisibility",
+      "kind": "trap",
+      "front": "A number is divisible by 6 and by 10. Must it be divisible by 60?",
+      "back": "No, only by 30, their least common multiple. 6 and 10 share a factor of 2.",
+      "example": "30 and 90 are divisible by both, but not by 60"
+    },
+    {
+      "id": "gre-card-remainder-form",
+      "scope": "quant.arithmetic.divisibility",
+      "kind": "pattern",
+      "front": "$n$ leaves remainder 3 when divided by 7. How do you write $n$, and which positive values can it take?",
+      "back": "$n = 7q + 3$: 3, 10, 17, 24 and so on. The first is 3 itself."
+    },
+    {
+      "id": "gre-card-product-even",
+      "scope": "quant.arithmetic.number_properties",
+      "kind": "rule",
+      "front": "When is a product of integers odd, and when is it even?",
+      "back": "Only when every factor is odd. One even factor makes the product even."
+    },
+    {
+      "id": "gre-card-prime-one-two",
+      "scope": "quant.arithmetic.number_properties",
+      "kind": "trap",
+      "front": "Is 1 prime? Is 2?",
+      "back": "1 is not prime. 2 is, and it is the only even prime."
+    },
+    {
+      "id": "gre-card-count-inclusive",
+      "scope": "quant.arithmetic.number_properties",
+      "kind": "formula",
+      "front": "$a$ and $b$ are integers and $a < b$. How many integers are there from $a$ to $b$, both ends included?",
+      "back": "$b - a + 1$",
+      "example": "From 15 to 40: 26"
+    },
+    {
+      "id": "gre-card-qc-zero-to-one",
+      "scope": "quant.arithmetic.number_properties",
+      "kind": "pattern",
+      "front": "In a quantitative comparison with letters, which kinds of number should you try?",
+      "back": "0, 1, a negative, a fraction between 0 and 1, and a large number, if the conditions allow them. A letter need not be a whole number.",
+      "example": "$x^2$ and $x$: 2 makes $x^2$ greater, but $\\frac{1}{2}$ makes $x$ greater"
+    },
+    {
+      "id": "gre-card-squares-below-one",
+      "scope": "quant.arithmetic.number_properties",
+      "kind": "rule",
+      "front": "If $0 < x < 1$, put $x$, $x^2$ and $\\sqrt{x}$ in order.",
+      "back": "$x^2 < x < \\sqrt{x}$. Squaring makes such a number smaller, and taking the root makes it bigger.",
+      "example": "$x = \\frac{1}{4}$: $\\frac{1}{16}$, $\\frac{1}{4}$, $\\frac{1}{2}$"
+    },
+    {
+      "id": "gre-card-zero-facts",
+      "scope": "quant.arithmetic.number_properties",
+      "kind": "rule",
+      "front": "Is 0 even? Is it positive?",
+      "back": "It is even, and it is neither positive nor negative. \"Not negative\" lets 0 in. \"Positive\" does not."
+    },
+    {
+      "id": "gre-card-number-not-integer",
+      "scope": "quant.arithmetic.number_properties",
+      "kind": "trap",
+      "front": "A question says \"number\", not \"integer\". What must you not assume?",
+      "back": "That it is whole, or that it is positive. It could be a fraction, 0 or a negative, unless the question rules that out."
+    },
+    {
+      "id": "gre-card-same-base-times",
+      "scope": "quant.arithmetic.exponents",
+      "kind": "formula",
+      "front": "$a^m \\times a^n = {?}$",
+      "back": "$a^{m+n}$. The base must be the same."
+    },
+    {
+      "id": "gre-card-power-of-power",
+      "scope": "quant.arithmetic.exponents",
+      "kind": "formula",
+      "front": "$(a^m)^n = {?}$",
+      "back": "$a^{mn}$. Multiply the exponents.",
+      "example": "$(2^3)^4 = 2^{12}$"
+    },
+    {
+      "id": "gre-card-negative-exponent",
+      "scope": "quant.arithmetic.exponents",
+      "kind": "formula",
+      "front": "What does $a^{-n}$ mean?",
+      "back": "$\\frac{1}{a^n}$, if $a$ is not 0. A minus sign in the exponent does not make the number negative.",
+      "example": "$2^{-3} = \\frac{1}{8}$"
+    },
+    {
+      "id": "gre-card-adding-powers",
+      "scope": "quant.arithmetic.exponents",
+      "kind": "trap",
+      "front": "What is $2^n + 2^n$?",
+      "back": "$2 \\times 2^n = 2^{n+1}$. You add exponents when you multiply powers, not when you add them."
+    },
+    {
+      "id": "gre-card-equal-bases",
+      "scope": "quant.arithmetic.exponents",
+      "kind": "pattern",
+      "front": "How do you solve an equation such as $8^x = 4^6$?",
+      "back": "Write both sides as powers of one base, then set the exponents equal.",
+      "example": "$2^{3x} = 2^{12}$, so $x = 4$"
+    },
+    {
+      "id": "gre-card-root-of-sum",
+      "scope": "quant.arithmetic.exponents",
+      "kind": "trap",
+      "front": "Is $\\sqrt{9 + 16}$ the same as $\\sqrt{9} + \\sqrt{16}$?",
+      "back": "No. The first is 5 and the second is 7. A root splits over times and divide, not over plus and minus.",
+      "example": "$\\sqrt{9 \\times 16} = 3 \\times 4 = 12$"
+    },
+    {
+      "id": "gre-card-eighths",
+      "scope": "quant.arithmetic.fractions",
+      "kind": "formula",
+      "front": "What are $\\frac{1}{8}$, $\\frac{1}{6}$ and $\\frac{1}{3}$ as percents?",
+      "back": "12.5 percent, about 16.7 percent and about 33.3 percent. So $\\frac{3}{8}$ is 37.5 percent."
+    },
+    {
+      "id": "gre-card-fraction-of-rest",
+      "scope": "quant.arithmetic.fractions",
+      "kind": "trap",
+      "front": "You spend $\\frac{1}{4}$ of your money, then $\\frac{1}{3}$ of the rest. What fraction is left?",
+      "back": "$\\frac{3}{4} \\times \\frac{2}{3} = \\frac{1}{2}$. Multiply the parts you keep."
+    },
+    {
+      "id": "gre-card-compare-fractions",
+      "scope": "quant.arithmetic.fractions",
+      "kind": "pattern",
+      "front": "Without a calculator, which is greater, $\\frac{5}{7}$ or $\\frac{7}{10}$?",
+      "back": "Multiply across, with each product written over its top number: $5 \\times 10 = 50$ and $7 \\times 7 = 49$. So $\\frac{5}{7}$ is greater. The bottoms must be positive."
+    },
+    {
+      "id": "gre-card-percent-up",
+      "scope": "quant.arithmetic.percents",
+      "kind": "formula",
+      "front": "To raise a number by $p$ percent, multiply it by what?",
+      "back": "$1 + \\frac{p}{100}$",
+      "example": "Up 30 percent: multiply by 1.3"
+    },
+    {
+      "id": "gre-card-percent-down",
+      "scope": "quant.arithmetic.percents",
+      "kind": "formula",
+      "front": "To cut a number by $p$ percent, multiply it by what?",
+      "back": "$1 - \\frac{p}{100}$",
+      "example": "Down 30 percent: multiply by 0.7"
+    },
+    {
+      "id": "gre-card-percent-change",
+      "scope": "quant.arithmetic.percents",
+      "kind": "formula",
+      "front": "What is the formula for percent change?",
+      "back": "$\\frac{\\text{new} - \\text{old}}{\\text{old}} \\times 100$. Always divide by the old number.",
+      "example": "From 40 to 50: $\\frac{10}{40}$ = 25 percent"
+    },
+    {
+      "id": "gre-card-percent-up-down",
+      "scope": "quant.arithmetic.percents",
+      "kind": "trap",
+      "front": "A price goes up 20 percent, then down 20 percent. Where does it end?",
+      "back": "4 percent below the start: $1.2 \\times 0.8 = 0.96$. The cut is taken from a bigger number."
+    },
+    {
+      "id": "gre-card-percent-before",
+      "scope": "quant.arithmetic.percents",
+      "kind": "pattern",
+      "front": "You know the price after a 20 percent cut. How do you get the price before it?",
+      "back": "Divide by 0.8. Do not add 20 percent back.",
+      "example": "\\$48 after the cut: $48 \\div 0.8 = 60$"
+    },
+    {
+      "id": "gre-card-percent-of-or-than",
+      "scope": "quant.arithmetic.percents",
+      "kind": "trap",
+      "front": "$x$ is 150 percent of $y$. $z$ is 150 percent greater than $y$. What are $x$ and $z$?",
+      "back": "$x = 1.5y$, but $z = 2.5y$. \"Greater than\" adds the percent to the 100 you start with."
+    },
+    {
+      "id": "gre-card-ratio-parts",
+      "scope": "quant.arithmetic.ratios",
+      "kind": "pattern",
+      "front": "The ratio of red to blue is 3 to 5, and there are 40 in all. How many are red?",
+      "back": "Add the parts: 8. One part is $40 \\div 8 = 5$, so red is $3 \\times 5 = 15$. Red is $\\frac{3}{8}$ of the total, not $\\frac{3}{5}$."
+    },
+    {
+      "id": "gre-card-ratio-multiple",
+      "scope": "quant.arithmetic.ratios",
+      "kind": "rule",
+      "front": "The ratio of cats to dogs is 3 to 5. What do you know about the total?",
+      "back": "It is a multiple of 8, because animals come in whole numbers. The ratio alone does not tell you which multiple."
+    },
+    {
+      "id": "gre-card-ratio-add",
+      "scope": "quant.arithmetic.ratios",
+      "kind": "trap",
+      "front": "A ratio is 2 to 3. Then 5 is added to each side. Is it still 2 to 3?",
+      "back": "No. Only multiplying or dividing both by the same number keeps a ratio. Write the amounts as $2x$ and $3x$, then add.",
+      "example": "4 and 6 become 9 and 11"
+    },
+    {
+      "id": "gre-card-ratio-join",
+      "scope": "quant.arithmetic.ratios",
+      "kind": "pattern",
+      "front": "$a : b = 2 : 3$ and $b : c = 4 : 5$. What is $a : c$?",
+      "back": "Make $b$ the same in both: $8 : 12$ and $12 : 15$. So $a : c = 8 : 15$."
+    },
+    {
+      "id": "gre-card-abs-less",
+      "scope": "quant.arithmetic.absolute_value",
+      "kind": "rule",
+      "front": "What does $|x - a| < b$ say, without the bars, when $b$ is positive?",
+      "back": "$a - b < x < a + b$. Every number less than $b$ away from $a$.",
+      "example": "$|x - 5| < 2$ means $3 < x < 7$"
+    },
+    {
+      "id": "gre-card-abs-more",
+      "scope": "quant.arithmetic.absolute_value",
+      "kind": "rule",
+      "front": "What does $|x - a| > b$ say, without the bars, when $b$ is positive?",
+      "back": "$x < a - b$ or $x > a + b$. Two separate pieces, one on each side of $a$.",
+      "example": "$|x - 5| > 2$ means $x < 3$ or $x > 7$"
+    },
+    {
+      "id": "gre-card-abs-cases",
+      "scope": "quant.arithmetic.absolute_value",
+      "kind": "pattern",
+      "front": "How do you solve an equation such as $|x - 6| = 2x$?",
+      "back": "Set the inside equal to $2x$, then to $-2x$. Put each answer back in: one may fail.",
+      "example": "$x = -6$ fails, since bars never give $-12$. $x = 2$ works"
+    },
+    {
+      "id": "gre-card-root-of-square",
+      "scope": "quant.arithmetic.absolute_value",
+      "kind": "trap",
+      "front": "What is $\\sqrt{x^2}$ if $x$ may be negative?",
+      "back": "$|x|$, not $x$. A square root is never negative.",
+      "example": "$x = -3$: $\\sqrt{9} = 3$"
+    },
+    {
+      "id": "gre-card-arithmetic-term",
+      "scope": "quant.arithmetic.sequences",
+      "kind": "formula",
+      "front": "In a sequence that goes up by $d$ each time, what is the $n$th term?",
+      "back": "$a_1 + (n - 1)d$. To reach the $n$th term you take $n - 1$ steps, not $n$.",
+      "example": "Start at 5, go up by 3: the 20th term is $5 + 19 \\times 3 = 62$"
+    },
+    {
+      "id": "gre-card-evenly-spaced-sum",
+      "scope": "quant.arithmetic.sequences",
+      "kind": "formula",
+      "front": "How do you add up a long, evenly spaced list?",
+      "back": "Average the first and the last, then multiply by how many there are.",
+      "example": "1 to 40: $20.5 \\times 40 = 820$"
+    },
+    {
+      "id": "gre-card-cycle-remainder",
+      "scope": "quant.arithmetic.sequences",
+      "kind": "pattern",
+      "front": "A pattern repeats every 6 terms. How do you find the 100th term?",
+      "back": "Divide 100 by 6 and use the remainder. Here it is 4, so it is the 4th term of the pattern. Remainder 0 means the last one.",
+      "example": "Units digits of powers repeat in the same way"
+    },
+    {
+      "id": "gre-card-calculator-when",
+      "scope": "quant.arithmetic",
+      "kind": "rule",
+      "front": "When is the on-screen calculator worth opening?",
+      "back": "For long division, square roots and numbers with several digits. Estimate first, so that a wrong key shows. If you can do it faster in your head, do."
+    },
+    {
+      "id": "gre-card-calculator-limits",
+      "scope": "quant.arithmetic",
+      "kind": "trap",
+      "front": "The choices are fractions, roots or big powers. Why not use the calculator?",
+      "back": "It gives a rounded decimal and shows only 8 digits. A result over 99,999,999 shows ERROR. Keep the fractions and powers, and cancel."
+    },
+    {
+      "id": "gre-card-calculator-order",
+      "scope": "quant.arithmetic",
+      "kind": "trap",
+      "front": "You want $\\frac{6 + 4}{2}$ and type $6 + 4 \\div 2$ on the GRE calculator. What do you get?",
+      "back": "8, not 5. It divides before it adds. Put the sum in brackets, or press = after it."
+    },
+    {
+      "id": "gre-card-pick-numbers",
+      "scope": "quant.arithmetic",
+      "kind": "pattern",
+      "front": "The choices have letters in them, or the question gives percents but no amount. What shortcut is there?",
+      "back": "Pick a number that fits, work out the answer, and see which choice gives the same. Use 100 for percents. Try every choice: if two match, pick a new number.",
+      "example": "Avoid 0 and 1 here. They make too many choices agree"
+    },
+    {
+      "id": "gre-card-qc-compare",
+      "scope": "quant.arithmetic",
+      "kind": "pattern",
+      "front": "In a quantitative comparison, do you need the exact value of each quantity?",
+      "back": "No, only which is greater. Cancel what both share, make them look alike, or estimate. Stop as soon as you know.",
+      "example": "$\\frac{4}{9} \\times 71$ and $\\frac{1}{2} \\times 71$: compare $\\frac{4}{9}$ with $\\frac{1}{2}$"
+    },
+    {
+      "id": "gre-card-add-equations",
+      "scope": "quant.algebra.linear_equations",
+      "kind": "pattern",
+      "front": "A question gives two equations and asks for $x + y$. What do you try first?",
+      "back": "Add or subtract the equations and see if a multiple of $x + y$ appears. You may not need $x$ and $y$ on their own.",
+      "example": "$3x + 5y = 21$ and $5x + 3y = 19$ add to $8x + 8y = 40$, so $x + y = 5$"
+    },
+    {
+      "id": "gre-card-same-line",
+      "scope": "quant.algebra.linear_equations",
+      "kind": "trap",
+      "front": "Two equations in $x$ and $y$: do they always give one answer?",
+      "back": "No. If one is a multiple of the other, they are the same line and every point on it works. If the letters match but the numbers do not, no answer works.",
+      "example": "$x + 2y = 5$ and $2x + 4y = 10$ say the same thing"
+    },
+    {
+      "id": "gre-card-difference-squares",
+      "scope": "quant.algebra.quadratics",
+      "kind": "formula",
+      "front": "Factor $a^2 - b^2$.",
+      "back": "$(a + b)(a - b)$"
+    },
+    {
+      "id": "gre-card-square-of-sum",
+      "scope": "quant.algebra.quadratics",
+      "kind": "formula",
+      "front": "Expand $(a + b)^2$.",
+      "back": "$a^2 + 2ab + b^2$. Do not lose the middle term."
+    },
+    {
+      "id": "gre-card-square-two-roots",
+      "scope": "quant.algebra.quadratics",
+      "kind": "trap",
+      "front": "If $x^2 = 25$, what can $x$ be?",
+      "back": "5 or $-5$. But the symbol $\\sqrt{25}$ means only 5."
+    },
+    {
+      "id": "gre-card-zero-product",
+      "scope": "quant.algebra.quadratics",
+      "kind": "rule",
+      "front": "If $ab = 0$, what do you know?",
+      "back": "At least one of $a$ and $b$ is 0. That is why you get 0 on one side before you factor a quadratic."
+    },
+    {
+      "id": "gre-card-squares-link",
+      "scope": "quant.algebra.quadratics",
+      "kind": "pattern",
+      "front": "You know $x + y$ and $xy$. How do you get $x^2 + y^2$ without finding $x$ and $y$?",
+      "back": "$(x + y)^2 - 2xy$. And $(x - y)^2 = (x + y)^2 - 4xy$.",
+      "example": "Sum 7, product 10: $49 - 20 = 29$"
+    },
+    {
+      "id": "gre-card-sum-product-roots",
+      "scope": "quant.algebra.quadratics",
+      "kind": "formula",
+      "front": "For $x^2 + bx + c = 0$, what are the sum and the product of the two solutions?",
+      "back": "The sum is $-b$ and the product is $c$.",
+      "example": "$x^2 - 7x + 12 = 0$: 3 and 4"
+    },
+    {
+      "id": "gre-card-flip-sign",
+      "scope": "quant.algebra.inequalities",
+      "kind": "rule",
+      "front": "When does an inequality sign flip?",
+      "back": "When you multiply or divide both sides by a negative number. Adding or subtracting never flips it.",
+      "example": "$-2x > 6$ gives $x < -3$"
+    },
+    {
+      "id": "gre-card-divide-by-letter",
+      "scope": "quant.algebra.inequalities",
+      "kind": "trap",
+      "front": "Why is it risky to divide both sides of $x^2 > x$ by $x$?",
+      "back": "$x$ may be negative, and then the sign flips. Move everything to one side and factor instead: $x(x - 1) > 0$, so $x < 0$ or $x > 1$."
+    },
+    {
+      "id": "gre-card-product-ends",
+      "scope": "quant.algebra.inequalities",
+      "kind": "trap",
+      "front": "$x$ and $y$ each have a range that includes negatives. How do you find the greatest $xy$?",
+      "back": "Multiply all four pairs of ends and take the greatest. Two negatives may beat the two biggest numbers.",
+      "example": "$-6 \\le x \\le 2$ and $-5 \\le y \\le 3$: 30, not 6"
+    },
+    {
+      "id": "gre-card-add-inequalities",
+      "scope": "quant.algebra.inequalities",
+      "kind": "rule",
+      "front": "$a > b$ and $c > d$. May you add the two? Subtract them?",
+      "back": "Add, yes: $a + c > b + d$. Subtract, no: the result can go either way.",
+      "example": "$5 > 4$ and $3 > 0$, but $5 - 3 < 4 - 0$"
+    },
+    {
+      "id": "gre-card-function-input",
+      "scope": "quant.algebra.functions",
+      "kind": "rule",
+      "front": "If $f(x) = x^2 - 3x$, how do you find $f(-2)$?",
+      "back": "Put $(-2)$ in for every $x$, in brackets: $4 + 6 = 10$."
+    },
+    {
+      "id": "gre-card-function-inside",
+      "scope": "quant.algebra.functions",
+      "kind": "rule",
+      "front": "How do you work out $f(g(2))$?",
+      "back": "From the inside out: find $g(2)$, then put that number into $f$. The other order often gives something else."
+    },
+    {
+      "id": "gre-card-function-domain",
+      "scope": "quant.algebra.functions",
+      "kind": "rule",
+      "front": "Which inputs can a function not take?",
+      "back": "Any that make a bottom 0 or put a negative under a square root.",
+      "example": "$\\frac{1}{x - 3}$: not 3. $\\sqrt{x - 3}$: nothing below 3"
+    },
+    {
+      "id": "gre-card-slope",
+      "scope": "quant.algebra.coordinate",
+      "kind": "formula",
+      "front": "What is the slope of the line through two points?",
+      "back": "$\\frac{y_2 - y_1}{x_2 - x_1}$. Change in $y$ goes on top."
+    },
+    {
+      "id": "gre-card-perpendicular",
+      "scope": "quant.algebra.coordinate",
+      "kind": "rule",
+      "front": "Neither of two perpendicular lines is vertical. How are their slopes linked?",
+      "back": "Their product is $-1$. Flip the fraction and change the sign.",
+      "example": "$\\frac{2}{3}$ and $-\\frac{3}{2}$"
+    },
+    {
+      "id": "gre-card-distance",
+      "scope": "quant.algebra.coordinate",
+      "kind": "formula",
+      "front": "What is the distance between two points?",
+      "back": "$\\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$. It is the Pythagorean theorem."
+    },
+    {
+      "id": "gre-card-intercepts",
+      "scope": "quant.algebra.coordinate",
+      "kind": "rule",
+      "front": "How do you find where a graph crosses each axis?",
+      "back": "For the $x$-axis, set $y = 0$. For the $y$-axis, set $x = 0$. In $y = mx + b$ the second is $b$.",
+      "example": "$2x + 3y = 12$ crosses at $(6, 0)$ and $(0, 4)$"
+    },
+    {
+      "id": "gre-card-read-slope",
+      "scope": "quant.algebra.coordinate",
+      "kind": "trap",
+      "front": "What is the slope of $2x + 3y = 12$?",
+      "back": "$-\\frac{2}{3}$, not 2. Solve for $y$ first: $y = -\\frac{2}{3}x + 4$. The slope is the number on $x$ only when $y$ stands alone."
+    },
+    {
+      "id": "gre-card-qc-same-move",
+      "scope": "quant.algebra",
+      "kind": "pattern",
+      "front": "In a quantitative comparison, what may you do to both quantities?",
+      "back": "Add or subtract the same amount, or multiply or divide by the same positive number. Never multiply or divide by a letter unless you know it is positive. Squaring is safe only if neither side is negative.",
+      "example": "Compare $3x + 5$ and $3x + 2$: take $3x$ from both"
+    },
+    {
+      "id": "gre-card-qc-d-rule",
+      "scope": "quant.algebra",
+      "kind": "pattern",
+      "front": "In a quantitative comparison, when is the answer D?",
+      "back": "When two allowed cases give different results: A wins in one and B in another, or one wins and then they tie. If both quantities are fixed numbers, it is never D, even if you cannot work them out."
+    },
+    {
+      "id": "gre-card-qc-prove-d",
+      "scope": "quant.algebra",
+      "kind": "pattern",
+      "front": "In a quantitative comparison with letters, your first number makes Quantity A greater. What next?",
+      "back": "Try to break it with a different kind of number. A different result proves D. The same result again proves nothing, so look for a reason it must hold."
+    },
+    {
+      "id": "gre-card-parallel-angles",
+      "scope": "quant.geometry.lines_angles",
+      "kind": "rule",
+      "front": "A line crosses two parallel lines at a slant. How many different angle sizes are there?",
+      "back": "Two. All the small angles are equal, all the big ones are equal, and small plus big is 180°. This works only if you are told that the lines are parallel."
+    },
+    {
+      "id": "gre-card-crossing-lines",
+      "scope": "quant.geometry.lines_angles",
+      "kind": "rule",
+      "front": "Two straight lines cross. What do you know about the four angles?",
+      "back": "Opposite angles are equal. Neighbors add up to 180°. One angle gives you all four."
+    },
+    {
+      "id": "gre-card-pythagoras-triples",
+      "scope": "quant.geometry.triangles",
+      "kind": "formula",
+      "front": "Name three right triangles with whole-number sides.",
+      "back": "3-4-5, 5-12-13 and 8-15-17. Multiples work too, such as 6-8-10. The longest number must be the side across from the right angle.",
+      "example": "Sides 3 and 4 at an angle that is not marked 90°: the third side need not be 5"
+    },
+    {
+      "id": "gre-card-45-45-90",
+      "scope": "quant.geometry.triangles",
+      "kind": "formula",
+      "front": "What are the sides of a 45-45-90 triangle?",
+      "back": "$x$, $x$ and $x\\sqrt{2}$",
+      "example": "A square with side 5 has a diagonal of $5\\sqrt{2}$"
+    },
+    {
+      "id": "gre-card-30-60-90",
+      "scope": "quant.geometry.triangles",
+      "kind": "formula",
+      "front": "What are the sides of a 30-60-90 triangle, shortest first?",
+      "back": "$x$, $x\\sqrt{3}$ and $2x$. They face 30°, 60° and 90° in that order."
+    },
+    {
+      "id": "gre-card-third-side",
+      "scope": "quant.geometry.triangles",
+      "kind": "rule",
+      "front": "Two sides of a triangle are $a$ and $b$. What are the limits for the third side?",
+      "back": "More than the difference and less than the sum. It cannot equal either one.",
+      "example": "Sides 5 and 8: between 3 and 13"
+    },
+    {
+      "id": "gre-card-figure-not-to-scale",
+      "scope": "quant.geometry.triangles",
+      "kind": "trap",
+      "front": "A GRE geometry figure looks like it has a right angle, but none is marked. Can you use it?",
+      "back": "No. Lengths and angles may not be as drawn. Use a right angle only if it is marked, stated or follows from what is given."
+    },
+    {
+      "id": "gre-card-exterior-angle",
+      "scope": "quant.geometry.triangles",
+      "kind": "rule",
+      "front": "You extend one side of a triangle. How big is the angle outside?",
+      "back": "As big as the two far inside angles together."
+    },
+    {
+      "id": "gre-card-triangle-height",
+      "scope": "quant.geometry.triangles",
+      "kind": "trap",
+      "front": "In the area of a triangle, which height goes with which base?",
+      "back": "Any side can be the base. The height meets that side, or its extension, at a right angle. A side of the triangle is the height only if it meets the base at 90°."
+    },
+    {
+      "id": "gre-card-side-faces-angle",
+      "scope": "quant.geometry.triangles",
+      "kind": "rule",
+      "front": "How are the sides and angles of a triangle linked?",
+      "back": "The longest side faces the biggest angle, and equal sides face equal angles. If two sides stay fixed and the angle between them opens, the third side grows.",
+      "example": "Sides 3 and 4: the third is 5 at 90°, and more than 5 at 100°"
+    },
+    {
+      "id": "gre-card-polygon-angles",
+      "scope": "quant.geometry.polygons",
+      "kind": "formula",
+      "front": "What do the angles inside a polygon with $n$ sides add up to?",
+      "back": "$(n - 2) \\times 180°$",
+      "example": "Five sides: 540°"
+    },
+    {
+      "id": "gre-card-trapezoid",
+      "scope": "quant.geometry.polygons",
+      "kind": "formula",
+      "front": "What is the area of a trapezoid?",
+      "back": "The average of the two parallel sides, times the height: $\\frac{a + b}{2} \\times h$"
+    },
+    {
+      "id": "gre-card-same-perimeter",
+      "scope": "quant.geometry.polygons",
+      "kind": "pattern",
+      "front": "Of all rectangles with the same perimeter, which has the greatest area?",
+      "back": "The square. The longer and thinner the rectangle, the smaller its area.",
+      "example": "Perimeter 20: 5 by 5 gives 25, but 1 by 9 gives 9"
+    },
+    {
+      "id": "gre-card-circle-basics",
+      "scope": "quant.geometry.circles",
+      "kind": "formula",
+      "front": "What are the circumference and area of a circle with radius $r$?",
+      "back": "$2\\pi r$ and $\\pi r^2$"
+    },
+    {
+      "id": "gre-card-sector",
+      "scope": "quant.geometry.circles",
+      "kind": "formula",
+      "front": "A slice of a circle has an angle of $x$ degrees at the center. What share of the area and of the distance round the circle is it?",
+      "back": "$\\frac{x}{360}$ of each"
+    },
+    {
+      "id": "gre-card-half-circle-angle",
+      "scope": "quant.geometry.circles",
+      "kind": "rule",
+      "front": "All three corners of a triangle are on a circle, and one side is a diameter. What do you know?",
+      "back": "The angle across from the diameter is 90°."
+    },
+    {
+      "id": "gre-card-square-in-circle",
+      "scope": "quant.geometry.circles",
+      "kind": "pattern",
+      "front": "A square sits inside a circle with its corners on the circle. What links them?",
+      "back": "The square's diagonal is the circle's diameter. If the circle sits inside the square instead, the square's side is the diameter."
+    },
+    {
+      "id": "gre-card-cylinder",
+      "scope": "quant.geometry.solids",
+      "kind": "formula",
+      "front": "What is the volume of a cylinder?",
+      "back": "$\\pi r^2 h$: the area of the round end times the height"
+    },
+    {
+      "id": "gre-card-cylinder-surface",
+      "scope": "quant.geometry.solids",
+      "kind": "formula",
+      "front": "What is the outside area of a closed cylinder?",
+      "back": "$2\\pi r^2 + 2\\pi r h$: two round ends, and a side that unrolls into a rectangle"
+    },
+    {
+      "id": "gre-card-box",
+      "scope": "quant.geometry.solids",
+      "kind": "formula",
+      "front": "A box is $l$ by $w$ by $h$. What are its volume, its outside area and its longest inside diagonal?",
+      "back": "$lwh$, then $2(lw + lh + wh)$, then $\\sqrt{l^2 + w^2 + h^2}$",
+      "example": "3 by 4 by 12: diagonal $\\sqrt{169} = 13$"
+    },
+    {
+      "id": "gre-card-scale-area",
+      "scope": "quant.geometry.similar",
+      "kind": "rule",
+      "front": "A shape is enlarged so that every length is $k$ times as long. What happens to its area?",
+      "back": "It is multiplied by $k^2$.",
+      "example": "Double the sides: 4 times the area"
+    },
+    {
+      "id": "gre-card-similar-triangles",
+      "scope": "quant.geometry.similar",
+      "kind": "rule",
+      "front": "What is enough to show that two triangles are similar, and what does it give you?",
+      "back": "Two equal angles. Then matching sides are all in the same ratio. Match the sides that face equal angles.",
+      "example": "A line parallel to one side of a triangle cuts off a similar one"
+    },
+    {
+      "id": "gre-card-scale-volume",
+      "scope": "quant.geometry.similar",
+      "kind": "rule",
+      "front": "A solid is enlarged so that every length is $k$ times as long. What happens to its volume?",
+      "back": "It is multiplied by $k^3$. If only some lengths change, multiply just those factors.",
+      "example": "Double every edge: 8 times the volume"
+    },
+    {
+      "id": "gre-card-congruent",
+      "scope": "quant.geometry.similar",
+      "kind": "trap",
+      "front": "Two triangles have the same three angles. Are they the same size?",
+      "back": "Not always. They are similar. To be sure they are congruent you need sides too: all three sides, two sides and the angle between them, or two angles and a side."
+    },
+    {
+      "id": "gre-card-figure-trust",
+      "scope": "quant.geometry",
+      "kind": "rule",
+      "front": "What may you trust in a GRE geometry figure?",
+      "back": "Straight lines are straight, points are in the order shown, and parts lie where they are shown. Lengths and angles may be off. Coordinate planes, number lines and data graphs are drawn to scale."
+    },
+    {
+      "id": "gre-card-qc-redraw",
+      "scope": "quant.geometry",
+      "kind": "pattern",
+      "front": "A quantitative comparison has a figure, and part of it is not fixed. What do you do?",
+      "back": "Draw it again, twice. Keep what is given and stretch the rest as far as it goes each way. If the result changes, the answer is D."
+    },
+    {
+      "id": "gre-card-mean-total",
+      "scope": "quant.data_analysis.averages",
+      "kind": "formula",
+      "front": "You know the mean and how many numbers there are. What else do you know?",
+      "back": "The total: mean times count. When numbers join, leave or change, work with totals."
+    },
+    {
+      "id": "gre-card-median-even",
+      "scope": "quant.data_analysis.averages",
+      "kind": "rule",
+      "front": "How do you find the median of an even number of values?",
+      "back": "Put them in order, then take the mean of the middle two."
+    },
+    {
+      "id": "gre-card-weighted-mean",
+      "scope": "quant.data_analysis.averages",
+      "kind": "rule",
+      "front": "Two groups have different means. Where is the mean of everyone together?",
+      "back": "Between the two, closer to the bigger group's. It is halfway only if the groups are the same size.",
+      "example": "10 people at 70 and 30 at 90: 85"
+    },
+    {
+      "id": "gre-card-outlier",
+      "scope": "quant.data_analysis.averages",
+      "kind": "rule",
+      "front": "The largest number in a list becomes much larger. What happens to the mean and the median?",
+      "back": "The mean goes up. In a list of three or more, the median stays where it is."
+    },
+    {
+      "id": "gre-card-sd-shift",
+      "scope": "quant.data_analysis.spread",
+      "kind": "rule",
+      "front": "You add 10 to every number in a list. What happens to the standard deviation?",
+      "back": "Nothing. Every number is as far from the mean as before. The mean itself goes up by 10."
+    },
+    {
+      "id": "gre-card-sd-scale",
+      "scope": "quant.data_analysis.spread",
+      "kind": "rule",
+      "front": "You double every number in a list. What happens to the standard deviation?",
+      "back": "It doubles, because every distance from the mean doubles."
+    },
+    {
+      "id": "gre-card-sd-by-eye",
+      "scope": "quant.data_analysis.spread",
+      "kind": "pattern",
+      "front": "How do you compare two standard deviations without working them out?",
+      "back": "Look at how far the numbers sit from their own mean. More spread out means greater. The size of the numbers does not matter.",
+      "example": "1, 2, 3 and 101, 102, 103 have the same one"
+    },
+    {
+      "id": "gre-card-iqr",
+      "scope": "quant.data_analysis.spread",
+      "kind": "rule",
+      "front": "What is the interquartile range, and how do you find it?",
+      "back": "The spread of the middle half. Order the list, find the median of the lower half and of the upper half, and subtract. One extreme value hardly moves it.",
+      "example": "2, 4, 6, 8, 10, 12, 14, 20: $13 - 5 = 8$"
+    },
+    {
+      "id": "gre-card-percent-points",
+      "scope": "quant.data_analysis.data_interpretation",
+      "kind": "trap",
+      "front": "A share goes from 20 percent to 25 percent. What is the change in points, and in percent?",
+      "back": "5 percentage points, but a 25 percent increase, since $\\frac{5}{20} = 0.25$."
+    },
+    {
+      "id": "gre-card-di-first-look",
+      "scope": "quant.data_analysis.data_interpretation",
+      "kind": "rule",
+      "front": "A chart comes with several questions. What do you read first?",
+      "back": "The title, the axes, the units and any notes. Do not study every number. Let each question tell you which ones you need."
+    },
+    {
+      "id": "gre-card-di-broken-scale",
+      "scope": "quant.data_analysis.data_interpretation",
+      "kind": "trap",
+      "front": "One bar looks twice as tall as another. Is its value double?",
+      "back": "Only if the axis starts at 0. Read the values from the scale, not from the height."
+    },
+    {
+      "id": "gre-card-di-estimate",
+      "scope": "quant.data_analysis.data_interpretation",
+      "kind": "pattern",
+      "front": "A chart question asks for \"approximately\". What do you look at before you calculate?",
+      "back": "The choices. If they are far apart, round the numbers and estimate. If they are close, work it out in full and round only at the end."
+    },
+    {
+      "id": "gre-card-combinations",
+      "scope": "quant.data_analysis.counting",
+      "kind": "formula",
+      "front": "How many ways are there to choose $k$ different things from $n$ when order does not matter?",
+      "back": "$\\frac{n!}{k!(n-k)!}$. By hand: count down $k$ numbers from $n$, then divide by $k!$.",
+      "example": "3 from 8: $\\frac{8 \\times 7 \\times 6}{3 \\times 2 \\times 1} = 56$"
+    },
+    {
+      "id": "gre-card-order-test",
+      "scope": "quant.data_analysis.counting",
+      "kind": "pattern",
+      "front": "How do you test if order matters in a counting question?",
+      "back": "Swap two of the picks. If you get a new result, order matters. If it is the same group, it does not.",
+      "example": "President and secretary: yes. Two people on a team: no"
+    },
+    {
+      "id": "gre-card-multiply-choices",
+      "scope": "quant.data_analysis.counting",
+      "kind": "rule",
+      "front": "You make several choices, one after another. How do you count all the results?",
+      "back": "Multiply the number of options at each step. If nothing can be used twice, there is one fewer each time.",
+      "example": "3 different letters from 26: $26 \\times 25 \\times 24$"
+    },
+    {
+      "id": "gre-card-and-or-count",
+      "scope": "quant.data_analysis.counting",
+      "kind": "pattern",
+      "front": "A committee needs 2 of 5 teachers and 1 of 4 parents. Do you add or multiply?",
+      "back": "Multiply, because you need both: $10 \\times 4 = 40$. Add when the cases are separate, such as exactly 2 teachers or exactly 3."
+    },
+    {
+      "id": "gre-card-two-groups",
+      "scope": "quant.data_analysis.sets",
+      "kind": "formula",
+      "front": "What is the formula for everyone, when two groups overlap and some are in neither?",
+      "back": "Total = first + second − both + neither. Here \"first\" means everyone in the first group, those in both included."
+    },
+    {
+      "id": "gre-card-overlap-limits",
+      "scope": "quant.data_analysis.sets",
+      "kind": "pattern",
+      "front": "90 people: 60 speak French and 50 speak German. What are the least and the most who could speak both?",
+      "back": "Least: $60 + 50 - 90 = 20$. Most: 50, the smaller group. If the two add up to less than the total, the least is 0."
+    },
+    {
+      "id": "gre-card-three-groups",
+      "scope": "quant.data_analysis.sets",
+      "kind": "formula",
+      "front": "Three groups overlap. You know each size and how many are in exactly two. How do you count everyone?",
+      "back": "First + second + third − exactly two − 2 × all three + none. Those in two were counted twice, and those in all three were counted three times."
+    },
+    {
+      "id": "gre-card-at-least-one",
+      "scope": "quant.data_analysis.probability",
+      "kind": "formula",
+      "front": "What is the quick way to find the chance of at least one?",
+      "back": "1 minus the chance of none",
+      "example": "At least one head in 3 tosses: $1 - \\frac{1}{8} = \\frac{7}{8}$"
+    },
+    {
+      "id": "gre-card-either-or",
+      "scope": "quant.data_analysis.probability",
+      "kind": "formula",
+      "front": "What is the chance that $A$ or $B$ or both happen?",
+      "back": "$P(A) + P(B) - P(\\text{both})$. Leave out the last part only if $A$ and $B$ cannot happen together."
+    },
+    {
+      "id": "gre-card-multiply-chances",
+      "scope": "quant.data_analysis.probability",
+      "kind": "rule",
+      "front": "When may you multiply two chances to get the chance of both?",
+      "back": "As they stand, only if one result does not affect the other. If it does, change the second chance first.",
+      "example": "Two aces, first card not put back: $\\frac{4}{52} \\times \\frac{3}{51}$"
+    },
+    {
+      "id": "gre-card-normal-shares",
+      "scope": "quant.data_analysis.distributions",
+      "kind": "rule",
+      "front": "In a normal distribution, about what share lies within 1 standard deviation of the mean? Within 2?",
+      "back": "About two thirds (68 percent), and about 95 percent. GRE figures often mark each side as 34, 14 and 2 percent, going out from the mean.",
+      "example": "Below 1 standard deviation above the mean: $50 + 34 = 84$ percent"
+    },
+    {
+      "id": "gre-card-steps-from-mean",
+      "scope": "quant.data_analysis.distributions",
+      "kind": "formula",
+      "front": "How many standard deviations from the mean is a value?",
+      "back": "$\\frac{\\text{value} - \\text{mean}}{\\text{standard deviation}}$. A minus sign means below the mean. Use it to compare scores from two different lists.",
+      "example": "Mean 60, standard deviation 8: 72 is 1.5 above"
+    },
+    {
+      "id": "gre-card-expected-value",
+      "scope": "quant.data_analysis.distributions",
+      "kind": "formula",
+      "front": "A random variable takes several values, each with its own probability. What is its mean?",
+      "back": "Multiply each value by its probability and add. The probabilities must add up to 1.",
+      "example": "0, 1 and 4 with chances 0.5, 0.3 and 0.2: $0.3 + 0.8 = 1.1$"
+    },
+    {
+      "id": "gre-card-less-than-order",
+      "scope": "quant.word_problems.equations",
+      "kind": "trap",
+      "front": "How do you write \"5 less than twice $x$\"?",
+      "back": "$2x - 5$, not $5 - 2x$. \"Less than\" turns the order around."
+    },
+    {
+      "id": "gre-card-times-as-many",
+      "scope": "quant.word_problems.equations",
+      "kind": "trap",
+      "front": "There are 6 times as many students as teachers. Write the equation.",
+      "back": "$s = 6t$, not $6s = t$. Test it with one teacher: there must be 6 students."
+    },
+    {
+      "id": "gre-card-two-totals",
+      "scope": "quant.word_problems.equations",
+      "kind": "pattern",
+      "front": "A box holds two kinds of ticket. You know how many there are and what they cost in all. How do you set it up?",
+      "back": "One equation for the count and one for the money.",
+      "example": "20 tickets at \\$3 and \\$5 cost \\$76: $a + b = 20$ and $3a + 5b = 76$"
+    },
+    {
+      "id": "gre-card-ages",
+      "scope": "quant.word_problems.equations",
+      "kind": "trap",
+      "front": "An age problem moves 5 years ahead. What do you change?",
+      "back": "Everyone's age: add 5 to each person before you write the equation."
+    },
+    {
+      "id": "gre-card-average-speed",
+      "scope": "quant.word_problems.rates",
+      "kind": "formula",
+      "front": "What is average speed for a whole trip?",
+      "back": "Total distance divided by total time. Average the two speeds only if each lasted equally long. If the distances were equal, the answer is below that average.",
+      "example": "60 miles at 30 and 60 back at 60: $120 \\div 3 = 40$, not 45"
+    },
+    {
+      "id": "gre-card-closing-speed",
+      "scope": "quant.word_problems.rates",
+      "kind": "rule",
+      "front": "Two people move toward each other. How fast does the gap close? What if one chases the other?",
+      "back": "Toward each other: add the speeds. Chasing: take the slower speed from the faster one."
+    },
+    {
+      "id": "gre-card-rate-units",
+      "scope": "quant.word_problems.rates",
+      "kind": "trap",
+      "front": "A car goes 45 miles per hour for 20 minutes. What do you do before you multiply?",
+      "back": "Match the units: 20 minutes is $\\frac{1}{3}$ of an hour, so it goes 15 miles."
+    },
+    {
+      "id": "gre-card-work-together",
+      "scope": "quant.word_problems.work",
+      "kind": "formula",
+      "front": "One worker takes $a$ hours for a job and another takes $b$. What share do they do together in an hour?",
+      "back": "$\\frac{1}{a} + \\frac{1}{b}$. Flip the result to get the time together. It must be less than the faster one's time alone.",
+      "example": "3 and 6 hours: $\\frac{1}{3} + \\frac{1}{6} = \\frac{1}{2}$, so 2 hours"
+    },
+    {
+      "id": "gre-card-worker-days",
+      "scope": "quant.word_problems.work",
+      "kind": "pattern",
+      "front": "6 equal workers need 10 days. How long do 4 need?",
+      "back": "The job takes $6 \\times 10 = 60$ worker-days, so 4 need $60 \\div 4 = 15$ days. Fewer workers, more days."
+    },
+    {
+      "id": "gre-card-mixture-constant",
+      "scope": "quant.word_problems.mixtures",
+      "kind": "rule",
+      "front": "You add water to salt water. What stays the same?",
+      "back": "The amount of salt. Write it as percent times total, before and after, and set the two equal.",
+      "example": "20 liters at 6 percent salt become 4 percent: $1.2 = 0.04 \\times 30$, so 10 liters were added"
+    },
+    {
+      "id": "gre-card-mixture-blend",
+      "scope": "quant.word_problems.mixtures",
+      "kind": "rule",
+      "front": "You mix a 20 percent solution with a 50 percent one. May you average the percents?",
+      "back": "Only if you use equal amounts. Otherwise add the pure amounts and divide by the total. The result is closer to the one you use more of.",
+      "example": "30 liters at 20 and 10 at 50: $11 \\div 40 = 27.5$ percent"
+    },
+    {
+      "id": "gre-card-profit-percent",
+      "scope": "quant.word_problems.profit",
+      "kind": "formula",
+      "front": "What is profit as a percent of cost?",
+      "back": "$\\frac{\\text{price} - \\text{cost}}{\\text{cost}} \\times 100$. Divide by the cost unless the question says otherwise."
+    },
+    {
+      "id": "gre-card-markup-discount",
+      "scope": "quant.word_problems.profit",
+      "kind": "trap",
+      "front": "A shop marks an item up 50 percent over its cost, then takes 20 percent off. What is the profit?",
+      "back": "20 percent of cost, not 30: $1.5 \\times 0.8 = 1.2$. The discount is taken from the higher price."
+    },
+    {
+      "id": "gre-card-simple-interest",
+      "scope": "quant.word_problems.interest",
+      "kind": "formula",
+      "front": "$P$ dollars earn simple interest of $r$ percent a year. How much interest is there after $t$ years?",
+      "back": "$P \\times \\frac{r}{100} \\times t$. It is the same amount every year. Add $P$ if the question asks for the total.",
+      "example": "\\$500 at 4 percent for 3 years: \\$60"
+    },
+    {
+      "id": "gre-card-compound-interest",
+      "scope": "quant.word_problems.interest",
+      "kind": "formula",
+      "front": "$P$ dollars grow at $r$ percent a year, compounded yearly. What are they worth after $t$ years?",
+      "back": "$P\\left(1 + \\frac{r}{100}\\right)^t$. Take away $P$ if the question asks for the interest."
+    },
+    {
+      "id": "gre-card-interest-periods",
+      "scope": "quant.word_problems.interest",
+      "kind": "trap",
+      "front": "The rate is 8 percent a year, compounded every three months. What do you use?",
+      "back": "2 percent, 4 times a year. Divide the rate by the number of times, and multiply the years by it.",
+      "example": "2 years: $1.02^8$"
+    },
+    {
+      "id": "gre-card-interest-compare",
+      "scope": "quant.word_problems.interest",
+      "kind": "rule",
+      "front": "Same money, same yearly rate: does simple or yearly compound interest earn more?",
+      "back": "They tie after 1 year. After that compound earns more, because the interest earns interest too."
+    },
+    {
+      "id": "gre-card-work-backward",
+      "scope": "quant.word_problems",
+      "kind": "pattern",
+      "front": "When does it pay to try the answer choices in the question?",
+      "back": "When they are plain numbers and each is quick to test. If they run in order, start with the middle one: a miss often tells you which way to go."
+    },
+    {
+      "id": "gre-card-answer-asked",
+      "scope": "quant.word_problems",
+      "kind": "trap",
+      "front": "You have solved for $x$. What do you check before you answer?",
+      "back": "That $x$ is what was asked. Look for the other person, the total, the change, and the units, such as minutes or hours, or thousands."
+    },
+    {
+      "id": "gre-card-no-penalty",
+      "scope": "quant.word_problems",
+      "kind": "rule",
+      "front": "A minute is left and some questions are blank. What do you do?",
+      "back": "Answer them all. A wrong answer costs nothing, so a guess can only help."
+    },
+    {
+      "id": "gre-card-quant-pace",
+      "scope": "quant.word_problems",
+      "kind": "rule",
+      "front": "About how long do you have for each Quant question?",
+      "back": "About 1 minute 45 seconds on average: 12 in 21 minutes, then 15 in 26. Easy ones should take less, to pay for the hard ones."
+    },
+    {
+      "id": "gre-card-rc-assumption",
+      "scope": "verbal.rc.argument",
+      "kind": "pattern",
+      "front": "How do you test whether an argument needs an assumption?",
+      "back": "Suppose the choice is false. If the argument falls apart, it needed it. If the argument still stands, it did not."
+    },
+    {
+      "id": "gre-card-harder-second",
+      "scope": "verbal.rc",
+      "kind": "trap",
+      "front": "Your second Verbal or Quant section feels harder than the first. Is that bad news?",
+      "back": "No. How you do on the first sets the level of the second, and the scoring allows for it. Do not try to guess your score. Just work the question in front of you."
+    },
+    {
+      "id": "gre-card-tc-colon",
+      "scope": "verbal.tc_single.same",
+      "kind": "pattern",
+      "front": "What does a colon often tell you in text completion?",
+      "back": "What follows explains or restates what came before, so a blank on one side has its clue on the other. A semicolon only joins two linked ideas: they may agree or clash."
+    },
+    {
+      "id": "gre-card-tc-same-words",
+      "scope": "verbal.tc_single.same",
+      "kind": "pattern",
+      "front": "Which words tell you that the sentence goes on the same way?",
+      "back": "Moreover, indeed, in fact, that is, likewise. What comes next backs up or repeats what came before."
+    },
+    {
+      "id": "gre-card-tc-contrast-words",
+      "scope": "verbal.tc_single.contrast",
+      "kind": "pattern",
+      "front": "Name some words that turn a sentence around.",
+      "back": "Although, but, yet, while, despite, far from, rather than. Look for one before you decide which way the blank points."
+    },
+    {
+      "id": "gre-card-tc-not-so-much",
+      "scope": "verbal.tc_single.contrast",
+      "kind": "pattern",
+      "front": "\"Not so much ____ as harsh\": what do you know about the blank?",
+      "back": "It is what the thing is not. The writer rejects it and puts \"harsh\" in its place, so the blank must differ from \"harsh\"."
+    },
+    {
+      "id": "gre-card-tc-so-that",
+      "scope": "verbal.tc_single.cause",
+      "kind": "pattern",
+      "front": "\"So ____ that…\": where is the clue to the blank?",
+      "back": "After \"that\". Read what comes there first, then ask what would lead to it."
+    },
+    {
+      "id": "gre-card-tc-since",
+      "scope": "verbal.tc_single.cause",
+      "kind": "trap",
+      "front": "\"Since\" and \"while\": what must you check?",
+      "back": "Which meaning they have. \"Since\" can mean because or from that time on. \"While\" can mean although or at the same time."
+    },
+    {
+      "id": "gre-card-tcm-no-partial",
+      "scope": "verbal.tc_multi",
+      "kind": "rule",
+      "front": "Do you get part of the point for getting one of two blanks right on the GRE?",
+      "back": "No. Every blank must be right. When you have filled them all, read the whole text back."
+    },
+    {
+      "id": "gre-card-se-hidden-turn",
+      "scope": "verbal.se.contrast",
+      "kind": "pattern",
+      "front": "A sentence can turn without \"but\" or \"although\". What else shows it?",
+      "back": "A change over time, such as \"once\" and \"now\". A surprise, such as \"ironically\". Or a hope or claim that did not hold, such as \"was supposed to\"."
+    },
+    {
+      "id": "gre-card-se-two-tests",
+      "scope": "verbal.se",
+      "kind": "rule",
+      "front": "What two tests must a sentence equivalence pair pass?",
+      "back": "Each word fits the sentence, and the two full sentences mean the same."
+    },
+    {
+      "id": "gre-card-se-lonely-word",
+      "scope": "verbal.se",
+      "kind": "trap",
+      "front": "A word fits the sentence well, but no other choice is a synonym of it. What do you do?",
+      "back": "Look for a choice that gives the sentence the same meaning, even if it is not an exact synonym. If there is none, drop the word, however well it fits."
+    }
+  ],
+  "spots": [
+    {
+      "scope": "quant.arithmetic",
+      "ask": "Which tool fits first?",
+      "options": [
+        {
+          "id": "factor",
+          "name": "Multiply by a percent factor"
+        },
+        {
+          "id": "undo",
+          "name": "Divide by a percent factor"
+        },
+        {
+          "id": "primes",
+          "name": "Split into primes and count them"
+        },
+        {
+          "id": "base",
+          "name": "Write as powers of one number"
+        },
+        {
+          "id": "try",
+          "name": "Test different kinds of number"
+        },
+        {
+          "id": "step",
+          "name": "Find the step between terms"
+        }
+      ],
+      "items": [
+        {
+          "id": "gre-spot-quant-arithmetic-01",
+          "text": "A town of 8,000 people grows by 5 percent, then by 10 percent. How many people live there now?",
+          "answer": "factor",
+          "why": "You know the start and both changes, so multiply by 1.05 and then by 1.1."
+        },
+        {
+          "id": "gre-spot-quant-arithmetic-16",
+          "text": "What is the value of $\\frac{16^3}{2^{10}}$?",
+          "answer": "base",
+          "why": "Write $16^3$ as $2^{12}$, then subtract exponents."
+        },
+        {
+          "id": "gre-spot-quant-arithmetic-19",
+          "text": "If $a > b$, must $a^2 > b^2$ be true?",
+          "answer": "try",
+          "why": "Two positives say yes, but 1 and $-3$ say no."
+        },
+        {
+          "id": "gre-spot-quant-arithmetic-13",
+          "text": "If $8^x = 4^{x+3}$, what is $x$?",
+          "answer": "base",
+          "why": "8 and 4 are both powers of 2, so the exponents can be set equal."
+        },
+        {
+          "id": "gre-spot-quant-arithmetic-15",
+          "text": "If $25^n \\times 5^3 = 5^{11}$, what is $n$?",
+          "answer": "base",
+          "why": "Write $25^n$ as $5^{2n}$, then compare exponents."
+        },
+        {
+          "id": "gre-spot-quant-arithmetic-14",
+          "text": "Which is greater, $9^{10}$ or $27^{7}$?",
+          "answer": "base",
+          "why": "Both are powers of 3: $3^{20}$ and $3^{21}$."
+        },
+        {
+          "id": "gre-spot-quant-arithmetic-12",
+          "text": "$k$ is a multiple of 84. Which numbers must divide $k$, whatever $k$ is?",
+          "answer": "primes",
+          "why": "Whatever is built from the factors $2^2 \\times 3 \\times 7$ must divide $k$."
+        },
+        {
+          "id": "gre-spot-quant-arithmetic-06",
+          "text": "A lake has lost 40 percent of its water and now holds 90 million liters. How much did it hold at first?",
+          "answer": "undo",
+          "why": "90 is 60 percent of the first amount, so divide by 0.6."
+        },
+        {
+          "id": "gre-spot-quant-arithmetic-02",
+          "text": "A \\$90 jacket is marked down by a third, then taxed at 8 percent of the new price. What is the bill?",
+          "answer": "factor",
+          "why": "You start from a known price, so multiply by $\\frac{2}{3}$ and then by 1.08."
+        },
+        {
+          "id": "gre-spot-quant-arithmetic-05",
+          "text": "After a 25 percent raise, Omar earns \\$30 an hour. What did he earn before?",
+          "answer": "undo",
+          "why": "You know the end, not the start: $30 \\div 1.25$."
+        },
+        {
+          "id": "gre-spot-quant-arithmetic-08",
+          "text": "Attendance fell 10 percent to 1,800. What was it last year?",
+          "answer": "undo",
+          "why": "1,800 is 90 percent of last year's figure, so divide by 0.9."
+        },
+        {
+          "id": "gre-spot-quant-arithmetic-20",
+          "text": "$m$ and $n$ are integers and $m + n$ is odd. Which of these must be even: $mn$, $m^2$ or $m - n$?",
+          "answer": "try",
+          "why": "Put in one odd and one even number, then swap them."
+        },
+        {
+          "id": "gre-spot-quant-arithmetic-03",
+          "text": "A printer's speed drops 15 percent as it ages. It began at 40 pages a minute. What is its speed now?",
+          "answer": "factor",
+          "why": "The old speed is known: $40 \\times 0.85$."
+        },
+        {
+          "id": "gre-spot-quant-arithmetic-11",
+          "text": "What is the least positive number that is a multiple of 24, 36 and 45?",
+          "answer": "primes",
+          "why": "Factor each one and take the highest power of every prime."
+        },
+        {
+          "id": "gre-spot-quant-arithmetic-10",
+          "text": "What is the smallest positive integer $n$ for which $60n$ is a perfect square?",
+          "answer": "primes",
+          "why": "In a square every prime has an even exponent, so factor 60 first."
+        },
+        {
+          "id": "gre-spot-quant-arithmetic-09",
+          "text": "How many positive divisors does 360 have?",
+          "answer": "primes",
+          "why": "The count comes from the exponents in $2^3 \\times 3^2 \\times 5$."
+        },
+        {
+          "id": "gre-spot-quant-arithmetic-17",
+          "text": "If $x$ is not 0, must $x^2$ be greater than $x$?",
+          "answer": "try",
+          "why": "2 says yes, but one half says no."
+        },
+        {
+          "id": "gre-spot-quant-arithmetic-18",
+          "text": "Quantity A is $\\frac{1}{n}$ and Quantity B is $n$, where $n > 0$. Which is greater?",
+          "answer": "try",
+          "why": "Try 1, a number above 1 and a fraction below 1."
+        },
+        {
+          "id": "gre-spot-quant-arithmetic-04",
+          "text": "Rent is \\$1,200 and rises 4 percent a year. What is it after two years?",
+          "answer": "factor",
+          "why": "Each year multiplies the known rent by 1.04."
+        },
+        {
+          "id": "gre-spot-quant-arithmetic-07",
+          "text": "A bill of \\$54 already includes 8 percent tax. What was the price without tax?",
+          "answer": "undo",
+          "why": "54 is 108 percent of the price, so divide by 1.08."
+        },
+        {
+          "id": "gre-spot-quant-algebra-17",
+          "text": "The 3rd term of an evenly spaced list is 14 and the 8th is 39. What is the 20th?",
+          "answer": "step",
+          "why": "Five gaps cover 25, so each gap is 5."
+        },
+        {
+          "id": "gre-spot-quant-algebra-20",
+          "text": "7, 11, 15, 19, … goes on in the same way. What is the 50th number?",
+          "answer": "step",
+          "why": "Each number is 4 more than the last, and there are 49 gaps."
+        },
+        {
+          "id": "gre-spot-quant-algebra-19",
+          "text": "Each term is the one before it times the same positive number. The 1st is 5 and the 3rd is 45. What is the 5th?",
+          "answer": "step",
+          "why": "Two moves multiply by 9, so each multiplies by 3."
+        },
+        {
+          "id": "gre-spot-quant-algebra-18",
+          "text": "Seats per row rise by the same number each row. Row 1 has 18 and row 7 has 36. How many are in row 12?",
+          "answer": "step",
+          "why": "Six gaps cover 18, so each row adds 3."
+        }
+      ]
+    },
+    {
+      "scope": "quant.algebra",
+      "ask": "Which tool fits first?",
+      "options": [
+        {
+          "id": "combine",
+          "name": "Add or subtract the equations"
+        },
+        {
+          "id": "zero",
+          "name": "Set it to zero and factor"
+        },
+        {
+          "id": "cases",
+          "name": "Write two cases"
+        },
+        {
+          "id": "replace",
+          "name": "Put one thing in for the letter"
+        },
+        {
+          "id": "slope",
+          "name": "Use the slope"
+        },
+        {
+          "id": "flip",
+          "name": "Solve it, and flip the sign if needed"
+        }
+      ],
+      "items": [
+        {
+          "id": "gre-spot-quant-algebra-08",
+          "text": "$2x^2 - 7x + 3 = 0$. What is the sum of the possible values of $x$?",
+          "answer": "zero",
+          "why": "It is a quadratic with 0 on one side already: $(2x - 1)(x - 3) = 0$."
+        },
+        {
+          "id": "gre-spot-quant-algebra-02",
+          "text": "$4a + b = 23$ and $a + b = 8$. What is $a$?",
+          "answer": "combine",
+          "why": "Taking one from the other removes $b$ at once."
+        },
+        {
+          "id": "gre-spot-quant-algebra-16",
+          "text": "$y = 3x$ and $4x + 2y = 50$. What is $x$?",
+          "answer": "replace",
+          "why": "Write $3x$ where $y$ stands, and one letter is left."
+        },
+        {
+          "id": "gre-spot-quant-algebra-13",
+          "text": "$f(x) = x^2 - 4x$. What is $f(-3)$?",
+          "answer": "replace",
+          "why": "Every $x$ becomes $-3$."
+        },
+        {
+          "id": "gre-spot-quant-algebra-01",
+          "text": "$5x + 2y = 19$ and $2x + 5y = 16$. What is $x + y$?",
+          "answer": "combine",
+          "why": "Together the two give $7x + 7y = 35$, so $x + y = 5$."
+        },
+        {
+          "id": "gre-spot-quant-algebra-15",
+          "text": "$g(t) = \\frac{t + 6}{2}$. What is $g(g(4))$?",
+          "answer": "replace",
+          "why": "Put 4 in, then put the result in."
+        },
+        {
+          "id": "gre-spot-quant-algebra-14",
+          "text": "For all numbers, $a \\diamond b = 3a - b$. What is $2 \\diamond 5$?",
+          "answer": "replace",
+          "why": "Follow the rule with 2 for $a$ and 5 for $b$."
+        },
+        {
+          "id": "gre-spot-quant-algebra-06",
+          "text": "$n(n - 5) = 24$ and $n > 0$. What is $n$?",
+          "answer": "zero",
+          "why": "Multiply out and move 24 over: $(n - 8)(n + 3) = 0$."
+        },
+        {
+          "id": "gre-spot-quant-algebra-11",
+          "text": "$|x + 4| = 3x$. What is $x$?",
+          "answer": "cases",
+          "why": "The bars hide $x + 4$ or its opposite, so solve both and check each one."
+        },
+        {
+          "id": "gre-spot-quant-algebra-04",
+          "text": "$6p - q = 20$ and $2p + q = 4$. What is $p$?",
+          "answer": "combine",
+          "why": "The $q$ terms cancel when the two are put together."
+        },
+        {
+          "id": "gre-spot-quant-algebra-07",
+          "text": "For which values of $x$ does $x^2 = 9x$?",
+          "answer": "zero",
+          "why": "Move $9x$ over: $x(x - 9) = 0$. Dividing by $x$ would lose the answer 0."
+        },
+        {
+          "id": "gre-spot-quant-algebra-03",
+          "text": "$x + y = 10$, $y + z = 14$ and $x + z = 12$. What is $x + y + z$?",
+          "answer": "combine",
+          "why": "All three together make $2(x + y + z) = 36$."
+        },
+        {
+          "id": "gre-spot-quant-algebra-09",
+          "text": "$|2x - 3| = 11$. What are the possible values of $x$?",
+          "answer": "cases",
+          "why": "What is inside the bars can be 11 or $-11$."
+        },
+        {
+          "id": "gre-spot-quant-algebra-10",
+          "text": "A number on the number line is exactly 6 away from $-2$. What could it be?",
+          "answer": "cases",
+          "why": "It can lie on either side of $-2$."
+        },
+        {
+          "id": "gre-spot-quant-algebra-12",
+          "text": "$|y - 7| > 2$. Which values can $y$ take?",
+          "answer": "cases",
+          "why": "$y$ is either more than 9 or less than 5."
+        },
+        {
+          "id": "gre-spot-quant-algebra-05",
+          "text": "$x^2 + 3x = 28$. What are the possible values of $x$?",
+          "answer": "zero",
+          "why": "Move 28 over: $(x + 7)(x - 4) = 0$."
+        },
+        {
+          "id": "gre-spot-quant-geometry-20",
+          "text": "Which line never meets $y = 4x - 1$: $y = 4x + 7$ or $y = -4x$?",
+          "answer": "slope",
+          "why": "Lines that never meet climb at the same rate."
+        },
+        {
+          "id": "gre-spot-quant-geometry-17",
+          "text": "Do the points $(1, 2)$, $(3, 6)$ and $(6, 12)$ lie on one line?",
+          "answer": "slope",
+          "why": "They do if the rise over the run is the same between each pair."
+        },
+        {
+          "id": "gre-spot-quant-geometry-19",
+          "text": "Is the line $2x + 3y = 6$ at a right angle to $3x - 2y = 1$?",
+          "answer": "slope",
+          "why": "Two lines meet at a right angle if rise over run multiplies to $-1$."
+        },
+        {
+          "id": "gre-spot-quant-geometry-18",
+          "text": "Line $k$ passes through $(0, 3)$ and $(4, 11)$. What is $y$ when $x = 10$?",
+          "answer": "slope",
+          "why": "Find how much $y$ rises for each step of $x$."
+        },
+        {
+          "id": "gre-spot-quant-algebra-21",
+          "text": "$-4x + 7 > 31$. Which values can $x$ take?",
+          "answer": "flip",
+          "why": "Dividing by $-4$ turns the sign around: $x < -6$."
+        },
+        {
+          "id": "gre-spot-quant-algebra-22",
+          "text": "$5 - 2n \\le 17$. What is the least value $n$ can have?",
+          "answer": "flip",
+          "why": "$-2n \\le 12$, and dividing by $-2$ gives $n \\ge -6$."
+        },
+        {
+          "id": "gre-spot-quant-algebra-23",
+          "text": "$3x - 8 < 5x + 6$. Which values of $x$ work?",
+          "answer": "flip",
+          "why": "Move the letters to one side, and watch the sign if you divide by $-2$: $x > -7$."
+        },
+        {
+          "id": "gre-spot-quant-algebra-24",
+          "text": "$-1 < \\frac{x}{-3} < 4$. Between which numbers is $x$?",
+          "answer": "flip",
+          "why": "Multiplying by $-3$ turns both signs around: $-12 < x < 3$."
+        }
+      ]
+    },
+    {
+      "scope": "quant.geometry",
+      "ask": "Which fact fits first?",
+      "options": [
+        {
+          "id": "pyth",
+          "name": "The Pythagorean theorem"
+        },
+        {
+          "id": "angles",
+          "name": "Angles add up to a known total"
+        },
+        {
+          "id": "similar",
+          "name": "Same shape, different size"
+        },
+        {
+          "id": "circle",
+          "name": "A share of the whole circle"
+        },
+        {
+          "id": "volume",
+          "name": "Area of the base times the height"
+        }
+      ],
+      "items": [
+        {
+          "id": "gre-spot-quant-geometry-06",
+          "text": "Two lines cross. One of the four corners is 65°. What is the one next to it?",
+          "answer": "angles",
+          "why": "Two neighbors on a straight line make 180°."
+        },
+        {
+          "id": "gre-spot-quant-geometry-08",
+          "text": "In a four-sided figure three corners are 90°, 80° and 70°. What is the other?",
+          "answer": "angles",
+          "why": "The four corners make 360°."
+        },
+        {
+          "id": "gre-spot-quant-geometry-12",
+          "text": "Two hexagons have equal corners and sides in the ratio 2 to 3. What is the ratio of their areas?",
+          "answer": "similar",
+          "why": "One is a scaled copy of the other, so square the ratio."
+        },
+        {
+          "id": "gre-spot-quant-geometry-11",
+          "text": "A line parallel to the base cuts a triangle halfway up. How does the small triangle's area compare with the whole?",
+          "answer": "similar",
+          "why": "The small one is a copy with half the sides, so a quarter of the area."
+        },
+        {
+          "id": "gre-spot-quant-geometry-02",
+          "text": "A rectangle is 9 by 12. How long is its diagonal?",
+          "answer": "pyth",
+          "why": "The diagonal is the longest side of a right triangle."
+        },
+        {
+          "id": "gre-spot-quant-geometry-13",
+          "text": "A round pizza with a radius of 9 inches is cut from the center so that one slice has a 40° point. What is the slice's area?",
+          "answer": "circle",
+          "why": "40° out of 360° is one ninth of the whole."
+        },
+        {
+          "id": "gre-spot-quant-geometry-07",
+          "text": "Four corners of a pentagon are 100°, 110°, 120° and 90°. What is the fifth?",
+          "answer": "angles",
+          "why": "The five corners make 540°."
+        },
+        {
+          "id": "gre-spot-quant-geometry-04",
+          "text": "How far is the point $(6, -8)$ from the origin?",
+          "answer": "pyth",
+          "why": "The two coordinates are the short sides of a right triangle."
+        },
+        {
+          "id": "gre-spot-quant-geometry-03",
+          "text": "A ship sails 8 miles north, then 15 miles east. How far is it from where it began?",
+          "answer": "pyth",
+          "why": "North and east meet at a right angle."
+        },
+        {
+          "id": "gre-spot-quant-geometry-16",
+          "text": "A sprinkler waters a wedge that turns through 90° and reaches 8 meters. How much lawn does it cover?",
+          "answer": "circle",
+          "why": "90° is a quarter of the full round area."
+        },
+        {
+          "id": "gre-spot-quant-geometry-10",
+          "text": "A photo 4 inches wide and 6 inches tall is enlarged to 10 inches wide. How tall is it now?",
+          "answer": "similar",
+          "why": "Width and height grow by the same factor, 2.5."
+        },
+        {
+          "id": "gre-spot-quant-geometry-09",
+          "text": "A 6-foot pole casts a 4-foot shadow. At the same moment a tree casts a 30-foot shadow. How tall is the tree?",
+          "answer": "similar",
+          "why": "The two triangles have the same shape, so height and shadow grow by the same factor."
+        },
+        {
+          "id": "gre-spot-quant-geometry-01",
+          "text": "A ladder 13 feet long leans on a wall. Its foot is 5 feet from the wall. How high does it reach?",
+          "answer": "pyth",
+          "why": "Wall, ground and ladder make a right triangle."
+        },
+        {
+          "id": "gre-spot-quant-geometry-15",
+          "text": "An arc is 5 inches long and its radius is 10 inches. What is the angle at the center?",
+          "answer": "circle",
+          "why": "Compare the arc with the full distance round, $20\\pi$."
+        },
+        {
+          "id": "gre-spot-quant-geometry-14",
+          "text": "A clock's minute hand is 6 inches long. How far does its tip travel in 20 minutes?",
+          "answer": "circle",
+          "why": "20 minutes is one third of the full way round."
+        },
+        {
+          "id": "gre-spot-quant-geometry-05",
+          "text": "In a triangle, one corner is 40° and the other two are equal. How big is each of them?",
+          "answer": "angles",
+          "why": "The three corners make 180°."
+        },
+        {
+          "id": "gre-spot-quant-geometry-21",
+          "text": "A round can is 10 centimeters tall and 3 centimeters from its center to its edge. How much does it hold?",
+          "answer": "volume",
+          "why": "The round base has area $9\\pi$, and the height is 10."
+        },
+        {
+          "id": "gre-spot-quant-geometry-22",
+          "text": "A tank with a flat 20 by 30 centimeter floor holds 6,000 cubic centimeters of water. How deep is the water?",
+          "answer": "volume",
+          "why": "The floor is 600 square centimeters, so divide 6,000 by 600."
+        },
+        {
+          "id": "gre-spot-quant-geometry-23",
+          "text": "A trench is 2 feet wide, 3 feet deep and 40 feet long. How much earth came out of it?",
+          "answer": "volume",
+          "why": "It is a long box: $2 \\times 3$ at the end, times 40."
+        },
+        {
+          "id": "gre-spot-quant-geometry-24",
+          "text": "A tent has the same triangle at both ends, each with an area of 3 square meters, and is 4 meters long. How much space is inside?",
+          "answer": "volume",
+          "why": "A solid with matching ends holds the area of one end times the length."
+        }
+      ]
+    },
+    {
+      "scope": "quant.data_analysis",
+      "ask": "Which tool fits first?",
+      "options": [
+        {
+          "id": "total",
+          "name": "Turn the mean into a total"
+        },
+        {
+          "id": "sort",
+          "name": "Put the numbers in order"
+        },
+        {
+          "id": "choose",
+          "name": "Count groups: order does not matter"
+        },
+        {
+          "id": "arrange",
+          "name": "Count orders: order matters"
+        },
+        {
+          "id": "none",
+          "name": "One minus the chance of none"
+        },
+        {
+          "id": "sd",
+          "name": "Count standard deviations from the mean"
+        },
+        {
+          "id": "sets",
+          "name": "Take off what is counted twice"
+        }
+      ],
+      "items": [
+        {
+          "id": "gre-spot-quant-data-analysis-14",
+          "text": "Each of 3 alarms works 90 percent of the time, independently. What is the chance that some alarm works?",
+          "answer": "none",
+          "why": "The opposite is that all three fail: $0.1^3$."
+        },
+        {
+          "id": "gre-spot-quant-data-analysis-11",
+          "text": "A lock's code uses 4 different digits. How many codes are possible?",
+          "answer": "arrange",
+          "why": "1234 and 4321 are two different codes."
+        },
+        {
+          "id": "gre-spot-quant-data-analysis-09",
+          "text": "From 9 books on a table, how many different sets of 2 can you borrow?",
+          "answer": "choose",
+          "why": "A set of two is the same whichever book you take first."
+        },
+        {
+          "id": "gre-spot-quant-data-analysis-02",
+          "text": "Ten students average 72. The four in the front row average 80. What do the other six average?",
+          "answer": "total",
+          "why": "Work out the sum for all ten, then take away the front row's sum."
+        },
+        {
+          "id": "gre-spot-quant-data-analysis-05",
+          "text": "A list is 8, 2, $x$, 11 and 5. Which values of $x$ make 8 the median?",
+          "answer": "sort",
+          "why": "Line up 2, 5, 8, 11 and see where $x$ must fall."
+        },
+        {
+          "id": "gre-spot-quant-data-analysis-07",
+          "text": "In how many ways can a cook pick 3 of 8 spices for a soup?",
+          "answer": "choose",
+          "why": "Pepper, salt, thyme is the same soup as thyme, salt, pepper."
+        },
+        {
+          "id": "gre-spot-quant-data-analysis-08",
+          "text": "Seven people each shake hands once with every other person. How many handshakes are there?",
+          "answer": "choose",
+          "why": "Ann with Bo is the same handshake as Bo with Ann."
+        },
+        {
+          "id": "gre-spot-quant-data-analysis-15",
+          "text": "Two fair dice are rolled. What is the chance that a 6 shows on one die or both?",
+          "answer": "none",
+          "why": "No 6 at all has a chance of $\\frac{5}{6} \\times \\frac{5}{6}$."
+        },
+        {
+          "id": "gre-spot-quant-data-analysis-01",
+          "text": "The mean of 6 numbers is 15. A seventh number, 29, joins them. What is the new mean?",
+          "answer": "total",
+          "why": "Six numbers with mean 15 add to 90, and 29 makes 119."
+        },
+        {
+          "id": "gre-spot-quant-data-analysis-13",
+          "text": "A fair coin is tossed 5 times. What is the chance of one or more heads?",
+          "answer": "none",
+          "why": "The only other result is five tails, which is easy to work out."
+        },
+        {
+          "id": "gre-spot-quant-data-analysis-17",
+          "text": "Battery life is normally distributed: mean 20 hours, standard deviation 2. About what share last 18 to 22 hours?",
+          "answer": "sd",
+          "why": "The range is one step of 2 each way."
+        },
+        {
+          "id": "gre-spot-quant-data-analysis-04",
+          "text": "What is the median of 14, 3, 22, 9 and 17?",
+          "answer": "sort",
+          "why": "The median is the middle value only once they run from small to large."
+        },
+        {
+          "id": "gre-spot-quant-data-analysis-12",
+          "text": "Six songs go on a playlist, each once. How many playlists are possible?",
+          "answer": "arrange",
+          "why": "The same songs in a new running order make a new playlist."
+        },
+        {
+          "id": "gre-spot-quant-data-analysis-16",
+          "text": "Heights are normally distributed with mean 170 cm and standard deviation 8 cm. About what percent are above 186 cm?",
+          "answer": "sd",
+          "why": "186 is two steps of 8 above 170."
+        },
+        {
+          "id": "gre-spot-quant-data-analysis-10",
+          "text": "In how many ways can 5 runners finish first, second and third, with no ties?",
+          "answer": "arrange",
+          "why": "The same three people in other places is a new result."
+        },
+        {
+          "id": "gre-spot-quant-data-analysis-18",
+          "text": "Scores on two tests are normally distributed with mean 60. The standard deviation is 5 on A and 10 on B. On which is a 70 more unusual?",
+          "answer": "sd",
+          "why": "70 is two steps up on A but only one step up on B."
+        },
+        {
+          "id": "gre-spot-quant-data-analysis-03",
+          "text": "After four tests Lea averages 85. What must she get on the fifth to average 87?",
+          "answer": "total",
+          "why": "Compare the points she has, 340, with the points she needs, 435."
+        },
+        {
+          "id": "gre-spot-quant-data-analysis-06",
+          "text": "Nine houses sold at nine different prices. Which price has as many above it as below it?",
+          "answer": "sort",
+          "why": "That price is the middle one, so line the nine up by size."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-16",
+          "text": "90 percent of homes on a street have a car and 40 percent have a bicycle. What is the least share that could have both?",
+          "answer": "sets",
+          "why": "The two shares pass 100 percent, so some homes must be counted twice."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-13",
+          "text": "Of 50 guests, 30 ate cake, 25 ate fruit and 5 ate neither. How many ate both?",
+          "answer": "sets",
+          "why": "People who ate both are counted twice."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-15",
+          "text": "Of 80 phones checked, 12 have a cracked screen, 20 have a weak battery and 55 have neither fault. How many have both?",
+          "answer": "sets",
+          "why": "The two faults can fall on the same phone."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-14",
+          "text": "In a class, 18 students take art, 15 take music and 7 take both. How many take just one of the two?",
+          "answer": "sets",
+          "why": "Take the 7 out of each count, then add."
+        }
+      ]
+    },
+    {
+      "scope": "quant.word_problems",
+      "ask": "What kind of problem is it?",
+      "options": [
+        {
+          "id": "rates",
+          "name": "Rates and distance"
+        },
+        {
+          "id": "work",
+          "name": "Work rates"
+        },
+        {
+          "id": "mixtures",
+          "name": "Mixtures"
+        },
+        {
+          "id": "profit",
+          "name": "Price, profit and discount"
+        },
+        {
+          "id": "interest",
+          "name": "Interest"
+        },
+        {
+          "id": "equations",
+          "name": "None of these: just write the equation"
+        }
+      ],
+      "items": [
+        {
+          "id": "gre-spot-quant-word-problems-09",
+          "text": "How much pure juice must be added to 10 liters of a 20 percent juice drink to make it 50 percent juice?",
+          "answer": "mixtures",
+          "why": "The part that is not juice stays at 8 liters while the total grows."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-07",
+          "text": "A tap fills a bath in 12 minutes. With the drain open it takes 20. How long does the drain take to empty a full bath?",
+          "answer": "work",
+          "why": "The drain undoes part of what the tap does each minute."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-20",
+          "text": "Tickets sold at \\$8 bring in \\$2,000. At \\$10, 40 fewer people come. Which price brings in more?",
+          "answer": "profit",
+          "why": "Multiply the price by the number sold each time."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-01",
+          "text": "Two hikers start 18 miles apart and walk toward each other at 4 and 5 miles per hour. When do they meet?",
+          "answer": "rates",
+          "why": "The distance shrinks by 9 miles every hour."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-02",
+          "text": "A bus covers 120 miles at 40 miles per hour and comes back at 60. What is its average speed?",
+          "answer": "rates",
+          "why": "Average speed is all the distance over all the time."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-10",
+          "text": "Nuts at \\$6 a pound are put with raisins at \\$3 a pound to make 9 pounds worth \\$4 a pound. How many pounds of nuts?",
+          "answer": "mixtures",
+          "why": "Two parts at different strengths, here prices, make one blend."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-18",
+          "text": "A baker pays \\$60 a day for a stall and \\$1 a loaf. She sells loaves at \\$4. How many must she sell to come out even?",
+          "answer": "profit",
+          "why": "Each loaf brings in \\$3 toward the \\$60."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-04",
+          "text": "A swan passes a bridge at noon. A boat passes it at 1 p.m., going the same way three times as fast. When does it catch the swan?",
+          "answer": "rates",
+          "why": "It is a chase: both have gone the same distance when they meet."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-11",
+          "text": "A metal bar is 30 percent copper and another is 60 percent. How much of each makes 12 pounds that is 50 percent copper?",
+          "answer": "mixtures",
+          "why": "The copper in the two parts adds up to the copper in the new bar."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-12",
+          "text": "Water is left to dry out of 40 liters of 3 percent salt water until it is 5 percent salt. How much water has gone?",
+          "answer": "mixtures",
+          "why": "The salt stays the same while the total falls."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-08",
+          "text": "Ana types a report in 5 hours. With Ben's help it takes 3. How long would Ben need alone?",
+          "answer": "work",
+          "why": "Take Ana's share per hour away from the share they do together."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-06",
+          "text": "Six painters can finish a wall in 10 days. How many days would four need?",
+          "answer": "work",
+          "why": "The wall takes 60 painter-days, however many come."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-19",
+          "text": "A dealer sells a bike for \\$180 and loses 10 percent. What did the dealer pay for it?",
+          "answer": "profit",
+          "why": "\\$180 is 90 percent of what the dealer paid."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-03",
+          "text": "A plane flies 600 miles against the wind in 3 hours and back with it in 2. How fast is the wind?",
+          "answer": "rates",
+          "why": "Each way is a distance over a time."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-05",
+          "text": "One oven bakes the day's bread in 6 hours, another in 4. How long do they need if both are on?",
+          "answer": "work",
+          "why": "Add the shares of the job each does in an hour."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-17",
+          "text": "A shop buys lamps for \\$20 and wants a profit of 35 percent of that cost. What should it charge?",
+          "answer": "profit",
+          "why": "It compares what is paid with what is charged."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-21",
+          "text": "Mia is 4 years older than Leo. In 6 years their ages will add up to 40. How old is Leo now?",
+          "answer": "equations",
+          "why": "Write both ages with one letter: $(x + 6) + (x + 10) = 40$."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-22",
+          "text": "Three whole numbers in a row add up to 96. What is the greatest?",
+          "answer": "equations",
+          "why": "Call them $n - 1$, $n$ and $n + 1$, so $3n = 96$."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-23",
+          "text": "A 50-foot rope is cut in two. One piece is 8 feet longer than twice the other. How long is the shorter piece?",
+          "answer": "equations",
+          "why": "The two pieces make the whole: $x + (2x + 8) = 50$."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-24",
+          "text": "A shelf holds 43 books in two rows. The top row has 5 fewer than three times the bottom row. How many are in the bottom row?",
+          "answer": "equations",
+          "why": "The rows add up to 43: $b + (3b - 5) = 43$."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-25",
+          "text": "\\$2,000 earns 4 percent simple interest a year. How much does it earn in 3 years?",
+          "answer": "interest",
+          "why": "Each year earns the same \\$80."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-26",
+          "text": "A savings account adds 3 percent of its balance at the end of every year. How much is \\$800 worth after 4 years?",
+          "answer": "interest",
+          "why": "Each year's 3 percent is taken from a bigger balance, so multiply by 1.03 four times."
+        },
+        {
+          "id": "gre-spot-quant-word-problems-27",
+          "text": "A loan at 6 percent simple interest a year costs \\$90 in the first 18 months. How much was borrowed?",
+          "answer": "interest",
+          "why": "18 months is 1.5 years, so \\$90 is 9 percent of the loan."
+        }
+      ]
+    },
+    {
+      "scope": "verbal.rc",
+      "ask": "What does the second sentence do to the first?",
+      "options": [
+        {
+          "id": "backs",
+          "name": "Gives evidence for it"
+        },
+        {
+          "id": "against",
+          "name": "Gives a reason to doubt it"
+        },
+        {
+          "id": "why",
+          "name": "Explains what caused it"
+        },
+        {
+          "id": "result",
+          "name": "Says what followed from it"
+        }
+      ],
+      "items": [
+        {
+          "id": "gre-spot-verbal-rc-06",
+          "text": "The tower is said to have been a lighthouse. It stands so deep in a hollow that no ship at sea could see it.",
+          "answer": "against",
+          "why": "A light that ships cannot see is no use to them."
+        },
+        {
+          "id": "gre-spot-verbal-rc-04",
+          "text": "The river once ran farther east. Old river gravel lies under fields three miles in that direction.",
+          "answer": "backs",
+          "why": "The gravel is a trace of the old course."
+        },
+        {
+          "id": "gre-spot-verbal-rc-01",
+          "text": "The village was richer than its neighbors. Its graves hold far more silver and glass than theirs do.",
+          "answer": "backs",
+          "why": "The silver and glass are signs of the wealth."
+        },
+        {
+          "id": "gre-spot-verbal-rc-08",
+          "text": "Some hold that the drug cures headaches. Patients given a sugar pill got better just as quickly.",
+          "answer": "against",
+          "why": "If a sugar pill does as well, the drug may do nothing."
+        },
+        {
+          "id": "gre-spot-verbal-rc-20",
+          "text": "Wolves returned to the valley. Deer began to avoid the open riverbanks, and willows grew back there.",
+          "answer": "result",
+          "why": "The change in the deer came from the wolves."
+        },
+        {
+          "id": "gre-spot-verbal-rc-19",
+          "text": "The dam cut off the mud that the river had carried. The beaches at its mouth began to shrink.",
+          "answer": "result",
+          "why": "With no new mud, the beaches wore away."
+        },
+        {
+          "id": "gre-spot-verbal-rc-02",
+          "text": "Crows can plan ahead. In one test they saved a tool that would be of use only an hour later.",
+          "answer": "backs",
+          "why": "The test is a case that shows planning."
+        },
+        {
+          "id": "gre-spot-verbal-rc-17",
+          "text": "The city banned cars from the old center. Shops there soon had to take deliveries by bicycle.",
+          "answer": "result",
+          "why": "The ban led to the new way of delivering."
+        },
+        {
+          "id": "gre-spot-verbal-rc-11",
+          "text": "The harbor was abandoned in the 1300s. Mud from the river had made it too shallow for ships.",
+          "answer": "why",
+          "why": "The mud is the reason people left."
+        },
+        {
+          "id": "gre-spot-verbal-rc-07",
+          "text": "The letter is supposed to date from 1790. The writer tells of crossing a bridge that was built in 1812.",
+          "answer": "against",
+          "why": "No one could cross that bridge in 1790."
+        },
+        {
+          "id": "gre-spot-verbal-rc-13",
+          "text": "Few letters from the settlers survive. Paper was so scarce that most were scraped clean and used again.",
+          "answer": "why",
+          "why": "Reuse is the reason so few are left."
+        },
+        {
+          "id": "gre-spot-verbal-rc-18",
+          "text": "Printing made books cheap. Families that had never owned one began to keep a small shelf of them.",
+          "answer": "result",
+          "why": "Cheap books led to books at home."
+        },
+        {
+          "id": "gre-spot-verbal-rc-03",
+          "text": "The poem was written by two people. The spelling and the rhymes change sharply halfway through.",
+          "answer": "backs",
+          "why": "The change is a sign of a second writer."
+        },
+        {
+          "id": "gre-spot-verbal-rc-16",
+          "text": "In 1845 a disease ruined most of the potato crop. Hungry families began to leave the country by the thousand.",
+          "answer": "result",
+          "why": "People left because the crop had failed."
+        },
+        {
+          "id": "gre-spot-verbal-rc-15",
+          "text": "The play closed after three nights. The leading actor had fallen ill, and no one else knew the part.",
+          "answer": "why",
+          "why": "The illness is the reason it closed."
+        },
+        {
+          "id": "gre-spot-verbal-rc-12",
+          "text": "Desert foxes have very large ears. The foxes need to shed heat, and it escapes easily through the thin skin there.",
+          "answer": "why",
+          "why": "Losing heat is the reason for the big ears."
+        },
+        {
+          "id": "gre-spot-verbal-rc-14",
+          "text": "The bread of the period was gray. Millers had no way to separate the bran from the flour.",
+          "answer": "why",
+          "why": "The bran left in is the reason for the color."
+        },
+        {
+          "id": "gre-spot-verbal-rc-05",
+          "text": "Early readers liked the novel. Of the forty reviews printed that year, thirty-six praised it.",
+          "answer": "backs",
+          "why": "The praise shows that readers liked it."
+        },
+        {
+          "id": "gre-spot-verbal-rc-09",
+          "text": "The painter is often called a loner. Her diaries record dinners with friends on most nights.",
+          "answer": "against",
+          "why": "Dinners with friends do not fit a loner."
+        },
+        {
+          "id": "gre-spot-verbal-rc-10",
+          "text": "It is thought that these birds find their way only by the sun. They keep to their course on nights with no moon.",
+          "answer": "against",
+          "why": "At night there is no sun to steer by."
+        }
+      ]
+    },
+    {
+      "scope": "verbal.tc_single",
+      "ask": "How does the blank link to its clue?",
+      "items": [
+        {
+          "id": "gre-spot-verbal-tc-single-16",
+          "text": "The instructions were lost, and as a result the shelf was put together ____.",
+          "answer": "cause",
+          "why": "\"As a result\" makes the blank follow from the loss."
+        },
+        {
+          "id": "gre-spot-verbal-tc-single-07",
+          "text": "Although the lecture was ____, the students stayed wide awake.",
+          "answer": "contrast",
+          "why": "Staying awake is not what you would expect from the lecture."
+        },
+        {
+          "id": "gre-spot-verbal-tc-single-15",
+          "text": "Years of drought had left the farmers ____.",
+          "answer": "cause",
+          "why": "The drought brought about the state in the blank."
+        },
+        {
+          "id": "gre-spot-verbal-tc-single-02",
+          "text": "Her desk was ____, with papers, cups and old mail covering every inch.",
+          "answer": "same",
+          "why": "The papers and cups show what the blank means."
+        },
+        {
+          "id": "gre-spot-verbal-tc-single-06",
+          "text": "The old map is ____; roads, wells and even single trees are marked on it.",
+          "answer": "same",
+          "why": "The list of things marked shows what the blank means."
+        },
+        {
+          "id": "gre-spot-verbal-tc-single-12",
+          "text": "The judge was known not for ____ but for mercy, and let many first offenders go free.",
+          "answer": "contrast",
+          "why": "\"Not … but\" sets the blank against mercy."
+        },
+        {
+          "id": "gre-spot-verbal-tc-single-14",
+          "text": "Because the winter had been ____, the reservoirs were nearly empty by May.",
+          "answer": "cause",
+          "why": "\"Because\" makes the blank the reason for the low water."
+        },
+        {
+          "id": "gre-spot-verbal-tc-single-13",
+          "text": "The bridge was so ____ that the council closed it at once.",
+          "answer": "cause",
+          "why": "\"So … that\" makes the closing a result of the blank."
+        },
+        {
+          "id": "gre-spot-verbal-tc-single-11",
+          "text": "For all his ____ in public, he was talkative at home.",
+          "answer": "contrast",
+          "why": "\"For all\" sets how he is in public against how he is at home."
+        },
+        {
+          "id": "gre-spot-verbal-tc-single-03",
+          "text": "The guide was ____ and patient, a kind man who answered every question.",
+          "answer": "same",
+          "why": "The blank joins patient and kind, and goes the same way."
+        },
+        {
+          "id": "gre-spot-verbal-tc-single-18",
+          "text": "The speech was ____ enough to bring the crowd to its feet.",
+          "answer": "cause",
+          "why": "What the blank says led the crowd to stand."
+        },
+        {
+          "id": "gre-spot-verbal-tc-single-17",
+          "text": "Since the pharmacy had shut for the night, the prescription proved ____.",
+          "answer": "cause",
+          "why": "\"Since\" gives the reason for what is in the blank."
+        },
+        {
+          "id": "gre-spot-verbal-tc-single-05",
+          "text": "He was a ____ eater: he tried every dish on the table, however strange.",
+          "answer": "same",
+          "why": "What follows the colon spells out the blank."
+        },
+        {
+          "id": "gre-spot-verbal-tc-single-01",
+          "text": "The soil is remarkably ____: it is dark, moist and full of life.",
+          "answer": "same",
+          "why": "The words after the colon say the blank again in other words."
+        },
+        {
+          "id": "gre-spot-verbal-tc-single-08",
+          "text": "The cabin looks ____, yet it has stood through forty winters.",
+          "answer": "contrast",
+          "why": "\"Yet\" sets its looks against how it has lasted."
+        },
+        {
+          "id": "gre-spot-verbal-tc-single-09",
+          "text": "Far from being ____, the new manager asked everyone for advice.",
+          "answer": "contrast",
+          "why": "\"Far from\" makes the blank the opposite of asking for advice."
+        },
+        {
+          "id": "gre-spot-verbal-tc-single-04",
+          "text": "The valley is a ____ place, silent for weeks at a time.",
+          "answer": "same",
+          "why": "\"Silent for weeks\" says the blank again."
+        },
+        {
+          "id": "gre-spot-verbal-tc-single-10",
+          "text": "The first film was ____, while the second dragged on without a single surprise.",
+          "answer": "contrast",
+          "why": "\"While\" sets one film against the other."
+        }
+      ]
+    },
+    {
+      "scope": "verbal.tc_multi",
+      "ask": "Do the two blanks point the same way?",
+      "options": [
+        {
+          "id": "same",
+          "name": "The same way"
+        },
+        {
+          "id": "opposite",
+          "name": "Opposite ways"
+        }
+      ],
+      "items": [
+        {
+          "id": "gre-spot-verbal-tc-multi-04",
+          "text": "Her first book won a prize for being so ____, and her second, no less ____, won one as well.",
+          "answer": "same",
+          "why": "Both books are praised."
+        },
+        {
+          "id": "gre-spot-verbal-tc-multi-05",
+          "text": "He was ____ as a boy, and age did not change him: at eighty he was as ____ as ever.",
+          "answer": "same",
+          "why": "\"Did not change him\" keeps both on one side."
+        },
+        {
+          "id": "gre-spot-verbal-tc-multi-10",
+          "text": "Once dismissed as ____, the painter is now praised as ____.",
+          "answer": "opposite",
+          "why": "\"Dismissed\" and \"praised\" are opposite judgments."
+        },
+        {
+          "id": "gre-spot-verbal-tc-multi-02",
+          "text": "The hotel's rooms are ____, and its food, sad to say, is ____ too.",
+          "answer": "same",
+          "why": "\"Too\" keeps both on one side."
+        },
+        {
+          "id": "gre-spot-verbal-tc-multi-15",
+          "text": "The test was meant to ____ the old theory; to everyone's surprise it did the reverse and ____ it.",
+          "answer": "opposite",
+          "why": "\"Did the reverse\" sets one against the other."
+        },
+        {
+          "id": "gre-spot-verbal-tc-multi-11",
+          "text": "The drug is ____ in small amounts and ____ in large ones: a spoonful heals and a cupful kills.",
+          "answer": "opposite",
+          "why": "Healing and killing are opposite effects."
+        },
+        {
+          "id": "gre-spot-verbal-tc-multi-12",
+          "text": "What looks ____ at first sight turns out, on a closer look, to be nothing of the kind: it is ____.",
+          "answer": "opposite",
+          "why": "\"Nothing of the kind\" says that the first look was wrong."
+        },
+        {
+          "id": "gre-spot-verbal-tc-multi-13",
+          "text": "He put on a ____ manner, but no friend was fooled: at heart he was ____.",
+          "answer": "opposite",
+          "why": "If no one was fooled, the manner hid its opposite."
+        },
+        {
+          "id": "gre-spot-verbal-tc-multi-14",
+          "text": "The critics, who hated the film, called it ____; the public, who loved it, called it ____.",
+          "answer": "opposite",
+          "why": "Critics hated it and the public loved it."
+        },
+        {
+          "id": "gre-spot-verbal-tc-multi-06",
+          "text": "Her manner is ____, and those who know her best say that her letters are ____ too.",
+          "answer": "same",
+          "why": "\"Too\" puts the letters beside her manner."
+        },
+        {
+          "id": "gre-spot-verbal-tc-multi-07",
+          "text": "Far from being ____ by the loss, the team was not even slightly ____ by it.",
+          "answer": "same",
+          "why": "Both blanks name a feeling that the team did not have."
+        },
+        {
+          "id": "gre-spot-verbal-tc-multi-16",
+          "text": "The first half of the match was as ____ as the second was ____, and fans who left early, bored, missed a thriller.",
+          "answer": "opposite",
+          "why": "One half bored the fans and the other was a thriller."
+        },
+        {
+          "id": "gre-spot-verbal-tc-multi-03",
+          "text": "The wine was so ____ that guests asked for more, and one called it the most ____ she had tasted.",
+          "answer": "same",
+          "why": "Asking for more and the last remark are both praise."
+        },
+        {
+          "id": "gre-spot-verbal-tc-multi-08",
+          "text": "The roof is ____, and the walls are in the same ____ state.",
+          "answer": "same",
+          "why": "\"The same\" joins the two."
+        },
+        {
+          "id": "gre-spot-verbal-tc-multi-01",
+          "text": "Critics found the play ____, and audiences, who left at the interval, agreed that it was ____.",
+          "answer": "same",
+          "why": "\"Agreed\" puts the audience on the critics' side."
+        },
+        {
+          "id": "gre-spot-verbal-tc-multi-09",
+          "text": "Guests love the hotel's ____ rooms, but its food is so ____ that most of them eat elsewhere.",
+          "answer": "opposite",
+          "why": "They love one and avoid the other."
+        }
+      ]
+    },
+    {
+      "scope": "verbal.se",
+      "ask": "In their usual senses, would these two words make a pair?",
+      "options": [
+        {
+          "id": "pair",
+          "name": "A pair: they mean nearly the same"
+        },
+        {
+          "id": "near",
+          "name": "Linked, but different in meaning"
+        },
+        {
+          "id": "opposite",
+          "name": "Opposites"
+        }
+      ],
+      "items": [
+        {
+          "id": "gre-spot-verbal-se-17",
+          "text": "timid, bold",
+          "answer": "opposite",
+          "why": "One lacks courage and the other shows it."
+        },
+        {
+          "id": "gre-spot-verbal-se-12",
+          "text": "angry, sad",
+          "answer": "near",
+          "why": "Both are unhappy feelings, but they are not the same feeling."
+        },
+        {
+          "id": "gre-spot-verbal-se-13",
+          "text": "hinder, help",
+          "answer": "opposite",
+          "why": "One gets in the way and the other makes things easier."
+        },
+        {
+          "id": "gre-spot-verbal-se-07",
+          "text": "wealthy, generous",
+          "answer": "near",
+          "why": "Both can describe someone with money, but one is about having and the other about giving."
+        },
+        {
+          "id": "gre-spot-verbal-se-16",
+          "text": "transparent, opaque",
+          "answer": "opposite",
+          "why": "You can see through one and not through the other."
+        },
+        {
+          "id": "gre-spot-verbal-se-15",
+          "text": "candid, evasive",
+          "answer": "opposite",
+          "why": "One tells you openly and the other avoids telling you."
+        },
+        {
+          "id": "gre-spot-verbal-se-11",
+          "text": "skeptical, hostile",
+          "answer": "near",
+          "why": "Both suit a critic, but one doubts and the other attacks."
+        },
+        {
+          "id": "gre-spot-verbal-se-04",
+          "text": "arduous, grueling",
+          "answer": "pair",
+          "why": "Both describe something very hard and tiring."
+        },
+        {
+          "id": "gre-spot-verbal-se-02",
+          "text": "stubborn, obstinate",
+          "answer": "pair",
+          "why": "Both describe someone who will not give way."
+        },
+        {
+          "id": "gre-spot-verbal-se-09",
+          "text": "exhausted, bored",
+          "answer": "near",
+          "why": "A long lecture can cause either, but being worn out is not lacking interest."
+        },
+        {
+          "id": "gre-spot-verbal-se-10",
+          "text": "famous, talented",
+          "answer": "near",
+          "why": "Both suit a star, but one is about being known and the other about skill."
+        },
+        {
+          "id": "gre-spot-verbal-se-01",
+          "text": "transient, ephemeral",
+          "answer": "pair",
+          "why": "Both say that something does not last long."
+        },
+        {
+          "id": "gre-spot-verbal-se-06",
+          "text": "frugal, thrifty",
+          "answer": "pair",
+          "why": "Both describe someone careful with money."
+        },
+        {
+          "id": "gre-spot-verbal-se-18",
+          "text": "verbose, terse",
+          "answer": "opposite",
+          "why": "One uses too many words and the other uses very few."
+        },
+        {
+          "id": "gre-spot-verbal-se-03",
+          "text": "laud, extol",
+          "answer": "pair",
+          "why": "Both mean praise highly."
+        },
+        {
+          "id": "gre-spot-verbal-se-05",
+          "text": "puzzling, baffling",
+          "answer": "pair",
+          "why": "Both describe something hard to understand."
+        },
+        {
+          "id": "gre-spot-verbal-se-08",
+          "text": "ancient, valuable",
+          "answer": "near",
+          "why": "Both suit things in a museum, but one is about age and the other about worth."
+        },
+        {
+          "id": "gre-spot-verbal-se-14",
+          "text": "lavish, meager",
+          "answer": "opposite",
+          "why": "One means far more than enough and the other means too little."
+        },
+        {
+          "id": "gre-spot-verbal-se-19",
+          "text": "disparage, belittle",
+          "answer": "pair",
+          "why": "Both mean to speak of someone or something as worth little."
+        },
+        {
+          "id": "gre-spot-verbal-se-20",
+          "text": "equivocal, ambiguous",
+          "answer": "pair",
+          "why": "Both describe something that can be taken in more than one way."
+        },
+        {
+          "id": "gre-spot-verbal-se-21",
+          "text": "prosaic, mundane",
+          "answer": "pair",
+          "why": "Both describe something ordinary and dull."
+        },
+        {
+          "id": "gre-spot-verbal-se-22",
+          "text": "pedantic, learned",
+          "answer": "near",
+          "why": "Both suit a scholar, but one fusses over small rules and the other only knows a lot."
+        },
+        {
+          "id": "gre-spot-verbal-se-23",
+          "text": "esoteric, obsolete",
+          "answer": "near",
+          "why": "Both suit something few people use, but one is hard to understand and the other is out of date."
+        },
+        {
+          "id": "gre-spot-verbal-se-24",
+          "text": "partisan, impartial",
+          "answer": "opposite",
+          "why": "One takes a side and the other takes none."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "scope": "quant.arithmetic",
+      "idea": "When a question gives percents, fractions or remainders but no amount, the answer is often the same for every amount that fits. So pick an easy one, and the question turns into simple sums. If it asks what must be true, or compares two quantities, one number is not enough: try a different kind too.",
+      "steps": [
+        "Say what is asked",
+        "Pick an easy number",
+        "Follow the changes",
+        "Answer what was asked"
+      ],
+      "alone": [
+        "gre-percent-chain-e6687add",
+        "gre-ratio-from-equation-048c2ade",
+        "gre-must-be-odd-ebdaf583",
+        "gre-powers-and-size-7d7e3e8f"
+      ],
+      "worked": {
+        "question": "gre-successive-percent-1779df57",
+        "steps": [
+          "The question wants the price now as a percent of the price before both changes. It gives no price, so you may choose one.",
+          "Let the first price be \\$100. Then the last price in dollars is also the percent you want.",
+          "Up 60 percent: $100 \\times 1.6 = 160$. Then down 30 percent, and that is 30 percent of 160, not of 100: $160 \\times 0.7$.",
+          "$160 \\times 0.7 = 112$, and 112 out of 100 is 112%. Adding and taking away, $60 - 30 = 30$, would have been wrong."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gre-remainder-of-a-multiple-f109791a",
+          "steps": [
+            {
+              "ask": "What does the question want?",
+              "options": [
+                "The value of $n$",
+                "The remainder when $4n + 5$ is divided by 9",
+                "The remainder when $4n$ is divided by 9"
+              ],
+              "answer": 1,
+              "say": "It wants the remainder of $4n + 5$. The value of $n$ is never given."
+            },
+            {
+              "ask": "Which easy number can stand for $n$?",
+              "options": [
+                "2",
+                "9",
+                "18"
+              ],
+              "answer": 0,
+              "say": "2 divided by 9 goes 0 times and leaves 2, so $n = 2$ is allowed. 9 and 18 leave 0."
+            },
+            {
+              "ask": "With $n = 2$, what is $4n + 5$?",
+              "options": [
+                "8",
+                "28",
+                "13"
+              ],
+              "answer": 2,
+              "say": "$4 \\times 2 + 5 = 13$."
+            },
+            {
+              "ask": "So what is the remainder when $4n + 5$ is divided by 9?",
+              "options": [
+                "13",
+                "4",
+                "5",
+                "2"
+              ],
+              "answer": 1,
+              "say": "9 goes into 13 once and leaves 4. The next $n$ that fits is 11, and it leaves 4 too: $4 \\times 11 + 5 = 49$. 13 is no remainder, because it is more than 9."
+            }
+          ]
+        },
+        {
+          "question": "gre-fraction-of-the-rest-68c26ae9",
+          "steps": [
+            {
+              "ask": "What does the question want?",
+              "options": [
+                "The fraction she spent in all",
+                "The fraction she spent on postage",
+                "The fraction that is left at the end"
+              ],
+              "answer": 2,
+              "say": "\"Remained\" means what is left after both costs."
+            },
+            {
+              "ask": "Which amount for the grant makes the sums easiest?",
+              "options": [
+                "\\$10",
+                "\\$15",
+                "\\$100"
+              ],
+              "answer": 1,
+              "say": "15 can be split into thirds and fifths. 10 and 100 do not split into thirds evenly."
+            },
+            {
+              "ask": "Take a grant of \\$15. After printing and then postage, how much is left?",
+              "options": [
+                "\\$6",
+                "\\$4",
+                "\\$11"
+              ],
+              "answer": 0,
+              "say": "Printing takes 5 and leaves 10. Postage takes $\\frac{2}{5}$ of that 10, which is 4, and leaves 6. \\$4 is the postage, not what is left."
+            },
+            {
+              "ask": "What fraction of the grant remained?",
+              "options": [
+                "$\\frac{3}{5}$",
+                "$\\frac{4}{15}$",
+                "$\\frac{2}{5}$"
+              ],
+              "answer": 2,
+              "say": "$\\frac{6}{15} = \\frac{2}{5}$. $\\frac{4}{15}$ is what she spent on postage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "quant.algebra",
+      "idea": "Look at what the question wants before you solve anything. Often you can get it straight from what is given, without finding every letter.",
+      "steps": [
+        "Name what is wanted",
+        "Link it to what is given",
+        "Work it out"
+      ],
+      "alone": [
+        "gre-perpendicular-through-ac1a2713",
+        "gre-flip-the-sign-cf6d2525",
+        "gre-qc-which-is-farther-88dbbeb2",
+        "gre-one-root-a-multiple-3118ab7c",
+        "gre-both-roots-598ce692"
+      ],
+      "worked": {
+        "question": "gre-add-the-equations-8b65c532",
+        "steps": [
+          "The question wants $x + y$. It does not ask for $x$ or $y$ alone.",
+          "One equation has 3 of $x$ and 8 of $y$. The other has 8 of $x$ and 3 of $y$. Add them and you get the same number of each: $11x + 11y = 20 + 35 = 55$.",
+          "Divide both sides by 11: $x + y = 5$. You never had to find $x$ or $y$."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gre-sum-and-product-e514aca1",
+          "steps": [
+            {
+              "ask": "What is wanted?",
+              "options": [
+                "$x$ and $y$",
+                "$(x - y)^2$",
+                "$x - y$"
+              ],
+              "answer": 1,
+              "say": "It wants the square. You need not know $x$ or $y$."
+            },
+            {
+              "ask": "How is $(x - y)^2$ linked to $x + y$ and $xy$?",
+              "options": [
+                "$(x - y)^2 = (x + y)^2 - 2xy$",
+                "$(x - y)^2 = (x + y)^2$",
+                "$(x - y)^2 = (x + y)^2 - 4xy$"
+              ],
+              "answer": 2,
+              "say": "One square has $+2xy$ in the middle and the other has $-2xy$. They differ by $4xy$."
+            },
+            {
+              "ask": "Put in $x + y = 12$ and $xy = 32$. What do you get?",
+              "options": [
+                "16",
+                "80",
+                "112"
+              ],
+              "answer": 0,
+              "say": "$144 - 4 \\times 32 = 144 - 128 = 16$. 80 takes away $2xy$ only."
+            }
+          ]
+        },
+        {
+          "question": "gre-new-symbol-bea25bf0",
+          "steps": [
+            {
+              "ask": "What is wanted?",
+              "options": [
+                "The value of $4 \\star k$",
+                "The value of $k$",
+                "What the star means in every math book"
+              ],
+              "answer": 1,
+              "say": "$4 \\star k$ is given as 36. $k$ is the unknown."
+            },
+            {
+              "ask": "Use the rule $x \\star y = x^2 - xy$. What does $4 \\star k = 36$ become?",
+              "options": [
+                "$16 - 4k = 36$",
+                "$k^2 - 4k = 36$",
+                "$4 - 4k = 36$"
+              ],
+              "answer": 0,
+              "say": "4 is the first number, so it goes in for $x$: $4^2 - 4k$."
+            },
+            {
+              "ask": "Solve it. What is $k$?",
+              "options": [
+                "5",
+                "$-13$",
+                "$-5$"
+              ],
+              "answer": 2,
+              "say": "Take 16 from both sides: $-4k = 20$. Divide by $-4$: $k = -5$. Check: $16 + 20 = 36$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "quant.geometry",
+      "idea": "Most geometry questions turn on one fact. Find the fact that links what you are given to what you want, put the numbers in, and check that you answer what was asked.",
+      "steps": [
+        "Pick the fact that fits",
+        "Put the numbers in",
+        "Answer what was asked"
+      ],
+      "alone": [
+        "gre-similar-areas-481854f0",
+        "gre-angle-and-side-12e501d7",
+        "gre-square-and-circle-9bd33e00",
+        "gre-resized-cylinder-d215c962",
+        "gre-qc-third-side-d5a9e6e6",
+        "gre-diagonal-and-perimeter-e0f4055a",
+        "gre-arc-to-area-f4675e0e"
+      ],
+      "worked": {
+        "question": "gre-sector-from-arc-1234d612",
+        "steps": [
+          "You are given an arc and want the area of its slice. The fact that links them: an arc and its slice are the same share of the circle.",
+          "The whole way round is $2\\pi \\times 12 = 24\\pi$. The arc is $2\\pi$, so the share is $\\frac{2\\pi}{24\\pi} = \\frac{1}{12}$. The whole area is $\\pi \\times 12^2 = 144\\pi$.",
+          "The question wants the area of the slice: $\\frac{1}{12} \\times 144\\pi = 12\\pi$. $144\\pi$ is among the choices too, but that is the whole circle."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gre-parallel-lines-1cee950f",
+          "steps": [
+            {
+              "ask": "The marked angles are between the parallel lines, on opposite sides of the line that crosses them. What is true of them?",
+              "options": [
+                "They add up to 180°",
+                "They are equal",
+                "They add up to 90°"
+              ],
+              "answer": 1,
+              "say": "Angles on opposite sides like this, in a Z shape, are equal. On the same side they would add up to 180°."
+            },
+            {
+              "ask": "Which equation does that give?",
+              "options": [
+                "$4x + 24 + 5x + 12 = 180$",
+                "$4x + 24 + 5x + 12 = 90$",
+                "$4x + 24 = 5x + 12$"
+              ],
+              "answer": 2,
+              "say": "Equal angles, so set the two expressions equal."
+            },
+            {
+              "ask": "What is $x$?",
+              "options": [
+                "12",
+                "72",
+                "36"
+              ],
+              "answer": 0,
+              "say": "Take $4x$ and 12 from both sides: $12 = x$. 72° is the size of each angle, not $x$."
+            }
+          ]
+        },
+        {
+          "question": "gre-possible-perimeter-c57fb23f",
+          "steps": [
+            {
+              "ask": "Two sides are known. Which fact limits the third?",
+              "options": [
+                "$a^2 + b^2 = c^2$, as in a right triangle",
+                "It lies between their difference and their sum",
+                "It is shorter than the longer of the two"
+              ],
+              "answer": 1,
+              "say": "Nothing says the triangle has a right angle, and the third side may be the longest. The rule about the difference and the sum holds for every triangle."
+            },
+            {
+              "ask": "What can the third side be?",
+              "options": [
+                "Any whole number from 12 to 18",
+                "Any whole number from 8 to 30",
+                "Any whole number from 9 to 29"
+              ],
+              "answer": 2,
+              "say": "$19 - 11 = 8$ and $19 + 11 = 30$. At 8 or 30 the sides would lie flat, so the ends are out."
+            },
+            {
+              "ask": "The perimeter is the third side plus 30. Which choices fit?",
+              "options": [
+                "39, 50 and 59",
+                "38, 39, 50, 59 and 60",
+                "30, 38 and 39"
+              ],
+              "answer": 0,
+              "say": "The perimeter is more than 38 and less than 60. So 39, 50 and 59 fit, and 38 and 60 do not."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "quant.data_analysis",
+      "idea": "These questions often ask for something that is awkward to count, and there is an easier thing beside it. Turn a mean into a total, or \"at least one\" into \"none\", and the rest is short.",
+      "steps": [
+        "Say what is asked",
+        "Turn it into something easier",
+        "Work it out"
+      ],
+      "alone": [
+        "gre-gap-between-lines-0994be79",
+        "gre-spread-of-a-list-2825688d",
+        "gre-which-group-is-bigger-7a638462",
+        "gre-normal-share-cfcd4be4",
+        "gre-pick-a-committee-a8c8491a",
+        "gre-two-the-same-d092541f"
+      ],
+      "worked": {
+        "question": "gre-one-value-removed-15cd7ef5",
+        "steps": [
+          "The question wants the weight of the package that was left out. The two means differ by 2 pounds, but that is only how much the mean went up. It is not the weight of the package.",
+          "Turn each mean into a total. All 8 packages: $8 \\times 33 = 264$ pounds. The 7 that remain: $7 \\times 35 = 245$ pounds.",
+          "The difference between the totals is the missing package: $264 - 245 = 19$ pounds. It makes sense: the mean went up, so the one left out was light."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gre-at-least-one-6e099dfc",
+          "steps": [
+            {
+              "ask": "Which results count as \"rain on at least one day\"?",
+              "options": [
+                "Rain on just one of the days",
+                "Rain on both days",
+                "Rain on one day or on both"
+              ],
+              "answer": 2,
+              "say": "\"At least one\" means one or more."
+            },
+            {
+              "ask": "Which chance can you take away from 1 to get the answer?",
+              "options": [
+                "The chance of no rain on either day",
+                "The chance of rain on Saturday plus the chance of rain on Sunday",
+                "The chance of rain on both days"
+              ],
+              "answer": 0,
+              "say": "Only one result is left out of \"at least one\", and that is a dry weekend. Adding the two chances counts rain on both days twice."
+            },
+            {
+              "ask": "The chance of a dry weekend is $\\frac{2}{5} \\times \\frac{3}{4} = \\frac{3}{10}$. What is the answer?",
+              "options": [
+                "$\\frac{3}{10}$",
+                "$\\frac{7}{10}$",
+                "$\\frac{17}{20}$"
+              ],
+              "answer": 1,
+              "say": "$1 - \\frac{3}{10} = \\frac{7}{10}$. $\\frac{17}{20}$ is the two chances added together."
+            }
+          ]
+        },
+        {
+          "question": "gre-biggest-percent-jump-418d26a2",
+          "steps": [
+            {
+              "ask": "What is asked?",
+              "options": [
+                "The year with the most books lent",
+                "The two years with the biggest rise in books",
+                "The two years with the biggest rise in percent"
+              ],
+              "answer": 2,
+              "say": "The biggest rise in books and the biggest rise in percent can be in different places."
+            },
+            {
+              "ask": "For each pair of years, what easy fraction gives that?",
+              "options": [
+                "The rise over the later bar",
+                "The rise over the earlier bar",
+                "The rise over the total of all the bars"
+              ],
+              "answer": 1,
+              "say": "Percent increase is the change divided by the old value."
+            },
+            {
+              "ask": "The bars are 20, 25, 50, 75, 85 and 90. Which rise is the greatest percent?",
+              "options": [
+                "25 to 50",
+                "50 to 75",
+                "75 to 85"
+              ],
+              "answer": 0,
+              "say": "25 to 50, from 2018 to 2019, is a rise of 100 percent. 50 to 75 is the same 25 thousand, but only 50 percent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "quant.word_problems",
+      "idea": "Turn the story into one line of math. Name the unknown, find what adds up or what is equal, and write that as an equation. The solving is then short.",
+      "steps": [
+        "Name the unknown",
+        "Find what adds up or is equal",
+        "Write the equation",
+        "Solve it"
+      ],
+      "alone": [
+        "gre-q3-equation-ages",
+        "gre-q4-eq-split",
+        "gre-mixed-sale-4f52d6b6",
+        "gre-qc-average-speed-61294d08",
+        "gre-qc-interest-016d0c3e",
+        "gre-slower-by-hours-ca58da22"
+      ],
+      "worked": {
+        "question": "gre-finish-the-job-together-de85124a",
+        "steps": [
+          "The question wants the time for both printers together. Call it $t$ hours.",
+          "The hours do not add up, but the shares of the job do. In one hour the first printer does $\\frac{1}{63}$ of the batch and the second does $\\frac{1}{18}$.",
+          "In one hour together they do $\\frac{1}{t}$ of it, so $\\frac{1}{t} = \\frac{1}{63} + \\frac{1}{18}$.",
+          "Use 126 below the line: $\\frac{2}{126} + \\frac{7}{126} = \\frac{9}{126} = \\frac{1}{14}$. So $t = 14$ hours. That is less than 18, as it must be, since the faster printer now has help."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gre-catching-up-cfab76b9",
+          "steps": [
+            {
+              "ask": "Call the unknown $t$. What is it?",
+              "options": [
+                "Hours after the motorcycle leaves",
+                "Hours after the van leaves",
+                "Miles from the depot"
+              ],
+              "answer": 0,
+              "say": "The question counts the hours from when the motorcycle leaves. The van has been driving for 1 hour more than that."
+            },
+            {
+              "ask": "What is equal at the moment the motorcycle catches up?",
+              "options": [
+                "The time each has been on the road",
+                "The distance each has gone",
+                "The speed of each"
+              ],
+              "answer": 1,
+              "say": "They left the same depot by the same road, and now they are side by side."
+            },
+            {
+              "ask": "Which equation says that?",
+              "options": [
+                "$50t = 60(t + 1)$",
+                "$50t + 1 = 60t$",
+                "$50(t + 1) = 60t$"
+              ],
+              "answer": 2,
+              "say": "The van drives at 50 for $t + 1$ hours and the motorcycle at 60 for $t$ hours."
+            },
+            {
+              "ask": "What is $t$?",
+              "options": [
+                "6",
+                "5",
+                "1"
+              ],
+              "answer": 1,
+              "say": "$50t + 50 = 60t$, so $50 = 10t$ and $t = 5$. Check: both have gone 300 miles. 6 is how long the van has been driving."
+            }
+          ]
+        },
+        {
+          "question": "gre-add-water-c2a83594",
+          "steps": [
+            {
+              "ask": "What should $w$ stand for?",
+              "options": [
+                "The ounces of water added",
+                "The ounces of sugar added",
+                "The ounces of solution at the end"
+              ],
+              "answer": 0,
+              "say": "The question asks how much water must be added."
+            },
+            {
+              "ask": "What stays the same when water goes in?",
+              "options": [
+                "The percent of sugar",
+                "The total number of ounces",
+                "The ounces of sugar"
+              ],
+              "answer": 2,
+              "say": "Only water is added, so the sugar stays at $0.30 \\times 30 = 9$ ounces."
+            },
+            {
+              "ask": "Which equation says that 9 ounces is 12 percent of the new total?",
+              "options": [
+                "$0.12 \\times 30 = 9 + w$",
+                "$0.12(30 + w) = 9$",
+                "$0.12w = 9$"
+              ],
+              "answer": 1,
+              "say": "The new total is $30 + w$. The 12 percent is of that, not of the first 30 ounces or of the water."
+            },
+            {
+              "ask": "What is $w$?",
+              "options": [
+                "75",
+                "21",
+                "45"
+              ],
+              "answer": 2,
+              "say": "$30 + w = 9 \\div 0.12 = 75$, so $w = 45$. 75 is the new total, not the water added."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "verbal.rc",
+      "idea": "Read the passage before the questions. The answer is in it, not in what you already know. For each question, find the lines it is about, say them in plain words, and only then read the choices.",
+      "steps": [
+        "Say what the question wants",
+        "Find the place in the text",
+        "Put it in your own words",
+        "Match the choices"
+      ],
+      "worked": {
+        "question": "gre-rc-canopy-gap-width",
+        "steps": [
+          "It wants what the wind explanation says about the width of the gap. The passage gives another explanation too, based on light, so keep the two apart.",
+          "The wind explanation is in the second and third sentences: swaying trees strike one another, the twigs at the edge break, \"and the gap is simply the width of the damage\".",
+          "In plain words: the gap is as wide as the strip of twigs that has broken off.",
+          "\"How much of the outer growth has been broken off\" says just that. The choice about light belongs to the other explanation. The choice about how strongly the wind blows sounds right, but the text ties the gap to the damage and says nothing about measuring the wind."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gre-rc-lime-sentence-lab",
+          "steps": [
+            {
+              "ask": "What does the question want?",
+              "options": [
+                "A sentence that says how two kinds of sample turned out in a test",
+                "A sentence that says what the lumps are made of",
+                "A sentence that gives the author's opinion of the study"
+              ],
+              "answer": 0,
+              "say": "\"Controlled comparison\" means two groups that differ in one thing. \"Outcome\" means what happened."
+            },
+            {
+              "ask": "Where in the passage would you look?",
+              "options": [
+                "At the start, where the walls are described",
+                "At the end, where the author says what the study does not show",
+                "In the middle, where samples are tested in a laboratory"
+              ],
+              "answer": 2,
+              "say": "A comparison under control needs a test, and the only one in the passage is there."
+            },
+            {
+              "ask": "In your own words, what should the sentence say?",
+              "options": [
+                "Lime can dissolve and then harden again",
+                "Two kinds of sample behaved differently",
+                "The Romans knew what they were doing"
+              ],
+              "answer": 1,
+              "say": "It must have both sides of the comparison and a result."
+            },
+            {
+              "ask": "Which sentence does that?",
+              "options": [
+                "\"When a crack opens in the concrete it tends to run through them, and water entering the crack dissolves some of the lime and carries it along, where it hardens and seals the gap.\"",
+                "\"Their chemistry indicates that they formed at high temperature…\"",
+                "\"In the laboratory, cracked samples made with quicklime healed within weeks, while samples made without it did not.\""
+              ],
+              "answer": 2,
+              "say": "It has two groups, one difference and a result. The others tell how the lumps work or how they formed."
+            }
+          ]
+        },
+        {
+          "question": "gre-rc-ballot-purpose",
+          "steps": [
+            {
+              "ask": "What does \"primary purpose\" ask for?",
+              "options": [
+                "The most surprising fact",
+                "What the whole passage is doing",
+                "What the last sentence says"
+              ],
+              "answer": 1,
+              "say": "The answer must cover the passage from start to end, not one part."
+            },
+            {
+              "ask": "Which sentence shows how the passage is built?",
+              "options": [
+                "\"The two accounts can be told apart, because they predict different things.\"",
+                "\"Turnout fell in the years that followed…\"",
+                "\"Between 1888 and 1896 nearly every American state adopted the secret ballot.\""
+              ],
+              "answer": 0,
+              "say": "It looks back at both accounts and ahead to the test between them. The others tell what happened, before the second account comes in."
+            },
+            {
+              "ask": "Say the whole passage in one line.",
+              "options": [
+                "The secret ballot failed to stop the buying of votes",
+                "The secret ballot was meant to keep some people from voting",
+                "Two accounts of the fall in turnout can be told apart by a test"
+              ],
+              "answer": 2,
+              "say": "The author does not settle on one account. The last sentence says that each seems right in some places."
+            },
+            {
+              "ask": "Which choice matches that?",
+              "options": [
+                "Show that a reform did not achieve what its supporters had promised",
+                "Set out two explanations of a change and a way of deciding between them",
+                "Argue that one explanation should be given up in favor of another"
+              ],
+              "answer": 1,
+              "say": "Two explanations and a way to decide. Nothing is given up, and the author does not say that the reform failed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "verbal.tc_single",
+      "idea": "The sentence tells you what the blank must mean. Find the clue, see whether the blank goes with it or against it, and choose your own word before you read the choices. Then read the sentence with that choice in it.",
+      "steps": [
+        "Find the clue",
+        "Name the direction",
+        "Put in your own word",
+        "Match the choices"
+      ],
+      "worked": {
+        "question": "gre-tc2-mill-stream",
+        "steps": [
+          "The blank is what the owner hoped the stream's flow would become. The clue is what the wheel does now: it \"stands idle in August and races in April\".",
+          "\"Had hoped … but\" turns the sentence. The hope is the opposite of what happened.",
+          "What happened is a flow that changes a lot with the time of year. The opposite is a flow that stays the same. A plain word for the blank is \"steady\".",
+          "\"Constant\" means steady. \"Seasonal\" is what the flow is now, not what the owner hoped for. \"Torrential\" means strong and fast, not steady."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gre-tc2-skipped-rings",
+          "steps": [
+            {
+              "ask": "Which words tell you what the blank must do?",
+              "options": [
+                "\"a single tree may skip a ring\"",
+                "\"in a drought year\", when growth is slow",
+                "\"careful researcher\""
+              ],
+              "answer": 0,
+              "say": "One tree can give a wrong count. That is why many samples are needed."
+            },
+            {
+              "ask": "How is the blank linked to that clue?",
+              "options": [
+                "It goes against it: \"although\"",
+                "It only repeats it",
+                "It follows from it: \"because\""
+              ],
+              "answer": 2,
+              "say": "Because one tree can mislead, agreement among many is needed for something."
+            },
+            {
+              "ask": "What plain word fits: agreement among many is needed to ____ the count?",
+              "options": [
+                "speed up",
+                "confirm",
+                "change"
+              ],
+              "answer": 1,
+              "say": "If one count may be wrong, others that agree back it up."
+            },
+            {
+              "ask": "Which choice means that?",
+              "options": [
+                "Accelerate",
+                "Falsify",
+                "Corroborate"
+              ],
+              "answer": 2,
+              "say": "To corroborate is to back up with more evidence. To accelerate is to speed up. To falsify is to show that something is wrong or to fake it."
+            }
+          ]
+        },
+        {
+          "question": "gre-tc-rivets",
+          "steps": [
+            {
+              "ask": "What is the clue?",
+              "options": [
+                "\"The bridge had been inspected\"",
+                "\"The engineers\"",
+                "\"the state of every rivet\""
+              ],
+              "answer": 2,
+              "say": "They could describe every single rivet. This tells you what kind of inspection it was."
+            },
+            {
+              "ask": "How is the blank linked to the clue?",
+              "options": [
+                "The blank leads to it: \"so … that\"",
+                "The blank goes against it: \"but\"",
+                "There is no link"
+              ],
+              "answer": 0,
+              "say": "\"So … that\" makes the clue a result of the way the bridge was inspected."
+            },
+            {
+              "ask": "What plain word fits the blank?",
+              "options": [
+                "quickly",
+                "thoroughly",
+                "secretly"
+              ],
+              "answer": 1,
+              "say": "To know every single rivet, you must look at everything with care."
+            },
+            {
+              "ask": "Which choice means that?",
+              "options": [
+                "Perfunctorily",
+                "Exhaustively",
+                "Sporadically",
+                "Furtively"
+              ],
+              "answer": 1,
+              "say": "Exhaustively means leaving nothing out. Perfunctorily means with little care, and sporadically means now and then."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "verbal.tc_multi",
+      "idea": "You need not go in order. Read the whole text, fill the blank with the clearest clue first, and let it guide the others. Then read it all back: every blank must be right to get the point.",
+      "steps": [
+        "Read to the end",
+        "Fill the clearest blank",
+        "Use it for the rest"
+      ],
+      "worked": {
+        "question": "gre-tc-shelf-instructions",
+        "steps": [
+          "Read past both blanks. People \"who had never held a screwdriver assembled the shelf\". So beginners managed it, and \"so … that\" makes this a result of the instructions.",
+          "The first blank has the clearest clue: instructions that beginners can follow are clear. \"Lucid\" means clear. \"Garbled\" means mixed up, and \"terse\" means short, which is not the same as clear.",
+          "With clear instructions, they assembled the shelf without trouble. \"Mishap\" means a small accident, so \"without mishap\" fits. \"Without success\" would go against \"assembled the shelf\"."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gre-tc-sleep-drug",
+          "steps": [
+            {
+              "ask": "Read to the end. How is the text built?",
+              "options": [
+                "It sets the third week against the first night",
+                "It gives two reasons why the drug fails",
+                "It compares two drugs"
+              ],
+              "answer": 0,
+              "say": "\"Yet\" stands between them, so the third week is not like the first night."
+            },
+            {
+              "ask": "Which blank has the clearest clue, and what fits it?",
+              "options": [
+                "The first: \"cumulative\", since the effect builds up",
+                "The first: \"negligible\", since the effect is small",
+                "The first: \"immediate\", since it works the first night"
+              ],
+              "answer": 2,
+              "say": "\"On the very first night\" explains the first blank. It tells you when the effect starts, not how big it is."
+            },
+            {
+              "ask": "The effect is \"immediate but not lasting\". What has the benefit all but done by the third week?",
+              "options": [
+                "Compounded",
+                "Dissipated",
+                "Materialized"
+              ],
+              "answer": 1,
+              "say": "Not lasting means that it goes away, and dissipated means faded away. The other two mean that it grew or that it appeared."
+            }
+          ]
+        },
+        {
+          "question": "gre-tc-island-bakery",
+          "steps": [
+            {
+              "ask": "Read to the end. What happened to the café?",
+              "options": [
+                "It closed soon after the bakery did",
+                "It moved to another island",
+                "It stayed open and sold loaves as well"
+              ],
+              "answer": 2,
+              "say": "It \"has done the opposite\" of what people predicted."
+            },
+            {
+              "ask": "The bakery closed. What did residents predict that the café would soon do?",
+              "options": [
+                "Expand",
+                "Follow suit",
+                "Retaliate"
+              ],
+              "answer": 1,
+              "say": "It bought all its bread there, so people thought that it would close too. To follow suit is to do the same. Expand is what really happened."
+            },
+            {
+              "ask": "The loss that seemed certain to ____ the café has turned out to be ____. What fits?",
+              "options": [
+                "cripple … a boon",
+                "enrich … a burden",
+                "cripple … a burden"
+              ],
+              "answer": 0,
+              "say": "People expected harm, and the result was good. To cripple is to do great harm, and a boon is a help. \"Seemed certain\" and \"turned out to be\" set what people feared against what happened."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "verbal.se",
+      "idea": "You need two words that both fit and that give the sentence the same meaning. They need not be exact synonyms. Sorting the choices into pairs stops you from choosing one good word that has no partner.",
+      "steps": [
+        "Find the clue",
+        "Put in your own word",
+        "Sort the choices into pairs",
+        "Keep the pair that fits"
+      ],
+      "worked": {
+        "question": "gre-se-lost-city",
+        "steps": [
+          "The blank describes the evidence, and the colon says that the rest explains it: one line in a letter, a map with errors, and a bowl \"that could have come from anywhere\".",
+          "Each piece is poor evidence. A plain word for the blank is \"weak\".",
+          "There are two pairs. \"Flimsy\" and \"tenuous\" both mean weak. \"Ample\" and \"copious\" are both used for plenty of something. \"Fraudulent\" and \"conclusive\" have no partner.",
+          "\"Weak\" matches flimsy and tenuous. Ample and copious make a pair, but they say that there is a lot of evidence, and the clue lists only three poor pieces. Fraudulent means faked, and nothing says that anyone faked the evidence."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gre-se-otter-rafts",
+          "steps": [
+            {
+              "ask": "What is the clue?",
+              "options": [
+                "\"along this coast\"",
+                "Rafts \"a mile long\"",
+                "\"sailors wrote\" of the otters"
+              ],
+              "answer": 1,
+              "say": "A raft of them a mile long shows that there were a great many."
+            },
+            {
+              "ask": "What plain word fits the blank?",
+              "options": [
+                "common",
+                "rare",
+                "gentle"
+              ],
+              "answer": 0,
+              "say": "There were very many of them once. By 1900 they were rare, but the blank is about the time before."
+            },
+            {
+              "ask": "Which list puts together the words that are close in meaning?",
+              "options": [
+                "elusive and plentiful, tame and furtive",
+                "docile and abundant, elusive and tame",
+                "plentiful and abundant, docile and tame"
+              ],
+              "answer": 2,
+              "say": "Plentiful and abundant both mean in great numbers. Docile and tame both suit a gentle animal. That leaves elusive and furtive, which both suit an animal that keeps out of sight."
+            },
+            {
+              "ask": "Which pair fits \"so ____ that sailors wrote of floating rafts of them a mile long\"?",
+              "options": [
+                "Docile and tame",
+                "Plentiful and abundant",
+                "Elusive and furtive"
+              ],
+              "answer": 1,
+              "say": "Only great numbers explain rafts a mile long. How shy or how gentle the otters were does not."
+            }
+          ]
+        },
+        {
+          "question": "gre-se2-closed-schools",
+          "steps": [
+            {
+              "ask": "What is the clue?",
+              "options": [
+                "The schools closed before any snow fell",
+                "The snow had already begun when they closed",
+                "The storm was over"
+              ],
+              "answer": 0,
+              "say": "They closed \"before the first flake fell\", so people were worried by what was coming."
+            },
+            {
+              "ask": "What plain word fits the blank?",
+              "options": [
+                "short",
+                "pretty",
+                "strong"
+              ],
+              "answer": 2,
+              "say": "\"Because\" makes the blank the reason for closing. Schools close early for a strong storm."
+            },
+            {
+              "ask": "Which two pairs are among the choices?",
+              "options": [
+                "severe and fierce, short-lived and brief",
+                "severe and distant, scenic and brief",
+                "scenic and fierce, short-lived and distant"
+              ],
+              "answer": 0,
+              "say": "Severe and fierce both mean very strong. Short-lived and brief both mean not lasting long. Scenic and distant have no partner."
+            },
+            {
+              "ask": "Which pair fits?",
+              "options": [
+                "Short-lived and brief",
+                "Severe and fierce",
+                "Scenic and distant"
+              ],
+              "answer": 1,
+              "say": "A severe or fierce storm is a reason to close. \"Brief\" says only how long it would last."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

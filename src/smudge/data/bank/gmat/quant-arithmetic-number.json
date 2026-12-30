@@ -1,0 +1,2023 @@
+{
+ "format": 1,
+ "pack": "gmat-quant-arithmetic-number",
+ "exam": "gmat",
+ "title": "Arithmetic & Number Properties",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "digits",
+   "skills": [
+    "write a number by its digits"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The sum of the digits of a two-digit number is 9. When the digits are reversed, the new number is 27 less than the original number. What is the original number?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Reversing a two-digit number changes it by 9 times the difference of the digits, so the digits differ by 3.",
+    "trap": "Check which number is the larger one. The original is.",
+    "full": "With digits $t$ and $u$, $(10t + u) - (10u + t) = 9(t - u) = 27$, so $t - u = 3$. With $t + u = 9$, $t = 6$ and $u = 3$. The number is 63.",
+    "per_choice": {
+     "B": "The digits add to 9, but reversing changes the number by 9.",
+     "C": "The digits add to 9, but reversing changes the number by 9.",
+     "D": "The reversed number, not the original.",
+     "E": "The digits add to 9, but reversing changes the number by 45."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for the digits, then checked every two-digit number."
+   },
+   "family": "t:gmat-digits-reversed",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "63"
+    },
+    {
+     "id": "B",
+     "text": "54"
+    },
+    {
+     "id": "C",
+     "text": "45"
+    },
+    {
+     "id": "D",
+     "text": "36"
+    },
+    {
+     "id": "E",
+     "text": "27"
+    }
+   ],
+   "id": "gmat-digits-reversed-fd268a2e"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "digits",
+   "skills": [
+    "write a number by its digits"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The sum of the digits of a two-digit number is 7. When the digits are reversed, the new number is 45 less than the original number. What is the original number?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Reversing a two-digit number changes it by 9 times the difference of the digits, so the digits differ by 5.",
+    "trap": "Check which number is the larger one. The original is.",
+    "full": "With digits $t$ and $u$, $(10t + u) - (10u + t) = 9(t - u) = 45$, so $t - u = 5$. With $t + u = 7$, $t = 6$ and $u = 1$. The number is 61.",
+    "per_choice": {
+     "A": "The digits add to 7, but reversing changes the number by 63.",
+     "C": "The difference itself.",
+     "D": "The digits add to 7, but reversing changes the number by 9.",
+     "E": "The digits add to 7, but reversing changes the number by 27."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for the digits, then checked every two-digit number."
+   },
+   "family": "t:gmat-digits-reversed",
+   "variant": "9",
+   "choices": [
+    {
+     "id": "A",
+     "text": "70"
+    },
+    {
+     "id": "B",
+     "text": "61"
+    },
+    {
+     "id": "C",
+     "text": "45"
+    },
+    {
+     "id": "D",
+     "text": "34"
+    },
+    {
+     "id": "E",
+     "text": "25"
+    }
+   ],
+   "id": "gmat-digits-reversed-981f13e4"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "digits",
+   "skills": [
+    "write a number by its digits"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The sum of the digits of a two-digit number is 8. When the digits are reversed, the new number is 54 less than the original number. What is the original number?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Reversing a two-digit number changes it by 9 times the difference of the digits, so the digits differ by 6.",
+    "trap": "Check which number is the larger one. The original is.",
+    "full": "With digits $t$ and $u$, $(10t + u) - (10u + t) = 9(t - u) = 54$, so $t - u = 6$. With $t + u = 8$, $t = 7$ and $u = 1$. The number is 71.",
+    "per_choice": {
+     "A": "The reversed number, not the original.",
+     "B": "The digits add to 8, but reversing changes the number by 36.",
+     "C": "The digits add to 8, but reversing changes the number by 0.",
+     "E": "The digits add to 8, but reversing changes the number by 72."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved for the digits, then checked every two-digit number."
+   },
+   "family": "t:gmat-digits-reversed",
+   "variant": "11",
+   "choices": [
+    {
+     "id": "A",
+     "text": "17"
+    },
+    {
+     "id": "B",
+     "text": "26"
+    },
+    {
+     "id": "C",
+     "text": "44"
+    },
+    {
+     "id": "D",
+     "text": "71"
+    },
+    {
+     "id": "E",
+     "text": "80"
+    }
+   ],
+   "id": "gmat-digits-reversed-221cb516"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "divisibility",
+   "skills": [
+    "meet two remainder conditions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "When the tiles in a storeroom are put in stacks of 5, four are left over. When they are put in stacks of 9, three are left over. What is the least number of tiles that could be in the storeroom?",
+   "key": "C",
+   "explanation": {
+    "key_step": "List the numbers that leave 3 when divided by 9, and stop at the first that leaves 4 when divided by 5.",
+    "trap": "Work with the larger divisor. The list is shorter.",
+    "full": "Numbers that leave 3 over in stacks of 9: 3, 12, 21, 30, 39. The first that leaves 4 when divided by 5 is 39, since 39 = 5 × 7 + 4.",
+    "per_choice": {
+     "A": "Leaves 3 over in stacks of 9, but 1 over in stacks of 5.",
+     "B": "Leaves 4 over in stacks of 5, but 2 over in stacks of 9.",
+     "D": "Leaves 4 over in stacks of 5, but 8 over in stacks of 9.",
+     "E": "Fits both conditions, but it is not the least."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Listed one condition until the other held, then checked every number up to 45."
+   },
+   "family": "t:gmat-two-remainders",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "21"
+    },
+    {
+     "id": "B",
+     "text": "29"
+    },
+    {
+     "id": "C",
+     "text": "39"
+    },
+    {
+     "id": "D",
+     "text": "44"
+    },
+    {
+     "id": "E",
+     "text": "84"
+    }
+   ],
+   "id": "gmat-two-remainders-41e7eb29"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "divisibility",
+   "skills": [
+    "meet two remainder conditions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "When the tiles in a storeroom are put in stacks of 8, seven are left over. When they are put in stacks of 9, two are left over. What is the least number of tiles that could be in the storeroom?",
+   "key": "E",
+   "explanation": {
+    "key_step": "List the numbers that leave 2 when divided by 9, and stop at the first that leaves 7 when divided by 8.",
+    "trap": "Work with the larger divisor. The list is shorter.",
+    "full": "Numbers that leave 2 over in stacks of 9: 2, 11, 20, 29, 38, 47. The first that leaves 7 when divided by 8 is 47, since 47 = 8 × 5 + 7.",
+    "per_choice": {
+     "A": "Leaves 2 over in stacks of 9, but 3 over in stacks of 8.",
+     "B": "Leaves 7 over in stacks of 8, but 6 over in stacks of 9.",
+     "C": "Leaves 2 over in stacks of 9, but 4 over in stacks of 8.",
+     "D": "Leaves 2 over in stacks of 9, but 6 over in stacks of 8."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Listed one condition until the other held, then checked every number up to 72."
+   },
+   "family": "t:gmat-two-remainders",
+   "variant": "16",
+   "choices": [
+    {
+     "id": "A",
+     "text": "11"
+    },
+    {
+     "id": "B",
+     "text": "15"
+    },
+    {
+     "id": "C",
+     "text": "20"
+    },
+    {
+     "id": "D",
+     "text": "38"
+    },
+    {
+     "id": "E",
+     "text": "47"
+    }
+   ],
+   "id": "gmat-two-remainders-6102f514"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "divisibility",
+   "skills": [
+    "meet two remainder conditions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "When the tiles in a storeroom are put in stacks of 7, four are left over. When they are put in stacks of 8, six are left over. What is the least number of tiles that could be in the storeroom?",
+   "key": "C",
+   "explanation": {
+    "key_step": "List the numbers that leave 6 when divided by 8, and stop at the first that leaves 4 when divided by 7.",
+    "trap": "Work with the larger divisor. The list is shorter.",
+    "full": "Numbers that leave 6 over in stacks of 8: 6, 14, 22, 30, 38, 46. The first that leaves 4 when divided by 7 is 46, since 46 = 7 × 6 + 4.",
+    "per_choice": {
+     "A": "Leaves 6 over in stacks of 8, but 2 over in stacks of 7.",
+     "B": "Leaves 4 over in stacks of 7, but 0 over in stacks of 8.",
+     "D": "Leaves 4 over in stacks of 7, but 5 over in stacks of 8.",
+     "E": "Leaves 6 over in stacks of 8, but 5 over in stacks of 7."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Listed one condition until the other held, then checked every number up to 56."
+   },
+   "family": "t:gmat-two-remainders",
+   "variant": "17",
+   "choices": [
+    {
+     "id": "A",
+     "text": "30"
+    },
+    {
+     "id": "B",
+     "text": "32"
+    },
+    {
+     "id": "C",
+     "text": "46"
+    },
+    {
+     "id": "D",
+     "text": "53"
+    },
+    {
+     "id": "E",
+     "text": "54"
+    }
+   ],
+   "id": "gmat-two-remainders-c6ad49a3"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "divisibility",
+   "skills": [
+    "count divisors from prime factors"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many even positive divisors does 720 have?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Factor: $720 = 2^4 \\times 3^2 \\times 5$.",
+    "trap": "An exponent of $k$ gives $k + 1$ choices, because the power can be zero.",
+    "full": "$2^4 \\times 3^2 \\times 5$. An even divisor needs at least one 2, so there are 4 choices for the 2s: 4 × 3 × 2 = 24.",
+    "per_choice": {
+     "A": "Adds where it should multiply.",
+     "C": "Counts one too many.",
+     "D": "Counts two too many.",
+     "E": "Leaves out one divisor."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the exponents, then checked every number up to the one given."
+   },
+   "family": "t:gmat-odd-divisors",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10"
+    },
+    {
+     "id": "B",
+     "text": "24"
+    },
+    {
+     "id": "C",
+     "text": "25"
+    },
+    {
+     "id": "D",
+     "text": "26"
+    },
+    {
+     "id": "E",
+     "text": "29"
+    }
+   ],
+   "id": "gmat-odd-divisors-db463c0f"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "divisibility",
+   "skills": [
+    "count divisors from prime factors"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many even positive divisors does 150 have?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Factor: $150 = 2 \\times 3 \\times 5^2$.",
+    "trap": "An exponent of $k$ gives $k + 1$ choices, because the power can be zero.",
+    "full": "$2 \\times 3 \\times 5^2$. An even divisor needs at least one 2, so there are 1 choices for the 2s: 1 × 2 × 3 = 6.",
+    "per_choice": {
+     "A": "Counts every divisor.",
+     "B": "Leaves out one divisor.",
+     "C": "Leaves out 1 and the number itself.",
+     "D": "Counts two too many."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the exponents, then checked every number up to the one given."
+   },
+   "family": "t:gmat-odd-divisors",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12"
+    },
+    {
+     "id": "B",
+     "text": "11"
+    },
+    {
+     "id": "C",
+     "text": "10"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    },
+    {
+     "id": "E",
+     "text": "6"
+    }
+   ],
+   "id": "gmat-odd-divisors-1d81f4cf"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "divisibility",
+   "skills": [
+    "count divisors from prime factors"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many odd positive divisors does 5,808 have?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Factor: $5{,}808 = 2^4 \\times 3 \\times 11^2$.",
+    "trap": "An exponent of $k$ gives $k + 1$ choices, because the power can be zero.",
+    "full": "$2^4 \\times 3 \\times 11^2$. An odd divisor uses no 2s, so choose only the powers of 3 and 11: 2 × 3 = 6.",
+    "per_choice": {
+     "A": "Counts every divisor.",
+     "B": "Leaves out 1 and the number itself.",
+     "C": "Counts the even divisors.",
+     "E": "Multiplies the exponents without adding 1."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the exponents, then checked every number up to the one given."
+   },
+   "family": "t:gmat-odd-divisors",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "30"
+    },
+    {
+     "id": "B",
+     "text": "28"
+    },
+    {
+     "id": "C",
+     "text": "24"
+    },
+    {
+     "id": "D",
+     "text": "6"
+    },
+    {
+     "id": "E",
+     "text": "2"
+    }
+   ],
+   "id": "gmat-odd-divisors-3107a888"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.word_rates",
+   "subtype": "percents",
+   "skills": [
+    "chain two percent statements"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Marta's rent is 25 percent of Ivan's rent, and Ivan's rent is 20 percent greater than Lucy's rent. Marta's rent is what percent of Lucy's rent?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Multiply: $0.25 \\times 1.2$.",
+    "trap": "20 percent greater means 120 percent of the amount, not 20 percent.",
+    "full": "Let Lucy's rent be 100. Then Ivan's rent is 120, and 25 percent of that is 30.",
+    "per_choice": {
+     "B": "Close, but no right step leads to it.",
+     "C": "Close, but no right step leads to it.",
+     "D": "Adds the percents.",
+     "E": "Gives Ivan's rent as a percent of Lucy's rent."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the factors, then checked with an amount of 1,000."
+   },
+   "family": "t:gmat-percent-of-a-percent",
+   "variant": "19",
+   "choices": [
+    {
+     "id": "A",
+     "text": "30%"
+    },
+    {
+     "id": "B",
+     "text": "35%"
+    },
+    {
+     "id": "C",
+     "text": "40%"
+    },
+    {
+     "id": "D",
+     "text": "45%"
+    },
+    {
+     "id": "E",
+     "text": "120%"
+    }
+   ],
+   "id": "gmat-percent-of-a-percent-56cdd9c2"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.word_rates",
+   "subtype": "percents",
+   "skills": [
+    "chain two percent statements"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Marta's rent is 80 percent of Ivan's rent, and Ivan's rent is 10 percent greater than Lucy's rent. Marta's rent is what percent of Lucy's rent?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Multiply: $0.8 \\times 1.1$.",
+    "trap": "10 percent greater means 110 percent of the amount, not 10 percent.",
+    "full": "Let Lucy's rent be 100. Then Ivan's rent is 110, and 80 percent of that is 88.",
+    "per_choice": {
+     "B": "Adds the percents.",
+     "C": "Close, but no right step leads to it.",
+     "D": "Close, but no right step leads to it.",
+     "E": "Gives Ivan's rent as a percent of Lucy's rent."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the factors, then checked with an amount of 1,000."
+   },
+   "family": "t:gmat-percent-of-a-percent",
+   "variant": "20",
+   "choices": [
+    {
+     "id": "A",
+     "text": "88%"
+    },
+    {
+     "id": "B",
+     "text": "90%"
+    },
+    {
+     "id": "C",
+     "text": "93%"
+    },
+    {
+     "id": "D",
+     "text": "98%"
+    },
+    {
+     "id": "E",
+     "text": "110%"
+    }
+   ],
+   "id": "gmat-percent-of-a-percent-4e069ac7"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.word_rates",
+   "subtype": "percents",
+   "skills": [
+    "chain two percent statements"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The March budget is 90 percent of the February budget, and the February budget is 40 percent greater than the January budget. The March budget is what percent of the January budget?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Multiply: $0.9 \\times 1.4$.",
+    "trap": "40 percent greater means 140 percent of the amount, not 40 percent.",
+    "full": "Let the January budget be 100. Then the February budget is 140, and 90 percent of that is 126.",
+    "per_choice": {
+     "A": "Subtracts from 100.",
+     "B": "Multiplies the two percents and drops the 100.",
+     "C": "Subtracts the percents.",
+     "D": "Compares with the February budget instead."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the factors, then checked with an amount of 1,000."
+   },
+   "family": "t:gmat-percent-of-a-percent",
+   "variant": "21",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10%"
+    },
+    {
+     "id": "B",
+     "text": "36%"
+    },
+    {
+     "id": "C",
+     "text": "50%"
+    },
+    {
+     "id": "D",
+     "text": "90%"
+    },
+    {
+     "id": "E",
+     "text": "126%"
+    }
+   ],
+   "id": "gmat-percent-of-a-percent-5279542b"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "number_properties",
+   "skills": [
+    "consecutive numbers around their average"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The sum of six consecutive even integers is 318. What is the least of these integers?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The average is 318 ÷ 6 = 53, and the numbers sit evenly around it.",
+    "trap": "The least number is 2.5 steps from the average, not 6. Each step is 2.",
+    "full": "From the average, 53, go down 2.5 steps of 2: 53 − 5 = 48. The list runs from 48 to 58.",
+    "per_choice": {
+     "A": "Counts from the middle as if it were the end.",
+     "B": "Two steps too far.",
+     "D": "One step short.",
+     "E": "The greatest of them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the average, then checked by trying each starting number."
+   },
+   "family": "t:gmat-consecutive-sum",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "41"
+    },
+    {
+     "id": "B",
+     "text": "44"
+    },
+    {
+     "id": "C",
+     "text": "48"
+    },
+    {
+     "id": "D",
+     "text": "50"
+    },
+    {
+     "id": "E",
+     "text": "58"
+    }
+   ],
+   "id": "gmat-consecutive-sum-27c9fdd4"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "number_properties",
+   "skills": [
+    "consecutive numbers around their average"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The sum of seven consecutive odd integers is 259. What is the greatest of these integers?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The average is 259 ÷ 7 = 37, and the numbers sit evenly around it.",
+    "trap": "The greatest number is 3 steps from the average, not 7. Each step is 2.",
+    "full": "From the average, 37, go up 3 steps of 2: 37 + 6 = 43. The list runs from 31 to 43.",
+    "per_choice": {
+     "A": "One step short.",
+     "C": "One step too far.",
+     "D": "Two steps too far.",
+     "E": "Counts from the middle as if it were the end."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the average, then checked by trying each starting number."
+   },
+   "family": "t:gmat-consecutive-sum",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "41"
+    },
+    {
+     "id": "B",
+     "text": "43"
+    },
+    {
+     "id": "C",
+     "text": "45"
+    },
+    {
+     "id": "D",
+     "text": "47"
+    },
+    {
+     "id": "E",
+     "text": "51"
+    }
+   ],
+   "id": "gmat-consecutive-sum-a7ca3a4e"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "number_properties",
+   "skills": [
+    "consecutive numbers around their average"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The sum of ten consecutive integers is 485. What is the greatest of these integers?",
+   "key": "D",
+   "explanation": {
+    "key_step": "The average is 485 ÷ 10 = 48.5, and the numbers sit evenly around it.",
+    "trap": "The greatest number is 4.5 steps from the average, not 10.",
+    "full": "From the average, 48.5, go up 4.5 steps of 1: 48.5 + 4.5 = 53. The list runs from 44 to 53.",
+    "per_choice": {
+     "A": "The least of them.",
+     "B": "Two steps short.",
+     "C": "One step short.",
+     "E": "Two steps too far."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Used the average, then checked by trying each starting number."
+   },
+   "family": "t:gmat-consecutive-sum",
+   "variant": "3",
+   "choices": [
+    {
+     "id": "A",
+     "text": "44"
+    },
+    {
+     "id": "B",
+     "text": "51"
+    },
+    {
+     "id": "C",
+     "text": "52"
+    },
+    {
+     "id": "D",
+     "text": "53"
+    },
+    {
+     "id": "E",
+     "text": "55"
+    }
+   ],
+   "id": "gmat-consecutive-sum-48287b0d"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "exponents",
+   "skills": [
+    "factor out the smallest power"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$\\frac{2^{13} + 2^{10}}{2^{12} - 2^{10}} =$",
+   "key": "E",
+   "explanation": {
+    "key_step": "Every term has a factor of $2^{10}$. Take it out of the top and the bottom.",
+    "trap": "You cannot cancel single terms of a sum. Factor first, then cancel.",
+    "full": "Top: $2^{10}(2^{3} + 1) = 2^{10} \\times 9$. Bottom: $2^{10}(2^{2} - 1) = 2^{10} \\times 3$. The powers cancel and leave $3$.",
+    "per_choice": {
+     "A": "Divides the exponents.",
+     "B": "Mixes up the plus and the minus.",
+     "C": "Cancels the matching terms, which is not allowed inside a sum.",
+     "D": "Mixes up the plus and the minus."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored, then checked by computing the full numbers."
+   },
+   "family": "t:gmat-factor-the-powers",
+   "variant": "2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{3}{2}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{9}{5}$"
+    },
+    {
+     "id": "C",
+     "text": "2"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{7}{3}$"
+    },
+    {
+     "id": "E",
+     "text": "3"
+    }
+   ],
+   "id": "gmat-factor-the-powers-f516225b"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "exponents",
+   "skills": [
+    "factor out the smallest power"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$\\frac{3^{31} - 3^{28}}{3^{29} + 3^{28}} =$",
+   "key": "C",
+   "explanation": {
+    "key_step": "Every term has a factor of $3^{28}$. Take it out of the top and the bottom.",
+    "trap": "You cannot cancel single terms of a sum. Factor first, then cancel.",
+    "full": "Top: $3^{28}(3^{3} - 1) = 3^{28} \\times 26$. Bottom: $3^{28}(3 + 1) = 3^{28} \\times 4$. The powers cancel and leave $\\frac{13}{2}$.",
+    "per_choice": {
+     "A": "Loses the top.",
+     "B": "Divides only the bases.",
+     "D": "Close, but no right step leads to it.",
+     "E": "Leaves out the bottom."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored, then checked by computing the full numbers."
+   },
+   "family": "t:gmat-factor-the-powers",
+   "variant": "4",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{1}{4}$"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "$\\frac{13}{2}$"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{15}{2}$"
+    },
+    {
+     "id": "E",
+     "text": "26"
+    }
+   ],
+   "id": "gmat-factor-the-powers-d81e9f01"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "exponents",
+   "skills": [
+    "factor out the smallest power"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$\\frac{3^{31} + 3^{28}}{3^{30} - 3^{28}} =$",
+   "key": "A",
+   "explanation": {
+    "key_step": "Every term has a factor of $3^{28}$. Take it out of the top and the bottom.",
+    "trap": "You cannot cancel single terms of a sum. Factor first, then cancel.",
+    "full": "Top: $3^{28}(3^{3} + 1) = 3^{28} \\times 28$. Bottom: $3^{28}(3^{2} - 1) = 3^{28} \\times 8$. The powers cancel and leave $\\frac{7}{2}$.",
+    "per_choice": {
+     "B": "Mixes up the plus and the minus.",
+     "C": "Cancels the matching terms, which is not allowed inside a sum.",
+     "D": "Loses the 1 left over in the top.",
+     "E": "Loses the top."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Factored, then checked by computing the full numbers."
+   },
+   "family": "t:gmat-factor-the-powers",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\frac{7}{2}$"
+    },
+    {
+     "id": "B",
+     "text": "$\\frac{13}{4}$"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "$\\frac{27}{10}$"
+    },
+    {
+     "id": "E",
+     "text": "$\\frac{1}{8}$"
+    }
+   ],
+   "id": "gmat-factor-the-powers-c12ccf77"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "divisibility",
+   "skills": [
+    "even exponents make a square"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $n$ is a positive integer and $252n$ is the cube of an integer, what is the least possible value of $n$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Factor: $252 = 2^2 \\times 3^2 \\times 7$. Every exponent must become a multiple of 3.",
+    "trap": "Only primes whose exponents fall short need another factor. Leave the rest alone.",
+    "full": "$252 = 2^2 \\times 3^2 \\times 7$. To reach multiples of 3, multiply by 294. Then $252 \\times 294 = 74088 = 42^3$.",
+    "per_choice": {
+     "A": "Multiplies all the primes together, whether they are needed or not.",
+     "C": "Has one factor of 2 too many.",
+     "D": "Leaves the 2s wrong.",
+     "E": "Has one factor of 7 too many."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the exponents, then checked by trying n = 1, 2, 3 and so on."
+   },
+   "family": "t:gmat-make-a-square",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "42"
+    },
+    {
+     "id": "B",
+     "text": "294"
+    },
+    {
+     "id": "C",
+     "text": "588"
+    },
+    {
+     "id": "D",
+     "text": "1,176"
+    },
+    {
+     "id": "E",
+     "text": "2,058"
+    }
+   ],
+   "id": "gmat-make-a-square-8c34db09"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "divisibility",
+   "skills": [
+    "even exponents make a square"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $n$ is a positive integer and $60n$ is the square of an integer, what is the least possible value of $n$?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Factor: $60 = 2^2 \\times 3 \\times 5$. Every exponent must become a multiple of 2.",
+    "trap": "Only primes whose exponents fall short need another factor. Leave the rest alone.",
+    "full": "$60 = 2^2 \\times 3 \\times 5$. To reach multiples of 2, multiply by 15. Then $60 \\times 15 = 900 = 30^2$.",
+    "per_choice": {
+     "A": "Fixes the 2s and nothing else.",
+     "B": "Fixes the 3s and nothing else.",
+     "C": "Divides 60 by the answer.",
+     "E": "Multiplies all the primes together, whether they are needed or not."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the exponents, then checked by trying n = 1, 2, 3 and so on."
+   },
+   "family": "t:gmat-make-a-square",
+   "variant": "5",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "15"
+    },
+    {
+     "id": "E",
+     "text": "30"
+    }
+   ],
+   "id": "gmat-make-a-square-8ca13ac5"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "divisibility",
+   "skills": [
+    "even exponents make a square"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $n$ is a positive integer and $54n$ is the cube of an integer, what is the least possible value of $n$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Factor: $54 = 2 \\times 3^3$. Every exponent must become a multiple of 3.",
+    "trap": "Only primes whose exponents fall short need another factor. Leave the rest alone.",
+    "full": "$54 = 2 \\times 3^3$. To reach multiples of 3, multiply by 4. Then $54 \\times 4 = 216 = 6^3$.",
+    "per_choice": {
+     "B": "Multiplies all the primes together, whether they are needed or not.",
+     "C": "Has one factor of 2 too many.",
+     "D": "Has one factor of 3 too many.",
+     "E": "Gives a square, not a cube."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Read the exponents, then checked by trying n = 1, 2, 3 and so on."
+   },
+   "family": "t:gmat-make-a-square",
+   "variant": "6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "12"
+    },
+    {
+     "id": "E",
+     "text": "54"
+    }
+   ],
+   "id": "gmat-make-a-square-d4843fd3"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.word_rates",
+   "subtype": "ratios",
+   "skills": [
+    "join two ratios"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Among the 50 trees in a park, the ratio of oak to birch is 3 to 2, and the ratio of birch to maple is 3 to 5. The trees are all oak, birch, or maple. How many are maple?",
+   "key": "D",
+   "explanation": {
+    "key_step": "Scale both ratios so the number for birch matches: oak to birch to maple is 9 : 6 : 10.",
+    "trap": "The two ratios use different numbers for birch, 2 and 3, so they cannot be joined until those match.",
+    "full": "Scale the ratios so birch is the same in both: 9 : 6 : 10. That is 25 parts, and 50 ÷ 25 = 2 each. So 10 × 2 = 20 are maple.",
+    "per_choice": {
+     "A": "The size of one part.",
+     "B": "The number that are birch.",
+     "C": "The number that are oak.",
+     "E": "The number that are not maple."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Joined the ratios, then checked every way to split the total."
+   },
+   "family": "t:gmat-linked-ratios",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "12"
+    },
+    {
+     "id": "C",
+     "text": "18"
+    },
+    {
+     "id": "D",
+     "text": "20"
+    },
+    {
+     "id": "E",
+     "text": "30"
+    }
+   ],
+   "id": "gmat-linked-ratios-dbbda7b6"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.word_rates",
+   "subtype": "ratios",
+   "skills": [
+    "join two ratios"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Among the 194 vehicles in a fleet, the ratio of vans to trucks is 6 to 5, and the ratio of trucks to sedans is 7 to 4. The vehicles are all vans, trucks, or sedans. How many are sedans?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Scale both ratios so the number for trucks matches: vans to trucks to sedans is 42 : 35 : 20.",
+    "trap": "The two ratios use different numbers for trucks, 5 and 7, so they cannot be joined until those match.",
+    "full": "Scale the ratios so trucks is the same in both: 42 : 35 : 20. That is 97 parts, and 194 ÷ 97 = 2 each. So 20 × 2 = 40 are sedans.",
+    "per_choice": {
+     "A": "The size of one part.",
+     "C": "The number that are trucks.",
+     "D": "The number that are vans.",
+     "E": "The number that are not sedans."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Joined the ratios, then checked every way to split the total."
+   },
+   "family": "t:gmat-linked-ratios",
+   "variant": "12",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "40"
+    },
+    {
+     "id": "C",
+     "text": "70"
+    },
+    {
+     "id": "D",
+     "text": "84"
+    },
+    {
+     "id": "E",
+     "text": "154"
+    }
+   ],
+   "id": "gmat-linked-ratios-f5b690e5"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.word_rates",
+   "subtype": "ratios",
+   "skills": [
+    "join two ratios"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Among the 135 trees in a park, the ratio of oak to birch is 3 to 2, and the ratio of birch to maple is 7 to 5. The trees are all oak, birch, or maple. How many are maple?",
+   "key": "E",
+   "explanation": {
+    "key_step": "Scale both ratios so the number for birch matches: oak to birch to maple is 21 : 14 : 10.",
+    "trap": "The two ratios use different numbers for birch, 2 and 7, so they cannot be joined until those match.",
+    "full": "Scale the ratios so birch is the same in both: 21 : 14 : 10. That is 45 parts, and 135 ÷ 45 = 3 each. So 10 × 3 = 30 are maple.",
+    "per_choice": {
+     "A": "The number that are not maple.",
+     "B": "The number that are oak.",
+     "C": "Splits the total evenly.",
+     "D": "One part too many."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Joined the ratios, then checked every way to split the total."
+   },
+   "family": "t:gmat-linked-ratios",
+   "variant": "15",
+   "choices": [
+    {
+     "id": "A",
+     "text": "105"
+    },
+    {
+     "id": "B",
+     "text": "63"
+    },
+    {
+     "id": "C",
+     "text": "45"
+    },
+    {
+     "id": "D",
+     "text": "33"
+    },
+    {
+     "id": "E",
+     "text": "30"
+    }
+   ],
+   "id": "gmat-linked-ratios-e46b3880"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "fractions",
+   "skills": [
+    "powers of ten in small numbers"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$\\frac{(0.04)(0.07)}{0.00004} =$",
+   "key": "C",
+   "explanation": {
+    "key_step": "Write each number as a whole number times a power of ten: $4 \\times 10^{-2}$, $7 \\times 10^{-2}$, $4 \\times 10^{-5}$.",
+    "trap": "Dividing by a power of ten subtracts its exponent, so a negative exponent below the line is added back.",
+    "full": "$\\frac{4 \\cdot 7}{4} = 7$, and the power is $-2 - 2 + 5 = 1$. ",
+    "per_choice": {
+     "A": "Two places off.",
+     "B": "Has the sign of the power backward.",
+     "D": "One place off.",
+     "E": "One place off."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted the powers of ten, then checked with exact fractions."
+   },
+   "family": "t:gmat-shift-the-decimal",
+   "variant": "7",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$7 \\times 10^{3}$"
+    },
+    {
+     "id": "B",
+     "text": "$7 \\times 10^{-1}$"
+    },
+    {
+     "id": "C",
+     "text": "$7 \\times 10^{1}$"
+    },
+    {
+     "id": "D",
+     "text": "$7 \\times 10^{0}$"
+    },
+    {
+     "id": "E",
+     "text": "$7 \\times 10^{2}$"
+    }
+   ],
+   "id": "gmat-shift-the-decimal-6f280fe9"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "fractions",
+   "skills": [
+    "powers of ten in small numbers"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$\\frac{(0.00002)(0.9)}{0.00002} =$",
+   "key": "D",
+   "explanation": {
+    "key_step": "Write each number as a whole number times a power of ten: $2 \\times 10^{-5}$, $9 \\times 10^{-1}$, $2 \\times 10^{-5}$.",
+    "trap": "Dividing by a power of ten subtracts its exponent, so a negative exponent below the line is added back.",
+    "full": "$\\frac{2 \\cdot 9}{2} = 9$, and the power is $-5 - 1 + 5 = -1$. ",
+    "per_choice": {
+     "A": "Has the sign of the power backward.",
+     "B": "One place off.",
+     "C": "Adds the places in the bottom number instead of subtracting them.",
+     "E": "One place off."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted the powers of ten, then checked with exact fractions."
+   },
+   "family": "t:gmat-shift-the-decimal",
+   "variant": "8",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$9 \\times 10^{1}$"
+    },
+    {
+     "id": "B",
+     "text": "$9 \\times 10^{-2}$"
+    },
+    {
+     "id": "C",
+     "text": "$9 \\times 10^{-11}$"
+    },
+    {
+     "id": "D",
+     "text": "$9 \\times 10^{-1}$"
+    },
+    {
+     "id": "E",
+     "text": "$9 \\times 10^{0}$"
+    }
+   ],
+   "id": "gmat-shift-the-decimal-621c9da4"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "fractions",
+   "skills": [
+    "powers of ten in small numbers"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$\\frac{(0.0002)(0.7)}{0.000002} =$",
+   "key": "E",
+   "explanation": {
+    "key_step": "Write each number as a whole number times a power of ten: $2 \\times 10^{-4}$, $7 \\times 10^{-1}$, $2 \\times 10^{-6}$.",
+    "trap": "Dividing by a power of ten subtracts its exponent, so a negative exponent below the line is added back.",
+    "full": "$\\frac{2 \\cdot 7}{2} = 7$, and the power is $-4 - 1 + 6 = 1$. ",
+    "per_choice": {
+     "A": "One place off.",
+     "B": "One place off.",
+     "C": "Has the sign of the power backward.",
+     "D": "Adds the places in the bottom number instead of subtracting them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Counted the powers of ten, then checked with exact fractions."
+   },
+   "family": "t:gmat-shift-the-decimal",
+   "variant": "10",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$7 \\times 10^{2}$"
+    },
+    {
+     "id": "B",
+     "text": "$7 \\times 10^{0}$"
+    },
+    {
+     "id": "C",
+     "text": "$7 \\times 10^{-1}$"
+    },
+    {
+     "id": "D",
+     "text": "$7 \\times 10^{-11}$"
+    },
+    {
+     "id": "E",
+     "text": "$7 \\times 10^{1}$"
+    }
+   ],
+   "id": "gmat-shift-the-decimal-40ec34cf"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.word_rates",
+   "subtype": "percents",
+   "skills": [
+    "percent changes to a radius count twice"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The volume of a can is proportional to its height times the square of its radius. A company redesigns the can. The radius goes up by 50% and the height goes down by 30%. By what percent does the volume go up?",
+   "key": "A",
+   "explanation": {
+    "key_step": "The volume is multiplied by $1.5^2 \\times 0.7$.",
+    "trap": "The radius is squared, so its change counts twice.",
+    "full": "$1.5^2 \\times 0.7 = 1.575$, which is 57.5% more.",
+    "per_choice": {
+     "B": "Close, but no right step leads to it.",
+     "C": "Adds the percent changes.",
+     "D": "Adds the two numbers.",
+     "E": "Leaves out the height."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the factors, then worked out both volumes from a can 100 by 100."
+   },
+   "family": "t:gmat-can-redesigned",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "57.5%"
+    },
+    {
+     "id": "B",
+     "text": "62.5%"
+    },
+    {
+     "id": "C",
+     "text": "70%"
+    },
+    {
+     "id": "D",
+     "text": "80%"
+    },
+    {
+     "id": "E",
+     "text": "125%"
+    }
+   ],
+   "id": "gmat-can-redesigned-87384b23"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.word_rates",
+   "subtype": "percents",
+   "skills": [
+    "percent changes to a radius count twice"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The volume of a can is proportional to its height times the square of its radius. A company redesigns the can. The radius goes up by 30% and the height goes down by 25%. By what percent does the volume go up?",
+   "key": "B",
+   "explanation": {
+    "key_step": "The volume is multiplied by $1.3^2 \\times 0.75$.",
+    "trap": "The radius is squared, so its change counts twice.",
+    "full": "$1.3^2 \\times 0.75 = 1.2675$, which is 26.75% more.",
+    "per_choice": {
+     "A": "Subtracts the two percents.",
+     "C": "Adds the percent changes.",
+     "D": "Adds the two numbers.",
+     "E": "The new volume as a percent of the old one, not the change."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the factors, then worked out both volumes from a can 100 by 100."
+   },
+   "family": "t:gmat-can-redesigned",
+   "variant": "16",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5%"
+    },
+    {
+     "id": "B",
+     "text": "26.75%"
+    },
+    {
+     "id": "C",
+     "text": "35%"
+    },
+    {
+     "id": "D",
+     "text": "55%"
+    },
+    {
+     "id": "E",
+     "text": "126.75%"
+    }
+   ],
+   "id": "gmat-can-redesigned-30a20cf1"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.word_rates",
+   "subtype": "percents",
+   "skills": [
+    "percent changes to a radius count twice"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The volume of a can is proportional to its height times the square of its radius. A company redesigns the can. The radius goes up by 50% and the height goes down by 10%. By what percent does the volume go up?",
+   "key": "C",
+   "explanation": {
+    "key_step": "The volume is multiplied by $1.5^2 \\times 0.9$.",
+    "trap": "The radius is squared, so its change counts twice.",
+    "full": "$1.5^2 \\times 0.9 = 2.025$, which is 102.5% more.",
+    "per_choice": {
+     "A": "Counts the radius once. The volume uses its square.",
+     "B": "Subtracts the two percents.",
+     "D": "Leaves out the height.",
+     "E": "The new volume as a percent of the old one, not the change."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Multiplied the factors, then worked out both volumes from a can 100 by 100."
+   },
+   "family": "t:gmat-can-redesigned",
+   "variant": "42",
+   "choices": [
+    {
+     "id": "A",
+     "text": "35%"
+    },
+    {
+     "id": "B",
+     "text": "40%"
+    },
+    {
+     "id": "C",
+     "text": "102.5%"
+    },
+    {
+     "id": "D",
+     "text": "125%"
+    },
+    {
+     "id": "E",
+     "text": "202.5%"
+    }
+   ],
+   "id": "gmat-can-redesigned-941f0f1b"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "divisibility",
+   "skills": [
+    "prime factors in a factorial"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $20!$ is the product of the whole numbers from 1 to 20, what is the greatest whole number $k$ for which $2^k$ is a factor of $20!$?",
+   "key": "A",
+   "explanation": {
+    "key_step": "Count the multiples of 2 up to 20, then those of 4, and so on.",
+    "trap": "4 holds two 2s, so it counts twice.",
+    "full": "$10 + 5 + 2 + 1 = 18$.",
+    "per_choice": {
+     "B": "One too few.",
+     "C": "Close, but no right step leads to it.",
+     "D": "Counts each multiple of 2 once. Multiples of 4 give two.",
+     "E": "Counts only multiples of 4."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the multiples, then divided the factorial itself."
+   },
+   "family": "t:gmat-power-in-factorial",
+   "variant": "0",
+   "choices": [
+    {
+     "id": "A",
+     "text": "18"
+    },
+    {
+     "id": "B",
+     "text": "17"
+    },
+    {
+     "id": "C",
+     "text": "11"
+    },
+    {
+     "id": "D",
+     "text": "10"
+    },
+    {
+     "id": "E",
+     "text": "5"
+    }
+   ],
+   "id": "gmat-power-in-factorial-5cf683cf"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "divisibility",
+   "skills": [
+    "prime factors in a factorial"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $29!$ is the product of the whole numbers from 1 to 29, what is the greatest whole number $k$ for which $2^k$ is a factor of $29!$?",
+   "key": "B",
+   "explanation": {
+    "key_step": "Count the multiples of 2 up to 29, then those of 4, and so on.",
+    "trap": "4 holds two 2s, so it counts twice.",
+    "full": "$14 + 7 + 3 + 1 = 25$.",
+    "per_choice": {
+     "A": "One too few.",
+     "C": "One too many.",
+     "D": "Two too many.",
+     "E": "Close, but no right step leads to it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the multiples, then divided the factorial itself."
+   },
+   "family": "t:gmat-power-in-factorial",
+   "variant": "1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "24"
+    },
+    {
+     "id": "B",
+     "text": "25"
+    },
+    {
+     "id": "C",
+     "text": "26"
+    },
+    {
+     "id": "D",
+     "text": "27"
+    },
+    {
+     "id": "E",
+     "text": "29"
+    }
+   ],
+   "id": "gmat-power-in-factorial-3469f9af"
+  },
+  {
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "divisibility",
+   "skills": [
+    "prime factors in a factorial"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $16!$ is the product of the whole numbers from 1 to 16, what is the greatest whole number $k$ for which $2^k$ is a factor of $16!$?",
+   "key": "C",
+   "explanation": {
+    "key_step": "Count the multiples of 2 up to 16, then those of 4, and so on.",
+    "trap": "4 holds two 2s, so it counts twice.",
+    "full": "$8 + 4 + 2 + 1 = 15$.",
+    "per_choice": {
+     "A": "Counts only multiples of 4.",
+     "B": "Close, but no right step leads to it.",
+     "D": "One too many.",
+     "E": "Two too many."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Added the multiples, then divided the factorial itself."
+   },
+   "family": "t:gmat-power-in-factorial",
+   "variant": "10",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "9"
+    },
+    {
+     "id": "C",
+     "text": "15"
+    },
+    {
+     "id": "D",
+     "text": "16"
+    },
+    {
+     "id": "E",
+     "text": "17"
+    }
+   ],
+   "id": "gmat-power-in-factorial-e364d8b6"
+  }
+ ]
+}

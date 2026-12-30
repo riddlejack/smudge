@@ -1,0 +1,13 @@
+{
+  "stages": ["reading", "understanding", "setup", "working", "evaluating_choices", "pacing"],
+  "causes": [
+    {"id": "PUNCTUATION_CLAUSE", "label": "Missed a grammar or punctuation rule", "stage": "understanding", "sections": ["english"], "description": "Where a sentence ends, commas and other marks, apostrophes, matching verbs and pronouns."},
+    {"id": "CONCISION_REDUNDANCY", "label": "Missed what the question asked for", "stage": "evaluating_choices", "sections": ["english"], "description": "Kept words that repeat something, or chose a sentence that does not do the job the question names."},
+    {"id": "MATH_SETUP", "label": "Wrong formula or setup", "stage": "setup", "sections": ["math"], "description": "Did not know the rule, or turned the words or the figure into the wrong equation."},
+    {"id": "MATH_SLIP", "label": "Slip in the working", "stage": "working", "sections": ["math"], "description": "A lost minus sign, wrong arithmetic, or a step along the way given as the answer."},
+    {"id": "READING_MEMORY", "label": "Did not check the passage", "stage": "reading", "sections": ["reading"], "description": "Answered from memory, so the choice does not say what the lines say."},
+    {"id": "GRAPH_AXIS", "label": "Misread a figure or table", "stage": "reading", "sections": ["reading", "science"], "description": "Took a value from the wrong axis, unit, line, column or experiment."},
+    {"id": "CONTROL_VARIABLE", "label": "Mixed up the experiment", "stage": "understanding", "sections": ["science"], "description": "Confused what was changed, what was measured and what was kept the same."},
+    {"id": "RUSHED", "label": "Ran short of time", "stage": "pacing", "sections": ["english", "math", "reading", "science"], "description": "Hurried or guessed because the time was running out."}
+  ]
+}

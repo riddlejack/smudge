@@ -1,0 +1,93 @@
+{
+  "id": "cfp",
+  "name": "CFP",
+  "full_name": "CFP Certification Examination (Certified Financial Planner)",
+  "group": "Finance",
+  "aliases": [
+    "certified financial planner",
+    "financial planning",
+    "cfp board"
+  ],
+  "status": "outline",
+  "edition": {
+    "year": "2021 topics",
+    "checked": "2026-12-22"
+  },
+  "body": {
+    "name": "CFP Board",
+    "url": "https://www.cfp.net/certification-process/exam-requirement/about-the-cfp-exam"
+  },
+  "knowledge": true,
+  "scale": {
+    "kind": "pass_fail",
+    "unit": "pass or fail",
+    "shown": "CFP Board reports pass or fail only and publishes no percent needed to pass. This app shows only your own accuracy and never turns it into a pass or fail guess.",
+    "scored_questions": 170
+  },
+  "sections": [
+    {
+      "id": "exam",
+      "name": "CFP exam",
+      "short": "CFP",
+      "scored_sections": 2,
+      "questions_per_section": 85,
+      "scored_questions_per_test": 170,
+      "minutes": 180,
+      "seconds_per_question": 127,
+      "blocks": [
+        {
+          "name": "CFP exam",
+          "questions": 85,
+          "minutes": 180
+        }
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Section 1",
+      "minutes": 180
+    },
+    {
+      "kind": "break",
+      "label": "Scheduled break",
+      "minutes": 40
+    },
+    {
+      "kind": "section",
+      "label": "Section 2",
+      "minutes": 180
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, one answer",
+      "here": "yes"
+    },
+    {
+      "name": "Short scenarios and long case histories",
+      "here": "partly",
+      "note": "Can be written as a passage with questions. There are none here."
+    }
+  ],
+  "missing": [
+    "There are no Smudge questions for this exam yet. This is the outline only: log practice you do elsewhere.",
+    "Tax and benefit figures change every year. Check which year's figures your sitting uses."
+  ],
+  "links": [
+    {
+      "name": "About the CFP exam",
+      "what": "The topics, the handbook and CFP Board's practice exam",
+      "url": "https://www.cfp.net/certification-process/exam-requirement/about-the-cfp-exam"
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 90
+}

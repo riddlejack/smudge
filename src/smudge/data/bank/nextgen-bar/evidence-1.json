@@ -1,0 +1,3350 @@
+{
+ "format": 1,
+ "pack": "ng-evidence-1",
+ "exam": "nextgen-bar",
+ "title": "Evidence 1",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "ng-ev-award-misunderstood",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "presenting_evidence",
+   "skills": [
+    "juror testimony about a verdict"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A cyclist sued a bus company for negligence. The jury returned a verdict form stating that the cyclist's damages were \\$400,000 and that she was 40 percent at fault. Following the instructions it had given the jury, the court reduced the award and entered judgment for \\$240,000.\n\nA week later the cyclist moved for a new trial. She attached sworn statements from three jurors. Each said that during deliberations all the jurors had already subtracted the cyclist's share, and that all of them believed she would take home the full \\$400,000 written on the form.\n\nMay the court consider the jurors' statements?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because the form shows a figure that the jurors had not agreed on."
+    },
+    {
+     "id": "B",
+     "text": "No, because they describe what the jurors thought their verdict would mean."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because they describe something other than how any one juror voted."
+    },
+    {
+     "id": "D",
+     "text": "No, because they were signed after the court had already entered judgment."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The form says exactly what the jurors meant to write. Their mistake was about its effect.",
+    "trap": "It feels like a mistake in the verdict, but that exception covers slips in writing down the number that the jury agreed on.",
+    "full": "Rule 606(b) bars juror testimony about what was said in deliberations and about any juror's mental processes. There are three exceptions: outside prejudicial information, outside influence, and a mistake in entering the verdict on the form. The committee note to the 2006 amendment says that the last one does not reach a claim that the jurors misunderstood the consequences of the result they agreed on. Here the jurors agreed on \\$400,000 and wrote \\$400,000. The error was in their thinking about what would happen next, which is a mental process. The court may not consider it.",
+    "per_choice": {
+     "A": "They agreed on \\$400,000, and that is what the form says. This would be right if they had agreed on one figure and the foreperson had written another.",
+     "C": "The bar is wider than votes. It covers statements in deliberations and the jurors' reasoning. It would not cover a news article that a juror brought into the room.",
+     "D": "Timing is not the test. A sworn statement signed after judgment could be considered if it showed outside information or a slip in writing the number."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 606(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Committee note to Federal Rule of Evidence 606(b) (2006)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2015-title28/pdf/USCODE-2015-title28-app-federalru-dup2-rule606.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-axle-fatigue",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "expert_testimony",
+   "skills": [
+    "lay opinion or expert opinion"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A trucking company sued a tire maker, claiming that a burst tire caused a crash. The tire maker says that the truck's axle broke first. It calls the mechanic who towed the truck. The mechanic was named only as a witness to what he had seen, and the tire maker says that it is not offering him as an expert.\n\nThe mechanic testifies, without objection, that the axle was cracked through and that there was rust inside the crack. The tire maker then asks what caused the crack. He is about to answer, \"Metal fatigue. It spread slowly for months.\" The company objects.\n\nHow should the court rule?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Overrule, because he examined the broken axle and formed the opinion from what he saw."
+    },
+    {
+     "id": "B",
+     "text": "Sustain, because the answer needs specialized knowledge and he is not offered as an expert."
+    },
+    {
+     "id": "C",
+     "text": "Overrule, because the tire maker had shown that he was an expert on metal."
+    },
+    {
+     "id": "D",
+     "text": "Sustain, because the cause of the crash is the very question that the jury has been asked to decide."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "What he saw is lay testimony. Why metal fails over months is expert testimony.",
+    "trap": "He was there, and he knows trucks. But first-hand observation is only one of three requirements for a lay opinion.",
+    "full": "A witness who is not testifying as an expert may give an opinion only if it meets three conditions in Rule 701. It must be rationally based on what he perceived, it must be helpful, and it must not be based on scientific, technical or other specialized knowledge. 'Cracked' and 'rusty' are things that anyone could see. 'Metal fatigue that spread for months' is a conclusion that takes technical knowledge. So it must come in through Rule 702, with the court finding that he is qualified and his method reliable. The tire maker did not offer him that way. The objection is sustained.",
+    "per_choice": {
+     "A": "Seeing the axle satisfies the first condition. It would be enough for a simple observation such as 'the crack was rusty.'",
+     "C": "The tire maker said that it was not offering him as an expert. If it had qualified him, and shown that his method was reliable, he could answer.",
+     "D": "An opinion on an ultimate issue is not barred for that reason. If the tire maker had qualified him as an expert, this point would not keep the answer out."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 701",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 702",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 704(a)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-baler-lockout",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "character_and_habit",
+   "skills": [
+    "habit or character"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A worker was killed when a cardboard baler started while his arm was inside. His family sued the baler's maker. The maker claims that he failed to switch the machine off at the wall before he reached in. Nobody saw what he did that day.\n\nThe family calls a coworker who stood next to him for five years. She will testify, \"He was the most careful man on the floor. He took safety seriously in everything he did.\" She cannot say how he usually cleared a jam. The maker objects.\n\nIs the testimony admissible to show that he switched the machine off that day?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because five years of the same conduct is enough to show a habit."
+    },
+    {
+     "id": "B",
+     "text": "No, because it describes what he was like and not a regular practice."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the worker is dead and nobody saw what he did that day."
+    },
+    {
+     "id": "D",
+     "text": "No, because the coworker did not see what the worker did that day."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Being careful is a trait of character. Always pulling a switch before clearing a jam would be a habit.",
+    "trap": "Five years side by side sounds like proof of habit. But listen to what she can actually say.",
+    "full": "Rule 404(a)(1) bars evidence of a trait to prove that a person acted in line with it on one occasion. Rule 406 allows evidence of habit for that purpose. The difference is how specific the conduct is. A habit is a regular response to a particular, repeated situation, such as pulling the wall switch each time before clearing a jam. 'Careful in everything he did' is a general description of a good worker. The coworker cannot say how he usually cleared a jam, so she has no habit to describe. Her testimony is character evidence, offered in a civil case to show how he acted that day, and it is not admissible.",
+    "per_choice": {
+     "A": "She does not describe any repeated act. This would be right if she had seen him pull the switch before every jam for five years.",
+     "C": "Need does not turn character evidence into habit. There is no exception because the person has died.",
+     "D": "Habit may be proved without an eyewitness to the day in question. This is true of the coworker, but it is not why she is kept out."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 406",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 404(a)(1)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-boiler-gauge",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "writings_recordings_and_photos",
+   "skills": [
+    "when the original is not needed"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A landlord sued a repair company after a boiler exploded. A repairer who had left the company testifies for the landlord. She says that an hour before the explosion she looked at the boiler's gauge and it read 40 pounds. She also says that she wrote the figure on her service form.\n\nThe form is in the company's files, and the landlord has not asked for it. Pressure is the main issue in the case. The repairer remembers the reading clearly. The company objects that the landlord must produce the form.\n\nHow should the court rule?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Sustain the objection, because she is telling the jury what the form says."
+    },
+    {
+     "id": "B",
+     "text": "Overrule the objection, because she is describing the gauge and not the form."
+    },
+    {
+     "id": "C",
+     "text": "Sustain the objection, because the landlord has not explained the form's absence."
+    },
+    {
+     "id": "D",
+     "text": "Overrule the objection, because the form concerns only a minor point in the case."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The rule on originals applies only when someone is proving what a writing says.",
+    "trap": "The name 'best evidence rule' suggests that a party must always bring the best proof. There is no such rule.",
+    "full": "Rule 1002 requires an original writing only to prove its content. Many events are also written down somewhere, but that does not force a party to use the writing. Meyers v. United States explains that the rule is limited to cases where the contents of a writing are to be proved. There, a witness could describe testimony that he had heard, though a transcript existed. Here the repairer read the gauge herself and remembers it. The fact at issue is the pressure in the boiler, not the words on the form. So the form need not be produced. The company may use it on cross-examination if it says something different.",
+    "per_choice": {
+     "A": "She is telling the jury what she read on the gauge, and she remembers it. If she knew the figure only from her form, this would be right.",
+     "C": "An explanation is needed only if the landlord is proving the content of the form. She is not.",
+     "D": "Pressure is the main issue, so this reason does not fit. The result comes from her own knowledge."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 1002",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Meyers v. United States, 171 F.2d 800 (D.C. Cir. 1948)",
+      "url": "https://static.case.law/f2d/171/cases/0800-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 602",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-borrowed-boat",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "hearsay",
+   "skills": [
+    "words that matter because they were said"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A defendant is charged with stealing a motorboat from a neighbor's dock. He claims that the neighbor had given him permission to use it. The neighbor has since died.\n\nThe defendant calls a delivery driver. She will testify that two days before the boat was taken she heard the neighbor say to the defendant, \"Take the boat out any time you like while I'm away.\" The prosecutor objects that this is hearsay.\n\nHow should the court rule on the objection?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Overrule it, because the neighbor's words were themselves the act of giving permission."
+    },
+    {
+     "id": "B",
+     "text": "Overrule it, because the neighbor has died and cannot be called to testify."
+    },
+    {
+     "id": "C",
+     "text": "Sustain it, because the neighbor is not a party to the criminal case."
+    },
+    {
+     "id": "D",
+     "text": "Sustain it, because the words are offered to prove that what he said was true."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Permission is given by saying the words. The question is only whether they were said.",
+    "trap": "The speaker is dead and the words were spoken out of court, so it looks like classic hearsay.",
+    "full": "Hearsay is an out-of-court statement offered to prove the truth of the matter that it asserts, Rule 801(c). Some words matter just because they were spoken: an offer, a promise, a gift, a grant of permission. The law attaches an effect to saying them. Creaghe v. Iowa Home Mutual Casualty Co. puts it this way for contracts: the words themselves are part of the issues in the case. Here the issue is whether the defendant had permission. If the neighbor said the words, he gave it. The jury need not trust the neighbor about any fact. It must decide only whether the driver is telling the truth, and she can be cross-examined.",
+    "per_choice": {
+     "B": "Death makes a speaker unavailable, which is only the first step for some hearsay exceptions. None is needed here.",
+     "C": "This would matter if the words were offered as a party's statement. It would count if the neighbor had said, 'I gave him permission last week,' offered to prove that he had.",
+     "D": "Permission is not a report that can be true or false. This would be right if he had told the driver, 'I let him use my boat last week.'"
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 801(c)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Creaghe v. Iowa Home Mutual Casualty Co., 323 F.2d 981 (10th Cir. 1963)",
+      "url": "https://static.case.law/f2d/323/cases/0981-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-bystander-abroad",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "impeachment",
+   "skills": [
+    "impeaching a hearsay speaker"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At a defendant's trial for assault, the court admitted, as an excited utterance, a shout by a bystander seconds after the attack: \"The man in the red jacket hit her with a bottle!\" The defendant had been wearing a red jacket. The bystander now lives abroad and has not testified.\n\nThe defendant calls the bystander's roommate. He will testify that two days after the attack the bystander told him calmly, \"I never saw who had the bottle.\" The prosecutor objects that this is hearsay and that the bystander has had no chance to explain it.\n\nHow should the court rule on the roommate's testimony?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Exclude it, because the bystander cannot be asked to explain or deny the statement."
+    },
+    {
+     "id": "B",
+     "text": "Admit it for all purposes, because it contradicts what the bystander shouted earlier."
+    },
+    {
+     "id": "C",
+     "text": "Exclude it, because the bystander was calm by the time she spoke to her roommate."
+    },
+    {
+     "id": "D",
+     "text": "Admit it, but only to cast doubt on what the bystander shouted after the attack."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "A hearsay speaker can be impeached as if she had testified, and no chance to explain is needed.",
+    "trap": "The rule that a witness must get a chance to explain is written for people who take the stand.",
+    "full": "When a hearsay statement is admitted, Rule 806 lets the other side attack the speaker's credibility as if she had testified. The court may admit her inconsistent statement whether or not she had an opportunity to explain or deny it. So the roommate may testify. But for what use? To prove that the bystander in fact saw nothing, the calm statement would be hearsay, and no exception fits. The 2026 change to Rule 801(d)(1)(A) does not help, because it covers only a speaker who testifies and can be cross-examined. So the jury may use it only to doubt the shout.",
+    "per_choice": {
+     "A": "Rule 806 drops this requirement for a speaker who does not testify. It would be a sound objection if the bystander had testified and left without being asked.",
+     "B": "To use it as proof of what she saw, there must be a way around hearsay. If she had testified and been open to cross-examination about it, the amended rule would allow that.",
+     "C": "Calm would defeat an excited utterance if this statement were offered as true. It is offered to show that she said two different things."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 806",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 801(d)(1)(A), as amended by the Supreme Court's order of April 8, 2026, effective December 1, 2026",
+      "url": "https://www.supremecourt.gov/orders/courtorders/frev26_da3i.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 801(c)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-cafe-invoice",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "privileges_and_policy_exclusions",
+   "skills": [
+    "settlement talks"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A supplier sent a café an invoice for \\$18,000 for an oven and a freezer. The café's owner phoned and said, \"The freezer never came, so I don't owe you \\$18,000. The oven came, and it works well. I'll pay you \\$12,000 today if that ends the matter.\" The supplier refused and sued for \\$18,000.\n\nAt trial the café's owner testifies that neither the oven nor the freezer was ever delivered. The supplier offers his words on the phone, \"The oven came, and it works well.\" The café objects that they were part of an offer of settlement.\n\nHow should the court rule on this objection?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Overrule it, because nothing about the bill was in dispute at the time."
+    },
+    {
+     "id": "B",
+     "text": "Overrule it, because the words contradict the owner's testimony."
+    },
+    {
+     "id": "C",
+     "text": "Sustain it, because the supplier turned down the owner's offer."
+    },
+    {
+     "id": "D",
+     "text": "Sustain it, because the owner was trying to settle a disputed bill."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "There was a real dispute, and the words were spoken while trying to settle it. They are out, even to contradict him.",
+    "trap": "It feels wrong that he can say one thing on the phone and another in court. The rule accepts that price so that people will talk freely.",
+    "full": "Rule 408 covers offers to compromise and also statements made during the talks about the claim. They may not be used to prove or disprove the validity or amount of a disputed claim, or to impeach by a prior inconsistent statement or a contradiction. The owner disputed the bill before he offered to pay: the freezer had never come. His words about the oven were part of the same talk. So they cannot be used to prove that the oven arrived, or to show that his testimony is different. The supplier must prove delivery in another way, for example with a delivery receipt.",
+    "per_choice": {
+     "A": "The owner had just said that the freezer never came. This would be right if he had said that the bill was correct and only asked to pay less, as in In re B.D. International Discount Corp.",
+     "B": "The rule expressly forbids this use. It would be allowed for another purpose, such as showing a witness's bias.",
+     "C": "It does not matter whether the offer was refused or accepted. What matters is that there was a dispute and an attempt to end it."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 408(a)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "In re B.D. International Discount Corp., 701 F.2d 1071 (2d Cir. 1983)",
+      "url": "https://static.case.law/f2d/701/cases/1071-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 409",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-club-owner-email",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "writings_recordings_and_photos",
+   "skills": [
+    "proving content by a party's own words"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A musician sued the owner of a jazz club for unpaid wages under a signed contract. The musician left the contract in another city. To prove its terms, she offers an email that the owner sent her a week after they signed: \"As our contract says, you get \\$2,400 a week, Sundays off.\"\n\nThe owner admits writing the email. He does not claim that it misstates the contract. His only objection is that the contract itself must be produced, and that the musician has given no good excuse for not bringing it.\n\nHow should the court rule on the objection?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Sustain it, because the original contract still exists and she could have brought it."
+    },
+    {
+     "id": "B",
+     "text": "Sustain it, because the email describes the contract but is not a copy of it."
+    },
+    {
+     "id": "C",
+     "text": "Overrule it, because the owner's own written words may prove what the contract says."
+    },
+    {
+     "id": "D",
+     "text": "Overrule it, because a statement by an opposing party is not treated as hearsay."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Written words of the party on the other side can prove a document's content, and no excuse for the original is needed.",
+    "trap": "She has no excuse for leaving the contract behind, and most exceptions need one. This one does not.",
+    "full": "She is proving the content of a writing, so Rule 1002 asks for the original unless another rule excuses it. Rule 1007 does. A party may prove the content of a writing by the testimony, deposition or written statement of the party against whom the evidence is offered, and need not account for the original. The email is a written statement by the club's owner about what the contract says, and it is offered against him. So it does not matter that the contract still exists. The reason is simple: a person is unlikely to misdescribe his own contract to his own harm.",
+    "per_choice": {
+     "A": "This would be right if she wanted to prove the terms by her own testimony. She would then need an excuse, such as an honest loss of the original.",
+     "B": "The email need not be a copy. It is allowed as his written statement. It would fail only if it had been, say, an unrecorded remark on the phone.",
+     "D": "This is true, and it would answer a hearsay objection. The owner objected on a different ground, the need for the original."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 1007",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 1002",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 801(d)(2)(A)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-converters-acquittal",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "character_and_habit",
+   "skills": [
+    "other acts used for another purpose"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A defendant is charged with knowingly possessing stolen catalytic converters. He admits buying them from a certain seller but says that he thought they came from a scrapyard.\n\nThe prosecutor gave proper notice that she would call a police officer. He will testify that eight months earlier he found the defendant with converters from the same seller, showed him that their serial numbers had been ground off, and told him that they were stolen. The defendant was tried for that earlier possession and acquitted. The defendant objects.\n\nIf its value is not substantially outweighed by unfair prejudice, how should the court rule on the officer's testimony?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Exclude it, because the defendant was acquitted of the earlier possession."
+    },
+    {
+     "id": "B",
+     "text": "Exclude it, because it shows that he is a person who deals in stolen goods."
+    },
+    {
+     "id": "C",
+     "text": "Admit it, because he put his character in issue by claiming to be innocent."
+    },
+    {
+     "id": "D",
+     "text": "Admit it, because it tends to show that he knew what this seller was selling."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The earlier event is offered to show knowledge, not to show that he is a thief.",
+    "trap": "An acquittal sounds final. It means only that the earlier jury had a reasonable doubt.",
+    "full": "Rule 404(b) bars other acts offered to show bad character, but allows them for another purpose, such as knowledge. The defendant says that he did not know. If an officer had told him months before that this seller's converters were stolen, that denial is much harder to believe. An acquittal does not keep the evidence out. Dowling v. United States allowed testimony about a crime of which the defendant had been acquitted. Huddleston v. United States asks only whether a jury could reasonably find that the earlier event happened and that he was the actor. The officer saw it and spoke to him, so the jury could.",
+    "per_choice": {
+     "A": "The earlier jury may have doubted that he knew the goods were stolen then. That does not undo the warning he got, which is what matters now.",
+     "B": "This would be right if that were its only use. The warning says something particular: what he knew about this seller.",
+     "C": "Denying the charge does not put character in issue. He would do that by, for example, calling a witness to say that he is honest."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 404(b)(2)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Dowling v. United States, 493 U.S. 342 (1990)",
+      "url": "https://static.case.law/us/493/cases/0342-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Huddleston v. United States, 485 U.S. 681 (1988)",
+      "url": "https://static.case.law/us/485/cases/0681-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-courier-after-arrest",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "hearsay",
+   "skills": [
+    "a coconspirator's words"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A defendant is on trial for conspiring to smuggle cigarettes. Recorded calls prove that he and a courier worked together for months.\n\nPolice stopped the courier's van and arrested her. An hour later, at the station, she told an officer, \"He plans every trip. I just drive.\" The courier has fled and will not testify. The defendant has never been able to question her. The prosecutor offers her words through the officer to prove that the defendant ran the scheme. The defendant objects that they are hearsay.\n\nShould the court overrule the hearsay objection?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because she was still serving the conspiracy when she spoke."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because her words exposed her to punishment and she cannot be found."
+    },
+    {
+     "id": "C",
+     "text": "No, because she was no longer advancing the conspiracy when she spoke."
+    },
+    {
+     "id": "D",
+     "text": "No, because a conspiracy must be proved by something other than her words."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "A coconspirator's words come in only if they were spoken during the conspiracy and to help it along.",
+    "trap": "The conspiracy itself is well proved, but that is only one of the conditions.",
+    "full": "Rule 801(d)(2)(E) treats a statement as the defendant's own if his coconspirator made it during and in furtherance of the conspiracy. The courier had been arrested and was talking to the police. Fiswick v. United States says that a confession by one coconspirator after he has been apprehended is not in any sense a furtherance of the criminal enterprise. It is rather a frustration of it. Nor do her words fit the exception for statements against interest. 'He plans every trip, I just drive' puts the blame on someone else. Williamson v. United States warns that such parts of a confession are not made reliable by the rest. The objection is good.",
+    "per_choice": {
+     "A": "She was under arrest and was telling the police about the scheme. This would be right if she had said it by phone to a buyer while arranging a load.",
+     "B": "Being unavailable helps only if the words were truly against her interest. Shifting the main blame to him helped her.",
+     "D": "Her words may be considered but cannot prove the conspiracy alone. Here the recorded calls supply the other proof, so this is not the problem."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 801(d)(2)(E)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Fiswick v. United States, 329 U.S. 211 (1946)",
+      "url": "https://static.case.law/us/329/cases/0211-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Williamson v. United States, 512 U.S. 594 (1994)",
+      "url": "https://static.case.law/us/512/cases/0594-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 804(b)(3)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-crane-report",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "hearsay_exceptions",
+   "skills": [
+    "findings in a public report"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A crane tipped over at a building site and killed a worker. A state safety agency investigated, as the law required. Its investigator examined the crane, tested the ground and interviewed the crew. His report states: \"The accident happened because the operator lifted more than the crane could safely bear.\"\n\nThe state has charged the operator with negligent homicide. The prosecutor offers a properly certified copy of this part of the report to prove the cause. The investigator will not testify. Nothing suggests that the report is unreliable. The operator objects that it is hearsay.\n\nHow should the court rule on the objection?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Sustain it, because the findings are offered against a defendant in a criminal case."
+    },
+    {
+     "id": "B",
+     "text": "Overrule it, because the findings came from an investigation required by law."
+    },
+    {
+     "id": "C",
+     "text": "Sustain it, because nothing shows that the agency had a duty to investigate."
+    },
+    {
+     "id": "D",
+     "text": "Overrule it, because the findings were based on tests as well as interviews."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Findings from an official investigation come in in a civil case, or against the government, but not against a criminal defendant.",
+    "trap": "The report would be admissible in the family's civil suit. The same page is treated differently here.",
+    "full": "Rule 803(8)(A)(iii) covers factual findings from a legally authorized investigation, but only in a civil case or against the government in a criminal case. Here the government offers them against the defendant. So this exception does not apply, however careful the work was. In a civil case the result would be different. Beech Aircraft Corp. v. Rainey holds that such findings may include conclusions and opinions, if they rest on a factual investigation and are trustworthy. The limit in criminal cases protects a defendant's chance to question the people who accuse him. The prosecutor must call the investigator.",
+    "per_choice": {
+     "B": "This would be right if the worker's family were suing the operator, or if the operator offered the report against the state.",
+     "C": "The law required the investigation. If the agency had looked into the accident without any legal authority, its findings would not qualify even in a civil case.",
+     "D": "This shows that the findings are trustworthy. The rule still limits who may use them, and against whom."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 803(8)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Beech Aircraft Corp. v. Rainey, 488 U.S. 153 (1988)",
+      "url": "https://static.case.law/us/488/cases/0153-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-crash-photograph",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "relevance_and_exclusion",
+   "skills": [
+    "weighing unfair prejudice"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A widow sued a railroad after a train struck her husband's car at a crossing. The railroad claims that the train was moving slowly. The widow offers one photograph that shows her husband's body in the crushed car. An engineer will use the depth of the crushing to estimate the train's speed.\n\nThe railroad objects that the photograph is unfairly prejudicial. The judge finds that it has real value on the question of speed. The judge also finds that the risk of stirring the jury's emotions is somewhat greater than that value. The railroad raises no other ground.\n\nDo these findings permit the court to exclude the photograph?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because the danger substantially outweighs the photograph's value."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because the engineer could describe the crushing to the jury without it."
+    },
+    {
+     "id": "C",
+     "text": "No, because the risk of unfair prejudice does not substantially outweigh its value."
+    },
+    {
+     "id": "D",
+     "text": "No, because a photograph that helps to prove a disputed fact must be admitted."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The test is whether the danger substantially outweighs the value, and 'somewhat greater' is not enough.",
+    "trap": "A simple weighing of harm against value sounds fair, but the rule leans toward letting the jury see the evidence.",
+    "full": "Rule 403 lets a court exclude relevant evidence if its probative value is substantially outweighed by a danger such as unfair prejudice. Relevant evidence starts with a strong advantage. Here the judge found real value on the train's speed, which is disputed, and a danger only somewhat greater. That does not meet the test, so these findings do not support exclusion. The judge can still limit the harm, for example by telling the jury why the photograph is being shown.",
+    "per_choice": {
+     "A": "This is the right test, but not what the judge found. The judge found a danger only somewhat greater than the value. With a finding of 'substantially,' this would be the answer.",
+     "B": "Other ways to prove the point can lower the photograph's value, but the judge has already found that it has real value. The findings do not say that it is merely repetitive.",
+     "D": "Relevant evidence can be excluded. This photograph could be, if the judge had found that the danger substantially outweighed its value."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 403",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 401",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-dispatcher-log",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "hearsay_exceptions",
+   "skills": [
+    "business records"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A cyclist sued a delivery company, claiming that its truck 12 had swerved into him near a bridge. The company's drivers must phone in what they see on the road every hour. The dispatcher writes each report in a log as the call comes in, and the company plans its routes from the log.\n\nOne entry, made before anyone knew of an accident, reads: \"Driver 7 reports: just passed truck 12 at the bridge, going slowly in its own lane.\" Driver 7 has left the company and is not a witness. The company offers the entry to prove how truck 12 was being driven, and the dispatcher explains how the log is kept. The cyclist objects.\n\nShould the court admit the entry for that purpose?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the dispatcher did not see truck 12 himself."
+    },
+    {
+     "id": "B",
+     "text": "No, because the company is offering its own log in its own favor."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because both the driver and the dispatcher were doing their regular jobs."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because driver 7 has left the company and cannot be asked about it."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Everyone in the chain, from the driver who saw to the dispatcher who wrote, had a business duty to report.",
+    "trap": "The dispatcher only wrote down what someone else said, which looks like hearsay within hearsay that needs a second exception.",
+    "full": "Rule 803(6) admits a record made at or near the time by someone with knowledge, or from information transmitted by someone with knowledge, if it was kept in the course of a regular activity and making it was a regular practice. The person who saw and the person who wrote can be different, as long as both act for the business. Driver 7 saw the truck and reported it because his job required it. The dispatcher wrote it down at once. The company used the log for its own planning. United States v. Vigneau marks the limit: the exception does not reach statements by one who is not a part of the business.",
+    "per_choice": {
+     "A": "The rule allows information transmitted by someone with knowledge. This objection would be stronger if the report had come from a stranger who called in.",
+     "B": "A business may offer its own records. Self-interest matters if it makes a record untrustworthy, but this entry was made before anyone knew of an accident.",
+     "D": "The exception applies whether or not the speaker is available. His absence neither helps nor hurts."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 803(6)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "United States v. Vigneau, 187 F.3d 70 (1st Cir. 1999)",
+      "url": "https://static.case.law/f3d/187/cases/0070-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 805",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-drain-cleaner",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "hearsay_exceptions",
+   "skills": [
+    "statements to medical staff"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A child became ill at a rented house. An hour later, at the hospital, a nurse asked the child's mother what had happened. The mother, who was by then calm, answered, \"She drank drain cleaner from a jar under the sink. The landlord left it there without a label.\"\n\nThe nurse wanted to know so that the doctors could treat the child. Through a guardian, the child sues the landlord. The nurse will testify to what the mother said, and it is offered to prove the truth of both sentences. The landlord objects that it is hearsay.\n\nWhich part of the mother's answer, if any, is admissible?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "That the landlord left the jar there without a label, but not that the child drank drain cleaner from it"
+    },
+    {
+     "id": "B",
+     "text": "That the child drank drain cleaner from the jar, but not that the landlord left it there without a label"
+    },
+    {
+     "id": "C",
+     "text": "Both that the child drank drain cleaner from the jar and that the landlord left it there without a label"
+    },
+    {
+     "id": "D",
+     "text": "Neither that the child drank drain cleaner from the jar nor that the landlord left it there without a label"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Doctors need to know what made the child ill. They do not need to know who is to blame.",
+    "trap": "The whole answer was given to a nurse for treatment, but each part must be reasonably pertinent to treatment.",
+    "full": "Rule 803(4) admits a statement that is made for, and is reasonably pertinent to, medical diagnosis or treatment, and that describes medical history, symptoms or their general cause. The speaker need not be the patient, so a mother may speak for her child. What the child drank decides how to treat her, so that sentence comes in. Who left the jar there does nothing for treatment. It is about fault. The committee note gives a similar pair: a patient's statement that he was struck by a car would qualify, but not that the car was driven through a red light.",
+    "per_choice": {
+     "A": "This is reversed. The cause of the illness is what the staff needed.",
+     "C": "The second sentence would come in only if it helped with treatment. The name on a label might, but not who left the jar there.",
+     "D": "The first sentence fits the exception exactly. It would be out if the mother had been talking to a neighbor and no other exception applied."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 803(4)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Advisory committee's note to Federal Rule of Evidence 803(4) (1972)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2015-title28/pdf/USCODE-2015-title28-app-federalru-dup2-rule803.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-erased-camera",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "writings_recordings_and_photos",
+   "skills": [
+    "lost originals"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A store sued a former cashier for taking money from the till. A security guard was not at the store on the day in question. The next morning he watched the camera recording of that day. He will testify that it showed the cashier putting bills into her coat.\n\nThe store's camera system erases each recording after 30 days. The recording was erased in this way before anyone at the store suspected that there would be a lawsuit. The cashier objects that the recording itself is the only proper proof of what it showed.\n\nShould the court admit the guard's testimony?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because he did not see the cashier take the money."
+    },
+    {
+     "id": "B",
+     "text": "No, because the store allowed the recording to be erased."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the recording was lost without bad faith."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because he is telling the jury what he himself saw."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The guard is proving what a recording showed, so the original is required unless there is a good excuse. Here there is one.",
+    "trap": "He did watch something with his own eyes, but it was the recording, not the theft.",
+    "full": "Rule 1002 requires the original recording to prove its content. The guard knows only what the recording showed, so the rule applies to him. But Rule 1004(a) excuses the original, and allows other evidence of its content, if all the originals are lost or destroyed, and not by the proponent acting in bad faith. The system erased the recording on its usual schedule, before anyone at the store expected a lawsuit. That is not bad faith. No rule prefers one kind of secondary evidence to another, so the guard may describe the recording.",
+    "per_choice": {
+     "A": "He does not claim to have seen the theft. He saw the recording, and he may describe that if the original is excused.",
+     "B": "Allowing routine erasure is not bad faith. This would be right if the manager had erased the recording to keep the cashier from seeing it.",
+     "D": "What he saw was the recording, so he is proving its content. This would be right if he had been in the store and had seen the cashier himself."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 1002",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 1004(a)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-farrier-hoof",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "expert_testimony",
+   "skills": [
+    "who can be an expert"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The buyer of a horse sued the seller, claiming that the horse was already lame on the day of the sale. The buyer calls a farrier, a person who trims and shoes horses. He has worked on several thousand horses in 31 years and has often been asked by veterinarians to look at damaged hooves. He left school at 16, holds no certificate and has published nothing.\n\nHe examined the horse a week after the sale. He will testify that the ridges in its hoof show an injury at least three months old. The seller objects only that he is not qualified to give this opinion.\n\nHow should the court rule on the objection?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Sustain it, because his opinion on the age of an injury calls for medical training."
+    },
+    {
+     "id": "B",
+     "text": "Overrule it, because any person who saw the hoof could describe its condition."
+    },
+    {
+     "id": "C",
+     "text": "Overrule it, because long practical work with hooves can make him an expert."
+    },
+    {
+     "id": "D",
+     "text": "Sustain it, because nobody has shown that others in his field accept his work."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Experience alone can qualify an expert.",
+    "trap": "The word 'expert' brings degrees and papers to mind. The rule lists experience as an equal route.",
+    "full": "Rule 702 says that a witness may be qualified as an expert by knowledge, skill, experience, training, or education. The word 'or' matters: any one can be enough. The committee note to the rule speaks of 'skilled witnesses,' such as bankers or landowners who testify to land values. The farrier has worked on thousands of hooves in 31 years, and veterinarians seek his view. That is ample experience for an opinion about marks in a hoof. The seller did not challenge the reliability of his method, so the only question is qualification. He is qualified. The seller can bring out his lack of schooling on cross-examination.",
+    "per_choice": {
+     "A": "Training is one route, not the only one. This might be right if he offered an opinion on, say, how a drug affects the horse's blood.",
+     "B": "Dating an injury from ridges is more than description. He may do it because he is an expert, not because anybody could.",
+     "D": "Acceptance in the field bears on whether a method is reliable. The seller did not object on that ground."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 702 (qualification)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Advisory committee's note to Federal Rule of Evidence 702 (1972)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2015-title28/pdf/USCODE-2015-title28-app-federalru-dup2-rule702.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-ferry-handrail",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "privileges_and_policy_exclusions",
+   "skills": [
+    "later repairs"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A passenger fell when a wooden handrail on a ferry landing broke. She sued the ferry company for negligence. The company answered that the landing and its handrail belonged to the port, and that the port alone was responsible for keeping them in repair.\n\nAt trial the passenger offers proof that a week after her fall, the ferry company's own workers took out the wooden handrail and put in a steel one, without asking the port. The company objects. On request, the judge is ready to tell the jury how it may use the evidence.\n\nShould the evidence be admitted?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because the company denies that the handrail was in its charge."
+    },
+    {
+     "id": "B",
+     "text": "No, because the company accepts that the handrail was in its charge."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the company saw that the wooden handrail was dangerous."
+    },
+    {
+     "id": "D",
+     "text": "No, because the company made the change within a week of the fall."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The later repair is offered to show who controlled the handrail, and the company disputes that.",
+    "trap": "The rule against later repairs is so well known that people stop there. The purpose decides.",
+    "full": "Rule 407 keeps out evidence of measures taken after an injury that would have made it less likely, when offered to prove negligence, culpable conduct, a defect or a need for a warning. But the court may admit it for another purpose, such as proving ownership or control, if that is disputed. The company says that the port alone looked after the handrail. If that were so, its own workers would hardly have replaced the rail without asking. So the repair helps to prove control, which is a real issue in the case. The judge should tell the jury not to treat it as an admission of carelessness.",
+    "per_choice": {
+     "B": "The company says the opposite: that the port alone was responsible. If it had accepted control, there would be no dispute, and the repair would stay out.",
+     "C": "This would use the repair to prove fault, which the rule forbids.",
+     "D": "The rule covers any measure after the injury, soon or late. This would be the right result if the company had admitted that it controlled the rail."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 407",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 105",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-fired-nurse-sister",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "hearsay",
+   "skills": [
+    "earlier statements that agree with testimony"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A patient sued a hospital over an overdose. A nurse testified for the patient that a doctor had ordered ten times the right amount. On cross-examination, the hospital's lawyer brought out that the hospital had fired the nurse on May 1, and suggested that she had invented her story to get even.\n\nThe patient then calls the nurse's sister. She will testify that on April 10, over dinner, the nurse told her the same thing about the doctor's order. The patient offers it to answer the hospital's suggestion and to prove what the doctor ordered. The hospital objects.\n\nHow should the court rule?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Exclude it, because the nurse was not under oath when she told her sister."
+    },
+    {
+     "id": "B",
+     "text": "Admit it, because the nurse told her sister before she had a reason to lie."
+    },
+    {
+     "id": "C",
+     "text": "Exclude it, because it only repeats what the nurse has already told the jury."
+    },
+    {
+     "id": "D",
+     "text": "Admit it, because the nurse told her sister while the event was fresh in her mind."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "She told the same story before she was fired, so being fired cannot be the reason for the story.",
+    "trap": "A witness usually may not support herself by showing that she said the same thing before. A charge of a recent motive changes that.",
+    "full": "A witness's earlier consistent statement is not hearsay under Rule 801(d)(1)(B) if she testifies, can be cross-examined about it, and it is offered to rebut a charge that she recently made up her story or acted from a recent improper motive. Tome v. United States adds a condition: the statement must have been made before the alleged motive arose. The hospital says that the motive is her firing on May 1. She spoke to her sister on April 10. That answers the charge directly. Because the statement is not hearsay, the jury may also use it as proof of what the doctor ordered.",
+    "per_choice": {
+     "A": "No oath has ever been required for a consistent statement.",
+     "C": "Repetition alone would be a good objection if the hospital had not attacked her. The charge that she invented the story makes the earlier statement useful.",
+     "D": "Freshness is not the test. If she had told her sister on May 2, the event would still have been fresh, but the motive would already have existed."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 801(d)(1)(B)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Tome v. United States, 513 U.S. 150 (1995)",
+      "url": "https://static.case.law/us/513/cases/0150-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-forgiven-loan",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "impeachment",
+   "skills": [
+    "bias and past dishonest acts"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A skier sued a resort for injuries from a chairlift. A former lift mechanic testified for the skier that the lift had been jerking all morning. On cross-examination, the resort's lawyer asked him two questions. Had the skier's brother promised to cancel an \\$8,000 debt that the mechanic owed him if the skier won? Had the mechanic put a false job title on a loan application two years ago? The mechanic answered no to both. He has never been convicted of anything.\n\nThe resort then calls the brother's former bookkeeper. She heard the brother make the promise, and she has seen the false application. The skier objects to her testimony on both points.\n\nOn which point, if either, may she testify?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "The false application, but not the promise about the debt"
+    },
+    {
+     "id": "B",
+     "text": "Both the promise about the debt and the false application"
+    },
+    {
+     "id": "C",
+     "text": "Neither the promise about the debt nor the false application"
+    },
+    {
+     "id": "D",
+     "text": "The promise about the debt, but not the false application"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Outside evidence may prove a reason to favor one side, but not a past lie that has nothing to do with the case.",
+    "trap": "The mechanic denied both, and both make him look less honest. The law treats the two in different ways.",
+    "full": "The promise shows bias: the mechanic gains \\$8,000 if the skier wins. In United States v. Abel, the Supreme Court approved proof of bias and noted that courts allow extrinsic evidence of it, which means evidence from another source. So the bookkeeper may tell the jury what she heard. The false application is different. It suggests only that the mechanic is the kind of person who lies. Under Rule 608(b), the lawyer could ask him about it on cross-examination, but extrinsic evidence is not admissible to prove it, unless there was a criminal conviction. There was none. So the resort must take his answer on that point.",
+    "per_choice": {
+     "A": "This is reversed. The past lie is the one that may not be proved with another witness.",
+     "B": "This would be right if the lie on the application had led to a conviction for a crime of false statement, proved in the proper way.",
+     "C": "The rule against outside evidence covers past dishonest acts. A witness's stake in the case is never treated as a side issue."
+    },
+    "refs": [
+     {
+      "name": "United States v. Abel, 469 U.S. 45 (1984)",
+      "url": "https://static.case.law/us/469/cases/0045-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 608(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-former-tenant-drill",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "hearsay_exceptions",
+   "skills": [
+    "when the speaker must be unavailable"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Water from a broken pipe ruined a shop's stock. The shop sued the plumber who had fitted the pipe. The plumber calls a barber, who will testify that a former tenant of the building told him, \"I drilled into that pipe by mistake. I'll end up paying for all of this.\"\n\nThe former tenant is not a party. He lives eight miles from the courthouse and is in good health. The plumber's lawyer has not subpoenaed him and tells the judge that she expects him to deny the whole thing. The shop objects to the barber's testimony as hearsay.\n\nShould the barber's testimony be admitted to prove that the tenant drilled into the pipe?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because the tenant's words exposed him to having to pay for the damage."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because the plumber could not bring the tenant to court."
+    },
+    {
+     "id": "C",
+     "text": "No, because the tenant has no connection with either party to the case."
+    },
+    {
+     "id": "D",
+     "text": "No, because the plumber could have required the tenant to come and testify."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "A statement against interest comes in only if the speaker is unavailable. A person eight miles away is not.",
+    "trap": "The words are strongly against his interest, so the exception seems to fit. Its first condition is missing.",
+    "full": "Rule 804(b)(3) admits a statement that was so contrary to the speaker's interest that a reasonable person would have made it only if it were true. 'I'll end up paying' fits. But all the exceptions in Rule 804 require that the speaker be unavailable. Absence counts only if the proponent has not been able, by process or other reasonable means, to get him there or get his testimony, Rule 804(a). The plumber did not even try a subpoena. A fear that he will deny it is not unavailability. If he testifies and denies it, his earlier words can then be offered as an inconsistent statement.",
+    "per_choice": {
+     "A": "This is the second condition, and it is met. It would be enough if the tenant had died or could not be found.",
+     "B": "The tenant lives eight miles away and is healthy, and the plumber did not try a subpoena. If the tenant had died or could not be found, this would be right.",
+     "C": "A nonparty's statement against interest can come in. If he were a party opposed to the plumber, his words would come in as a party's statement."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 804(a)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 804(b)(3)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 801(d)(1)(A), as amended by the Supreme Court's order of April 8, 2026, effective December 1, 2026",
+      "url": "https://www.supremecourt.gov/orders/courtorders/frev26_da3i.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-gate-was-up",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "hearsay",
+   "skills": [
+    "a witness who changes her story"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A driver sued a railroad after a crossing accident in December 2026. The railroad calls a bystander, who testifies that the crossing gate was down when the driver went through.\n\nOn cross-examination, the driver's lawyer asks the bystander whether she told an insurance investigator a week after the accident, \"The gate was up.\" She admits that she said so and tries to explain the change. She was not under oath when she spoke to the investigator. Both lawyers question her fully about it.\n\nThe railroad asks the judge to instruct the jury not to treat the earlier statement as proof that the gate was up. Should the judge give this instruction?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because she was not under oath when she spoke to the investigator."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because she made the statement out of court and later withdrew it."
+    },
+    {
+     "id": "C",
+     "text": "No, because she made it while the accident was still fresh in her memory."
+    },
+    {
+     "id": "D",
+     "text": "No, because she testified and could be questioned about what she had said."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Since December 1, 2026, a testifying witness's inconsistent statement can be used as proof, even if it was not under oath.",
+    "trap": "The oath requirement was the law for fifty years, and older books and released questions still teach it.",
+    "full": "Rule 801(d)(1)(A) was amended by the Supreme Court's order of April 8, 2026, in force since December 1, 2026. A prior statement is not hearsay if the speaker testifies, is subject to cross-examination about it, and it is inconsistent with the testimony. The old rule also required that it had been given under penalty of perjury at a proceeding or deposition. Older books and released questions teach that old rule, so an unsworn statement could only impeach. Now it can prove the fact. The bystander testified and both sides questioned her about it. The jury may believe the earlier version, so the limiting instruction would be wrong.",
+    "per_choice": {
+     "A": "This was the right answer before December 1, 2026. The oath is no longer required.",
+     "B": "Words spoken out of court are hearsay unless a rule says otherwise. This rule does. It would not help if she had never testified.",
+     "C": "Freshness may make the jury believe it, but the rule does not ask about it. The result would be the same if she had spoken a year later."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 801(d)(1)(A), as amended by the Supreme Court's order of April 8, 2026, effective December 1, 2026",
+      "url": "https://www.supremecourt.gov/orders/courtorders/frev26_da3i.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Supreme Court order of April 8, 2026, amending Federal Rule of Evidence 801 (effective date)",
+      "url": "https://www.supremecourt.gov/orders/courtorders/frev26_da3i.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 801(c)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-handcuffed-outside",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "hearsay_exceptions",
+   "skills": [
+    "hearsay exceptions and confrontation"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Police were called to a house. They handcuffed the defendant and put him in a patrol car. Twenty minutes later, an officer sat down with his girlfriend in the kitchen, took out a notebook and asked her to describe what the defendant had done. Still sobbing and shaking, she said, \"He held a knife to my neck.\"\n\nAt the defendant's trial for assault, the girlfriend does not appear. The defendant has never had a chance to question her. The prosecutor offers her words through the officer. The judge finds that she was still under the stress of the event when she spoke. The defendant makes every proper objection.\n\nShould her words be admitted?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because she spoke while under the stress of a startling event."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because she was speaking to an officer who had come to help her."
+    },
+    {
+     "id": "C",
+     "text": "No, because too much time had passed since the attack for this exception."
+    },
+    {
+     "id": "D",
+     "text": "No, because she described a past crime to police and cannot be cross-examined."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "In a criminal case, passing the hearsay rule is not enough. Testimonial words also need confrontation.",
+    "trap": "The words are a true excited utterance, and in a civil case that would be the end of the question.",
+    "full": "The judge's finding means that Rule 803(2) is met. But the Sixth Amendment gives a criminal defendant the right to confront witnesses. Under Crawford v. Washington, a testimonial statement by someone who does not appear is barred unless she is unavailable and the defendant had an earlier opportunity to cross-examine her. Davis v. Washington says that statements to police are testimonial when there is no ongoing emergency and the main purpose is to prove past events for a later prosecution. The defendant was in the patrol car. The officer was taking notes about what had already happened. So her words are testimonial, and they must be excluded.",
+    "per_choice": {
+     "A": "This gets past the hearsay rule only. It would be enough in a civil case, or if she testified.",
+     "B": "Words spoken to meet an ongoing emergency are not testimonial. That would fit a call for help while he was still holding the knife.",
+     "C": "The judge found that she was still under stress, and 20 minutes can be short enough. The trouble is confrontation, not timing."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 803(2)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Davis v. Washington, 547 U.S. 813 (2006)",
+      "url": "https://static.case.law/us/547/cases/0813-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Crawford v. Washington, 541 U.S. 36 (2004)",
+      "url": "https://static.case.law/us/541/cases/0036-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-inspector-moves-children",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "hearsay",
+   "skills": [
+    "conduct that is not a statement"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A balcony fell at a hotel, and an injured guest sued. A hotel cook will testify that on the morning of the accident she watched a building inspector on his day off, who was staying there with his family. He looked up at the underside of the balcony for a minute. Then, without a word, he quickly moved his children's chairs from beneath it to the far side of the terrace.\n\nThe inspector did not know that anyone was watching. The guest offers this testimony to show that the balcony looked unsafe that morning. The hotel objects that it is hearsay.\n\nHow should the court rule on the objection?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Sustain it, because his conduct shows a belief that cannot be tested by cross-examination."
+    },
+    {
+     "id": "B",
+     "text": "Overrule it, because he was not trying to tell anyone anything by moving the chairs."
+    },
+    {
+     "id": "C",
+     "text": "Sustain it, because he moved the chairs to warn the people nearby."
+    },
+    {
+     "id": "D",
+     "text": "Overrule it, because he acted at once, while he was looking at the balcony."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Conduct counts as a statement only if the person meant it to say something.",
+    "trap": "His conduct does reveal what he thought, and he is not in court. That is not the test under the Federal Rules.",
+    "full": "Hearsay needs a 'statement.' Rule 801(a) defines this as an oral or written assertion, or nonverbal conduct, if the person intended it as an assertion. A nod is a statement, and so is pointing at someone in a lineup. The committee note says that nothing is an assertion unless it was intended to be one. The inspector spoke to nobody and did not know that he was being watched. He was protecting his children, not making a point. So there is no statement, and the hearsay rule does not apply. The risk that he was lying is small, because he was not saying anything.",
+    "per_choice": {
+     "A": "Older common law took this view. The Federal Rules ask what he meant to do. It would be hearsay if he had pointed at the balcony to warn another guest.",
+     "C": "He spoke to nobody and did not know that he was being watched. If he had meant to warn someone, his conduct would be a statement.",
+     "D": "Speed matters for an exception to the hearsay rule. No exception is needed, because there was no statement."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 801(a)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Advisory committee's note to Federal Rule of Evidence 801(a) (1972)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2015-title28/pdf/USCODE-2015-title28-app-federalru-dup2-rule801.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-inspector-pretrial",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "presenting_evidence",
+   "skills": [
+    "preserving error"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A tenant sued her landlord over a fall on a dark stairway. Before trial, the landlord moved to exclude the testimony of a building inspector. The tenant filed a written response that set out, point by point, what the inspector would say about the lighting. The judge said on the record, \"I am inclined to keep him out, but let us see how the evidence comes in. Raise it again when you are ready to call him.\"\n\nAt trial the tenant did not call the inspector or mention him again. The jury found for the landlord. On appeal the tenant argues that keeping the inspector out was an error that affected the outcome.\n\nThe landlord responds that the tenant did not preserve this claim. Is the landlord correct?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the tenant had told the judge what the inspector would say."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because the tenant let the matter drop after the judge left it open."
+    },
+    {
+     "id": "C",
+     "text": "No, because the judge had ruled definitely against the inspector."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the tenant had described the testimony only in a written paper."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Only a definite ruling lets a party stop asking. This judge had not made one.",
+    "trap": "The tenant did half of the job well: the judge knew what the inspector would say. But no final decision was ever made.",
+    "full": "To claim error in a ruling that excludes evidence, a party must tell the court the substance of the evidence. This is an offer of proof, Rule 103(a)(2). Under Rule 103(b), once the court rules definitively on the record, before or at trial, the party need not renew the offer. The word 'definitively' decides this case. The judge said what he was inclined to do, and told the tenant to raise it again. That was a tentative view, not a definite ruling. The tenant never asked for the real one. So the claim is not preserved, and the court of appeals would normally not consider it.",
+    "per_choice": {
+     "A": "This is needed, but it is not enough. There must also be a ruling that excludes the evidence, and the judge had put that off.",
+     "C": "The judge said only what he was inclined to do. This would be right if he had said, 'My ruling is final. The inspector will not testify.'",
+     "D": "A written description can be a good offer of proof. The claim fails because of what did not happen at trial."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 103(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 103(a)(2)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-killed-over-debt",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "hearsay_exceptions",
+   "skills": [
+    "wrongfully causing absence"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A defendant is on trial for murdering his business partner. The evidence shows that he killed her in a sudden quarrel over a debt. She had not accused him of any crime in court, and nobody expected her to testify about anything.\n\nA month before her death, she had calmly told a police officer who was investigating a burglary at their office, \"My partner said he would hurt me if I asked for my money.\" The prosecutor offers this statement. She argues that the defendant cannot object, because he is the one who made the partner unable to testify.\n\nShould the court accept the prosecutor's argument?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because his own wrongful act is the reason why she cannot testify."
+    },
+    {
+     "id": "B",
+     "text": "No, because he did not kill her in order to keep her from testifying."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because he killed her so that she could not testify."
+    },
+    {
+     "id": "D",
+     "text": "No, because he has not yet been convicted of causing her death."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "A party loses the objection only if he meant to stop the person from testifying.",
+    "trap": "It seems unfair for a killer to benefit from the victim's silence. The rule still asks why he killed her.",
+    "full": "Under Rule 804(b)(6), a party who wrongfully caused a speaker's unavailability cannot use the hearsay rule against her statements, but only if he did so intending that result. The Constitution works the same way. In Giles v. California, the Supreme Court held that a defendant forfeits the right to confront a witness only when he engaged in conduct designed to prevent the witness from testifying. Here he killed her in a sudden quarrel about money. Nobody expected her to be a witness. So he did not act to keep her from testifying, and the prosecutor's argument fails.",
+    "per_choice": {
+     "A": "The cause of her absence is not enough. This would be right if he had killed her to stop her from testifying against him about the burglary.",
+     "C": "This is the right test, but not what the evidence shows. He killed her in a quarrel over a debt, and nobody expected her to testify.",
+     "D": "No conviction is needed. The judge may find wrongdoing by the ordinary civil standard. What is missing is the purpose."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 804(b)(6)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Giles v. California, 554 U.S. 353 (2008)",
+      "url": "https://static.case.law/us/554/cases/0353-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-later-slips",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "relevance_and_exclusion",
+   "skills": [
+    "what evidence tends to prove"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A shopper slipped on the tile at a grocery's entrance on January 5 and sued the grocery. The grocery argues that its tile was not slippery and that, even if it was, nobody had given it any reason to know.\n\nThe shopper calls two other customers. They will testify that they slipped at the same spot on January 20 and January 28. The weather, the shoes and the tile were all much the same as on January 5, and nothing had been done to the entrance in between.\n\nFor which purpose, if any, is the two customers' testimony relevant?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "To show that the tile was slippery, but not that the grocery already knew it."
+    },
+    {
+     "id": "B",
+     "text": "To show that the grocery already knew of a danger, but not that the tile was slippery."
+    },
+    {
+     "id": "C",
+     "text": "To show both that the tile was slippery and that the grocery already knew it."
+    },
+    {
+     "id": "D",
+     "text": "To show neither that the tile was slippery nor that the grocery already knew it."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Ask what each fact makes more likely, and check the dates.",
+    "trap": "Other accidents often prove both danger and notice, so the dates are easy to skip over.",
+    "full": "Evidence is relevant if it makes a fact that matters more or less probable, Rule 401. Relevance is always relevance to something. The later slips happened at the same spot in much the same conditions. They make it more probable that the tile was slippery on January 5 too. But notice means what the grocery knew, or should have known, before the shopper fell. Falls on January 20 and 28 could not have told it anything on January 5. So the testimony is relevant to danger and not to notice.",
+    "per_choice": {
+     "B": "This is backwards. The later falls came too late to warn the grocery, but the matching conditions say a lot about the tile.",
+     "C": "This would be right if the two customers had slipped in December and the grocery had been told.",
+     "D": "This would be right if the conditions had been very different, for example if the grocery had waxed the tile on January 10."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 401",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 403",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-ledger-fire",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "privileges_and_policy_exclusions",
+   "skills": [
+    "marital privileges"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A husband is on trial in federal court for tax fraud. His wife, who is still married to him, has decided that she is willing to testify for the prosecution.\n\nShe would tell the jury two things. First, one afternoon she looked out of the window and saw him burning account books in the yard. Second, that night at the kitchen table, he told her that he had been hiding income for years. His business partner was sitting at the table with them and heard every word. The husband objects to all of her testimony.\n\nWhat may the wife tell the jury?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "What she saw in the yard, but not what he told her at the table"
+    },
+    {
+     "id": "B",
+     "text": "What he told her at the table, but not what she saw in the yard"
+    },
+    {
+     "id": "C",
+     "text": "Both what she saw in the yard and what he told her at the table"
+    },
+    {
+     "id": "D",
+     "text": "Neither what she saw in the yard nor what he told her at the table"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The wife may choose to testify, and only private talk between the two of them stays protected. A third person was listening.",
+    "trap": "The usual split is 'acts in, words out.' It depends on the words being private.",
+    "full": "In federal court, privilege comes from federal common law, Rule 501. In Trammel v. United States, the Supreme Court held that the witness-spouse alone may refuse to testify against the other. She is willing, so the husband cannot keep her off the stand. A separate privilege protects confidential communications between spouses. Pereira v. United States sets two limits. It generally extends only to utterances, and not to acts, so the burning is outside it. And the presence of a third party negatives the presumption of privacy. The partner sat at the table and heard everything. So the husband's words were not confidential either, and she may repeat them.",
+    "per_choice": {
+     "A": "This would be right if they had been alone in the room. His words would then be a private marital communication.",
+     "B": "The burning was an act that she saw, not a message to her. There is no reason to keep it out.",
+     "D": "This would be right if she had chosen not to testify. The choice is hers, not his."
+    },
+    "refs": [
+     {
+      "name": "Trammel v. United States, 445 U.S. 40 (1980)",
+      "url": "https://static.case.law/us/445/cases/0040-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Pereira v. United States, 347 U.S. 1 (1954)",
+      "url": "https://static.case.law/us/347/cases/0001-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 501",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-neighbor-cousin",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "impeachment",
+   "skills": [
+    "rehabilitating a witness"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A tenant sued his landlord after an outside stair collapsed. A neighbor, who is the tenant's cousin, testified for him that the stair had been loose for weeks. The landlord's lawyer asked her one question on cross-examination: \"Did you tell a bank last year that you had a job when you did not?\" The neighbor admitted that she had.\n\nThe tenant then calls the neighbor's pastor. He has known her for nine years and will testify that, in his opinion, she is a very truthful person. He knows nothing about the stair. The landlord objects.\n\nHow should the court rule on the pastor's testimony?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Exclude it, because the landlord showed only why she might favor the tenant."
+    },
+    {
+     "id": "B",
+     "text": "Exclude it, because the pastor knows nothing about the state of the stair."
+    },
+    {
+     "id": "C",
+     "text": "Admit it, because the pastor's opinion supports what she said about the stair."
+    },
+    {
+     "id": "D",
+     "text": "Admit it, because the landlord suggested that she is a dishonest person."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The question about the bank attacked her character for truthfulness, so the tenant may now support it.",
+    "trap": "She is the tenant's cousin, and evidence of bias alone would not open this door. But the landlord did not use that.",
+    "full": "Rule 608(a) allows evidence that a witness has a truthful character only after that character has been attacked. So ask what kind of attack was made. Showing a motive to favor one side is not enough. Renda v. King explains that bias relates only to a motive to lie in the particular case, not to a general tendency to lie. A past lie to a bank is different. It has nothing to do with this case, and its only point is that she is the kind of person who lies. That is an attack on character. The tenant may answer with an opinion, or with reputation, that she is truthful.",
+    "per_choice": {
+     "A": "This would be right if the landlord had asked only about the family tie or some gain that she hoped for.",
+     "B": "A character witness speaks about the person, not the event. His nine years with her are what matter.",
+     "C": "Character evidence supports her general honesty. It is not proof about the stair, and without the landlord's attack it would stay out."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 608(a)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Renda v. King, 347 F.3d 550 (3d Cir. 2003)",
+      "url": "https://static.case.law/f3d/347/cases/0550-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 608(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-open-valve-interview",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "privileges_and_policy_exclusions",
+   "skills": [
+    "attorney-client privilege in a company"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "After a chemical leak, a company's lawyer interviewed a warehouse worker in private so that she could advise the company about its legal position. The worker has no part in running the company. She described the leak, and the lawyer kept the interview confidential.\n\nA neighbor harmed by the leak later sued the company under a federal statute. At the worker's deposition, the neighbor's lawyer asked, \"What did you say to the company's lawyer about the tank valve?\" The company claimed the attorney-client privilege.\n\nMust the worker answer the question?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because it asks what she told the company's lawyer."
+    },
+    {
+     "id": "B",
+     "text": "No, because the lawyer interviewed her after the leak."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because it asks about a fact that she knows herself."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because she has no part in running the company."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The question is about the conversation with the lawyer, and that conversation is privileged.",
+    "trap": "Facts are never privileged, and she does know the facts. But listen to what the question asks for.",
+    "full": "Upjohn Co. v. United States holds that a company's privilege can cover talks between its lawyer and employees at any level, when the talks help the lawyer to advise the company. It is not limited to the people who run it. Upjohn also explains the line that decides this case. The privilege protects communications, not underlying facts. A witness must say what she knows, but cannot be made to answer, 'What did you say to the attorney?' The neighbor's lawyer asked exactly that. So she need not answer. He can still learn everything that she saw by asking a different question: 'Was the valve open that night?'",
+    "per_choice": {
+     "B": "Timing is not the reason. The interview is protected because it was a confidential talk to help the lawyer give legal advice.",
+     "C": "This would be right if the question had been, 'Was the valve open when you walked past it?'",
+     "D": "Upjohn rejects the idea that only managers' talks with the lawyer are protected."
+    },
+    "refs": [
+     {
+      "name": "Upjohn Co. v. United States, 449 U.S. 383 (1981)",
+      "url": "https://static.case.law/us/449/cases/0383-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 501",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-parking-deck-engineer",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "expert_testimony",
+   "skills": [
+    "the basis of an expert's opinion"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A driver was hurt when a parking deck collapsed, and she sued the builder. Her expert, a structural engineer, formed the opinion that the concrete had been poured in freezing weather. She relied partly on what a site worker had told her in an interview: \"It was well below freezing when we poured.\" Engineers in her field reasonably rely on interviews like this.\n\nThe worker did not testify, and no hearsay exception covers his words. The judge finds that hearing them would help the jury only a little in judging the opinion, and that jurors would probably take them as proof of the weather.\n\nWhat should the court allow the engineer to tell the jury?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Both her opinion and the worker's words to her"
+    },
+    {
+     "id": "B",
+     "text": "The worker's words to her, but not her opinion"
+    },
+    {
+     "id": "C",
+     "text": "Her opinion, but not the worker's words to her"
+    },
+    {
+     "id": "D",
+     "text": "Neither her opinion nor the worker's words to her"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "An expert may use inadmissible facts to reach an opinion, but that does not let the facts themselves in.",
+    "trap": "It seems natural that an expert who relies on something may repeat it. Rule 703 separates the two.",
+    "full": "Under Rule 703, an expert may base an opinion on facts that are not admissible if experts in the field would reasonably rely on that kind of fact. Engineers do rely on such interviews, so the opinion comes in. Telling the jury what the worker said is a separate step. The party who offers the opinion may disclose inadmissible facts only if their value in helping the jury to evaluate the opinion substantially outweighs their prejudicial effect. The judge found little value and a real danger that jurors would use the words as proof. So the words stay out.",
+    "per_choice": {
+     "A": "The words would come in if their help in judging the opinion substantially outweighed the danger. The judge found the opposite.",
+     "B": "This turns the rule around. The opinion is what the rule protects; the inadmissible basis is what it holds back.",
+     "D": "Reliance on hearsay does not spoil an opinion when experts in the field reasonably rely on that kind of information. It would if they did not."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 703",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-passenger-flew-home",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "impeachment",
+   "skills": [
+    "outside evidence of an inconsistent statement"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A motorcyclist sued a trucker after a crash at an intersection. The trucker's passenger, a stranger who had been given a ride, testified that the truck had a green light. The motorcyclist's lawyer cross-examined him only about the truck's speed. The court then excused the passenger, and he flew home to another country.\n\nThe next day the motorcyclist calls a tow operator. He will testify that an hour after the crash the passenger told him, \"We went through on red.\" Nothing had been said earlier in the trial about this conversation, and the motorcyclist gives no reason for that.\n\nWhat is the trucker's best objection to the tow operator's testimony?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "The passenger was never given a chance to explain or deny the statement."
+    },
+    {
+     "id": "B",
+     "text": "The passenger was not under oath when he spoke to the tow operator."
+    },
+    {
+     "id": "C",
+     "text": "The tow operator did not see the color of the light for himself."
+    },
+    {
+     "id": "D",
+     "text": "The passenger's statement was not one that the trucker made or adopted."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Since December 2024, the witness must get the chance to explain before the outside evidence comes in.",
+    "trap": "Under the older version of this rule, the chance to explain could come later. Many books still say so.",
+    "full": "The passenger's words contradict his testimony, so they could impeach him. The problem is order. Rule 613(b), as amended in 2024, says that outside evidence of a witness's prior inconsistent statement may not be admitted until after the witness has had an opportunity to explain or deny it, unless the court orders otherwise. The motorcyclist's lawyer never raised the conversation, let the passenger go, and offers no reason to excuse it. This objection fits the facts exactly. The other points would not keep the evidence out if the passenger had been asked first.",
+    "per_choice": {
+     "B": "No oath is needed to impeach. Since December 1, 2026, none is needed to use the statement as proof either, but the passenger must be open to cross-examination about it.",
+     "C": "The tow operator is reporting what he heard the passenger say, and he has personal knowledge of that. The objection would work if he claimed to know the color of the light.",
+     "D": "That would matter if the words were offered against the trucker as his own statement. They are offered to contradict the passenger."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 613(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 801(d)(1)(A), as amended by the Supreme Court's order of April 8, 2026, effective December 1, 2026",
+      "url": "https://www.supremecourt.gov/orders/courtorders/frev26_da3i.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 602",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-pastor-expense-reports",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "character_and_habit",
+   "skills": [
+    "testing a character witness"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A defendant is on trial for embezzling from a charity. He calls his pastor, who testifies that the defendant has an excellent reputation for honesty in the community.\n\nOn cross-examination, the prosecutor, who has a sound basis for the question, asks, \"Have you heard that he altered expense reports at his last job?\" The pastor says that he has not. The prosecutor then calls the defendant's former supervisor. She is ready to testify that she caught the defendant altering expense reports. The defendant objects.\n\nHow should the court rule on the supervisor's testimony?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Exclude it, because the prosecutor could raise this act only by asking the pastor."
+    },
+    {
+     "id": "B",
+     "text": "Exclude it, because the pastor was not first shown proof of the altered reports."
+    },
+    {
+     "id": "C",
+     "text": "Admit it, because the defendant chose to put his honesty before the jury."
+    },
+    {
+     "id": "D",
+     "text": "Admit it, because it contradicts what the pastor said on cross-examination."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Specific acts may be used to test the character witness, but not to prove character with a new witness.",
+    "trap": "The defendant did open the door. What matters now is the form of the prosecutor's reply.",
+    "full": "A criminal defendant may offer evidence of a pertinent good trait, and the prosecutor may then respond. Rule 405(a) controls the form. Character is proved by reputation or opinion. On cross-examination of a character witness, the court may allow questions about specific acts, to test how much the witness really knows. Michelson v. United States approved such questions. The rule goes no further. The supervisor would describe a specific act, and honesty is not an element of embezzlement that must be proved, so Rule 405(b) does not apply. The prosecutor must accept the pastor's answer. She could instead call someone who will give an opinion that the defendant is dishonest.",
+    "per_choice": {
+     "B": "The prosecutor needs a good-faith basis for the question, and she had one. She does not have to show the witness any proof.",
+     "C": "The open door lets the prosecutor offer reputation or opinion. The supervisor could testify that in her opinion he is dishonest, but not describe the act.",
+     "D": "The pastor said only that he had not heard of it. The supervisor's story does not show that this was untrue, and Rule 405 still limits the form."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 405(a)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 405(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Michelson v. United States, 335 U.S. 469 (1948)",
+      "url": "https://static.case.law/us/335/cases/0469-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-rental-application",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "impeachment",
+   "skills": [
+    "convictions for dishonest crimes"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a suit over an unpaid loan, an accountant testified for the lender that she had watched the borrower sign the note. On cross-examination, the borrower's lawyer asked her whether she had been convicted, three years ago, of knowingly making a false statement on a rental application. The crime is a misdemeanor with a maximum of 60 days in jail. She answered, \"No, never.\"\n\nThe borrower now offers a certified court record. It shows her conviction for that crime after a guilty plea. The lender objects that the crime was minor, that it has nothing to do with the loan and that she has already answered.\n\nHow should the court rule on the court record?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Admit it, because the crime required proof that she had made a false statement."
+    },
+    {
+     "id": "B",
+     "text": "Admit it, because she was given a chance to explain or deny the conviction."
+    },
+    {
+     "id": "C",
+     "text": "Exclude it, because the borrower must accept the answer that she gave."
+    },
+    {
+     "id": "D",
+     "text": "Exclude it, because the crime did not require proof of a lie."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "A conviction for a crime that required a lie must be admitted, however small the crime.",
+    "trap": "The rule that an examiner must take the witness's answer is about past acts. A conviction is the stated exception.",
+    "full": "Rule 608(b) says that extrinsic evidence, which means evidence from another source, may not be used to prove a witness's past dishonest acts. But it begins with an exception for a criminal conviction under Rule 609. Rule 609(a)(2) covers any crime, regardless of the punishment. The conviction must be admitted if the elements of the crime required proving, or the witness's admitting, a dishonest act or false statement. This crime is knowingly making a false statement, so it fits exactly. The conviction is only three years old, so the ten-year limit does not matter. The court has no choice, and it does not weigh prejudice first.",
+    "per_choice": {
+     "B": "A chance to explain or deny is the condition for proving a prior inconsistent statement. A conviction may be proved without it.",
+     "C": "This would be right if she had lied on the application but had never been convicted. Then the lawyer could ask, but not prove it.",
+     "D": "The crime is knowingly making a false statement, so a lie is an element. This would be right for a small crime such as trespass."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 609(a)(2)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 608(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-robbery-old-assault",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "impeachment",
+   "skills": [
+    "a criminal defendant's prior conviction"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A defendant is on trial for robbing a pharmacy. He testifies that he was at home with a fever that night. On cross-examination, the prosecutor seeks to ask him about his conviction for aggravated assault, a felony, four years ago.\n\nOutside the jury's hearing, the judge finds that the conviction has some value in showing whether the defendant is a truthful witness. The judge also finds that this value is about equal to the harm it would do him, because jurors may treat him as a violent man who deserves to be punished.\n\nShould the court allow the question about the conviction?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because its value does not outweigh the harm to him."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because the harm to him does not substantially outweigh its value."
+    },
+    {
+     "id": "C",
+     "text": "No, because assault is not a crime that requires proof of a dishonest act."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because the crime was a felony and is less than ten years old."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "When the witness is the defendant in a criminal case, the prosecutor must show that value outweighs harm. A tie keeps the conviction out.",
+    "trap": "The usual balance favors admission. For a criminal defendant who testifies, it is turned around.",
+    "full": "Rule 609(a)(1) has two tests for a felony that did not involve dishonesty. For most witnesses, the conviction comes in unless the harm substantially outweighs its value, the ordinary Rule 403 test. For a defendant in a criminal case, Rule 609(a)(1)(B) admits it only if its value outweighs its prejudicial effect to that defendant. The judge found the two about equal. Equal is not 'outweighs,' so the question may not be asked. The special rule protects defendants from being convicted for the kind of people they are.",
+    "per_choice": {
+     "B": "This is the ordinary Rule 403 test. It would be right if the witness were anyone other than the defendant.",
+     "C": "True, so the conviction is not let in automatically. But a felony that involved no dishonesty can still come in if its value outweighs the harm.",
+     "D": "Both facts are true. They let the judge weigh the conviction, but they do not settle how the weighing comes out."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 609(a)(1)(B)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 609(a)(2)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-several-hundred-bags",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "expert_testimony",
+   "skills": [
+    "experts and a criminal defendant's mental state"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A defendant is charged with possessing cocaine with intent to distribute it. He says that the cocaine was for his own use. Police found it in his kitchen with a scale and three hundred tiny empty bags.\n\nThe prosecutor calls a drug agent. The court finds her qualified by long experience and finds her method reliable. She will testify, \"Most people found with a scale and hundreds of small bags are preparing the drug for sale.\" She will not say anything about what the defendant himself meant to do. The defendant objects that the testimony is an opinion about his state of mind.\n\nHow should the court rule on this objection?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Sustain it, because she would tell the jury what the defendant meant to do."
+    },
+    {
+     "id": "B",
+     "text": "Overrule it, because she speaks of most people in that position and not of him."
+    },
+    {
+     "id": "C",
+     "text": "Sustain it, because his intent to sell is an element of the crime with which he is charged."
+    },
+    {
+     "id": "D",
+     "text": "Overrule it, because an expert may give an opinion on an issue that the jury must decide."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The rule bars an opinion about the defendant's own mental state. A statement about most people leaves the final step to the jury.",
+    "trap": "The testimony points straight at his intent, which is an element. But the rule turns on what the expert says about the defendant.",
+    "full": "Rule 704(b) says that in a criminal case an expert must not state an opinion about whether the defendant did or did not have a mental state that is an element of the crime. In Diaz v. United States, the Supreme Court read those words closely. An expert's conclusion that most people in a group have a particular mental state is not an opinion about the defendant, so it does not violate the rule. The agent says 'most people.' The jury must still decide whether this defendant is one of them. She could not say, 'He intended to sell,' or that everyone found with such things intends to sell.",
+    "per_choice": {
+     "A": "She speaks only of most people found with such things. If she had said, 'He meant to sell it,' this would be right.",
+     "C": "Intent is an element. That is why she could not say, 'This defendant meant to sell it.' She did not say that.",
+     "D": "This is the general rule, but a criminal defendant's mental state is the exception to it. The exception does not apply for a different reason."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 704(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Diaz v. United States, 602 U.S. 526 (2024)",
+      "url": "https://www.supremecourt.gov/opinions/23pdf/602us1r39_2b8e.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 704(a)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-social-worker-notes",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "privileges_and_policy_exclusions",
+   "skills": [
+    "psychotherapist privilege"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A family sued a police officer in federal court under a federal civil rights statute after he shot their son. After the shooting, the officer had regular counseling sessions with a licensed clinical social worker, who promised him that the talks were confidential.\n\nThe family asks the court to order the social worker to hand over her notes. They show that the officer discussed the shooting with her in detail and that no other record of his early account exists. The officer objects.\n\nShould the court order her to produce the notes?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because the family has shown that it cannot get this information elsewhere."
+    },
+    {
+     "id": "B",
+     "text": "No, because the notes record what a patient told his therapist in confidence."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the officer did not speak to her in confidence."
+    },
+    {
+     "id": "D",
+     "text": "No, because the family could ask the officer about the shooting at trial."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Confidential talks with a licensed therapist are privileged, and need does not overcome the privilege.",
+    "trap": "The family's need is real, and need does overcome some protections, such as the one for a lawyer's trial preparation.",
+    "full": "In a federal case on a federal claim, federal common law governs privilege, Rule 501. Jaffee v. Redmond recognized a privilege for confidential communications between a patient and a psychotherapist, and held that it covers licensed social workers who provide psychotherapy. The lower court there had wanted to weigh the patient's privacy against the need for the evidence in each case. The Supreme Court rejected that. A promise of confidentiality is worth little if a judge may later set it aside. So the family's need does not matter. The officer must still answer questions about what happened, because the facts themselves are not privileged.",
+    "per_choice": {
+     "A": "Special need can overcome the protection for a lawyer's trial materials. It does not overcome this privilege.",
+     "C": "She promised him that their talks were confidential. This would be right if he had known that she would report what he said to the police chief.",
+     "D": "He can be asked about the facts, but that is not why the notes are protected. They would be protected even if he could not be questioned."
+    },
+    "refs": [
+     {
+      "name": "Jaffee v. Redmond, 518 U.S. 1 (1996)",
+      "url": "https://static.case.law/us/518/cases/0001-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 501",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-stockroom-count",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "hearsay_exceptions",
+   "skills": [
+    "recorded recollection"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A wholesaler sued a warehouse for losing goods. On the day of delivery, the wholesaler's driver had counted the crates and written the numbers in his own notebook.\n\nAt trial the wholesaler calls the driver. He remembers making the delivery but not the numbers, and looking at the notebook page does not bring them back. He says that he wrote them down as he counted and took care to get them right. The court lets him read the page aloud. The warehouse sees that one number on the page helps its own case, so it asks the court to receive the page as an exhibit. The wholesaler objects.\n\nHow should the court rule on the wholesaler's objection?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Sustain it, because the page takes the place of testimony and may only be read aloud."
+    },
+    {
+     "id": "B",
+     "text": "Sustain it, because the driver has already told the jury the numbers on the page."
+    },
+    {
+     "id": "C",
+     "text": "Overrule it, because the page is a record that the wholesaler's business kept."
+    },
+    {
+     "id": "D",
+     "text": "Overrule it, because the warehouse is the one asking to have the page received."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The party who calls the witness may only have the record read. The other side may make it an exhibit.",
+    "trap": "Most people remember 'read it, but do not hand it to the jury.' The rule goes on to say who that limit binds.",
+    "full": "Rule 803(5) covers a record on a matter that the witness once knew about but now cannot recall well enough, that he made or adopted when it was fresh in his memory, and that accurately reflects what he knew. The driver's page meets all of this, so it could be read aloud. The rule then says that the record may be received as an exhibit only if offered by an adverse party. The limit stops a party from giving its own witness's notes extra weight in the jury room. The warehouse is the adverse party here. It may offer the page, and the wholesaler has no ground to object.",
+    "per_choice": {
+     "A": "This is the limit on the wholesaler, who called the driver. It does not bind the warehouse.",
+     "B": "Repetition can be a reason to keep something out, but the rule gives the adverse party the right to offer this very page.",
+     "C": "Nothing shows that the notebook was a regular business record. It came in because the driver once knew the numbers and vouched for the page."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 803(5)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 612(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-storeroom-list",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "presenting_evidence",
+   "skills": [
+    "refreshing recollection"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A caterer sued a hotel for the value of equipment destroyed when a hotel storeroom flooded. The caterer's assistant had packed the storeroom the night before. On direct examination she named six of the items but could not remember the rest.\n\nThe caterer's lawyer handed her a list. The caterer's husband, who had never been inside the storeroom, had typed it two weeks before trial from what he guessed had been there. The assistant read it, handed it back and named five more items. Asked whether she now remembered packing them, she said, \"Not really. But they were on the list, so they must have been there.\"\n\nThe hotel moves to strike her testimony about the five items. How should the court rule?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Deny the motion, because reading the list revived her memory."
+    },
+    {
+     "id": "B",
+     "text": "Deny the motion, because she packed the storeroom herself."
+    },
+    {
+     "id": "C",
+     "text": "Grant the motion, because she was repeating what the list said."
+    },
+    {
+     "id": "D",
+     "text": "Grant the motion, because she was shown the list on direct examination."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "She said that she does not remember the five items, so her testimony is only the list in another form.",
+    "trap": "Showing a witness a paper is allowed, and it often works. Here her own answer shows that it did not.",
+    "full": "A lawyer may use anything to refresh a witness's memory, even a paper written by someone with no knowledge. United States v. Rappy says that anything may revive a memory. But the evidence must then be the witness's own memory. Rule 602 allows a witness to testify only to matters of which she has personal knowledge. The assistant packed the storeroom, but she says that she does not remember these five items. She named them because the list did. The list itself is a guess by a man who was never there, so it could not come in as a record of what she once knew. Her testimony about the five items is struck.",
+    "per_choice": {
+     "A": "This would be right if she had said that she now remembered packing the five items. Then the list would have done its job.",
+     "B": "She had the chance to know what was there. That supports her testimony about the six items that she remembers, not about items that she does not.",
+     "D": "A lawyer may show a paper to refresh memory on direct examination, once the witness's memory has run out. The method was proper; the answer was not."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 602",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "United States v. Rappy, 157 F.2d 964 (2d Cir. 1946)",
+      "url": "https://static.case.law/f2d/157/cases/0964-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 612(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-teller-photo",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "hearsay",
+   "skills": [
+    "earlier identification"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A bank was robbed by a man without a mask. The next day a detective properly showed the teller twelve photographs. She picked out the defendant's and said, \"That's the robber.\"\n\nAt the trial two years later, the teller testifies that she remembers the robbery and remembers picking a photograph the next day, but that she can no longer picture the robber's face. She cannot say whether the defendant is the man. She answers all questions from both sides. The detective will testify that the photograph she picked was the defendant's.\n\nOver a hearsay objection, may the jury consider her choice as proof that the defendant was the robber?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because she identified him earlier and is now open to cross-examination."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because she picked the photograph while her memory was still fresh."
+    },
+    {
+     "id": "C",
+     "text": "No, because she can no longer say that the defendant is the robber."
+    },
+    {
+     "id": "D",
+     "text": "No, because she cannot be cross-examined about her choice."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "A testifying witness's earlier identification of a person is not hearsay, even if her memory has faded since.",
+    "trap": "Her failing memory seems to spoil the evidence. It goes to weight, and it is the reason why the rule exists.",
+    "full": "Rule 801(d)(1)(C) says that a prior statement is not hearsay if the speaker testifies, is subject to cross-examination about it, and it identifies a person as someone she perceived earlier. Her choice of photograph did that. Is a forgetful witness 'subject to cross-examination'? United States v. Owens says yes: ordinarily it is enough that the witness is on the stand, under oath, and responds willingly to questions. The witness there could not remember seeing his attacker. An early identification is often better evidence than one made in court. The detective may tell the jury which photograph it was.",
+    "per_choice": {
+     "B": "Freshness matters for a record that a witness made when her memory was good. The rule on identification does not ask about it.",
+     "C": "She need not repeat the identification in court. This would be right if she had refused to answer questions, or had not testified at all.",
+     "D": "She is on the stand, under oath and answering questions. Owens holds that this is enough, even when a witness's memory has failed."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 801(d)(1)(C)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "United States v. Owens, 484 U.S. 554 (1988)",
+      "url": "https://static.case.law/us/484/cases/0554-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-toxicologist-even-balance",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "expert_testimony",
+   "skills": [
+    "the standard for expert reliability"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A town resident sued a factory, claiming that its smoke made him ill. At a pretrial hearing the factory challenged the method that the resident's toxicologist had used to estimate how much smoke he had breathed. Both sides presented evidence about the method.\n\nThe judge then said: \"A reasonable jury could find this method reliable. But I have weighed the evidence, and I am evenly balanced. I cannot say that it is more probably reliable than not.\"\n\nThe toxicologist is highly qualified, and her testimony would help the jury if her method is sound. Should the court admit it?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the resident has not shown that the method is probably reliable."
+    },
+    {
+     "id": "B",
+     "text": "No, because the parties presented conflicting evidence about the method."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the resident has shown that the method is probably reliable."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because a reasonable jury could decide that the method is reliable."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The judge, not the jury, must first be persuaded that the method is more likely than not reliable. A tie means no.",
+    "trap": "Before the 2023 amendment, many courts left close questions like this to the jury. The new text was written to stop that.",
+    "full": "Rule 702 lets a qualified expert testify only if the proponent demonstrates to the court that it is more likely than not that the opinion meets each requirement, including that it is the product of reliable principles and methods. Those words were added in December 2023. The question is not whether a jury could find the method reliable. It is whether the judge does. This judge was evenly balanced, and an even balance is not 'more likely than not.' The resident has the burden, so he loses on this point. Once a judge has found a method reliable, the remaining doubts are for cross-examination.",
+    "per_choice": {
+     "B": "Conflicting evidence is normal. The judge may still find the method reliable. What sinks it here is that the judge was not persuaded.",
+     "C": "That is the right test, but the judge was evenly balanced. If the judge had been persuaded even slightly, this would be the answer.",
+     "D": "'A jury could find it' is the test for facts on which relevance depends, such as whether a letter was received. Expert reliability must first persuade the judge."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 702",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 104(a)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-tractor-photocopy",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "writings_recordings_and_photos",
+   "skills": [
+    "copies"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The buyer of a used tractor sued the seller for breach of a written warranty. The buyer offers a clear photocopy of their signed agreement, which contains a warranty paragraph.\n\nThe seller agrees that he signed the agreement and that the photocopy shows the whole of it. He argues that the paragraph covers only the engine, while the buyer says that it covers the whole tractor. The buyer admits that the original is in his desk at home and that he could have brought it. The seller objects to the photocopy on the ground that the original must be produced.\n\nShould the court admit the photocopy?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because the buyer has the original and could have brought it."
+    },
+    {
+     "id": "B",
+     "text": "No, because there is a real doubt whether it matches the original."
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the original is not close enough to the main issue."
+    },
+    {
+     "id": "D",
+     "text": "Yes, because nobody doubts that it matches the signed original."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "A photocopy is as good as the original unless there is a real doubt about it.",
+    "trap": "The 'best evidence' label suggests that the original must be used when it is at hand. For photocopies that is not so.",
+    "full": "Rule 1002 requires an original to prove the content of a writing, unless the rules provide otherwise. Rule 1003 does. A duplicate is admissible to the same extent as the original unless a genuine question is raised about the original's authenticity, or the circumstances make it unfair to use the duplicate. A photocopy is a duplicate. The seller agrees that he signed the agreement and that the copy is complete, so there is no such question and nothing unfair. The buyer does not have to explain why he left the original at home. An excuse is needed for other proof of content, such as a witness's memory, not for a duplicate.",
+    "per_choice": {
+     "A": "This would matter if the buyer wanted to describe the agreement from memory. A duplicate needs no excuse.",
+     "B": "The seller agrees that the copy shows the whole agreement. The parties argue only about meaning. This would be right if the seller claimed that a clause was missing from the copy.",
+     "C": "The agreement is the main issue in the case. The exception for unimportant writings does not fit, and it is not needed."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 1003",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 1002",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 1004(a)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-two-contractors",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "presenting_evidence",
+   "skills": [
+    "evidence admissible against one party"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A homeowner's roof burned. She sued a roofer and an electrician, two independent contractors who had worked there on the same day, and claimed that the carelessness of each had caused the fire. Each blames the other.\n\nThe homeowner calls a friend of the electrician. The friend will testify that the electrician told him the next day, \"I left a live wire bare up there, but the roofer's torch had the beam smoking before I even packed up.\" The electrician is in court but has not testified, and nobody plans to call him. Both the roofer and the electrician object that the testimony is hearsay.\n\nAgainst which defendant, if either, may the jury consider the electrician's words?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Against the electrician, but not against the roofer"
+    },
+    {
+     "id": "B",
+     "text": "Against the roofer, but not against the electrician"
+    },
+    {
+     "id": "C",
+     "text": "Against both the electrician and the roofer"
+    },
+    {
+     "id": "D",
+     "text": "Against neither the electrician nor the roofer"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "A party's own statement comes in against that party, not against a codefendant.",
+    "trap": "The words blame both men, and both are the homeowner's opponents. But only one of them said it.",
+    "full": "A statement is not hearsay when it is offered against the party who made it, Rule 801(d)(2)(A). These are the electrician's words, so the jury may consider them against him. As to the roofer, they are hearsay by somebody else. He did not make, adopt or authorize them. The exception for statements against interest does not help either. It needs an unavailable speaker, and the electrician is in court. When evidence is admissible against one party but not another, Rule 105 says that the court must, on timely request, limit it and instruct the jury. In a civil case that is the normal answer, and the evidence is not simply excluded.",
+    "per_choice": {
+     "B": "This is reversed. The roofer is the one who said nothing. It would be right if the roofer had made the statement.",
+     "C": "Being named in the statement does not make it the roofer's own. If he had heard it and agreed, he would have adopted it, and this could be right.",
+     "D": "This would throw away good evidence against the electrician. An instruction protects the roofer in a civil case."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 105",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 801(d)(2)(A)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 804(a)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-unmarked-powder",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "relevance_and_exclusion",
+   "skills": [
+    "chain of custody"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At a trial for possessing heroin, a police officer testified that he found a folded paper of brown powder on the defendant. He put it, unsealed, into a desk drawer where he kept powder taken from several people that week. He did not mark it. The next day he sent \"the brown powder\" to the laboratory in a plain envelope, but he cannot say which paper it came from.\n\nA laboratory analyst testified that the powder in the envelope was heroin. The prosecutor offers the powder as the powder found on the defendant. The defendant objects.\n\nHow should the court rule?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Sustain, because too little ties the tested powder to the defendant."
+    },
+    {
+     "id": "B",
+     "text": "Overrule, because gaps in the handling go to the weight of the powder."
+    },
+    {
+     "id": "C",
+     "text": "Sustain, because the officer did not test the powder before he sent it."
+    },
+    {
+     "id": "D",
+     "text": "Overrule, because the officer and the analyst both testified in court."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "There must be enough evidence for a jury to find that this is the powder taken from the defendant.",
+    "trap": "Small gaps in the handling do go to weight. This is not a small gap.",
+    "full": "Rule 901(a) requires evidence sufficient to support a finding that an item is what its proponent claims. Powder all looks alike, so the usual proof is a chain of custody: seals, marks and testimony about who held it. In Melendez-Diaz v. Massachusetts, the Supreme Court repeated that gaps in the chain normally go to weight rather than admissibility. 'Normally' has a limit. Here the officer mixed the paper with powder from other people, made no mark, and cannot say which paper he sent. A jury could only guess that the tested powder came from this defendant. So the powder is not authenticated and stays out.",
+    "per_choice": {
+     "B": "This would be right if the officer had sealed and numbered the packet, and only a clerk who had moved it on a shelf was missing.",
+     "C": "The officer need not test anything. What was missing was a way to tell one person's powder from another's.",
+     "D": "Both witnesses can be honest and still leave the link unproved. Neither can say whose powder was tested."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 901(a)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "United States v. Lott, 854 F.2d 244 (7th Cir. 1988), quoted in Melendez-Diaz v. Massachusetts, 557 U.S. 305 (2009)",
+      "url": "https://static.case.law/us/557/cases/0305-01.json",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Melendez-Diaz v. Massachusetts, 557 U.S. 305 (2009)",
+      "url": "https://static.case.law/us/557/cases/0305-01.json",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-van-three-crashes",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "character_and_habit",
+   "skills": [
+    "character as an element of a claim"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A cyclist was hit by a van that belonged to a rental firm and was driven by the firm's employee. She sued both. She claims that the employee drove carelessly that day. She also claims that the firm was negligent in trusting a van to him because it knew that he was an unfit driver.\n\nThe cyclist offers the firm's own file. It shows that in the past year the employee had caused three crashes in the firm's vans by running red lights, and that the firm had been told each time.\n\nFor which purpose, if any, is the evidence of the three crashes admissible?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "To prove both that he was an unfit driver the firm knew about and that he drove carelessly that day."
+    },
+    {
+     "id": "B",
+     "text": "To prove that he was an unfit driver and that the firm knew it, but not that he drove carelessly that day."
+    },
+    {
+     "id": "C",
+     "text": "To prove that he drove carelessly that day, but not that he was an unfit driver the firm knew about."
+    },
+    {
+     "id": "D",
+     "text": "To prove neither that he was an unfit driver the firm knew about nor that he drove carelessly that day."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Separate the two claims. In one, unfitness itself must be proved. In the other, it would only suggest that he did it again.",
+    "trap": "The same file fits one claim and is barred on the other, so 'admit' and 'exclude' are both incomplete.",
+    "full": "Rule 404(a)(1) bars evidence of a trait to prove that a person acted in line with it on one occasion. Using three crashes to show that he drove carelessly this time is exactly that. But when a trait is an essential element of a claim, there is no such inference. The committee note to Rule 404 gives this very example: the competency of the driver in a claim for negligently entrusting a vehicle to an incompetent driver. Rule 405(b) then allows proof by specific acts. So the crashes come in on the claim against the firm. On request, the court must tell the jury not to use them on the other claim.",
+    "per_choice": {
+     "A": "The second use is the forbidden step from 'he is a careless driver' to 'he was careless this time.'",
+     "C": "This is reversed. How he drove that day must be proved by evidence about that day.",
+     "D": "This would be right if the cyclist had sued only on the ground that he drove carelessly and the firm answers for its employee."
+    },
+    "refs": [
+     {
+      "name": "Advisory committee's note to Federal Rule of Evidence 404 (1972)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2015-title28/pdf/USCODE-2015-title28-app-federalru-dup2-rule404.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 405(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 404(a)(1)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 105",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-victim-violent-defendant-too",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "character_and_habit",
+   "skills": [
+    "a defendant's violent character"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A defendant is on trial for assaulting a man outside a bar. He testifies, \"The man swung at me first. I hit him once, to stop him.\" The defendant calls no other witness. Nobody has said anything about what either man is usually like.\n\nIn rebuttal, the prosecutor calls the defendant's former roommate. He is prepared to testify that in his opinion the defendant is a violent person who enjoys a fight. The defendant objects.\n\nIs the former roommate's testimony admissible?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because the defendant attacked the man's character first."
+    },
+    {
+     "id": "B",
+     "text": "Yes, because the defendant's claim of self-defense made his nature an issue."
+    },
+    {
+     "id": "C",
+     "text": "No, because the roommate would give an opinion and not describe events."
+    },
+    {
+     "id": "D",
+     "text": "No, because the defendant spoke only about what happened that night."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Telling the jury what the other man did that night is not evidence of what kind of man he is.",
+    "trap": "A defendant who attacks a victim's character does open the door to the same trait in himself. This defendant did not do that.",
+    "full": "Rule 404(a)(1) bars character evidence to show how a person acted on one occasion. In a criminal case, a defendant may open the door in two ways. He may offer evidence of his own good character, or evidence of the alleged victim's bad character. After the second, Rule 404(a)(2)(B) lets the prosecutor show the defendant's same trait. This defendant did neither. 'He swung at me first' is testimony about one event, not about a trait. So the prosecutor may not show that the defendant is a violent person. The only use of that evidence would be to suggest that he acted violently this time.",
+    "per_choice": {
+     "A": "The defendant described one act, not a trait. This would be right if he had called a witness to say that the man was known for starting fights.",
+     "B": "Self-defense raises the question of what happened. It does not make either man's character an element that must be proved.",
+     "C": "Opinion is the correct form when character evidence is allowed, Rule 405(a). The trouble is that it is not allowed here."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 404(a)(1)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 404(a)(2)(B)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 405(a)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "ng-ev-will-psychiatrist",
+   "exam": "nextgen-bar",
+   "section": "exam",
+   "type": "exam.evidence",
+   "subtype": "expert_testimony",
+   "skills": [
+    "opinions on the ultimate issue"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two sisters are fighting in a civil case over their late father's will. The only issue is whether, on the day he signed it, his mind was clear enough for him to know what he owned and who his close relatives were.\n\nThe older sister calls a psychiatrist. He never met the father, but he has studied the medical records of the father's last year, as psychiatrists regularly do. The court has found him qualified and his method reliable. He is prepared to say that in his opinion the father could not have known what he owned or who his relatives were on that day. The younger sister objects.\n\nHow should the court rule?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Sustain, because an expert may not state an opinion on a mental condition that decides the case."
+    },
+    {
+     "id": "B",
+     "text": "Overrule, because a witness who had known the father could have given the same opinion."
+    },
+    {
+     "id": "C",
+     "text": "Sustain, because the psychiatrist's opinion rests on records and not on his own examination."
+    },
+    {
+     "id": "D",
+     "text": "Overrule, because an expert may give an opinion on the issue that the jury must decide."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The ban on expert opinions about a mental state applies to defendants in criminal cases. This case is civil.",
+    "trap": "The well-known ban on mental-state opinions is an exception with narrow edges.",
+    "full": "Rule 704(a) says that an opinion is not objectionable just because it embraces an ultimate issue, which means the very question that the jury must answer. Rule 704(b) makes one exception. In a criminal case, an expert may not state whether the defendant had a mental state or condition that is an element of the crime or of a defense. This is a civil dispute over a will, so the exception does not apply. The opinion helps the jury with a medical question. He speaks of what the father could understand, and does not simply announce that the will is invalid.",
+    "per_choice": {
+     "A": "This would be right for the mental state of a defendant in a criminal trial, such as whether an accused man could tell right from wrong.",
+     "B": "A friend might describe what she saw, but that is not why the psychiatrist may testify. His opinion rests on medical training and on records.",
+     "C": "An expert need not observe the facts personally. Records that experts in the field reasonably rely on are a proper basis."
+    },
+    "refs": [
+     {
+      "name": "Federal Rule of Evidence 704(a)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 704(b)",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "Federal Rule of Evidence 703",
+      "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-evidence.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

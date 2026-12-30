@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smudge"
+version = "0.1.0"
+description = "Find what's costing you points. Prove you fixed it. Free practice for the GRE, LSAT, GMAT, SAT and ACT, a starting set for the MCAT, or add your own. Runs on your computer."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [{name = "Jack Riddle"}]
+keywords = ["lsat", "gre", "gmat", "sat", "act", "test-prep", "tutor", "mcp", "education"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+]
+dependencies = [
+    "tzdata; sys_platform == 'win32'",  # Windows has no time zones of its own
+    "pypdfium2>=5,<6",  # reads the official PDFs: text by position, and crops of graphs. No other packages come with it
+]
+
+[project.scripts]
+smudge = "smudge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+smudge = ["brand.json", "connect/card.html", "connect/icon.png", "migrations/*.sql", "web/**/*", "data/**/*"]

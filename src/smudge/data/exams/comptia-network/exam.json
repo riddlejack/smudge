@@ -1,0 +1,94 @@
+{
+  "id": "comptia-network",
+  "name": "CompTIA Network+",
+  "full_name": "CompTIA Network+ (N10-009)",
+  "group": "Technology",
+  "aliases": [
+    "comptia",
+    "network+",
+    "network plus",
+    "n10-009",
+    "networking"
+  ],
+  "status": "outline",
+  "edition": {
+    "year": "V9 (N10-009)",
+    "checked": "2026-12-22",
+    "from": "2024-06-20",
+    "next": "CompTIA estimates V9 will retire in 2027. No date is on its page yet."
+  },
+  "body": {
+    "name": "CompTIA",
+    "url": "https://www.comptia.org/en-us/certifications/network/"
+  },
+  "knowledge": true,
+  "scale": {
+    "kind": "points",
+    "min": 100,
+    "max": 900,
+    "unit": "scaled score",
+    "shown": "Scores run from 100 to 900 and 720 passes. This app shows only your own accuracy and never turns it into a scaled score.",
+    "pass": 720,
+    "scored_questions": 90
+  },
+  "sections": [
+    {
+      "id": "exam",
+      "name": "CompTIA Network+",
+      "short": "Network+",
+      "scored_sections": 1,
+      "questions_per_section": 90,
+      "scored_questions_per_test": 90,
+      "minutes": 90,
+      "seconds_per_question": 60,
+      "blocks": [
+        {
+          "name": "CompTIA Network+",
+          "questions": 90,
+          "minutes": 90
+        }
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "CompTIA Network+",
+      "minutes": 90
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, one answer",
+      "here": "yes"
+    },
+    {
+      "name": "Multiple response",
+      "here": "yes"
+    },
+    {
+      "name": "Performance-based questions",
+      "here": "no",
+      "note": "Hands-on tasks in a simulated screen. This app cannot show them."
+    }
+  ],
+  "missing": [
+    "There are no Smudge questions for this exam yet. This is the outline only: log practice you do elsewhere.",
+    "Performance-based questions cannot be practiced here."
+  ],
+  "links": [
+    {
+      "name": "Certification page",
+      "what": "The exam objectives and CompTIA's practice questions",
+      "url": "https://www.comptia.org/en-us/certifications/network/"
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 90
+}

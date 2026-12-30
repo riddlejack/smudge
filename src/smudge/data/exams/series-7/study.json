@@ -1,0 +1,2949 @@
+{
+ "format": 1,
+ "ways": {
+  "series-7.f1": [
+   "cards",
+   "tutor",
+   "timed"
+  ],
+  "series-7.f2": [
+   "cards",
+   "tutor",
+   "timed"
+  ],
+  "series-7.f3": [
+   "lesson",
+   "cards",
+   "timed"
+  ],
+  "series-7.f4": [
+   "cards",
+   "tutor",
+   "timed"
+  ]
+ },
+ "cards": [
+  {
+   "id": "s7-c-communications-types",
+   "scope": "series-7.f1.communications",
+   "kind": "rule",
+   "front": "What makes a written message a retail communication?",
+   "back": "It reaches more than 25 retail investors within any 30 calendar days. At 25 or fewer it is correspondence."
+  },
+  {
+   "id": "s7-c-communications-fund-filing",
+   "scope": "series-7.f1.communications",
+   "kind": "rule",
+   "front": "When must a firm file an advertisement for a specific mutual fund with FINRA?",
+   "back": "Within 10 business days of first use. If it has rankings that the firm or fund created, 10 business days before."
+  },
+  {
+   "id": "s7-c-communications-cmo",
+   "scope": "series-7.f1.communications",
+   "kind": "trap",
+   "front": "May an advertisement compare a CMO with a bank CD?",
+   "back": "No. FINRA bars comparing CMOs with any other investment, bank CDs included."
+  },
+  {
+   "id": "s7-c-communications-variable-name",
+   "scope": "series-7.f1.communications",
+   "kind": "rule",
+   "front": "How must an advertisement describe a variable annuity?",
+   "back": "Clearly as a variable annuity. It may not suggest that the product is a mutual fund."
+  },
+  {
+   "id": "s7-c-new-issues-accounts",
+   "scope": "series-7.f1.new_issues",
+   "kind": "pattern",
+   "front": "Who is responsible for unsold bonds in Eastern and Western accounts?",
+   "back": "Eastern (undivided): each member, by its percentage of everything unsold. Western (divided): each member, for its own bonds only."
+  },
+  {
+   "id": "s7-c-new-issues-restricted",
+   "scope": "series-7.f1.new_issues",
+   "kind": "rule",
+   "front": "Which relatives of a broker-dealer employee are \"immediate family\" under the new issue rule?",
+   "back": "Parents, spouse, siblings, children and the matching in-laws, plus anyone the person materially supports. Aunts, uncles and cousins are not."
+  },
+  {
+   "id": "s7-c-new-issues-reg-d",
+   "scope": "series-7.f1.new_issues",
+   "kind": "pattern",
+   "front": "How do Rule 506(b) and Rule 506(c) offerings differ?",
+   "back": "506(b): no general advertising, and up to 35 buyers who are not accredited. 506(c): advertising is allowed, but all buyers must be verified as accredited."
+  },
+  {
+   "id": "s7-c-new-issues-accredited",
+   "scope": "series-7.f1.new_issues",
+   "kind": "rule",
+   "front": "What income or net worth makes a person an accredited investor?",
+   "back": "Over \\$200,000 of income (\\$300,000 with a spouse or partner) in each of the last two years and expected again this year, or net worth over \\$1 million without the home."
+  },
+  {
+   "id": "s7-c-new-issues-cooling-off",
+   "scope": "series-7.f1.new_issues",
+   "kind": "rule",
+   "front": "What may a firm do with customers during the cooling-off period?",
+   "back": "Send the preliminary prospectus and note indications of interest. It may not accept orders or take money before the effective date."
+  },
+  {
+   "id": "s7-c-new-issues-48-hours",
+   "scope": "series-7.f1.new_issues",
+   "kind": "rule",
+   "front": "IPO of a company that has not filed SEC reports: when must a buyer have the preliminary prospectus?",
+   "back": "At least 48 hours before the firm sends the confirmation of sale."
+  },
+  {
+   "id": "s7-c-new-issues-144-holding",
+   "scope": "series-7.f1.new_issues",
+   "kind": "rule",
+   "front": "How long must restricted stock be held before a sale under Rule 144?",
+   "back": "Six months if the company files SEC reports, one year if it does not."
+  },
+  {
+   "id": "s7-c-new-issues-144-nonaffiliate",
+   "scope": "series-7.f1.new_issues",
+   "kind": "rule",
+   "front": "Which Rule 144 condition applies to a non-affiliate between six months and one year, for a reporting company?",
+   "back": "Current public information about the company. After one year, none. Volume limits, Form 144 and manner of sale are for affiliates."
+  },
+  {
+   "id": "s7-c-new-issues-144a",
+   "scope": "series-7.f1.new_issues",
+   "kind": "rule",
+   "front": "Who can buy in a Rule 144A sale?",
+   "back": "Qualified institutional buyers: most need at least \\$100 million of securities of unaffiliated issuers, and a broker-dealer needs \\$10 million. Individuals do not qualify."
+  },
+  {
+   "id": "s7-c-account-types-tic-jtwros",
+   "scope": "series-7.f2.account_types",
+   "kind": "pattern",
+   "front": "When one owner dies, how do tenants in common and joint tenants with survivorship differ?",
+   "back": "Tenants in common: the share goes to that owner's estate or heirs. Joint tenants with survivorship: it goes to the other owners."
+  },
+  {
+   "id": "s7-c-account-types-dvp",
+   "scope": "series-7.f2.account_types",
+   "kind": "rule",
+   "front": "What does DVP mean in an institutional account?",
+   "back": "Delivery versus payment. The customer's agent, usually a bank, pays only when the securities are delivered."
+  },
+  {
+   "id": "s7-c-account-types-name-change",
+   "scope": "series-7.f2.account_types",
+   "kind": "rule",
+   "front": "Who must approve a change of account name on an order?",
+   "back": "A qualified registered principal, in writing, after learning the facts. A change before execution needs approval before execution."
+  },
+  {
+   "id": "s7-c-retirement-ira-2027",
+   "scope": "series-7.f2.retirement",
+   "kind": "rule",
+   "front": "What are the IRA contribution limits for 2027?",
+   "back": "\\$7,500, plus \\$1,100 for people aged 50 or over. The limit covers all of a person's traditional and Roth IRAs together."
+  },
+  {
+   "id": "s7-c-retirement-401k-2027",
+   "scope": "series-7.f2.retirement",
+   "kind": "rule",
+   "front": "How much can a worker under 50 defer into a 401(k) in 2027?",
+   "back": "\\$25,500. Most people aged 50 and over can add \\$8,500, and those aged 60 to 63 can add \\$11,750."
+  },
+  {
+   "id": "s7-c-retirement-529-five",
+   "scope": "series-7.f2.retirement",
+   "kind": "rule",
+   "front": "What gift tax election is special to 529 plans?",
+   "back": "A gift of up to five years of the annual exclusion can go in at once and be spread over five years.",
+   "example": "2027: 5 x \\$20,000 = \\$100,000 for each donor and child."
+  },
+  {
+   "id": "s7-c-retirement-stock-options",
+   "scope": "series-7.f2.retirement",
+   "kind": "pattern",
+   "front": "When is a nonqualified employee stock option normally taxed as pay?",
+   "back": "At exercise, on the market value less the price paid. Later growth is a capital gain."
+  },
+  {
+   "id": "s7-c-documents-discretion",
+   "scope": "series-7.f2.documents",
+   "kind": "rule",
+   "front": "What must be in place before a representative uses discretion?",
+   "back": "The customer's written authorization, and the firm's written acceptance of the account."
+  },
+  {
+   "id": "s7-c-documents-time-price",
+   "scope": "series-7.f2.documents",
+   "kind": "trap",
+   "front": "Which choices may a representative make without written authority?",
+   "back": "Time and price only, and normally only until the end of that business day. The customer must set the security, the side and the amount."
+  },
+  {
+   "id": "s7-c-documents-durable-poa",
+   "scope": "series-7.f2.documents",
+   "kind": "rule",
+   "front": "What makes a power of attorney \"durable\"?",
+   "back": "It stays in force if the person who gave it becomes incapacitated."
+  },
+  {
+   "id": "s7-c-documents-employee-account",
+   "scope": "series-7.f2.documents",
+   "kind": "rule",
+   "front": "What does a broker-dealer employee need to open an account at another firm?",
+   "back": "The employer's written consent before the account is opened. The employee must also tell the other firm where he or she works."
+  },
+  {
+   "id": "s7-c-profile-care-parts",
+   "scope": "series-7.f2.profile",
+   "kind": "rule",
+   "front": "What are the three parts of the care obligation in Regulation Best Interest?",
+   "back": "Reasonable basis: right for some customers. Customer-specific: right for this one. Quantitative: a series of trades is not excessive."
+  },
+  {
+   "id": "s7-c-profile-tax-placement",
+   "scope": "series-7.f2.profile",
+   "kind": "trap",
+   "front": "Why is a municipal bond a poor fit for an IRA?",
+   "back": "The IRA already defers tax, and withdrawals from a traditional IRA are taxed as ordinary income. The customer takes a lower yield for nothing."
+  },
+  {
+   "id": "s7-c-profile-time-horizon",
+   "scope": "series-7.f2.profile",
+   "kind": "pattern",
+   "front": "What usually matters most for money needed within a year or two?",
+   "back": "Liquidity and safety of principal. A high income or a willingness to take risk does not change when the cash is needed."
+  },
+  {
+   "id": "s7-c-approvals-options-timeline",
+   "scope": "series-7.f2.approvals",
+   "kind": "rule",
+   "front": "Options account: what comes at or before approval, and what within 15 days after?",
+   "back": "At or before: the options disclosure document. Within 15 days after: the signed options agreement, and data sent to the customer to verify."
+  },
+  {
+   "id": "s7-c-approvals-uncovered",
+   "scope": "series-7.f2.approvals",
+   "kind": "rule",
+   "front": "What extra document goes to a customer approved to write uncovered options?",
+   "back": "The special written statement for uncovered option writers, at or before the first uncovered sale."
+  },
+  {
+   "id": "s7-c-approvals-senior-hold",
+   "scope": "series-7.f2.approvals",
+   "kind": "rule",
+   "front": "When may a firm place a temporary hold on a senior's money or trades?",
+   "back": "When it reasonably believes a customer aged 65 or over is being financially exploited. The first hold lasts at most 15 business days."
+  },
+  {
+   "id": "s7-c-approvals-day-trading",
+   "scope": "series-7.f2.approvals",
+   "kind": "rule",
+   "front": "What must a firm that promotes day trading do before opening a retail account?",
+   "back": "Approve the account for day trading, or get the customer's written statement that it will not be used for that. A risk statement is also due."
+  },
+  {
+   "id": "s7-c-retirement-erisa-scope",
+   "scope": "series-7.f2.retirement",
+   "kind": "rule",
+   "front": "Which retirement plans does ERISA leave out?",
+   "back": "Government plans, and church plans that have not elected coverage. It covers most plans of private employers."
+  },
+  {
+   "id": "s7-c-retirement-erisa-fiduciary",
+   "scope": "series-7.f2.retirement",
+   "kind": "rule",
+   "front": "What must an ERISA fiduciary do?",
+   "back": "Act only in the interest of plan participants, act prudently, diversify, follow the plan documents and pay only reasonable expenses."
+  },
+  {
+   "id": "s7-c-retirement-defined-benefit",
+   "scope": "series-7.f2.retirement",
+   "kind": "pattern",
+   "front": "Which business owner is a defined benefit plan best suited to?",
+   "back": "One with steady income who wants larger deductible contributions than other plans allow. The employer must fund the promised benefit."
+  },
+  {
+   "id": "s7-c-retirement-employer-must-pay",
+   "scope": "series-7.f2.retirement",
+   "kind": "pattern",
+   "front": "Profit-sharing, money purchase, SIMPLE IRA: in which may the employer skip a year?",
+   "back": "Profit-sharing only. The other two require a contribution every year."
+  },
+  {
+   "id": "s7-c-retirement-coverdell",
+   "scope": "series-7.f2.retirement",
+   "kind": "rule",
+   "front": "What are the contribution limit and age limits for a Coverdell account?",
+   "back": "\\$2,000 a year for each child from all givers together, until age 18. The money must generally be out by age 30. Special needs beneficiaries are exempt from both ages."
+  },
+  {
+   "id": "s7-c-documents-sar",
+   "scope": "series-7.f2.documents",
+   "kind": "rule",
+   "front": "When must a broker-dealer file a suspicious activity report?",
+   "back": "For \\$5,000 or more of suspicious activity, within 30 calendar days of detecting it, or up to 60 if no suspect is known."
+  },
+  {
+   "id": "s7-c-documents-privacy-notice",
+   "scope": "series-7.f2.documents",
+   "kind": "rule",
+   "front": "When does a new customer get the firm's privacy notice?",
+   "back": "No later than when the customer relationship begins."
+  },
+  {
+   "id": "s7-c-documents-opt-out",
+   "scope": "series-7.f2.documents",
+   "kind": "trap",
+   "front": "What does a privacy opt-out not stop?",
+   "back": "Sharing needed to process, settle or service the customer's own transactions. It stops sharing with unaffiliated companies for their own use."
+  },
+  {
+   "id": "s7-c-documents-opt-out-time",
+   "scope": "series-7.f2.documents",
+   "kind": "rule",
+   "front": "How long is a reasonable time for a customer to opt out after the notice is mailed?",
+   "back": "30 days is the example the SEC gives."
+  },
+  {
+   "id": "s7-c-profile-reinvestment-risk",
+   "scope": "series-7.f2.profile",
+   "kind": "pattern",
+   "front": "Customer needs a fixed sum on a known date and does not want to reinvest coupons. What fits?",
+   "back": "A zero-coupon bond due on that date. Treasury STRIPS also remove the credit risk."
+  },
+  {
+   "id": "s7-c-profile-liquidity-real-estate",
+   "scope": "series-7.f2.profile",
+   "kind": "trap",
+   "front": "Which real estate investment can be sold on any trading day?",
+   "back": "An exchange-traded REIT. Non-traded REITs, limited partnerships and interval funds may not return cash when it is needed."
+  },
+  {
+   "id": "s7-c-equity-right-value",
+   "scope": "series-7.f3.equity",
+   "kind": "formula",
+   "front": "How do you find the value of one right, before and after the ex-rights date?",
+   "back": "Before: (market price - subscription price) / (rights needed + 1). After: the same, but divide by the rights needed only.",
+   "example": "Ex-rights at \\$46, 4 rights plus \\$40 a share: \\$6 / 4 = \\$1.50."
+  },
+  {
+   "id": "s7-c-equity-warrant-split",
+   "scope": "series-7.f3.equity",
+   "kind": "rule",
+   "front": "A warrant has an anti-dilution clause. What happens to it in a 2-for-1 stock split?",
+   "back": "It buys twice as many shares at half the price each. The total cost to exercise stays the same.",
+   "example": "One share at \\$30 becomes two shares at \\$15."
+  },
+  {
+   "id": "s7-c-equity-penny-steps",
+   "scope": "series-7.f3.equity",
+   "kind": "rule",
+   "front": "What must a firm do before it sells a recommended penny stock to a new retail customer?",
+   "back": "Give the risk disclosure document and get it acknowledged, approve the account as suitable, and get a written agreement to the trade. Wait two business days after sending each document."
+  },
+  {
+   "id": "s7-c-equity-penny-established",
+   "scope": "series-7.f3.equity",
+   "kind": "rule",
+   "front": "Who is an established customer under the penny stock rules?",
+   "back": "One with a trade or deposit at the firm more than a year ago, or with three penny stock purchases on separate days in different issuers."
+  },
+  {
+   "id": "s7-c-equity-adr-dividends",
+   "scope": "series-7.f3.equity",
+   "kind": "trap",
+   "front": "A foreign country withholds tax on an ADR dividend. What can the U.S. holder usually do about it?",
+   "back": "Claim a foreign tax credit on the U.S. return, if the holding period and other rules are met."
+  },
+  {
+   "id": "s7-c-equity-ecn-dark-pool",
+   "scope": "series-7.f3.equity",
+   "kind": "pattern",
+   "front": "How does an ECN differ from a dark pool in what it shows?",
+   "back": "An ECN displays its orders to others. A dark pool hides them until they trade. Trades on both are reported."
+  },
+  {
+   "id": "s7-c-analysis-lifo-fifo",
+   "scope": "series-7.f3.analysis",
+   "kind": "pattern",
+   "front": "Prices are rising. What does LIFO do to profit and to inventory, compared with FIFO?",
+   "back": "LIFO gives a higher cost of goods sold, so profit is lower. Inventory on the balance sheet is lower too."
+  },
+  {
+   "id": "s7-c-analysis-alpha-formula",
+   "scope": "series-7.f3.analysis",
+   "kind": "formula",
+   "front": "What is the formula for alpha?",
+   "back": "Actual return - [risk-free rate + beta x (market return - risk-free rate)]. A positive alpha beat what its beta called for."
+  },
+  {
+   "id": "s7-c-analysis-debt-to-equity",
+   "scope": "series-7.f3.analysis",
+   "kind": "formula",
+   "front": "What does the debt-to-equity ratio compare, and what does a high one warn of?",
+   "back": "Total debt with stockholders' equity. A high ratio means more leverage and a greater risk of bankruptcy."
+  },
+  {
+   "id": "s7-c-analysis-cash-flow",
+   "scope": "series-7.f3.analysis",
+   "kind": "trap",
+   "front": "Why is depreciation added back to net income to estimate cash flow?",
+   "back": "It lowers reported profit, but no cash leaves the company when it is recorded. Depletion and amortization work the same way."
+  },
+  {
+   "id": "s7-c-analysis-payout-coverage",
+   "scope": "series-7.f3.analysis",
+   "kind": "formula",
+   "front": "How do you find the dividend payout ratio on common stock?",
+   "back": "Common dividends divided by earnings available to common, which is net income less preferred dividends.",
+   "example": "\\$0.80 dividend on \\$2.00 of earnings a share: 40%."
+  },
+  {
+   "id": "s7-c-analysis-partial-tender",
+   "scope": "series-7.f3.analysis",
+   "kind": "rule",
+   "front": "In a partial tender offer, how many shares may a customer tender?",
+   "back": "No more than the customer's net long position. Tendering borrowed shares, called short tendering, is prohibited."
+  },
+  {
+   "id": "s7-c-taxes-conversion-basis",
+   "scope": "series-7.f3.security_taxes",
+   "kind": "rule",
+   "front": "A customer converts a bond into the same company's common stock. Is that taxed, and what is the stock's basis?",
+   "back": "Generally not taxed. The basis of the bond, plus any cash paid, becomes the basis of the shares.",
+   "example": "A \\$1,000 bond converted into 40 shares: \\$25 a share."
+  },
+  {
+   "id": "s7-c-taxes-spinoff-basis",
+   "scope": "series-7.f3.security_taxes",
+   "kind": "rule",
+   "front": "How are basis and holding period set for shares received in a tax-free spinoff?",
+   "back": "The old basis is split between the two stocks by market value. The new shares take the holding period of the old ones."
+  },
+  {
+   "id": "s7-c-taxes-rights-basis",
+   "scope": "series-7.f3.security_taxes",
+   "kind": "rule",
+   "front": "Nontaxable rights are worth 15% or more of the old stock when received. If they are exercised or sold, what happens to basis?",
+   "back": "The basis of the old stock must be split between the stock and the rights. Below 15%, the rights have a zero basis unless the holder chooses to split it."
+  },
+  {
+   "id": "s7-c-taxes-netting-order",
+   "scope": "series-7.f3.security_taxes",
+   "kind": "pattern",
+   "front": "In what order are capital gains and losses netted?",
+   "back": "Short-term against short-term, long-term against long-term, then the two results against each other.",
+   "example": "A net loss offsets up to \\$3,000 of other income a year. The rest carries forward."
+  },
+  {
+   "id": "s7-c-taxes-wash-sale-reach",
+   "scope": "series-7.f3.security_taxes",
+   "kind": "trap",
+   "front": "A customer sells a stock at a loss. Besides the stock itself, what can trigger a wash sale if bought within 30 days before or after?",
+   "back": "A call or other option to buy the stock, or a convertible that is substantially identical. Purchases by a spouse or in the customer's IRA count too."
+  },
+  {
+   "id": "s7-c-taxes-identify-shares",
+   "scope": "series-7.f3.security_taxes",
+   "kind": "rule",
+   "front": "What must a customer do to sell particular shares and not the oldest?",
+   "back": "Tell the broker which shares at the time of the sale, and get written confirmation."
+  },
+  {
+   "id": "s7-c-disclosures-estate-gift-2027",
+   "scope": "series-7.f3.disclosures",
+   "kind": "rule",
+   "front": "What are the 2027 gift and estate tax exclusions?",
+   "back": "\\$20,000 a year for each person receiving gifts. The unified lifetime amount for gifts and estates is \\$15,480,000."
+  },
+  {
+   "id": "s7-c-disclosures-put-call-ratio",
+   "scope": "series-7.f3.disclosures",
+   "kind": "pattern",
+   "front": "How does a contrarian read a very high put/call ratio?",
+   "back": "As bullish. Heavy put buying shows widespread fear, which contrarians take as a sign that a market bottom is near."
+  },
+  {
+   "id": "s7-c-disclosures-bond-buyer",
+   "scope": "series-7.f3.disclosures",
+   "kind": "rule",
+   "front": "How do the Bond Buyer's 20-Bond and 11-Bond indexes differ?",
+   "back": "The 20-Bond Index averages yields on 20 general obligation bonds maturing in 20 years. The 11-Bond Index uses 11 of those, with a higher average rating."
+  },
+  {
+   "id": "s7-c-disclosures-net-trade",
+   "scope": "series-7.f3.disclosures",
+   "kind": "rule",
+   "front": "What must a firm have before it trades with a retail customer on a net basis?",
+   "back": "The customer's written consent, order by order."
+  },
+  {
+   "id": "s7-c-disclosures-support-resistance",
+   "scope": "series-7.f3.disclosures",
+   "kind": "pattern",
+   "front": "What do support, resistance and breakout mean on a chart?",
+   "back": "Support is where declines tend to stop. Resistance is where rises tend to stop. A breakout is a move through either one."
+  },
+  {
+   "id": "s7-c-disclosures-control-relationship",
+   "scope": "series-7.f3.disclosures",
+   "kind": "rule",
+   "front": "A dealer is controlled by the issuer of a municipal bond. What must happen before it trades that bond in a discretionary account?",
+   "back": "The dealer must disclose the control relationship, and the customer must specifically authorize the trade."
+  },
+  {
+   "id": "s7-c-records-statement-frequency",
+   "scope": "series-7.f3.records",
+   "kind": "rule",
+   "front": "How often must a firm send account statements?",
+   "back": "At least once every calendar quarter if the account had a position, a balance or activity."
+  },
+  {
+   "id": "s7-c-records-penny-statement",
+   "scope": "series-7.f3.records",
+   "kind": "rule",
+   "front": "How often must a firm send a statement to a customer holding a penny stock it recommended and sold?",
+   "back": "Monthly, showing the number of shares and the estimated market value. It can become quarterly after six months with no penny stock trades."
+  },
+  {
+   "id": "s7-c-records-confirmation-role",
+   "scope": "series-7.f3.records",
+   "kind": "rule",
+   "front": "What must a stock trade confirmation say about the firm's role and pay?",
+   "back": "Whether it acted as agent or principal. As agent, it shows the commission. As principal in a listed stock, it shows any difference between the reported price and the customer's price."
+  },
+  {
+   "id": "s7-c-records-address-change",
+   "scope": "series-7.f3.records",
+   "kind": "rule",
+   "front": "A customer changes address. Where does the firm send notice of the change, and by when?",
+   "back": "To the old address, within 30 days after it learns of the change."
+  },
+  {
+   "id": "s7-c-records-retention",
+   "scope": "series-7.f3.records",
+   "kind": "rule",
+   "front": "How long must a firm keep account records, and how long order tickets and confirmations?",
+   "back": "Account records: at least six years after the account closes or the record is replaced. Order tickets and confirmations: three years."
+  },
+  {
+   "id": "s7-c-records-recruited-rep",
+   "scope": "series-7.f3.records",
+   "kind": "rule",
+   "front": "A representative changes firms and asks former customers to follow. What must the new firm give them?",
+   "back": "FINRA's educational communication, which sets out what to consider before moving an account."
+  },
+  {
+   "id": "s7-c-taxes-inherited",
+   "scope": "series-7.f3.security_taxes",
+   "kind": "rule",
+   "front": "What are the basis and the holding period of inherited stock?",
+   "back": "Basis: normally the market value on the date of death. Any gain or loss is long term, however long the heir has held it."
+  },
+  {
+   "id": "s7-c-taxes-gift-basis",
+   "scope": "series-7.f3.security_taxes",
+   "kind": "rule",
+   "front": "Stock is worth less than the giver's cost when it is given. What basis does the receiver use?",
+   "back": "The giver's basis for a gain, and the value on the gift date for a loss. A sale between the two gives neither."
+  },
+  {
+   "id": "s7-c-analysis-inventory-turnover",
+   "scope": "series-7.f3.analysis",
+   "kind": "formula",
+   "front": "What is the inventory turnover ratio?",
+   "back": "Cost of goods sold divided by average inventory. A higher figure means goods sell faster."
+  },
+  {
+   "id": "s7-c-analysis-return-on-equity",
+   "scope": "series-7.f3.analysis",
+   "kind": "formula",
+   "front": "What is the formula for return on common equity?",
+   "back": "(Net income - preferred dividends) divided by average common equity."
+  },
+  {
+   "id": "s7-c-disclosures-bond-buyer-revenue",
+   "scope": "series-7.f3.disclosures",
+   "kind": "rule",
+   "front": "What is in the Bond Buyer's Revenue Bond Index, and in its Municipal Bond Index?",
+   "back": "Revenue Bond Index: 25 revenue bonds maturing in 30 years, shown as a yield. Municipal Bond Index: 40 long-term municipal bonds, shown as a price in points and 32nds."
+  },
+  {
+   "id": "s7-c-records-acats",
+   "scope": "series-7.f3.records",
+   "kind": "rule",
+   "front": "What are the two deadlines for the old firm in an account transfer through ACATS?",
+   "back": "One business day to validate or take exception to the instruction, then three business days to complete the transfer."
+  },
+  {
+   "id": "s7-c-packaged-max-charge",
+   "scope": "series-7.f3.packaged",
+   "kind": "rule",
+   "front": "What is the most a fund with no 12b-1 fee may charge in sales charges?",
+   "back": "8.5% of the offering price. It is lower if the fund does not offer breakpoints and rights of accumulation."
+  },
+  {
+   "id": "s7-c-packaged-12b1-caps",
+   "scope": "series-7.f3.packaged",
+   "kind": "rule",
+   "front": "What are the yearly caps on a fund's 12b-1 fees?",
+   "back": "0.75% of net assets for sales and 0.25% for service. A fund that calls itself no-load may charge at most 0.25% in all."
+  },
+  {
+   "id": "s7-c-packaged-loi-vs-roa",
+   "scope": "series-7.f3.packaged",
+   "kind": "pattern",
+   "front": "How does a letter of intent differ from rights of accumulation?",
+   "back": "The letter counts money you promise to invest, often over 13 months. Rights of accumulation count what you already own plus the new purchase."
+  },
+  {
+   "id": "s7-c-packaged-cdsc",
+   "scope": "series-7.f3.packaged",
+   "kind": "rule",
+   "front": "What happens to a contingent deferred sales charge over time?",
+   "back": "It falls the longer the shares are held and in the end reaches zero. It is paid when shares are redeemed."
+  },
+  {
+   "id": "s7-c-packaged-redemption-time",
+   "scope": "series-7.f3.packaged",
+   "kind": "rule",
+   "front": "How soon must a mutual fund pay for redeemed shares, and at what price?",
+   "back": "Within 7 days, at the net asset value next computed after the order arrives."
+  },
+  {
+   "id": "s7-c-packaged-withdrawal-plan",
+   "scope": "series-7.f3.packaged",
+   "kind": "trap",
+   "front": "A fund investor takes a fixed dollar amount each month under a withdrawal plan. What is the danger?",
+   "back": "The fund sells shares to make the payment. If payments are larger than the fund's earnings, the principal can run out."
+  },
+  {
+   "id": "s7-c-packaged-muni-fund-tax",
+   "scope": "series-7.f3.packaged",
+   "kind": "rule",
+   "front": "How are the two kinds of payout from a municipal bond fund taxed?",
+   "back": "Exempt-interest dividends are free of regular federal tax. Capital gain distributions are taxed."
+  },
+  {
+   "id": "s7-c-packaged-reit-tests",
+   "scope": "series-7.f3.packaged",
+   "kind": "rule",
+   "front": "What must a REIT do to avoid corporate tax on what it pays out?",
+   "back": "Pay out at least 90% of its taxable income, not counting capital gains, and keep at least 75% of its assets in real estate, cash and government securities."
+  },
+  {
+   "id": "s7-c-packaged-reit-kinds",
+   "scope": "series-7.f3.packaged",
+   "kind": "pattern",
+   "front": "How do equity and mortgage REITs earn their money?",
+   "back": "Equity REITs own property and collect rent. Mortgage REITs lend on property and earn interest. The exam also lists hybrids, which do both."
+  },
+  {
+   "id": "s7-c-annuities-units",
+   "scope": "series-7.f3.variable_annuities",
+   "kind": "pattern",
+   "front": "What changes when accumulation units become annuity units?",
+   "back": "Accumulation units measure the contract's value and grow with each payment in. Annuity units are fixed in number and set each check."
+  },
+  {
+   "id": "s7-c-annuities-air",
+   "scope": "series-7.f3.variable_annuities",
+   "kind": "rule",
+   "front": "How does the payment move against the assumed interest rate?",
+   "back": "Return above the rate: it rises. Equal: it stays the same. Below: it falls, even if the return is positive."
+  },
+  {
+   "id": "s7-c-annuities-withdrawal-tax",
+   "scope": "series-7.f3.variable_annuities",
+   "kind": "rule",
+   "front": "How is a withdrawal before payout taxed in a nonqualified annuity?",
+   "back": "Earnings come out first as ordinary income. The rest is a tax-free return of cost. Before age 59½, add 10% of the taxable part."
+  },
+  {
+   "id": "s7-c-annuities-payout-tax",
+   "scope": "series-7.f3.variable_annuities",
+   "kind": "formula",
+   "front": "How do you find the tax-free part of each payment from an annuitized nonqualified variable annuity?",
+   "back": "Cost / expected number of payments. The rest is ordinary income. Once the cost is recovered, all of it is taxed."
+  },
+  {
+   "id": "s7-c-annuities-payout-order",
+   "scope": "series-7.f3.variable_annuities",
+   "kind": "pattern",
+   "front": "Order these by size of check, largest first: life with period certain, joint and survivor, life only.",
+   "back": "Life only, then life with period certain, then usually joint and survivor. The more the insurer may have to pay, the smaller the check."
+  },
+  {
+   "id": "s7-c-annuities-exchange-check",
+   "scope": "series-7.f3.variable_annuities",
+   "kind": "rule",
+   "front": "What must be weighed before recommending an exchange of deferred variable annuities?",
+   "back": "New surrender period and charge, lost benefits, higher fees, real gains to the customer, and any other exchange in the past 36 months."
+  },
+  {
+   "id": "s7-c-annuities-1035",
+   "scope": "series-7.f3.variable_annuities",
+   "kind": "rule",
+   "front": "Which exchange between life insurance and annuities is taxable?",
+   "back": "An annuity into life insurance. Life to life, life to annuity and annuity to annuity can be tax-free."
+  },
+  {
+   "id": "s7-c-annuities-death-tax",
+   "scope": "series-7.f3.variable_annuities",
+   "kind": "trap",
+   "front": "A variable annuity owner dies before payout. How is the gain taxed to the beneficiary?",
+   "back": "As ordinary income on the amount above the owner's cost. The gain does not escape tax as it can with inherited stock."
+  },
+  {
+   "id": "s7-c-annuities-surrender-value",
+   "scope": "series-7.f3.variable_annuities",
+   "kind": "formula",
+   "front": "What does an owner receive on a full surrender?",
+   "back": "Accumulation units x unit value, less any surrender charge. Tax is then due on the gain."
+  },
+  {
+   "id": "s7-c-partnerships-claims",
+   "scope": "series-7.f3.partnerships",
+   "kind": "rule",
+   "front": "In what order are claims paid when a limited partnership is wound up?",
+   "back": "Secured creditors, other creditors, limited partners, then the general partner. The agreement can set the order among partners."
+  },
+  {
+   "id": "s7-c-partnerships-passive",
+   "scope": "series-7.f3.partnerships",
+   "kind": "rule",
+   "front": "What can a limited partner's passive loss offset?",
+   "back": "Passive income only. The rest carries forward and is freed when the whole interest is sold to an unrelated buyer in a taxable sale."
+  },
+  {
+   "id": "s7-c-partnerships-basis",
+   "scope": "series-7.f3.partnerships",
+   "kind": "formula",
+   "front": "How does a partner's basis change each year?",
+   "back": "Add money put in and the share of income. Take off cash paid out and the share of losses. It cannot go below zero."
+  },
+  {
+   "id": "s7-c-partnerships-oil-types",
+   "scope": "series-7.f3.partnerships",
+   "kind": "pattern",
+   "front": "Put oil and gas programs in order of drilling risk, highest first.",
+   "back": "Exploratory, then developmental, then income. Exploratory drilling has the most dry holes. Income programs buy producing wells."
+  },
+  {
+   "id": "s7-c-partnerships-depletion",
+   "scope": "series-7.f3.partnerships",
+   "kind": "rule",
+   "front": "What does depletion let an oil and gas investor do?",
+   "back": "Deduct for oil as it is taken out and sold. Independent producers and royalty owners may use 15% of gross income from the property."
+  },
+  {
+   "id": "s7-c-partnerships-evaluate",
+   "scope": "series-7.f3.partnerships",
+   "kind": "pattern",
+   "front": "What comes first in judging a partnership offering?",
+   "back": "Whether it makes economic sense without the tax benefits. Then the general partner's record, start-up costs, borrowing, and the customer's need for cash."
+  },
+  {
+   "id": "s7-c-partnerships-hedge-exemption",
+   "scope": "series-7.f3.partnerships",
+   "kind": "rule",
+   "front": "What are the two usual ways a hedge fund avoids registering as an investment company?",
+   "back": "At most 100 owners, or only qualified purchasers as owners. Neither kind may make a public offering."
+  },
+  {
+   "id": "s7-c-partnerships-forms",
+   "scope": "series-7.f3.partnerships",
+   "kind": "pattern",
+   "front": "Besides a limited partnership, which forms can pass income and losses through to owners?",
+   "back": "A limited liability company taxed as a partnership, and an S corporation. In an LLC, no member is personally liable for its debts."
+  },
+  {
+   "id": "s7-c-partnerships-bdc",
+   "scope": "series-7.f3.partnerships",
+   "kind": "pattern",
+   "front": "What is a business development company?",
+   "back": "A closed-end fund that puts at least 70% of its assets into certain investments, mainly private or small U.S. companies. It is a fund, not a partnership."
+  },
+  {
+   "id": "s7-c-packaged-management-fee",
+   "scope": "series-7.f3.packaged",
+   "kind": "rule",
+   "front": "What does a mutual fund's management fee pay for, and where does it come from?",
+   "back": "It pays the adviser for running the portfolio. It comes out of fund assets every year and is the same for all share classes."
+  },
+  {
+   "id": "s7-c-packaged-exchange",
+   "scope": "series-7.f3.packaged",
+   "kind": "trap",
+   "front": "What does a customer pay to exchange shares within one fund family?",
+   "back": "Usually no new sales charge. But in a taxable account the exchange is a sale, so any gain is taxed."
+  },
+  {
+   "id": "s7-c-packaged-reit-tax",
+   "scope": "series-7.f3.packaged",
+   "kind": "trap",
+   "front": "How are most REIT dividends taxed to the holder?",
+   "back": "As ordinary income, with a 20% deduction, and not at the lower qualified dividend rates. A REIT's losses never pass through."
+  },
+  {
+   "id": "s7-c-annuities-immediate",
+   "scope": "series-7.f3.variable_annuities",
+   "kind": "pattern",
+   "front": "How does an immediate annuity differ from a deferred one?",
+   "back": "Immediate: one payment in, and income starts right away. Deferred: money builds up first, and income starts later. Either can be fixed or variable."
+  },
+  {
+   "id": "s7-c-annuities-who-bears-risk",
+   "scope": "series-7.f3.variable_annuities",
+   "kind": "pattern",
+   "front": "Who bears the investment risk in a fixed annuity, and who in a variable one?",
+   "back": "Fixed: the insurer, which guarantees the rate. Variable: the owner, whose money is in subaccounts and can lose value."
+  },
+  {
+   "id": "s7-c-annuities-charges",
+   "scope": "series-7.f3.variable_annuities",
+   "kind": "rule",
+   "front": "Which charges set a variable annuity apart from a mutual fund?",
+   "back": "Mortality and expense risk charges, administrative fees, rider fees and surrender charges, on top of the costs of the underlying funds."
+  },
+  {
+   "id": "s7-c-annuities-waiver-premium",
+   "scope": "series-7.f3.variable_annuities",
+   "kind": "rule",
+   "front": "What does a waiver of premium rider do?",
+   "back": "The insurer waives premiums that fall due while the insured person is totally disabled, and the contract stays in force. It costs extra."
+  },
+  {
+   "id": "s7-c-partnerships-lock-up",
+   "scope": "series-7.f3.partnerships",
+   "kind": "rule",
+   "front": "What is a hedge fund lock-up?",
+   "back": "A first period, often a year or more, when the investor cannot cash in. After it, exits are usually limited to four times a year or fewer."
+  },
+  {
+   "id": "s7-c-partnerships-public-private",
+   "scope": "series-7.f3.partnerships",
+   "kind": "pattern",
+   "front": "How do public and private partnership offerings differ?",
+   "back": "Public: registered with the SEC and sold by prospectus. Private: unregistered, usually under Regulation D, mostly to accredited investors, and the interests are restricted."
+  },
+  {
+   "id": "s7-c-partnerships-equipment-leasing",
+   "scope": "series-7.f3.partnerships",
+   "kind": "pattern",
+   "front": "What do investors get from an equipment leasing program, and what is the main risk?",
+   "back": "Income from leases, partly sheltered by depreciation. The main risk is that the equipment is worth little when a lease ends."
+  },
+  {
+   "id": "s7-c-options-uneven-split",
+   "scope": "series-7.f3.options",
+   "kind": "rule",
+   "front": "How is a contract usually adjusted for a 3-for-2 stock split?",
+   "back": "Same number of contracts, 150 shares in each, and a strike cut to two-thirds.",
+   "example": "1 XYZ 60 call becomes 1 XYZ 40 call on 150 shares."
+  },
+  {
+   "id": "s7-c-options-cash-dividend",
+   "scope": "series-7.f3.options",
+   "kind": "rule",
+   "front": "What happens to the strike when a company pays its regular cash dividend?",
+   "back": "Nothing. Options are not adjusted for ordinary cash dividends, whatever the size."
+  },
+  {
+   "id": "s7-c-options-same-side",
+   "scope": "series-7.f3.options",
+   "kind": "pattern",
+   "front": "Which positions count together for position limits?",
+   "back": "Long calls with short puts (bullish side). Long puts with short calls (bearish side)."
+  },
+  {
+   "id": "s7-c-options-exercise-limit",
+   "scope": "series-7.f3.options",
+   "kind": "rule",
+   "front": "Exercise limits cap the contracts exercised within what period?",
+   "back": "Any 5 consecutive business days. The number is the same as the position limit."
+  },
+  {
+   "id": "s7-c-options-principal-approval",
+   "scope": "series-7.f3.options",
+   "kind": "rule",
+   "front": "A branch manager who is not an options principal approves an options account. What must follow, and when?",
+   "back": "A Registered Options Principal, or a sales supervisor principal, must approve or disapprove it within 10 business days."
+  },
+  {
+   "id": "s7-c-options-exercise-cutoff",
+   "scope": "series-7.f3.options",
+   "kind": "rule",
+   "front": "By what time on expiration day must a holder of an equity option decide whether to exercise?",
+   "back": "5:30 p.m. Eastern time. With no instructions, OCC exercises options at least \\$0.01 in the money."
+  },
+  {
+   "id": "s7-c-options-put-resets-holding",
+   "scope": "series-7.f3.options",
+   "kind": "trap",
+   "front": "A customer has held a stock for 8 months and buys a put on it. What happens to the holding period of the stock?",
+   "back": "It is wiped out. It starts again when the put is sold, exercised or expires, or when the stock is sold. Stock held more than one year is not affected."
+  },
+  {
+   "id": "s7-c-options-styles",
+   "scope": "series-7.f3.options",
+   "kind": "rule",
+   "front": "Which exercise style do stock, index and yield-based options have?",
+   "back": "Stock: American, any business day. Index: American or European, so check the contract. Yield-based: European, only at expiration."
+  },
+  {
+   "id": "s7-c-options-put-time-value",
+   "scope": "series-7.f3.options",
+   "kind": "formula",
+   "front": "How do you find the time value of an in-the-money put?",
+   "back": "Premium minus (strike minus stock price).",
+   "example": "XYZ at 41, 45 put at 6: 4 points intrinsic, 2 points time value."
+  },
+  {
+   "id": "s7-c-options-leaps",
+   "scope": "series-7.f3.options",
+   "kind": "rule",
+   "front": "How far out can LEAPS on a stock expire, and what tax result can a buyer get that short options rarely allow?",
+   "back": "Up to about three years. A buyer who holds one more than a year has a long-term gain or loss. They are American-style and cover 100 shares, like other stock options."
+  },
+  {
+   "id": "s7-c-strat-debit-spread",
+   "scope": "series-7.f3.option_strategies",
+   "kind": "formula",
+   "front": "Greatest gain and greatest loss on a debit spread?",
+   "back": "Loss: the net debit. Gain: difference between the strikes minus the net debit."
+  },
+  {
+   "id": "s7-c-strat-credit-spread",
+   "scope": "series-7.f3.option_strategies",
+   "kind": "formula",
+   "front": "Greatest gain and greatest loss on a credit spread?",
+   "back": "Gain: the net credit. Loss: difference between the strikes minus the net credit."
+  },
+  {
+   "id": "s7-c-strat-vertical-breakeven",
+   "scope": "series-7.f3.option_strategies",
+   "kind": "formula",
+   "front": "Breakeven of a vertical spread?",
+   "back": "Calls: lower strike plus the net premium. Puts: higher strike minus the net premium. It is the same for debit and credit.",
+   "example": "45/35 put spread at a net 3 breaks even at 42."
+  },
+  {
+   "id": "s7-c-strat-widen-narrow",
+   "scope": "series-7.f3.option_strategies",
+   "kind": "pattern",
+   "front": "After opening a spread, when do you want the premiums to widen and when to narrow?",
+   "back": "Debit: widen, or exercise. Credit: narrow, or expire worthless."
+  },
+  {
+   "id": "s7-c-strat-spread-outlook",
+   "scope": "series-7.f3.option_strategies",
+   "kind": "pattern",
+   "front": "How do you tell a bull spread from a bear spread by the strikes?",
+   "back": "Buy the lower strike and sell the higher: bull. Sell the lower and buy the higher: bear. It works for calls and for puts."
+  },
+  {
+   "id": "s7-c-strat-married-put",
+   "scope": "series-7.f3.option_strategies",
+   "kind": "rule",
+   "front": "What is a married put?",
+   "back": "A put bought at the same time as the stock it protects. A put added later to stock already owned is just called a protective put."
+  },
+  {
+   "id": "s7-c-strat-short-hedge-breakeven",
+   "scope": "series-7.f3.option_strategies",
+   "kind": "formula",
+   "front": "Breakeven for a short sale protected by a long call?",
+   "back": "Short sale price minus the premium paid.",
+   "example": "Short at 82 with a call bought at 4: breakeven 78."
+  },
+  {
+   "id": "s7-c-strat-collar-breakeven",
+   "scope": "series-7.f3.option_strategies",
+   "kind": "formula",
+   "front": "Breakeven of a collar on stock?",
+   "back": "Stock cost plus the net premium paid, or minus the net premium received.",
+   "example": "Stock at 64, put at 4, call at 1: breakeven 67."
+  },
+  {
+   "id": "s7-c-strat-covered-put",
+   "scope": "series-7.f3.option_strategies",
+   "kind": "trap",
+   "front": "Short stock plus a short put on it: what is the greatest possible loss?",
+   "back": "Unlimited. The put premium helps a little, but the short stock has no cap if the price rises."
+  },
+  {
+   "id": "s7-c-index-settlement",
+   "scope": "series-7.f3.index_options",
+   "kind": "rule",
+   "front": "What does the writer of an index call owe when assigned, and when?",
+   "back": "Cash: the in-the-money amount times the multiplier, usually 100. It is due the next business day."
+  },
+  {
+   "id": "s7-c-index-am-settled",
+   "scope": "series-7.f3.index_options",
+   "kind": "rule",
+   "front": "An index option is AM-settled. When is its last trading day?",
+   "back": "The business day before expiration. It settles on the opening prices of the stocks on expiration day."
+  },
+  {
+   "id": "s7-c-index-hedge-formula",
+   "scope": "series-7.f3.index_options",
+   "kind": "formula",
+   "front": "How many index puts protect a portfolio that moves with the index?",
+   "back": "Portfolio value divided by (index level times the multiplier).",
+   "example": "\\$840,000 / (4,200 x 100) = 2 puts."
+  },
+  {
+   "id": "s7-c-index-yield-direction",
+   "scope": "series-7.f3.index_options",
+   "kind": "pattern",
+   "front": "Rates are expected to fall. Buy yield-based calls or yield-based puts?",
+   "back": "Puts. These options follow the yield, not the bond price."
+  },
+  {
+   "id": "s7-c-index-yield-strike",
+   "scope": "series-7.f3.index_options",
+   "kind": "formula",
+   "front": "What yield does a yield-based strike of 52.50 stand for?",
+   "back": "5.25%. Strike prices are ten times the yield."
+  },
+  {
+   "id": "s7-c-index-yield-writer",
+   "scope": "series-7.f3.index_options",
+   "kind": "trap",
+   "front": "Does owning the Treasury bond fully cover a written yield-based call?",
+   "back": "No. The option settles in cash, and the bond falls in price when yields rise. The writer cannot deliver the bond."
+  },
+  {
+   "id": "s7-c-index-currency-contract",
+   "scope": "series-7.f3.index_options",
+   "kind": "rule",
+   "front": "How large is a listed Nasdaq PHLX currency option contract?",
+   "back": "10,000 units of the currency. The yen is the exception, at 1,000,000. They are European-style and settle in U.S. dollars."
+  },
+  {
+   "id": "s7-c-index-currency-hedge",
+   "scope": "series-7.f3.index_options",
+   "kind": "pattern",
+   "front": "A U.S. company will receive foreign currency. Which currency option protects it?",
+   "back": "Long puts on that currency. A company that must pay in the currency buys calls."
+  },
+  {
+   "id": "s7-c-index-60-40",
+   "scope": "series-7.f3.index_options",
+   "kind": "rule",
+   "front": "Besides broad-based index options, which listed options get the 60/40 tax split?",
+   "back": "Debt options, which include yield-based ones, and currency options. Options on single stocks do not."
+  },
+  {
+   "id": "s7-c-muni-serial-term",
+   "scope": "series-7.f3.municipal",
+   "kind": "pattern",
+   "front": "Serial bonds or term bonds: how does each mature?",
+   "back": "Serial: parts of the issue mature in different years. Term: all on one date, often with a sinking fund, and usually quoted by dollar price.",
+   "example": "A 25-year term bond quoted at 98 is a dollar bond."
+  },
+  {
+   "id": "s7-c-muni-notes",
+   "scope": "series-7.f3.municipal",
+   "kind": "rule",
+   "front": "TAN, RAN, TRAN, GAN, BAN: what money repays each?",
+   "back": "Taxes, other revenue, both, a grant, and the sale of long-term bonds. Most mature within a year or so."
+  },
+  {
+   "id": "s7-c-muni-cab-debt-limit",
+   "scope": "series-7.f3.municipal",
+   "kind": "rule",
+   "front": "How much of a capital appreciation bond counts against the issuer's debt limit?",
+   "back": "Only the amount first invested. For an ordinary zero-coupon bond, the full par value counts. Both pay once, at maturity."
+  },
+  {
+   "id": "s7-c-muni-build-america",
+   "scope": "series-7.f3.municipal",
+   "kind": "rule",
+   "front": "Build America Bonds: is the interest taxable, and who gets the federal subsidy on the direct pay kind?",
+   "back": "It is taxable to the holder. The issuer gets the subsidy. None have been issued since the end of 2010."
+  },
+  {
+   "id": "s7-c-muni-crossover",
+   "scope": "series-7.f3.municipal",
+   "kind": "rule",
+   "front": "In a crossover refunding, what pays the old bonds until they are called?",
+   "back": "The same revenue as before. The escrow pays the new bonds' interest until the call date, and then the two switch."
+  },
+  {
+   "id": "s7-c-muni-sinking-fund-call",
+   "scope": "series-7.f3.municipal",
+   "kind": "rule",
+   "front": "In a sinking fund call of part of a maturity, how are the bonds to be redeemed often picked?",
+   "back": "By lot. The call is mandatory and on a schedule, so a holder of a premium bond can lose the premium early."
+  },
+  {
+   "id": "s7-c-muni-credit-enhancement",
+   "scope": "series-7.f3.municipal",
+   "kind": "rule",
+   "front": "Bond insurance or a letter of credit: what does each promise?",
+   "back": "Insurance pays principal and interest on time if the issuer does not. A letter of credit is a bank's promise to pay. Neither protects the market price."
+  },
+  {
+   "id": "s7-c-muni-spread-risk",
+   "scope": "series-7.f3.municipal",
+   "kind": "pattern",
+   "front": "A customer holds only GOs from one state. What two changes spread the credit risk?",
+   "back": "Add other states, so one economy matters less, and add revenue bonds with different sources, such as water and power."
+  },
+  {
+   "id": "s7-c-muni-lgip",
+   "scope": "series-7.f3.municipal",
+   "kind": "rule",
+   "front": "Who can put money into a local government investment pool, and what kind of security is a unit in it?",
+   "back": "Governments such as cities and school districts, not individuals. It is a municipal fund security, as 529 plan and ABLE interests are."
+  },
+  {
+   "id": "s7-c-muni-marketability",
+   "scope": "series-7.f3.municipal",
+   "kind": "pattern",
+   "front": "What makes a municipal bond hard to sell before maturity?",
+   "back": "A low or recently cut rating, a small issue, an issuer that seldom sells bonds, and few dealers trading it. Expect fewer bids and a lower price."
+  },
+  {
+   "id": "s7-c-muni-moral-obligation",
+   "scope": "series-7.f3.municipal",
+   "kind": "trap",
+   "front": "Moral obligation bond: must the state cover a shortfall?",
+   "back": "No. Project revenue pays first. If it falls short, lawmakers may vote the money, but no law makes them. It is not a general obligation bond."
+  },
+  {
+   "id": "s7-c-mmath-point",
+   "scope": "series-7.f3.municipal_math",
+   "kind": "formula",
+   "front": "What is one point worth on a municipal bond, and what is the usual smallest denomination?",
+   "back": "A point is 1% of par, or \\$10 for each \\$1,000. The usual minimum is \\$5,000.",
+   "example": "\\$5,000 par at 102 costs \\$5,100."
+  },
+  {
+   "id": "s7-c-mmath-price-moves-most",
+   "scope": "series-7.f3.municipal_math",
+   "kind": "pattern",
+   "front": "Yields rise. Which bond falls most in price: long or short, high or low coupon?",
+   "back": "The long one with the low coupon. More of its money comes later, so a change in yield counts for more."
+  },
+  {
+   "id": "s7-c-mmath-oid-municipal",
+   "scope": "series-7.f3.municipal_math",
+   "kind": "rule",
+   "front": "A customer buys a new municipal bond at an original issue discount and holds it to maturity. How is the discount taxed?",
+   "back": "It is not. It counts as tax-exempt interest and raises the basis each year, so there is no gain at maturity."
+  },
+  {
+   "id": "s7-c-mmath-de-minimis",
+   "scope": "series-7.f3.municipal_math",
+   "kind": "formula",
+   "front": "When is a market discount small enough to be treated as zero?",
+   "back": "When it is less than 0.25% of par times the full years left. The gain is then a capital gain.",
+   "example": "10 years left: under 2.5 points, so 98 passes and 97 does not."
+  },
+  {
+   "id": "s7-c-mmath-net-yield-discount",
+   "scope": "series-7.f3.municipal_math",
+   "kind": "trap",
+   "front": "A municipal bond bought in the market at a discount shows a 4% yield to maturity. Why does the customer keep less?",
+   "back": "The rise to par is taxable. Only the coupons are tax-exempt, so the yield after tax is below the quoted one."
+  },
+  {
+   "id": "s7-c-mmath-tey-state",
+   "scope": "series-7.f3.municipal_math",
+   "kind": "formula",
+   "front": "Taxable-equivalent yield when the bond is exempt from both federal and state tax?",
+   "back": "Tax-exempt yield / (1 - the combined rate).",
+   "example": "3.5% with a combined 30% rate: 3.5 / 0.70 = 5.00%."
+  },
+  {
+   "id": "s7-c-mmath-settlement-day",
+   "scope": "series-7.f3.municipal_math",
+   "kind": "rule",
+   "front": "Accrued interest on a regular-way municipal trade: which day is the last one counted?",
+   "back": "The day before settlement. With T+1, that is the trade date if the next day is a business day. Every month has 30 days."
+  },
+  {
+   "id": "s7-c-mmath-yield-to-worst",
+   "scope": "series-7.f3.municipal_math",
+   "kind": "rule",
+   "front": "A dealer sells a callable municipal bond on a yield basis. Which date sets the dollar price?",
+   "back": "Whichever gives the lowest price: a call, a par option or maturity. For a premium bond this is usually the call."
+  },
+  {
+   "id": "s7-c-mmath-carry-cost",
+   "scope": "series-7.f3.municipal_math",
+   "kind": "rule",
+   "front": "A customer borrows on margin to buy tax-exempt municipal bonds. Is the margin interest deductible?",
+   "back": "No. Interest on money borrowed to buy or carry tax-exempt bonds cannot be deducted."
+  },
+  {
+   "id": "s7-c-corp-parity",
+   "scope": "series-7.f3.corporate_debt",
+   "kind": "formula",
+   "front": "Convertible bond: how do you find the parity price of the stock, and of the bond?",
+   "back": "Shares per bond = par / conversion price. Stock parity = bond price / shares. Bond parity = stock price x shares.",
+   "example": "Ratio 20, bond at \\$1,150: stock parity is \\$57.50."
+  },
+  {
+   "id": "s7-c-corp-variable-conversion",
+   "scope": "series-7.f3.corporate_debt",
+   "kind": "trap",
+   "front": "A convertible's ratio is set by the stock's market price, not fixed. Who bears the risk as the stock falls?",
+   "back": "The company and its shareholders. A lower price means more new shares and more dilution."
+  },
+  {
+   "id": "s7-c-corp-collateral",
+   "scope": "series-7.f3.corporate_debt",
+   "kind": "pattern",
+   "front": "Mortgage bond, equipment trust certificate, debenture: what backs each?",
+   "back": "Real property, equipment such as railcars held by a trustee, and only the company's general credit."
+  },
+  {
+   "id": "s7-c-corp-make-whole",
+   "scope": "series-7.f3.corporate_debt",
+   "kind": "rule",
+   "front": "What does a make-whole call pay the holder?",
+   "back": "About the present value of the remaining payments, using a Treasury yield plus a small spread, and at least par. It costs more when rates fall."
+  },
+  {
+   "id": "s7-c-corp-step-up",
+   "scope": "series-7.f3.corporate_debt",
+   "kind": "rule",
+   "front": "What changes on a step-up coupon bond?",
+   "back": "The interest rate. It starts low and rises on dates and to levels fixed at issue."
+  },
+  {
+   "id": "s7-c-corp-eurodollar-yankee",
+   "scope": "series-7.f3.corporate_debt",
+   "kind": "pattern",
+   "front": "Eurodollar bond or Yankee bond: what sets them apart?",
+   "back": "Both pay in U.S. dollars. Eurodollar: paid in dollars held in banks outside the United States. Yankee: sold in the United States by a foreign government, bank or company.",
+   "example": "With a foreign government's bond, add sovereign risk: the country itself may default."
+  },
+  {
+   "id": "s7-c-corp-auction-preferred",
+   "scope": "series-7.f3.corporate_debt",
+   "kind": "pattern",
+   "front": "Fixed-rate or auction rate preferred: which price moves less when interest rates change, and what is its own risk?",
+   "back": "Auction rate. Its dividend is reset often, so its price stays near par. The risk is a failed auction with no buyers."
+  },
+  {
+   "id": "s7-c-corp-taxable-premium",
+   "scope": "series-7.f3.corporate_debt",
+   "kind": "rule",
+   "front": "A customer buys a taxable corporate bond at 106. What choice does the tax law give on the premium?",
+   "back": "Amortize it each year, which cuts taxable interest and basis, or leave it and take a capital loss at maturity. On a tax-exempt bond, amortizing is required."
+  },
+  {
+   "id": "s7-c-corp-structured-exit",
+   "scope": "series-7.f3.corporate_debt",
+   "kind": "trap",
+   "front": "A bank's structured note promises principal at maturity. What two risks remain?",
+   "back": "The bank may fail, as the note is its unsecured debt. And there may be no buyer, or only a low price, before maturity."
+  },
+  {
+   "id": "s7-c-corp-high-yield",
+   "scope": "series-7.f3.corporate_debt",
+   "kind": "rule",
+   "front": "High-yield (junk) bond: what rating, and which risks stand out?",
+   "back": "Ba1 or BB+ and lower. Default risk comes first, then weak liquidity and sharp price falls in a bad economy. Interest rate risk is still there."
+  },
+  {
+   "id": "s7-c-gov-bill-quote",
+   "scope": "series-7.f3.government_abs",
+   "kind": "trap",
+   "front": "Why is the bid on a Treasury bill a higher number than the asked?",
+   "back": "Bills are quoted by discount rate. A higher rate means a lower price, so the bid of 4.10 is a lower price than the asked of 4.05."
+  },
+  {
+   "id": "s7-c-gov-strips-count",
+   "scope": "series-7.f3.government_abs",
+   "kind": "formula",
+   "front": "A 10-year Treasury note is stripped. How many zero-coupon securities result?",
+   "back": "21: 20 interest payments and 1 principal payment. Each pays once and is taxed each year on the interest it earns."
+  },
+  {
+   "id": "s7-c-gov-cdo-cmo",
+   "scope": "series-7.f3.government_abs",
+   "kind": "pattern",
+   "front": "CMO or CDO: what stands behind each?",
+   "back": "CMO: mortgages. CDO: usually other debt, such as bonds and loans. A CDO's senior class is paid first, and the equity class takes losses first."
+  },
+  {
+   "id": "s7-c-gov-z-class",
+   "scope": "series-7.f3.government_abs",
+   "kind": "rule",
+   "front": "What does an accrual (Z) class of a CMO receive at first?",
+   "back": "No cash. Its interest is added to its principal and is paid later, so it acts much like a zero-coupon bond."
+  },
+  {
+   "id": "s7-c-gov-pass-through",
+   "scope": "series-7.f3.government_abs",
+   "kind": "trap",
+   "front": "What is in each payment from a mortgage pass-through, and why does it matter when rates fall?",
+   "back": "Interest and some principal. Homeowners refinance, so principal comes back early and has to be reinvested at lower rates."
+  },
+  {
+   "id": "s7-c-gov-agency-backing",
+   "scope": "series-7.f3.government_abs",
+   "kind": "rule",
+   "front": "Ginnie Mae, Fannie Mae, Freddie Mac, Sallie Mae: which has the full faith and credit of the United States?",
+   "back": "Only Ginnie Mae. Fannie and Freddie are government-sponsored companies. Sallie Mae (SLM) is now a public company that makes private student loans."
+  },
+  {
+   "id": "s7-c-gov-primary-dealer",
+   "scope": "series-7.f3.government_abs",
+   "kind": "rule",
+   "front": "What is a primary dealer expected to do in Treasury auctions?",
+   "back": "Bid in all of them, at reasonably competitive prices. Primary dealers also trade with the New York Fed when it carries out monetary policy."
+  },
+  {
+   "id": "s7-c-gov-spread-to-treasury",
+   "scope": "series-7.f3.government_abs",
+   "kind": "formula",
+   "front": "An agency bond yields 4.65% and a Treasury of like maturity 4.20%. What is the spread?",
+   "back": "45 basis points. A wider spread means that investors want more pay for credit, call or liquidity risk."
+  },
+  {
+   "id": "s7-c-partnerships-ptp-losses",
+   "scope": "series-7.f3.partnerships",
+   "kind": "trap",
+   "front": "What can a passive loss from a publicly traded partnership offset?",
+   "back": "Only passive income from that same partnership. A REIT passes no losses through at all."
+  },
+  {
+   "id": "s7-c-corp-convertible-fit",
+   "scope": "series-7.f3.corporate_debt",
+   "kind": "pattern",
+   "front": "When does a convertible bond fit better than convertible preferred stock?",
+   "back": "When the customer wants interest and a claim ahead of all stockholders. Both can gain as the common stock rises."
+  },
+  {
+   "id": "s7-c-orders-short-steps",
+   "scope": "series-7.f4.orders",
+   "kind": "rule",
+   "front": "What must a firm do before it accepts a short sale order?",
+   "back": "Borrow the stock, arrange to, or have reasonable grounds to believe it can be borrowed. It must also document this."
+  },
+  {
+   "id": "s7-c-orders-sell-marks",
+   "scope": "series-7.f4.orders",
+   "kind": "pattern",
+   "front": "What are the three ways to mark a sell order?",
+   "back": "Long, short, or short exempt. Long needs a seller who owns the stock and can deliver it by settlement."
+  },
+  {
+   "id": "s7-c-orders-short-price-test",
+   "scope": "series-7.f4.orders",
+   "kind": "rule",
+   "front": "What happens after a listed stock falls 10% from the last close?",
+   "back": "Short sales must be priced above the national best bid for the rest of that day and all of the next."
+  },
+  {
+   "id": "s7-c-orders-firm-quote",
+   "scope": "series-7.f4.orders",
+   "kind": "pattern",
+   "front": "How does a firm quote differ from a subject quote?",
+   "back": "A firm quote must be honored at the stated price and size. A subject quote has to be confirmed first. Refusing to honor a firm quote is \"backing away\"."
+  },
+  {
+   "id": "s7-c-settlement-units",
+   "scope": "series-7.f4.settlement",
+   "kind": "rule",
+   "front": "What makes stock certificates good delivery for a round-lot trade?",
+   "back": "They are in multiples of 100 or can be grouped into units of exactly 100.",
+   "example": "300 shares: six certificates of 50 are good. Four of 75 are not."
+  },
+  {
+   "id": "s7-c-settlement-signatures",
+   "scope": "series-7.f4.settlement",
+   "kind": "rule",
+   "front": "What must the signature on a stock certificate look like for good delivery?",
+   "back": "It must match the registered name exactly, and every registered owner must sign."
+  },
+  {
+   "id": "s7-c-settlement-deceased",
+   "scope": "series-7.f4.settlement",
+   "kind": "trap",
+   "front": "A certificate was signed by an owner who has since died. Is it good delivery?",
+   "back": "No. A U.S. executor or administrator of the estate can sign in the owner's place."
+  },
+  {
+   "id": "s7-c-settlement-trace-time",
+   "scope": "series-7.f4.settlement",
+   "kind": "rule",
+   "front": "How soon must most corporate bond trades be reported to TRACE?",
+   "back": "As soon as practicable, and within 15 minutes of execution."
+  },
+  {
+   "id": "s7-c-complaints-wrong-report",
+   "scope": "series-7.f4.complaints",
+   "kind": "rule",
+   "front": "A trade was reported to the customer at the wrong price. Which price binds?",
+   "back": "The price at which it was really executed. If no trade took place, the report binds nobody."
+  },
+  {
+   "id": "s7-c-complaints-arbitrators",
+   "scope": "series-7.f4.complaints",
+   "kind": "rule",
+   "front": "How many arbitrators hear a customer's claim?",
+   "back": "One for claims up to \\$100,000 and three above that, unless the parties agree otherwise in writing."
+  },
+  {
+   "id": "s7-c-complaints-six-years",
+   "scope": "series-7.f4.complaints",
+   "kind": "rule",
+   "front": "How old may a customer's claim be for FINRA arbitration?",
+   "back": "No more than six years from the event behind the claim."
+  },
+  {
+   "id": "s7-c-complaints-records",
+   "scope": "series-7.f4.complaints",
+   "kind": "rule",
+   "front": "How long must a firm keep a written customer complaint?",
+   "back": "At least four years under FINRA's rule. For complaints about municipal securities, the MSRB requires six."
+  },
+  {
+   "id": "s7-c-margin-long-equity",
+   "scope": "series-7.f4.margin",
+   "kind": "formula",
+   "front": "What are the equity formulas for long and short margin accounts?",
+   "back": "Long: market value - debit. Short: credit - market value. Combined: long value + credit - debit - short value."
+  },
+  {
+   "id": "s7-c-margin-maintenance",
+   "scope": "series-7.f4.margin",
+   "kind": "rule",
+   "front": "What are FINRA's basic maintenance levels for listed stock?",
+   "back": "Long: 25% of market value. Short: 30%, or \\$5 a share if that is more, for a stock at \\$5 or above."
+  },
+  {
+   "id": "s7-c-margin-call-prices",
+   "scope": "series-7.f4.margin",
+   "kind": "formula",
+   "front": "At what values does a margin account reach FINRA maintenance?",
+   "back": "Long: debit / 0.75. Short: credit / 1.30.",
+   "example": "Debit \\$15,000: call below \\$20,000 of long value."
+  },
+  {
+   "id": "s7-c-margin-sma",
+   "scope": "series-7.f4.margin",
+   "kind": "trap",
+   "front": "Does the special memorandum account shrink when the stock falls?",
+   "back": "No. It falls only when it is used. Using it adds to the debit, and the account must still meet maintenance."
+  },
+  {
+   "id": "s7-c-orders-stop-limit",
+   "scope": "series-7.f4.orders",
+   "kind": "rule",
+   "front": "What does a stop-limit order become when the stop price is reached?",
+   "back": "A limit order. It may go unfilled if the price moves past the limit. A plain stop becomes a market order."
+  },
+  {
+   "id": "s7-c-orders-ex-dividend",
+   "scope": "series-7.f4.orders",
+   "kind": "rule",
+   "front": "Which open orders are lowered on the ex-dividend date?",
+   "back": "Buy limits and sell stops, unless marked Do Not Reduce. Sell limits and buy stops stay the same.",
+   "example": "A buy limit at \\$40 becomes \\$39.50 for a \\$0.50 dividend."
+  },
+  {
+   "id": "s7-c-orders-not-held",
+   "scope": "series-7.f4.orders",
+   "kind": "rule",
+   "front": "What does \"not held\" on an order let the firm do?",
+   "back": "Use its judgment on time and price. The customer still sets the security, the side and the size."
+  },
+  {
+   "id": "s7-c-orders-on-close",
+   "scope": "series-7.f4.orders",
+   "kind": "pattern",
+   "front": "Market-on-close or limit-on-close: which may go unfilled because of price?",
+   "back": "Limit-on-close. Market-on-close takes the official closing price, whatever it is."
+  },
+  {
+   "id": "s7-c-orders-interpositioning",
+   "scope": "series-7.f4.orders",
+   "kind": "rule",
+   "front": "What is interpositioning?",
+   "back": "Putting a third party between the customer's firm and the best market, so the customer gets a worse price. It breaks the best execution rule."
+  },
+  {
+   "id": "s7-c-orders-ticket",
+   "scope": "series-7.f4.orders",
+   "kind": "rule",
+   "front": "Which three times go on an order ticket?",
+   "back": "When the order was received, when it was entered, and when it was executed or canceled, if feasible.",
+   "example": "It also shows the account, the terms, the execution price, the representative and any use of discretion."
+  }
+ ],
+ "spots": [
+  {
+   "scope": "series-7.f3.municipal",
+   "ask": "Which municipal security does this belong to?",
+   "options": [
+    {
+     "id": "go",
+     "name": "General obligation bond"
+    },
+    {
+     "id": "rev",
+     "name": "Revenue bond"
+    },
+    {
+     "id": "no",
+     "name": "Neither"
+    }
+   ],
+   "items": [
+    {
+     "id": "s7-spot-muni-tax-collection",
+     "text": "The share of property taxes collected on time",
+     "answer": "go",
+     "why": "Property taxes pay most local general obligation bonds, so what is collected matters."
+    },
+    {
+     "id": "s7-spot-muni-feasibility",
+     "text": "A consultant's study of future demand and fees",
+     "answer": "rev",
+     "why": "A feasibility study tests whether the project will earn enough to pay its bonds."
+    },
+    {
+     "id": "s7-spot-muni-ban",
+     "text": "Repaid when long-term bonds are sold",
+     "answer": "no",
+     "why": "That is a bond anticipation note."
+    },
+    {
+     "id": "s7-spot-muni-overlapping",
+     "text": "The issuer's share of county and school debt",
+     "answer": "go",
+     "why": "Overlapping debt falls on the same taxpayers."
+    },
+    {
+     "id": "s7-spot-muni-coverage",
+     "text": "Net revenue divided by yearly debt service",
+     "answer": "rev",
+     "why": "Debt service coverage tests a bond paid from project income."
+    },
+    {
+     "id": "s7-spot-muni-beneficiary",
+     "text": "The owner can name a new beneficiary",
+     "answer": "no",
+     "why": "That is a 529 savings plan account."
+    },
+    {
+     "id": "s7-spot-muni-per-person",
+     "text": "Net overall debt per resident",
+     "answer": "go",
+     "why": "This shows how heavy tax-backed debt is on the people who pay it."
+    },
+    {
+     "id": "s7-spot-muni-rate-covenant",
+     "text": "A promise to keep fees high enough",
+     "answer": "rev",
+     "why": "This is the rate covenant in a revenue bond's contract."
+    },
+    {
+     "id": "s7-spot-muni-grant",
+     "text": "Repaid from a federal grant due this year",
+     "answer": "no",
+     "why": "That is a grant anticipation note."
+    },
+    {
+     "id": "s7-spot-muni-mills",
+     "text": "A legal cap on the tax rate, in mills",
+     "answer": "go",
+     "why": "A cap on the property tax makes it a limited tax general obligation bond."
+    },
+    {
+     "id": "s7-spot-muni-additional-bonds",
+     "text": "A test to pass before more bonds share the income",
+     "answer": "rev",
+     "why": "The additional bonds test protects holders who share one stream of revenue."
+    },
+    {
+     "id": "s7-spot-muni-disability",
+     "text": "Money for qualified disability expenses",
+     "answer": "no",
+     "why": "That is an ABLE account."
+    },
+    {
+     "id": "s7-spot-muni-full-value",
+     "text": "Net debt against the full value of property",
+     "answer": "go",
+     "why": "Property is the tax base behind the bond."
+    },
+    {
+     "id": "s7-spot-muni-gross-pledge",
+     "text": "Debt service is paid before operating costs",
+     "answer": "rev",
+     "why": "That is a gross revenue pledge."
+    },
+    {
+     "id": "s7-spot-muni-lgip",
+     "text": "Units held by towns that pool idle cash",
+     "answer": "no",
+     "why": "That is a local government investment pool."
+    },
+    {
+     "id": "s7-spot-muni-full-faith",
+     "text": "The town's full faith and credit, and nothing else",
+     "answer": "go",
+     "why": "This is the pledge that defines a general obligation bond."
+    },
+    {
+     "id": "s7-spot-muni-om-fund",
+     "text": "A fund for operation and maintenance costs",
+     "answer": "rev",
+     "why": "It is part of the flow of funds in a revenue bond's contract."
+    },
+    {
+     "id": "s7-spot-muni-disclosure-units",
+     "text": "Its value follows the funds the saver picked",
+     "answer": "no",
+     "why": "That is an interest in a 529 savings plan, a municipal fund security."
+    }
+   ]
+  },
+  {
+   "scope": "series-7.f3.municipal_math",
+   "ask": "From this clue, is the bond at a premium, at par or at a discount?",
+   "options": [
+    {
+     "id": "prem",
+     "name": "Premium"
+    },
+    {
+     "id": "par",
+     "name": "Par"
+    },
+    {
+     "id": "disc",
+     "name": "Discount"
+    }
+   ],
+   "items": [
+    {
+     "id": "s7-spot-mmath-basis-350",
+     "text": "A 4% coupon, offered on a 3.50% basis",
+     "answer": "prem",
+     "why": "The yield is below the coupon, so the price is above par."
+    },
+    {
+     "id": "s7-spot-mmath-all-equal",
+     "text": "All of its yields are the same",
+     "answer": "par",
+     "why": "Coupon, current yield and yield to maturity match only at par."
+    },
+    {
+     "id": "s7-spot-mmath-ytm-above-current",
+     "text": "Yield to maturity is above current yield",
+     "answer": "disc",
+     "why": "The extra yield is the gain to par."
+    },
+    {
+     "id": "s7-spot-mmath-call-lowest",
+     "text": "Callable at par, and yield to call is its lowest yield",
+     "answer": "prem",
+     "why": "An early call packs the loss of the premium into fewer years."
+    },
+    {
+     "id": "s7-spot-mmath-price-97",
+     "text": "Quoted at 97 5/8",
+     "answer": "disc",
+     "why": "The quote is a percentage of par, and it is below 100."
+    },
+    {
+     "id": "s7-spot-mmath-basis-500",
+     "text": "A 5% coupon, offered on a 5.00% basis",
+     "answer": "par",
+     "why": "The yield equals the coupon, so the price is 100."
+    },
+    {
+     "id": "s7-spot-mmath-current-below",
+     "text": "Current yield is below the coupon",
+     "answer": "prem",
+     "why": "The same interest is earned on a price above par."
+    },
+    {
+     "id": "s7-spot-mmath-coupon-lowest",
+     "text": "The coupon is the lowest of its yields",
+     "answer": "disc",
+     "why": "Below par, every other yield is above the coupon."
+    },
+    {
+     "id": "s7-spot-mmath-five-thousand",
+     "text": "\\$5,000 of face value costs \\$5,000 before accrued interest",
+     "answer": "par",
+     "why": "Price and face value are the same."
+    },
+    {
+     "id": "s7-spot-mmath-rates-fell",
+     "text": "A 5% noncallable bond when new ones like it pay 3.5%",
+     "answer": "prem",
+     "why": "Buyers pay more for the higher coupon."
+    },
+    {
+     "id": "s7-spot-mmath-zero",
+     "text": "A new zero-coupon bond",
+     "answer": "disc",
+     "why": "With no coupons, the whole return is the rise to face value."
+    },
+    {
+     "id": "s7-spot-mmath-current-equals",
+     "text": "Current yield equals the coupon",
+     "answer": "par",
+     "why": "Interest over price equals the coupon only when the price is 100."
+    },
+    {
+     "id": "s7-spot-mmath-price-1060",
+     "text": "Costs \\$1,060 for each \\$1,000 of face value",
+     "answer": "prem",
+     "why": "The price is 106."
+    },
+    {
+     "id": "s7-spot-mmath-rates-rose",
+     "text": "A 3% bond when new ones like it pay 4.5%",
+     "answer": "disc",
+     "why": "Buyers pay less for the lower coupon."
+    },
+    {
+     "id": "s7-spot-mmath-just-issued",
+     "text": "A new bond whose coupon was set at the market yield",
+     "answer": "par",
+     "why": "When the coupon and the market yield match, the price is 100."
+    },
+    {
+     "id": "s7-spot-mmath-basis-falls",
+     "text": "A tax-exempt bond whose tax basis falls each year",
+     "answer": "prem",
+     "why": "The premium is amortized, which brings the basis down toward par."
+    },
+    {
+     "id": "s7-spot-mmath-gain-at-maturity",
+     "text": "Its holder gets back more than the price paid at maturity",
+     "answer": "disc",
+     "why": "It was bought below par and is paid at par."
+    }
+   ]
+  },
+  {
+   "scope": "series-7.f3.option_strategies",
+   "ask": "Both options have the same expiration. What does the customer want?",
+   "options": [
+    {
+     "id": "bw",
+     "name": "Stock up, spread widens"
+    },
+    {
+     "id": "bn",
+     "name": "Stock up, spread narrows"
+    },
+    {
+     "id": "rw",
+     "name": "Stock down, spread widens"
+    },
+    {
+     "id": "rn",
+     "name": "Stock down, spread narrows"
+    }
+   ],
+   "items": [
+    {
+     "id": "s7-spot-strat-1",
+     "text": "Buys 1 XYZ 40 call, sells 1 XYZ 45 call",
+     "answer": "bw",
+     "why": "The 40 call costs more, so this is a debit. Buying the lower strike is bullish."
+    },
+    {
+     "id": "s7-spot-strat-2",
+     "text": "Sells 1 XYZ 40 call, buys 1 XYZ 45 call",
+     "answer": "rn",
+     "why": "The 40 call brings in more, so this is a credit. Selling the lower strike is bearish."
+    },
+    {
+     "id": "s7-spot-strat-3",
+     "text": "Sells 1 ABC 80 put, buys 1 ABC 75 put",
+     "answer": "bn",
+     "why": "The 80 put brings in more, so this is a credit. Buying the lower strike is bullish."
+    },
+    {
+     "id": "s7-spot-strat-4",
+     "text": "Buys 1 ABC 80 put, sells 1 ABC 75 put",
+     "answer": "rw",
+     "why": "The 80 put costs more, so this is a debit. Selling the lower strike is bearish."
+    },
+    {
+     "id": "s7-spot-strat-5",
+     "text": "Buys 1 DEF 30 put, sells 1 DEF 35 put",
+     "answer": "bn",
+     "why": "The 35 put is worth more and it is sold: a credit. Buying the lower strike is bullish."
+    },
+    {
+     "id": "s7-spot-strat-6",
+     "text": "Sells 1 DEF 30 put, buys 1 DEF 35 put",
+     "answer": "rw",
+     "why": "The 35 put is worth more and it is bought: a debit. Selling the lower strike is bearish."
+    },
+    {
+     "id": "s7-spot-strat-7",
+     "text": "Sells 1 GHI 70 call, buys 1 GHI 60 call",
+     "answer": "bw",
+     "why": "The 60 call is worth more and it is bought: a debit. Buying the lower strike is bullish."
+    },
+    {
+     "id": "s7-spot-strat-8",
+     "text": "Buys 1 GHI 70 call, sells 1 GHI 60 call",
+     "answer": "rn",
+     "why": "The 60 call is worth more and it is sold: a credit. Selling the lower strike is bearish."
+    },
+    {
+     "id": "s7-spot-strat-9",
+     "text": "Buys 1 XYZ 55 put at 6, sells 1 XYZ 50 put at 3",
+     "answer": "rw",
+     "why": "Pays 6 and receives 3, a debit. The larger option is a long put, which is bearish."
+    },
+    {
+     "id": "s7-spot-strat-10",
+     "text": "Sells 1 XYZ 55 put at 6, buys 1 XYZ 50 put at 3",
+     "answer": "bn",
+     "why": "Receives 6 and pays 3, a credit. The larger option is a short put, which is bullish."
+    },
+    {
+     "id": "s7-spot-strat-11",
+     "text": "Sells 1 JKL 25 call at 4, buys 1 JKL 30 call at 1",
+     "answer": "rn",
+     "why": "Receives 4 and pays 1, a credit. The larger option is a short call, which is bearish."
+    },
+    {
+     "id": "s7-spot-strat-12",
+     "text": "Buys 1 JKL 25 call at 4, sells 1 JKL 30 call at 1",
+     "answer": "bw",
+     "why": "Pays 4 and receives 1, a debit. The larger option is a long call, which is bullish."
+    },
+    {
+     "id": "s7-spot-strat-13",
+     "text": "Sells 1 MNO 90 put at 2, buys 1 MNO 100 put at 8",
+     "answer": "rw",
+     "why": "Pays 8 and receives 2, a debit. The larger option is a long put, which is bearish."
+    },
+    {
+     "id": "s7-spot-strat-14",
+     "text": "Buys 1 MNO 90 put at 2, sells 1 MNO 100 put at 8",
+     "answer": "bn",
+     "why": "Receives 8 and pays 2, a credit. The larger option is a short put, which is bullish."
+    },
+    {
+     "id": "s7-spot-strat-15",
+     "text": "Buys 1 PQR 65 call at 2, sells 1 PQR 60 call at 5",
+     "answer": "rn",
+     "why": "Receives 5 and pays 2, a credit. The larger option is a short call, which is bearish."
+    },
+    {
+     "id": "s7-spot-strat-16",
+     "text": "Sells 1 PQR 65 call at 2, buys 1 PQR 60 call at 5",
+     "answer": "bw",
+     "why": "Pays 5 and receives 2, a debit. The larger option is a long call, which is bullish."
+    }
+   ]
+  },
+  {
+   "scope": "series-7.f3.options",
+   "ask": "The option is exercised. What happens in this customer's account?",
+   "options": [
+    {
+     "id": "buy",
+     "name": "Buys shares"
+    },
+    {
+     "id": "sell",
+     "name": "Sells shares"
+    },
+    {
+     "id": "get",
+     "name": "Receives cash only"
+    },
+    {
+     "id": "pay",
+     "name": "Pays cash only"
+    }
+   ],
+   "items": [
+    {
+     "id": "s7-spot-options-1",
+     "text": "Long 1 XYZ 40 call",
+     "answer": "buy",
+     "why": "The holder of an equity call buys at the strike."
+    },
+    {
+     "id": "s7-spot-options-2",
+     "text": "Long 1 XYZ 40 put",
+     "answer": "sell",
+     "why": "The holder of an equity put sells at the strike."
+    },
+    {
+     "id": "s7-spot-options-3",
+     "text": "Short 1 XYZ 40 call",
+     "answer": "sell",
+     "why": "The writer of an equity call must sell at the strike."
+    },
+    {
+     "id": "s7-spot-options-4",
+     "text": "Short 1 XYZ 40 put",
+     "answer": "buy",
+     "why": "The writer of an equity put must buy at the strike."
+    },
+    {
+     "id": "s7-spot-options-5",
+     "text": "Long 1 S&P 500 index call",
+     "answer": "get",
+     "why": "Index options settle in cash, and the holder receives it."
+    },
+    {
+     "id": "s7-spot-options-6",
+     "text": "Short 1 S&P 500 index put",
+     "answer": "pay",
+     "why": "Index options settle in cash, and the writer pays it, even on a put."
+    },
+    {
+     "id": "s7-spot-options-7",
+     "text": "Short 1 S&P 500 index call",
+     "answer": "pay",
+     "why": "The writer of an index call pays the in-the-money amount."
+    },
+    {
+     "id": "s7-spot-options-8",
+     "text": "Long 1 S&P 500 index put",
+     "answer": "get",
+     "why": "The holder of an index put receives the in-the-money amount."
+    },
+    {
+     "id": "s7-spot-options-9",
+     "text": "Owns 100 ABC and wrote a covered call on it",
+     "answer": "sell",
+     "why": "The shares are called away at the strike."
+    },
+    {
+     "id": "s7-spot-options-10",
+     "text": "Owns 100 ABC and holds a protective put on it",
+     "answer": "sell",
+     "why": "Exercising the put sells the shares at the strike."
+    },
+    {
+     "id": "s7-spot-options-11",
+     "text": "Wrote a cash-secured put on ABC",
+     "answer": "buy",
+     "why": "The cash set aside pays for the shares at the strike."
+    },
+    {
+     "id": "s7-spot-options-12",
+     "text": "Short 100 ABC and holds a call on it as a hedge",
+     "answer": "buy",
+     "why": "Exercising the call buys the shares that close the short sale."
+    },
+    {
+     "id": "s7-spot-options-13",
+     "text": "Wrote a yield-based call, and yields rose",
+     "answer": "pay",
+     "why": "Yield-based options settle in cash. The writer pays."
+    },
+    {
+     "id": "s7-spot-options-14",
+     "text": "Bought a yield-based put, and yields fell",
+     "answer": "get",
+     "why": "Yield-based options settle in cash. The holder receives it."
+    },
+    {
+     "id": "s7-spot-options-15",
+     "text": "Holds a listed euro call that settles in dollars",
+     "answer": "get",
+     "why": "The contract pays the in-the-money amount in U.S. dollars."
+    },
+    {
+     "id": "s7-spot-options-16",
+     "text": "Wrote a listed euro put that settles in dollars",
+     "answer": "pay",
+     "why": "The writer owes the in-the-money amount in U.S. dollars."
+    }
+   ]
+  },
+  {
+   "scope": "series-7.f3.packaged",
+   "ask": "Which product is this?",
+   "options": [
+    {
+     "id": "mutual",
+     "name": "Mutual fund"
+    },
+    {
+     "id": "closed",
+     "name": "Listed closed-end fund"
+    },
+    {
+     "id": "etf",
+     "name": "Exchange-traded fund"
+    },
+    {
+     "id": "uit",
+     "name": "Unit investment trust"
+    },
+    {
+     "id": "interval",
+     "name": "Interval fund"
+    },
+    {
+     "id": "reit",
+     "name": "REIT"
+    }
+   ],
+   "items": [
+    {
+     "id": "s7-spot-packaged-daily",
+     "text": "A manager runs the portfolio, and the company takes shares back on any business day.",
+     "answer": "mutual",
+     "why": "Daily redemption with an active manager is the mark of a mutual fund."
+    },
+    {
+     "id": "s7-spot-packaged-premium",
+     "text": "Its shares were sold once in an IPO. Now they trade above or below the value of its bond portfolio.",
+     "answer": "closed",
+     "why": "A listed closed-end fund trades at a premium or a discount."
+    },
+    {
+     "id": "s7-spot-packaged-baskets",
+     "text": "Large firms hand in baskets of securities and get blocks of new shares.",
+     "answer": "etf",
+     "why": "This is how ETF shares are created, and it helps to keep the price near net asset value."
+    },
+    {
+     "id": "s7-spot-packaged-no-board",
+     "text": "It has no board and no investment adviser.",
+     "answer": "uit",
+     "why": "A unit investment trust has a fixed portfolio, so nobody manages it."
+    },
+    {
+     "id": "s7-spot-packaged-quarterly",
+     "text": "It is not listed, and it offers to buy back 5% of its shares every three months.",
+     "answer": "interval",
+     "why": "Limited buybacks on set dates give the interval fund its name."
+    },
+    {
+     "id": "s7-spot-packaged-ninety",
+     "text": "To keep its tax status it must pay out at least 90% of its taxable income and hold mostly real estate.",
+     "answer": "reit",
+     "why": "Funds have payout rules too, but only a REIT has to be mostly real estate."
+    },
+    {
+     "id": "s7-spot-packaged-dollar",
+     "text": "It aims for a steady \\$1 share price and redeems shares every day.",
+     "answer": "mutual",
+     "why": "This is a money market fund, which is a type of mutual fund."
+    },
+    {
+     "id": "s7-spot-packaged-end-date",
+     "text": "It holds a set list of bonds and ends when they mature.",
+     "answer": "uit",
+     "why": "A unit investment trust has a fixed portfolio and an end date."
+    },
+    {
+     "id": "s7-spot-packaged-mortgages",
+     "text": "It makes loans on office buildings and pays the interest out to shareholders as dividends.",
+     "answer": "reit",
+     "why": "This is a mortgage REIT."
+    },
+    {
+     "id": "s7-spot-packaged-preferred",
+     "text": "It is listed, and it issued preferred stock to buy more securities for its managed stock portfolio.",
+     "answer": "closed",
+     "why": "Only a closed-end fund may issue preferred stock."
+    },
+    {
+     "id": "s7-spot-packaged-breakpoints",
+     "text": "It redeems shares on any business day, and a purchase of \\$50,000 of its Class A shares gets a lower sales charge.",
+     "answer": "mutual",
+     "why": "Daily redemption by the fund rules out an interval fund. Breakpoints are common on Class A shares of mutual funds."
+    },
+    {
+     "id": "s7-spot-packaged-missed-date",
+     "text": "A holder missed the fund's last buyback date and has to wait for the next one, months away.",
+     "answer": "interval",
+     "why": "The holder can get out only on the set dates, and there is no exchange to sell on."
+    },
+    {
+     "id": "s7-spot-packaged-intraday-index",
+     "text": "It follows an index. A customer sold it short at 11 a.m. at a price very close to net asset value.",
+     "answer": "etf",
+     "why": "It trades all day like a stock but stays close to its value."
+    },
+    {
+     "id": "s7-spot-packaged-one-offering",
+     "text": "It sells redeemable units in one offering and then never trades its portfolio.",
+     "answer": "uit",
+     "why": "Redeemable units and an unmanaged portfolio make it a unit investment trust."
+    },
+    {
+     "id": "s7-spot-packaged-malls",
+     "text": "It owns shopping centers and pays the rent out as dividends.",
+     "answer": "reit",
+     "why": "This is an equity REIT."
+    },
+    {
+     "id": "s7-spot-packaged-fixed-count",
+     "text": "It has a set number of shares and an active stock manager. Holders get out by selling on the exchange.",
+     "answer": "closed",
+     "why": "The fund does not redeem, and the number of shares is fixed."
+    },
+    {
+     "id": "s7-spot-packaged-illiquid-loans",
+     "text": "It sells new shares all the time but holds private loans, so it buys shares back only at set times.",
+     "answer": "interval",
+     "why": "Set buyback dates let it hold assets that are hard to sell."
+    },
+    {
+     "id": "s7-spot-packaged-gold",
+     "text": "It is an open-end fund, but customers buy its shares from one another on an exchange.",
+     "answer": "etf",
+     "why": "An ETF is usually an open-end fund whose shares are listed."
+    }
+   ]
+  },
+  {
+   "scope": "series-7.f3.partnerships",
+   "ask": "Who does this describe in a limited partnership?",
+   "options": [
+    {
+     "id": "gp",
+     "name": "General partner"
+    },
+    {
+     "id": "lp",
+     "name": "Limited partner"
+    },
+    {
+     "id": "both",
+     "name": "Both"
+    },
+    {
+     "id": "neither",
+     "name": "Neither"
+    }
+   ],
+   "items": [
+    {
+     "id": "s7-spot-partnerships-daily",
+     "text": "Runs the program from day to day.",
+     "answer": "gp",
+     "why": "Management belongs to the general partner."
+    },
+    {
+     "id": "s7-spot-partnerships-capped",
+     "text": "Can normally lose no more than the money invested.",
+     "answer": "lp",
+     "why": "Limited liability is what the limited partner gets for staying out of management."
+    },
+    {
+     "id": "s7-spot-partnerships-k1",
+     "text": "Reports a share of the income on a personal tax return.",
+     "answer": "both",
+     "why": "The income flows through to every partner."
+    },
+    {
+     "id": "s7-spot-partnerships-entity-tax",
+     "text": "Pays the partnership's own federal income tax bill.",
+     "answer": "neither",
+     "why": "A partnership normally pays no income tax. The partners pay it on their shares."
+    },
+    {
+     "id": "s7-spot-partnerships-personal",
+     "text": "Is personally liable for the program's debts.",
+     "answer": "gp",
+     "why": "The general partner's liability is not limited."
+    },
+    {
+     "id": "s7-spot-partnerships-before",
+     "text": "Is repaid after the creditors but, under the usual agreement, before the other partner.",
+     "answer": "lp",
+     "why": "Limited partners usually stand ahead of the general partner."
+    },
+    {
+     "id": "s7-spot-partnerships-bank",
+     "text": "Is paid from the collateral before anyone else.",
+     "answer": "neither",
+     "why": "That is a secured lender, not a partner."
+    },
+    {
+     "id": "s7-spot-partnerships-basis-cash",
+     "text": "Has a tax basis that goes down when the program pays out cash.",
+     "answer": "both",
+     "why": "A distribution lowers any partner's basis."
+    },
+    {
+     "id": "s7-spot-partnerships-last",
+     "text": "Is usually repaid last when the program ends.",
+     "answer": "gp",
+     "why": "The general partner stands behind all the others."
+    },
+    {
+     "id": "s7-spot-partnerships-no-control",
+     "text": "May vote on selling the main property but may not manage it.",
+     "answer": "lp",
+     "why": "Voting is safe. Running the business can cost the limited partner the liability shield."
+    },
+    {
+     "id": "s7-spot-partnerships-reit-holder",
+     "text": "Receives dividends but can never report a share of the losses.",
+     "answer": "neither",
+     "why": "That is a REIT shareholder. A REIT passes through income, not losses."
+    },
+    {
+     "id": "s7-spot-partnerships-phantom",
+     "text": "Can owe tax on a share of income even if no cash was paid out.",
+     "answer": "both",
+     "why": "Tax follows the share of income, not the cash."
+    },
+    {
+     "id": "s7-spot-partnerships-working",
+     "text": "Holds an oil working interest with no limit on liability, so a loss is not passive.",
+     "answer": "gp",
+     "why": "The exception for working interests needs unlimited liability."
+    },
+    {
+     "id": "s7-spot-partnerships-no-recourse-share",
+     "text": "Normally gets no tax basis from the program's recourse debt.",
+     "answer": "lp",
+     "why": "Someone who does not have to repay the debt has no share of it."
+    },
+    {
+     "id": "s7-spot-partnerships-manager-shield",
+     "text": "Manages the business and still has no personal liability for its debts.",
+     "answer": "neither",
+     "why": "That is a managing member of a limited liability company."
+    },
+    {
+     "id": "s7-spot-partnerships-after-suppliers",
+     "text": "Gets capital back only after the bank and the suppliers have been paid.",
+     "answer": "both",
+     "why": "All creditors come before any partner."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "scope": "series-7.f3.municipal",
+   "idea": "Every municipal bond question starts with one thing: whose money pays it? Taxes, the income of one project, or something weaker. Once you know this, you know who else has a claim on that money and which figures are worth reading. A tax figure says nothing about a toll road, and a toll forecast says nothing about a city's general credit.",
+   "steps": [
+    "Name what pays",
+    "See who else shares it",
+    "Pick the test that fits",
+    "Read the answer"
+   ],
+   "worked": {
+    "question": "s7-muni-net-overall-debt-per-person",
+    "steps": [
+     "The question is about debt that the city's residents must carry through their taxes. So taxes are the money that matters here. The water bonds are different: water bills pay them in full.",
+     "Now ask who else draws on the same taxpayers. The county does. Its bonds are paid by the same homes and businesses, so the city's share of \\$30 million belongs in the count. The \\$20 million of water bonds does not.",
+     "The test for tax-backed debt is net overall debt, compared with the number of people or the value of property. Debt service coverage would be the test for the water bonds, not for this.",
+     "\\$80 million less \\$20 million is \\$60 million. Add \\$30 million to get \\$90 million. For 100,000 people that is \\$900 each. By itself this means little. Compare it with like cities and with what it was some years ago."
+    ]
+   },
+   "faded": [
+    {
+     "question": "s7-muni-additional-bonds-room",
+     "steps": [
+      {
+       "ask": "What pays these bonds?",
+       "options": [
+        "The city's property tax",
+        "What is left of the water income after running costs",
+        "A yearly vote of the legislature"
+       ],
+       "answer": 1,
+       "say": "The authority has \\$9 million of net revenue. Net means that operating costs are already out."
+      },
+      {
+       "ask": "Who will share that money if new bonds are sold?",
+       "options": [
+        "Only the new holders",
+        "Only the old holders",
+        "Old and new holders together"
+       ],
+       "answer": 2,
+       "say": "New bonds on the same footing have the same claim, so each holder's cushion gets thinner."
+      },
+      {
+       "ask": "What does the test measure?",
+       "options": [
+        "Net revenue against all debt service, old and new",
+        "Net revenue against the new debt service",
+        "Total debt against the population"
+       ],
+       "answer": 0,
+       "say": "The test protects the old holders, so it has to look at everything that will be owed."
+      },
+      {
+       "ask": "The most total debt service is \\$9 million / 1.25 = \\$7.2 million. What is left for new bonds?",
+       "options": [
+        "\\$7.2 million",
+        "\\$4.0 million",
+        "\\$2.2 million"
+       ],
+       "answer": 2,
+       "say": "\\$5 million is already owed each year, so \\$7.2 million - \\$5 million = \\$2.2 million."
+      }
+     ]
+    },
+    {
+     "question": "s7-muni-rent-not-appropriated",
+     "steps": [
+      {
+       "ask": "What pays the holders?",
+       "options": [
+        "Rent that the state pays for a building",
+        "A tax pledged to the bonds",
+        "Tolls from the public"
+       ],
+       "answer": 0,
+       "say": "The money comes from the state, but as rent under a lease."
+      },
+      {
+       "ask": "What else competes for that money?",
+       "options": [
+        "Nothing, as it is set aside by law",
+        "Every other item in the state's yearly budget",
+        "Only the state's other bondholders"
+       ],
+       "answer": 1,
+       "say": "The rent has to be voted each year, next to schools, roads and all the rest."
+      },
+      {
+       "ask": "Which question tests this security best?",
+       "options": [
+        "How high is debt service coverage?",
+        "How fast are property values growing?",
+        "Will lawmakers want to keep paying for this building?"
+       ],
+       "answer": 2,
+       "say": "The state may stop without breaking a contract, so what matters is how much it needs the building."
+      },
+      {
+       "ask": "Which security works this way?",
+       "options": [
+        "A certificate of participation",
+        "A general obligation bond",
+        "A double-barreled bond"
+       ],
+       "answer": 0,
+       "say": "The other two carry a full faith and credit pledge, which is a duty to pay and not a yearly choice."
+      }
+     ]
+    }
+   ],
+   "alone": [
+    "s7-muni-limited-tax-go",
+    "s7-muni-go-holder-concern",
+    "s7-muni-net-pledge-order",
+    "s7-muni-escrow-to-first-call",
+    "series-7-net-revenue-coverage",
+    "series-7-double-barreled"
+   ]
+  },
+  {
+   "scope": "series-7.f3.municipal_math",
+   "idea": "Look at the price before anything else. A bond bought above par loses the difference by the time it is paid off, and one bought below par gains it. That gain or loss is what puts the yields in order. Then ask what the tax rules do with it, because the coupon and the change in price are often taxed in different ways.",
+   "steps": [
+    "Set the price against par",
+    "Follow it to the payoff",
+    "Put the yields in order",
+    "Take the tax"
+   ],
+   "worked": {
+    "question": "s7-mmath-premium-callable-lowest",
+    "steps": [
+     "The price is 108, so this is a premium bond. The buyer pays \\$1,080 for each \\$1,000 of par.",
+     "The payoff is 100, whether it comes at the 2031 call or in 2042. Either way 8 points are lost. The only question is how many years there are to spread the loss over.",
+     "The coupon is 5%. The current yield is 5 / 108, or 4.63%, as the same \\$50 is earned on more money. Yield to maturity also counts the 8-point loss, so it is lower. Yield to call packs the same loss into fewer years, so it is the lowest. A discount bond turns this order around.",
+     "Tax does not change the order here. But remember the rule for later: on a tax-exempt bond the premium has to be amortized, which lowers the basis, and none of it can be deducted."
+    ]
+   },
+   "faded": [
+    {
+     "question": "s7-mmath-market-discount-at-maturity",
+     "steps": [
+      {
+       "ask": "The customer pays 90. What is this bond?",
+       "options": [
+        "A premium bond",
+        "A bond at par",
+        "A discount bond"
+       ],
+       "answer": 2,
+       "say": "90 is below par. The city sold the bond at par, so the discount came later, in the market."
+      },
+      {
+       "ask": "What happens to the price by maturity?",
+       "options": [
+        "It rises 10 points to par",
+        "It stays at 90",
+        "It falls 10 points"
+       ],
+       "answer": 0,
+       "say": "The city pays 100 at maturity, so the customer gains 10 points."
+      },
+      {
+       "ask": "Where is the yield to maturity?",
+       "options": [
+        "Below the 4% coupon",
+        "Above the current yield",
+        "Equal to the current yield"
+       ],
+       "answer": 1,
+       "say": "It counts the 10-point gain as well as the coupons. The current yield leaves the gain out."
+      },
+      {
+       "ask": "How is the 10-point gain taxed?",
+       "options": [
+        "As ordinary income",
+        "It is exempt, like the coupons",
+        "As a long-term capital gain"
+       ],
+       "answer": 0,
+       "say": "Market discount is treated as taxable interest income. If the city had first sold the bond at this discount, the gain would be tax-exempt interest."
+      }
+     ]
+    },
+    {
+     "question": "s7-mmath-premium-bond-sold",
+     "steps": [
+      {
+       "ask": "The customer pays 110. What is the premium?",
+       "options": [
+        "10 points",
+        "7 points",
+        "3 points"
+       ],
+       "answer": 0,
+       "say": "110 is 10 points above par."
+      },
+      {
+       "ask": "Where has the basis moved after four of the ten years?",
+       "options": [
+        "Down to 100",
+        "It is still 110",
+        "Down to 106"
+       ],
+       "answer": 2,
+       "say": "In a straight line, 1 point goes each year. Four years take it from 110 to 106."
+      },
+      {
+       "ask": "When it was bought, where was the yield to maturity?",
+       "options": [
+        "Above the coupon",
+        "Below the current yield",
+        "Equal to the coupon"
+       ],
+       "answer": 1,
+       "say": "A premium pulls the yield to maturity below the current yield, which is itself below the coupon."
+      },
+      {
+       "ask": "The sale price is 107. What is the tax result?",
+       "options": [
+        "A loss of 3 points",
+        "A gain of 7 points",
+        "A gain of 1 point"
+       ],
+       "answer": 2,
+       "say": "107 less the basis of 106 is 1 point, or \\$100 on \\$10,000 par. The interest is exempt, but this gain is not."
+      }
+     ]
+    }
+   ],
+   "alone": [
+    "s7-mmath-yield-between",
+    "s7-mmath-best-after-both-taxes",
+    "s7-mmath-accrued-paid-then-coupon",
+    "series-7-muni-premium",
+    "series-7-taxable-equivalent"
+   ]
+  },
+  {
+   "scope": "series-7.f3.option_strategies",
+   "idea": "You do not need a formula for each strategy. If all the options expire together, every position is some cash in or out today, plus a value at expiration that bends only at the strike prices. So work out the net cash, then check what the position is worth at the few prices that matter: zero, each strike, and far above the highest strike. The greatest gain, the greatest loss and the breakeven are all there.",
+   "steps": [
+    "Net the cash today",
+    "Value it at zero, at each strike and far above",
+    "Read off the greatest gain and loss",
+    "Find the price that gives the cash back"
+   ],
+   "worked": {
+    "question": "s7-strat-bear-put-spread-breakeven",
+    "steps": [
+     "Buying the 60 put costs 7, and selling the 50 put brings in 3. The net cash today is 4 out. That makes this a debit spread, and the customer needs at least 4 points back.",
+     "At 60 or higher, both puts are worthless, so the position is worth 0. At 50, the 60 put is worth 10 and the 50 put nothing: 10 points. Below 50 the short put loses what the long put gains, so it stays at 10 all the way to zero.",
+     "The value runs from 0 to 10, and the cost was 4. The greatest loss is 4 points, or \\$400. The greatest gain is 10 - 4 = 6 points, or \\$600.",
+     "The position has to be worth 4. Only the 60 put is working between 50 and 60, and it is worth 4 when the stock is at 56. So the breakeven is 56. It lies between the strikes, as it must in a spread with two strikes."
+    ]
+   },
+   "faded": [
+    {
+     "question": "s7-strat-short-stock-hedge",
+     "steps": [
+      {
+       "ask": "The stock is sold short at 70 and the call costs 3. What is the net cash today?",
+       "options": [
+        "73 in",
+        "67 in",
+        "70 out"
+       ],
+       "answer": 1,
+       "say": "67 in. The short sale brings in 70, and the call takes 3 of it."
+      },
+      {
+       "ask": "What does it cost to get out if the stock is at 75, and what if it is at 200?",
+       "options": [
+        "75 and 200",
+        "75 and 125",
+        "75 and 75"
+       ],
+       "answer": 2,
+       "say": "75 both times. Above 75 the customer exercises the call and buys the stock at 75."
+      },
+      {
+       "ask": "Which numbers give the greatest loss?",
+       "options": [
+        "75 out, 67 in",
+        "75 out, 70 in",
+        "70 out, 67 in"
+       ],
+       "answer": 0,
+       "say": "Pay 75 to get out, after keeping 67. The loss is 8 points, or \\$800."
+      },
+      {
+       "ask": "At what stock price does the customer break even?",
+       "options": [
+        "73",
+        "78",
+        "67"
+       ],
+       "answer": 2,
+       "say": "67. The customer kept 67, so buying the stock back at 67 gives a result of zero."
+      }
+     ]
+    },
+    {
+     "question": "s7-strat-long-combination-breakevens",
+     "steps": [
+      {
+       "ask": "The call costs 2 and the put costs 1.50. What is the net cash today?",
+       "options": [
+        "3.50 out",
+        "0.50 out",
+        "3.50 in"
+       ],
+       "answer": 0,
+       "say": "3.50 out. Both options are bought, so both premiums are paid."
+      },
+      {
+       "ask": "What is the position worth anywhere from 45 to 55?",
+       "options": [
+        "10",
+        "0",
+        "3.50"
+       ],
+       "answer": 1,
+       "say": "Nothing. The call needs a price above 55, and the put needs one below 45."
+      },
+      {
+       "ask": "So what are the greatest loss and the greatest gain?",
+       "options": [
+        "\\$350 and \\$4,150",
+        "\\$1,000 and unlimited",
+        "\\$350 and unlimited"
+       ],
+       "answer": 2,
+       "say": "Between the strikes the whole \\$350 is lost. Above 55, the call has no ceiling."
+      },
+      {
+       "ask": "How far past each strike must the stock go to break even?",
+       "options": [
+        "3.50 on each side",
+        "2 above and 1.50 below",
+        "1.75 on each side"
+       ],
+       "answer": 0,
+       "say": "3.50 on each side, because either option has to earn back both premiums: 58.50 and 41.50."
+      }
+     ]
+    }
+   ],
+   "alone": [
+    "s7-strat-long-put-max-gain",
+    "s7-strat-naked-call-assigned",
+    "s7-strat-covered-call-breakeven",
+    "s7-strat-protective-put-breakeven",
+    "s7-strat-bear-call-spread-breakeven",
+    "s7-strat-collar-ends",
+    "s7-strat-short-straddle-ends",
+    "s7-strat-ratio-write-loss"
+   ]
+  },
+  {
+   "scope": "series-7.f3.options",
+   "idea": "An option contract can end in only three ways: it is closed, it is exercised, or it expires. Follow it like a parcel. Know which side your customer is on, see how the contract ends, move the shares and the cash at the strike price, and only then deal with the premium. Most mistakes come from using the market price, or from putting the premium in the wrong place.",
+   "steps": [
+    "Name the side: holder or writer",
+    "Say how the contract ends",
+    "Move shares and cash at the strike",
+    "Put the premium where it belongs"
+   ],
+   "worked": {
+    "question": "s7-options-call-exercise-tax",
+    "steps": [
+     "The customer bought a call. He is the holder, so he has a right and has already paid \\$400 for it.",
+     "After 14 months he exercises. The call is gone, and he now owns shares. Exercising is not a taxable event for him.",
+     "He pays the strike price, 50, and receives 100 shares: \\$5,000 out. That XYZ is at 62 that day changes nothing. It only explains why he exercised.",
+     "On exercise, the premium joins the cost of the shares: 50 + 4 = 54. He sells at 65, so the gain is 11 points, or \\$1,100. The holding period of the shares began the day after exercise. Two months is short-term."
+    ]
+   },
+   "faded": [
+    {
+     "question": "s7-options-covered-call-tax",
+     "steps": [
+      {
+       "ask": "Which side of the call is this customer on?",
+       "options": [
+        "Holder, with a right to buy",
+        "Writer, with a duty to sell",
+        "Writer, with a duty to buy"
+       ],
+       "answer": 1,
+       "say": "She wrote the call, so she must sell 100 shares if she is assigned."
+      },
+      {
+       "ask": "How does the contract end?",
+       "options": [
+        "It is exercised",
+        "It expires",
+        "She buys it back"
+       ],
+       "answer": 0,
+       "say": "The holder exercises. She is assigned and cannot buy the call back any more."
+      },
+      {
+       "ask": "What moves at the strike?",
+       "options": [
+        "She pays \\$4,500 for 100 shares",
+        "She receives \\$4,000 for 100 shares",
+        "She receives \\$4,500 for 100 shares"
+       ],
+       "answer": 2,
+       "say": "She delivers her 100 shares and receives 45 for each one. The 40 is what they cost her."
+      },
+      {
+       "ask": "Where does her \\$300 premium go?",
+       "options": [
+        "Into the sale price of the stock",
+        "Into a separate short-term gain",
+        "Into the cost of the stock"
+       ],
+       "answer": 0,
+       "say": "It joins the sale price: 48 against a cost of 40. That is \\$800, and it is long-term because she held the stock for two years."
+      }
+     ]
+    },
+    {
+     "question": "s7-options-written-leaps-expires",
+     "steps": [
+      {
+       "ask": "Which side is the customer on?",
+       "options": [
+        "Holder, who paid \\$600",
+        "Writer, who received \\$600",
+        "Writer, who paid \\$600"
+       ],
+       "answer": 1,
+       "say": "The customer wrote the call and received \\$600. Nothing is taxed at that point."
+      },
+      {
+       "ask": "How does the contract end?",
+       "options": [
+        "It is closed out",
+        "It is assigned",
+        "It expires"
+       ],
+       "answer": 2,
+       "say": "It expires unexercised, so the duty to sell shares ends."
+      },
+      {
+       "ask": "What moves at the strike?",
+       "options": [
+        "Nothing",
+        "100 shares",
+        "\\$600 in cash"
+       ],
+       "answer": 0,
+       "say": "No shares and no cash. The strike matters only when an option is exercised."
+      },
+      {
+       "ask": "What happens to the premium?",
+       "options": [
+        "It lowers the cost of stock",
+        "It becomes a long-term gain",
+        "It becomes a short-term gain"
+       ],
+       "answer": 2,
+       "say": "With no stock trade to join, it stands alone. For a writer that is a short-term gain, even after 15 months."
+      }
+     ]
+    }
+   ],
+   "alone": [
+    "s7-options-automatic-exercise",
+    "series-7-put-assignment-basis",
+    "s7-options-exercise-settlement",
+    "s7-options-capture-dividend"
+   ]
+  },
+  {
+   "scope": "series-7.f3.packaged",
+   "idea": "Every fund question starts with the name of the product. The name tells you who takes the other side of the trade, and that tells you the price. Then count what the customer pays: a charge at the start, a charge each year, a charge at the end, and tax. Last, ask who that set of costs fits.",
+   "steps": [
+    "Name the product",
+    "Find the price",
+    "Count the costs",
+    "Judge the fit"
+   ],
+   "worked": {
+    "question": "s7-packaged-family-switch",
+    "steps": [
+     "Class A shares of a mutual fund. That means the fund itself sells and redeems the shares, and there is a front-end sales charge. The new fund is a mutual fund too, but it belongs to a different family.",
+     "The old shares are redeemed at their net asset value, which brings in \\$40,000. The new shares are bought at the offering price, which includes the new family's sales charge.",
+     "There are two costs. The new family takes 5% of \\$40,000, or \\$2,000. The redemption is also a sale for tax: \\$40,000 less the \\$34,000 cost is a \\$6,000 gain. An exchange inside the first family would normally have saved the charge, but not the tax.",
+     "The customer had a growth fund and still has a growth fund, now with \\$38,000 at work and a tax bill. Unless the new fund offers something the old family lacks, the switch serves the seller more than the customer. The answer is a \\$2,000 charge and a \\$6,000 taxable gain."
+    ]
+   },
+   "faded": [
+    {
+     "question": "s7-packaged-redemption-proceeds",
+     "steps": [
+      {
+       "ask": "What is the customer giving up, and to whom?",
+       "options": [
+        "Mutual fund shares, to the fund",
+        "Listed fund shares, to another investor",
+        "Trust units, to a dealer"
+       ],
+       "answer": 0,
+       "say": "A mutual fund redeems its own shares. There is no buyer on an exchange to find."
+      },
+      {
+       "ask": "Which price applies?",
+       "options": [
+        "\\$24.00, the last one known",
+        "\\$25.50, the offering price",
+        "\\$24.30, the next one worked out"
+       ],
+       "answer": 2,
+       "say": "\\$24.30. The order came in at 3 p.m., so it gets the value worked out at 4 p.m. Buyers pay the offering price, not sellers."
+      },
+      {
+       "ask": "What does it cost to get out?",
+       "options": [
+        "Nothing, as sales charges are paid by buyers",
+        "1% of the amount redeemed",
+        "1% of the original cost"
+       ],
+       "answer": 1,
+       "say": "The fund takes a 1% redemption fee: \\$121.50 out of \\$12,150. That leaves \\$12,028.50."
+      },
+      {
+       "ask": "Which holder does such a fee hurt most?",
+       "options": [
+        "One who trades in and out often",
+        "One who holds for many years",
+        "One who reinvests the dividends"
+       ],
+       "answer": 0,
+       "say": "The one who trades often. The fee is paid at each exit, so a long holder feels it once."
+      }
+     ]
+    },
+    {
+     "question": "s7-packaged-a-or-c",
+     "steps": [
+      {
+       "ask": "What is being compared?",
+       "options": [
+        "Two funds with different portfolios",
+        "Two classes of the same fund",
+        "A fund and an annuity"
+       ],
+       "answer": 1,
+       "say": "Two classes of one fund. They hold the same investments, so only the costs differ."
+      },
+      {
+       "ask": "At what price does each class let the customer in?",
+       "options": [
+        "Both at net asset value",
+        "Class A at net asset value, Class C above it",
+        "Class A above net asset value, Class C at it"
+       ],
+       "answer": 2,
+       "say": "Class A is sold at an offering price that includes the 4% charge. Class C has no front-end charge, so all the money goes to work."
+      },
+      {
+       "ask": "How much more does Class C cost each year?",
+       "options": [
+        "0.25%",
+        "0.75%",
+        "1.00%",
+        "1.25%"
+       ],
+       "answer": 1,
+       "say": "1.00% less 0.25% is 0.75% a year. At that pace the 4% saved is used up in 4 / 0.75, or about 5.3 years."
+      },
+      {
+       "ask": "Who does Class C fit best?",
+       "options": [
+        "A customer who plans to sell in two years",
+        "A customer who saves for 20 years",
+        "A customer who invests enough for a breakpoint"
+       ],
+       "answer": 0,
+       "say": "The one with two years. That is well before 5.3 years. The long saver and the large investor usually do better in Class A."
+      }
+     ]
+    }
+   ],
+   "alone": [
+    "s7-packaged-charge-percent",
+    "s7-packaged-loi-shortfall",
+    "s7-packaged-interval-fund",
+    "s7-packaged-buying-dividend",
+    "s7-packaged-life-cycle"
+   ]
+  },
+  {
+   "scope": "series-7.f3.variable_annuities",
+   "idea": "Money in a variable annuity goes through two phases. First it builds up in accumulation units, and money taken out counts as earnings first. Then, if the owner annuitizes, it is paid out through a fixed number of annuity units, and each check is part cost and part earnings. Find the phase before you do any math, because the same dollars are taxed differently in each.",
+   "steps": [
+    "Name the phase",
+    "Find the number that counts",
+    "Apply that phase's rule",
+    "Look for extras"
+   ],
+   "worked": {
+    "question": "s7-annuities-early-withdrawal-tax",
+    "steps": [
+     "The customer takes money out of a contract that has not been annuitized. This is still the build-up phase, and the payment is a withdrawal, not an annuity check.",
+     "The number that counts is the earnings. The contract is worth \\$80,000 and cost \\$50,000 of after-tax money, so there is \\$30,000 of earnings.",
+     "In this phase earnings come out first. Of the \\$40,000, the first \\$30,000 is ordinary income. The other \\$10,000 is the customer's own money and is not taxed.",
+     "The extra is age. At 52 with no exception, there is a 10% additional tax, and it applies to the taxable part only: 10% of \\$30,000 is \\$3,000. The insurer's surrender charge, if there is one, would be a separate cost."
+    ]
+   },
+   "faded": [
+    {
+     "question": "s7-annuities-payment-exclusion",
+     "steps": [
+      {
+       "ask": "Which phase is the contract in?",
+       "options": [
+        "The build-up phase",
+        "The payout phase",
+        "The surrender period"
+       ],
+       "answer": 1,
+       "say": "It has been annuitized, so monthly payments have begun. The earnings-first rule is behind us."
+      },
+      {
+       "ask": "What must be spread over the payments?",
+       "options": [
+        "The \\$800 of this month's payment",
+        "The market value of the contract",
+        "The \\$120,000 of after-tax cost"
+       ],
+       "answer": 2,
+       "say": "The cost. The owner has already paid tax on it, so it comes back tax-free, a slice at a time."
+      },
+      {
+       "ask": "How much of each payment is tax-free?",
+       "options": [
+        "\\$500",
+        "\\$300",
+        "\\$800"
+       ],
+       "answer": 0,
+       "say": "\\$120,000 / 240 = \\$500. The other \\$300 of this month's \\$800 is ordinary income."
+      },
+      {
+       "ask": "What changes once the full \\$120,000 has come back?",
+       "options": [
+        "Payments stop",
+        "The whole payment is taxable",
+        "The whole payment is tax-free"
+       ],
+       "answer": 1,
+       "say": "The tax-free part ends when the cost has been recovered. The checks go on if they were promised for life, and all of each one is then taxed."
+      }
+     ]
+    },
+    {
+     "question": "s7-annuities-air-months",
+     "steps": [
+      {
+       "ask": "Which phase is the contract in?",
+       "options": [
+        "The payout phase",
+        "The build-up phase",
+        "The time after the owner's death"
+       ],
+       "answer": 0,
+       "say": "Payments are being made and reset, so this is the payout phase. The assumed interest rate matters only here."
+      },
+      {
+       "ask": "What is each month's return compared with?",
+       "options": [
+        "The return of the month before",
+        "Zero",
+        "The 4% assumed rate"
+       ],
+       "answer": 2,
+       "say": "The 4% assumed rate. It was built into the first check, so only a return above it lifts the payment."
+      },
+      {
+       "ask": "In which months did the payment rise?",
+       "options": [
+        "January only",
+        "January and February",
+        "All four months"
+       ],
+       "answer": 1,
+       "say": "9% and 6% are both above 4%. The payment rises twice, so it is highest after February."
+      },
+      {
+       "ask": "What happened in March, with a return of 3%?",
+       "options": [
+        "The payment fell",
+        "The payment rose a little",
+        "The payment did not change"
+       ],
+       "answer": 0,
+       "say": "It fell. A gain that is smaller than the assumed rate still brings a smaller check. The number of annuity units did not change, but the value of each one did."
+      }
+     ]
+    }
+   ],
+   "alone": [
+    "s7-annuities-fixed-units",
+    "s7-annuities-period-certain",
+    "s7-annuities-1035-taxed",
+    "s7-annuities-inside-ira"
+   ]
+  }
+ ]
+}

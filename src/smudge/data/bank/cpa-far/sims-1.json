@@ -1,0 +1,1187 @@
+{
+ "format": 1,
+ "pack": "cpa-far-sims-1",
+ "exam": "cpa-far",
+ "title": "FAR short simulations 1",
+ "licence": "CC BY 4.0",
+ "passages": [
+  {
+   "id": "cpa-far-sim-bank-rec-docs",
+   "exam": "cpa-far",
+   "kind": "tabs",
+   "title": "Vesper Tools: December 2026 cash file",
+   "parts": [
+    {
+     "id": "t1",
+     "label": "Bank statement",
+     "body": "Statement for December 2026. Ending balance, December 31: **\\$64,310**.\n\n| Date | Item | Amount |\n|---|---|---|\n| Dec 9 | Check 1181 | (2,150) |\n| Dec 14 | Check 1186 | (1,275) |\n| Dec 18 | Transfer in, Lowe Supply, invoice 5520 | 5,900 |\n| Dec 22 | Check 4417, Vespa Rentals | (1,500) |\n| Dec 28 | Returned check, Orr Bros., insufficient funds | (2,240) |\n| Dec 31 | Service charge | (65) |\n\nThe last deposit shown is December 29."
+    },
+    {
+     "id": "t2",
+     "label": "Cash ledger",
+     "body": "General ledger cash balance, December 31, before any correction: **\\$59,745**.\n\n| Check | Paid to | Recorded |\n|---|---|---|\n| 1181 | Payroll service | 2,150 |\n| 1184 | Rent | 3,600 |\n| 1186 | Office supplies | 1,725 |\n| 1188 | Steel supplier | 4,980 |\n| 1190 | Phone | 860 |\n\nA deposit of \\$7,420 was recorded on December 31. No checks from earlier months are outstanding."
+    },
+    {
+     "id": "t3",
+     "label": "Follow-up notes",
+     "body": "- Check 1186 was written for \\$1,275, the amount on the supplier's bill.\n- Vespa Rentals is another customer of the bank. Vesper Tools has never dealt with it.\n- Nobody has recorded the Lowe Supply transfer, the returned check or the service charge."
+    },
+    {
+     "id": "t4",
+     "label": "Other balances",
+     "body": "| Item at December 31, 2026 | Amount |\n|---|---|\n| Petty cash | 400 |\n| Money market fund, withdrawn on demand | 12,000 |\n| Treasury bill bought December 1, 2026, due February 26, 2027 | 20,000 |\n| Certificate of deposit bought October 1, 2026, due March 31, 2027 | 15,000 |\n\nVesper treats every investment that qualifies as a cash equivalent as one."
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   }
+  },
+  {
+   "id": "cpa-far-sim-bond-covenant-docs",
+   "exam": "cpa-far",
+   "kind": "tabs",
+   "title": "Halden Co.: 2026 bond file",
+   "parts": [
+    {
+     "id": "t1",
+     "label": "Bond terms",
+     "body": "- Face amount: \\$1,000,000\n- Issued: January 1, 2026. Due: December 31, 2030\n- Coupon: 8% a year, paid each June 30 and December 31\n- Market yield at issue: 10% a year, compounded twice a year\n- Cash received: \\$922,783. There were no issue costs.\n- Halden uses the effective interest method and rounds to the dollar."
+    },
+    {
+     "id": "t2",
+     "label": "Bond agreement",
+     "body": "**Section 6. Tests at each December 31**\n\n1. Total liabilities divided by total stockholders' equity may not be more than 1.50.\n2. Income before interest and income taxes, divided by interest expense for the year, may not be less than 4.00.\n\nIf a test is failed, the trustee may demand payment of the whole issue at once."
+    },
+    {
+     "id": "t3",
+     "label": "2026 figures",
+     "body": "| Item | Amount |\n|---|---|\n| Liabilities other than these bonds, December 31 | 610,000 |\n| Stockholders' equity, December 31 | 1,060,000 |\n| Income before interest and income taxes, 2026 | 365,000 |\n\nHalden has no other debt that bears interest. Both 2026 coupons were paid on time."
+    },
+    {
+     "id": "t4",
+     "label": "Trustee letter",
+     "body": "January 28, 2027\n\nIf any test in Section 6 was not met at December 31, 2026, we give up our right to demand payment because of it until June 30, 2027. After that date the right returns.\n\nHalden's statements were issued on March 2, 2027."
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   }
+  },
+  {
+   "id": "cpa-far-sim-lease-docs",
+   "exam": "cpa-far",
+   "kind": "tabs",
+   "title": "Corbel Print: press lease",
+   "parts": [
+    {
+     "id": "t1",
+     "label": "Lease agreement",
+     "body": "- Leased asset: a printing press, new\n- Start: January 1, 2026. Term: 6 years, no renewal option\n- Fixed payments: \\$48,000 on January 1 of each year, the first on January 1, 2026\n- Usage charge: \\$2 for each running hour, billed on December 31\n- Corbel may buy the press at the end for its fair value then\n- Corbel guarantees that the press will be worth at least \\$10,000 at the end of the term\n- The press goes back to the lessor, which can lease it to others"
+    },
+    {
+     "id": "t2",
+     "label": "Facts from the controller",
+     "body": "- Economic life of the press: 7 years. Fair value on January 1, 2026: \\$262,000\n- The lessor has not told us its implicit rate and we cannot work it out. Our incremental borrowing rate is 7%\n- At the start we thought it probable that we would owe \\$4,000 under the guarantee. That has not changed\n- We do not expect to buy the press\n- Commission we paid only because the lease was signed: \\$3,000\n- Cash the lessor gave us on January 1, 2026 as an incentive to sign: \\$5,000\n- Running hours in 2026: 1,550"
+    },
+    {
+     "id": "t3",
+     "label": "Factors at 7%",
+     "body": "| Periods | Present value of 1 | Ordinary annuity of 1 |\n|---|---|---|\n| 4 | 0.76290 | 3.38721 |\n| 5 | 0.71299 | 4.10020 |\n| 6 | 0.66634 | 4.76654 |\n| 7 | 0.62275 | 5.38929 |"
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   }
+  },
+  {
+   "id": "cpa-far-sim-tax-provision-docs",
+   "exam": "cpa-far",
+   "kind": "tabs",
+   "title": "Marrow Bay Foods: 2026 tax provision",
+   "parts": [
+    {
+     "id": "t1",
+     "label": "Income summary",
+     "body": "2026 was Marrow Bay's first year. Income before income taxes was **\\$920,000**. It includes:\n\n| Item | Amount |\n|---|---|\n| Interest on tax-exempt city bonds | 22,000 |\n| Fine paid to a government agency, never deductible | (9,000) |\n| Depreciation | (130,000) |\n| Warranty expense | (45,000) |"
+    },
+    {
+     "id": "t2",
+     "label": "Tax return notes",
+     "body": "- Depreciation on the return: \\$210,000\n- Warranty costs are deducted when paid. Paid in 2026: \\$18,000\n- A tenant paid \\$36,000 on December 30, 2026 for 2027 rent. It is taxed in 2026, when received. The books show it as a liability\n- Estimated tax payments made for 2026: \\$190,000"
+    },
+    {
+     "id": "t3",
+     "label": "Rates and outlook",
+     "body": "- The enacted rate, federal and state together, is 25% for 2026 and all later years\n- All deferred taxes are owed to the same tax authority\n- Management has shown that it is more likely than not that every deferred tax asset will be used in full"
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   }
+  },
+  {
+   "id": "cpa-far-sim-revenue-docs",
+   "exam": "cpa-far",
+   "kind": "tabs",
+   "title": "Quill Robotics: the Dunmore contract",
+   "parts": [
+    {
+     "id": "t1",
+     "label": "Contract",
+     "body": "Signed October 1, 2026, with Dunmore Mills.\n\n- One packing robot, delivered and accepted October 15, 2026. Dunmore can use it without the support plan\n- A support plan, on call at all times, for 24 months from November 1, 2026\n- Fixed price for both: \\$300,000. Dunmore paid \\$260,000 on October 1, 2026. The rest is due March 31, 2027\n- A bonus of \\$30,000 is due if Dunmore scores the robot and the support together at 90 or more in one review on March 31, 2027. Otherwise there is no bonus"
+    },
+    {
+     "id": "t2",
+     "label": "Price list",
+     "body": "| Sold alone | Price |\n|---|---|\n| Packing robot | 280,000 |\n| Support plan, 24 months | 120,000 |\n\nQuill sells both alone at these prices all the time."
+    },
+    {
+     "id": "t3",
+     "label": "Memo on the bonus",
+     "body": "We have been through 40 reviews like this one. 34 customers scored 90 or more. We rate the chance here at about the same, and think it probable that counting the bonus would not lead to a significant reversal of revenue. The bonus relates to both items, not to one of them."
+    },
+    {
+     "id": "t4",
+     "label": "Costs",
+     "body": "- Sales commission paid because Dunmore signed: \\$12,000. No commission is paid on renewals. Quill amortizes such costs in step with the revenue of the contract\n- Lawyer's fee to review the draft contract, owed whether or not Dunmore signed: \\$4,000"
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   }
+  },
+  {
+   "id": "cpa-far-sim-consolidation-docs",
+   "exam": "cpa-far",
+   "kind": "tabs",
+   "title": "Pell Corp. and Sable Inc.: 2026 worksheet file",
+   "parts": [
+    {
+     "id": "t1",
+     "label": "Acquisition",
+     "body": "On January 1, 2026, Pell bought 80% of Sable's shares for \\$960,000 cash. The fair value of the other 20% on that date was \\$240,000.\n\nSable's net assets had a book value of \\$1,000,000. Book values equaled fair values, except for equipment worth \\$80,000 more than its book value. It had 8 years left and is depreciated straight-line. That depreciation is an operating expense, not part of cost of goods sold."
+    },
+    {
+     "id": "t2",
+     "label": "2026 trial balances",
+     "body": "| | Pell | Sable |\n|---|---|---|\n| Sales | 2,400,000 | 900,000 |\n| Cost of goods sold | 1,500,000 | 540,000 |\n| Operating expenses | 480,000 | 210,000 |\n| Dividend income from Sable | 40,000 | 0 |\n| Dividends declared and paid | 100,000 | 50,000 |\n\nSable's net income for 2026 was \\$150,000. Ignore income taxes."
+    },
+    {
+     "id": "t3",
+     "label": "Sales between the two",
+     "body": "During 2026 Pell sold goods to Sable for \\$200,000. They cost Pell \\$150,000. Sable had sold 70% of them to outsiders by December 31, 2026. Sable paid Pell in full before year end.\n\nGoodwill was not impaired. Neither company amortizes goodwill."
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   }
+  },
+  {
+   "id": "cpa-far-sim-nonprofit-docs",
+   "exam": "cpa-far",
+   "kind": "tabs",
+   "title": "Harbor Arts Council: 2026 gifts and costs",
+   "parts": [
+    {
+     "id": "t1",
+     "label": "Gifts in 2026",
+     "body": "| Gift | Amount |\n|---|---|\n| Cash gifts with no donor limits | 435,000 |\n| Cash gift for the youth program only | 150,000 |\n| Written promise received December 10, 2026, no conditions, to be paid in March 2027. The donor's letter says that the money is for 2027 operations | 60,000 |\n| Cash gift to be kept forever; only the income may be spent | 200,000 |\n| Cash from the Orme Fund. It must be given back unless the council raises an equal amount by June 30, 2027. Nothing had been raised by year end | 100,000 |\n\nDiscounting the promise would not change the figures."
+    },
+    {
+     "id": "t2",
+     "label": "Donated work",
+     "body": "- An architect drew the plans of a new gallery that the council is building. The council would have had to pay for them: fair value \\$18,000. The gallery is under construction\n- 60 volunteers served as ushers. At local wages their time is worth \\$25,000. Ushers need no special skill"
+    },
+    {
+     "id": "t3",
+     "label": "Costs and other revenue",
+     "body": "- Ticket and class fees earned: \\$130,000\n- Total expenses for 2026: \\$560,000. That includes \\$90,000 of youth program costs, met from the 2026 gift for that program\n- Stage lights bought with a \\$40,000 gift that was received in 2025 for that purpose only were placed in service in June 2026. The council releases such gifts when the asset is placed in service"
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   }
+  },
+  {
+   "id": "cpa-far-sim-equipment-ledger-docs",
+   "exam": "cpa-far",
+   "kind": "tabs",
+   "title": "Tamsin Mills: 2026 fixed asset review",
+   "parts": [
+    {
+     "id": "t1",
+     "label": "Equipment ledger",
+     "body": "Equipment at cost, before corrections:\n\n| Entry | Amount |\n|---|---|\n| Balance, January 1, 2026 | 1,840,000 |\n| Mar 3: new press, all bills from the seller | 286,000 |\n| Jul 9: conveyor repair | 14,000 |\n| Oct 5: cash from sale of old lathe | (30,000) |\n| Balance, December 31, 2026 | 2,110,000 |\n\nThe January 1 balance is right. Buildings are in another account."
+    },
+    {
+     "id": "t2",
+     "label": "Bills and records",
+     "body": "**Press, bills from the seller:** price \\$260,000; freight \\$8,000; installation and test runs \\$12,000; training of operators \\$6,000.\n\n**Conveyor:** a worn belt was replaced, as every year. It does not make the conveyor last longer or work better.\n\n**Old lathe:** cost \\$95,000. Accumulated depreciation up to the day of sale: \\$71,000. Sold for \\$30,000 cash. The only entry made was the one in the ledger."
+    },
+    {
+     "id": "t3",
+     "label": "Warehouse",
+     "body": "On November 1, 2026, the board agreed to sell the east warehouse. It is ready to be sold as it is, it is offered at a fair price, a broker is looking for buyers, and a sale within a year is probable.\n\n| East warehouse at November 1 and December 31, 2026 | Amount |\n|---|---|\n| Carrying amount at November 1 | 420,000 |\n| Fair value | 400,000 |\n| Cost to sell | 22,000 |"
+    },
+    {
+     "id": "t4",
+     "label": "Packaging line",
+     "body": "Sales of the product made on this line have dropped, so it was tested at December 31, 2026. Tamsin will keep using it.\n\n| Packaging line | Amount |\n|---|---|\n| Carrying amount | 500,000 |\n| Undiscounted future cash flows | 510,000 |\n| Fair value | 430,000 |"
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "cpa-far-sim-bank-rec",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.balance",
+   "subtype": "cash_and_cash_equivalents",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "You are finishing the December 31, 2026 bank reconciliation for Vesper Tools. Use the documents to fill in each row.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "form",
+    "slots": [
+     {
+      "id": "os",
+      "label": "Outstanding checks",
+      "before": "$"
+     },
+     {
+      "id": "adj",
+      "label": "Corrected cash balance in the checking account",
+      "before": "$"
+     },
+     {
+      "id": "net",
+      "label": "Net increase needed in the general ledger cash balance",
+      "before": "$"
+     },
+     {
+      "id": "e86",
+      "label": "Entry for check 1186",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Dr. Cash 450; Cr. Office supplies expense 450"
+       },
+       {
+        "id": "B",
+        "text": "Dr. Office supplies expense 450; Cr. Cash 450"
+       },
+       {
+        "id": "C",
+        "text": "No entry: the bank must correct it"
+       }
+      ]
+     },
+     {
+      "id": "ven",
+      "label": "Entry for the check of Vespa Rentals",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Dr. Accounts receivable 1,500; Cr. Cash 1,500"
+       },
+       {
+        "id": "B",
+        "text": "Dr. Miscellaneous expense 1,500; Cr. Cash 1,500"
+       },
+       {
+        "id": "C",
+        "text": "No entry: the bank must correct it"
+       }
+      ]
+     },
+     {
+      "id": "cce",
+      "label": "Cash and cash equivalents on the balance sheet",
+      "before": "$"
+     }
+    ]
+   },
+   "passage": "cpa-far-sim-bank-rec-docs",
+   "key": {
+    "os": {
+     "value": "9440",
+     "tolerance": 1
+    },
+    "adj": {
+     "value": "63790",
+     "tolerance": 1
+    },
+    "net": {
+     "value": "4045",
+     "tolerance": 1
+    },
+    "e86": "A",
+    "ven": "C",
+    "cce": {
+     "value": "96190",
+     "tolerance": 1
+    }
+   },
+   "explanation": {
+    "key_step": "Correct each side to the true balance: bank side for what the bank does not know yet or got wrong, ledger side for what the books do not know yet or got wrong.",
+    "trap": "Taking the bank’s own error to the ledger, or counting the six-month certificate as a cash equivalent.",
+    "full": "Outstanding: \\$3,600 + \\$4,980 + \\$860 = \\$9,440. Bank side: \\$64,310 + \\$7,420 deposit in transit + \\$1,500 bank error - \\$9,440 = \\$63,790. Ledger side: \\$59,745 + \\$5,900 - \\$2,240 - \\$65 + \\$450 = \\$63,790, a net increase of \\$4,045. Check 1186 was recorded \\$450 too high, so cash goes up and the expense down. Cash equivalents were three months or less from maturity when bought: the money market fund and the Treasury bill count, the six-month certificate does not. \\$63,790 + \\$400 + \\$12,000 + \\$20,000 = \\$96,190.",
+    "refs": [
+     {
+      "name": "FASB Statement 95, paragraph 8 (now Topic 230)",
+      "url": "https://storage.fasb.org/fas95.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-sim-bond-covenant",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.balance",
+   "subtype": "debt",
+   "skills": [],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "Use the documents to complete Halden Co.’s 2026 bond entries and the covenant tests at December 31, 2026.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "form",
+    "slots": [
+     {
+      "id": "i1",
+      "label": "Interest expense, six months ended June 30, 2026",
+      "before": "$"
+     },
+     {
+      "id": "d1",
+      "label": "Discount amortized on June 30, 2026",
+      "before": "$"
+     },
+     {
+      "id": "i2",
+      "label": "Interest expense, six months ended December 31, 2026",
+      "before": "$"
+     },
+     {
+      "id": "c2",
+      "label": "Carrying amount of the bonds, December 31, 2026, after the coupon",
+      "before": "$"
+     },
+     {
+      "id": "t1",
+      "label": "Test 1, liabilities to equity",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Met"
+       },
+       {
+        "id": "B",
+        "text": "Not met"
+       }
+      ]
+     },
+     {
+      "id": "t2",
+      "label": "Test 2, interest coverage",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Met"
+       },
+       {
+        "id": "B",
+        "text": "Not met"
+       }
+      ]
+     },
+     {
+      "id": "cl",
+      "label": "Classification of the bonds at December 31, 2026",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Current liability"
+       },
+       {
+        "id": "B",
+        "text": "Noncurrent liability"
+       },
+       {
+        "id": "C",
+        "text": "Half current, half noncurrent"
+       }
+      ]
+     }
+    ]
+   },
+   "passage": "cpa-far-sim-bond-covenant-docs",
+   "key": {
+    "i1": {
+     "value": "46139",
+     "tolerance": 3
+    },
+    "d1": {
+     "value": "6139",
+     "tolerance": 3
+    },
+    "i2": {
+     "value": "46446",
+     "tolerance": 3
+    },
+    "c2": {
+     "value": "935368",
+     "tolerance": 5
+    },
+    "t1": "A",
+    "t2": "B",
+    "cl": "A"
+   },
+   "explanation": {
+    "key_step": "Interest expense is the opening carrying amount times 5%. Use that expense, not the coupon, in the coverage test.",
+    "trap": "Testing coverage with the \\$80,000 of coupons paid, which makes the failed test look met.",
+    "full": "First half: \\$922,783 × 5% = \\$46,139; less the \\$40,000 coupon, \\$6,139 of discount is amortized and the carrying amount is \\$928,922. Second half: \\$928,922 × 5% = \\$46,446, and the carrying amount becomes \\$935,368. Test 1: (\\$610,000 + \\$935,368) / \\$1,060,000 = 1.46, met. Test 2: \\$365,000 / \\$92,585 = 3.94, not met. The debt can be called because of a violation at the balance sheet date, and the waiver lasts less than one year from that date, so the bonds are current.",
+    "refs": [
+     {
+      "name": "APB Opinion 21, as amended (now Subtopic 835-30)",
+      "url": "https://storage.fasb.org/APB%2021.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "FASB Statement 78 (now Topic 470)",
+      "url": "https://storage.fasb.org/fas78.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-sim-lease",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.transactions",
+   "subtype": "lessee_accounting",
+   "skills": [],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "Corbel Print is the lessee. It uses straight-line amortization. Use the documents to fill in each row for 2026. Answers within \\$20 count as right.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "form",
+    "slots": [
+     {
+      "id": "cl",
+      "label": "Classification of the lease",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Finance lease"
+       },
+       {
+        "id": "B",
+        "text": "Operating lease"
+       },
+       {
+        "id": "C",
+        "text": "Short-term lease"
+       }
+      ]
+     },
+     {
+      "id": "li",
+      "label": "Lease liability on January 1, 2026, just after the first payment",
+      "before": "$"
+     },
+     {
+      "id": "ro",
+      "label": "Right-of-use asset on January 1, 2026",
+      "before": "$"
+     },
+     {
+      "id": "am",
+      "label": "Amortization of the right-of-use asset for 2026",
+      "before": "$"
+     },
+     {
+      "id": "in",
+      "label": "Interest on the lease liability for 2026",
+      "before": "$"
+     },
+     {
+      "id": "va",
+      "label": "Usage charge recognized in 2026, outside the liability",
+      "before": "$"
+     },
+     {
+      "id": "le",
+      "label": "Lease liability at December 31, 2026, before the January 2027 payment",
+      "before": "$"
+     }
+    ]
+   },
+   "passage": "cpa-far-sim-lease-docs",
+   "key": {
+    "cl": "A",
+    "li": {
+     "value": "199475",
+     "tolerance": 20
+    },
+    "ro": {
+     "value": "245475",
+     "tolerance": 20
+    },
+    "am": {
+     "value": "40912",
+     "tolerance": 20
+    },
+    "in": {
+     "value": "13963",
+     "tolerance": 20
+    },
+    "va": {
+     "value": "3100",
+     "tolerance": 1
+    },
+    "le": {
+     "value": "213438",
+     "tolerance": 20
+    }
+   },
+   "explanation": {
+    "key_step": "Put in the liability only what is fixed or probable under the guarantee, then build the asset from the liability.",
+    "trap": "Discounting all six payments as an ordinary annuity, when the first is paid on day one.",
+    "full": "The term is 6 of 7 years, a major part of the press’s life, so this is a finance lease. Liability: \\$48,000 × 4.10020 + \\$4,000 × 0.66634 = \\$199,475. Only the \\$4,000 probably owed goes in, not the \\$10,000 guaranteed. Asset: \\$199,475 + \\$48,000 first payment + \\$3,000 initial direct cost - \\$5,000 incentive = \\$245,475. Amortization over the 6-year term: \\$40,912. Interest: \\$199,475 × 7% = \\$13,963. The usage charge, 1,550 × \\$2 = \\$3,100, is a variable cost of the period. Ending liability: \\$199,475 + \\$13,963 = \\$213,438.",
+    "refs": [
+     {
+      "name": "ASU 2016-02, Topic 842",
+      "url": "https://storage.fasb.org/ASU%202016-02_Section%20A.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-sim-tax-provision",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.transactions",
+   "subtype": "income_taxes",
+   "skills": [],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "Use the documents to work out Marrow Bay Foods’ income tax amounts for the year ended December 31, 2026.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "form",
+    "slots": [
+     {
+      "id": "ti",
+      "label": "Taxable income",
+      "before": "$"
+     },
+     {
+      "id": "pay",
+      "label": "Income taxes still payable at December 31, 2026",
+      "before": "$"
+     },
+     {
+      "id": "dta",
+      "label": "Total deferred tax assets",
+      "before": "$"
+     },
+     {
+      "id": "dtl",
+      "label": "Total deferred tax liabilities",
+      "before": "$"
+     },
+     {
+      "id": "exp",
+      "label": "Total income tax expense for 2026",
+      "before": "$"
+     },
+     {
+      "id": "va",
+      "label": "Valuation allowance",
+      "choices": [
+       {
+        "id": "A",
+        "text": "None"
+       },
+       {
+        "id": "B",
+        "text": "Half of the deferred tax assets"
+       },
+       {
+        "id": "C",
+        "text": "All of the deferred tax assets"
+       }
+      ]
+     },
+     {
+      "id": "bs",
+      "label": "Deferred taxes on the classified balance sheet",
+      "choices": [
+       {
+        "id": "A",
+        "text": "A current asset and a noncurrent liability"
+       },
+       {
+        "id": "B",
+        "text": "One net noncurrent liability"
+       },
+       {
+        "id": "C",
+        "text": "One net current liability"
+       }
+      ]
+     }
+    ]
+   },
+   "passage": "cpa-far-sim-tax-provision-docs",
+   "key": {
+    "ti": {
+     "value": "890000",
+     "tolerance": 1
+    },
+    "pay": {
+     "value": "32500",
+     "tolerance": 1
+    },
+    "dta": {
+     "value": "15750",
+     "tolerance": 1
+    },
+    "dtl": {
+     "value": "20000",
+     "tolerance": 1
+    },
+    "exp": {
+     "value": "226750",
+     "tolerance": 1
+    },
+    "va": "A",
+    "bs": "B"
+   },
+   "explanation": {
+    "key_step": "Take permanent differences out first. What is left differs only in timing, and only that makes deferred taxes.",
+    "trap": "Setting up deferred taxes on the city bond interest or the fine.",
+    "full": "Permanent: \\$920,000 - \\$22,000 + \\$9,000 = \\$907,000. Temporary: -\\$80,000 depreciation + \\$27,000 warranty + \\$36,000 rent. Taxable income is \\$890,000. Current tax is 25% of that, \\$222,500, less \\$190,000 paid = \\$32,500. Deferred tax assets: (\\$27,000 + \\$36,000) × 25% = \\$15,750. Deferred tax liability: \\$80,000 × 25% = \\$20,000. Expense: \\$222,500 + \\$20,000 - \\$15,750 = \\$226,750, which is also 25% of \\$907,000. For one tax authority the deferred amounts are netted, and all are noncurrent.",
+    "refs": [
+     {
+      "name": "FASB Statement 109 (now Topic 740)",
+      "url": "https://storage.fasb.org/fas109.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "ASU 2015-17, balance sheet classification of deferred taxes",
+      "url": "https://storage.fasb.org/ASU%202015-17.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-sim-revenue",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.transactions",
+   "subtype": "revenue_recognition",
+   "skills": [],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "Quill Robotics has a December 31 year end. Use the documents to account for the Dunmore contract in 2026. Quill estimates a bonus with only two outcomes by the most likely amount.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "form",
+    "slots": [
+     {
+      "id": "tp",
+      "label": "Transaction price",
+      "before": "$"
+     },
+     {
+      "id": "ro",
+      "label": "Revenue from the robot in 2026",
+      "before": "$"
+     },
+     {
+      "id": "su",
+      "label": "Revenue from the support plan in 2026",
+      "before": "$"
+     },
+     {
+      "id": "li",
+      "label": "Contract liability at December 31, 2026",
+      "before": "$"
+     },
+     {
+      "id": "co",
+      "label": "Commission recognized as expense in 2026",
+      "before": "$"
+     },
+     {
+      "id": "la",
+      "label": "Lawyer’s fee",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Expense in 2026"
+       },
+       {
+        "id": "B",
+        "text": "Asset, amortized with the contract"
+       },
+       {
+        "id": "C",
+        "text": "Reduction of the transaction price"
+       }
+      ]
+     }
+    ]
+   },
+   "passage": "cpa-far-sim-revenue-docs",
+   "key": {
+    "tp": {
+     "value": "330000",
+     "tolerance": 1
+    },
+    "ro": {
+     "value": "231000",
+     "tolerance": 1
+    },
+    "su": {
+     "value": "8250",
+     "tolerance": 1
+    },
+    "li": {
+     "value": "20750",
+     "tolerance": 1
+    },
+    "co": {
+     "value": "8700",
+     "tolerance": 1
+    },
+    "la": "A"
+   },
+   "explanation": {
+    "key_step": "Settle the whole price first, bonus included, then split it by stand-alone prices.",
+    "trap": "Giving the robot its list price and leaving the whole discount on the support plan.",
+    "full": "The bonus has two outcomes and the likely one is \\$30,000, so the price is \\$330,000. Robot: \\$330,000 × 280 / 400 = \\$231,000, recognized on acceptance. Support: \\$99,000 over 24 months, 2 months in 2026 = \\$8,250. Revenue is \\$239,250. Dunmore has paid \\$260,000, so \\$20,750 is a contract liability. The commission is a cost of obtaining the contract: \\$12,000 × \\$239,250 / \\$330,000 = \\$8,700. The lawyer’s fee would have been paid anyway, so it is expensed.",
+    "refs": [
+     {
+      "name": "ASU 2014-09, Topic 606 and Subtopic 340-40",
+      "url": "https://storage.fasb.org/ASU%202014-09_Section%20A.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-sim-consolidation",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.reporting",
+   "subtype": "consolidated_statements",
+   "skills": [],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "Use the documents to prepare amounts for the 2026 consolidated statements of Pell Corp. and its subsidiary.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "form",
+    "slots": [
+     {
+      "id": "gw",
+      "label": "Goodwill",
+      "before": "$"
+     },
+     {
+      "id": "sa",
+      "label": "Consolidated sales",
+      "before": "$"
+     },
+     {
+      "id": "cg",
+      "label": "Consolidated cost of goods sold",
+      "before": "$"
+     },
+     {
+      "id": "ni",
+      "label": "Net income attributable to the noncontrolling interest",
+      "before": "$"
+     },
+     {
+      "id": "nc",
+      "label": "Noncontrolling interest on the balance sheet, December 31, 2026",
+      "before": "$"
+     },
+     {
+      "id": "di",
+      "label": "Dividend income from Sable",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Eliminated in full"
+       },
+       {
+        "id": "B",
+        "text": "Reported at \\$40,000"
+       },
+       {
+        "id": "C",
+        "text": "Reported at \\$8,000"
+       }
+      ]
+     }
+    ]
+   },
+   "passage": "cpa-far-sim-consolidation-docs",
+   "key": {
+    "gw": {
+     "value": "120000",
+     "tolerance": 1
+    },
+    "sa": {
+     "value": "3100000",
+     "tolerance": 1
+    },
+    "cg": {
+     "value": "1855000",
+     "tolerance": 1
+    },
+    "ni": {
+     "value": "28000",
+     "tolerance": 1
+    },
+    "nc": {
+     "value": "258000",
+     "tolerance": 1
+    },
+    "di": "A"
+   },
+   "explanation": {
+    "key_step": "Remove the whole sale between the companies, then put back into cost of goods sold the profit still sitting in inventory.",
+    "trap": "Taking 20% of Sable’s book income and forgetting the extra depreciation on its equipment.",
+    "full": "Goodwill: \\$960,000 + \\$240,000 - (\\$1,000,000 + \\$80,000) = \\$120,000. Sales: \\$3,300,000 - \\$200,000 = \\$3,100,000. Profit in ending inventory: 30% × \\$50,000 = \\$15,000. Cost of goods sold: \\$2,040,000 - \\$200,000 + \\$15,000 = \\$1,855,000. Extra depreciation: \\$80,000 / 8 = \\$10,000. Noncontrolling share: 20% × (\\$150,000 - \\$10,000) = \\$28,000; the unsold profit was made by Pell, so it does not reduce this share. Balance: \\$240,000 + \\$28,000 - 20% × \\$50,000 of dividends = \\$258,000.",
+    "refs": [
+     {
+      "name": "FASB Statement 141(R) (now Topic 805)",
+      "url": "https://storage.fasb.org/fas141r.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "FASB Statement 160 (now Topic 810)",
+      "url": "https://storage.fasb.org/fas160.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-sim-nonprofit",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.reporting",
+   "subtype": "not_for_profit_financial_statements",
+   "skills": [],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "Harbor Arts Council is a nongovernmental, not-for-profit entity. It reports every restricted gift first as restricted. Use the documents to prepare its 2026 statement of activities.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "form",
+    "slots": [
+     {
+      "id": "cw",
+      "label": "Contributions with donor restrictions",
+      "before": "$"
+     },
+     {
+      "id": "se",
+      "label": "Contributed services recognized",
+      "before": "$"
+     },
+     {
+      "id": "re",
+      "label": "Net assets released from restrictions",
+      "before": "$"
+     },
+     {
+      "id": "wo",
+      "label": "Change in net assets without donor restrictions",
+      "before": "$"
+     },
+     {
+      "id": "wi",
+      "label": "Change in net assets with donor restrictions",
+      "before": "$"
+     },
+     {
+      "id": "or",
+      "label": "The Orme Fund cash at December 31, 2026",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Refundable advance, a liability"
+       },
+       {
+        "id": "B",
+        "text": "Contribution with donor restrictions"
+       },
+       {
+        "id": "C",
+        "text": "Contribution without donor restrictions"
+       }
+      ]
+     }
+    ]
+   },
+   "passage": "cpa-far-sim-nonprofit-docs",
+   "key": {
+    "cw": {
+     "value": "410000",
+     "tolerance": 1
+    },
+    "se": {
+     "value": "18000",
+     "tolerance": 1
+    },
+    "re": {
+     "value": "130000",
+     "tolerance": 1
+    },
+    "wo": {
+     "value": "153000",
+     "tolerance": 1
+    },
+    "wi": {
+     "value": "280000",
+     "tolerance": 1
+    },
+    "or": "A"
+   },
+   "explanation": {
+    "key_step": "Sort each gift twice: is it a gift yet, or still conditional? Then, is it limited in purpose or time?",
+    "trap": "Reporting the Orme cash as a restricted gift. A condition that is not met means no revenue at all.",
+    "full": "With restrictions: \\$150,000 + \\$60,000 + \\$200,000 = \\$410,000. The Orme money must go back if the match is not raised, so it is a liability. The architect’s work helps create a building and is recognized at \\$18,000; the ushers’ time is not. Released: \\$90,000 + \\$40,000 = \\$130,000. Without restrictions: \\$435,000 + \\$18,000 + \\$130,000 + \\$130,000 - \\$560,000 = \\$153,000. With restrictions: \\$410,000 - \\$130,000 = \\$280,000. All expenses are in the column without restrictions.",
+    "refs": [
+     {
+      "name": "FASB Statement 116 (now Subtopic 958-605)",
+      "url": "https://storage.fasb.org/fas116.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "ASU 2016-14, Topic 958",
+      "url": "https://storage.fasb.org/ASU%202016-14.pdf",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "ASU 2018-08, conditional contributions",
+      "url": "https://storage.fasb.org/ASU%202018-08.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-sim-equipment-ledger",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.balance",
+   "subtype": "property_plant_and_equipment",
+   "skills": [],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "You are reviewing the fixed assets of Tamsin Mills at December 31, 2026. Use the documents to fill in each row.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "form",
+    "slots": [
+     {
+      "id": "co",
+      "label": "Correct balance of equipment at cost, December 31, 2026",
+      "before": "$"
+     },
+     {
+      "id": "ga",
+      "label": "Gain on the sale of the lathe",
+      "before": "$"
+     },
+     {
+      "id": "wh",
+      "label": "East warehouse on the balance sheet, December 31, 2026",
+      "before": "$"
+     },
+     {
+      "id": "lo",
+      "label": "Loss recognized on the warehouse in 2026",
+      "before": "$"
+     },
+     {
+      "id": "im",
+      "label": "Impairment loss on the packaging line (enter 0 if none)",
+      "before": "$"
+     },
+     {
+      "id": "de",
+      "label": "Depreciation of the warehouse for November and December 2026",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Continues as before"
+       },
+       {
+        "id": "B",
+        "text": "Stops"
+       },
+       {
+        "id": "C",
+        "text": "Runs at half the usual amount"
+       }
+      ]
+     }
+    ]
+   },
+   "passage": "cpa-far-sim-equipment-ledger-docs",
+   "key": {
+    "co": {
+     "value": "2025000",
+     "tolerance": 1
+    },
+    "ga": {
+     "value": "6000",
+     "tolerance": 1
+    },
+    "wh": {
+     "value": "378000",
+     "tolerance": 1
+    },
+    "lo": {
+     "value": "42000",
+     "tolerance": 1
+    },
+    "im": {
+     "value": "0",
+     "tolerance": 1
+    },
+    "de": "B"
+   },
+   "explanation": {
+    "key_step": "Rebuild the account from the right entries: opening cost, plus what it took to get the press ready, minus the full cost of what was sold.",
+    "trap": "Impairing the packaging line because fair value is below carrying amount. An asset kept in use must first fail the undiscounted cash flow test.",
+    "full": "Press: \\$260,000 + \\$8,000 + \\$12,000 = \\$280,000; training is an expense, and so is the belt. Cost: \\$1,840,000 + \\$280,000 - \\$95,000 = \\$2,025,000, against \\$2,110,000 in the ledger. Lathe: \\$30,000 - (\\$95,000 - \\$71,000) = \\$6,000 gain. The warehouse is held for sale: the lower of \\$420,000 and \\$400,000 - \\$22,000 = \\$378,000, a loss of \\$42,000, and depreciation stops. The packaging line’s undiscounted cash flows, \\$510,000, are more than \\$500,000, so there is no impairment loss.",
+    "refs": [
+     {
+      "name": "FASB Statement 144 (now Topic 360)",
+      "url": "https://storage.fasb.org/fas144.pdf",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

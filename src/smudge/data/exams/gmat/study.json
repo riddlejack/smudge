@@ -1,0 +1,4070 @@
+{
+  "format": 1,
+  "ways": {
+    "quant.arithmetic_number": [
+      "cards",
+      "spot",
+      "lesson"
+    ],
+    "quant.algebra": [
+      "lesson",
+      "spot",
+      "cards"
+    ],
+    "quant.word_rates": [
+      "lesson",
+      "spot",
+      "timed"
+    ],
+    "quant.counting_prob": [
+      "spot",
+      "lesson",
+      "cards"
+    ],
+    "verbal.cr_assumption": [
+      "lesson",
+      "spot",
+      "tutor"
+    ],
+    "verbal.cr_inference": [
+      "spot",
+      "lesson",
+      "tutor"
+    ],
+    "verbal.rc": [
+      "lesson",
+      "spot",
+      "timed"
+    ],
+    "di.data_sufficiency": [
+      "spot",
+      "lesson",
+      "cards"
+    ],
+    "di.two_part": [
+      "lesson",
+      "spot"
+    ],
+    "di.msr": [
+      "lesson",
+      "spot",
+      "timed"
+    ],
+    "di.table_analysis": [
+      "lesson",
+      "spot",
+      "timed"
+    ],
+    "di.graphics": [
+      "spot",
+      "lesson",
+      "timed"
+    ]
+  },
+  "cards": [
+    {
+      "id": "gmat-card-divisor-count",
+      "scope": "quant.arithmetic_number.divisibility",
+      "kind": "formula",
+      "front": "$n = p^a \\times q^b$, with $p$ and $q$ different primes. How many positive divisors does $n$ have?",
+      "back": "$(a + 1)(b + 1)$",
+      "example": "$200 = 2^3 \\times 5^2$ has $4 \\times 3 = 12$"
+    },
+    {
+      "id": "gmat-card-remainder-form",
+      "scope": "quant.arithmetic_number.divisibility",
+      "kind": "formula",
+      "front": "$n$ leaves a remainder of $r$ when divided by $d$. How do you write $n$?",
+      "back": "$n = dq + r$, where $q$ is an integer and $0 \\le r < d$",
+      "example": "Remainder 3 when divided by 7: 3, 10, 17, 24, …"
+    },
+    {
+      "id": "gmat-card-perfect-square",
+      "scope": "quant.arithmetic_number.divisibility",
+      "kind": "rule",
+      "front": "How do you know from the prime factors that a whole number is a perfect square? A cube?",
+      "back": "Every exponent is even for a square, and a multiple of 3 for a cube.",
+      "example": "$36 = 2^2 \\times 3^2$ is a square, and $216 = 2^3 \\times 3^3$ is a cube"
+    },
+    {
+      "id": "gmat-card-divisible-by-4",
+      "scope": "quant.arithmetic_number.divisibility",
+      "kind": "rule",
+      "front": "How can you tell from its digits that a number is divisible by 4?",
+      "back": "The last two digits form a number divisible by 4.",
+      "example": "5,316: 16 works, so 5,316 does too"
+    },
+    {
+      "id": "gmat-card-divisible-by-3-9",
+      "scope": "quant.arithmetic_number.divisibility",
+      "kind": "rule",
+      "front": "How can you tell from its digits that a number is divisible by 3? By 9?",
+      "back": "Add up the digits. If the sum is divisible by 3, so is the number. The same works for 9.",
+      "example": "4,185: the digits add to 18, so both 3 and 9 divide it"
+    },
+    {
+      "id": "gmat-card-gcf-lcm-product",
+      "scope": "quant.arithmetic_number.divisibility",
+      "kind": "formula",
+      "front": "You multiply the greatest common factor of two positive integers by their least common multiple. What do you get?",
+      "back": "The product of the two integers",
+      "example": "8 and 12: $4 \\times 24 = 96 = 8 \\times 12$"
+    },
+    {
+      "id": "gmat-card-count-multiples",
+      "scope": "quant.arithmetic_number.divisibility",
+      "kind": "trap",
+      "front": "How many multiples of 6 are there from 12 to 90, with both ends included?",
+      "back": "$\\frac{90 - 12}{6} + 1 = 14$. Forgetting the 1 leaves out one of the ends."
+    },
+    {
+      "id": "gmat-card-odd-even-sum",
+      "scope": "quant.arithmetic_number.number_properties",
+      "kind": "rule",
+      "front": "When is the sum of two integers odd?",
+      "back": "When one is even and the other is odd. Two evens or two odds give an even sum."
+    },
+    {
+      "id": "gmat-card-zero-facts",
+      "scope": "quant.arithmetic_number.number_properties",
+      "kind": "trap",
+      "front": "Is 0 even? Is it positive?",
+      "back": "0 is even. It is neither positive nor negative."
+    },
+    {
+      "id": "gmat-card-primes-one-two",
+      "scope": "quant.arithmetic_number.number_properties",
+      "kind": "trap",
+      "front": "Is 1 a prime number? Is there an even prime?",
+      "back": "1 is not prime. 2 is, and it is the only even one, so test it whenever a question says \"prime\"."
+    },
+    {
+      "id": "gmat-card-product-odd",
+      "scope": "quant.arithmetic_number.number_properties",
+      "kind": "rule",
+      "front": "When is the product of several integers odd?",
+      "back": "Only when every one of them is odd. A single even number makes the product even."
+    },
+    {
+      "id": "gmat-card-three-in-a-row",
+      "scope": "quant.arithmetic_number.number_properties",
+      "kind": "rule",
+      "front": "Which whole number always divides the product of three consecutive integers?",
+      "back": "6. One of the three is a multiple of 3, and at least one is even.",
+      "example": "$7 \\times 8 \\times 9 = 504 = 6 \\times 84$"
+    },
+    {
+      "id": "gmat-card-numbers-to-try",
+      "scope": "quant.arithmetic_number.number_properties",
+      "kind": "pattern",
+      "front": "A question asks what must be true of an unknown number. Which values should you try?",
+      "back": "Every kind that is allowed: positive, negative, 0, 1 and a fraction between 0 and 1. One that fails rules a choice out. One that works does not prove it."
+    },
+    {
+      "id": "gmat-card-two-digit-value",
+      "scope": "quant.arithmetic_number.digits",
+      "kind": "formula",
+      "front": "A two-digit number has tens digit $a$ and units digit $b$. What is its value?",
+      "back": "$10a + b$. It is not $ab$, which means $a$ times $b$.",
+      "example": "Digits 4 and 7: $10 \\times 4 + 7 = 47$"
+    },
+    {
+      "id": "gmat-card-reverse-digits",
+      "scope": "quant.arithmetic_number.digits",
+      "kind": "formula",
+      "front": "You reverse the digits of a two-digit number. By how much does it change?",
+      "back": "9 times the difference between the digits, up or down",
+      "example": "$73 - 37 = 36 = 9 \\times 4$"
+    },
+    {
+      "id": "gmat-card-factor-powers",
+      "scope": "quant.arithmetic_number.exponents",
+      "kind": "formula",
+      "front": "How do you simplify $3^{12} + 3^{10}$?",
+      "back": "Take out the lower power: $3^{10}(3^2 + 1) = 10 \\times 3^{10}$."
+    },
+    {
+      "id": "gmat-card-fraction-exponent",
+      "scope": "quant.arithmetic_number.exponents",
+      "kind": "formula",
+      "front": "What do $a^{1/n}$ and $a^{-n}$ mean for a positive $a$?",
+      "back": "The $n$th root of $a$, and $\\frac{1}{a^n}$. A negative exponent does not make the number negative.",
+      "example": "$8^{1/3} = 2$ and $2^{-3} = \\frac{1}{8}$"
+    },
+    {
+      "id": "gmat-card-units-cycle",
+      "scope": "quant.arithmetic_number.exponents",
+      "kind": "pattern",
+      "front": "How do you find the units digit of a big power, such as $7^{50}$?",
+      "back": "List the units digits until they repeat, then divide the exponent by the length of the cycle. The remainder is the place in the cycle, and 0 means the last place.",
+      "example": "7, 9, 3, 1 repeats every 4. 50 leaves 2, so 9"
+    },
+    {
+      "id": "gmat-card-root-one-sign",
+      "scope": "quant.arithmetic_number.exponents",
+      "kind": "trap",
+      "front": "Is $\\sqrt{25}$ the same as the solution of $x^2 = 25$?",
+      "back": "No. $\\sqrt{25}$ is 5 only. $x^2 = 25$ has two solutions, 5 and $-5$."
+    },
+    {
+      "id": "gmat-card-small-squares",
+      "scope": "quant.arithmetic_number.exponents",
+      "kind": "trap",
+      "front": "$x$ is between 0 and 1. Put $x$, $x^2$ and $\\sqrt{x}$ in order.",
+      "back": "$x^2 < x < \\sqrt{x}$. Squaring makes such a number smaller.",
+      "example": "$x = \\frac{1}{4}$: $\\frac{1}{16} < \\frac{1}{4} < \\frac{1}{2}$"
+    },
+    {
+      "id": "gmat-card-power-rules",
+      "scope": "quant.arithmetic_number.exponents",
+      "kind": "formula",
+      "front": "What are $3^4 \\times 3^5$ and $(3^4)^5$?",
+      "back": "$3^9$ and $3^{20}$. Add the exponents when you multiply powers of one base. Multiply them when you raise a power to a power."
+    },
+    {
+      "id": "gmat-card-compare-fractions",
+      "scope": "quant.arithmetic_number.fractions",
+      "kind": "pattern",
+      "front": "Which is greater, $\\frac{5}{8}$ or $\\frac{7}{11}$? You have no calculator.",
+      "back": "Cross multiply: $5 \\times 11 = 55$ and $7 \\times 8 = 56$. 56 goes with $\\frac{7}{11}$, so that one is greater. This works for positive fractions."
+    },
+    {
+      "id": "gmat-card-estimate-when",
+      "scope": "quant.arithmetic_number.fractions",
+      "kind": "pattern",
+      "front": "How do you know that a rough answer is enough in a Quant question?",
+      "back": "Look at the choices before you work. If they are far apart, or the question says \"approximately\", round. If they are close together, do not."
+    },
+    {
+      "id": "gmat-card-decimal-division",
+      "scope": "quant.arithmetic_number.fractions",
+      "kind": "pattern",
+      "front": "How do you work out $\\frac{0.06}{0.0003}$ by hand?",
+      "back": "Move both decimal points the same number of places until the bottom is whole: $\\frac{600}{3} = 200$."
+    },
+    {
+      "id": "gmat-card-decimal-ends",
+      "scope": "quant.arithmetic_number.fractions",
+      "kind": "rule",
+      "front": "A fraction is in lowest terms. When does its decimal come to an end?",
+      "back": "When the bottom has no prime factor except 2 and 5",
+      "example": "$\\frac{7}{40}$ ends. $\\frac{1}{12}$ does not, because of the 3"
+    },
+    {
+      "id": "gmat-card-fraction-of-rest",
+      "scope": "quant.arithmetic_number.fractions",
+      "kind": "trap",
+      "front": "You spend $\\frac{1}{3}$ of your money, then $\\frac{1}{4}$ of what is left. What fraction do you still have?",
+      "back": "$\\frac{2}{3} \\times \\frac{3}{4} = \\frac{1}{2}$. The second fraction is taken from the rest, not from the whole."
+    },
+    {
+      "id": "gmat-card-test-calculator",
+      "scope": "quant.arithmetic_number",
+      "kind": "rule",
+      "front": "In which part of the GMAT may you use a calculator?",
+      "back": "Only in Data Insights, where one is on the screen. In Quant, look for numbers that cancel, factor or can be rounded."
+    },
+    {
+      "id": "gmat-card-pick-numbers",
+      "scope": "quant.algebra",
+      "kind": "pattern",
+      "front": "The choices hold letters, not numbers. What can you do in place of the algebra?",
+      "back": "Give each letter a small number, work out the answer, and see which choices match. Avoid 0 and 1. If two choices match, try other numbers."
+    },
+    {
+      "id": "gmat-card-false-root",
+      "scope": "quant.algebra.equations",
+      "kind": "trap",
+      "front": "You square both sides to get rid of a root. What must you do at the end?",
+      "back": "Put each answer back into the first equation. Squaring can add a false one."
+    },
+    {
+      "id": "gmat-card-same-line-twice",
+      "scope": "quant.algebra.equations",
+      "kind": "rule",
+      "front": "Two linear equations in $x$ and $y$. When do they fail to give one answer?",
+      "back": "When the $x$ and $y$ side of one is a multiple of the other. Then they say the same thing, or they clash and have no answer.",
+      "example": "$x + 2y = 5$ and $2x + 4y = 10$ say the same thing"
+    },
+    {
+      "id": "gmat-card-divide-by-zero",
+      "scope": "quant.algebra.equations",
+      "kind": "trap",
+      "front": "Why should you not divide both sides of $x^2 = 6x$ by $x$?",
+      "back": "You lose the solution $x = 0$. Move everything to one side and factor."
+    },
+    {
+      "id": "gmat-card-ask-for-sum",
+      "scope": "quant.algebra.equations",
+      "kind": "pattern",
+      "front": "Two equations, and the question asks for $x + y$, not for $x$. What do you look for first?",
+      "back": "A way to add or subtract the equations that gives $x + y$ at once",
+      "example": "$3x + 2y = 11$ and $2x + 3y = 9$ add to $5x + 5y = 20$, so $x + y = 4$"
+    },
+    {
+      "id": "gmat-card-sum-product-roots",
+      "scope": "quant.algebra.quadratics",
+      "kind": "formula",
+      "front": "$x^2 + bx + c = 0$ has two solutions. What are their sum and product?",
+      "back": "The sum is $-b$ and the product is $c$.",
+      "example": "$x^2 - 7x + 12 = 0$: sum 7, product 12, so 3 and 4"
+    },
+    {
+      "id": "gmat-card-difference-of-squares",
+      "scope": "quant.algebra.quadratics",
+      "kind": "formula",
+      "front": "You see $x^2 - y^2$. What should you try?",
+      "back": "Write it as $(x + y)(x - y)$. One of the factors is often given.",
+      "example": "$51^2 - 49^2 = 100 \\times 2 = 200$"
+    },
+    {
+      "id": "gmat-card-square-difference",
+      "scope": "quant.algebra.quadratics",
+      "kind": "formula",
+      "front": "Expand $(x - y)^2$.",
+      "back": "$x^2 - 2xy + y^2$. It is not $x^2 - y^2$."
+    },
+    {
+      "id": "gmat-card-squares-from-sum",
+      "scope": "quant.algebra.quadratics",
+      "kind": "formula",
+      "front": "You know $x + y$ and $xy$. How do you get $x^2 + y^2$?",
+      "back": "$(x + y)^2 - 2xy$",
+      "example": "Sum 7, product 10: $49 - 20 = 29$"
+    },
+    {
+      "id": "gmat-card-quadratic-between",
+      "scope": "quant.algebra.inequalities",
+      "kind": "rule",
+      "front": "For which $x$ is $(x - a)(x - b) < 0$, if $a < b$?",
+      "back": "$a < x < b$, between the zeros. Outside them the product is positive."
+    },
+    {
+      "id": "gmat-card-flip",
+      "scope": "quant.algebra.inequalities",
+      "kind": "rule",
+      "front": "What happens to $a < b$ if you multiply both sides by $-1$?",
+      "back": "The sign flips: $-a > -b$.",
+      "example": "$2 < 5$, and $-2 > -5$"
+    },
+    {
+      "id": "gmat-card-unknown-sign",
+      "scope": "quant.algebra.inequalities",
+      "kind": "trap",
+      "front": "Can you multiply both sides of an inequality by $x$?",
+      "back": "Only if you know the sign of $x$. If $x$ may be negative, the inequality may flip, so treat the two cases apart."
+    },
+    {
+      "id": "gmat-card-square-inequality",
+      "scope": "quant.algebra.inequalities",
+      "kind": "trap",
+      "front": "What does $x^2 > 9$ tell you about $x$?",
+      "back": "$x > 3$ or $x < -3$. The negative side is easy to forget."
+    },
+    {
+      "id": "gmat-card-add-inequalities",
+      "scope": "quant.algebra.inequalities",
+      "kind": "rule",
+      "front": "$a > b$ and $c > d$. Can you add them? Can you subtract them?",
+      "back": "You can add: $a + c > b + d$. You cannot subtract one from the other.",
+      "example": "$5 > 4$ and $3 > 0$, but $5 - 3 < 4 - 0$"
+    },
+    {
+      "id": "gmat-card-absolute-distance",
+      "scope": "quant.algebra.absolute_value",
+      "kind": "rule",
+      "front": "What does $|x - 3| = 5$ say about $x$ on the number line?",
+      "back": "$x$ is 5 away from 3, on either side: 8 or $-2$."
+    },
+    {
+      "id": "gmat-card-absolute-ranges",
+      "scope": "quant.algebra.absolute_value",
+      "kind": "rule",
+      "front": "Write $|x| < 5$ and $|x| > 5$ without the bars.",
+      "back": "$-5 < x < 5$, and $x < -5$ or $x > 5$. \"Less than\" is one stretch. \"Greater than\" is two."
+    },
+    {
+      "id": "gmat-card-absolute-check",
+      "scope": "quant.algebra.absolute_value",
+      "kind": "trap",
+      "front": "You solve $|x - 6| = 2x$ with two cases and get 2 and $-6$. Are both right?",
+      "back": "Only 2. The bars are never negative, so $2x$ cannot be. When $x$ is also outside the bars, put each answer back in."
+    },
+    {
+      "id": "gmat-card-root-of-square",
+      "scope": "quant.algebra.absolute_value",
+      "kind": "trap",
+      "front": "What is $\\sqrt{x^2}$?",
+      "back": "$|x|$, not $x$",
+      "example": "$x = -4$: $\\sqrt{16} = 4$"
+    },
+    {
+      "id": "gmat-card-function-of-function",
+      "scope": "quant.algebra.functions",
+      "kind": "rule",
+      "front": "In what order do you work out $f(g(3))$?",
+      "back": "From the inside: find $g(3)$, then put the result into $f$."
+    },
+    {
+      "id": "gmat-card-function-bracket",
+      "scope": "quant.algebra.functions",
+      "kind": "trap",
+      "front": "$f(x) = x^2 + 1$. What is $f(x + 2)$?",
+      "back": "$(x + 2)^2 + 1$. Put the whole of $x + 2$ in place of $x$. It is not $x^2 + 1 + 2$."
+    },
+    {
+      "id": "gmat-card-new-symbol",
+      "scope": "quant.algebra.functions",
+      "kind": "pattern",
+      "front": "A question makes up a symbol, such as $a * b = a^2 - b$. How do you use it?",
+      "back": "Follow the rule exactly, with each number in its own place. Do not assume that $a * b$ equals $b * a$.",
+      "example": "$3 * 2 = 7$, but $2 * 3 = 1$"
+    },
+    {
+      "id": "gmat-card-test-blank",
+      "scope": "quant.algebra",
+      "kind": "rule",
+      "front": "Test day: a minute is left and four questions are not done. Leave them blank or guess?",
+      "back": "Guess on all of them. Each question you leave unanswered costs more than a wrong answer."
+    },
+    {
+      "id": "gmat-card-try-the-choices",
+      "scope": "quant.word_rates",
+      "kind": "pattern",
+      "front": "The choices are plain numbers and the equation is hard to write. What can you do?",
+      "back": "Try a choice from the middle in the story. If it does not fit, it often tells you whether you need a larger or a smaller one."
+    },
+    {
+      "id": "gmat-card-percent-of-percent",
+      "scope": "quant.word_rates.percents",
+      "kind": "formula",
+      "front": "How do you find a percent of a percent, such as 20 percent of 60 percent?",
+      "back": "Turn each into a decimal and multiply.",
+      "example": "20 percent of 60 percent: $0.2 \\times 0.6 = 12$ percent"
+    },
+    {
+      "id": "gmat-card-percent-greater",
+      "scope": "quant.word_rates.percents",
+      "kind": "trap",
+      "front": "$A$ is 25 percent greater than $B$. Is $B$ 25 percent less than $A$?",
+      "back": "No, 20 percent less. The base changes from $B$ to $A$.",
+      "example": "100 and 125: $\\frac{25}{125} = 20$ percent"
+    },
+    {
+      "id": "gmat-card-percent-change",
+      "scope": "quant.word_rates.percents",
+      "kind": "formula",
+      "front": "How do you find a percent change?",
+      "back": "Divide the change by the value you started from, then multiply by 100.",
+      "example": "50 to 60: $\\frac{10}{50} = 20$ percent up"
+    },
+    {
+      "id": "gmat-card-up-then-down",
+      "scope": "quant.word_rates.percents",
+      "kind": "trap",
+      "front": "A price goes up 20 percent, then down 20 percent. Where does it end?",
+      "back": "4 percent below the start: $1.2 \\times 0.8 = 0.96$. The second percent is taken from a larger price."
+    },
+    {
+      "id": "gmat-card-percent-of-more",
+      "scope": "quant.word_rates.percents",
+      "kind": "trap",
+      "front": "$A$ is 150 percent of $B$. By what percent is $A$ greater than $B$?",
+      "back": "50 percent. \"150 percent of\" and \"150 percent greater than\" are not the same."
+    },
+    {
+      "id": "gmat-card-join-ratios",
+      "scope": "quant.word_rates.ratios",
+      "kind": "pattern",
+      "front": "You know $a : b$ and $b : c$. How do you get $a : b : c$?",
+      "back": "Scale both ratios until the number for $b$ is the same.",
+      "example": "2 : 3 and 4 : 5 become 8 : 12 : 15"
+    },
+    {
+      "id": "gmat-card-part-whole",
+      "scope": "quant.word_rates.ratios",
+      "kind": "trap",
+      "front": "The ratio of cats to dogs is 2 to 3. What fraction of the animals are cats, if there are no others?",
+      "back": "$\\frac{2}{5}$, not $\\frac{2}{3}$. Add the parts to get the whole."
+    },
+    {
+      "id": "gmat-card-ratio-letters",
+      "scope": "quant.word_rates.ratios",
+      "kind": "pattern",
+      "front": "A ratio is 3 to 5 and then something is added. How do you write the first amounts?",
+      "back": "$3k$ and $5k$, with one letter for both. Add to those, not to 3 and 5."
+    },
+    {
+      "id": "gmat-card-there-and-back",
+      "scope": "quant.word_rates.rates",
+      "kind": "formula",
+      "front": "You go somewhere at speed $a$ and come back the same way at speed $b$. What is the average speed?",
+      "back": "$\\frac{2ab}{a + b}$, whatever the distance. If the speeds differ, it is closer to the slower one.",
+      "example": "30 and 60: $\\frac{3600}{90} = 40$"
+    },
+    {
+      "id": "gmat-card-convert-units",
+      "scope": "quant.word_rates.rates",
+      "kind": "rule",
+      "front": "A speed is in miles per hour and a time is in minutes. What do you do first?",
+      "back": "Turn the minutes into hours: divide by 60.",
+      "example": "40 minutes is $\\frac{2}{3}$ of an hour"
+    },
+    {
+      "id": "gmat-card-closing-speed",
+      "scope": "quant.word_rates.rates",
+      "kind": "pattern",
+      "front": "Two cars drive toward each other. How fast does the gap close? What if one chases the other?",
+      "back": "Toward each other: add the speeds. In a chase: subtract them."
+    },
+    {
+      "id": "gmat-card-two-workers",
+      "scope": "quant.word_rates.work",
+      "kind": "formula",
+      "front": "Two machines, each at a steady rate, take $a$ and $b$ hours alone. How long do they take together?",
+      "back": "$\\frac{ab}{a + b}$ hours. It is less than either time alone.",
+      "example": "3 and 6: $\\frac{18}{9} = 2$"
+    },
+    {
+      "id": "gmat-card-more-workers",
+      "scope": "quant.word_rates.work",
+      "kind": "trap",
+      "front": "Twice as many equal machines do the same job. What happens to the time?",
+      "back": "It halves. Machines times hours stays the same."
+    },
+    {
+      "id": "gmat-card-fill-and-drain",
+      "scope": "quant.word_rates.work",
+      "kind": "pattern",
+      "front": "One pipe fills a tank while another drains it. How do you combine them?",
+      "back": "Subtract the rates, not the times.",
+      "example": "Fills in 4 hours, drains in 6: $\\frac{1}{4} - \\frac{1}{6} = \\frac{1}{12}$, so 12 hours"
+    },
+    {
+      "id": "gmat-card-mixture-balance",
+      "scope": "quant.word_rates.mixtures",
+      "kind": "pattern",
+      "front": "You mix a 10 percent and a 40 percent solution to get 20 percent. What is the ratio of amounts?",
+      "back": "2 to 1, with more of the 10 percent. Take the opposite gaps: $40 - 20 = 20$ and $20 - 10 = 10$."
+    },
+    {
+      "id": "gmat-card-water-added",
+      "scope": "quant.word_rates.mixtures",
+      "kind": "pattern",
+      "front": "You add water to salt water. What stays the same?",
+      "back": "The amount of salt. Divide it by the new total.",
+      "example": "20 liters at 30 percent hold 6 liters of salt. Add 10 of water: $\\frac{6}{30} = 20$ percent"
+    },
+    {
+      "id": "gmat-card-swap-out",
+      "scope": "quant.word_rates.mixtures",
+      "kind": "pattern",
+      "front": "You take out $\\frac{1}{5}$ of a full tank of juice and fill it up with water. You do it again. How much juice is left?",
+      "back": "$\\frac{4}{5} \\times \\frac{4}{5} = \\frac{16}{25}$ of it. Multiply by the part you keep each time."
+    },
+    {
+      "id": "gmat-card-compound",
+      "scope": "quant.word_rates.interest",
+      "kind": "formula",
+      "front": "You put in $P$ dollars at $r$ percent a year, compounded yearly. What is it worth after $t$ years?",
+      "back": "$P\\left(1 + \\frac{r}{100}\\right)^t$"
+    },
+    {
+      "id": "gmat-card-simple",
+      "scope": "quant.word_rates.interest",
+      "kind": "formula",
+      "front": "You put in $P$ dollars at $r$ percent simple interest a year. How much interest is there after $t$ years?",
+      "back": "$P \\times \\frac{r}{100} \\times t$. Each year adds the same amount."
+    },
+    {
+      "id": "gmat-card-compound-parts",
+      "scope": "quant.word_rates.interest",
+      "kind": "formula",
+      "front": "8 percent a year, compounded twice a year, for 3 years. What do you multiply by?",
+      "back": "$1.04^6$. Halve the yearly rate and double the number of periods."
+    },
+    {
+      "id": "gmat-card-break-even",
+      "scope": "quant.word_rates.profit",
+      "kind": "formula",
+      "front": "How many items must you sell to cover a fixed cost?",
+      "back": "Fixed cost divided by (price minus cost of one item). Round up if it is not whole."
+    },
+    {
+      "id": "gmat-card-markup-discount",
+      "scope": "quant.word_rates.profit",
+      "kind": "trap",
+      "front": "A price is set 50 percent above cost, then cut by 20 percent. What is the profit as a percent of cost?",
+      "back": "20 percent, not 30: $1.5 \\times 0.8 = 1.2$."
+    },
+    {
+      "id": "gmat-card-profit-base",
+      "scope": "quant.word_rates.profit",
+      "kind": "trap",
+      "front": "A shop makes a profit of 25 percent of cost. What percent of the selling price is the profit?",
+      "back": "20 percent. Read which base the question names.",
+      "example": "Cost 100, price 125: $\\frac{25}{125} = 20$ percent"
+    },
+    {
+      "id": "gmat-card-test-stuck",
+      "scope": "quant.word_rates",
+      "kind": "pattern",
+      "front": "Test day: you are stuck on a question. What do you do?",
+      "back": "Rule out what you can, choose an answer, bookmark it and go on. You cannot leave it blank and move on, and you can come back at the end if there is time."
+    },
+    {
+      "id": "gmat-card-greatest-possible",
+      "scope": "quant.counting_prob.statistics",
+      "kind": "pattern",
+      "front": "The mean and the count are fixed, and you want the largest value as big as possible. What do you do with the others?",
+      "back": "Make them as small as the rules allow. The total stays the same."
+    },
+    {
+      "id": "gmat-card-weighted-mean",
+      "scope": "quant.counting_prob.statistics",
+      "kind": "rule",
+      "front": "Two groups of different sizes have means of 60 and 80. Where is the mean of everyone?",
+      "back": "Between 60 and 80, closer to the mean of the bigger group."
+    },
+    {
+      "id": "gmat-card-shift-the-list",
+      "scope": "quant.counting_prob.statistics",
+      "kind": "rule",
+      "front": "You add 5 to every number in a list. What happens to the mean, the range and the standard deviation?",
+      "back": "The mean goes up by 5. The range and the standard deviation do not change."
+    },
+    {
+      "id": "gmat-card-scale-the-list",
+      "scope": "quant.counting_prob.statistics",
+      "kind": "rule",
+      "front": "You multiply every number in a list by 3. What happens to the mean, the range and the standard deviation?",
+      "back": "All three are multiplied by 3."
+    },
+    {
+      "id": "gmat-card-compare-spread",
+      "scope": "quant.counting_prob.statistics",
+      "kind": "pattern",
+      "front": "Which of two lists has the greater standard deviation? You are not asked for its value.",
+      "back": "The one whose numbers lie farther from their own mean. You should not need the formula.",
+      "example": "1, 5, 9 has more than 4, 5, 6"
+    },
+    {
+      "id": "gmat-card-two-sets",
+      "scope": "quant.counting_prob.sets",
+      "kind": "formula",
+      "front": "Some people are in group $A$, some in $B$, some in both and some in neither. How do they make up the total?",
+      "back": "Total $= A + B - \\text{both} + \\text{neither}$. Those in both were counted twice.",
+      "example": "18 swim, 15 run, 6 do both, 3 do neither: $18 + 15 - 6 + 3 = 30$"
+    },
+    {
+      "id": "gmat-card-three-sets",
+      "scope": "quant.counting_prob.sets",
+      "kind": "formula",
+      "front": "Three groups overlap. You add up their sizes. What do you take away to count each person once?",
+      "back": "Those in exactly two groups once, and those in all three twice. Then add anyone in none."
+    },
+    {
+      "id": "gmat-card-sets-table",
+      "scope": "quant.counting_prob.sets",
+      "kind": "pattern",
+      "front": "Two yes or no facts about each person, given in percents. What is a safe way to set it up?",
+      "back": "A table with two rows, two columns and totals. Call the whole 100, fill in what you know, and subtract to find the rest."
+    },
+    {
+      "id": "gmat-card-exactly-one",
+      "scope": "quant.counting_prob.sets",
+      "kind": "trap",
+      "front": "20 people take French, and 8 of them also take Spanish. How many take only French?",
+      "back": "12. \"Take French\" includes those who take both. Look for the word \"only\"."
+    },
+    {
+      "id": "gmat-card-arrange-all",
+      "scope": "quant.counting_prob.counting",
+      "kind": "formula",
+      "front": "In how many orders can $n$ different things stand in a row?",
+      "back": "$n!$",
+      "example": "5 books: $5 \\times 4 \\times 3 \\times 2 \\times 1 = 120$"
+    },
+    {
+      "id": "gmat-card-repeated-letters",
+      "scope": "quant.counting_prob.counting",
+      "kind": "formula",
+      "front": "How many ways can you arrange letters when some repeat?",
+      "back": "Divide $n!$ by $k!$ for each letter that appears $k$ times.",
+      "example": "LEVEL: $\\frac{5!}{2! \\times 2!} = 30$"
+    },
+    {
+      "id": "gmat-card-choose",
+      "scope": "quant.counting_prob.counting",
+      "kind": "formula",
+      "front": "In how many ways can you choose 3 people from 8?",
+      "back": "$\\frac{8 \\times 7 \\times 6}{3 \\times 2 \\times 1} = 56$"
+    },
+    {
+      "id": "gmat-card-together",
+      "scope": "quant.counting_prob.counting",
+      "kind": "pattern",
+      "front": "Two people must sit side by side in a row. How do you count the orders?",
+      "back": "Glue them into one block, count the orders, then multiply by 2 for the two ways inside the block."
+    },
+    {
+      "id": "gmat-card-multiply-or-add",
+      "scope": "quant.counting_prob.counting",
+      "kind": "rule",
+      "front": "When do you multiply two counts, and when do you add them?",
+      "back": "Multiply when you make one choice and then the other. Add when it is one case or the other.",
+      "example": "2 of 5 men and 1 of 4 women: $10 \\times 4 = 40$"
+    },
+    {
+      "id": "gmat-card-and-independent",
+      "scope": "quant.counting_prob.probability",
+      "kind": "formula",
+      "front": "Two things do not affect each other. What is the chance that both happen?",
+      "back": "Multiply the two chances. If the first changes the second, use the chance of the second after the first has happened."
+    },
+    {
+      "id": "gmat-card-at-least-one",
+      "scope": "quant.counting_prob.probability",
+      "kind": "pattern",
+      "front": "A question asks for the chance of at least one. What do you work out?",
+      "back": "The chance of none. Then take it away from 1. This works for \"at least one\". For \"at least two\" you must take away exactly one as well."
+    },
+    {
+      "id": "gmat-card-or-probability",
+      "scope": "quant.counting_prob.probability",
+      "kind": "formula",
+      "front": "What is the chance that $A$ or $B$ happens?",
+      "back": "$P(A) + P(B) - P(\\text{both})$. If they cannot both happen, you take nothing away."
+    },
+    {
+      "id": "gmat-card-no-replacement",
+      "scope": "quant.counting_prob.probability",
+      "kind": "trap",
+      "front": "You draw two balls and do not put the first back. What changes for the second?",
+      "back": "Both the number of balls left and, maybe, the number of the color you want.",
+      "example": "2 reds from 4 red in 10: $\\frac{4}{10} \\times \\frac{3}{9} = \\frac{2}{15}$"
+    },
+    {
+      "id": "gmat-card-even-spaced-sum",
+      "scope": "quant.counting_prob.sequences",
+      "kind": "formula",
+      "front": "What is the sum of evenly spaced numbers?",
+      "back": "How many there are, times the mean of the first and the last",
+      "example": "Every integer from 10 to 20: $11 \\times 15 = 165$"
+    },
+    {
+      "id": "gmat-card-geometric-term",
+      "scope": "quant.counting_prob.sequences",
+      "kind": "formula",
+      "front": "Each term of a sequence is $r$ times the one before. What is the $n$th term?",
+      "back": "$a_1 \\times r^{n-1}$",
+      "example": "3, 6, 12, …: the 6th is $3 \\times 2^5 = 96$"
+    },
+    {
+      "id": "gmat-card-arithmetic-term",
+      "scope": "quant.counting_prob.sequences",
+      "kind": "formula",
+      "front": "Each term is $d$ more than the one before. What is the $n$th term?",
+      "back": "$a_1 + (n - 1)d$. To get from term 1 to term $n$ you take $n - 1$ steps.",
+      "example": "5, 8, 11, …: the 20th is $5 + 19 \\times 3 = 62$"
+    },
+    {
+      "id": "gmat-card-sequence-repeat",
+      "scope": "quant.counting_prob.sequences",
+      "kind": "pattern",
+      "front": "You need the 50th term, and each term is made from the ones before it. What do you do?",
+      "back": "Write out the first few terms. Look for a pattern that repeats or a rule for the $n$th term."
+    },
+    {
+      "id": "gmat-card-test-changes",
+      "scope": "quant.counting_prob",
+      "kind": "rule",
+      "front": "Test day: how many answers can you change at the end of a section?",
+      "back": "Up to three. You may look back at any question. Spend changes on slips you can point to, not on a vague doubt."
+    },
+    {
+      "id": "gmat-card-test-pace-quant",
+      "scope": "quant.counting_prob",
+      "kind": "pattern",
+      "front": "Quant has 21 questions in 45 minutes. How much time should be left after 7? After 14?",
+      "back": "About 30 minutes, then about 15. If you are behind, guess on the next hard one. Do not hurry them all."
+    },
+    {
+      "id": "gmat-card-weaken-cause",
+      "scope": "verbal.cr_assumption.weaken",
+      "kind": "pattern",
+      "front": "An argument says that A caused B because they came together. What often weakens it?",
+      "back": "Another cause for B, B coming first, or B happening just as much without A"
+    },
+    {
+      "id": "gmat-card-negation-test",
+      "scope": "verbal.cr_assumption.assumption",
+      "kind": "pattern",
+      "front": "How do you test if a choice is a needed assumption?",
+      "back": "Suppose that it is false. If the conclusion no longer follows, the argument needed it. If the argument can still stand, it did not."
+    },
+    {
+      "id": "gmat-card-negate-words",
+      "scope": "verbal.cr_assumption.assumption",
+      "kind": "rule",
+      "front": "For the negation test, what are the opposites of \"all\", \"some\" and \"most\"?",
+      "back": "\"Not all\", \"none\" and \"half or fewer\". The opposite of \"all\" is not \"none\"."
+    },
+    {
+      "id": "gmat-card-need-enough",
+      "scope": "verbal.cr_assumption.flaw",
+      "kind": "trap",
+      "front": "\"You need a ticket to get in.\" Does a ticket mean that you will get in?",
+      "back": "No. Something needed is not always enough."
+    },
+    {
+      "id": "gmat-card-share-number",
+      "scope": "verbal.cr_assumption.flaw",
+      "kind": "trap",
+      "front": "The share of people who do something falls. Must the number fall?",
+      "back": "No. If the whole group grew, the number may have risen."
+    },
+    {
+      "id": "gmat-card-test-review-time",
+      "scope": "verbal.cr_assumption",
+      "kind": "rule",
+      "front": "Test day: when can you go back to questions you bookmarked?",
+      "back": "Only after you have answered the last question of that section, and only while its 45 minutes last. A finished section stays closed."
+    },
+    {
+      "id": "gmat-card-test-first-questions",
+      "scope": "verbal.cr_inference",
+      "kind": "trap",
+      "front": "Do the first few questions of a section count more than the rest?",
+      "back": "No. GMAC calls that a myth. Give them the same time as any other question."
+    },
+    {
+      "id": "gmat-card-test-order",
+      "scope": "verbal.rc",
+      "kind": "pattern",
+      "front": "You choose the order of the three sections. How do you decide?",
+      "back": "Try different orders in full practice tests and keep the one that suits you. Decide before test day. All three count the same."
+    },
+    {
+      "id": "gmat-card-ds-a",
+      "scope": "di.data_sufficiency",
+      "kind": "rule",
+      "front": "Data sufficiency: what does answer A say?",
+      "back": "Statement (1) alone is enough, and (2) alone is not."
+    },
+    {
+      "id": "gmat-card-ds-b",
+      "scope": "di.data_sufficiency",
+      "kind": "rule",
+      "front": "Data sufficiency: what does answer B say?",
+      "back": "Statement (2) alone is enough, and (1) alone is not."
+    },
+    {
+      "id": "gmat-card-ds-c",
+      "scope": "di.data_sufficiency",
+      "kind": "rule",
+      "front": "Data sufficiency: what does answer C say?",
+      "back": "The two together are enough, but neither one alone is."
+    },
+    {
+      "id": "gmat-card-ds-d",
+      "scope": "di.data_sufficiency",
+      "kind": "rule",
+      "front": "Data sufficiency: what does answer D say?",
+      "back": "Each statement alone is enough."
+    },
+    {
+      "id": "gmat-card-ds-e",
+      "scope": "di.data_sufficiency",
+      "kind": "rule",
+      "front": "Data sufficiency: what does answer E say?",
+      "back": "Even the two together are not enough."
+    },
+    {
+      "id": "gmat-card-ds-first-fails",
+      "scope": "di.data_sufficiency",
+      "kind": "pattern",
+      "front": "In data sufficiency, (1) alone is not enough. Which answers are left?",
+      "back": "B, C and E"
+    },
+    {
+      "id": "gmat-card-ds-first-works",
+      "scope": "di.data_sufficiency",
+      "kind": "pattern",
+      "front": "In data sufficiency, (1) alone is enough. Which answers are left?",
+      "back": "A and D. Only (2) alone is left to test."
+    },
+    {
+      "id": "gmat-card-ds-always-no",
+      "scope": "di.data_sufficiency",
+      "kind": "trap",
+      "front": "A yes or no question: a statement shows that the answer is always no. Is it enough?",
+      "back": "Yes. A sure no settles the question as well as a sure yes."
+    },
+    {
+      "id": "gmat-card-ds-carry-over",
+      "scope": "di.data_sufficiency",
+      "kind": "trap",
+      "front": "What must you do with (1) while you test (2) alone?",
+      "back": "Forget what it says, but keep the facts in the question itself. Put the two together only if each one fails alone."
+    },
+    {
+      "id": "gmat-card-ds-value-or-yes",
+      "scope": "di.data_sufficiency",
+      "kind": "rule",
+      "front": "Data sufficiency: what counts as enough for \"What is $x$?\" And for \"Is $x > 5$?\"",
+      "back": "For the first, one single value. For the second, a sure yes or a sure no, even if $x$ could be many numbers."
+    },
+    {
+      "id": "gmat-card-ds-stop",
+      "scope": "di.data_sufficiency",
+      "kind": "pattern",
+      "front": "In data sufficiency, when can you stop working?",
+      "back": "As soon as you know that there is exactly one answer. You do not have to find it."
+    },
+    {
+      "id": "gmat-card-ds-cases",
+      "scope": "di.data_sufficiency",
+      "kind": "pattern",
+      "front": "In data sufficiency, you try two allowed cases. What does it show if they give different answers? The same answer?",
+      "back": "Different: the statement is not enough, and you are done. The same: nothing yet. Try a different kind of number, or find the reason."
+    },
+    {
+      "id": "gmat-card-ds-no-clash",
+      "scope": "di.data_sufficiency",
+      "kind": "rule",
+      "front": "By your work, (1) gives $x = 4$ and (2) gives $x = 6$. What does that tell you?",
+      "back": "You have made a mistake. Both statements are facts about the same case, so on the real test they never contradict each other."
+    },
+    {
+      "id": "gmat-card-ds-c-trap",
+      "scope": "di.data_sufficiency",
+      "kind": "trap",
+      "front": "You see at once that the two statements together are enough. Is the answer C?",
+      "back": "Not yet. C also says that neither one is enough alone. Test each by itself, above all the one that looks too weak."
+    },
+    {
+      "id": "gmat-card-ds-start-with-two",
+      "scope": "di.data_sufficiency",
+      "kind": "pattern",
+      "front": "Statement (2) looks much easier than (1). May you start with it?",
+      "back": "Yes. If (2) is enough, B or D is left. If it is not, A, C or E is left."
+    },
+    {
+      "id": "gmat-card-ds-two-equations",
+      "scope": "di.data_sufficiency.algebra",
+      "kind": "trap",
+      "front": "Do two equations always give you the values of two unknowns?",
+      "back": "No. They may say the same thing twice, or hold a square that gives two values. And if you are asked for $x + y$, one may be enough.",
+      "example": "$x + y = 5$ and $2x + 2y = 10$ are one fact"
+    },
+    {
+      "id": "gmat-card-ds-square-two",
+      "scope": "di.data_sufficiency.algebra",
+      "kind": "trap",
+      "front": "What is $x$? A statement says $x^2 = 49$. What would make it enough?",
+      "back": "A sign. $x$ is 7 or $-7$ until you know that $x$ is positive, or that it is negative."
+    },
+    {
+      "id": "gmat-card-ds-not-integer",
+      "scope": "di.data_sufficiency.number_properties",
+      "kind": "trap",
+      "front": "A data sufficiency question does not say that $x$ is an integer. What should you try?",
+      "back": "A fraction, 0 and a negative number, as well as a whole number. Assume nothing that is not written.",
+      "example": "Is $x^2 > x$, if $x > 0$? 2 says yes and $\\frac{1}{2}$ says no"
+    },
+    {
+      "id": "gmat-card-ds-divisible-both",
+      "scope": "di.data_sufficiency.number_properties",
+      "kind": "trap",
+      "front": "$n$ is divisible by 4 and by 6. Must it be divisible by 24?",
+      "back": "No, only by 12, their least common multiple. The two share a factor of 2.",
+      "example": "12 itself"
+    },
+    {
+      "id": "gmat-card-ds-whole-counts",
+      "scope": "di.data_sufficiency.word_problems",
+      "kind": "trap",
+      "front": "Pens cost \\$5, pads cost \\$8, and someone spends \\$31 on them. Is that enough to find how many of each?",
+      "back": "Yes. Only 3 pens and 2 pads fit. When you count things, one equation can be enough, so try the whole numbers."
+    },
+    {
+      "id": "gmat-card-ds-share-no-amount",
+      "scope": "di.data_sufficiency.word_problems",
+      "kind": "pattern",
+      "front": "A data sufficiency question asks for a percent or a ratio. Do you need the amounts?",
+      "back": "Often not. A fact that ties the two quantities by multiplying is enough. A fact such as \"20 more\" alone is not.",
+      "example": "\"3 for every 5\" gives a ratio. \"20 more\" does not"
+    },
+    {
+      "id": "gmat-card-ds-mean-needs",
+      "scope": "di.data_sufficiency.statistics",
+      "kind": "pattern",
+      "front": "A data sufficiency question asks for a mean. What is enough?",
+      "back": "The total and the count, or their ratio. You do not need the separate numbers."
+    },
+    {
+      "id": "gmat-card-ds-joint-mean",
+      "scope": "di.data_sufficiency.statistics",
+      "kind": "trap",
+      "front": "You know the mean of each of two groups. Is that enough for the mean of everyone?",
+      "back": "Not unless the two means are equal. You also need the sizes of the groups, or the ratio of the sizes."
+    },
+    {
+      "id": "gmat-card-ds-overlap-needs",
+      "scope": "di.data_sufficiency.statistics",
+      "kind": "pattern",
+      "front": "Two overlapping groups: total, $A$, $B$, both, neither. How many of the five do you need?",
+      "back": "Any four give the fifth. With fewer, look for a fact that ties two of them together, such as \"everyone in $B$ is in $A$\"."
+    },
+    {
+      "id": "gmat-card-test-pace-di",
+      "scope": "di.data_sufficiency",
+      "kind": "pattern",
+      "front": "Data Insights has 20 questions in 45 minutes. How much time should be left after 10?",
+      "back": "About 22 minutes. Some types take longer than others, so watch the clock over a group of questions, not on each one."
+    },
+    {
+      "id": "gmat-card-tpa-both",
+      "scope": "di.two_part",
+      "kind": "rule",
+      "front": "In two-part analysis, can the same choice be right for both parts?",
+      "back": "Yes. And you need both parts right to get any credit."
+    },
+    {
+      "id": "gmat-card-tpa-block",
+      "scope": "di.two_part.logic",
+      "kind": "pattern",
+      "front": "In an order puzzle, two people must be next to each other. How do you treat them?",
+      "back": "As one block. See where the block can go, then fit the others round it. Check if the two can also swap."
+    },
+    {
+      "id": "gmat-card-tpa-must-could",
+      "scope": "di.two_part.logic",
+      "kind": "pattern",
+      "front": "In a logic question, how do you show that someone could be last? That someone must be last?",
+      "back": "Could: one full order that keeps every rule. Must: every order that keeps the rules puts that person last."
+    },
+    {
+      "id": "gmat-card-test-break",
+      "scope": "di.msr",
+      "kind": "rule",
+      "front": "When can you take the break on the GMAT?",
+      "back": "Once, for 10 minutes, after the first section or after the second. It includes the time to check back in."
+    },
+    {
+      "id": "gmat-card-table-rate",
+      "scope": "di.table_analysis",
+      "kind": "trap",
+      "front": "Which shop sells the most per worker? Can you sort by sales and take the top one?",
+      "back": "No. The shop with the most sales may have the most workers. Divide for each shop that has a chance."
+    },
+    {
+      "id": "gmat-card-table-each-part",
+      "scope": "di.table_analysis",
+      "kind": "rule",
+      "front": "You get two of the three statements in a table question right. How much credit is that?",
+      "back": "None. Every part must be right. If one is taking too long, make your best guess for it and move on."
+    },
+    {
+      "id": "gmat-card-percent-vs-points",
+      "scope": "di.graphics",
+      "kind": "trap",
+      "front": "A line goes from 40 percent to 50 percent. By what percent did it rise?",
+      "back": "25 percent, since $\\frac{10}{40} = 0.25$. It rose by 10 percentage points."
+    },
+    {
+      "id": "gmat-card-cut-axis",
+      "scope": "di.graphics.bars_lines",
+      "kind": "trap",
+      "front": "One bar is twice as tall as another. Is its value twice as great?",
+      "back": "Only if the axis starts at 0. Read the two values.",
+      "example": "On an axis that starts at 50, bars at 60 and 70 look like 1 to 2"
+    },
+    {
+      "id": "gmat-card-stacked-bar",
+      "scope": "di.graphics.bars_lines",
+      "kind": "pattern",
+      "front": "In a stacked bar, how do you read the size of an upper piece?",
+      "back": "Take the value at its bottom from the value at its top. The height of its top is the running total."
+    },
+    {
+      "id": "gmat-card-scatter-line",
+      "scope": "di.graphics.scatter",
+      "kind": "pattern",
+      "front": "A scatterplot has a trend line. What does it mean that a point is above the line?",
+      "back": "Its real value on the vertical axis is greater than the line predicts for that horizontal value."
+    },
+    {
+      "id": "gmat-card-scatter-trend",
+      "scope": "di.graphics.scatter",
+      "kind": "rule",
+      "front": "In a scatterplot, what do points that rise from left to right show? Points close to a line?",
+      "back": "The two quantities tend to rise together. The closer the points lie to a line, the stronger the link."
+    },
+    {
+      "id": "gmat-card-scatter-cause",
+      "scope": "di.graphics.scatter",
+      "kind": "trap",
+      "front": "Two quantities rise together in a scatterplot. Does one cause the other?",
+      "back": "The graph alone cannot show that. It shows only that they go together."
+    },
+    {
+      "id": "gmat-card-circle-totals",
+      "scope": "di.graphics.other",
+      "kind": "trap",
+      "front": "Rent is 30 percent of one circle graph and 25 percent of another. In which is more spent on rent?",
+      "back": "You cannot tell without the totals. 25 percent of a larger total can be more."
+    },
+    {
+      "id": "gmat-card-venn-only",
+      "scope": "di.graphics.other",
+      "kind": "trap",
+      "front": "In a Venn diagram, the part of circle $A$ outside circle $B$ says 12, and the overlap says 5. How many are in $A$?",
+      "back": "17. The overlap is part of $A$ as well."
+    },
+    {
+      "id": "gmat-card-bell-curve",
+      "scope": "di.graphics.other",
+      "kind": "rule",
+      "front": "A graph shows a symmetric bell curve. Where are the mean and the median?",
+      "back": "Both are at the center, under the peak."
+    }
+  ],
+  "spots": [
+    {
+      "scope": "quant.arithmetic_number",
+      "ask": "Which tool fits first?",
+      "options": [
+        {
+          "id": "primes",
+          "name": "Break into primes"
+        },
+        {
+          "id": "list",
+          "name": "List numbers with the right remainder"
+        },
+        {
+          "id": "cycle",
+          "name": "Find the repeating pattern"
+        },
+        {
+          "id": "place",
+          "name": "Write it as $10a + b$"
+        },
+        {
+          "id": "tens",
+          "name": "Write it with powers of 10"
+        },
+        {
+          "id": "factor",
+          "name": "Take out a common power"
+        }
+      ],
+      "items": [
+        {
+          "id": "gmat-spot-quant-arithmetic-number-11",
+          "text": "A two-digit number is 4 times the sum of its digits. What could it be?",
+          "answer": "place",
+          "why": "The tens digit is worth ten times itself, so $10a + b = 4a + 4b$."
+        },
+        {
+          "id": "gmat-spot-quant-arithmetic-number-12",
+          "text": "A two-digit number and the same number reversed are added. Which number above 1 must divide the sum?",
+          "answer": "place",
+          "why": "The sum is $11a + 11b$."
+        },
+        {
+          "id": "gmat-spot-quant-arithmetic-number-01",
+          "text": "What is the least positive integer $n$ for which $90n$ is a perfect square?",
+          "answer": "primes",
+          "why": "In a square every prime has an even exponent, so split 90 up first."
+        },
+        {
+          "id": "gmat-spot-quant-arithmetic-number-18",
+          "text": "Which prime greater than 3 divides $3^{12} + 3^{10} + 3^{9}$?",
+          "answer": "factor",
+          "why": "Pull $3^9$ out, and $27 + 3 + 1 = 31$ is left."
+        },
+        {
+          "id": "gmat-spot-quant-arithmetic-number-05",
+          "text": "$n$ leaves 2 when divided by 7. What are the possible values of $n$ between 40 and 60?",
+          "answer": "list",
+          "why": "They are 7 apart: 44, 51 and 58."
+        },
+        {
+          "id": "gmat-spot-quant-arithmetic-number-10",
+          "text": "Swapping the digits of a two-digit number makes it 45 greater. How far apart are the digits?",
+          "answer": "place",
+          "why": "The swap changes the value by 9 times the gap between the digits."
+        },
+        {
+          "id": "gmat-spot-quant-arithmetic-number-03",
+          "text": "If $20!$ is divisible by $3^k$, what is the greatest possible integer $k$?",
+          "answer": "primes",
+          "why": "Count how many 3s are hidden in the numbers from 1 to 20."
+        },
+        {
+          "id": "gmat-spot-quant-arithmetic-number-02",
+          "text": "How many positive divisors does 1,200 have?",
+          "answer": "primes",
+          "why": "The count comes from the exponents in $2^4 \\times 3 \\times 5^2$."
+        },
+        {
+          "id": "gmat-spot-quant-arithmetic-number-04",
+          "text": "Eggs in rows of 6 leave 5 over, and in rows of 8 leave 1 over. What is the least number of eggs?",
+          "answer": "list",
+          "why": "Write 1, 9, 17, 25, … and stop at the first that also leaves 5."
+        },
+        {
+          "id": "gmat-spot-quant-arithmetic-number-08",
+          "text": "What is the 100th digit after the point in $\\frac{3}{11} = 0.272727…$?",
+          "answer": "cycle",
+          "why": "The digits come round every two places."
+        },
+        {
+          "id": "gmat-spot-quant-arithmetic-number-09",
+          "text": "Today is Tuesday. What day will it be in 100 days?",
+          "answer": "cycle",
+          "why": "The days come round every 7, and 100 leaves 2."
+        },
+        {
+          "id": "gmat-spot-quant-arithmetic-number-17",
+          "text": "$2^{30} + 2^{30} + 2^{31} = {?}$",
+          "answer": "factor",
+          "why": "Each term holds $2^{30}$: $2^{30}(1 + 1 + 2)$."
+        },
+        {
+          "id": "gmat-spot-quant-arithmetic-number-16",
+          "text": "$\\frac{5^{20} - 5^{18}}{5^{18}} = {?}$",
+          "answer": "factor",
+          "why": "Both terms on top hold $5^{18}$."
+        },
+        {
+          "id": "gmat-spot-quant-arithmetic-number-07",
+          "text": "What is the units digit of $3^{75}$?",
+          "answer": "cycle",
+          "why": "The last digits go 3, 9, 7, 1 and start again."
+        },
+        {
+          "id": "gmat-spot-quant-arithmetic-number-06",
+          "text": "What is the least positive $n$ that leaves 4 when divided by 9 and 3 when divided by 5?",
+          "answer": "list",
+          "why": "Write 4, 13, 22, … and stop at the first that also leaves 3: 13."
+        },
+        {
+          "id": "gmat-spot-quant-arithmetic-number-19",
+          "text": "$\\frac{(0.006)(0.4)}{0.0002} = {?}$",
+          "answer": "tens",
+          "why": "It is $\\frac{6 \\times 4}{2}$ times $10^{-3-1+4}$, which is $12 \\times 1$."
+        },
+        {
+          "id": "gmat-spot-quant-arithmetic-number-20",
+          "text": "How many times as great as $0.00005$ is 40?",
+          "answer": "tens",
+          "why": "$4 \\times 10^1$ over $5 \\times 10^{-5}$ is $0.8 \\times 10^6$."
+        },
+        {
+          "id": "gmat-spot-quant-arithmetic-number-21",
+          "text": "A grain weighs 0.00003 kilogram. How many grains weigh 6 kilograms?",
+          "answer": "tens",
+          "why": "$6 \\div (3 \\times 10^{-5}) = 2 \\times 10^5$."
+        }
+      ]
+    },
+    {
+      "scope": "quant.algebra",
+      "ask": "Which tool fits first?",
+      "options": [
+        {
+          "id": "combine",
+          "name": "Add or subtract the equations"
+        },
+        {
+          "id": "zero",
+          "name": "Set it to zero and factor"
+        },
+        {
+          "id": "cases",
+          "name": "Write two cases"
+        },
+        {
+          "id": "replace",
+          "name": "Put one thing in for the letter"
+        },
+        {
+          "id": "whole",
+          "name": "List the whole number answers"
+        }
+      ],
+      "items": [
+        {
+          "id": "gmat-spot-quant-algebra-06",
+          "text": "$x^2 = 5x + 14$. What is the greater solution?",
+          "answer": "zero",
+          "why": "Move everything over: $(x - 7)(x + 2) = 0$."
+        },
+        {
+          "id": "gmat-spot-quant-algebra-01",
+          "text": "Two pens and five pads cost \\$24. Five pens and two pads cost \\$18. What do one pen and one pad cost together?",
+          "answer": "combine",
+          "why": "Together the two orders make seven of each for \\$42."
+        },
+        {
+          "id": "gmat-spot-quant-algebra-09",
+          "text": "$|3x + 6| = 15$. What is the sum of the possible values of $x$?",
+          "answer": "cases",
+          "why": "What is inside the bars can be 15 or $-15$."
+        },
+        {
+          "id": "gmat-spot-quant-algebra-07",
+          "text": "$x(x + 3) = 70$ and $x > 0$. What is $x$?",
+          "answer": "zero",
+          "why": "Multiply out and move 70 over: $(x + 10)(x - 7) = 0$."
+        },
+        {
+          "id": "gmat-spot-quant-algebra-15",
+          "text": "$a @ b = a^b - b$. What is $3 @ 2$?",
+          "answer": "replace",
+          "why": "Follow the rule with 3 for $a$ and 2 for $b$."
+        },
+        {
+          "id": "gmat-spot-quant-algebra-18",
+          "text": "$5x + 8y = 100$, and $x$ and $y$ are positive integers. How many pairs are there?",
+          "answer": "whole",
+          "why": "One equation has endless solutions, but few in positive integers."
+        },
+        {
+          "id": "gmat-spot-quant-algebra-12",
+          "text": "Point $P$ is twice as far from 0 as from 6 on the number line. Where could it be?",
+          "answer": "cases",
+          "why": "It can lie between the two or beyond 6."
+        },
+        {
+          "id": "gmat-spot-quant-algebra-19",
+          "text": "A shelf 50 inches long is filled exactly by 4-inch and 6-inch boxes. How many mixes are possible?",
+          "answer": "whole",
+          "why": "Boxes come in counts, so step through them."
+        },
+        {
+          "id": "gmat-spot-quant-algebra-11",
+          "text": "$|x - 3| = |x + 5|$. What is $x$?",
+          "answer": "cases",
+          "why": "$x - 3$ equals $x + 5$ or its opposite, and only the second works."
+        },
+        {
+          "id": "gmat-spot-quant-algebra-20",
+          "text": "$xy = 24$, and $x$ and $y$ are positive integers with $x < y$. What are the possible values of $x$?",
+          "answer": "whole",
+          "why": "Go through the pairs of factors of 24."
+        },
+        {
+          "id": "gmat-spot-quant-algebra-03",
+          "text": "$7m - 4n = 30$ and $3m + 4n = 10$. What is $m$?",
+          "answer": "combine",
+          "why": "The $n$ terms cancel at once."
+        },
+        {
+          "id": "gmat-spot-quant-algebra-04",
+          "text": "$a + b = 9$, $b + c = 13$ and $a + c = 8$. What is $a + b + c$?",
+          "answer": "combine",
+          "why": "All three together make twice the sum you want."
+        },
+        {
+          "id": "gmat-spot-quant-algebra-10",
+          "text": "$|x - 1| = 2x$. What is $x$?",
+          "answer": "cases",
+          "why": "The bars hide $x - 1$ or its opposite, so solve each and check."
+        },
+        {
+          "id": "gmat-spot-quant-algebra-13",
+          "text": "$f(x) = 2x^2 - x$. What is $f(-2)$?",
+          "answer": "replace",
+          "why": "Every $x$ becomes $-2$."
+        },
+        {
+          "id": "gmat-spot-quant-algebra-14",
+          "text": "$h(x) = 5x - 1$. What is $h(a + 2)$?",
+          "answer": "replace",
+          "why": "$a + 2$ goes where $x$ was."
+        },
+        {
+          "id": "gmat-spot-quant-algebra-17",
+          "text": "Pens cost \\$3 and rulers cost \\$7. Li spends exactly \\$41 and buys some of each. How many pens could that be?",
+          "answer": "whole",
+          "why": "There is one equation and two unknowns, but only counts are allowed."
+        },
+        {
+          "id": "gmat-spot-quant-algebra-05",
+          "text": "$x + \\frac{12}{x} = 8$. What are the possible values of $x$?",
+          "answer": "zero",
+          "why": "Multiply by $x$ and move everything over: $x^2 - 8x + 12 = 0$."
+        },
+        {
+          "id": "gmat-spot-quant-algebra-02",
+          "text": "$3x + y = 17$ and $x + 3y = 11$. What is $x - y$?",
+          "answer": "combine",
+          "why": "Taking one from the other gives $2x - 2y = 6$."
+        },
+        {
+          "id": "gmat-spot-quant-algebra-08",
+          "text": "$x^3 = 16x$. How many values of $x$ work?",
+          "answer": "zero",
+          "why": "Move $16x$ over: $x(x + 4)(x - 4) = 0$. Dividing by $x$ would lose 0."
+        },
+        {
+          "id": "gmat-spot-quant-algebra-21",
+          "text": "$g(x) = 3x + 2$. What is $g(g(4))$?",
+          "answer": "replace",
+          "why": "Put 4 into the rule, then put the result in: 14, then 44."
+        }
+      ]
+    },
+    {
+      "scope": "quant.word_rates",
+      "ask": "What kind of problem is it?",
+      "items": [
+        {
+          "id": "gmat-spot-quant-word-rates-11",
+          "text": "Coffee at \\$9 a pound and coffee at \\$5 a pound make 20 pounds worth \\$6 a pound. How much of each?",
+          "answer": "mixtures",
+          "why": "Two prices make one price in between."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-02",
+          "text": "Jo jogs to the park at 6 miles per hour and walks home at 3. The round trip takes 1 hour. How far is the park?",
+          "answer": "rates",
+          "why": "The time for each way is the distance divided by the speed."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-04",
+          "text": "Eight equal machines fill an order in 15 hours. How long would twelve take?",
+          "answer": "work",
+          "why": "The order takes 120 machine-hours, however many run."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-14",
+          "text": "Money in an account doubles in 9 years at a fixed rate, compounded yearly. How long until it is 8 times as much?",
+          "answer": "interest",
+          "why": "Money grows by the same factor in each equal stretch of time."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-06",
+          "text": "Raj and Sue paint a room in 2 hours. Raj alone takes 3. How long does Sue take alone?",
+          "answer": "work",
+          "why": "Take Raj's share per hour away from what they do together."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-16",
+          "text": "A vase bought for \\$80 is marked 50 percent higher and then sold at 10 percent off. What does the seller gain?",
+          "answer": "profit",
+          "why": "Compare the last price with what the seller paid."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-10",
+          "text": "How many liters of 60 percent acid must join 5 liters of 20 percent acid to make 30 percent acid?",
+          "answer": "mixtures",
+          "why": "Two strengths make one strength in between."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-07",
+          "text": "Boys to girls in a club is 5 to 4. After 6 girls join, it is 1 to 1. How many boys are there?",
+          "answer": "ratios",
+          "why": "Write $5k$ and $4k$, then add the 6."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-12",
+          "text": "A tank holds 50 liters that are 8 percent salt. How much water must boil off to make it 10 percent?",
+          "answer": "mixtures",
+          "why": "The salt stays the same while the total falls."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-03",
+          "text": "A thief has a 2-mile start at 50 miles per hour. The police follow at 60. How long is the chase?",
+          "answer": "rates",
+          "why": "The gap closes at 10 miles per hour."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-13",
+          "text": "\\$2,000 grows at 5 percent a year, added to the account each year. What is it worth after 3 years?",
+          "answer": "interest",
+          "why": "Money grows by a factor of 1.05 each year."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-15",
+          "text": "A loan of \\$5,000 at a simple yearly rate costs the borrower \\$600 over 3 years. What is the rate?",
+          "answer": "interest",
+          "why": "\\$200 a year is a percent of the \\$5,000 lent."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-09",
+          "text": "A recipe uses 3 cups of flour for every 2 of sugar. How much sugar goes with 12 cups of flour?",
+          "answer": "ratios",
+          "why": "Both amounts grow by the same factor."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-05",
+          "text": "One pump empties a pool in 9 hours and another in 18. How long do both need?",
+          "answer": "work",
+          "why": "Add the share of the pool that each empties in an hour."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-01",
+          "text": "Two trains 300 miles apart head for each other at 70 and 80 miles per hour. When do they pass?",
+          "answer": "rates",
+          "why": "The distance shrinks by 150 miles every hour."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-08",
+          "text": "A \\$720 prize is split 2 to 3 to 4. What is the largest share?",
+          "answer": "ratios",
+          "why": "Nine equal parts make 720."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-18",
+          "text": "Selling a phone at \\$350 loses the shop \\$50. What price would bring a gain of 10 percent?",
+          "answer": "profit",
+          "why": "What the shop paid, \\$400, is the base for the gain."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-17",
+          "text": "A stall costs \\$90 a day, and each cup of tea sold brings in \\$2 more than it costs. How many cups cover the stall?",
+          "answer": "profit",
+          "why": "The \\$2 gains must add up to the \\$90 spent."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-19",
+          "text": "A town grew from 8,000 to 9,200 people. By what percent did it grow?",
+          "answer": "percents",
+          "why": "Divide the rise of 1,200 by the 8,000 it started from."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-20",
+          "text": "60 percent of the voters are women, and 25 percent of the women are under 30. What percent of the voters are women under 30?",
+          "answer": "percents",
+          "why": "Take 25 percent of 60 percent."
+        },
+        {
+          "id": "gmat-spot-quant-word-rates-21",
+          "text": "$x$ is 40 percent of $y$. $y$ is what percent of $x$?",
+          "answer": "percents",
+          "why": "Turn the fraction over: $\\frac{1}{0.4} = 2.5$, so 250 percent."
+        }
+      ]
+    },
+    {
+      "scope": "quant.counting_prob",
+      "ask": "Which tool fits first?",
+      "options": [
+        {
+          "id": "arrange",
+          "name": "Order matters: count arrangements"
+        },
+        {
+          "id": "choose",
+          "name": "Order does not matter: count groups"
+        },
+        {
+          "id": "none",
+          "name": "Count the opposite and take it away"
+        },
+        {
+          "id": "total",
+          "name": "Turn the mean into a total"
+        },
+        {
+          "id": "overlap",
+          "name": "Add the groups and take away the overlap"
+        },
+        {
+          "id": "ends",
+          "name": "Count the terms and use the mean of the ends"
+        }
+      ],
+      "items": [
+        {
+          "id": "gmat-spot-quant-counting-prob-14",
+          "text": "How many four-digit numbers contain a 7 somewhere?",
+          "answer": "none",
+          "why": "It is easier to count the ones with no 7."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-13",
+          "text": "How many of the whole numbers from 1 to 500 are not divisible by 5?",
+          "answer": "none",
+          "why": "It is easier to count the 100 that are."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-20",
+          "text": "Four boxes average 12 kg. The three lightest average 10 kg. How heavy is the last?",
+          "answer": "total",
+          "why": "All four weigh 48 kg and the three weigh 30 kg."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-04",
+          "text": "Four friends sit in a row of four seats. How many ways can they sit?",
+          "answer": "arrange",
+          "why": "Two friends who swap seats make a new way to sit."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-12",
+          "text": "Rain has a 40 percent chance on Monday and, whatever happens then, 30 percent on Tuesday. What is the chance of rain on one day or both?",
+          "answer": "none",
+          "why": "Two dry days is the only other result: $0.6 \\times 0.7$."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-10",
+          "text": "Lee takes 2 of 7 shirts on a trip. How many choices are there?",
+          "answer": "choose",
+          "why": "The blue and the white is the same choice as the white and the blue."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-18",
+          "text": "Twenty students average 70 and thirty average 80. What do all fifty average?",
+          "answer": "total",
+          "why": "Add up the points of both groups, then divide by 50."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-15",
+          "text": "Three archers shoot independently and hit with chances of 50, 60 and 70 percent. What is the chance that one or more of them hits?",
+          "answer": "none",
+          "why": "All three missing is one product: $0.5 \\times 0.4 \\times 0.3$."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-08",
+          "text": "A manager sends 4 of her 11 staff to a trade fair. How many ways can she pick them?",
+          "answer": "choose",
+          "why": "The same four people make the same party."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-02",
+          "text": "How many three-letter codes can be made from A, B, C, D and E with no letter used twice?",
+          "answer": "arrange",
+          "why": "ABC and CBA are two codes."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-03",
+          "text": "Five different flags hang one below another on a pole to make a signal. How many signals are there?",
+          "answer": "arrange",
+          "why": "Move two flags and the signal changes."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-01",
+          "text": "Three of ten people are picked as chair, vice chair and treasurer. In how many ways can that be done?",
+          "answer": "arrange",
+          "why": "The same three people in other posts is a new result."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-06",
+          "text": "A pizza gets 3 different toppings out of 9. How many pizzas are possible?",
+          "answer": "choose",
+          "why": "Ham, olives, corn is the same pizza as corn, ham, olives."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-09",
+          "text": "Eight friends want to send three of their number to buy the tickets. How many groups of three are there?",
+          "answer": "choose",
+          "why": "The same three people make the same group, in whatever order you name them."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-11",
+          "text": "A die is rolled 4 times. What is the chance that a 6 comes up one or more times?",
+          "answer": "none",
+          "why": "The only other result is no 6 at all, which is one product."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-19",
+          "text": "After 6 games Kay averages 14 points. How many must she score next to average 15?",
+          "answer": "total",
+          "why": "Compare the 84 she has with the 105 she needs."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-07",
+          "text": "Each of 10 teams plays every other team once. How many games are there?",
+          "answer": "choose",
+          "why": "Team A against team B is the same game as B against A."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-17",
+          "text": "Five different positive integers average 10. What is the largest that one of them can be?",
+          "answer": "total",
+          "why": "The five must add to 50, so make the others small."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-16",
+          "text": "Nine players average 180 cm. One who is 164 cm leaves. What is the new average?",
+          "answer": "total",
+          "why": "Nine players make 1,620 cm, and 164 of that goes."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-05",
+          "text": "Gold, silver and bronze go to 3 of 12 swimmers. How many results are possible?",
+          "answer": "arrange",
+          "why": "Who gets which medal makes a difference."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-21",
+          "text": "Of 50 guests, 30 eat fish and 25 eat meat. 10 eat both. How many eat neither?",
+          "answer": "overlap",
+          "why": "$30 + 25 - 10 = 45$ eat one or both, so 5 eat neither."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-22",
+          "text": "In a class, 14 students play chess, 11 play cards and 5 play both. How many play at least one of the two?",
+          "answer": "overlap",
+          "why": "The 5 are in both counts, so $14 + 11 - 5 = 20$."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-23",
+          "text": "90 households have a cat or a dog. 60 have a cat and 48 have a dog. How many have both?",
+          "answer": "overlap",
+          "why": "60 and 48 make 108, and the extra 18 were counted twice."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-24",
+          "text": "What is the sum of all the integers from 21 to 60?",
+          "answer": "ends",
+          "why": "There are 40 terms, and the ends average 40.5."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-25",
+          "text": "A row has 5 seats, and each row behind it has 3 more. How many seats are in the first 10 rows?",
+          "answer": "ends",
+          "why": "The rows go from 5 to 32 in even steps, so take 10 times 18.5."
+        },
+        {
+          "id": "gmat-spot-quant-counting-prob-26",
+          "text": "What is the sum of the multiples of 4 from 8 to 80?",
+          "answer": "ends",
+          "why": "There are 19 of them, evenly spaced, and the ends average 44."
+        }
+      ]
+    },
+    {
+      "scope": "verbal.cr_assumption",
+      "ask": "What is the gap in this argument?",
+      "options": [
+        {
+          "id": "cause",
+          "name": "Something else could be the cause"
+        },
+        {
+          "id": "sample",
+          "name": "The sample may not be typical of the whole"
+        },
+        {
+          "id": "need",
+          "name": "Needed is taken as enough"
+        },
+        {
+          "id": "share",
+          "name": "A share is taken as a number"
+        },
+        {
+          "id": "same",
+          "name": "Two cases may not be alike"
+        },
+        {
+          "id": "plan",
+          "name": "The plan may not work, or may do harm"
+        }
+      ],
+      "items": [
+        {
+          "id": "gmat-spot-verbal-cr-assumption-06",
+          "text": "Everyone at the front of the concert loved it. The crowd as a whole must have loved it.",
+          "answer": "sample",
+          "why": "Fans at the front may be the keenest ones there."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-01",
+          "text": "The town put up cameras in May, and thefts fell in June. The cameras must have stopped the thieves.",
+          "answer": "cause",
+          "why": "Thefts may have fallen for another reason, such as more police."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-16",
+          "text": "Buses made up half of the city's trips last year and a third this year. So fewer trips were made by bus.",
+          "answer": "share",
+          "why": "If people made many more trips in all, bus trips may have risen."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-03",
+          "text": "Since the café repainted its walls, sales have risen. The new color makes people buy more.",
+          "answer": "cause",
+          "why": "Something else may have changed, such as the weather or the prices."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-11",
+          "text": "Only people over 18 may enter the contest. Karl is 30, so he may enter.",
+          "answer": "need",
+          "why": "Being over 18 is one condition, and there may be others."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-02",
+          "text": "People who own a piano live longer than people who do not. So owning a piano adds years to a life.",
+          "answer": "cause",
+          "why": "Piano owners may be richer, and money may be what helps."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-15",
+          "text": "Online sales went from 5 percent to 8 percent of the shop's total sales. So the shop sold more online than before.",
+          "answer": "share",
+          "why": "If total sales fell a lot, 8 percent could be less than before."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-20",
+          "text": "Free lunches raised marks at a boarding school. They will do so at our day school.",
+          "answer": "same",
+          "why": "Pupils at a day school may eat well at home already."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-19",
+          "text": "The plan worked when the firm had ten staff. It will work now that the firm has a thousand.",
+          "answer": "same",
+          "why": "What suits ten people may not suit a thousand."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-07",
+          "text": "Hotel guests who filled in the form were unhappy with the food. So most guests are.",
+          "answer": "sample",
+          "why": "Unhappy guests may be more likely to fill in a form."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-18",
+          "text": "This diet made mice healthier. It will therefore make people healthier.",
+          "answer": "same",
+          "why": "People may not react as mice do."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-10",
+          "text": "Seeds will not sprout without water. These were watered, so they will sprout.",
+          "answer": "need",
+          "why": "They may also need warmth or air."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-09",
+          "text": "No one can join the choir without reading music. Pia reads music, so she can join.",
+          "answer": "need",
+          "why": "Reading music is one condition, and there may be others."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-12",
+          "text": "Without a good script, no film wins this prize. This film has a good script, so it will win.",
+          "answer": "need",
+          "why": "A good script does not promise the prize."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-17",
+          "text": "The toll cut traffic in Oslo, so a toll would cut traffic in our village too.",
+          "answer": "same",
+          "why": "People in a village may have no bus or train to use in place of a car."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-13",
+          "text": "In 2010, 20 percent of the town's workers were farmers. Now 10 percent are. So the town has fewer farmers.",
+          "answer": "share",
+          "why": "If there are far more workers now, 10 percent could be more people."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-14",
+          "text": "A larger percent of Bay School's students than of Hill School's play chess. So Bay has more chess players.",
+          "answer": "share",
+          "why": "Hill may be a much bigger school."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-04",
+          "text": "Workers with tidy desks get more done. Tidying your desk will therefore make you get more done.",
+          "answer": "cause",
+          "why": "Being careful by nature could lead to both."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-05",
+          "text": "Of 500 visitors to a cycling website, 90 percent want more bike lanes. So most people in the city do.",
+          "answer": "sample",
+          "why": "Visitors to a cycling website are more likely to be cyclists."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-08",
+          "text": "Calls to home phones at noon found that few adults have jobs. So few adults in the city have jobs.",
+          "answer": "sample",
+          "why": "People with jobs may be out at noon."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-21",
+          "text": "To get more people on its buses, the city will run them twice as often. More people will then ride.",
+          "answer": "plan",
+          "why": "People may stay away for another reason, such as the fare or the routes."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-22",
+          "text": "To cut its costs, the bakery will buy cheaper flour. Its profits will rise.",
+          "answer": "plan",
+          "why": "If the bread gets worse, customers may leave and sales may fall."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-23",
+          "text": "The park will charge for entry to pay for its repairs. The repairs will then be paid for.",
+          "answer": "plan",
+          "why": "Visitors may stop coming, so the charge may bring in too little."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-assumption-24",
+          "text": "To clear the lake of weeds, the town will bring in fish that eat them. The lake will be healthier.",
+          "answer": "plan",
+          "why": "The new fish may also eat things that the lake needs."
+        }
+      ]
+    },
+    {
+      "scope": "verbal.cr_inference",
+      "ask": "Take the facts as true. What can you say about the claim?",
+      "options": [
+        {
+          "id": "must",
+          "name": "It must be true"
+        },
+        {
+          "id": "could",
+          "name": "It could be true or false"
+        },
+        {
+          "id": "cannot",
+          "name": "It cannot be true"
+        }
+      ],
+      "items": [
+        {
+          "id": "gmat-spot-verbal-cr-inference-06",
+          "text": "Facts: The bus is late whenever it snows. The bus was on time today. Claim: It did not snow today.",
+          "answer": "must",
+          "why": "Snow would have made the bus late."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-inference-15",
+          "text": "Facts: The museum is open only on days when the library is open. The library is closed on Mondays. Claim: The museum is open on Mondays.",
+          "answer": "cannot",
+          "why": "A closed library means a closed museum."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-inference-14",
+          "text": "Facts: Every guest got a red or a blue badge, not both. The speakers were all guests, and all got red ones. Claim: One speaker was given a blue badge.",
+          "answer": "cannot",
+          "why": "Speakers got red badges, and no one got both."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-inference-13",
+          "text": "Facts: Each of the 12 villages has a well or a spring, but none has both. 7 have a well. Claim: 6 villages have a spring.",
+          "answer": "cannot",
+          "why": "If 7 of the 12 have a well, 5 have a spring."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-inference-01",
+          "text": "Facts: Every room on the top floor has a balcony. Room 9 has no balcony. Claim: Room 9 is not on the top floor.",
+          "answer": "must",
+          "why": "If it were on the top floor, it would have a balcony."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-inference-04",
+          "text": "Facts: Only members may vote. Dana voted, and the rule was kept. Claim: Dana is a member.",
+          "answer": "must",
+          "why": "If the rule was kept, no one but a member voted."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-inference-10",
+          "text": "Facts: Eva is taller than Finn, and Gus is taller than Finn. Claim: Eva is taller than Gus.",
+          "answer": "could",
+          "why": "Both are above Finn, but nothing compares the two."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-inference-07",
+          "text": "Facts: The shop sold more bread than cake. Claim: The shop made more money from bread than from cake.",
+          "answer": "could",
+          "why": "It depends on the prices, which you are not given."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-inference-03",
+          "text": "Facts: Sales rose in May and fell in June. June's sales were still higher than April's. Claim: Sales were higher in May than in April.",
+          "answer": "must",
+          "why": "May was above June, and June was above April."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-inference-17",
+          "text": "Facts: The firm made a profit last year. All of its income and costs come from its two shops. The first shop lost money. Claim: The second shop lost money too.",
+          "answer": "cannot",
+          "why": "Two losses cannot add up to a profit."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-inference-18",
+          "text": "Facts: The average of three prices is \\$10. Two of them are \\$12 and \\$15. Claim: The third is more than \\$5.",
+          "answer": "cannot",
+          "why": "The three add up to \\$30, so the third is \\$3."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-inference-02",
+          "text": "Facts: More than half of the staff speak French, and more than half speak German. Claim: At least one of the staff speaks both.",
+          "answer": "must",
+          "why": "Two groups that are each over half must overlap."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-inference-12",
+          "text": "Facts: No one who trained for less than a month finished the race. Omar trained for a year. Claim: Omar finished the race.",
+          "answer": "could",
+          "why": "Long training was needed, but nothing says that it was enough."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-inference-05",
+          "text": "Facts: All 30 students took at least one of two tests. 20 took the first and 18 took the second. Claim: 8 students took both.",
+          "answer": "must",
+          "why": "20 and 18 make 38, which is 8 more than 30."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-inference-09",
+          "text": "Facts: The park closes if it rains. The park is closed. Claim: It is raining.",
+          "answer": "could",
+          "why": "The park may close for other reasons too."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-inference-11",
+          "text": "Facts: The share of homes with a dog rose from 20 to 25 percent. Claim: The number of homes with a dog rose.",
+          "answer": "could",
+          "why": "If there are now far fewer homes, the number may have dropped."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-inference-16",
+          "text": "Facts: Ian finished before Jo, and Jo finished before Kim. Claim: Kim finished before Ian.",
+          "answer": "cannot",
+          "why": "The order is Ian, Jo, Kim."
+        },
+        {
+          "id": "gmat-spot-verbal-cr-inference-08",
+          "text": "Facts: Some of the painters are also poets. Claim: Some of the painters are not poets.",
+          "answer": "could",
+          "why": "\"Some\" leaves open that all of them are."
+        }
+      ]
+    },
+    {
+      "scope": "verbal.rc",
+      "ask": "Why is this answer wrong?",
+      "options": [
+        {
+          "id": "strong",
+          "name": "It makes a claim of the text too strong"
+        },
+        {
+          "id": "reversed",
+          "name": "It says the opposite of the text"
+        },
+        {
+          "id": "absent",
+          "name": "The text never mentions it"
+        },
+        {
+          "id": "narrow",
+          "name": "It is true, but only a part of the main point"
+        },
+        {
+          "id": "partly",
+          "name": "One part is right and one part is wrong"
+        }
+      ],
+      "items": [
+        {
+          "id": "gmat-spot-verbal-rc-09",
+          "text": "Text: Bees visit the blue flowers more often than the white ones. Answer: Blue flowers hold more sugar than white ones.",
+          "answer": "absent",
+          "why": "The text says nothing about sugar."
+        },
+        {
+          "id": "gmat-spot-verbal-rc-02",
+          "text": "Text: The drug may help some patients to sleep. Answer: The drug cures poor sleep.",
+          "answer": "strong",
+          "why": "\"May help some\" is far less than a cure."
+        },
+        {
+          "id": "gmat-spot-verbal-rc-03",
+          "text": "Text: Most farmers in the valley had no plow before 1700. Answer: No farmer in the valley had a plow before 1700.",
+          "answer": "strong",
+          "why": "\"Most\" leaves room for some who had one."
+        },
+        {
+          "id": "gmat-spot-verbal-rc-13",
+          "text": "Text: Canals cut the cost of coal, drew people to towns and changed what farmers grew. Question: What is the main idea? Answer: Canals cut the cost of coal.",
+          "answer": "narrow",
+          "why": "Coal is one of three effects."
+        },
+        {
+          "id": "gmat-spot-verbal-rc-12",
+          "text": "Text: The owl hunts at night by sound. Answer: The owl's numbers are falling.",
+          "answer": "absent",
+          "why": "The text says nothing about how many owls there are."
+        },
+        {
+          "id": "gmat-spot-verbal-rc-14",
+          "text": "Text: The study has three faults: few subjects, a short trial and no control group. Question: What is the main idea? Answer: The study's trial was short.",
+          "answer": "narrow",
+          "why": "That is one fault of three."
+        },
+        {
+          "id": "gmat-spot-verbal-rc-07",
+          "text": "Text: The tax was meant to help small shops, but it hurt them. Answer: The tax did small shops good.",
+          "answer": "reversed",
+          "why": "The text says that it hurt them."
+        },
+        {
+          "id": "gmat-spot-verbal-rc-05",
+          "text": "Text: The coral grew faster in cooler water. Answer: The coral grew faster in warmer water.",
+          "answer": "reversed",
+          "why": "The text says that cooler water did so."
+        },
+        {
+          "id": "gmat-spot-verbal-rc-16",
+          "text": "Text: Whales sing to find mates, to keep in touch and perhaps to map the sea floor. Question: What is the main idea? Answer: Whales sing to find mates.",
+          "answer": "narrow",
+          "why": "That is one of three uses of the song."
+        },
+        {
+          "id": "gmat-spot-verbal-rc-15",
+          "text": "Text: Silk, paper and new crops all reached the city by the desert road, which made it rich. Question: What is the main idea? Answer: Paper reached the city by the desert road.",
+          "answer": "narrow",
+          "why": "Paper is one example of what the road brought."
+        },
+        {
+          "id": "gmat-spot-verbal-rc-11",
+          "text": "Text: Early maps of the coast were drawn by fishermen. Answer: The fishermen were paid well for their maps.",
+          "answer": "absent",
+          "why": "The text says nothing about pay."
+        },
+        {
+          "id": "gmat-spot-verbal-rc-10",
+          "text": "Text: The bridge took nine years to build and opened in 1883. Answer: The bridge cost more than had been planned.",
+          "answer": "absent",
+          "why": "The text gives no costs."
+        },
+        {
+          "id": "gmat-spot-verbal-rc-04",
+          "text": "Text: The letters suggest that the two poets had met. Answer: The letters prove that the two poets had met.",
+          "answer": "strong",
+          "why": "To suggest something is less than to prove it."
+        },
+        {
+          "id": "gmat-spot-verbal-rc-01",
+          "text": "Text: The new road brought trade to the two towns studied. Answer: New roads bring trade wherever they are built.",
+          "answer": "strong",
+          "why": "Two towns are not everywhere."
+        },
+        {
+          "id": "gmat-spot-verbal-rc-08",
+          "text": "Text: Moreau painted outdoors, against the wishes of her teachers. Answer: Moreau's teachers wanted her to paint outdoors.",
+          "answer": "reversed",
+          "why": "The text says that they were against it."
+        },
+        {
+          "id": "gmat-spot-verbal-rc-06",
+          "text": "Text: Readers loved the novel at once, and critics came round to it years later. Answer: Critics took to the novel before readers did.",
+          "answer": "reversed",
+          "why": "The text has readers first and critics later."
+        },
+        {
+          "id": "gmat-spot-verbal-rc-17",
+          "text": "Text: The mill opened in 1820 and closed when cotton grew dear. Answer: The mill opened in 1820 and closed when wool grew dear.",
+          "answer": "partly",
+          "why": "The date is right, but the text gives cotton as the cause."
+        },
+        {
+          "id": "gmat-spot-verbal-rc-18",
+          "text": "Text: Holt praised the design of the bridge but thought it too costly. Answer: Holt praised both the design and the price of the bridge.",
+          "answer": "partly",
+          "why": "Holt praised the design, and found fault with the cost."
+        },
+        {
+          "id": "gmat-spot-verbal-rc-19",
+          "text": "Text: The seeds are spread by birds in summer and by water in winter. Answer: The seeds are spread by birds in summer and in winter.",
+          "answer": "partly",
+          "why": "Summer is right. In winter it is water that spreads them."
+        },
+        {
+          "id": "gmat-spot-verbal-rc-20",
+          "text": "Text: The first survey was large and the second was careful. Answer: Both surveys were large, and the second was careful.",
+          "answer": "partly",
+          "why": "The text calls only the first survey large."
+        }
+      ]
+    },
+    {
+      "scope": "di.data_sufficiency",
+      "ask": "Is the fact enough to answer the question?",
+      "options": [
+        {
+          "id": "enough",
+          "name": "Enough"
+        },
+        {
+          "id": "not",
+          "name": "Not enough"
+        }
+      ],
+      "items": [
+        {
+          "id": "gmat-spot-di-data-sufficiency-06",
+          "text": "What percent of the staff are part time? Fact: There are 3 full-time staff for each part-time one, and no others.",
+          "answer": "enough",
+          "why": "One out of every four is 25 percent. No count is needed."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-11",
+          "text": "What is $x$? Fact: $x^2 = 36$.",
+          "answer": "not",
+          "why": "$x$ could be 6 or $-6$."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-08",
+          "text": "What is the median of five different numbers? Fact: The third smallest is 14.",
+          "answer": "enough",
+          "why": "The third smallest of five is the median."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-02",
+          "text": "Is $n$ even? Fact: $n = 2k + 1$, where $k$ is an integer.",
+          "answer": "enough",
+          "why": "$n$ is always odd, and a sure no settles the question."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-09",
+          "text": "What is $\\frac{a}{b}$, if $b \\ne 0$? Fact: $2a = 7b$.",
+          "answer": "enough",
+          "why": "Dividing by $2b$ gives $\\frac{7}{2}$."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-13",
+          "text": "What is $x$? Fact: $2x + 3y = 12$.",
+          "answer": "not",
+          "why": "$x$ changes as $y$ does."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-19",
+          "text": "Is $ab > 0$? Fact: $a + b > 0$.",
+          "answer": "not",
+          "why": "2 and 3 say yes, but 5 and $-1$ say no."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-04",
+          "text": "Is $x > 0$? Fact: $x^3 = -8$.",
+          "answer": "enough",
+          "why": "$x$ must be $-2$, so the answer is a sure no."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-03",
+          "text": "What is $x + y$? Fact: $4x + 4y = 28$.",
+          "answer": "enough",
+          "why": "Divide by 4. You do not need $x$ or $y$ alone."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-16",
+          "text": "What is the mean of four numbers? Fact: Their median is 9.",
+          "answer": "not",
+          "why": "The outer numbers can be anything on each side."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-01",
+          "text": "What is $x$? Fact: $3x + 7 = 22$.",
+          "answer": "enough",
+          "why": "One linear equation in one letter gives one value, 5."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-18",
+          "text": "What did the coat cost before the sale? Fact: The sale took \\$20 off.",
+          "answer": "not",
+          "why": "\\$20 off could be off any price."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-20",
+          "text": "$x$ and $y$ are positive integers. What is $x$? Fact: $xy = 48$.",
+          "answer": "not",
+          "why": "$x$ could be 6 with $y = 8$, or 4 with $y = 12$."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-14",
+          "text": "How many of 40 guests are children? Fact: The ratio of adults to children is more than 3 to 1.",
+          "answer": "not",
+          "why": "Any count of children from 1 to 9 would do."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-07",
+          "text": "Is integer $n$ divisible by 6? Fact: $n$ is divisible by 12.",
+          "answer": "enough",
+          "why": "Every multiple of 12 is a multiple of 6."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-17",
+          "text": "Is $n$ odd? Fact: $3n$ is an integer.",
+          "answer": "not",
+          "why": "$n$ could be 1, or 2, or one third."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-10",
+          "text": "Is $p$ equal to 10? Fact: $p$ is a prime number.",
+          "answer": "enough",
+          "why": "10 is not prime, so the answer is always no."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-05",
+          "text": "How many hours does the trip take at a steady speed? Fact: At that speed, one third of the trip takes 2 hours.",
+          "answer": "enough",
+          "why": "The whole trip takes three times as long, 6 hours. No distance is needed."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-15",
+          "text": "Is integer $n$ divisible by 12? Fact: $n$ is divisible by 3 and by 6.",
+          "answer": "not",
+          "why": "12 says yes, but 6 and 18 say no."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-12",
+          "text": "Is $x > y$? Fact: $x^2 > y^2$.",
+          "answer": "not",
+          "why": "3 and 2 say yes, but $-3$ and 2 say no."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-21",
+          "text": "Someone buys pens at \\$3 and pads at \\$8, and at least one of each. How many pens? Fact: The total is \\$25.",
+          "answer": "enough",
+          "why": "Only 3 pens and 2 pads make \\$25, since you cannot buy part of a pen."
+        },
+        {
+          "id": "gmat-spot-di-data-sufficiency-22",
+          "text": "What is the mean of all the scores in two classes? Fact: One class has a mean of 70 and the other has a mean of 80.",
+          "answer": "not",
+          "why": "It depends on how many students each class has."
+        }
+      ]
+    },
+    {
+      "scope": "di.two_part",
+      "ask": "How do you get from the facts to the two answers?",
+      "options": [
+        {
+          "id": "solve",
+          "name": "Write two equations and solve them together"
+        },
+        {
+          "id": "chain",
+          "name": "Find one answer, then use it for the other"
+        },
+        {
+          "id": "ends",
+          "name": "Push the case to each limit"
+        },
+        {
+          "id": "roles",
+          "name": "Give each answer its own job in the argument"
+        },
+        {
+          "id": "place",
+          "name": "Place the tightest rule first, then fit the rest"
+        }
+      ],
+      "items": [
+        {
+          "id": "gmat-spot-di-two-part-02",
+          "text": "Two numbers add to 50 and differ by 14. Pick the smaller and the larger.",
+          "answer": "solve",
+          "why": "Neither fact alone gives a number."
+        },
+        {
+          "id": "gmat-spot-di-two-part-13",
+          "text": "Ada wants a bridge. Ben says that a ferry is cheaper. Pick a fact that helps Ada and a fact that helps Ben.",
+          "answer": "roles",
+          "why": "The two facts serve two sides."
+        },
+        {
+          "id": "gmat-spot-di-two-part-09",
+          "text": "Of 100 people, 70 like tea and 60 like coffee. Pick the least and the most who could like both.",
+          "answer": "ends",
+          "why": "Slide the two groups as far apart, and then as close together, as you can."
+        },
+        {
+          "id": "gmat-spot-di-two-part-10",
+          "text": "Five boxes weigh 40 kg in all, and each weighs from 5 to 12 kg. Pick the lightest and the heaviest total for two of them.",
+          "answer": "ends",
+          "why": "Push the two as low, and then as high, as the limits allow, and check that the other three can still make up the 40."
+        },
+        {
+          "id": "gmat-spot-di-two-part-16",
+          "text": "A scientist explains why frogs vanished from a lake. Pick the explanation, and the finding that supports it.",
+          "answer": "roles",
+          "why": "One is the claim and the other is its evidence."
+        },
+        {
+          "id": "gmat-spot-di-two-part-05",
+          "text": "A full tank holds 240 liters and drains at 6 liters a minute. Pick the minutes to empty it, and the minutes to empty it at half the speed.",
+          "answer": "chain",
+          "why": "The first time doubles to give the second."
+        },
+        {
+          "id": "gmat-spot-di-two-part-04",
+          "text": "A farm has 30 animals, all hens or goats, with 84 legs in all. Pick the number of hens and of goats.",
+          "answer": "solve",
+          "why": "One fact is about heads and the other about legs."
+        },
+        {
+          "id": "gmat-spot-di-two-part-03",
+          "text": "Three cups and two plates cost \\$31. One cup and four plates cost \\$37. Pick the price of a cup and of a plate.",
+          "answer": "solve",
+          "why": "Each order ties the two prices, so you need both at once."
+        },
+        {
+          "id": "gmat-spot-di-two-part-08",
+          "text": "A car uses 8 liters per 100 km. Pick the liters for a 350 km trip, and the cost of that fuel at \\$2 a liter.",
+          "answer": "chain",
+          "why": "The cost comes from the liters."
+        },
+        {
+          "id": "gmat-spot-di-two-part-15",
+          "text": "A firm will drop its paper bills to save money. Pick what it takes for granted and what could make the plan fail.",
+          "answer": "roles",
+          "why": "One is an assumption and the other is a risk."
+        },
+        {
+          "id": "gmat-spot-di-two-part-14",
+          "text": "A mayor says that the new park cut crime. Pick a fact that would back this up and one that would cast doubt on it.",
+          "answer": "roles",
+          "why": "One helps the claim and the other hurts it."
+        },
+        {
+          "id": "gmat-spot-di-two-part-11",
+          "text": "$x$ is from 2 to 5 and $y$ is from $-3$ to 4. Pick the smallest and the largest that $xy$ can be.",
+          "answer": "ends",
+          "why": "Try the top and the bottom of each range."
+        },
+        {
+          "id": "gmat-spot-di-two-part-12",
+          "text": "A team gets 3 points for a win, 1 for a draw and none for a loss. It has 20 points from 12 games. Pick the fewest and the most games it can have lost.",
+          "answer": "ends",
+          "why": "Swap wins for draws as far as the rules let you, both ways."
+        },
+        {
+          "id": "gmat-spot-di-two-part-01",
+          "text": "Adult tickets cost \\$12 and child tickets cost \\$7. A family pays \\$57 for 6 tickets. Pick the number of each.",
+          "answer": "solve",
+          "why": "One fact is about the count and the other about the money."
+        },
+        {
+          "id": "gmat-spot-di-two-part-07",
+          "text": "Each term is twice the one before plus 1, starting from 5. Pick the second term and the third.",
+          "answer": "chain",
+          "why": "You need the second before you can get the third."
+        },
+        {
+          "id": "gmat-spot-di-two-part-06",
+          "text": "A price rises 10 percent in May, and again by 10 percent in June, from \\$200. Pick the price in May and in June.",
+          "answer": "chain",
+          "why": "May's price is the base for June's."
+        },
+        {
+          "id": "gmat-spot-di-two-part-17",
+          "text": "Five talks fill five slots. Ana speaks right before Bo, and Cy speaks third. Pick who could speak first and who could speak last.",
+          "answer": "place",
+          "why": "Fix Cy in the third slot, then see where the pair can go."
+        },
+        {
+          "id": "gmat-spot-di-two-part-18",
+          "text": "Three of six people go on a trip. If Dee goes, Eli goes. This time Dee and Fay both go. Pick someone else who must go and someone who cannot go.",
+          "answer": "place",
+          "why": "Dee brings Eli, and with Fay the three places are full."
+        },
+        {
+          "id": "gmat-spot-di-two-part-19",
+          "text": "Four guests sit in a row. Max will not sit at an end, and Lea sits next to Max. Pick who could sit first and who could sit second.",
+          "answer": "place",
+          "why": "Max has only two seats to choose from, so start with Max."
+        },
+        {
+          "id": "gmat-spot-di-two-part-20",
+          "text": "Six books stand in a row. The atlas is first, and the two novels are side by side. Pick a place where a novel can stand and a place where no novel can.",
+          "answer": "place",
+          "why": "Put the atlas down first, then slide the pair of novels along."
+        }
+      ]
+    },
+    {
+      "scope": "di.msr",
+      "ask": "Three tabs. Rules: when a customer can get money back. Orders: a table of who bought what, when and for how much. Email: what the manager thinks of the rules and wants to change next month. Which do you need?",
+      "options": [
+        {
+          "id": "rules",
+          "name": "Rules only"
+        },
+        {
+          "id": "orders",
+          "name": "Orders only"
+        },
+        {
+          "id": "email",
+          "name": "Email only"
+        },
+        {
+          "id": "both",
+          "name": "Rules and orders"
+        }
+      ],
+      "items": [
+        {
+          "id": "gmat-spot-di-msr-11",
+          "text": "How soon would the manager like the new terms to begin?",
+          "answer": "email",
+          "why": "It asks what the manager wants, not what is allowed now."
+        },
+        {
+          "id": "gmat-spot-di-msr-07",
+          "text": "How many lamps were sold in the first week of May?",
+          "answer": "orders",
+          "why": "Count the lamps with those dates."
+        },
+        {
+          "id": "gmat-spot-di-msr-09",
+          "text": "Does the manager think that the time limit is too long?",
+          "answer": "email",
+          "why": "It asks for the manager's opinion."
+        },
+        {
+          "id": "gmat-spot-di-msr-13",
+          "text": "Mr. Diaz sent his lamp back on May 30. Was he in time?",
+          "answer": "both",
+          "why": "You need the day he bought it and the limit on days."
+        },
+        {
+          "id": "gmat-spot-di-msr-14",
+          "text": "How many of April's purchases were too cheap to be sent back?",
+          "answer": "both",
+          "why": "You need the amounts and the lowest amount allowed."
+        },
+        {
+          "id": "gmat-spot-di-msr-16",
+          "text": "Which customers can still get their money back today?",
+          "answer": "both",
+          "why": "Test each one's date against the limit."
+        },
+        {
+          "id": "gmat-spot-di-msr-06",
+          "text": "What was the median price of the items sold?",
+          "answer": "orders",
+          "why": "Sort the amounts and take the middle one."
+        },
+        {
+          "id": "gmat-spot-di-msr-03",
+          "text": "Who pays for the postage when an item is sent back?",
+          "answer": "rules",
+          "why": "It is a matter of policy, not of one purchase."
+        },
+        {
+          "id": "gmat-spot-di-msr-08",
+          "text": "What share of all the money taken came from chairs?",
+          "answer": "orders",
+          "why": "Add the amounts for chairs and divide by the total."
+        },
+        {
+          "id": "gmat-spot-di-msr-01",
+          "text": "How many days does a customer have to send something back?",
+          "answer": "rules",
+          "why": "That holds for every customer, so no single purchase matters."
+        },
+        {
+          "id": "gmat-spot-di-msr-04",
+          "text": "Is a receipt needed to get money back?",
+          "answer": "rules",
+          "why": "It asks what the shop requires of everyone."
+        },
+        {
+          "id": "gmat-spot-di-msr-15",
+          "text": "If Ms. Wu returns everything she bought, how much will she get?",
+          "answer": "both",
+          "why": "You need what she paid and how much of it is given back."
+        },
+        {
+          "id": "gmat-spot-di-msr-12",
+          "text": "What does the manager expect customers to do once the new terms begin?",
+          "answer": "email",
+          "why": "It asks what the manager thinks will happen."
+        },
+        {
+          "id": "gmat-spot-di-msr-10",
+          "text": "What reason does the manager give for ending free postage?",
+          "answer": "email",
+          "why": "Reasons for a change are in the message that proposes it."
+        },
+        {
+          "id": "gmat-spot-di-msr-05",
+          "text": "Which customer spent the most in March?",
+          "answer": "orders",
+          "why": "You need names, dates and amounts, and nothing about returns."
+        },
+        {
+          "id": "gmat-spot-di-msr-02",
+          "text": "Can a customer ever get money back for an item that has been opened?",
+          "answer": "rules",
+          "why": "\"Ever\" asks what is allowed in general."
+        }
+      ]
+    },
+    {
+      "scope": "di.table_analysis",
+      "ask": "A table lists 30 hotels. For each it gives the city, the year it opened, the number of rooms, the number of staff, the price of a night and the guest rating. You can sort by any one column. How do you check the statement?",
+      "options": [
+        {
+          "id": "ends",
+          "name": "Sort one column and read an end"
+        },
+        {
+          "id": "middle",
+          "name": "Sort one column and find the middle"
+        },
+        {
+          "id": "group",
+          "name": "Sort to bring a group together, then check only that group"
+        },
+        {
+          "id": "compute",
+          "name": "Work out a new figure from two columns"
+        },
+        {
+          "id": "cannot",
+          "name": "The table cannot tell you"
+        }
+      ],
+      "items": [
+        {
+          "id": "gmat-spot-di-table-analysis-15",
+          "text": "The Belmont raised its price last year.",
+          "answer": "cannot",
+          "why": "The table gives one price for each hotel and no earlier one."
+        },
+        {
+          "id": "gmat-spot-di-table-analysis-06",
+          "text": "The median number of staff is less than 40.",
+          "answer": "middle",
+          "why": "Sort by staff, and take the mean of the two in the middle."
+        },
+        {
+          "id": "gmat-spot-di-table-analysis-10",
+          "text": "The hotel with the most staff for each room is in Vienna.",
+          "answer": "compute",
+          "why": "Divide staff by rooms. No single column shows it."
+        },
+        {
+          "id": "gmat-spot-di-table-analysis-09",
+          "text": "No hotel in Lisbon has a rating below 3.",
+          "answer": "group",
+          "why": "Sort by city. One low rating in Lisbon makes it false."
+        },
+        {
+          "id": "gmat-spot-di-table-analysis-07",
+          "text": "Every hotel in Rome charges more than \\$120.",
+          "answer": "group",
+          "why": "Sort by city, then read the prices for Rome only."
+        },
+        {
+          "id": "gmat-spot-di-table-analysis-11",
+          "text": "If every room were taken for a night, the Astor would take in more money than the Belmont.",
+          "answer": "compute",
+          "why": "Multiply rooms by price for each of the two."
+        },
+        {
+          "id": "gmat-spot-di-table-analysis-05",
+          "text": "At least half of the hotels have 80 rooms or more.",
+          "answer": "middle",
+          "why": "Sort by rooms and look halfway down: the 15th from the top must have 80 or more."
+        },
+        {
+          "id": "gmat-spot-di-table-analysis-03",
+          "text": "The oldest hotel has more than 200 rooms.",
+          "answer": "ends",
+          "why": "Sort by year, and read the rooms in the earliest row."
+        },
+        {
+          "id": "gmat-spot-di-table-analysis-14",
+          "text": "The Astor had more guests last year than any other hotel.",
+          "answer": "cannot",
+          "why": "Rooms are listed, but not how many were taken."
+        },
+        {
+          "id": "gmat-spot-di-table-analysis-08",
+          "text": "More than half of the hotels in Oslo opened after 2010.",
+          "answer": "group",
+          "why": "Sort by city, then count years among the hotels in Oslo."
+        },
+        {
+          "id": "gmat-spot-di-table-analysis-01",
+          "text": "The hotel with the lowest price opened before 1990.",
+          "answer": "ends",
+          "why": "Sort by price, and read the year in the row with the lowest one."
+        },
+        {
+          "id": "gmat-spot-di-table-analysis-12",
+          "text": "The Carlton has fewer than one member of staff for every two rooms.",
+          "answer": "compute",
+          "why": "Compare its staff with half of its rooms."
+        },
+        {
+          "id": "gmat-spot-di-table-analysis-04",
+          "text": "The median price of a night is over \\$150.",
+          "answer": "middle",
+          "why": "Sort by price. With 30 hotels, take the mean of the 15th and 16th."
+        },
+        {
+          "id": "gmat-spot-di-table-analysis-02",
+          "text": "The five hotels with the most rooms all have a rating above 4.",
+          "answer": "ends",
+          "why": "Sort by rooms, then read the ratings of the five largest."
+        },
+        {
+          "id": "gmat-spot-di-table-analysis-13",
+          "text": "Hotels that opened after 2015 are cheaper because they are outside the center.",
+          "answer": "cannot",
+          "why": "There is no column for where in the city a hotel stands, and no reasons are given."
+        }
+      ]
+    },
+    {
+      "scope": "di.graphics",
+      "ask": "What kind of sum answers the question?",
+      "options": [
+        {
+          "id": "change",
+          "name": "Percent change"
+        },
+        {
+          "id": "share",
+          "name": "Share of a total"
+        },
+        {
+          "id": "points",
+          "name": "Difference in percentage points"
+        },
+        {
+          "id": "plain",
+          "name": "Plain difference"
+        }
+      ],
+      "items": [
+        {
+          "id": "gmat-spot-di-table-graph-05",
+          "text": "The city sold 30 buses, 50 trams and 20 vans. What percent of the vehicles sold were trams?",
+          "answer": "share",
+          "why": "Divide 50 by all 100."
+        },
+        {
+          "id": "gmat-spot-di-table-graph-14",
+          "text": "On a graph of the day's heat, the line is at 38° at its highest and at 21° at its lowest. What is the range?",
+          "answer": "plain",
+          "why": "Subtract the least from the greatest: 17°."
+        },
+        {
+          "id": "gmat-spot-di-table-graph-11",
+          "text": "Unemployment was 9 percent in 2010 and 5 percent in 2019. How far down did the line on its graph move?",
+          "answer": "points",
+          "why": "Subtract the two rates: 4 points."
+        },
+        {
+          "id": "gmat-spot-di-table-graph-16",
+          "text": "A bar graph shows hills of 1,200 and 950 meters. How much taller is the first hill?",
+          "answer": "plain",
+          "why": "Subtract the heights: 250 meters."
+        },
+        {
+          "id": "gmat-spot-di-table-graph-08",
+          "text": "A budget has \\$3 million for roads out of \\$20 million in all. What percent goes to roads?",
+          "answer": "share",
+          "why": "Divide the part, 3, by the whole, 20."
+        },
+        {
+          "id": "gmat-spot-di-table-graph-06",
+          "text": "Four regions had sales of 12, 18, 30 and 40. The region with the most sales made up what percent of them all?",
+          "answer": "share",
+          "why": "Divide 40 by the sum of all four."
+        },
+        {
+          "id": "gmat-spot-di-table-graph-09",
+          "text": "A party's support went from 30 percent to 36 percent. Its line on the graph rose by how much?",
+          "answer": "points",
+          "why": "Both figures are percents already, so subtract: 6 points."
+        },
+        {
+          "id": "gmat-spot-di-table-graph-12",
+          "text": "Reservoir North is 80 percent full and South is 55 percent full. How big is the gap between the two?",
+          "answer": "points",
+          "why": "Subtract the two percents: 25 points."
+        },
+        {
+          "id": "gmat-spot-di-table-graph-10",
+          "text": "72 percent of men and 65 percent of women voted. How big is the gap between the two rates?",
+          "answer": "points",
+          "why": "Subtract the two rates: 7 points."
+        },
+        {
+          "id": "gmat-spot-di-table-graph-04",
+          "text": "Which of two shops grew faster in percent: one from 10 to 15 staff, or one from 40 to 50?",
+          "answer": "change",
+          "why": "Divide each rise by where that shop began."
+        },
+        {
+          "id": "gmat-spot-di-table-graph-15",
+          "text": "Two lines on a graph stand at 55 and 80 thousand riders in 2022. How wide is the gap in riders?",
+          "answer": "plain",
+          "why": "Subtract the two counts: 25 thousand."
+        },
+        {
+          "id": "gmat-spot-di-table-graph-02",
+          "text": "The bar for May is 60 and the bar for June is 45. By what percent did sales drop?",
+          "answer": "change",
+          "why": "Divide the fall of 15 by May's 60."
+        },
+        {
+          "id": "gmat-spot-di-table-graph-01",
+          "text": "Rent was \\$800 in 2020 and \\$1,000 in 2024. What was the percent growth over the four years?",
+          "answer": "change",
+          "why": "Divide the rise of 200 by the old rent, 800."
+        },
+        {
+          "id": "gmat-spot-di-table-graph-13",
+          "text": "The shop sold 340 books in May and 410 in June. How many more did it sell in June?",
+          "answer": "plain",
+          "why": "Subtract one count from the other: 70 books."
+        },
+        {
+          "id": "gmat-spot-di-table-graph-03",
+          "text": "A river's fish count went from 200 to 500. The new count is what percent greater than the old?",
+          "answer": "change",
+          "why": "Divide the rise of 300 by the old count, 200."
+        },
+        {
+          "id": "gmat-spot-di-table-graph-07",
+          "text": "Of 250 people asked, 90 chose the train. What percent is that?",
+          "answer": "share",
+          "why": "Divide 90 by everyone asked."
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "scope": "quant.arithmetic_number",
+      "idea": "A number can be written in many ways, and one of them shows what the question is about. For factors, squares and cubes, use primes. For big powers, take out a common power. For digits, use $10a + b$. For remainders, use a multiple plus what is left over.",
+      "steps": [
+        "Name the property",
+        "Rewrite the number to show it",
+        "Work it out"
+      ],
+      "alone": [
+        "gmat-shift-the-decimal-6f280fe9",
+        "gmat-two-remainders-41e7eb29",
+        "gmat-consecutive-sum-27c9fdd4",
+        "gmat-odd-divisors-db463c0f",
+        "gmat-power-in-factorial-5cf683cf"
+      ],
+      "worked": {
+        "question": "gmat-make-a-square-8c34db09",
+        "steps": [
+          "The question is about a cube. In a cube, every prime factor comes in threes, so each exponent is a multiple of 3.",
+          "So write 252 in primes: $252 = 4 \\times 63 = 2^2 \\times 3^2 \\times 7^1$.",
+          "$n$ has to bring each exponent up to 3 and add nothing else. That takes one more 2, one more 3 and two more 7s: $n = 2 \\times 3 \\times 7^2 = 294$. Check: $252 \\times 294 = 2^3 \\times 3^3 \\times 7^3 = 42^3$."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gmat-factor-the-powers-f516225b",
+          "steps": [
+            {
+              "ask": "What do all four terms share?",
+              "options": [
+                "A factor of $2^{12}$",
+                "A factor of $2^{10}$",
+                "A factor of $2^{13}$"
+              ],
+              "answer": 1,
+              "say": "$2^{10}$ is the lowest power there, so it divides every term."
+            },
+            {
+              "ask": "Take $2^{10}$ out of the top and the bottom, and cancel it. What is left?",
+              "options": [
+                "$\\frac{2^3 + 1}{2^2 - 1}$",
+                "$\\frac{2^3}{2^2}$",
+                "$\\frac{2^3 + 0}{2^2 - 0}$"
+              ],
+              "answer": 0,
+              "say": "$2^{10} \\div 2^{10}$ is 1, not 0. Each second term leaves a 1."
+            },
+            {
+              "ask": "What does that equal?",
+              "options": [
+                "2",
+                "$\\frac{7}{3}$",
+                "3"
+              ],
+              "answer": 2,
+              "say": "$\\frac{8 + 1}{4 - 1} = \\frac{9}{3} = 3$."
+            }
+          ]
+        },
+        {
+          "question": "gmat-digits-reversed-fd268a2e",
+          "steps": [
+            {
+              "ask": "What is the question about?",
+              "options": [
+                "The digits of a number, and what each is worth",
+                "The factors of a number",
+                "The remainder after dividing by 9"
+              ],
+              "answer": 0,
+              "say": "The digits are added and then change places. What matters is that a digit is worth ten times as much in the tens place."
+            },
+            {
+              "ask": "Call the tens digit $t$ and the units digit $u$. The new number is 27 less than the original. Which equation says that?",
+              "options": [
+                "$tu - ut = 27$",
+                "$(10u + t) - (10t + u) = 27$",
+                "$(10t + u) - (10u + t) = 27$"
+              ],
+              "answer": 2,
+              "say": "The original is $10t + u$, and it is the larger one. $tu$ would mean $t$ times $u$."
+            },
+            {
+              "ask": "That gives $9t - 9u = 27$, so $t - u = 3$. The digits add to 9. What is the original number?",
+              "options": [
+                "36",
+                "63",
+                "54"
+              ],
+              "answer": 1,
+              "say": "$t + u = 9$ and $t - u = 3$ give $t = 6$ and $u = 3$. 36 is the new number, not the original."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "quant.algebra",
+      "idea": "Most of these questions hide a simple equation inside something: bars, a root, a fraction or a function. Rewrite it as an equation that you know how to solve. Then solve it, and check what the question asked for.",
+      "steps": [
+        "Rewrite it in a form you know",
+        "Solve it",
+        "Answer what was asked"
+      ],
+      "alone": [
+        "gmat-quadratic-in-disguise-43695c29",
+        "gmat-two-prices-f4ba17f9",
+        "gmat-integers-between-zeros-33832d05",
+        "gmat-the-other-root-44cadd39",
+        "gmat-one-root-a-multiple-335d82e9"
+      ],
+      "worked": {
+        "question": "gmat-absolute-value-solutions-3f70f499",
+        "steps": [
+          "The bars hide two simple equations. What is inside them is 20 away from 0, so it can be 20 or $-20$: $5x - 50 = 20$ or $5x - 50 = -20$.",
+          "First case: $5x = 70$, so $x = 14$. Second case: $5x = 30$, so $x = 6$.",
+          "The question asks for the product of all the values: $14 \\times 6 = 84$. 14 is among the choices for those who stop at the first case."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gmat-function-twice-f34293df",
+          "steps": [
+            {
+              "ask": "The outside $f$ says that 4 times something, plus 9, is 77. What is that something, $f(k)$?",
+              "options": [
+                "17",
+                "77",
+                "21.5"
+              ],
+              "answer": 0,
+              "say": "$4f(k) + 9 = 77$, so $4f(k) = 68$ and $f(k) = 17$."
+            },
+            {
+              "ask": "Now $f(k) = 17$. Which equation does that give?",
+              "options": [
+                "$17k + 9 = 4$",
+                "$4 \\times 17 + 9 = k$",
+                "$4k + 9 = 17$"
+              ],
+              "answer": 2,
+              "say": "Use the rule once more, with $k$ in place of $x$."
+            },
+            {
+              "ask": "What is $k$?",
+              "options": [
+                "6.5",
+                "2",
+                "8"
+              ],
+              "answer": 1,
+              "say": "$4k = 8$, so $k = 2$. Check: $f(2) = 17$ and $f(17) = 77$."
+            }
+          ]
+        },
+        {
+          "question": "gmat-square-root-equation-551c9d29",
+          "steps": [
+            {
+              "ask": "How do you take off the root?",
+              "options": [
+                "Square both sides: $x + 54 = (x - 2)^2$",
+                "Square each term: $x + 54 = x^2 - 4$",
+                "Drop the root sign: $x + 54 = x - 2$"
+              ],
+              "answer": 0,
+              "say": "Square the whole right side. $(x - 2)^2$ is $x^2 - 4x + 4$, not $x^2 - 4$."
+            },
+            {
+              "ask": "Move everything to one side. What do you get?",
+              "options": [
+                "$x^2 - 3x - 50 = 0$",
+                "$x^2 - 5x - 50 = 0$",
+                "$x^2 - 5x + 58 = 0$"
+              ],
+              "answer": 1,
+              "say": "$x^2 - 4x + 4 - x - 54 = x^2 - 5x - 50$. It factors as $(x - 10)(x + 5)$."
+            },
+            {
+              "ask": "The squared equation gives 10 and $-5$. Which one works in the equation you started with?",
+              "options": [
+                "Both",
+                "Only $-5$",
+                "Only 10"
+              ],
+              "answer": 2,
+              "say": "With 10: $\\sqrt{64} = 8$, and $10 - 2 = 8$. With $-5$: $\\sqrt{49} = 7$, but $-5 - 2 = -7$. Squaring let in a false solution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "quant.word_rates",
+      "idea": "Turn the story into one line of math. Name the unknown, find what adds up, and write that as an equation. Add amounts, such as kilograms of fat, miles and hours, or parts of a job. Do not add percents of different amounts, and do not average two speeds.",
+      "steps": [
+        "Name the unknown",
+        "Find what adds up",
+        "Write the equation",
+        "Solve it"
+      ],
+      "alone": [
+        "gmat-ratio-after-change-c0cbd6ec",
+        "gmat-markup-for-a-target-0a491daf",
+        "gmat-helper-joins-50d42cee",
+        "gmat-linked-ratios-dbbda7b6",
+        "gmat-slower-by-hours-9b517d77"
+      ],
+      "worked": {
+        "question": "gmat-break-even-6ba5180f",
+        "steps": [
+          "The question wants the number of T-shirts sold. Call it $n$.",
+          "Costs add up: \\$2,100 once, plus \\$19 for each shirt. The money that comes in is \\$26 for each shirt.",
+          "To cover the costs exactly, the money in equals the costs: $26n = 2100 + 19n$.",
+          "Take $19n$ from both sides: $7n = 2100$, so $n = 300$. In other words, each shirt leaves \\$7 toward the \\$2,100."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gmat-there-and-back-da620fc0",
+          "steps": [
+            {
+              "ask": "What does the question want?",
+              "options": [
+                "The distance to the lake",
+                "The time she spent driving home",
+                "The average speed for the whole trip"
+              ],
+              "answer": 2,
+              "say": "The distance is not given and is not asked for. Any distance leads to the same answer, so you may pick one."
+            },
+            {
+              "ask": "What adds up over the two legs?",
+              "options": [
+                "The miles and the hours",
+                "The two average speeds",
+                "Only the hours, not the miles"
+              ],
+              "answer": 0,
+              "say": "Average speed is all the miles over all the hours. You cannot just average the two speeds, because she spent more time at one than at the other."
+            },
+            {
+              "ask": "Say that the lake is 78 miles away. Which line gives the average speed?",
+              "options": [
+                "$\\frac{26 + 78}{2}$",
+                "$\\frac{78 + 78}{3 + 1}$",
+                "$\\frac{78}{3 + 1}$"
+              ],
+              "answer": 1,
+              "say": "78 miles at 26 takes 3 hours, and at 78 it takes 1 hour. She drove the 78 miles twice."
+            },
+            {
+              "ask": "What is the average speed?",
+              "options": [
+                "39",
+                "52",
+                "19.5"
+              ],
+              "answer": 0,
+              "say": "$156 \\div 4 = 39$. It is below 52 because she spent more time at the slower speed."
+            }
+          ]
+        },
+        {
+          "question": "gmat-blend-two-2fd4c74b",
+          "steps": [
+            {
+              "ask": "Let $c$ be the unknown. What is it?",
+              "options": [
+                "The kilograms of the whole mixture",
+                "The kilograms of cream",
+                "The kilograms of milk"
+              ],
+              "answer": 1,
+              "say": "The milk is given as 10 kilograms. The question asks for the cream."
+            },
+            {
+              "ask": "What adds up when milk and cream are mixed?",
+              "options": [
+                "The percents: $25 + 40$",
+                "Nothing",
+                "The kilograms of fat"
+              ],
+              "answer": 2,
+              "say": "The fat from the milk and the fat from the cream are all in the mixture."
+            },
+            {
+              "ask": "Which equation says that?",
+              "options": [
+                "$0.25 \\times 10 + 0.40c = 0.37(10 + c)$",
+                "$0.25 \\times 10 + 0.40c = 0.37c$",
+                "$0.25 + 0.40 = 0.37(10 + c)$"
+              ],
+              "answer": 0,
+              "say": "The mixture weighs $10 + c$ kilograms, and 37 percent of all of it is fat."
+            },
+            {
+              "ask": "What is $c$?",
+              "options": [
+                "50",
+                "4",
+                "40"
+              ],
+              "answer": 2,
+              "say": "$2.5 + 0.40c = 3.7 + 0.37c$, so $0.03c = 1.2$ and $c = 40$. 50 is the weight of the whole mixture."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "quant.counting_prob",
+      "idea": "Before you multiply anything, say what counts as a result. Then look for the easy way in: the place with the strictest rule, one group at a time, or the opposite of what is asked.",
+      "steps": [
+        "Say what counts",
+        "Find the easy way in",
+        "Count it"
+      ],
+      "alone": [
+        "gmat-not-side-by-side-e24c432f",
+        "gmat-same-color-f3b5bde3",
+        "gmat-at-least-two-862a5bf4",
+        "gmat-ps3-committee-not",
+        "gmat-ps3-prob-mult-six"
+      ],
+      "worked": {
+        "question": "gmat-codes-2b3e629b",
+        "steps": [
+          "You are counting four-digit numbers with no digit used twice. They must be odd, so the last digit must be odd.",
+          "The last place has the strictest rule, so fill it first. The odd digits in the list are 1, 3, 5, 7 and 9: 5 choices.",
+          "6 digits are left for the first place, then 5 for the next and 4 for the one after. $5 \\times 6 \\times 5 \\times 4 = 600$."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gmat-at-least-one-691f659e",
+          "steps": [
+            {
+              "ask": "Which results count?",
+              "options": [
+                "Just one of the three solves it",
+                "One, two or all three solve it",
+                "All three solve it"
+              ],
+              "answer": 1,
+              "say": "\"At least one\" means one or more."
+            },
+            {
+              "ask": "What is the easy way in?",
+              "options": [
+                "Find the chance that nobody solves it",
+                "Add the three chances together",
+                "Multiply the three chances together"
+              ],
+              "answer": 0,
+              "say": "Nobody is the only result left out. Adding counts some results more than once, and here it would even pass 1. Multiplying gives the chance that all three solve it."
+            },
+            {
+              "ask": "Nobody solves it with a chance of $\\frac{3}{4} \\times \\frac{1}{2} \\times \\frac{3}{5} = \\frac{9}{40}$. What is the answer?",
+              "options": [
+                "$\\frac{9}{40}$",
+                "$\\frac{1}{20}$",
+                "$\\frac{31}{40}$"
+              ],
+              "answer": 2,
+              "say": "$1 - \\frac{9}{40} = \\frac{31}{40}$. $\\frac{1}{20}$ is the chance that all three solve it."
+            }
+          ]
+        },
+        {
+          "question": "gmat-pick-two-sets-f319e294",
+          "steps": [
+            {
+              "ask": "How many equally likely pairs are there, and which ones count?",
+              "options": [
+                "7 pairs. Those with a sum over 13 count",
+                "12 pairs. Those with a sum over 13 count",
+                "12 pairs. Those with a sum of 13 or more count"
+              ],
+              "answer": 1,
+              "say": "3 numbers times 4 numbers makes 12 pairs. \"Greater than 13\" leaves out 13 itself."
+            },
+            {
+              "ask": "What is an easy way to find them all?",
+              "options": [
+                "Take each number in $A$ in turn",
+                "Add up all the numbers",
+                "Look only at the largest number in each set"
+              ],
+              "answer": 0,
+              "say": "Fix one number from $A$, then see which numbers in $B$ bring the sum over 13."
+            },
+            {
+              "ask": "3 works with 12. 4 works with 12. 10 works with 5, 7 and 12. What is the probability?",
+              "options": [
+                "$\\frac{5}{7}$",
+                "$\\frac{1}{2}$",
+                "$\\frac{5}{12}$"
+              ],
+              "answer": 2,
+              "say": "$1 + 1 + 3 = 5$ pairs out of 12. 10 and 3 make exactly 13, which does not count. With it you would get $\\frac{6}{12}$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "verbal.cr_assumption",
+      "idea": "Each of these arguments has a gap between its evidence and its conclusion. Name the gap yourself before you read the choices. The right one fills it, opens it wider, describes it or asks about it, depending on the question.",
+      "steps": [
+        "Find the conclusion",
+        "Find the evidence",
+        "Name the gap",
+        "Pick what hits the gap"
+      ],
+      "worked": {
+        "question": "gmat-cr-harbor-painting",
+        "steps": [
+          "The conclusion is the sentence with \"therefore\": the painting cannot be the work of Vos.",
+          "The evidence is that the blue of the sky contains a pigment first made in 1704, and Vos died in 1661.",
+          "The argument takes it that the blue has been there since the picture was first painted. If someone added the blue later, the date of the pigment says nothing about who painted the picture.",
+          "Look for a way that new paint could have got onto an old picture. \"The upper part of the painting was restored in 1720\" gives one: the sky is at the top, so the restorer may have added the blue, and 1720 is after 1704. The choice about a pupil of Vos gives another possible painter. That helps the argument, if it does anything."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gmat-cr-dialect-poems",
+          "steps": [
+            {
+              "ask": "What is the conclusion?",
+              "options": [
+                "Professor Osei has studied the dialect for nine years",
+                "Professor Osei will be able to follow tonight's poems",
+                "No one who has studied for less than five years can follow the poetry"
+              ],
+              "answer": 1,
+              "say": "\"So\" comes just before it. The other two are the evidence."
+            },
+            {
+              "ask": "What does the first sentence really say?",
+              "options": [
+                "Five years of study are needed",
+                "Five years of study are enough",
+                "Nobody can follow the poetry"
+              ],
+              "answer": 0,
+              "say": "It rules out people with less than five years. It promises nothing to people with more."
+            },
+            {
+              "ask": "What could be true even though she has studied for nine years?",
+              "options": [
+                "The rule does not apply to professors",
+                "She has studied for less than five years",
+                "She still cannot follow the poems"
+              ],
+              "answer": 2,
+              "say": "The rule lets her through one gate. It does not say that this is the only one."
+            },
+            {
+              "ask": "Which criticism says that?",
+              "options": [
+                "It draws a general rule from the case of a single person",
+                "It assumes that what is true of one poem in the dialect must be true of every poem in the dialect",
+                "It treats something needed for a result as if it were enough to bring the result about"
+              ],
+              "answer": 2,
+              "say": "The argument goes from a rule to one person, not the other way round. And it does not go from one poem to all the others."
+            }
+          ]
+        },
+        {
+          "question": "gmat-cr-wolf-howls",
+          "steps": [
+            {
+              "ask": "What is the conclusion?",
+              "options": [
+                "The number of wolves has fallen",
+                "The recorders picked up fewer howls",
+                "Rangers judge the number by howls"
+              ],
+              "answer": 0,
+              "say": "\"Must therefore\" marks it."
+            },
+            {
+              "ask": "What is the evidence?",
+              "options": [
+                "Rangers saw fewer wolves this winter",
+                "There are now fewer recorders",
+                "The recorders picked up a third fewer howls"
+              ],
+              "answer": 2,
+              "say": "The rangers counted howls, not wolves, and 12 recorders were used."
+            },
+            {
+              "ask": "What is the gap?",
+              "options": [
+                "The recorders may cost too much",
+                "Fewer howls need not mean fewer wolves",
+                "The wolves may have moved in summer"
+              ],
+              "answer": 1,
+              "say": "The argument goes from howls to wolves. The pack could be the same size and still make fewer howls."
+            },
+            {
+              "ask": "Which choice does the argument need?",
+              "options": [
+                "Each howl that the recorders picked up in the two winters came from a different wolf on the range",
+                "The wolves did not howl much less often, on average, this winter",
+                "The recorders picked up every howl in both winters"
+              ],
+              "answer": 1,
+              "say": "Say the opposite: they howled much less often. Then fewer howls would not mean fewer wolves. The other two ask for far more than the argument needs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "verbal.cr_inference",
+      "idea": "These questions give you statements and ask you to do something with them: say what must follow, explain a puzzle, or say what part each statement plays. Say the job first, because a good answer to a different job is a common wrong choice.",
+      "steps": [
+        "Say what the job is",
+        "Sort out the facts",
+        "Say what you are looking for",
+        "Test the choices"
+      ],
+      "worked": {
+        "question": "gmat-cr-short-meetings",
+        "steps": [
+          "You are asked for the roles of the two bold parts: what each one does in the argument, not whether it is true.",
+          "The first bold part is what \"many companies believe\". \"But\" turns against it with a study of 60 companies. The second bold part has \"then\", which marks what the author draws from the study.",
+          "So you want: first, a belief that the author goes against. Second, the author's conclusion.",
+          "Test one half at a time. \"A common belief that the author disputes\" fits the first part, and only two choices say it. One of them calls the second part a finding, but the finding is the study, which is not in bold. The other says that the second is \"what the author concludes\". That is the answer."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gmat-cr-vacation-days",
+          "steps": [
+            {
+              "ask": "What is the job?",
+              "options": [
+                "Show that the company is wrong",
+                "Find what must be true",
+                "Explain how both facts can be true"
+              ],
+              "answer": 2,
+              "say": "\"Helps to explain the facts\" asks for a reason that lets both stand."
+            },
+            {
+              "ask": "Which two facts seem to clash?",
+              "options": [
+                "There is no limit now, yet on average staff take fewer days",
+                "Staff had 25 days, yet they wanted more",
+                "The rule changed two years ago, yet staff did not know"
+              ],
+              "answer": 0,
+              "say": "You would expect more days off with no limit."
+            },
+            {
+              "ask": "What are you looking for?",
+              "options": [
+                "Something that makes the new rule popular",
+                "A push in the old rule to take days off",
+                "Something that has stayed the same under both rules"
+              ],
+              "answer": 1,
+              "say": "A difference between the rules is the best place to look. Something that stayed the same is unlikely to explain a change."
+            },
+            {
+              "ask": "Which choice gives that?",
+              "options": [
+                "Employees have had to ask for permission under both rules",
+                "Under the old rule, days not used by the end of the year were lost",
+                "Most employees like the new rule better"
+              ],
+              "answer": 1,
+              "say": "That gave people a reason to use up their days in time. With no limit there is nothing to lose, so that push is gone."
+            }
+          ]
+        },
+        {
+          "question": "gmat-cr-wool-exports",
+          "steps": [
+            {
+              "ask": "What is the job?",
+              "options": [
+                "Find what must be true",
+                "Find what would weaken the argument",
+                "Find what is likely to happen next"
+              ],
+              "answer": 0,
+              "say": "\"Must also be true\" means that the facts force it."
+            },
+            {
+              "ask": "What are the facts?",
+              "options": [
+                "The share exported rose and the tons exported fell",
+                "The share and the tons both fell",
+                "The share exported fell and the tons exported rose"
+              ],
+              "answer": 2,
+              "say": "40 percent became 30 percent, yet more tons were sent out."
+            },
+            {
+              "ask": "Put the two facts together. What do they say?",
+              "options": [
+                "30 percent of the 2024 wool is more tons than 40 percent of the 2015 wool",
+                "30 percent of the 2024 wool is fewer tons than 40 percent of the 2015 wool",
+                "The price of wool fell between 2015 and 2024"
+              ],
+              "answer": 0,
+              "say": "Now ask what must be true for a smaller share to weigh more."
+            },
+            {
+              "ask": "Which choice says that?",
+              "options": [
+                "Tolva had more sheep in 2024 than it did in 2015",
+                "Tolva produced more wool in 2024 than it did in 2015",
+                "Most of the wool that Tolva added was exported"
+              ],
+              "answer": 1,
+              "say": "30 percent can beat 40 percent only if it is taken of a larger total. More sheep is one way to get more wool, but each sheep could have given more."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "verbal.rc",
+      "idea": "On the first read, note what each paragraph is there to do. Then, for each question, say what it wants, go back to the lines and put the answer in plain words before you match it to a choice. Wrong choices often use words from the passage.",
+      "steps": [
+        "Say what the question wants",
+        "Find the place in the text",
+        "Put it in your own words",
+        "Match the choices"
+      ],
+      "worked": {
+        "question": "gmat-rc-price-small",
+        "steps": [
+          "It wants the reason that the passage gives for one thing: most small shops had put up tickets by 1900. It is a detail, so the passage says it.",
+          "Look for 1900. It is in the last sentence, and the reason comes after the word \"because\".",
+          "The text says that customers \"had come to resent having to ask\". In plain words: they disliked asking for the price.",
+          "\"Customers no longer liked having to ask what things cost\" says the same. The choices about skill, newspapers and clerks borrow words from other parts of the passage. The passage even says that the owners could have gone on bargaining."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gmat-rc-zebra-purpose",
+          "steps": [
+            {
+              "ask": "What does \"in order to\" ask for?",
+              "options": [
+                "How often lions catch zebras",
+                "What this fact does in the passage",
+                "Whether the fact is true"
+              ],
+              "answer": 1,
+              "say": "You are asked why the author brings it up."
+            },
+            {
+              "ask": "Where is the best clue to that job?",
+              "options": [
+                "The sentence just before it",
+                "The part about flies landing on horses",
+                "The last sentence of the passage"
+              ],
+              "answer": 0,
+              "say": "That sentence says that each explanation \"has met with awkward facts\". \"For example\" then ties the lions to it."
+            },
+            {
+              "ask": "What does the fact do, in your own words?",
+              "options": [
+                "It shows how dangerous lions are",
+                "It explains how stripes first arose",
+                "It is awkward for the disguise idea"
+              ],
+              "answer": 2,
+              "say": "If stripes hid zebras well, lions would not catch more of them than you would expect. The author says so: it is \"not what a successful disguise would bring about\"."
+            },
+            {
+              "ask": "Which choice matches?",
+              "options": [
+                "Show that lions are a greater danger to zebras than flies are",
+                "Raise a doubt about one explanation of the stripes",
+                "Suggest that stripes make zebras easier for lions to see"
+              ],
+              "answer": 1,
+              "say": "The last choice goes further than the author does. The fact casts doubt on the disguise. It does not show that stripes help lions."
+            }
+          ]
+        },
+        {
+          "question": "gmat-rc-lake-main",
+          "steps": [
+            {
+              "ask": "What must the right answer cover?",
+              "options": [
+                "The most detailed paragraph",
+                "The last paragraph",
+                "The whole passage"
+              ],
+              "answer": 2,
+              "say": "\"Primary purpose\" is about all three paragraphs."
+            },
+            {
+              "ask": "What does each paragraph do?",
+              "options": [
+                "A problem, a lake that can solve it, then a failed try put right",
+                "The history of dating, the life of algae, then the cost of drilling",
+                "Corals, leaves, then tree rings"
+              ],
+              "answer": 0,
+              "say": "Say what each paragraph is for, not only what it mentions."
+            },
+            {
+              "ask": "Say the passage in one line.",
+              "options": [
+                "Corals and cave deposits are of no use for dating",
+                "A lake in Japan came to give a good check on dates",
+                "Mud and algae make layers every year"
+              ],
+              "answer": 1,
+              "say": "The passage ends with the lake as part of the standard. The layers are one step on the way."
+            },
+            {
+              "ask": "Which choice matches?",
+              "options": [
+                "Describe how the layers on the floor of a lake are formed",
+                "Trace the history of radiocarbon dating from its beginnings to the present day",
+                "Explain how one lake came to provide a reliable check on radiocarbon dates"
+              ],
+              "answer": 2,
+              "say": "The first is true of only a part. The second is far wider than the passage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "di.data_sufficiency",
+      "idea": "You are not asked for the answer. You are asked whether there is exactly one, and which facts it takes to settle it. Test each statement on its own first, and put them together only if both fail alone.",
+      "steps": [
+        "Say what would be enough",
+        "Test (1) alone",
+        "Test (2) alone",
+        "Choose the answer"
+      ],
+      "alone": [
+        "gmat-ds-coat-discount",
+        "gmat-ds-quotient",
+        "gmat-ds-difference-of-squares",
+        "gmat-ds-sum-of-two-38e2b78e",
+        "gmat-ds-percent-change-e3a3627e",
+        "gmat-ds-two-averages",
+        "gmat-ds-swap-digits",
+        "gmat-ds-ratio-hidden",
+        "gmat-ds-salt-mix",
+        "gmat-ds-sum-to-n"
+      ],
+      "worked": {
+        "question": "gmat-ds-choir-overlap",
+        "steps": [
+          "You need one number: how many of the 80 do both. Some members may do neither, so watch for that.",
+          "55 read music and 40 play. That makes 95, and there are only 80 people, so at least 15 do both. But it could be 15, or 40, or anything between. (1) is not enough.",
+          "Forget (1). Every player reads music, so those who do both are just the players. But (2) does not say how many players there are. It is not enough.",
+          "Both failed alone, so put them together. (2) says that the overlap is all the players, and (1) says that there are 40. That gives one number, so the two together are enough. The answer is C."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gmat-ds-plus-three",
+          "steps": [
+            {
+              "ask": "Each term is 3 more than the one before. What do you need to find the 20th term?",
+              "options": [
+                "The 1st term, and no other will do",
+                "Any one term, with its place in the list",
+                "At least two terms"
+              ],
+              "answer": 1,
+              "say": "You know the step, so from any one term you can walk to all the others."
+            },
+            {
+              "ask": "Is (1) alone enough? The 8th term is 25.",
+              "options": [
+                "No, you need the 1st term",
+                "No, you need the 9th term too",
+                "Yes"
+              ],
+              "answer": 2,
+              "say": "From the 8th to the 20th there are 12 steps of 3: $25 + 36 = 61$."
+            },
+            {
+              "ask": "Is (2) alone enough? The first 3 terms add up to 21.",
+              "options": [
+                "Yes",
+                "No, a sum does not give a term",
+                "Only with (1)"
+              ],
+              "answer": 0,
+              "say": "Call the first term $a$. Then $a + (a + 3) + (a + 6) = 21$, so $a = 4$."
+            },
+            {
+              "ask": "Which answer says that?",
+              "options": [
+                "C: the two together are enough, but neither alone is",
+                "D: each alone is enough",
+                "A: (1) alone is enough, but (2) alone is not"
+              ],
+              "answer": 1,
+              "say": "Both statements pass alone, so you never need to put them together."
+            }
+          ]
+        },
+        {
+          "question": "gmat-ds-remainder-six",
+          "steps": [
+            {
+              "ask": "What would be enough?",
+              "options": [
+                "Facts that leave one possible remainder",
+                "The exact value of $n$, and nothing less",
+                "A list of possible remainders"
+              ],
+              "answer": 0,
+              "say": "Many values of $n$ are fine if they all leave the same remainder."
+            },
+            {
+              "ask": "(1): $n + 9$ is divisible by 6. Is that enough?",
+              "options": [
+                "No, $n$ could be 3 or 9 or 15, and so on",
+                "Yes, the remainder is always the same",
+                "Yes, because $n$ must be 3"
+              ],
+              "answer": 1,
+              "say": "$n$ is 9 less than a multiple of 6. That is 3 more than another multiple of 6, so it always leaves 3. You need not know which $n$ it is."
+            },
+            {
+              "ask": "(2): $n$ is divisible by 3. Try $n = 3$ and $n = 6$. What do you see?",
+              "options": [
+                "Enough: both are multiples of 3",
+                "Enough: both leave a remainder of 3",
+                "Not enough: they leave 3 and 0"
+              ],
+              "answer": 2,
+              "say": "Two allowed values give two answers. Both are multiples of 3, but the question is about 6."
+            },
+            {
+              "ask": "Which answer says that?",
+              "options": [
+                "A: (1) alone is enough, but (2) alone is not",
+                "D: each alone is enough",
+                "C: the two together are enough, but neither alone is"
+              ],
+              "answer": 0,
+              "say": "(1) passes alone, so it cannot be C. (2) fails alone, so it cannot be D."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "di.two_part",
+      "idea": "The two rows are about the same facts, but each asks for its own thing. Say what each row wants, find the facts that tie things together, and then fill both rows. Check each pick against its own row. You need both to get credit.",
+      "steps": [
+        "Say what each row wants",
+        "Find the facts that tie things together",
+        "Fill both rows"
+      ],
+      "worked": {
+        "question": "gmat-tpa-two-rates-e3310699",
+        "steps": [
+          "One row wants the slower pump's rate and the other the faster pump's, both in liters per hour.",
+          "Two facts link them. Together they fill 324 liters in 3 hours, so the two rates add up to $324 \\div 3 = 108$. And one is 20 more than the other.",
+          "Take the extra 20 away from 108 and split what is left in two: $88 \\div 2 = 44$. The faster pump is $44 + 20 = 64$. Check: $44 + 64 = 108$."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gmat-di-farm-overlap",
+          "steps": [
+            {
+              "ask": "What do the two rows want?",
+              "options": [
+                "Farms with wheat, and farms with barley",
+                "Farms with neither, and farms with both",
+                "The fewest and the most that could grow both"
+              ],
+              "answer": 2,
+              "say": "Both rows are about farms that grow both. One wants the low end and the other the high end."
+            },
+            {
+              "ask": "45 and 35 add up to 80, but there are 60 farms. What does that tell you?",
+              "options": [
+                "Exactly 20 farms grow neither",
+                "At least 20 farms grow both",
+                "The figures must be wrong"
+              ],
+              "answer": 1,
+              "say": "A farm that grows both is in both counts. If some farms grow neither, even more must be counted twice."
+            },
+            {
+              "ask": "So what are the least and the greatest numbers?",
+              "options": [
+                "Least 20, greatest 35",
+                "Least 15, greatest 35",
+                "Least 20, greatest 45"
+              ],
+              "answer": 0,
+              "say": "It is least when every farm grows wheat, barley or both: 20. It is greatest when all 35 barley farms also grow wheat. It cannot be 45, because only 35 grow barley."
+            }
+          ]
+        },
+        {
+          "question": "gmat-di-speakers",
+          "steps": [
+            {
+              "ask": "What do the two rows want?",
+              "options": [
+                "The whole order of the five talks",
+                "Third place in one case, last in another",
+                "Who can never be third and who can never be last"
+              ],
+              "answer": 1,
+              "say": "The rows are two separate cases. What you find for one does not carry over to the other."
+            },
+            {
+              "ask": "Which facts tie people together in both cases?",
+              "options": [
+                "Ivers comes right after Hale, and Lund is next to Juarez",
+                "Kim comes right before Juarez, and Lund is third",
+                "Ivers comes right after Hale, and Lund is next to Kim"
+              ],
+              "answer": 0,
+              "say": "Kim speaks before Juarez, but not always right before, and Lund need not be next to Kim. The rules also forbid Lund from speaking third."
+            },
+            {
+              "ask": "Case 1 starts Hale, Ivers. In case 2, Lund is second. Which pair fits?",
+              "options": [
+                "Third: Lund. Last: Ivers",
+                "Third: Kim. Last: Juarez",
+                "Third: Kim. Last: Ivers"
+              ],
+              "answer": 2,
+              "say": "Case 1: Lund cannot be third, and Juarez must come after Kim, so Kim is third. Case 2: Kim, Lund, Juarez, then Hale and Ivers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "di.msr",
+      "idea": "You are not meant to keep every tab in your head. Know what each one holds. Then, for each question, say what you need, go to the tabs that have it, and check every condition that the text sets.",
+      "steps": [
+        "Say what you need",
+        "Go to the right tab",
+        "Put the facts together"
+      ],
+      "worked": {
+        "question": "gmat-di-dinner-1",
+        "steps": [
+          "You need to know which places met every need \"on March 10\". The update came in April, so its walking limit and its 140 guests do not count here.",
+          "The Request tab has the needs: June 12, a seat for every guest from 120 to 150, and a total cost of no more than \\$9,000. The Places tab has the dates, seats and prices. The cost is highest with 150 guests, so test that.",
+          "Boathouse: 160 seats, free on June 12, and $2400 + 150 \\times 42 = 8700$. Yes. Glasshouse: only 140 seats. No. Old Mill: 200 seats, free on June 12, and $3600 + 150 \\times 36 = 9000$, which is no more than 9,000. Yes. Assembly Rooms: not free on June 12. No."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gmat-di-repairs-3",
+          "steps": [
+            {
+              "ask": "What do you need?",
+              "options": [
+                "Whether the repair desk should close",
+                "The way in which Stein replies to Reyes",
+                "How many customers used the desk"
+              ],
+              "answer": 1,
+              "say": "\"Answers Reyes mainly by\" asks what kind of reply it is."
+            },
+            {
+              "ask": "Which tab has it, and which part of the tab?",
+              "options": [
+                "The Memo, where Reyes gives the costs",
+                "The Survey, in the row for the repair desk",
+                "The Reply, where Stein sums up"
+              ],
+              "answer": 2,
+              "say": "The Memo is from Reyes. The Survey only backs up what Stein says."
+            },
+            {
+              "ask": "Which choice says that?",
+              "options": [
+                "Pointing to a gain that the figures in the memo leave out",
+                "Showing that the memo gives the wrong figure for the cost of the desk",
+                "Denying that few customers used the desk last year"
+              ],
+              "answer": 0,
+              "say": "Stein ends by saying that the desk \"brings in sales that the memo does not count\". No figure in the memo is called wrong."
+            }
+          ]
+        },
+        {
+          "question": "gmat-di-beaches-3",
+          "steps": [
+            {
+              "ask": "Under the proposal, what decides if Bray is open in week 6?",
+              "options": [
+                "Whether the new count is 500 or less",
+                "Whether the last two counts are both 200 or less",
+                "Whether the last three counts average 300 or less"
+              ],
+              "answer": 2,
+              "say": "The other two are from the present rule. The question says that the proposal takes effect."
+            },
+            {
+              "ask": "Which counts from the table do you need?",
+              "options": [
+                "320, 290 and 330",
+                "290 and 330",
+                "All five of them"
+              ],
+              "answer": 1,
+              "say": "The last three counts in week 6 are those of weeks 4, 5 and 6. Week 6 is the unknown."
+            },
+            {
+              "ask": "What is the greatest count in week 6 that keeps the average at 300 or less?",
+              "options": [
+                "300",
+                "310",
+                "280"
+              ],
+              "answer": 2,
+              "say": "Three counts may add up to at most 900, and $900 - 290 - 330 = 280$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "di.table_analysis",
+      "idea": "Judge one statement at a time. Say which column or columns settle it, sort by the one that puts the rows you need together, and read only those. Often one row that breaks a statement is enough. All the statements must be right to get credit.",
+      "steps": [
+        "Read the headings",
+        "Find what settles each statement",
+        "Judge each one"
+      ],
+      "worked": {
+        "question": "gmat-table-true-or-false-b50eeaa0",
+        "steps": [
+          "Each row is a hotel. The columns give its rooms, the price of one night in dollars, and a rating out of 5.",
+          "The first statement needs the price column, then one rating. The second needs only prices. The third needs the median of the rooms, so put that column in order: 20, 32, 36, 46, 47.",
+          "Hazel has the highest price, \\$440, but the lowest rating, 3.0, so the first is false. All five prices are over \\$300, so more than half are, and the second is true. The median is the third number, 36. Elm has 46, so the third is true."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gmat-di-concerts-1",
+          "steps": [
+            {
+              "ask": "Which figure do you need that has no column of its own?",
+              "options": [
+                "The income of each concert",
+                "The number of empty seats",
+                "The cost of each concert"
+              ],
+              "answer": 0,
+              "say": "The text says how to get it: tickets sold times the average price. The cost is in the last column."
+            },
+            {
+              "ask": "Statement 1 says that the concert with the highest price, the Gala, had the greatest income. How do you test it?",
+              "options": [
+                "Sort by price and stop there",
+                "Compare its income with that of any concert that could beat it",
+                "Work out the profit of every concert"
+              ],
+              "answer": 1,
+              "say": "The Gala took in $720 \\times 90 = 64{,}800$ dollars. The film music sold many more tickets, so check that one: $1350 \\times 50 = 67{,}500$."
+            },
+            {
+              "ask": "Family, Organ and Young players took in less than they cost, at prices of \\$15, \\$30 and \\$20. In order, the tickets sold are 330, 560, 720, 800, 900, 1,080 and 1,350. Which answers are right for the three statements, in order?",
+              "options": [
+                "True, True, True",
+                "False, True, False",
+                "False, True, True"
+              ],
+              "answer": 2,
+              "say": "The film music beat the Gala, so the first is false. All three prices are \\$30 or less, so the second is true. The median is the fourth number, 800, which is over 750."
+            }
+          ]
+        },
+        {
+          "question": "gmat-di-libraries-1",
+          "steps": [
+            {
+              "ask": "What are the units of visits and loans?",
+              "options": [
+                "Single visits and single loans",
+                "Thousands",
+                "Percents of the total"
+              ],
+              "answer": 1,
+              "say": "The headings say thousands. Statement 2 speaks of 115 thousand, so compare it with 115 in the column."
+            },
+            {
+              "ask": "What settles statement 3, about branches open for fewer than 48 hours a week?",
+              "options": [
+                "Sort by hours, and read the visits of the branches under 48",
+                "Sort by visits, and read the hours of the busiest branch",
+                "Work out visits per hour for each branch"
+              ],
+              "answer": 0,
+              "say": "Four branches are under 48 hours: Brook, Easton, Garth and Hale. The ones at exactly 48 do not count."
+            },
+            {
+              "ask": "Garth has the most visits per member of staff, about 10.3. Canal has the fewest loans per visit, 0.9. The two middle numbers of loans are 108 and 126. The busiest branch under 48 hours is Garth, with 72. Which answers are right for the three statements, in order?",
+              "options": [
+                "True, True, True",
+                "False, False, True",
+                "False, True, True"
+              ],
+              "answer": 2,
+              "say": "Garth and Canal are two branches, so the first is false. The median is 117, over 115. And 72 is fewer than 75."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "di.graphics",
+      "idea": "Read the labels before the lines, bars or points. Then read the menu, so that you know what kind of answer is wanted and how exact it must be. Take only the figures that the blank needs. Common mistakes are a wrong scale and a wrong base for a percent.",
+      "steps": [
+        "Read the labels",
+        "Pick out the figures",
+        "Compare or calculate"
+      ],
+      "worked": {
+        "question": "gmat-graph-two-blanks-0408e450",
+        "steps": [
+          "There are two bars for each quarter, one for East and one for West. The scale is in thousands of orders. The first blank wants the quarter with the biggest gap. The second wants a percent change for East.",
+          "The gaps are 0 in Q1, 30 in Q2, 30 in Q3 and 40 in Q4. East goes from 80 in Q1 to 60 in Q2.",
+          "The biggest gap is in Q4. East fell by 20 from a start of 80, and $\\frac{20}{80}$ is 25%, so it is a 25% decrease. The 20 is thousands of orders, not a percent."
+        ]
+      },
+      "faded": [
+        {
+          "question": "gmat-di-reservoirs-1",
+          "steps": [
+            {
+              "ask": "What does the graph show?",
+              "options": [
+                "How much water each reservoir holds, in liters",
+                "How full each one is, in percent",
+                "How much rain fell in each month"
+              ],
+              "answer": 1,
+              "say": "South can be fuller as a percent and still hold less water."
+            },
+            {
+              "ask": "How do you find the first month in which South is fuller?",
+              "options": [
+                "Compare the two lines month by month",
+                "Find the month in which South is highest",
+                "Find the month in which North falls the most"
+              ],
+              "answer": 0,
+              "say": "Start at January and go on until South is above North. South is highest in both April and May, so its high point alone does not settle it."
+            },
+            {
+              "ask": "North and South are at 65 and 60 in April, and 55 and 60 in May. From March to August, North goes from 70 to 40. Which pair fits the blanks?",
+              "options": [
+                "April, and 6 percentage points a month",
+                "May, and 5 percentage points a month",
+                "May, and 6 percentage points a month"
+              ],
+              "answer": 2,
+              "say": "South is ahead for the first time in May. North falls 30 points in 5 months, and $30 \\div 5 = 6$. March to August is five steps, though it is six points on the graph."
+            }
+          ]
+        },
+        {
+          "question": "gmat-di-rents-1",
+          "steps": [
+            {
+              "ask": "What does one point stand for?",
+              "options": [
+                "One minute of travel",
+                "One apartment, with its travel time and its rent",
+                "The average rent at that distance"
+              ],
+              "answer": 1,
+              "say": "Read across for the minutes and up for the rent. The rent is in hundreds of dollars, so 19 means \\$1,900."
+            },
+            {
+              "ask": "The first blank is about apartments that are more than 15 minutes away. Which points are left out?",
+              "options": [
+                "Those at less than 15 minutes only",
+                "Those at more than 15 minutes",
+                "Those at 15 minutes or less"
+              ],
+              "answer": 2,
+              "say": "\"More than 15\" leaves out the one at exactly 15, which rents for \\$1,800."
+            },
+            {
+              "ask": "Beyond 15 minutes, the highest point is at 19 hundred. Below 17 hundred and before 35 minutes there are points at 20, 28 and 30 minutes. Which pair fits the blanks?",
+              "options": [
+                "\\$1,900, and 3",
+                "\\$1,800, and 3",
+                "\\$1,900, and 5"
+              ],
+              "answer": 0,
+              "say": "The points at 35 and 40 minutes are cheap enough but too far: the limit is less than 35. Counting them would give 5."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

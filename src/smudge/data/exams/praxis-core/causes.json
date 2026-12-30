@@ -1,0 +1,108 @@
+{
+  "stages": [
+    "reading",
+    "understanding",
+    "setup",
+    "working",
+    "evaluating_choices",
+    "pacing"
+  ],
+  "causes": [
+    {
+      "id": "PASSAGE",
+      "label": "Not in the passage",
+      "stage": "reading",
+      "sections": [
+        "reading"
+      ],
+      "description": "Answered from memory or a guess, not from what was said or written."
+    },
+    {
+      "id": "ASK",
+      "label": "Missed what was asked",
+      "stage": "reading",
+      "sections": [
+        "reading",
+        "math"
+      ],
+      "description": "Skipped a word such as first, best, most likely, not or except."
+    },
+    {
+      "id": "HALF",
+      "label": "Picked a half-right choice",
+      "stage": "evaluating_choices",
+      "sections": [
+        "reading",
+        "writing"
+      ],
+      "description": "The choice was true, but did not answer this question or was only partly right."
+    },
+    {
+      "id": "RUSHED",
+      "label": "Ran short of time",
+      "stage": "pacing",
+      "sections": [
+        "reading",
+        "writing",
+        "essays",
+        "math"
+      ],
+      "description": "Guessed or hurried because the clock was low."
+    },
+    {
+      "id": "WORD",
+      "label": "Word or grammar gap",
+      "stage": "understanding",
+      "sections": [
+        "writing",
+        "essays"
+      ],
+      "description": "A word, phrase or grammar form was not known."
+    },
+    {
+      "id": "GAP",
+      "label": "Did not know it",
+      "stage": "understanding",
+      "sections": [
+        "writing"
+      ],
+      "description": "The fact, rule or term was new or forgotten."
+    },
+    {
+      "id": "PLAN",
+      "label": "No clear plan",
+      "stage": "setup",
+      "sections": [
+        "essays"
+      ],
+      "description": "Started before deciding the point and the order of ideas."
+    },
+    {
+      "id": "SUPPORT",
+      "label": "Thin support",
+      "stage": "working",
+      "sections": [
+        "essays"
+      ],
+      "description": "The point was stated without enough reasons, facts or examples."
+    },
+    {
+      "id": "SETUP",
+      "label": "Wrong setup",
+      "stage": "setup",
+      "sections": [
+        "math"
+      ],
+      "description": "Chose the wrong formula, equation or method."
+    },
+    {
+      "id": "SLIP",
+      "label": "Arithmetic or unit slip",
+      "stage": "working",
+      "sections": [
+        "math"
+      ],
+      "description": "The method was right and the sum, sign or unit was wrong."
+    }
+  ]
+}

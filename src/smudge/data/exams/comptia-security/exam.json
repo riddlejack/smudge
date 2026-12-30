@@ -1,0 +1,101 @@
+{
+  "id": "comptia-security",
+  "name": "CompTIA Security+ V7",
+  "full_name": "CompTIA Security+ (SY0-701)",
+  "group": "Technology",
+  "family": {
+    "id": "comptia-security",
+    "name": "CompTIA Security+",
+    "order": 1
+  },
+  "aliases": [
+    "comptia",
+    "security+",
+    "security plus",
+    "sy0-701",
+    "cybersecurity"
+  ],
+  "status": "outline",
+  "edition": {
+    "year": "V7 (SY0-701)",
+    "checked": "2026-12-22",
+    "from": "2023-11-07",
+    "until": "2027-06-11",
+    "next": "V7 retires in English on June 11, 2027, and in other languages on August 13, 2027. V8 (SY0-801) opened on November 17, 2026."
+  },
+  "body": {
+    "name": "CompTIA",
+    "url": "https://www.comptia.org/en-us/certifications/security/v7/"
+  },
+  "knowledge": true,
+  "scale": {
+    "kind": "points",
+    "min": 100,
+    "max": 900,
+    "unit": "scaled score",
+    "shown": "Scores run from 100 to 900 and 750 passes. This app shows only your own accuracy and never turns it into a scaled score.",
+    "pass": 750,
+    "scored_questions": 90
+  },
+  "sections": [
+    {
+      "id": "exam",
+      "name": "CompTIA Security+ V7",
+      "short": "Security+",
+      "scored_sections": 1,
+      "questions_per_section": 90,
+      "scored_questions_per_test": 90,
+      "minutes": 90,
+      "seconds_per_question": 60,
+      "blocks": [
+        {
+          "name": "CompTIA Security+ V7",
+          "questions": 90,
+          "minutes": 90
+        }
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "CompTIA Security+ V7",
+      "minutes": 90
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, one answer",
+      "here": "yes"
+    },
+    {
+      "name": "Multiple response",
+      "here": "yes"
+    },
+    {
+      "name": "Performance-based questions",
+      "here": "no",
+      "note": "Hands-on tasks in a simulated screen. This app cannot show them."
+    }
+  ],
+  "missing": [
+    "There are no Smudge questions for this exam yet. This is the outline only: log practice you do elsewhere.",
+    "Performance-based questions cannot be practiced here.",
+    "If you will test after June 11, 2027 in English, study V8 instead. Either exam earns Security+ until then."
+  ],
+  "links": [
+    {
+      "name": "Certification page",
+      "what": "The exam objectives and CompTIA's practice questions",
+      "url": "https://www.comptia.org/en-us/certifications/security/v7/"
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 90
+}

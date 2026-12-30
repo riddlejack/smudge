@@ -1,0 +1,2821 @@
+{
+ "format": 1,
+ "pack": "mcat-bio-3",
+ "exam": "mcat",
+ "title": "MCAT biology: cells and organ systems",
+ "licence": "CC BY 4.0",
+ "passages": [
+  {
+   "id": "mcat-p-frap",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "Fluorescence recovery after photobleaching (FRAP) measures how freely molecules move within a membrane. Cells are labeled with a fluorescent molecule that sits in the plasma membrane, and a brief, intense laser pulse destroys the fluorescence in a small spot. Fluorescent molecules from the surrounding membrane then diffuse into the spot while bleached ones diffuse out, so the spot's brightness recovers. The speed of recovery reflects how fast the molecules diffuse. The plateau, expressed as a percentage of the brightness before bleaching, is the mobile fraction; molecules that never return are held in place.\n\nResearchers labeled cultured fibroblasts with a fluorescent phospholipid analog. Some cells were first treated with methyl-β-cyclodextrin (MβCD), which extracts cholesterol from the plasma membrane and lowered its cholesterol content by about half. FRAP was then performed at 37 °C and at 15 °C (Figure 1). Throughout each recording, the researchers also measured the brightness of an unbleached region of the same cell.\n\nIn a second experiment, the cells expressed a transmembrane protein, receptor X, fused to green fluorescent protein. At 37 °C its mobile fraction was 40%. After treatment with latrunculin A, which depolymerizes actin filaments, the mobile fraction of receptor X rose to 70%, while recovery of the phospholipid analog was unchanged by latrunculin A.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "85*(1-2^(-x/10))",
+      "domain": [
+       0,
+       120
+      ],
+      "label": "Control, 37 °C"
+     },
+     {
+      "expr": "88*(1-2^(-x/6))",
+      "domain": [
+       0,
+       120
+      ],
+      "label": "MβCD, 37 °C",
+      "dash": true
+     },
+     {
+      "expr": "82*(1-2^(-x/35))",
+      "domain": [
+       0,
+       120
+      ],
+      "label": "Control, 15 °C",
+      "tone": "second"
+     },
+     {
+      "expr": "78*(1-2^(-x/70))",
+      "domain": [
+       0,
+       120
+      ],
+      "label": "MβCD, 15 °C",
+      "tone": "second",
+      "dash": true
+     }
+    ],
+    "x": {
+     "min": 0,
+     "max": 120,
+     "step": 20,
+     "label": "Time after bleaching (s)"
+    },
+    "y": {
+     "min": 0,
+     "max": 100,
+     "step": 20,
+     "label": "Fluorescence in spot (% of prebleach)"
+    },
+    "caption": "Figure 1. Recovery of the phospholipid analog in control and MβCD-treated cells at two temperatures. Solid lines: control. Dashed lines: MβCD. Plateaus are about 85% and 88% at 37 °C and about 82% and 78% at 15 °C; the 15 °C curves are still rising at 120 s."
+   }
+  },
+  {
+   "id": "mcat-p-phage",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "Bacteriophages that infect *Salmonella enterica* are being studied as a way to control this foodborne bacterium. To predict how a lytic phage and its host change in number together, researchers built a mathematical model whose inputs were measured in separate experiments. The host's maximum growth rate in the culture medium was 0.356 h⁻¹. Phage attached to host cells with an adsorption rate of $1.00 \\times 10^{-9}$ mL per cell per phage per hour, measured with hosts growing at 0.326 h⁻¹.\n\nIn one-step growth experiments, the number of free phage was followed over a single round of infection. The latent period, from infection to the first release of progeny, was 0.5 h. Release then continued over a rise period of 0.55 h, until each infected cell had released on average 58 phages, the burst size (Figure 1). When the phage was added to cultures in stationary phase, the burst size was lower and the latent period longer than with exponentially growing cells.\n\nThe model was tested against a 5 L bioreactor culture. A model that treated the adsorption rate as a constant fitted poorly. Fit improved when the latent period was allowed to vary among cells and the adsorption rate was made to rise with the host's growth rate, since cell size and surface receptors change with growth phase. The model reproduced the main observation: after the phage first cut the host population sharply, phage and bacteria went on to coexist.\n\nSource: Adapted from S. B. Santos et al., \"Population Dynamics of a Salmonella Lytic Phage and Its Host: Implications of the Host Bacterial Growth Rate in Modelling,\" *PLoS ONE* (2014), CC BY 4.0. doi:10.1371/journal.pone.0102507",
+   "source": {
+    "name": "S. B. Santos et al.",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "url": "https://doi.org/10.1371/journal.pone.0102507"
+   },
+   "figure": {
+    "kind": "plot",
+    "functions": [
+     {
+      "expr": "1",
+      "domain": [
+       0,
+       0.5
+      ]
+     },
+     {
+      "expr": "1+57*(x-0.5)/0.55",
+      "domain": [
+       0.5,
+       1.05
+      ]
+     },
+     {
+      "expr": "58",
+      "domain": [
+       1.05,
+       2
+      ]
+     }
+    ],
+    "x": {
+     "min": 0,
+     "max": 2,
+     "step": 0.25,
+     "label": "Time after infection (h)"
+    },
+    "y": {
+     "min": 0,
+     "max": 70,
+     "step": 10,
+     "label": "Free phage per infected cell"
+    },
+    "caption": "Figure 1. Idealized one-step growth curve drawn from the measured latent period (0.5 h), rise period (0.55 h) and burst size (58)."
+   }
+  },
+  {
+   "id": "mcat-p-cycle",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "Researchers compared how human cells respond to drugs and DNA damage at different points in the cell cycle. Untransformed epithelial cells with normal p53 (p53+) and a matched line in which the p53 gene had been deleted (p53−) were grown in culture. Cells were left untreated or given one of three treatments for 18 h: nocodazole, which prevents microtubule polymerization; RO-3306, a selective inhibitor of the kinase CDK1, which is dissolved in dimethyl sulfoxide (DMSO); or 5 Gy of X-rays, which breaks DNA strands.\n\nAfter treatment, the DNA in each cell was stained with a fluorescent dye and measured by flow cytometry. Cells with the unreplicated amount of DNA were scored as G1, cells with twice that amount as G2 or M (G2/M), and cells in between as S phase. Because G2 and mitotic cells have the same DNA content, the researchers also stained for phosphorylated histone H3, a mark found only on condensed mitotic chromosomes, and reported the percentage of all cells carrying it (mitotic index).\n\nFigure 1 shows the results. The mitotic index was 3% in untreated p53+ cells, 61% after nocodazole, 1% after RO-3306 and under 1% after X-rays in either line. Untreated cells were used as the control for every treatment.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "figure": {
+    "kind": "chart",
+    "type": "bar",
+    "stacked": true,
+    "categories": [
+     "Untreated p53+",
+     "Nocodazole p53+",
+     "RO-3306 p53+",
+     "X-rays p53+",
+     "X-rays p53−"
+    ],
+    "series": [
+     {
+      "name": "G1",
+      "data": [
+       55,
+       10,
+       12,
+       71,
+       28
+      ]
+     },
+     {
+      "name": "S",
+      "data": [
+       25,
+       12,
+       10,
+       8,
+       10
+      ]
+     },
+     {
+      "name": "G2/M",
+      "data": [
+       20,
+       78,
+       78,
+       21,
+       62
+      ]
+     }
+    ],
+    "x": {
+     "label": "Cells and treatment"
+    },
+    "y": {
+     "label": "Cells (%)",
+     "min": 0,
+     "max": 100,
+     "step": 20
+    },
+    "unit": "%",
+    "caption": "Figure 1. Share of cells in each phase, by DNA content, after 18 h."
+   }
+  },
+  {
+   "id": "mcat-p-klotho",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "Klotho is a transmembrane protein made mainly in the distal tubules of the kidney. It serves as the co-receptor for fibroblast growth factor 23 (FGF23), a hormone from bone. In the kidney, FGF23 signaling suppresses synthesis of the vitamin D hormone, 1,25-dihydroxyvitamin D (calcitriol), and suppresses reabsorption of phosphate. Klotho has also been proposed to act on its own, apart from FGF23 and vitamin D, to regulate insulin signaling and the secretion of parathyroid hormone (PTH).\n\nTo test this, researchers crossed Klotho-deficient mice (Kl−/−) with mice carrying a nonfunctional vitamin D receptor (VDR mutants), producing wild-type (WT) mice, both single mutants and double mutants. From 16 days of age, all mice ate a rescue diet rich in calcium, phosphorus and lactose, which prevents the hyperparathyroidism that VDR mutants otherwise develop. Mice were studied at 4 weeks of age.\n\nKl−/− mice weighed 40% less than WT mice and showed organ atrophy, hypercalcemia, hyperphosphatemia, low blood glucose and greatly increased insulin sensitivity. Pancreatic beta-cell volume per body weight was similar in all groups. Selected results are summarized in Table 1.\n\nSource: Adapted from R. Anour et al., \"Klotho Lacks a Vitamin D Independent Physiological Role in Glucose Homeostasis, Bone Turnover, and Steady-State PTH Secretion In Vivo,\" *PLoS ONE* (2012), CC BY. doi:10.1371/journal.pone.0031376",
+   "source": {
+    "name": "R. Anour et al.",
+    "licence": "CC BY",
+    "origin": "original",
+    "url": "https://doi.org/10.1371/journal.pone.0031376"
+   },
+   "figure": {
+    "kind": "table",
+    "columns": [
+     "Mice",
+     "Serum calcium",
+     "Serum phosphate",
+     "Serum PTH",
+     "Insulin sensitivity"
+    ],
+    "rows": [
+     [
+      "WT",
+      "Normal",
+      "Normal",
+      "Normal",
+      "Normal"
+     ],
+     [
+      "Kl−/−",
+      "High",
+      "High",
+      "Not significantly different from WT",
+      "Greatly increased"
+     ],
+     [
+      "VDR mutant",
+      "Normal",
+      "Normal",
+      "Slightly high (not significant)",
+      "Normal"
+     ],
+     [
+      "Kl−/− and VDR mutant",
+      "Normal",
+      "Normal",
+      "Slightly high (not significant)",
+      "Normal"
+     ]
+    ],
+    "caption": "Table 1. Results in 4-week-old mice on the rescue diet, compared with WT mice."
+   }
+  },
+  {
+   "id": "mcat-p-lifters",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "Human skeletal muscle fibers are classed by the myosin heavy chain (MHC) isoform they contain: MHC I in slow-twitch fibers, MHC IIa and IIx in fast-twitch fibers, and hybrid fibers that contain two isoforms (I/IIa or IIa/IIx). Researchers took biopsies of the vastus lateralis, a thigh muscle, from 21 elite American weightlifters: 6 women competing at world or Olympic level (WCF), 9 women at national level (NCF) and 6 men at national level (NCM).\n\nFiber type was measured in two ways. In the single-fiber method, individual fibers were dissected out and the MHC isoforms in each one were identified by gel electrophoresis, giving the percentage of fibers of each type. In the homogenate method, a piece of the muscle was ground up and the share of each isoform in the total MHC protein was measured on a gel.\n\nBy the single-fiber method, the lifters had the highest share of pure MHC IIa fibers reported in a healthy vastus lateralis (Figure 1). The mean share of IIa fibers was 71 ± 17% in WCF, 67 ± 8% in NCF and 63 ± 16% in NCM (mean ± SD). No pure IIx fibers were found. Four lifters, all in the heaviest weight classes, had 17% to 32% IIa/IIx hybrids, while no other lifter had more than 7%, and heavyweights held 91% of all IIa/IIx fibers, so the share of IIa/IIx fibers correlated with body mass.\n\nSource: Adapted from N. Serrano et al., \"Extraordinary fast-twitch fiber abundance in elite weightlifters,\" *PLOS ONE* (2019), CC BY 4.0. doi:10.1371/journal.pone.0207975",
+   "source": {
+    "name": "N. Serrano et al.",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "url": "https://doi.org/10.1371/journal.pone.0207975"
+   },
+   "figure": {
+    "kind": "chart",
+    "type": "bar",
+    "categories": [
+     "I",
+     "I/IIa",
+     "IIa",
+     "IIa/IIx",
+     "IIx"
+    ],
+    "series": [
+     {
+      "name": "Single fibers (% of fibers)",
+      "data": [
+       23,
+       5,
+       67,
+       6,
+       0
+      ]
+     },
+     {
+      "name": "Homogenate (% of MHC protein)",
+      "data": [
+       31,
+       null,
+       66.5,
+       null,
+       3
+      ]
+     }
+    ],
+    "x": {
+     "label": "MHC isoform or fiber type"
+    },
+    "y": {
+     "label": "Percent",
+     "min": 0,
+     "max": 80,
+     "step": 20
+    },
+    "unit": "%",
+    "caption": "Figure 1. Mean results for all 21 lifters by the two methods. The homogenate method reports isoforms only, so it has no hybrid categories. Homogenate IIa is the mean of the individual values in the paper's Table 3."
+   }
+  },
+  {
+   "id": "mcat-p-aqp2",
+   "exam": "mcat",
+   "kind": "prose",
+   "body": "After long exercise, men tend to become more dehydrated than women. To look for a basis for this in the kidney, researchers studied water balance in male and female mice. In collecting-duct principal cells, aquaporin-2 (AQP2) water channels move from vesicles into the apical membrane when water must be conserved. Neighboring intercalated cells secrete acid into the urine using a proton pump, the V-ATPase. The researchers studied wild-type (WT) mice and mice lacking the B1 subunit of the V-ATPase (B1 knockout), which is made in intercalated cells.\n\nUnder normal conditions, 24 h urine osmolality was 2,756 ± 734 mOsm/kg in WT females and 2,421 ± 490 mOsm/kg in WT males (mean ± SD); B1 knockout mice of both sexes tended toward lower values. The mice were then deprived of water for 12 h. Because dehydrated mice make very little urine, which is hard to collect accurately, urine osmolality was taken as the measure of concentrating ability. Figure 1 shows the rise in osmolality from baseline.\n\nAQP2 levels were highest in WT females. B1 knockout females had much less AQP2, similar to the low levels in males of both genotypes. After dehydration, AQP2 moved toward the apical membrane more in WT females than in WT males, and less in B1 knockout females than in WT females.\n\nSource: Adapted from A. V. Nair et al., \"Sex-dependent differences in water homeostasis in wild-type and V-ATPase B1-subunit deficient mice,\" *PLOS ONE* (2019), CC BY 4.0. doi:10.1371/journal.pone.0219940",
+   "source": {
+    "name": "A. V. Nair et al.",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "url": "https://doi.org/10.1371/journal.pone.0219940"
+   },
+   "figure": {
+    "kind": "chart",
+    "type": "bar",
+    "categories": [
+     "WT female",
+     "WT male",
+     "B1 knockout female",
+     "B1 knockout male"
+    ],
+    "series": [
+     {
+      "name": "Rise in urine osmolality",
+      "data": [
+       1526,
+       686,
+       644,
+       796
+      ]
+     }
+    ],
+    "x": {
+     "label": "Mice"
+    },
+    "y": {
+     "label": "Rise in urine osmolality (mOsm/kg)",
+     "min": 0,
+     "max": 1800,
+     "step": 300
+    },
+    "caption": "Figure 1. Rise in urine osmolality after 12 h without water, compared with baseline."
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "mcat-frap-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2a",
+   "skills": [
+    "Skill 4: data-based and statistical reasoning",
+    "Plasma membrane"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Compared with its own control, at which temperature did removing cholesterol change the half-time of recovery by the larger factor, and in which direction?",
+   "passage": "mcat-p-frap",
+   "choices": [
+    {
+     "id": "A",
+     "text": "At 37 °C, where the half-time fell about twofold"
+    },
+    {
+     "id": "B",
+     "text": "At 15 °C, where the half-time fell about twofold"
+    },
+    {
+     "id": "C",
+     "text": "At 37 °C, where the half-time rose about twofold"
+    },
+    {
+     "id": "D",
+     "text": "At 15 °C, where the half-time rose about twofold"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "At 15 °C the half-time went from about 35 s to about 70 s, a factor of 2; at 37 °C it went from about 10 s to about 6 s, a factor of about 1.7.",
+    "trap": "Cholesterol is often taught only as a membrane stiffener, which predicts faster recovery after its removal at every temperature.",
+    "full": "Each curve reaches half its plateau at its half-time: about 10 s (control) and 6 s (MβCD) at 37 °C, and about 35 s and 70 s at 15 °C. Removing cholesterol sped diffusion when warm but slowed it twofold when cold, the larger change. This fits cholesterol's buffering role: it restrains lipids in a warm bilayer and keeps them from packing tightly in a cold one.",
+    "per_choice": {
+     "A": "At 37 °C the half-time fell from about 10 s to 6 s, a factor of about 1.7, smaller than the change at 15 °C.",
+     "B": "At 15 °C the MβCD curve rises more slowly than the control, so its half-time rose rather than fell.",
+     "C": "At 37 °C the MβCD curve rises faster than the control, so its half-time fell rather than rose."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 5.1 Components and Structure",
+      "url": "https://openstax.org/books/biology-2e/pages/5-1-components-and-structure",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-frap-2",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Plasma membrane"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If control cells were tested at 25 °C, their half-time of recovery would most likely be:",
+   "passage": "mcat-p-frap",
+   "choices": [
+    {
+     "id": "A",
+     "text": "below about 6 s."
+    },
+    {
+     "id": "B",
+     "text": "between about 35 s and about 70 s."
+    },
+    {
+     "id": "C",
+     "text": "above about 70 s."
+    },
+    {
+     "id": "D",
+     "text": "between about 10 s and about 35 s."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Control half-times were about 10 s at 37 °C and 35 s at 15 °C, so 25 °C should fall between them.",
+    "trap": "Values for MβCD-treated cells are on the same figure, but they describe membranes with half their cholesterol.",
+    "full": "Lipids diffuse faster as the bilayer warms, because the tails pack less tightly. Control cells reached half their plateau in about 35 s at 15 °C and about 10 s at 37 °C, so at an intermediate temperature the half-time should lie between those values. The 6 s and 70 s values belong to cholesterol-depleted cells.",
+    "per_choice": {
+     "A": "About 6 s is the MβCD result at 37 °C; control cells at a cooler temperature should be slower than 10 s.",
+     "B": "This range lies between the two 15 °C curves, which are colder than 25 °C.",
+     "C": "Above 70 s would be slower than any curve at 15 °C, though 25 °C is warmer."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 5.1 Components and Structure",
+      "url": "https://openstax.org/books/biology-2e/pages/5-1-components-and-structure",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-frap-3",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Cytoskeleton"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What do the receptor X results suggest most strongly?",
+   "passage": "mcat-p-frap",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Receptor X is held in place mainly by microtubules running just under the membrane."
+    },
+    {
+     "id": "B",
+     "text": "Latrunculin A raised the fluidity of the lipid bilayer, which freed receptor X to move."
+    },
+    {
+     "id": "C",
+     "text": "Much of receptor X is held in place by the actin network under the membrane."
+    },
+    {
+     "id": "D",
+     "text": "Receptor X diffuses slowly because a protein is larger than a phospholipid."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Breaking down actin filaments freed a large part of the immobile receptor, while the lipids themselves moved no faster.",
+    "trap": "A drug that loosens a protein might seem to act on the lipids, but the phospholipid analog was unchanged.",
+    "full": "A mobile fraction of 40% means 60% of receptor X did not move into the bleached spot. Latrunculin A depolymerizes actin filaments, and it raised the mobile fraction to 70% without changing lipid recovery. So the bilayer was not loosened; rather, many receptor molecules had been tethered to or corralled by the cortical actin network. Actin microfilaments form a dense meshwork just under the plasma membrane.",
+    "per_choice": {
+     "A": "Latrunculin A acts on actin, not on microtubules, and the experiment did not test a microtubule drug.",
+     "B": "The phospholipid analog recovered the same with and without latrunculin A, so the bilayer did not become more fluid.",
+     "D": "Size could slow diffusion, but it cannot explain why depolymerizing actin freed an extra 30% of the protein."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 4.5 The Cytoskeleton",
+      "url": "https://openstax.org/books/biology-2e/pages/4-5-the-cytoskeleton",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 5.1 Components and Structure",
+      "url": "https://openstax.org/books/biology-2e/pages/5-1-components-and-structure",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-frap-4",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2a",
+   "skills": [
+    "Skill 3: reasoning about the design and execution of research",
+    "Plasma membrane"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Why did the researchers measure brightness in an unbleached region of each cell during the recordings?",
+   "passage": "mcat-p-frap",
+   "choices": [
+    {
+     "id": "A",
+     "text": "To estimate how much fluorescence the laser pulse destroyed in the spot"
+    },
+    {
+     "id": "B",
+     "text": "To correct for fluorescence lost to repeated imaging during the recording"
+    },
+    {
+     "id": "C",
+     "text": "To find the fraction of molecules that cannot move in the membrane"
+    },
+    {
+     "id": "D",
+     "text": "To check whether the laser pulse had killed the cell being measured"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Imaging itself fades the label everywhere, so an unbleached reference shows how much of the signal loss to subtract.",
+    "trap": "The reference region does not show immobile molecules; those are read from the plateau in the bleached spot.",
+    "full": "Each image taken during recovery bleaches the label a little, all over the cell. Without a correction, that slow fading would lower the plateau and look like a smaller mobile fraction. Brightness in a region the laser never hit falls only because of this fading, so the bleached spot can be normalized to it.",
+    "per_choice": {
+     "A": "The loss in the spot is read from the spot itself, before and just after the pulse.",
+     "C": "The immobile fraction comes from the plateau in the bleached spot, not from an unbleached region.",
+     "D": "Brightness elsewhere would not reveal cell death well, and the design gives it a different job."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 5.1 Components and Structure",
+      "url": "https://openstax.org/books/biology-2e/pages/5-1-components-and-structure",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-frap-5",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Tissues formed from eukaryotic cells"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The FRAP test is repeated on a sheet of polarized epithelial cells with a probe in the outer leaflet. A spot bleached on the apical surface recovers only from apical fluorescence. Which structure best explains this?",
+   "passage": "mcat-p-frap",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Desmosomes, which anchor intermediate filaments between adjacent cells in the sheet"
+    },
+    {
+     "id": "B",
+     "text": "Gap junctions, which let small molecules pass between adjacent cells"
+    },
+    {
+     "id": "C",
+     "text": "Cortical actin filaments, which tether some membrane proteins in place"
+    },
+    {
+     "id": "D",
+     "text": "Tight junctions, which fence apical membrane off from basolateral membrane"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Tight junctions ring each epithelial cell and act as a fence between the apical and basolateral membrane domains.",
+    "trap": "Cortical actin limits proteins, as with receptor X, but a lipid probe in the outer leaflet is not tethered by it.",
+    "full": "In polarized epithelia, the tight junction encircles each cell near its apex. Besides sealing the space between cells, it blocks lateral diffusion of outer-leaflet lipids and membrane proteins, so apical and basolateral membranes keep different compositions. A bleached apical spot can therefore refill only from the apical domain.",
+    "per_choice": {
+     "A": "Desmosomes give mechanical strength, but they are spot welds and do not form a continuous fence.",
+     "B": "Gap junctions join the cytoplasm of neighbors; they do not divide one cell's membrane into domains.",
+     "C": "Recovery of the phospholipid analog was unchanged by latrunculin A, so actin is not what confines lipids."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 4.2 Epithelial Tissue",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 5.1 Components and Structure",
+      "url": "https://openstax.org/books/biology-2e/pages/5-1-components-and-structure",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-phage-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2b",
+   "skills": [
+    "Skill 4: data-based and statistical reasoning",
+    "Viral life cycle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "At 0.75 h after infection, about how many free phage per infected cell does Figure 1 show, and why?",
+   "passage": "mcat-p-phage",
+   "choices": [
+    {
+     "id": "A",
+     "text": "About 14, because infected cells burst at different times during the rise period"
+    },
+    {
+     "id": "B",
+     "text": "About 27, because each infected cell releases phage steadily before it lyses"
+    },
+    {
+     "id": "C",
+     "text": "About 27, because infected cells burst at different times during the rise period"
+    },
+    {
+     "id": "D",
+     "text": "About 58, because all infected cells burst together when the latent period ends"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "0.75 h is 0.25 h into the 0.55 h rise, so the curve stands near 1 + 57 × 0.25/0.55 ≈ 27; the rise is gradual because cells lyse at different times.",
+    "trap": "A gradual rise tempts the idea that each cell leaks phage, but a lytic phage releases its progeny all at once when the cell bursts.",
+    "full": "Free phage stay at about 1 per infected cell through the 0.5 h latent period, then climb in a straight line to 58 at 1.05 h. At 0.75 h the line has covered 0.25/0.55 of its climb, about 27. The climb is spread out because individual cells lyse at different times, which is why the authors let the latent period vary among cells; each cell releases its progeny in one burst.",
+    "per_choice": {
+     "A": "About 14 would be roughly a quarter of the way up the rise; 0.75 h is nearly halfway.",
+     "B": "The number is right, but a lytic phage releases its progeny all at once when the cell lyses.",
+     "D": "If all cells burst together, the curve would jump at 0.5 h, not climb over 0.55 h."
+    },
+    "refs": [
+     {
+      "name": "S. B. Santos et al., \"Population Dynamics of a Salmonella Lytic Phage and Its Host: Implications of the Host Bacterial Growth Rate in Modelling,\" PLoS ONE (2014)",
+      "url": "https://doi.org/10.1371/journal.pone.0102507",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Microbiology, 6.2 The Viral Life Cycle",
+      "url": "https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-phage-2",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2b",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Growth and physiology of prokaryotic cells"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Phage are added to host cells growing at half their maximum rate. Compared with infection of cells growing at the maximum rate, which outcome best fits the passage's findings and model?",
+   "passage": "mcat-p-phage",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Fewer phage attach, each infected cell yields fewer phage, and lysis comes later"
+    },
+    {
+     "id": "B",
+     "text": "Fewer phage attach, each infected cell yields fewer phage, and lysis comes sooner"
+    },
+    {
+     "id": "C",
+     "text": "More phage attach, each infected cell yields fewer phage, and lysis comes later"
+    },
+    {
+     "id": "D",
+     "text": "More phage attach, each infected cell yields more phage, and lysis comes sooner"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The model ties adsorption to growth rate, and nongrowing, stationary-phase hosts gave smaller bursts and longer latent periods.",
+    "trap": "Slow hosts might seem easier targets, but the model makes adsorption rise with growth, so slower cells pick up fewer phage.",
+    "full": "The passage reports that infecting nongrowing, stationary-phase cells lowered the burst size and lengthened the latent period, and its best model made adsorption rise with growth rate. A culture at half the maximum rate lies between the two states, so all three changes should point the same way: less attachment, smaller bursts and later lysis. The underlying reason is that phage rely on the host's ribosomes, nucleotides and energy, which slow-growing cells have less of.",
+    "per_choice": {
+     "B": "Lysis came later, not sooner, in slow-growing hosts, since the latent period lengthened.",
+     "C": "The model ties adsorption to growth rate, so slower hosts adsorb fewer phage, not more.",
+     "D": "Bursts were smaller in nongrowing hosts, and adsorption fell with growth rate."
+    },
+    "refs": [
+     {
+      "name": "S. B. Santos et al., \"Population Dynamics of a Salmonella Lytic Phage and Its Host: Implications of the Host Bacterial Growth Rate in Modelling,\" PLoS ONE (2014)",
+      "url": "https://doi.org/10.1371/journal.pone.0102507",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Microbiology, 6.2 The Viral Life Cycle",
+      "url": "https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Microbiology, 9.1 How Microbes Grow",
+      "url": "https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-phage-3",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2b",
+   "skills": [
+    "Skill 3: reasoning about the design and execution of research",
+    "Genetics of prokaryotic cells"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Suppose host cells that survive in the bioreactor are phage-resistant mutants. Which result would best show that the mutations arose before the phage was added, rather than in response to it?",
+   "passage": "mcat-p-phage",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The number of resistant colonies varies widely among many parallel cultures."
+    },
+    {
+     "id": "B",
+     "text": "The number of resistant colonies is about the same in many parallel cultures."
+    },
+    {
+     "id": "C",
+     "text": "Resistant cells appear only after the phage has been in the culture for some hours."
+    },
+    {
+     "id": "D",
+     "text": "Resistant cells lose their resistance when grown for many generations without phage."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Mutations that occur at random while a culture grows arise early in some cultures and late in others, giving a wide spread of counts.",
+    "trap": "Similar counts in every culture is what a phage-induced response would give, not what random earlier mutation gives.",
+    "full": "This is the logic of the fluctuation test. If phage induced resistance, every culture exposed to it would have a similar small chance per cell, and counts would cluster tightly. If mutations arose at random during growth, a culture where one arose early would hold a large clone of resistant cells and others few or none, so counts would vary far more than chance sampling explains.",
+    "per_choice": {
+     "B": "Even counts across cultures are what the induced-response idea predicts.",
+     "C": "Timing in one culture cannot tell preexisting rare mutants, which take hours to grow, from induced ones.",
+     "D": "Reversion over time would suggest an unstable state; it does not show when the change first arose."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Microbiology, 11.5 Mutations",
+      "url": "https://openstax.org/books/microbiology/pages/11-5-mutations",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "J. Greenspan et al., \"Historical Highlight: The Luria-Delbrück Fluctuation Test,\" Pathogens and Immunity (2024)",
+      "url": "https://doi.org/10.20411/pai.v10i1.763",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-phage-4",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2b",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Viral life cycle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which prediction follows from the model's assumption about the adsorption rate?",
+   "passage": "mcat-p-phage",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Phage spread through the culture more slowly while host cells are growing fast, because cells divide away from phage."
+    },
+    {
+     "id": "B",
+     "text": "Phage spread through the culture more slowly once nutrients run low, even at the same cell and phage densities."
+    },
+    {
+     "id": "C",
+     "text": "Phage spread at the same rate in any growth phase, because adsorption depends only on how many cells and phage meet."
+    },
+    {
+     "id": "D",
+     "text": "Phage spread through the culture faster once nutrients run low, because starved cells take up more particles."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "In the model, adsorption rises with host growth rate, so slow-growing, starved cells pick up phage less often.",
+    "trap": "A constant adsorption rate is the older assumption that the passage says fitted poorly.",
+    "full": "The passage says fit improved when the adsorption rate was tied to host growth rate, because cell size and receptors change with growth phase. As nutrients run out and growth slows, each encounter is less likely to end in attachment, so infection spreads more slowly even with the same numbers of cells and phage. Together with smaller bursts in nongrowing cells, this helps explain how phage and host can coexist.",
+    "per_choice": {
+     "A": "This reverses the model's assumption, which links faster growth to more adsorption.",
+     "C": "That is the constant-rate assumption, which fitted the bioreactor data poorly.",
+     "D": "Phage attach to receptors; they are not taken up like nutrients, and the model links slow growth to less adsorption."
+    },
+    "refs": [
+     {
+      "name": "S. B. Santos et al., \"Population Dynamics of a Salmonella Lytic Phage and Its Host: Implications of the Host Bacterial Growth Rate in Modelling,\" PLoS ONE (2014)",
+      "url": "https://doi.org/10.1371/journal.pone.0102507",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Microbiology, 6.2 The Viral Life Cycle",
+      "url": "https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-phage-5",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2b",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Virus structure"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If the one-step experiment were repeated with a temperate phage whose burst size per lysed cell is also 58, how would the plateau in Figure 1 most likely compare?",
+   "passage": "mcat-p-phage",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Lower, because some infected cells would keep the phage as a prophage instead of lysing"
+    },
+    {
+     "id": "B",
+     "text": "The same, because each cell that lyses still releases an average of 58 phages"
+    },
+    {
+     "id": "C",
+     "text": "Higher, because prophage copies made as the host divides would add free phage"
+    },
+    {
+     "id": "D",
+     "text": "Lower, because cells carrying a prophage would take up and destroy free phage"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The plateau counts free phage per infected cell, so it falls when only some infected cells lyse.",
+    "trap": "Equal burst size per lysed cell does not mean an equal yield per infected cell when some cells never lyse.",
+    "full": "Figure 1 reports free phage per infected cell. A temperate phage may enter the lysogenic cycle, integrating as a prophage that is copied with the host chromosome and releases no virions during the experiment. Only the cells that take the lytic path burst, so the average yield per infected cell is 58 times the fraction that lyse, which is below 58.",
+    "per_choice": {
+     "B": "58 is the yield per lysed cell, but lysogenized cells add no free phage, so the average per infected cell drops.",
+     "C": "A prophage is copied inside the host genome; it does not release phage unless the cell switches to the lytic cycle.",
+     "D": "Lysogens block a second infection by the same phage; they do not destroy free phage in the medium."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 21.2 Virus Infections and Hosts",
+      "url": "https://openstax.org/books/biology-2e/pages/21-2-virus-infections-and-hosts",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Microbiology, 6.2 The Viral Life Cycle",
+      "url": "https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-cellcycle-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2c",
+   "skills": [
+    "Skill 4: data-based and statistical reasoning",
+    "Mitosis"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "About what percentage of all nocodazole-treated p53+ cells were in G2 rather than in mitosis?",
+   "passage": "mcat-p-cycle",
+   "choices": [
+    {
+     "id": "A",
+     "text": "39%"
+    },
+    {
+     "id": "B",
+     "text": "61%"
+    },
+    {
+     "id": "C",
+     "text": "17%"
+    },
+    {
+     "id": "D",
+     "text": "78%"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "G2/M cells were 78% and mitotic cells 61%, so G2 cells were about 78 − 61 = 17%.",
+    "trap": "The G2/M bar counts mitotic cells too, because DNA content cannot tell G2 from M.",
+    "full": "Flow cytometry puts G2 and mitotic cells in one 78% bar, since both have doubled DNA. The mitotic marker shows that 61% of all cells were in mitosis, so the rest of the bar, about 17%, were in G2. Most nocodazole-treated cells had entered mitosis and stalled there, held by the spindle checkpoint because no spindle could form.",
+    "per_choice": {
+     "A": "39% is half of 78%; nothing in the data splits the bar in half.",
+     "B": "61% is the share in mitosis, not in G2.",
+     "D": "78% is the whole G2/M bar, which includes the mitotic cells."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 10.3 Control of the Cell Cycle",
+      "url": "https://openstax.org/books/biology-2e/pages/10-3-control-of-the-cell-cycle",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 10.2 The Cell Cycle",
+      "url": "https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-cellcycle-2",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2c",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Mitosis"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How does the share of irradiated p53− cells in G2/M compare with that of irradiated p53+ cells, and what does it suggest?",
+   "passage": "mcat-p-cycle",
+   "choices": [
+    {
+     "id": "A",
+     "text": "About 2 times as large; without p53, damaged cells pass G1 but halt before mitosis"
+    },
+    {
+     "id": "B",
+     "text": "About 3 times as large; without p53, damaged cells pass G1 and go on to divide"
+    },
+    {
+     "id": "C",
+     "text": "About 3 times as large; without p53, damaged cells pass G1 but halt before mitosis"
+    },
+    {
+     "id": "D",
+     "text": "About 2 times as large; without p53, damaged cells halt at G1 and never replicate"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "62% against 21% is about threefold, and a mitotic index under 1% shows those cells did not enter mitosis.",
+    "trap": "Collecting in G2/M is not escape from every checkpoint; the low mitotic index shows the cells stopped before mitosis.",
+    "full": "Irradiated p53+ cells stay mostly in G1 (71%), with 21% in G2/M; irradiated p53− cells have 62% in G2/M, about three times as many. Without p53, damaged cells cannot hold at the G1 checkpoint, so they replicate. Their mitotic index stays under 1%, so a p53-independent checkpoint stops them before mitosis.",
+    "per_choice": {
+     "A": "62 divided by 21 is about 3, not 2.",
+     "B": "A mitotic index under 1% shows the cells were not dividing.",
+     "D": "The ratio is about 3, and only 28% of p53− cells were in G1."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 10.3 Control of the Cell Cycle",
+      "url": "https://openstax.org/books/biology-2e/pages/10-3-control-of-the-cell-cycle",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 10.4 Cancer and the Cell Cycle",
+      "url": "https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-cellcycle-3",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2c",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Mitosis"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Viewed under a microscope, most nocodazole-treated cells would show:",
+   "passage": "mcat-p-cycle",
+   "choices": [
+    {
+     "id": "A",
+     "text": "condensed chromosomes lined up at a metaphase plate on a spindle."
+    },
+    {
+     "id": "B",
+     "text": "condensed chromosomes, no nuclear envelope, and no metaphase plate."
+    },
+    {
+     "id": "C",
+     "text": "uncondensed chromatin inside an intact nuclear envelope."
+    },
+    {
+     "id": "D",
+     "text": "two sets of chromosomes pulled to opposite ends of the cell."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The cells entered mitosis (high mitotic index), so chromosomes condensed and the envelope broke down, but without microtubules no spindle can line them up.",
+    "trap": "A metaphase plate needs spindle microtubules attached to every kinetochore, which nocodazole prevents.",
+    "full": "Entry into mitosis condenses the chromosomes and breaks down the nuclear envelope, and the 61% mitotic index shows most cells got that far. Nocodazole prevents microtubule polymerization, so no spindle forms, kinetochores stay unattached, and the chromosomes are scattered. The M checkpoint, which checks kinetochore attachment, then holds the cells before anaphase.",
+    "per_choice": {
+     "A": "Alignment at the plate needs a spindle, which cannot form without microtubules.",
+     "C": "That describes G2, as after RO-3306, not cells that carry the mitotic mark.",
+     "D": "Anaphase needs a spindle and a satisfied M checkpoint; neither is possible here."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 10.2 The Cell Cycle",
+      "url": "https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 10.3 Control of the Cell Cycle",
+      "url": "https://openstax.org/books/biology-2e/pages/10-3-control-of-the-cell-cycle",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-cellcycle-4",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2c",
+   "skills": [
+    "Skill 3: reasoning about the design and execution of research",
+    "Biosignaling"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which change to the design would most strengthen the conclusion that RO-3306 acts by inhibiting CDK1?",
+   "passage": "mcat-p-cycle",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Adding a group of cells given the same DMSO alone"
+    },
+    {
+     "id": "B",
+     "text": "Measuring the mitotic index of untreated p53− cells as well"
+    },
+    {
+     "id": "C",
+     "text": "Giving X-rays and RO-3306 together to both cell lines"
+    },
+    {
+     "id": "D",
+     "text": "Treating cells with nocodazole for a longer time than 18 h"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "RO-3306 came dissolved in DMSO, but the control cells got no DMSO, so the solvent's own effect was not ruled out.",
+    "trap": "Adding the p53− untreated group fills a gap in the X-ray comparison, not in the RO-3306 one.",
+    "full": "A vehicle control receives everything except the drug itself. Here untreated cells served as the only control, so any effect of DMSO on the cell cycle is mixed up with the effect of RO-3306. Cells given DMSO alone would show how much of the G2 arrest comes from the inhibitor.",
+    "per_choice": {
+     "B": "That helps interpret the X-ray results in p53− cells; it says nothing about RO-3306.",
+     "C": "Combining treatments mixes two effects; it does not isolate what RO-3306 does.",
+     "D": "Nocodazole is a separate treatment, so changing its timing cannot test how RO-3306 acts."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 10.3 Control of the Cell Cycle",
+      "url": "https://openstax.org/books/biology-2e/pages/10-3-control-of-the-cell-cycle",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-klotho-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Endocrine system: mechanisms of hormone action"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which conclusion about the change in insulin sensitivity in Kl−/− mice do the results support?",
+   "passage": "mcat-p-klotho",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It requires vitamin D signaling, since it disappears when the VDR is also lost."
+    },
+    {
+     "id": "B",
+     "text": "It comes from Klotho acting on insulin signaling directly, apart from vitamin D."
+    },
+    {
+     "id": "C",
+     "text": "It results from losing VDR signaling, which by itself raises insulin sensitivity."
+    },
+    {
+     "id": "D",
+     "text": "It comes from a larger beta-cell mass, which releases more insulin per gram of body."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Double mutants have normal insulin sensitivity, so the Kl−/− change needs a working vitamin D receptor.",
+    "trap": "The proposed direct role of Klotho is the hypothesis being tested, and the double mutants argue against it.",
+    "full": "If Klotho regulated insulin signaling directly, mice lacking Klotho should keep their high insulin sensitivity even without the VDR. Instead the double mutants were normal, like VDR mutants. So the effect depends on vitamin D signaling, which runs unchecked in Kl−/− mice because FGF23 can no longer suppress calcitriol synthesis.",
+    "per_choice": {
+     "B": "A direct role would leave the change in place in double mutants, yet they were normal.",
+     "C": "VDR mutants alone had normal insulin sensitivity, so losing the VDR does not raise it.",
+     "D": "Beta-cell volume per body weight was similar in all groups, so beta-cell mass does not explain it."
+    },
+    "refs": [
+     {
+      "name": "R. Anour et al., \"Klotho Lacks a Vitamin D Independent Physiological Role in Glucose Homeostasis, Bone Turnover, and Steady-State PTH Secretion In Vivo,\" PLoS ONE (2012)",
+      "url": "https://doi.org/10.1371/journal.pone.0031376",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 17.5 The Parathyroid Glands",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-klotho-2",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Endocrine system: hormones and their sources"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which sequence best explains the high serum calcium and phosphate of Kl−/− mice?",
+   "passage": "mcat-p-klotho",
+   "choices": [
+    {
+     "id": "A",
+     "text": "FGF23 cannot act → more PTH is secreted → bone releases more calcium and phosphate"
+    },
+    {
+     "id": "B",
+     "text": "FGF23 acts more strongly → less calcitriol is made → the kidney excretes less calcium"
+    },
+    {
+     "id": "C",
+     "text": "FGF23 cannot act → more calcitriol is made → the gut absorbs more calcium and phosphate"
+    },
+    {
+     "id": "D",
+     "text": "Calcitonin cannot act → bone resorption rises → more calcium and phosphate enter blood"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Without Klotho, FGF23 cannot suppress calcitriol synthesis, and calcitriol raises intestinal uptake of both ions.",
+    "trap": "High PTH would also raise calcium, but Table 1 shows PTH was not raised in Kl−/− mice.",
+    "full": "FGF23 needs Klotho to signal in the kidney. When it cannot, synthesis of calcitriol is no longer held down, and calcitriol increases absorption of calcium and phosphate from the gut. Loss of FGF23's brake on renal phosphate reabsorption may add to the high phosphate. Removing the VDR in double mutants returned both ions to normal, which places vitamin D signaling in the middle of the chain.",
+    "per_choice": {
+     "A": "Table 1 shows PTH was not raised in Kl−/− mice.",
+     "B": "Klotho is FGF23's co-receptor, so losing it weakens FGF23 signaling rather than strengthening it.",
+     "D": "The passage gives no role to calcitonin, and double mutants show the defect depends on vitamin D signaling."
+    },
+    "refs": [
+     {
+      "name": "R. Anour et al., \"Klotho Lacks a Vitamin D Independent Physiological Role in Glucose Homeostasis, Bone Turnover, and Steady-State PTH Secretion In Vivo,\" PLoS ONE (2012)",
+      "url": "https://doi.org/10.1371/journal.pone.0031376",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 17.5 The Parathyroid Glands",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-klotho-3",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3a",
+   "skills": [
+    "Skill 3: reasoning about the design and execution of research",
+    "Endocrine system: hormones and their sources"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Why did the researchers feed the rescue diet to all four groups rather than only to the VDR mutants?",
+   "passage": "mcat-p-klotho",
+   "choices": [
+    {
+     "id": "A",
+     "text": "So that Kl−/− mice would become normocalcemic and could be compared with WT mice"
+    },
+    {
+     "id": "B",
+     "text": "So diet was the same in every group and VDR mutants did not develop high PTH"
+    },
+    {
+     "id": "C",
+     "text": "So that every group would absorb the same amount of calcium from the gut"
+    },
+    {
+     "id": "D",
+     "text": "So that the extra lactose would raise insulin sensitivity equally in all groups"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The diet prevents a known side effect in VDR mutants; giving it to everyone keeps diet from becoming a second variable.",
+    "trap": "Equal diet does not mean equal absorption: the whole point is that groups differ in vitamin D action on the gut.",
+    "full": "Without vitamin D action, VDR mutants absorb too little calcium and develop high PTH, which would affect bone, minerals and more. The rescue diet prevents this. Feeding it to every group means differences between genotypes can be traced to the genes, not to what the mice ate.",
+    "per_choice": {
+     "A": "Kl−/− mice stayed hypercalcemic on the diet, so this was not its effect.",
+     "C": "Absorption still depends on vitamin D signaling, which differs among the genotypes.",
+     "D": "The diet was chosen to protect mineral balance in VDR mutants; insulin sensitivity was an outcome, not a target."
+    },
+    "refs": [
+     {
+      "name": "R. Anour et al., \"Klotho Lacks a Vitamin D Independent Physiological Role in Glucose Homeostasis, Bone Turnover, and Steady-State PTH Secretion In Vivo,\" PLoS ONE (2012)",
+      "url": "https://doi.org/10.1371/journal.pone.0031376",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 17.5 The Parathyroid Glands",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-klotho-4",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Endocrine system: mechanisms of hormone action"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The results are consistent with each of the following EXCEPT:",
+   "passage": "mcat-p-klotho",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The high serum phosphate of Kl−/− mice requires signaling through the VDR."
+    },
+    {
+     "id": "B",
+     "text": "Losing Klotho does not change serum PTH in mice that also lack the VDR."
+    },
+    {
+     "id": "C",
+     "text": "Calcitriol's effects on its target cells require a working vitamin D receptor."
+    },
+    {
+     "id": "D",
+     "text": "Klotho acts on its own in the parathyroid glands to set PTH secretion."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "PTH was not raised in Kl−/− mice, and double mutants matched VDR mutants, so no Klotho effect on PTH appears apart from vitamin D.",
+    "trap": "Each of the other three is shown directly by Table 1 or follows from how the VDR mutants behave.",
+    "full": "If Klotho set PTH secretion on its own, removing it should change PTH whether or not the VDR works. But PTH was not raised in Kl−/− mice and was the same in double mutants as in VDR mutants. The other statements fit: phosphate returned to normal when the VDR was removed, PTH was unchanged by Klotho loss in VDR mutants, and VDR mutants needed a special diet because calcitriol cannot act without its receptor.",
+    "per_choice": {
+     "A": "Double mutants were normophosphatemic, so the high phosphate does depend on the VDR.",
+     "B": "Table 1 shows the same PTH in VDR mutants and double mutants.",
+     "C": "VDR mutants needed a rescue diet to avoid hyperparathyroidism, which shows calcitriol cannot act without the receptor."
+    },
+    "refs": [
+     {
+      "name": "R. Anour et al., \"Klotho Lacks a Vitamin D Independent Physiological Role in Glucose Homeostasis, Bone Turnover, and Steady-State PTH Secretion In Vivo,\" PLoS ONE (2012)",
+      "url": "https://doi.org/10.1371/journal.pone.0031376",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 17.5 The Parathyroid Glands",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-klotho-5",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Endocrine system: hormones and their sources"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Kl−/− mice are given a drug that blocks the kidney enzyme that makes calcitriol. Based on the passage, which outcome is most likely?",
+   "passage": "mcat-p-klotho",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Serum calcium rises further, because PTH secretion rises when calcitriol falls."
+    },
+    {
+     "id": "B",
+     "text": "Serum calcium and phosphate move toward normal, as in the double mutants."
+    },
+    {
+     "id": "C",
+     "text": "Serum calcium and phosphate stay high, because Klotho acts on the gut directly."
+    },
+    {
+     "id": "D",
+     "text": "Serum phosphate falls below normal, because FGF23 now acts with no opposition."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Blocking calcitriol synthesis cuts the same link in the chain that removing the VDR cut.",
+    "trap": "PTH may rise somewhat when calcitriol falls, but the double mutants show that losing vitamin D action normalizes minerals in Kl−/− mice.",
+    "full": "The double mutants show that the mineral defects of Kl−/− mice need vitamin D signaling. Stopping calcitriol synthesis removes the hormone instead of its receptor, so it should have a similar effect, lowering calcium and phosphate toward normal. Earlier work cited in the paper did just this by deleting the enzyme, 1α-hydroxylase, in Klotho knockout mice.",
+    "per_choice": {
+     "A": "The double mutants returned to normal calcium on the same diet, so a further rise is not expected.",
+     "C": "The passage gives Klotho no direct action on the gut, and its effects on minerals ran through vitamin D.",
+     "D": "FGF23 still cannot act without Klotho, so it cannot drive phosphate below normal."
+    },
+    "refs": [
+     {
+      "name": "R. Anour et al., \"Klotho Lacks a Vitamin D Independent Physiological Role in Glucose Homeostasis, Bone Turnover, and Steady-State PTH Secretion In Vivo,\" PLoS ONE (2012)",
+      "url": "https://doi.org/10.1371/journal.pone.0031376",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 17.5 The Parathyroid Glands",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-lifters-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3b",
+   "skills": [
+    "Skill 3: reasoning about the design and execution of research",
+    "Specialized cell: muscle cell"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which explanation best accounts for the homogenate method giving a higher share of MHC I and IIx than the single-fiber method?",
+   "passage": "mcat-p-lifters",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Hybrid fibers add both isoforms to the protein totals but are counted as hybrids one by one."
+    },
+    {
+     "id": "B",
+     "text": "Pure IIx fibers are too small to dissect, so the single-fiber method misses ones the homogenate detects."
+    },
+    {
+     "id": "C",
+     "text": "Grinding the muscle breaks down MHC IIa protein faster than MHC I and IIx protein."
+    },
+    {
+     "id": "D",
+     "text": "The homogenate pieces came from a part of the muscle with more slow-twitch fibers."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Ground muscle reports protein, not fibers, so the MHC I inside I/IIa hybrids and the IIx inside IIa/IIx hybrids show up as I and IIx.",
+    "trap": "Missing small IIx fibers would also raise the homogenate's IIx, but it cannot explain the higher MHC I.",
+    "full": "The single-fiber method classes each fiber, so a fiber with both I and IIa is counted as a hybrid. In a homogenate, that same fiber's MHC I joins the MHC I total. The lifters had 5% I/IIa and 6% IIa/IIx fibers, which fits the homogenate's higher I (31 against 23%) and its 3% IIx when no pure IIx fibers were found.",
+    "per_choice": {
+     "B": "This could account for IIx at most; it leaves the higher MHC I unexplained.",
+     "C": "Nothing in the passage suggests one isoform breaks down faster, and IIa came out nearly the same by both methods.",
+     "D": "The passage gives no sign of separate sites, and a site difference would not single out the hybrid isoforms."
+    },
+    "refs": [
+     {
+      "name": "N. Serrano et al., \"Extraordinary fast-twitch fiber abundance in elite weightlifters,\" PLOS ONE (2019)",
+      "url": "https://doi.org/10.1371/journal.pone.0207975",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 10.5 Types of Muscle Fibers",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-5-types-of-muscle-fibers",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-lifters-2",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3b",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Muscle system"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Compared with the vastus lateralis of an untrained adult, the lifters' vastus lateralis is LEAST likely to show:",
+   "passage": "mcat-p-lifters",
+   "choices": [
+    {
+     "id": "A",
+     "text": "a greater share of fibers with fast myosin ATPase."
+    },
+    {
+     "id": "B",
+     "text": "a greater share of fibers that are fast yet largely aerobic."
+    },
+    {
+     "id": "C",
+     "text": "a greater share of fibers that hydrolyze ATP slowly."
+    },
+    {
+     "id": "D",
+     "text": "a greater share of fibers that fatigue less than IIx fibers."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Slow ATP hydrolysis marks MHC I fibers, which made up only 23% of the lifters' fibers.",
+    "trap": "Fast fibers are often pictured as purely glycolytic, but IIa fibers are fast and largely aerobic.",
+    "full": "The lifters' muscle is dominated by IIa fibers. These have fast myosin ATPase, so they contract quickly, but they rely mainly on aerobic respiration and tire more slowly than IIx fibers, which is why they are called intermediate. Slow ATP hydrolysis is the mark of type I fibers, which these athletes have in unusually small numbers.",
+    "per_choice": {
+     "A": "IIa fibers have fast myosin ATPase, and they make up most of the lifters' fibers.",
+     "B": "IIa fibers are fast oxidative fibers: fast to contract but largely aerobic.",
+     "D": "IIa fibers resist fatigue better than IIx fibers, and they dominate here."
+    },
+    "refs": [
+     {
+      "name": "N. Serrano et al., \"Extraordinary fast-twitch fiber abundance in elite weightlifters,\" PLOS ONE (2019)",
+      "url": "https://doi.org/10.1371/journal.pone.0207975",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 10.5 Types of Muscle Fibers",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-5-types-of-muscle-fibers",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-lifters-4",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3b",
+   "skills": [
+    "Skill 3: reasoning about the design and execution of research",
+    "Muscle system"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What most limits the conclusion that greater body mass leads to more IIa/IIx hybrid fibers?",
+   "passage": "mcat-p-lifters",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Body mass was measured in kilograms, while fiber types were measured as percentages."
+    },
+    {
+     "id": "B",
+     "text": "Hybrid fibers were counted by the single-fiber method instead of by the homogenate method."
+    },
+    {
+     "id": "C",
+     "text": "The women and men in the study were not matched for their years of competition."
+    },
+    {
+     "id": "D",
+     "text": "The link rests on a few heavyweights, who may differ from lighter lifters in other ways."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Four heavyweights hold almost all the hybrids, so body mass is tangled with weight class and anything that goes with it.",
+    "trap": "Mismatched experience between sexes is a real flaw, but it bears on sex comparisons, not on the body mass link.",
+    "full": "A correlation built mostly on four people is fragile, and those four share more than body mass: weight class, how they train and possibly genetics. Any of these could raise the IIa/IIx share. So the data show that heavier lifters had more hybrids, not that body mass caused it.",
+    "per_choice": {
+     "A": "Different units do not stop two measures from being correlated.",
+     "B": "Only the single-fiber method can find hybrids at all, so this is a strength.",
+     "C": "That concerns comparisons between sexes, not the link between body mass and hybrids."
+    },
+    "refs": [
+     {
+      "name": "N. Serrano et al., \"Extraordinary fast-twitch fiber abundance in elite weightlifters,\" PLOS ONE (2019)",
+      "url": "https://doi.org/10.1371/journal.pone.0207975",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-lifters-5",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Nervous system: structure and function"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "During a light warm-up lift, the force from these lifters' vastus lateralis would come mostly from fibers of which type, and why?",
+   "passage": "mcat-p-lifters",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Type IIa, because they make up most of the fibers in the muscle"
+    },
+    {
+     "id": "B",
+     "text": "Type IIa, because they combine fast myosin with high resistance to fatigue"
+    },
+    {
+     "id": "C",
+     "text": "Type I, because slow fibers develop the most force per motor unit"
+    },
+    {
+     "id": "D",
+     "text": "Type I, because the small motor units that contain them are recruited first"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Motor units are recruited from small to large; small units of slow fibers carry light loads, whatever share of fibers they make up.",
+    "trap": "Abundance does not decide which fibers work first; the order of recruitment does.",
+    "full": "The nervous system grades force by recruiting motor units in order of size. Small motor neurons, which reach threshold first, supply small groups of slow, fatigue-resistant fibers. Larger units, supplying fast fibers, are added only as more force is needed, so a light lift relies on type I fibers even in muscle where they are only 23% of fibers.",
+    "per_choice": {
+     "A": "Abundance does not set recruitment order; small units fire first even when their fibers are few.",
+     "B": "These are true traits of IIa fibers, but they are recruited after small slow units, at higher forces.",
+     "C": "Slow motor units are small and produce little force; they are used first because their neurons reach threshold first."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 10.4 Nervous System Control of Muscle Tension",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 10.5 Types of Muscle Fibers",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-5-types-of-muscle-fibers",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-aqp2-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3b",
+   "skills": [
+    "Skill 4: data-based and statistical reasoning",
+    "Excretory system"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Compared with WT mice of the same sex, how did loss of B1 change the rise in urine osmolality?",
+   "passage": "mcat-p-aqp2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It fell by more than half in females and fell slightly in males."
+    },
+    {
+     "id": "B",
+     "text": "It fell slightly in females and rose by more than half in males."
+    },
+    {
+     "id": "C",
+     "text": "It fell by more than half in females and rose slightly in males."
+    },
+    {
+     "id": "D",
+     "text": "It fell by more than half in both females and males."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Females went from 1,526 to 644 mOsm/kg; males from 686 to 796.",
+    "trap": "Losing a pump might be expected to weaken concentrating in both sexes, but the males' rise grew a little.",
+    "full": "In WT mice, females raised their osmolality about twice as much as males. Without B1, the females' rise fell to 644 mOsm/kg, less than half of 1,526, while the males' rise went from 686 to 796, a small change the authors read as no loss of concentrating ability. So the female advantage disappeared because the females lost their extra response, and every group still concentrated by several hundred mOsm/kg.",
+    "per_choice": {
+     "A": "Knockout males rose by 796 against 686 in WT males, an increase rather than a fall.",
+     "B": "The females' fall was large, from 1,526 to 644, and the males' change was small.",
+     "D": "The males' rise went up from 686 to 796, not down."
+    },
+    "refs": [
+     {
+      "name": "A. V. Nair et al., \"Sex-dependent differences in water homeostasis in wild-type and V-ATPase B1-subunit deficient mice,\" PLOS ONE (2019)",
+      "url": "https://doi.org/10.1371/journal.pone.0219940",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 25.8 Endocrine Regulation of Kidney Function",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-aqp2-3",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3b",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Excretory system"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Apart from the concentrating results, B1 knockout mice given an acid load would most likely show, compared with WT mice:",
+   "passage": "mcat-p-aqp2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "less acidic urine and a smaller fall in blood pH."
+    },
+    {
+     "id": "B",
+     "text": "more acidic urine and a greater fall in blood pH."
+    },
+    {
+     "id": "C",
+     "text": "more acidic urine and a smaller fall in blood pH."
+    },
+    {
+     "id": "D",
+     "text": "less acidic urine and a greater fall in blood pH."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Without a working V-ATPase, intercalated cells pump less H⁺ into the urine, so acid is retained in the blood.",
+    "trap": "Pairing less acidic urine with protected blood pH forgets that the acid not excreted stays in the body.",
+    "full": "Intercalated cells use apical proton pumps to secrete H⁺ into the forming urine, which removes acid from the body. With the V-ATPase impaired, the urine cannot be made as acidic, and the H⁺ that is not excreted stays in the blood, so an acid load drops blood pH further. This pattern is a form of distal renal tubular acidosis.",
+    "per_choice": {
+     "A": "Acid not secreted into the urine stays in the blood, so blood pH would fall more, not less.",
+     "B": "Weaker proton pumping makes the urine less acidic, not more.",
+     "C": "Both parts are reversed: the urine would be less acidic and the blood more acidic."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 25.9 Regulation of Fluid Volume and Composition",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-9-regulation-of-fluid-volume-and-composition",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 25.6 Tubular Reabsorption",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "A. V. Nair et al., \"Sex-dependent differences in water homeostasis in wild-type and V-ATPase B1-subunit deficient mice,\" PLOS ONE (2019)",
+      "url": "https://doi.org/10.1371/journal.pone.0219940",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-aqp2-4",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3b",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Excretory system"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Each of the following would be expected to lower the maximum urine osmolality WT females reach after water deprivation EXCEPT:",
+   "passage": "mcat-p-aqp2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "a drug that blocks the Na⁺–K⁺–2Cl⁻ cotransporter in the loop of Henle."
+    },
+    {
+     "id": "B",
+     "text": "a drug that blocks ADH receptors on principal cells."
+    },
+    {
+     "id": "C",
+     "text": "a small rise in plasma osmolality above its usual value."
+    },
+    {
+     "id": "D",
+     "text": "a loss of urea from the inner medullary interstitium."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "A rise in plasma osmolality increases ADH release, which helps rather than hinders concentration.",
+    "trap": "Urea loss sounds harmless, but urea makes up much of the inner medullary gradient that pulls water out of the duct.",
+    "full": "Urine can become only as concentrated as the medullary interstitium around the collecting duct, and only if AQP2 lets water out. Blocking the cotransporter in the thick ascending limb weakens the gradient, washing out urea lowers it in the inner medulla, and blocking ADH receptors keeps AQP2 out of the apical membrane. A rise in plasma osmolality does the opposite: it boosts ADH release.",
+    "per_choice": {
+     "A": "Blocking this transporter weakens the medullary gradient, as loop diuretics do.",
+     "B": "Without ADH signaling, AQP2 stays in vesicles and little water leaves the duct.",
+     "D": "Urea in the inner medulla adds to the gradient, so losing it lowers maximum osmolality."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 25.5 Physiology of Urine Formation",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 25.6 Tubular Reabsorption",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 25.8 Endocrine Regulation of Kidney Function",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-aqp2-5",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3b",
+   "skills": [
+    "Skill 3: reasoning about the design and execution of research",
+    "Excretory system"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which experiment would best test whether B1 knockout females concentrate poorly because their principal cells respond less to ADH, rather than because they release less ADH?",
+   "passage": "mcat-p-aqp2",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Measure plasma ADH in both genotypes after water deprivation and compare the levels."
+    },
+    {
+     "id": "B",
+     "text": "Give both genotypes free water after deprivation and compare how fast urine dilutes."
+    },
+    {
+     "id": "C",
+     "text": "Give both genotypes one dose of an ADH-receptor agonist and compare urine osmolality."
+    },
+    {
+     "id": "D",
+     "text": "Repeat the water deprivation for 24 h instead of 12 h and compare urine osmolality."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "A fixed dose of agonist bypasses the animal's own ADH release, so any remaining difference must lie in the kidney's response.",
+    "trap": "Measuring ADH would show whether release differs, but it cannot show whether the cells respond less to the same signal.",
+    "full": "If knockout females concentrate less even when both genotypes get the same receptor stimulus, the defect lies downstream of the hormone, in the duct cells, which fits their low AQP2. If the difference disappears, the problem was in how much ADH they released. Measuring plasma ADH alone tests only half the question.",
+    "per_choice": {
+     "A": "This tests release only; equal ADH levels would still leave the response question open.",
+     "B": "Dilution after drinking tests the opposite process, when ADH falls.",
+     "D": "A longer deprivation changes the stimulus but cannot separate hormone release from hormone response."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 25.8 Endocrine Regulation of Kidney Function",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "A. V. Nair et al., \"Sex-dependent differences in water homeostasis in wild-type and V-ATPase B1-subunit deficient mice,\" PLOS ONE (2019)",
+      "url": "https://doi.org/10.1371/journal.pone.0219940",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-peroxisome-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2a",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Membrane-bound organelles and characteristics of eukaryotic cells"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Cells that cannot form peroxisomes would be expected to show all of the following EXCEPT:",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "a buildup of fatty acids that are normally oxidized in the organelle."
+    },
+    {
+     "id": "B",
+     "text": "a reduced ability to break down hydrogen peroxide made in oxidation reactions."
+    },
+    {
+     "id": "C",
+     "text": "a reduced ability to detoxify alcohol and some other poisons in the liver."
+    },
+    {
+     "id": "D",
+     "text": "a failure to add sugar chains to proteins bound for secretion."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Adding sugar chains to secretory proteins is the job of the rough ER and Golgi, not of peroxisomes.",
+    "trap": "Peroxisomes are single-membrane vesicles like lysosomes, which may tempt a link to the secretory pathway.",
+    "full": "Peroxisomes carry out oxidation reactions that break down fatty acids and amino acids, and in liver cells they detoxify alcohol and other poisons. These reactions release hydrogen peroxide, which enzymes in the same organelle break down into water and oxygen. Glycosylation of secreted proteins begins in the rough ER and continues in the Golgi apparatus, so it would continue without peroxisomes.",
+    "per_choice": {
+     "A": "Peroxisomes oxidize fatty acids, so without them these fatty acids build up.",
+     "B": "Peroxisomal enzymes break down the hydrogen peroxide made by their own oxidation reactions.",
+     "C": "Liver peroxisomes detoxify alcohol and other poisons."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 4.3 Eukaryotic Cells",
+      "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-junction-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2a",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Tissues formed from eukaryotic cells"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In an autoimmune disease, antibodies attack the cadherin proteins of desmosomes in the epidermis. Which outcome is most likely?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Fluid leaks between keratinocytes because the seal between them is lost."
+    },
+    {
+     "id": "B",
+     "text": "Ions no longer pass directly from one keratinocyte to the next."
+    },
+    {
+     "id": "C",
+     "text": "Keratinocytes detach from the basement membrane beneath the epidermis."
+    },
+    {
+     "id": "D",
+     "text": "Layers of keratinocytes separate under friction, forming blisters."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Desmosomes are anchoring junctions that hold neighboring cells together against mechanical stress.",
+    "trap": "Detachment from the basement membrane involves hemidesmosomes, which bind cells to the matrix, not to each other.",
+    "full": "Desmosomes link adjacent cells through cadherins tied to intermediate filaments inside each cell, spreading stress across the sheet. If they fail, cells in the stratified epidermis pull apart from each other when the skin is rubbed, and fluid fills the gap as a blister. Sealing belongs to tight junctions and direct ion flow to gap junctions.",
+    "per_choice": {
+     "A": "A seal against leaks between cells is the job of tight junctions.",
+     "B": "Direct passage of ions between cells is the job of gap junctions.",
+     "C": "Binding to the basement membrane is done by hemidesmosomes, which link cells to the matrix."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 4.2 Epithelial Tissue",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-retro-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2b",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Viral life cycle"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A drug blocks the integrase of a retrovirus. In a newly infected culture, which step would fail?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Joining the viral DNA copy into a host chromosome"
+    },
+    {
+     "id": "B",
+     "text": "Copying the viral RNA genome into double-stranded DNA"
+    },
+    {
+     "id": "C",
+     "text": "Fusing the viral envelope with the host cell membrane"
+    },
+    {
+     "id": "D",
+     "text": "Budding of new virions from the host cell surface"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Integrase inserts the DNA made by reverse transcriptase into host DNA, forming the provirus.",
+    "trap": "Reverse transcription comes just before integration and uses a different viral enzyme.",
+    "full": "A retrovirus enters, and reverse transcriptase copies its RNA genome into double-stranded DNA. Integrase then joins this DNA into a host chromosome as a provirus, which the host's RNA polymerase transcribes. With integration blocked, the DNA copy is made but no provirus forms, so viral genes are poorly expressed and few new virions are made.",
+    "per_choice": {
+     "B": "That step is done by reverse transcriptase, before integrase acts.",
+     "C": "Fusion happens at entry, well before integrase has anything to act on.",
+     "D": "Budding is the last step; it fails only because it depends on the earlier integration."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Microbiology, 6.2 The Viral Life Cycle",
+      "url": "https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Biology 2e, 21.2 Virus Infections and Hosts",
+      "url": "https://openstax.org/books/biology-2e/pages/21-2-virus-infections-and-hosts",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-oocyte-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2c",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Reproductive system"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A drug prevents a sperm from triggering the egg's response at fertilization. At what stage would the egg's nucleus most likely remain?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Metaphase II, with one polar body already formed"
+    },
+    {
+     "id": "B",
+     "text": "Prophase I, with no polar body yet formed"
+    },
+    {
+     "id": "C",
+     "text": "Metaphase I, with one polar body already formed"
+    },
+    {
+     "id": "D",
+     "text": "Telophase II, with two polar bodies already formed"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The ovulated secondary oocyte is arrested at metaphase II and completes meiosis II only after fertilization.",
+    "trap": "Prophase I is also an arrest point, but it ends before ovulation, when meiosis I is finished.",
+    "full": "Primary oocytes arrest in prophase I until hormonal signals before ovulation lead them to finish meiosis I, which yields a secondary oocyte and the first polar body. A second arrest follows at metaphase II, and the egg is ovulated in this state. Only fertilization releases it to finish meiosis II and produce the second polar body.",
+    "per_choice": {
+     "B": "The prophase I arrest ends before ovulation; the ovulated cell has already finished meiosis I.",
+     "C": "Metaphase I comes before the first polar body forms, since that polar body is the product of meiosis I.",
+     "D": "Telophase II and the second polar body come only after fertilization."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Biology 2e, 43.3 Human Reproductive Anatomy and Gametogenesis",
+      "url": "https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-germ-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc2",
+   "subtype": "2c",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Embryogenesis"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Cells of the ectoderm in an early embryo are given a heritable label. Labeled cells would later be found in all of the following EXCEPT:",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "the neurons of the spinal cord."
+    },
+    {
+     "id": "B",
+     "text": "the tubules of the kidney."
+    },
+    {
+     "id": "C",
+     "text": "the epidermis of the skin."
+    },
+    {
+     "id": "D",
+     "text": "the cells that form the nails."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The kidneys come from mesoderm; nervous system, epidermis, hair and nails come from ectoderm.",
+    "trap": "The kidney sits beside the skin and spinal cord in an EXCEPT list, but it belongs with muscle, blood and bone.",
+    "full": "In gastrulation, the epiblast forms three germ layers. Ectoderm gives rise to the central and peripheral nervous systems, sensory organs, epidermis, hair and nails. Mesoderm becomes the skeleton, muscles, connective tissue, heart, blood vessels and kidneys, and endoderm forms the lining of the gut and organs that bud from it.",
+    "per_choice": {
+     "A": "The spinal cord is part of the central nervous system, which comes from ectoderm.",
+     "C": "The epidermis comes from ectoderm.",
+     "D": "Nails come from ectoderm."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 28.2 Embryonic Development",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-potassium-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3a",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Nerve cell"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Raising extracellular K⁺ from 4 to 10 mM depolarizes a resting neuron. If the depolarization lasts, why does the neuron become less able to fire action potentials?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Voltage-gated Na⁺ channels become inactivated and stay that way."
+    },
+    {
+     "id": "B",
+     "text": "The Na⁺/K⁺ pump stops working, so the Na⁺ gradient soon runs down."
+    },
+    {
+     "id": "C",
+     "text": "The membrane potential moves away from threshold, so stimuli fall short."
+    },
+    {
+     "id": "D",
+     "text": "Voltage-gated K⁺ channels close, so the cell cannot repolarize."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Lasting depolarization opens and then inactivates Na⁺ channels, and they cannot reset until the membrane repolarizes.",
+    "trap": "Moving away from threshold describes low K⁺ and hyperpolarization, the reverse of this case.",
+    "full": "Raising outside K⁺ shrinks the K⁺ gradient, so the resting potential becomes less negative. At first this brings the cell closer to threshold. But voltage-gated Na⁺ channels close their inactivation gates soon after depolarizing and reopen only when the membrane returns to a negative potential. With depolarization sustained, more and more channels remain inactivated, too few are available, and action potentials fail.",
+    "per_choice": {
+     "B": "The pump keeps running; high outside K⁺ does not stop it or run down the Na⁺ gradient quickly.",
+     "C": "Depolarization moves the membrane toward threshold, not away from it.",
+     "D": "Depolarization opens voltage-gated K⁺ channels rather than closing them."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 12.4 The Action Potential",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 26.3 Electrolyte Balance",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-3-electrolyte-balance",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-steroid-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3a",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Endocrine system: hormones and their sources"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A patient has taken a high dose of a synthetic glucocorticoid for months. Compared with before treatment, which pattern is expected?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Lower ACTH and a smaller adrenal cortex"
+    },
+    {
+     "id": "B",
+     "text": "Lower ACTH and a larger adrenal cortex"
+    },
+    {
+     "id": "C",
+     "text": "Higher ACTH and a smaller adrenal cortex"
+    },
+    {
+     "id": "D",
+     "text": "Higher ACTH and a larger adrenal cortex"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The drug feeds back on the hypothalamus and anterior pituitary, lowering CRH and ACTH, and the cortex shrinks without ACTH.",
+    "trap": "A smaller adrenal cortex might seem to call for more ACTH, but here the low ACTH is what shrinks it.",
+    "full": "Cortisol, and drugs that act like it, inhibit release of CRH from the hypothalamus and ACTH from the anterior pituitary. ACTH is what drives the adrenal cortex to make glucocorticoids and keeps it full size, so months without it lead to atrophy of the cortex. This is why such drugs are tapered rather than stopped at once.",
+    "per_choice": {
+     "B": "Without ACTH stimulation, the adrenal cortex shrinks rather than grows.",
+     "C": "A glucocorticoid suppresses ACTH through negative feedback, so ACTH falls.",
+     "D": "High ACTH with a large cortex is the pattern of an ACTH-secreting tumor, not of glucocorticoid treatment."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 17.6 The Adrenal Glands",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 17.3 The Pituitary Gland and Hypothalamus",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-receptor-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3a",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Endocrine system: mechanisms of hormone action"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Each of the following hormones binds mainly to a receptor on the outer surface of its target cells EXCEPT:",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "epinephrine."
+    },
+    {
+     "id": "B",
+     "text": "glucagon."
+    },
+    {
+     "id": "C",
+     "text": "thyroxine."
+    },
+    {
+     "id": "D",
+     "text": "antidiuretic hormone."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Thyroid hormones are lipid-soluble and act on receptors inside the cell that change gene transcription.",
+    "trap": "Thyroxine and epinephrine are both made from tyrosine, so it is tempting to class them together.",
+    "full": "Most hormones built from amino acids cannot cross the plasma membrane, so they bind surface receptors and act through second messengers such as cAMP. Thyroid hormones are the exception: although derived from an amino acid, they are lipid-soluble, enter the cell and bind receptors that act on DNA. Epinephrine, glucagon and ADH all bind surface receptors.",
+    "per_choice": {
+     "A": "Epinephrine is an amine hormone that binds surface adrenergic receptors.",
+     "B": "Glucagon is a peptide and binds a receptor on the cell surface.",
+     "D": "ADH is a peptide and binds a receptor on the surface of principal cells."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 17.2 Hormones",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-cck-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3b",
+   "skills": [
+    "Skill 1: knowledge of scientific concepts and principles",
+    "Digestive system"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A drug blocks the receptors for cholecystokinin (CCK). Digestion of which nutrient would be most impaired?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Fats in the small intestine"
+    },
+    {
+     "id": "B",
+     "text": "Proteins in the stomach"
+    },
+    {
+     "id": "C",
+     "text": "Starch in the mouth"
+    },
+    {
+     "id": "D",
+     "text": "Water in the large intestine"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "CCK triggers bile release from the gallbladder and enzyme-rich pancreatic juice, both needed for fat digestion in the duodenum.",
+    "trap": "Pancreatic juice also digests protein, but protein digestion in the stomach relies on pepsin, which CCK does not control.",
+    "full": "CCK is released by cells in the duodenum when fatty, protein-rich chyme arrives. It stimulates the gallbladder to contract, releasing bile that emulsifies fat, and the pancreas to release digestive enzymes, including lipase. Without CCK signaling, fat would be poorly emulsified and digested.",
+    "per_choice": {
+     "B": "Gastric protein digestion uses pepsin, which CCK does not control.",
+     "C": "Salivary amylase in the mouth acts before CCK is ever released.",
+     "D": "Water absorption in the colon does not depend on CCK and is not digestion."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 23.5 The Small and Large Intestines",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "read": "2026-12-26"
+     },
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 23.6 Accessory Organs in Digestion",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "mcat-capillary-1",
+   "exam": "mcat",
+   "section": "bio",
+   "type": "bio.fc3",
+   "subtype": "3b",
+   "skills": [
+    "Skill 2: scientific reasoning and problem-solving",
+    "Circulatory system"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Capillary hydrostatic pressure is about 35 mm Hg at the arterial end and 18 mm Hg at the venous end, and interstitial pressures are negligible. In liver failure, plasma colloid osmotic pressure falls from 25 to 15 mm Hg. What is the net filtration pressure now?",
+   "passage": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "About 20 mm Hg outward at the arterial end and about 7 mm Hg inward at the venous end"
+    },
+    {
+     "id": "B",
+     "text": "About 20 mm Hg outward at the arterial end and about 3 mm Hg outward at the venous end"
+    },
+    {
+     "id": "C",
+     "text": "About 10 mm Hg outward at the arterial end and about 3 mm Hg outward at the venous end"
+    },
+    {
+     "id": "D",
+     "text": "About 20 mm Hg outward at the arterial end and about 3 mm Hg inward at the venous end"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Net filtration pressure is hydrostatic minus colloid osmotic pressure: 35 − 15 = 20 outward, and 18 − 15 = 3, still outward.",
+    "trap": "Keeping the normal 7 mm Hg inward pull at the venous end forgets that the lower osmotic pressure acts along the whole capillary.",
+    "full": "With interstitial pressures negligible, net filtration pressure is capillary hydrostatic pressure minus blood colloid osmotic pressure. Normally that is 35 − 25 = 10 out at the arterial end and 18 − 25 = −7, inward, at the venous end. With osmotic pressure at 15, filtration rises to 20 at the arterial end and fluid still leaves at the venous end (3 mm Hg), so fluid builds up in the tissues as edema unless lymph can carry it away.",
+    "per_choice": {
+     "A": "−7 mm Hg is the normal venous value; with colloid osmotic pressure at 15, it becomes 18 − 15 = +3.",
+     "C": "10 mm Hg is the normal arterial value; with colloid osmotic pressure at 15, it becomes 35 − 15 = 20.",
+     "D": "18 − 15 is positive, so the 3 mm Hg points outward, not inward."
+    },
+    "refs": [
+     {
+      "name": "OpenStax Anatomy and Physiology 2e, 20.3 Capillary Exchange",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-3-capillary-exchange",
+      "read": "2026-12-26"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

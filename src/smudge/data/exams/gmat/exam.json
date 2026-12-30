@@ -1,0 +1,332 @@
+{
+  "id": "gmat",
+  "name": "GMAT",
+  "full_name": "Graduate Management Admission Test",
+  "scale": {
+    "min": 205,
+    "max": 805,
+    "unit": "total scaled score (60-90 per section)",
+    "scored_questions": 64,
+    "kind": "points",
+    "shown": "GMAC reports 60 to 90 for each section and 205 to 805 in total, in 10-point steps, with percentile ranks. The three sections count equally. There is no passing score. This app counts what you got right. It cannot turn that into a GMAT score."
+  },
+  "sections": [
+    {
+      "id": "quant",
+      "name": "Quantitative Reasoning",
+      "short": "Quant",
+      "scored_sections": 1,
+      "questions_per_section": 21,
+      "scored_questions_per_test": 21,
+      "minutes": 45,
+      "seconds_per_question": 129,
+      "blocks": [
+        {
+          "name": "Quant",
+          "questions": 21,
+          "minutes": 45
+        }
+      ],
+      "unlike": [
+        "The real GMAT picks each question from how you did on the ones before, and you cannot skip. At the end you can change up to 3 answers. Here you can move around."
+      ]
+    },
+    {
+      "id": "verbal",
+      "name": "Verbal Reasoning",
+      "short": "Verbal",
+      "scored_sections": 1,
+      "questions_per_section": 23,
+      "scored_questions_per_test": 23,
+      "minutes": 45,
+      "seconds_per_question": 117,
+      "blocks": [
+        {
+          "name": "Verbal",
+          "questions": 23,
+          "minutes": 45,
+          "shape": {
+            "says": "Reading passages and short arguments, mixed. The makers do not publish how many of each",
+            "order": "mixed",
+            "parts": [
+              {
+                "name": "passages",
+                "types": [
+                  "verbal.rc"
+                ],
+                "sets": [
+                  3,
+                  3
+                ],
+                "each": [
+                  3,
+                  4
+                ],
+                "questions": [
+                  9,
+                  12
+                ]
+              },
+              {
+                "name": "critical reasoning",
+                "types": [
+                  "verbal.cr_assumption",
+                  "verbal.cr_inference"
+                ],
+                "questions": [
+                  11,
+                  14
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "unlike": [
+        "The real GMAT picks each question from how you did on the ones before, and you cannot skip. At the end you can change up to 3 answers. Here you can move around."
+      ]
+    },
+    {
+      "id": "di",
+      "name": "Data Insights",
+      "short": "DI",
+      "scored_sections": 1,
+      "questions_per_section": 20,
+      "scored_questions_per_test": 20,
+      "minutes": 45,
+      "seconds_per_question": 135,
+      "blocks": [
+        {
+          "name": "Data Insights",
+          "questions": 20,
+          "minutes": 45,
+          "shape": {
+            "says": "Five kinds, mixed. The makers do not publish how many of each",
+            "order": "mixed",
+            "parts": [
+              {
+                "name": "data sufficiency",
+                "types": [
+                  "di.data_sufficiency"
+                ],
+                "questions": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "name": "two-part",
+                "types": [
+                  "di.two_part"
+                ],
+                "questions": [
+                  3,
+                  5
+                ]
+              },
+              {
+                "name": "multi-source sets",
+                "types": [
+                  "di.msr"
+                ],
+                "sets": [
+                  1,
+                  1
+                ],
+                "each": [
+                  3,
+                  3
+                ],
+                "near": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "name": "tables and graphs",
+                "types": [
+                  "di.table_analysis",
+                  "di.graphics"
+                ],
+                "questions": [
+                  5,
+                  7
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "tools": [
+        "calculator"
+      ],
+      "unlike": [
+        "The real GMAT picks each question from how you did on the ones before, and you cannot skip. At the end you can change up to 3 answers. Here you can move around.",
+        "On the real test a table or graph comes with one question. Here most have two."
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "First section: Quant, Verbal or Data Insights",
+      "minutes": 45
+    },
+    {
+      "kind": "break",
+      "label": "Break, if you want it here",
+      "minutes": 10
+    },
+    {
+      "kind": "section",
+      "label": "Second section",
+      "minutes": 45
+    },
+    {
+      "kind": "section",
+      "label": "Third section",
+      "minutes": 45
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "group": "Graduate school",
+  "aliases": [
+    "business school",
+    "mba",
+    "gmac",
+    "gmat focus",
+    "focus edition"
+  ],
+  "status": "ready",
+  "edition": {
+    "year": "2026-27",
+    "checked": "2026-12-26"
+  },
+  "body": {
+    "name": "Graduate Management Admission Council (GMAC)",
+    "url": "https://www.mba.com/exams/gmat-exam/about/exam-structure"
+  },
+  "question_formats": [
+    {
+      "name": "Problem Solving",
+      "share": "all 21 in Quant",
+      "here": "yes"
+    },
+    {
+      "name": "Critical Reasoning and Reading Comprehension",
+      "share": "all 23 in Verbal",
+      "here": "yes"
+    },
+    {
+      "name": "Data Sufficiency",
+      "here": "yes"
+    },
+    {
+      "name": "Two-Part Analysis",
+      "here": "yes"
+    },
+    {
+      "name": "Multi-Source Reasoning",
+      "here": "yes"
+    },
+    {
+      "name": "Table Analysis",
+      "here": "partly",
+      "note": "The real table can be sorted by any column."
+    },
+    {
+      "name": "Graphics Interpretation",
+      "here": "yes"
+    }
+  ],
+  "missing": [
+    "The real test picks each next question from how you did so far. A timed section here does not change.",
+    "On the real test you must answer each question before you see the next. At the end of a section you may look back at any of them and change up to three answers. Here you may skip and change freely.",
+    "GMAC does not say how many questions of each type to expect. The mix here is our estimate.",
+    "How hard each question is has been guessed. No students have tested them yet."
+  ],
+  "know": [
+    {
+      "text": "Quant, Verbal and Data Insights count equally, 45 minutes each, in the order you choose.",
+      "url": "https://go.gmac.com/hubfs/07.Assessments/GMAT%20Exam/School%20Resources%202025/In-Depth-GMAT-Presentation-2025.pdf",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "You must answer each question to see the next one. At the end of a section you can change up to three answers.",
+      "url": "https://go.gmac.com/hubfs/07.Assessments/GMAT%20Exam/School%20Resources%202025/In-Depth-GMAT-Presentation-2025.pdf",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "Answer every question. GMAC says a guess is better than a blank.",
+      "url": "https://go.gmac.com/hubfs/07.Assessments/GMAT%20Exam/School%20Resources%202025/In-Depth-GMAT-Presentation-2025.pdf",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "The calculator is on screen in Data Insights only. Quant has none, and no geometry.",
+      "url": "https://go.gmac.com/hubfs/07.Assessments/GMAT%20Exam/School%20Resources%202025/In-Depth-GMAT-Presentation-2025.pdf",
+      "read": "2026-12-26"
+    }
+  ],
+  "start": [
+    "quant.arithmetic_number",
+    "verbal.cr_assumption",
+    "quant.algebra",
+    "di.data_sufficiency",
+    "quant.word_rates",
+    "verbal.rc",
+    "di.table_analysis",
+    "di.graphics",
+    "quant.counting_prob",
+    "verbal.cr_inference",
+    "di.two_part",
+    "di.msr"
+  ],
+  "links": [
+    {
+      "name": "GMAT Official Starter Kit",
+      "what": "Two full practice exams and about 70 real questions",
+      "url": "https://www.mba.com/exam-prep/gmat-official-starter-kit",
+      "free": true,
+      "account": true
+    },
+    {
+      "name": "Exam structure",
+      "what": "GMAC's own page on sections, order and the break",
+      "url": "https://www.mba.com/exams/gmat-exam/about/exam-structure",
+      "free": true
+    },
+    {
+      "name": "Inside the GMAT Exam",
+      "what": "GMAC's slides: rules, scoring, scoring myths and each question type",
+      "url": "https://go.gmac.com/hubfs/07.Assessments/GMAT%20Exam/School%20Resources%202025/In-Depth-GMAT-Presentation-2025.pdf",
+      "free": true
+    }
+  ],
+  "full_test": {
+    "order": "chosen",
+    "parts": [
+      {
+        "section": "quant"
+      },
+      {
+        "section": "verbal"
+      },
+      {
+        "section": "di"
+      }
+    ],
+    "breaks": [
+      {
+        "after": 1,
+        "minutes": 10
+      }
+    ],
+    "says": "Take the three in any order. The one optional break may come after the first or the second."
+  }
+}

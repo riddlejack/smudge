@@ -1,0 +1,167 @@
+{
+  "id": "cpa-isc",
+  "name": "CPA ISC",
+  "full_name": "Uniform CPA Examination: Information Systems and Controls (ISC)",
+  "group": "Accounting and tax",
+  "family": {
+    "id": "cpa",
+    "name": "CPA Exam",
+    "order": 6
+  },
+  "aliases": [
+    "cpa",
+    "certified public accountant",
+    "uniform cpa examination",
+    "isc",
+    "information systems and controls",
+    "information systems",
+    "it audit",
+    "discipline"
+  ],
+  "status": "outline",
+  "knowledge": true,
+  "edition": {
+    "year": "2027",
+    "checked": "2026-12-22",
+    "from": "2027-01-01",
+    "until": "2027-06-30",
+    "next": "The exam moves to new test software on July 12, 2027, with no testing July 1 to 11 and slower score release for a year after."
+  },
+  "body": {
+    "name": "AICPA",
+    "url": "https://www.aicpa-cima.com/resources/toolkit/cpa-exam"
+  },
+  "links": [
+    {
+      "name": "AICPA sample test",
+      "what": "The real exam software with sample questions and simulations",
+      "url": "https://www.aicpa-cima.com/resources/article/get-familiar-with-the-cpa-exam-by-practicing-with-our-sample-tests",
+      "free": true
+    },
+    {
+      "name": "CPA Exam Blueprints 2027",
+      "what": "The official outline, with sample tasks for every topic",
+      "url": "https://assets.ctfassets.net/rb9cdnjh59cm/71s84dkfo3KEsoLlz4vv6G/c4c2a547b9c16f737b75e5e465031d3c/2609-168676_PA_Pipe_2027_CPAExam_Blueprints_Final.pdf",
+      "free": true
+    },
+    {
+      "name": "AICPA exam content page",
+      "what": "Blueprints, testlets and the policy on new rules",
+      "url": "https://www.aicpa-cima.com/resources/download/learn-what-is-tested-on-the-cpa-exam",
+      "free": true
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple-choice questions",
+      "share": "60% of the score",
+      "here": "no",
+      "note": "We have no questions for this section yet."
+    },
+    {
+      "name": "Task-based simulations",
+      "share": "40% of the score",
+      "here": "no",
+      "note": "We have no questions for this section yet."
+    },
+    {
+      "name": "Search of the authoritative literature",
+      "here": "no",
+      "note": "There is no search tool here. Practise it in the AICPA sample test."
+    },
+    {
+      "name": "Document review simulation",
+      "here": "no",
+      "note": "There is no tool here for editing marked passages in a document."
+    },
+    {
+      "name": "Spreadsheet work",
+      "here": "no",
+      "note": "The real exam has a spreadsheet tool. Here you type the final numbers."
+    }
+  ],
+  "missing": [
+    "Questions. We list the official outline and practice links only.",
+    "Search of the authoritative literature, document review and the spreadsheet tool.",
+    "Partial credit on simulations."
+  ],
+  "scale": {
+    "kind": "points",
+    "min": 0,
+    "max": 99,
+    "pass": 75,
+    "unit": "scaled score",
+    "shown": "The AICPA reports a scaled score from 0 to 99, and 75 passes. It is not a percent correct, so this app shows your accuracy by topic and never turns it into a CPA score.",
+    "scored_questions": 88
+  },
+  "sections": [
+    {
+      "id": "isc",
+      "name": "Information Systems and Controls",
+      "short": "ISC",
+      "scored_sections": 1,
+      "questions_per_section": 88,
+      "scored_questions_per_test": 88,
+      "minutes": 240,
+      "seconds_per_question": 105,
+      "blocks": [
+        {
+          "name": "Testlet 1: multiple choice",
+          "questions": 41,
+          "minutes": 72
+        },
+        {
+          "name": "Testlet 2: multiple choice",
+          "questions": 41,
+          "minutes": 72
+        },
+        {
+          "name": "Testlet 3: simulations",
+          "form": true,
+          "questions": 1,
+          "minutes": 16
+        },
+        {
+          "name": "Testlet 4: simulations",
+          "form": true,
+          "questions": 3,
+          "minutes": 48
+        },
+        {
+          "name": "Testlet 5: simulations",
+          "form": true,
+          "questions": 2,
+          "minutes": 32
+        }
+      ],
+      "tools": [
+        "calculator"
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Testlets 1 to 3 (82 questions, 1 simulation)",
+      "minutes": 160
+    },
+    {
+      "kind": "break",
+      "label": "Break, clock stopped",
+      "minutes": 15
+    },
+    {
+      "kind": "section",
+      "label": "Testlets 4 and 5 (5 simulations)",
+      "minutes": 80
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 20
+}

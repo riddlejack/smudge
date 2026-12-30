@@ -1,0 +1,422 @@
+{
+  "id": "act",
+  "name": "ACT",
+  "full_name": "ACT (with optional Science)",
+  "scale": {
+    "kind": "points",
+    "min": 1,
+    "max": 36,
+    "unit": "Composite score (1-36 per section)",
+    "scored_questions": 108,
+    "shown": "ACT gives each section 1 to 36. The Composite is the average of English, Math and Reading, rounded. Science does not count in it. This app shows how many you got right. ACT's own practice tests come with a table that turns that into a score."
+  },
+  "sections": [
+    {
+      "id": "english",
+      "name": "English",
+      "short": "English",
+      "scored_sections": 1,
+      "questions_per_section": 50,
+      "scored_questions_per_test": 40,
+      "minutes": 35,
+      "seconds_per_question": 42,
+      "blocks": [
+        {
+          "name": "English",
+          "questions": 50,
+          "minutes": 35,
+          "shape": {
+            "says": "6 passages: 4 with 10 questions and 2 short ones with 5",
+            "order": "mixed",
+            "sets": [
+              6,
+              6
+            ],
+            "parts": [
+              {
+                "name": "long passages",
+                "sets": [
+                  4,
+                  4
+                ],
+                "each": [
+                  10,
+                  10
+                ],
+                "near": [
+                  9,
+                  11
+                ]
+              },
+              {
+                "name": "short passages",
+                "sets": [
+                  2,
+                  2
+                ],
+                "each": [
+                  5,
+                  5
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "name": "Math",
+      "short": "Math",
+      "scored_sections": 1,
+      "questions_per_section": 45,
+      "scored_questions_per_test": 41,
+      "minutes": 50,
+      "seconds_per_question": 67,
+      "blocks": [
+        {
+          "name": "Math",
+          "questions": 45,
+          "minutes": 50,
+          "shape": {
+            "says": "Single questions, easier ones first",
+            "order": "easy_first",
+            "parts": [
+              {
+                "name": "questions",
+                "questions": [
+                  45,
+                  45
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "tools": [
+        "calculator"
+      ]
+    },
+    {
+      "id": "reading",
+      "name": "Reading",
+      "short": "Reading",
+      "scored_sections": 1,
+      "questions_per_section": 36,
+      "scored_questions_per_test": 27,
+      "minutes": 40,
+      "seconds_per_question": 67,
+      "blocks": [
+        {
+          "name": "Reading",
+          "questions": 36,
+          "minutes": 40,
+          "shape": {
+            "says": "4 passages with 9 questions each. One or two are stories, and one may be a pair",
+            "order": "mixed",
+            "sets": [
+              4,
+              4
+            ],
+            "parts": [
+              {
+                "name": "stories",
+                "kinds": [
+                  "prose"
+                ],
+                "genres": [
+                  "Literary narrative"
+                ],
+                "sets": [
+                  1,
+                  2
+                ],
+                "each": [
+                  9,
+                  9
+                ],
+                "near": [
+                  9,
+                  10
+                ]
+              },
+              {
+                "name": "other passages",
+                "kinds": [
+                  "prose"
+                ],
+                "sets": [
+                  1,
+                  3
+                ],
+                "each": [
+                  9,
+                  9
+                ],
+                "near": [
+                  9,
+                  10
+                ]
+              },
+              {
+                "name": "paired passages",
+                "kinds": [
+                  "paired"
+                ],
+                "sets": [
+                  0,
+                  1
+                ],
+                "each": [
+                  9,
+                  9
+                ],
+                "near": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Science (optional)",
+      "short": "Science",
+      "scored_sections": 1,
+      "questions_per_section": 40,
+      "scored_questions_per_test": 34,
+      "minutes": 40,
+      "seconds_per_question": 60,
+      "blocks": [
+        {
+          "name": "Science",
+          "questions": 40,
+          "minutes": 40,
+          "shape": {
+            "says": "7 passages with 5 to 7 questions each: 2 of data, 4 of experiments, 1 of conflicting viewpoints",
+            "order": "mixed",
+            "parts": [
+              {
+                "name": "data representation",
+                "genres": [
+                  "Data Representation"
+                ],
+                "sets": [
+                  2,
+                  2
+                ],
+                "each": [
+                  5,
+                  7
+                ],
+                "questions": [
+                  11,
+                  11
+                ],
+                "near": [
+                  5,
+                  12
+                ]
+              },
+              {
+                "name": "research summaries",
+                "genres": [
+                  "Research Summaries"
+                ],
+                "sets": [
+                  4,
+                  4
+                ],
+                "each": [
+                  5,
+                  7
+                ],
+                "questions": [
+                  22,
+                  22
+                ],
+                "near": [
+                  5,
+                  12
+                ]
+              },
+              {
+                "name": "conflicting viewpoints",
+                "genres": [
+                  "Conflicting Viewpoints"
+                ],
+                "sets": [
+                  1,
+                  1
+                ],
+                "each": [
+                  5,
+                  7
+                ],
+                "questions": [
+                  7,
+                  7
+                ],
+                "near": [
+                  5,
+                  12
+                ]
+              }
+            ],
+            "sets": [
+              7,
+              7
+            ]
+          }
+        }
+      ],
+      "optional": true
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "English (50 questions)",
+      "minutes": 35
+    },
+    {
+      "kind": "section",
+      "label": "Math (45 questions)",
+      "minutes": 50
+    },
+    {
+      "kind": "break",
+      "label": "Break",
+      "minutes": 10
+    },
+    {
+      "kind": "section",
+      "label": "Reading (36 questions)",
+      "minutes": 40
+    },
+    {
+      "kind": "section",
+      "label": "Science, optional (40 questions)",
+      "minutes": 40
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "group": "College",
+  "aliases": [
+    "american college testing",
+    "enhanced act"
+  ],
+  "status": "ready",
+  "edition": {
+    "year": "2026-27",
+    "checked": "2026-12-26"
+  },
+  "body": {
+    "name": "ACT",
+    "url": "https://www.act.org/content/act/en/products-and-services/the-act.html"
+  },
+  "question_formats": [
+    {
+      "name": "English: a passage with underlined parts, four choices each",
+      "share": "50 questions",
+      "here": "yes"
+    },
+    {
+      "name": "Math: stand-alone questions, four choices each",
+      "share": "45 questions",
+      "here": "yes"
+    },
+    {
+      "name": "Reading: passages, sometimes a pair, sometimes with a graph or table",
+      "share": "36 questions",
+      "here": "yes"
+    },
+    {
+      "name": "Science: data, experiments and conflicting viewpoints",
+      "share": "40 questions, optional",
+      "here": "yes"
+    },
+    {
+      "name": "Writing: one essay",
+      "share": "optional, 40 minutes",
+      "here": "no",
+      "note": "See ACT's own sample essays."
+    }
+  ],
+  "missing": [
+    "Some questions on the real test are being tried out and don't count: 10 in English, 4 in Math, 9 in Reading and 6 in Science. You can't tell which. Ours are not marked either.",
+    "There is no full practice test of ours. ACT gives several away free.",
+    "How hard each question is has been guessed. No students have tested them yet."
+  ],
+  "links": [
+    {
+      "name": "Preparing for the ACT",
+      "what": "The official guide, with a full practice test, its key and its score table",
+      "url": "https://www.act.org/content/dam/act/unsecured/documents/Preparing-for-the-ACT.pdf",
+      "free": true
+    }
+  ],
+  "essay": {
+    "name": "Writing",
+    "minutes": 40,
+    "url": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/writing-test-prep.html"
+  },
+  "know": [
+    {
+      "text": "The Composite is the average of English, Math and Reading. Science is optional and does not count in it.",
+      "url": "https://www.act.org/content/dam/act/unsecured/documents/Preparing-for-the-ACT.pdf",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "A wrong answer takes no points off, so answer every question.",
+      "url": "https://www.act.org/content/dam/act/unsecured/documents/Preparing-for-the-ACT.pdf",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "Math expects you to know the basic formulas. It has 45 questions with four choices each.",
+      "url": "https://www.act.org/content/dam/act/unsecured/documents/Preparing-for-the-ACT.pdf",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "English is the fastest section: 50 questions in 35 minutes, about 42 seconds each.",
+      "url": "https://www.act.org/content/dam/act/unsecured/documents/Preparing-for-the-ACT.pdf",
+      "read": "2026-12-26"
+    }
+  ],
+  "start": [
+    "english.conventions",
+    "math.essential",
+    "reading.key_ideas",
+    "math.algebra"
+  ],
+  "full_test": {
+    "order": "fixed",
+    "parts": [
+      {
+        "section": "english"
+      },
+      {
+        "section": "math"
+      },
+      {
+        "section": "reading"
+      }
+    ],
+    "breaks": [
+      {
+        "after": 2,
+        "minutes": 10
+      }
+    ],
+    "says": "Science is optional and is not in this. It has its own timed section."
+  }
+}

@@ -1,0 +1,2386 @@
+{
+ "format": 1,
+ "pack": "cpa-reg-starter-1",
+ "exam": "cpa-reg",
+ "title": "REG starter set",
+ "licence": "CC BY 4.0",
+ "passages": [
+  {
+   "id": "cpa-reg-sim-individual-docs",
+   "exam": "cpa-reg",
+   "kind": "tabs",
+   "title": "Robin’s 2026 tax documents",
+   "parts": [
+    {
+     "id": "t1",
+     "label": "Forms received",
+     "body": "| Form | What it shows | Amount |\n|---|---|---|\n| W-2 | Wages, box 1 | 96,000 |\n| 1099-INT | Interest from a bank | 1,450 |\n| 1099-INT | Interest on state bonds, tax exempt | 620 |\n| Schedule K-1 (S corporation) | Ordinary business income; Robin works there full time and has enough basis | 14,200 |\n| Schedule K-1 (S corporation) | Interest income | 360 |\n| 5498-SA | Robin’s own payments into a health savings account, all within the 2026 limit; Robin is eligible all year | 1,900 |"
+    },
+    {
+     "id": "t2",
+     "label": "Brokerage",
+     "body": "| Stock | Bought | Sold | Proceeds | Basis |\n|---|---|---|---|---|\n| Arlo | Feb 2, 2026 | Aug 9, 2026 | 9,300 | 7,000 |\n| Benn | May 5, 2021 | Oct 1, 2026 | 6,200 | 15,000 |\n\nRobin has no capital loss from earlier years."
+    },
+    {
+     "id": "t3",
+     "label": "Payments",
+     "body": "| Item | Amount |\n|---|---|\n| State income tax withheld | 5,600 |\n| Property tax on home | 7,900 |\n| Interest on a \\$210,000 mortgage used to buy the home | 9,300 |\n| Cash gifts to a public charity, with receipts | 3,000 |\n| Gym membership | 780 |"
+    },
+    {
+     "id": "t4",
+     "label": "2026 amounts",
+     "body": "- Standard deduction, single: \\$16,100\n- Limit on state and local taxes: \\$40,400, reduced only when income is above \\$505,000\n- Capital loss allowed against other income: \\$3,000\n- Floor on charitable gifts for people who itemize: 0.5% of adjusted gross income"
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   }
+  },
+  {
+   "id": "cpa-reg-sim-s-corp-docs",
+   "exam": "cpa-reg",
+   "kind": "tabs",
+   "title": "Fernway Inc.: 2026 file",
+   "parts": [
+    {
+     "id": "t1",
+     "label": "Trial balance",
+     "body": "| Account | Amount |\n|---|---|\n| Sales | 910,000 |\n| Cost of goods sold | 385,000 |\n| Wages, employees | 142,000 |\n| Salary, Dana (reasonable, on a W-2) | 90,000 |\n| Rent | 48,000 |\n| Meals with customers | 7,000 |\n| Depreciation (same for tax) | 21,000 |\n| Cash gifts to charity | 12,000 |\n| City fines | 2,600 |\n| Dividends received | 3,500 |\n| Long-term gain on stock | 16,000 |"
+    },
+    {
+     "id": "t2",
+     "label": "Shareholder file",
+     "body": "- Dana’s stock basis on January 1, 2026: \\$52,000\n- Dana lent Fernway \\$20,000 on July 1, 2026. None has been repaid.\n- Dana guaranteed a bank loan of \\$100,000 to Fernway and has paid nothing on it.\n- Cash distributions to Dana in 2026: \\$70,000"
+    },
+    {
+     "id": "t3",
+     "label": "Notes",
+     "body": "Business meals are 50% deductible. Fines paid to a government are not deductible. Dana makes no election to change the order of basis adjustments."
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "cpa-reg-client-records",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.procedure",
+   "subtype": "ethics_and_responsibilities_in_tax_pract",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A client who will not pay the fee asks a CPA for these papers, which the client needs to file on time. State law gives the CPA no right to hold any of them, and the contract says that the CPA’s own work is released only on payment.\n\n1. W-2s that the client brought in\n2. Bank statements that the client brought in\n3. A depreciation schedule made by last year’s preparer and given to the CPA by the client\n4. The return that the CPA prepared but has not released because of the unpaid fee\n\nWhich must be returned on request under Circular 230?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "None, until the fee is paid"
+    },
+    {
+     "id": "B",
+     "text": "1 and 2 only"
+    },
+    {
+     "id": "C",
+     "text": "1, 2, 3 and 4"
+    },
+    {
+     "id": "D",
+     "text": "1, 2 and 3"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "What the client supplied goes back, paid or not. The CPA’s own unreleased return need not.",
+    "trap": "Holding the client’s own papers as security for the fee.",
+    "full": "A practitioner must promptly return client records needed to comply with federal tax obligations. These include materials the client or a third party prepared before the engagement. They do not include a return prepared by the practitioner that is withheld pending payment under the contract.",
+    "per_choice": {
+     "A": "A fee dispute generally does not end the duty to return records.",
+     "B": "Papers made by someone else before the engagement count as client records too.",
+     "C": "A return the CPA prepared and is holding for payment under the contract is not a client record."
+    },
+    "refs": [
+     {
+      "name": "Treasury Circular 230, § 10.28",
+      "url": "https://www.irs.gov/pub/irs-pdf/pcir230.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-omitted-income",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.procedure",
+   "subtype": "ethics_and_responsibilities_in_tax_pract",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "While preparing a client’s 2026 return, a CPA finds that the 2024 return left out rental income. Whom must the CPA tell about the 2024 error and its consequences under Circular 230?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "The client and the IRS"
+    },
+    {
+     "id": "B",
+     "text": "The IRS only, if the client will not amend"
+    },
+    {
+     "id": "C",
+     "text": "The client and the state board of accountancy"
+    },
+    {
+     "id": "D",
+     "text": "The client only"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Advise the client, and leave the decision to the client.",
+    "trap": "Reporting the client to the IRS.",
+    "full": "A practitioner who learns of an error or omission must advise the client promptly of the fact and of its consequences under the law.",
+    "per_choice": {
+     "A": "Circular 230 sets no duty to tell the IRS, and client information is confidential.",
+     "B": "A client’s refusal does not create a duty to report to the IRS.",
+     "C": "The board has no role in a client’s tax error."
+    },
+    "refs": [
+     {
+      "name": "Treasury Circular 230, § 10.21",
+      "url": "https://www.irs.gov/pub/irs-pdf/pcir230.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-preparer-penalty",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.procedure",
+   "subtype": "federal_tax_procedures",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A paid preparer charged \\$5,200 for one return. It took an undisclosed position that had no substantial authority, the preparer should have known that, and the position caused an understatement of tax. The conduct was not willful or reckless. There was no reasonable cause. What is the preparer penalty for this return?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$1,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$2,600"
+    },
+    {
+     "id": "C",
+     "text": "\\$5,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$5,200"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Greater of \\$1,000 or 50% of the income from the return.",
+    "trap": "Using the higher penalty for willful or reckless conduct.",
+    "full": "Half of \\$5,200 is \\$2,600, more than \\$1,000. The 75% or \\$5,000 version applies only to willful or reckless conduct.",
+    "per_choice": {
+     "A": "The penalty is the greater of \\$1,000 and half the fee.",
+     "C": "This is the base amount for willful or reckless conduct.",
+     "D": "The full fee is not the measure."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 6694(a)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/6694",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-understatement-penalty",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.procedure",
+   "subtype": "federal_tax_procedures",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "An individual’s 2026 return showed tax of \\$52,000. The correct tax was \\$64,000. There was no disclosure, no substantial authority and no reasonable cause, and nothing was withheld or paid beyond the tax shown. What is the penalty for a substantial understatement?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$0"
+    },
+    {
+     "id": "B",
+     "text": "\\$1,120"
+    },
+    {
+     "id": "C",
+     "text": "\\$2,400"
+    },
+    {
+     "id": "D",
+     "text": "\\$12,800"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Compare the understatement with the greater of 10% of correct tax or \\$5,000, then take 20% of all of it.",
+    "trap": "Charging only the part above the limit.",
+    "full": "The understatement is \\$12,000. The limit is the greater of \\$6,400 and \\$5,000. (With a section 199A deduction the 10% becomes 5%, which would not change the result here.) It is passed, so the penalty is 20% × \\$12,000 = \\$2,400.",
+    "per_choice": {
+     "A": "The understatement of \\$12,000 is above the limit of \\$6,400, so a penalty applies.",
+     "B": "The limit is a trigger. Once passed, the whole amount counts.",
+     "D": "The 20% applies to the underpayment, not to the total tax."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 6662(d)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/6662",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-assessment-period",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.procedure",
+   "subtype": "federal_tax_procedures",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "An individual filed a 2024 return on March 3, 2025, showing gross income of \\$200,000. The return left out \\$70,000 of gross income by mistake and disclosed nothing about it. What is the last day on which the IRS may assess more tax?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "April 15, 2031"
+    },
+    {
+     "id": "B",
+     "text": "March 3, 2028"
+    },
+    {
+     "id": "C",
+     "text": "March 3, 2031"
+    },
+    {
+     "id": "D",
+     "text": "April 15, 2028"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "An omission above 25% of reported gross income gives six years, counted from the due date.",
+    "trap": "Counting from the day an early return was sent.",
+    "full": "25% of \\$200,000 is \\$50,000, and \\$70,000 is more. An early return is treated as filed on April 15, 2025, so six years end on April 15, 2031.",
+    "per_choice": {
+     "B": "An early return counts as filed on the due date, and three years is too short here.",
+     "C": "Six years is right, but it runs from the due date.",
+     "D": "Three years applies unless the omission is more than 25% of the gross income shown."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 6501",
+      "url": "https://www.law.cornell.edu/uscode/text/26/6501",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-practitioner-privilege",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.procedure",
+   "subtype": "legal_duties_and_responsibilities",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A client got ordinary tax advice from a CPA. Four matters now involve that advice.\n\n1. An IRS income tax audit that is not criminal\n2. An IRS criminal investigation\n3. A divorce case in state court\n4. A civil tax refund suit against the United States in federal court\n\nIn which can the client claim the privilege under section 7525?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "1, 2 and 4"
+    },
+    {
+     "id": "B",
+     "text": "1, 3 and 4"
+    },
+    {
+     "id": "C",
+     "text": "1 and 4"
+    },
+    {
+     "id": "D",
+     "text": "1 only"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The privilege covers only noncriminal federal tax matters.",
+    "trap": "Treating it like the full attorney-client privilege.",
+    "full": "It may be asserted in a noncriminal tax matter before the IRS and in a noncriminal tax proceeding in federal court brought by or against the United States.",
+    "per_choice": {
+     "A": "The privilege does not cover criminal tax matters.",
+     "B": "A private case in state court is outside the privilege.",
+     "D": "Civil tax cases in federal court with the United States are covered too."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 7525",
+      "url": "https://www.law.cornell.edu/uscode/text/26/7525",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-apparent-authority",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.law",
+   "subtype": "agency",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "Lena bought supplies for Oakline Co. from Rusk Supply for six years. Oakline fired Lena on Monday and told nobody outside the company. On Thursday Lena, claiming to act for Oakline, ordered the usual supplies from Rusk. On Friday Lena placed a similar order with Vale Goods, which had never heard of Oakline or Lena. Neither seller knew of the firing. On which orders is Oakline bound?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Both orders"
+    },
+    {
+     "id": "B",
+     "text": "The Vale order only"
+    },
+    {
+     "id": "C",
+     "text": "Neither order"
+    },
+    {
+     "id": "D",
+     "text": "The Rusk order only"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Apparent authority comes from what the principal led that third party to believe.",
+    "trap": "Letting the agent’s own words create authority.",
+    "full": "Oakline’s past conduct led Rusk to believe reasonably that Lena could order, and Rusk had no notice of the change. Oakline did nothing that led Vale to believe so.",
+    "per_choice": {
+     "A": "An agent’s own claim of authority is not enough for Vale.",
+     "B": "Vale had seen nothing from Oakline that suggested authority.",
+     "C": "The firing ended actual authority, but Rusk could still rely on appearances."
+    },
+    "refs": [
+     {
+      "name": "Cornell Legal Information Institute: apparent authority",
+      "url": "https://www.law.cornell.edu/wex/apparent_authority",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-firm-offer",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.law",
+   "subtype": "contracts",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "On March 1 a lumber merchant signs a letter to a builder: “We offer 400 beams at \\$90 each, and will hold this offer open until September 1.” The builder pays nothing for the promise. On May 10 the merchant sends notice that the offer is withdrawn. What is the effect of the notice under the UCC?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "None, because the offer is still irrevocable on May 10"
+    },
+    {
+     "id": "B",
+     "text": "None, because the offer is irrevocable until September 1"
+    },
+    {
+     "id": "C",
+     "text": "It ends the offer, because the builder gave no consideration"
+    },
+    {
+     "id": "D",
+     "text": "It ends the offer, because the stated time is over three months"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "A signed firm offer by a merchant holds without payment, for three months at most.",
+    "trap": "Letting the stated date control.",
+    "full": "The three months run from March 1 to about June 1. May 10 falls inside that time, so the withdrawal has no effect. After the three months the merchant could revoke.",
+    "per_choice": {
+     "B": "Without consideration, the protection cannot last longer than three months.",
+     "C": "A merchant’s signed firm offer needs no consideration.",
+     "D": "A longer stated time does not void the offer. The protection is cut to three months."
+    },
+    "refs": [
+     {
+      "name": "UCC § 2-205",
+      "url": "https://www.law.cornell.edu/ucc/2/2-205",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-merchant-confirmation",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.law",
+   "subtype": "contracts",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "Two merchants agree by phone on a sale of goods for \\$18,000. The seller sends a signed letter the next day confirming the quantity and price. The buyer reads it and does not answer. Three weeks later the buyer refuses the goods and says that nothing was signed by the buyer. Can the seller enforce the contract?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "No, because goods worth \\$500 or more need two signatures"
+    },
+    {
+     "id": "B",
+     "text": "No, because the buyer never signed anything that sets out the terms"
+    },
+    {
+     "id": "C",
+     "text": "Yes, because the buyer did not object in writing within 10 days"
+    },
+    {
+     "id": "D",
+     "text": "Yes, because oral sales between merchants need no writing"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Between merchants, silence after a signed confirmation satisfies the writing rule.",
+    "trap": "Requiring the buyer’s own signature.",
+    "full": "A written confirmation, good against the sender, received by a merchant who has reason to know its contents, works against the recipient unless a written objection is sent within 10 days.",
+    "per_choice": {
+     "A": "Only the party being held to the contract must sign, and this case has an exception.",
+     "B": "Between merchants, a confirmation can bind the one who receives it.",
+     "D": "Being merchants does not remove the need for a writing. It lets an unanswered confirmation serve as one."
+    },
+    "refs": [
+     {
+      "name": "UCC § 2-201(2)",
+      "url": "https://www.law.cornell.edu/ucc/2/2-201",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-modification",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.law",
+   "subtype": "contracts",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A seller agrees in writing to deliver 1,000 lamps at \\$20 each. Before delivery its costs jump, and it asks in good faith for \\$22. The buyer agrees in a signed writing. After delivery the buyer pays only \\$20. How much does the buyer owe per lamp?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$20, because a written contract cannot be changed"
+    },
+    {
+     "id": "B",
+     "text": "\\$22, but only if the seller shows that performance had become impossible"
+    },
+    {
+     "id": "C",
+     "text": "\\$20, because the seller gave nothing for the change"
+    },
+    {
+     "id": "D",
+     "text": "\\$22, because the change needs no consideration"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Under the UCC, a good faith change to a sale of goods binds without consideration.",
+    "trap": "Using the common law rule on existing duties.",
+    "full": "UCC 2-209 says that an agreement modifying a contract for goods needs no consideration. The new price is in a signed writing, so the writing rule is also met.",
+    "per_choice": {
+     "A": "The parties may change a written contract by agreement.",
+     "B": "Good faith is enough. Impossibility is not needed.",
+     "C": "That is the common law rule. Sales of goods follow the UCC."
+    },
+    "refs": [
+     {
+      "name": "UCC § 2-209",
+      "url": "https://www.law.cornell.edu/ucc/2/2-209",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-insider-preference",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.law",
+   "subtype": "federal_laws_and_regulations",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "Brightway Inc. filed for bankruptcy on October 1, 2026. It was insolvent all year. On March 15 it repaid an old unsecured loan of \\$30,000 to its president. On June 1 it paid \\$20,000 on an old bill from a supplier that is not an insider. Each got more than it would in a liquidation, and no defense applies. Which payments can the trustee recover?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Only the \\$30,000 payment"
+    },
+    {
+     "id": "B",
+     "text": "Only the \\$20,000 payment"
+    },
+    {
+     "id": "C",
+     "text": "Both payments"
+    },
+    {
+     "id": "D",
+     "text": "Neither payment"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Ninety days for ordinary creditors, one year for insiders.",
+    "trap": "Using one period for everyone.",
+    "full": "March 15 is within one year before filing, and a corporation’s officer is an insider. June 1 is more than 90 days before October 1, so the supplier keeps its payment.",
+    "per_choice": {
+     "B": "The supplier was paid 122 days before filing, outside the 90 days.",
+     "C": "The longer period applies only to insiders.",
+     "D": "The president is an insider, so the period reaches back one year."
+    },
+    "refs": [
+     {
+      "name": "11 U.S.C. § 547(b)",
+      "url": "https://www.law.cornell.edu/uscode/text/11/547",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-pmsi-equipment",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.law",
+   "subtype": "debtor_and_creditor",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "On April 1 First Bank files a financing statement and takes a security interest in all of Nolan Co.’s equipment, including equipment it acquires later. Dell Finance lends Nolan the price of a new press under a contract signed on May 20, and takes a security interest in the press. The press is delivered on June 1. By what date must Dell Finance file a financing statement to have priority over First Bank in the press?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "June 9"
+    },
+    {
+     "id": "B",
+     "text": "April 1"
+    },
+    {
+     "id": "C",
+     "text": "June 1"
+    },
+    {
+     "id": "D",
+     "text": "June 21"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "A lender who financed the equipment wins if it perfects within 20 days after the debtor gets it.",
+    "trap": "Applying first to file to a purchase-money loan.",
+    "full": "Dell Finance has a purchase-money security interest in goods that are not inventory. If it is perfected when Nolan receives the press or within 20 days after, it beats First Bank’s earlier interest. June 1 plus 20 days is June 21.",
+    "per_choice": {
+     "A": "The time runs from delivery, not from the contract date.",
+     "B": "First to file or perfect is the general rule. A lender that financed the purchase has an exception.",
+     "C": "Filing after delivery is fine within the time allowed."
+    },
+    "refs": [
+     {
+      "name": "UCC § 9-324(a)",
+      "url": "https://www.law.cornell.edu/ucc/9/9-324",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-partner-liability",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.law",
+   "subtype": "business_structure",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "Ann, Bo and Cy are equal partners in a general partnership with no other owners. The partnership cannot pay a \\$90,000 judgment for a delivery accident caused by Bo on partnership business. From whom can the injured person collect once partnership assets run out?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Any one partner, for up to the full \\$90,000"
+    },
+    {
+     "id": "B",
+     "text": "No partner, because the partnership is a separate entity"
+    },
+    {
+     "id": "C",
+     "text": "Bo only, for the full \\$90,000"
+    },
+    {
+     "id": "D",
+     "text": "Each partner, for no more than \\$30,000"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "General partners have joint and several liability to outsiders.",
+    "trap": "Splitting liability by ownership share.",
+    "full": "Each general partner can be held liable for the whole debt. To reach a partner’s own assets, the injured person generally needs a judgment against that partner too. One who pays more than a fair share can seek contribution from the others.",
+    "per_choice": {
+     "B": "Being an entity does not shield general partners.",
+     "C": "All general partners answer for acts in the ordinary course of business.",
+     "D": "Equal shares matter between the partners, not to the injured person."
+    },
+    "refs": [
+     {
+      "name": "Cornell Legal Information Institute: general partner",
+      "url": "https://www.law.cornell.edu/wex/general_partner",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "Cornell Legal Information Institute: joint and several liability",
+      "url": "https://www.law.cornell.edu/wex/joint_and_several_liability",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-gift-dual-basis",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.property",
+   "subtype": "basis_of_assets",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "In 2026 Rae’s uncle gave Rae stock. The uncle’s basis was \\$30,000, and the stock was worth \\$22,000 on the date of the gift. No gift tax was paid. Later in 2026 Rae sold the stock for \\$25,000. What gain or loss does Rae recognize?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "A gain of \\$3,000"
+    },
+    {
+     "id": "B",
+     "text": "A loss of \\$5,000"
+    },
+    {
+     "id": "C",
+     "text": "No gain or loss"
+    },
+    {
+     "id": "D",
+     "text": "A loss of \\$8,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "When value is below the donor’s basis, use the donor’s basis for gain and the value for loss.",
+    "trap": "Using one basis for both tests.",
+    "full": "Gain test: \\$25,000 - \\$30,000 is not a gain. Loss test: \\$25,000 - \\$22,000 is not a loss. A sale between the two gives neither.",
+    "per_choice": {
+     "A": "This uses the value at the gift, which cannot be used for a gain here.",
+     "B": "This uses the uncle’s basis, which cannot be used for a loss here.",
+     "D": "This is the loss that built up before the gift. It does not pass to Rae."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 1015(a)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1015",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-inherited-stock",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.property",
+   "subtype": "basis_of_assets",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "Jo died on February 1, 2026 owning stock with a basis of \\$12,000 that was worth \\$50,000 on that day. The estate did not elect the alternate valuation date. Jo’s child inherited the stock and sold it on May 1, 2026 for \\$54,000. How is the gain treated?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$4,000 long-term gain"
+    },
+    {
+     "id": "B",
+     "text": "\\$42,000 long-term gain"
+    },
+    {
+     "id": "C",
+     "text": "\\$42,000 short-term gain"
+    },
+    {
+     "id": "D",
+     "text": "\\$4,000 short-term gain"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Basis is value at death, and the holding period is long term automatically.",
+    "trap": "Counting the months since death.",
+    "full": "The basis is \\$50,000, so the gain is \\$4,000. Property acquired from a decedent and sold within a year is treated as held for more than one year.",
+    "per_choice": {
+     "B": "The basis steps up to value at death.",
+     "C": "Both the amount and the holding period are wrong.",
+     "D": "Inherited property is treated as held long term, even after three months."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 1014",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1014",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 1223(9)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1223",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-sec179-phaseout",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.property",
+   "subtype": "cost_recovery",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "For 2026 the section 179 dollar limit is \\$2,560,000, and it starts to phase out when qualifying property placed in service passes \\$4,090,000. A corporation with taxable income of \\$9,000,000, all from its active business, placed \\$4,350,000 of qualifying equipment in service in 2026. What is the most it can expense under section 179?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$0"
+    },
+    {
+     "id": "B",
+     "text": "\\$260,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$2,300,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$2,560,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Reduce the dollar limit by each dollar of property above the threshold.",
+    "trap": "Using the full limit.",
+    "full": "The excess is \\$4,350,000 - \\$4,090,000 = \\$260,000. The limit is \\$2,560,000 - \\$260,000 = \\$2,300,000. Taxable income is high enough not to matter.",
+    "per_choice": {
+     "A": "The limit is reduced by the excess, not removed.",
+     "B": "This is the reduction, not the limit.",
+     "D": "The limit falls once qualifying property placed in service passes the threshold."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 179(b)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/179",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "IRS Rev. Proc. 2025-32, the section 179 amounts for 2026",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-bonus-date",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.property",
+   "subtype": "cost_recovery",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A calendar-year corporation signed a binding contract for a new \\$400,000 machine on March 10, 2026 and placed it in service on August 1, 2026. It makes no elections and claims no section 179 expense. What share of the cost does the special first-year depreciation allowance cover?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "20%"
+    },
+    {
+     "id": "B",
+     "text": "40%"
+    },
+    {
+     "id": "C",
+     "text": "60%"
+    },
+    {
+     "id": "D",
+     "text": "100%"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Property acquired after January 19, 2025 gets 100%.",
+    "trap": "Using the old phase-down schedule.",
+    "full": "The 2025 act made the 100% allowance permanent for qualified property acquired after January 19, 2025. The machine was acquired under a 2026 contract.",
+    "per_choice": {
+     "A": "This is the rate for 2026 under the old schedule, for property acquired on or before January 19, 2025.",
+     "B": "This is the old 2025 rate.",
+     "C": "This is the old 2024 rate."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 168(k)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/168",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-sec197",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.property",
+   "subtype": "cost_recovery",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "On April 1, 2026, a calendar-year company bought a business and paid \\$360,000 for goodwill and \\$90,000 for a 5-year promise by the seller not to compete. What is its 2026 amortization for tax?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$18,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$22,500"
+    },
+    {
+     "id": "C",
+     "text": "\\$30,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$31,500"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Goodwill and the promise are both spread over 180 months, starting in the month acquired.",
+    "trap": "Using the 5-year contract term.",
+    "full": "(\\$360,000 + \\$90,000) / 180 × 9 months = \\$22,500.",
+    "per_choice": {
+     "A": "This leaves out the promise not to compete.",
+     "C": "This takes a full year. Amortization starts in the month of purchase.",
+     "D": "The promise is also spread over 15 years, whatever its term."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 197",
+      "url": "https://www.law.cornell.edu/uscode/text/26/197",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-gross-income",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.individuals",
+   "subtype": "gross_income",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "In 2026 Kai had wages of \\$72,000, interest of \\$1,800 on city bonds, interest of \\$2,400 on corporate bonds, unemployment benefits of \\$6,500, a lottery prize of \\$1,000 and a cash gift of \\$15,000 from a parent. What is Kai’s gross income?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$75,400"
+    },
+    {
+     "id": "B",
+     "text": "\\$81,900"
+    },
+    {
+     "id": "C",
+     "text": "\\$83,700"
+    },
+    {
+     "id": "D",
+     "text": "\\$96,900"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Everything counts except the city bond interest and the gift.",
+    "trap": "Leaving out unemployment benefits.",
+    "full": "\\$72,000 + \\$2,400 + \\$6,500 + \\$1,000 = \\$81,900.",
+    "per_choice": {
+     "A": "Unemployment benefits are taxable.",
+     "C": "City bond interest is excluded.",
+     "D": "A gift is not income to the person who receives it."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 61",
+      "url": "https://www.law.cornell.edu/uscode/text/26/61",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 102",
+      "url": "https://www.law.cornell.edu/uscode/text/26/102",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 85",
+      "url": "https://www.law.cornell.edu/uscode/text/26/85",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-home-sale",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.individuals",
+   "subtype": "gross_income",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "Lee, who is single, bought a home for \\$310,000, spent \\$40,000 on a new kitchen, and lived in it for six years. In 2026 Lee sold it for \\$690,000 and paid selling costs of \\$38,000. Lee has not sold another home. How much gain is taxable?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$0"
+    },
+    {
+     "id": "B",
+     "text": "\\$52,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$90,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$92,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Find the gain after improvements and selling costs, then exclude \\$250,000.",
+    "trap": "Using the \\$500,000 limit for joint filers.",
+    "full": "\\$690,000 - \\$38,000 - (\\$310,000 + \\$40,000) = \\$302,000. Less \\$250,000, the taxable gain is \\$52,000.",
+    "per_choice": {
+     "A": "A single seller may exclude at most \\$250,000, not the joint limit of \\$500,000.",
+     "C": "This leaves out the selling costs.",
+     "D": "This leaves out the kitchen, which adds to basis."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 121",
+      "url": "https://www.law.cornell.edu/uscode/text/26/121",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-salt-cap",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.individuals",
+   "subtype": "adjustments_and_deductions",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "For 2026 the limit on the deduction for state and local taxes is \\$40,400 on a joint return. It is reduced by 30% of modified adjusted gross income above \\$505,000, but not below \\$10,000. A couple with modified adjusted gross income of \\$545,000 paid \\$31,000 of state income tax and \\$14,000 of property tax on their home. What is their deduction for these taxes?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$10,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$28,400"
+    },
+    {
+     "id": "C",
+     "text": "\\$33,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$40,400"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Reduce the limit first, then compare it with taxes paid.",
+    "trap": "Using the full limit despite high income.",
+    "full": "The excess income is \\$40,000, and 30% of it is \\$12,000. The limit is \\$40,400 - \\$12,000 = \\$28,400. Taxes paid were \\$45,000, so the limit applies.",
+    "per_choice": {
+     "A": "The floor applies only when the reduction would go below it.",
+     "C": "The reduction applies to the limit, not to the taxes paid.",
+     "D": "Income above \\$505,000 reduces the limit."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 164(b)(6)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/164",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-charity-floor",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.individuals",
+   "subtype": "adjustments_and_deductions",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A single taxpayer who itemizes for 2026 has adjusted gross income of \\$180,000 and gave \\$7,500 in cash to a public charity. There are no carryovers. How much is deductible?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$900"
+    },
+    {
+     "id": "B",
+     "text": "\\$5,700"
+    },
+    {
+     "id": "C",
+     "text": "\\$6,600"
+    },
+    {
+     "id": "D",
+     "text": "\\$7,500"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "From 2026, only gifts above 0.5% of the contribution base count.",
+    "trap": "Using the rule from before 2026.",
+    "full": "The floor is \\$180,000 × 0.5% = \\$900. The deduction is \\$7,500 - \\$900 = \\$6,600, far below the percentage ceilings.",
+    "per_choice": {
+     "A": "This is the part that is not deductible.",
+     "B": "One percent is the floor for corporations.",
+     "D": "From 2026 a floor applies to people who itemize."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 170(b)(1)(I)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/170",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-qbi",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.individuals",
+   "subtype": "adjustments_and_deductions",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "For 2026 a single person has \\$90,000 of qualified business income from a sole proprietorship. Taxable income before the qualified business income deduction is \\$84,000, which includes \\$14,000 of net capital gain. Income is below the threshold where wage limits start. What is the deduction?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$14,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$15,200"
+    },
+    {
+     "id": "C",
+     "text": "\\$16,800"
+    },
+    {
+     "id": "D",
+     "text": "\\$18,000"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Take the lesser of 20% of business income and 20% of taxable income without capital gain.",
+    "trap": "Forgetting the taxable income limit.",
+    "full": "20% of \\$90,000 is \\$18,000. 20% of (\\$84,000 - \\$14,000) is \\$14,000. The lesser is the deduction.",
+    "per_choice": {
+     "B": "Capital gain is taken out of taxable income, not business income.",
+     "C": "Net capital gain must be taken out first.",
+     "D": "The income limit is lower than this."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 199A",
+      "url": "https://www.law.cornell.edu/uscode/text/26/199A",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-tips-deduction",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.individuals",
+   "subtype": "adjustments_and_deductions",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "The deduction for qualified tips is at most \\$25,000. It falls by \\$100 for each \\$1,000, or part of \\$1,000, of modified adjusted gross income above \\$150,000 for a single filer. In 2026 a single server had \\$30,000 of qualified tips and modified adjusted gross income of \\$168,000. What is the deduction?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$19,600"
+    },
+    {
+     "id": "B",
+     "text": "\\$23,200"
+    },
+    {
+     "id": "C",
+     "text": "\\$25,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$28,200"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Cap the tips first, then apply the phaseout.",
+    "trap": "Taking the phaseout from total tips.",
+    "full": "The cap brings \\$30,000 down to \\$25,000. Income is \\$18,000 over, so the reduction is 18 × \\$100 = \\$1,800. The deduction is \\$23,200.",
+    "per_choice": {
+     "A": "The reduction is \\$100 per \\$1,000, not \\$300.",
+     "C": "Income above \\$150,000 reduces it.",
+     "D": "The \\$25,000 cap comes first."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 224",
+      "url": "https://www.law.cornell.edu/uscode/text/26/224",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-capital-netting",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.individuals",
+   "subtype": "loss_limitations",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "In 2026 a single taxpayer with \\$80,000 of wages had a short-term capital gain of \\$4,000, a short-term capital loss of \\$15,000 and a long-term capital gain of \\$2,000. There were no carryovers. How much loss is deducted against ordinary income in 2026, and how much is carried to 2027?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$1,500 deducted and \\$7,500 carried forward"
+    },
+    {
+     "id": "B",
+     "text": "\\$9,000 deducted and nothing carried forward"
+    },
+    {
+     "id": "C",
+     "text": "\\$3,000 deducted and \\$8,000 carried forward"
+    },
+    {
+     "id": "D",
+     "text": "\\$3,000 deducted and \\$6,000 carried forward"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Net everything first, deduct up to \\$3,000, carry the rest.",
+    "trap": "Skipping the netting of short-term loss against long-term gain.",
+    "full": "Net short-term loss is \\$11,000. The \\$2,000 long-term gain reduces it to \\$9,000. \\$3,000 is deducted and \\$6,000 is carried forward.",
+    "per_choice": {
+     "A": "\\$1,500 is the limit for a married person filing separately.",
+     "B": "No more than \\$3,000 can offset ordinary income in one year.",
+     "C": "This leaves out the long-term gain, which also absorbs loss."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 1211(b)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1211",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 1212(b)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1212",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-head-of-household",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.individuals",
+   "subtype": "filing_status",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "Pat is unmarried and pays all the costs of an apartment where Pat’s 78-year-old mother lives. Pat lives alone in another city. Pat provides all of the mother’s support and can claim her as a dependent. What filing status gives Pat the best result for 2026?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Single, unless the mother moves in with Pat"
+    },
+    {
+     "id": "B",
+     "text": "Qualifying surviving spouse"
+    },
+    {
+     "id": "C",
+     "text": "Head of household"
+    },
+    {
+     "id": "D",
+     "text": "Single"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "A dependent parent may live elsewhere if the taxpayer pays over half the cost of that home.",
+    "trap": "Requiring the parent to live with the taxpayer.",
+    "full": "Head of household covers an unmarried person who maintains a separate home that is the main home of a dependent father or mother.",
+    "per_choice": {
+     "A": "A parent does not have to live with the taxpayer.",
+     "B": "This status needs a spouse who died in the past two years and a child at home.",
+     "D": "A dependent parent is an exception to the shared home rule."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 2(b)(1)(B)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/2",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-book-tax",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.entities",
+   "subtype": "book_and_tax_differences",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A calendar-year C corporation has 2026 book income after tax of \\$420,000. The books include business meals with clients of \\$16,000, city bond interest of \\$9,000, federal income tax expense of \\$88,000, and premiums of \\$5,000 on life insurance that names the corporation as beneficiary. What is taxable income?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$424,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$507,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$512,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$520,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Add back what tax does not allow, and take out what it does not tax.",
+    "trap": "Adding back all of the meals.",
+    "full": "\\$420,000 + \\$88,000 + \\$8,000 + \\$5,000 - \\$9,000 = \\$512,000.",
+    "per_choice": {
+     "A": "Federal income tax is not deductible, so it is added back.",
+     "B": "Premiums are not deductible when the corporation is the beneficiary.",
+     "D": "Half of the meals is still deductible."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 274(n)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/274",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 103",
+      "url": "https://www.law.cornell.edu/uscode/text/26/103",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 275",
+      "url": "https://www.law.cornell.edu/uscode/text/26/275",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 264",
+      "url": "https://www.law.cornell.edu/uscode/text/26/264",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-dividends-received",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.entities",
+   "subtype": "c_corporations",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "In 2026 a C corporation has a loss of \\$20,000 from operations and receives \\$100,000 of dividends from a taxable domestic corporation in which it owns 8%. It has no other items. What is its dividends-received deduction?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$40,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$50,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$52,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$80,000"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Under 20% ownership means 50%, limited to 50% of taxable income unless the full deduction creates a loss.",
+    "trap": "Skipping the taxable income limit.",
+    "full": "Taxable income before the deduction is \\$80,000. The full deduction of \\$50,000 would leave \\$30,000, not a loss, so the limit of 50% × \\$80,000 = \\$40,000 applies.",
+    "per_choice": {
+     "B": "The deduction is limited by taxable income unless it creates a loss, and here it does not.",
+     "C": "65% is for ownership of 20% or more.",
+     "D": "A full deduction is for affiliated corporations."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 243",
+      "url": "https://www.law.cornell.edu/uscode/text/26/243",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 246(b)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/246",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-corporate-gifts",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.entities",
+   "subtype": "c_corporations",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "A C corporation has 2026 taxable income of \\$800,000 before any deduction for charitable gifts. It gave \\$95,000 in cash to public charities in 2026 and has no carryovers. How much can it deduct for 2026?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$72,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$80,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$87,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$95,000"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "From 2026 a corporation deducts only gifts above 1% and up to 10% of taxable income.",
+    "trap": "Using only the 10% ceiling.",
+    "full": "The ceiling is \\$80,000, and the floor is \\$8,000. Gifts count from the floor up to the ceiling: \\$80,000 - \\$8,000 = \\$72,000.",
+    "per_choice": {
+     "B": "This leaves out the 1% floor that began in 2026.",
+     "C": "This leaves out the 10% ceiling.",
+     "D": "This leaves out both limits."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 170(b)(2)(A)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/170",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-nol-limit",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.entities",
+   "subtype": "c_corporations",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A C corporation has 2026 taxable income of \\$300,000 before any net operating loss deduction. It has a \\$280,000 loss carried forward from 2023 and none from earlier years. What is its 2026 taxable income after the deduction?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$0"
+    },
+    {
+     "id": "B",
+     "text": "\\$20,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$56,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$60,000"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Losses from after 2017 can offset only 80% of taxable income.",
+    "trap": "Applying the 80% to the loss.",
+    "full": "80% × \\$300,000 = \\$240,000 may be used. Taxable income is \\$60,000, and \\$40,000 of the loss carries forward.",
+    "per_choice": {
+     "A": "The loss cannot wipe out all income.",
+     "B": "This uses all of the loss, more than the yearly limit.",
+     "C": "This applies 80% to the loss instead of to income."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 172(a)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/172",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-s-eligibility",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.entities",
+   "subtype": "s_corporations",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A domestic corporation with one class of stock wants to elect S status. Its five shareholders are a U.S. citizen, a resident alien, the estate of a former shareholder, a partnership whose partners are all U.S. citizens, and a citizen of France who lives in Paris and is a nonresident alien. How many of the five must give up their shares before the election can be valid?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Four"
+    },
+    {
+     "id": "B",
+     "text": "Three"
+    },
+    {
+     "id": "C",
+     "text": "One"
+    },
+    {
+     "id": "D",
+     "text": "Two"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Partnerships, corporations and nonresident aliens cannot be shareholders.",
+    "trap": "Looking through the partnership to its partners.",
+    "full": "Shareholders must be individuals, estates, certain trusts or certain exempt organizations, and no individual may be a nonresident alien.",
+    "per_choice": {
+     "A": "A resident alien and an estate are both allowed.",
+     "B": "An estate may hold S corporation stock.",
+     "C": "Both the partnership and the nonresident alien are barred."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 1361(b)-(c)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1361",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-s-basis",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.entities",
+   "subtype": "s_corporations",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "Vera owns all of an S corporation with no accumulated earnings and profits. Vera’s stock basis was \\$30,000 on January 1, 2026. For 2026 the corporation had ordinary income of \\$18,000, tax-exempt interest of \\$4,000, nondeductible fines of \\$3,000, and distributed \\$40,000 in cash. What is Vera’s stock basis on December 31, 2026?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$5,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$9,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$12,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$49,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Add all income, taxed or not, then subtract distributions, then nondeductible items.",
+    "trap": "Leaving out items that do not appear in taxable income.",
+    "full": "\\$30,000 + \\$18,000 + \\$4,000 - \\$40,000 - \\$3,000 = \\$9,000. The distribution is tax free, because basis before it was \\$52,000.",
+    "per_choice": {
+     "A": "Tax-exempt income also raises basis.",
+     "C": "Nondeductible expenses lower basis.",
+     "D": "Distributions lower basis."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 1367",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1367",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 1368",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1368",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-partnership-ordinary",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.entities",
+   "subtype": "partnerships",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "In 2026 a partnership had sales of \\$640,000, cost of goods sold of \\$250,000, employee wages of \\$130,000, guaranteed payments to a partner of \\$60,000, cash gifts to charity of \\$10,000 and a long-term capital gain of \\$22,000. What is its ordinary business income?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$190,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$200,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$222,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$260,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Deduct guaranteed payments. Leave out items that partners must report separately.",
+    "trap": "Deducting the gifts to charity.",
+    "full": "\\$640,000 - \\$250,000 - \\$130,000 - \\$60,000 = \\$200,000. The gifts and the capital gain are separately stated.",
+    "per_choice": {
+     "A": "Gifts to charity are passed through to partners separately.",
+     "C": "Capital gains are passed through separately.",
+     "D": "Guaranteed payments for services are deducted."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 702",
+      "url": "https://www.law.cornell.edu/uscode/text/26/702",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 703",
+      "url": "https://www.law.cornell.edu/uscode/text/26/703",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 707(c)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/707",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-partner-basis",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.entities",
+   "subtype": "partnerships",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "Omar joins a partnership as a 25% general partner by contributing land with a basis of \\$70,000 and a value of \\$160,000. The land carries a recourse mortgage of \\$40,000, which the partnership takes over. The partnership has no other debt, and Omar’s share of partnership debt is 25%. What is Omar’s basis in the partnership interest?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$30,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$40,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$70,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$130,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Subtract the debt given up, then add back your share of it.",
+    "trap": "Forgetting the 25% that Omar still bears.",
+    "full": "\\$70,000 - \\$40,000 + 25% × \\$40,000 = \\$40,000.",
+    "per_choice": {
+     "A": "This leaves out Omar’s share of the debt after the transfer.",
+     "C": "This leaves out the debt that moved to the partnership.",
+     "D": "This uses value instead of basis."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. § 722",
+      "url": "https://www.law.cornell.edu/uscode/text/26/722",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 752",
+      "url": "https://www.law.cornell.edu/uscode/text/26/752",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-sim-individual",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.individuals",
+   "subtype": "adjustments_and_deductions",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "Robin is single, age 41, has no dependents, and was employed all year. Use the documents to work out the 2026 return items below. Robin does not materially participate in anything that would limit these amounts. Ignore the qualified business income deduction.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "form",
+    "slots": [
+     {
+      "id": "intr",
+      "label": "Taxable interest, from all sources",
+      "before": "$"
+     },
+     {
+      "id": "cap",
+      "label": "Capital loss deducted in 2026 (as a positive number)",
+      "before": "$"
+     },
+     {
+      "id": "cof",
+      "label": "Capital loss carried to 2027 (as a positive number)",
+      "before": "$"
+     },
+     {
+      "id": "agi",
+      "label": "Adjusted gross income",
+      "before": "$"
+     },
+     {
+      "id": "char",
+      "label": "Charitable deduction after the floor",
+      "before": "$"
+     },
+     {
+      "id": "item",
+      "label": "Total itemized deductions",
+      "before": "$"
+     },
+     {
+      "id": "ch",
+      "label": "Larger deduction",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Itemized deductions"
+       },
+       {
+        "id": "B",
+        "text": "Standard deduction"
+       }
+      ]
+     }
+    ]
+   },
+   "passage": "cpa-reg-sim-individual-docs",
+   "key": {
+    "intr": {
+     "value": "1810",
+     "tolerance": 1
+    },
+    "cap": {
+     "value": "3000",
+     "tolerance": 1
+    },
+    "cof": {
+     "value": "3500",
+     "tolerance": 1
+    },
+    "agi": {
+     "value": "107110",
+     "tolerance": 1
+    },
+    "char": {
+     "value": "2464",
+     "tolerance": 1
+    },
+    "item": {
+     "value": "25264",
+     "tolerance": 1
+    },
+    "ch": "A"
+   },
+   "explanation": {
+    "key_step": "Net the capital items, cap the loss at \\$3,000, and use the resulting income for the charity floor.",
+    "trap": "Deducting the whole capital loss, or missing the 0.5% floor.",
+    "full": "Taxable interest: \\$1,450 + \\$360. Capital: \\$2,300 short-term gain less \\$8,800 long-term loss is a loss of \\$6,500; \\$3,000 is used and \\$3,500 carried. Adjusted gross income: \\$96,000 + \\$1,810 + \\$14,200 - \\$3,000 - \\$1,900 for the health savings account = \\$107,110. The floor is \\$535.55, so gifts of \\$2,464.45 count. Itemized: \\$5,600 + \\$7,900 + \\$9,300 + \\$2,464.45 = \\$25,264.45, more than \\$16,100. The gym is personal.",
+    "refs": [
+     {
+      "name": "26 U.S.C. § 1211(b)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1211",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 164(b)(6)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/164",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 170(b)(1)(I)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/170",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 63",
+      "url": "https://www.law.cornell.edu/uscode/text/26/63",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-reg-sim-s-corp",
+   "exam": "cpa-reg",
+   "section": "reg",
+   "type": "reg.entities",
+   "subtype": "s_corporations",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "Fernway Inc. has been an S corporation since it was formed and has no accumulated earnings and profits. Dana owns 60% all year and works there. Use the documents to work out Fernway’s 2026 items and Dana’s basis. Round to the dollar.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "form",
+    "slots": [
+     {
+      "id": "obi",
+      "label": "Fernway: ordinary business income",
+      "before": "$"
+     },
+     {
+      "id": "share",
+      "label": "Dana’s share of ordinary business income",
+      "before": "$"
+     },
+     {
+      "id": "char",
+      "label": "Charitable gifts reach Dana as",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Part of ordinary income"
+       },
+       {
+        "id": "B",
+        "text": "A separately stated item"
+       },
+       {
+        "id": "C",
+        "text": "Nothing, they are lost"
+       }
+      ]
+     },
+     {
+      "id": "dist",
+      "label": "Taxable part of the distributions to Dana",
+      "before": "$"
+     },
+     {
+      "id": "stock",
+      "label": "Dana’s stock basis, December 31, 2026",
+      "before": "$"
+     },
+     {
+      "id": "debt",
+      "label": "Dana’s debt basis, December 31, 2026",
+      "before": "$"
+     }
+    ]
+   },
+   "passage": "cpa-reg-sim-s-corp-docs",
+   "key": {
+    "obi": {
+     "value": "220500",
+     "tolerance": 1
+    },
+    "share": {
+     "value": "132300",
+     "tolerance": 1
+    },
+    "char": "B",
+    "dist": {
+     "value": "0",
+     "tolerance": 1
+    },
+    "stock": {
+     "value": "115140",
+     "tolerance": 1
+    },
+    "debt": {
+     "value": "20000",
+     "tolerance": 1
+    }
+   },
+   "explanation": {
+    "key_step": "Keep gifts, dividends and capital gain out of ordinary income, then run every item through basis.",
+    "trap": "Counting the bank loan guarantee as basis.",
+    "full": "Ordinary income: \\$910,000 - \\$385,000 - \\$142,000 - \\$90,000 - \\$48,000 - \\$3,500 - \\$21,000 = \\$220,500. Dana’s 60% is \\$132,300. Basis: \\$52,000 + 60% × (\\$220,500 + \\$3,500 + \\$16,000) = \\$196,000. Less the distribution of \\$70,000, which is tax free. Less 60% of the nondeductible meals and fines, \\$3,660, and of the gifts, \\$7,200. The result is \\$115,140. The loan gives debt basis of \\$20,000. A guarantee gives none until Dana pays.",
+    "refs": [
+     {
+      "name": "26 U.S.C. § 1366",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1366",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 1367",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1367",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 1368",
+      "url": "https://www.law.cornell.edu/uscode/text/26/1368",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. § 274(n)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/274",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

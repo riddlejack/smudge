@@ -1,0 +1,66 @@
+{
+  "stages": [
+    "reading",
+    "understanding",
+    "setup",
+    "working",
+    "evaluating_choices",
+    "pacing"
+  ],
+  "causes": [
+    {
+      "id": "SETUP",
+      "label": "Wrong setup",
+      "stage": "setup",
+      "sections": [
+        "exam"
+      ],
+      "description": "Chose the wrong formula, equation or method."
+    },
+    {
+      "id": "SLIP",
+      "label": "Arithmetic or unit slip",
+      "stage": "working",
+      "sections": [
+        "exam"
+      ],
+      "description": "The method was right and the sum, sign or unit was wrong."
+    },
+    {
+      "id": "GAP",
+      "label": "Did not know it",
+      "stage": "understanding",
+      "sections": [
+        "exam"
+      ],
+      "description": "The fact, rule or term was new or forgotten."
+    },
+    {
+      "id": "MIXED",
+      "label": "Mixed up two things",
+      "stage": "understanding",
+      "sections": [
+        "exam"
+      ],
+      "description": "Knew both ideas but swapped them, or used one where the other belongs."
+    },
+    {
+      "id": "ASK",
+      "label": "Missed what was asked",
+      "stage": "reading",
+      "sections": [
+        "exam"
+      ],
+      "description": "Skipped a word such as first, best, most likely, not or except."
+    },
+    {
+      "id": "RUSHED",
+      "label": "Ran short of time",
+      "stage": "pacing",
+      "sections": [
+        "exam"
+      ],
+      "description": "Guessed or hurried because the clock was low."
+    }
+  ]
+}

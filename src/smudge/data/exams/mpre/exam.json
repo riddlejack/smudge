@@ -1,0 +1,108 @@
+{
+  "id": "mpre",
+  "name": "MPRE",
+  "full_name": "Multistate Professional Responsibility Examination",
+  "group": "Law",
+  "family": {
+    "id": "bar-exam",
+    "name": "Bar exam",
+    "order": 3
+  },
+  "aliases": [
+    "legal ethics",
+    "professional responsibility",
+    "bar ethics"
+  ],
+  "status": "outline",
+  "edition": {
+    "year": "2027",
+    "checked": "2026-12-22"
+  },
+  "body": {
+    "name": "NCBE",
+    "url": "https://www.ncbex.org"
+  },
+  "knowledge": true,
+  "scale": {
+    "kind": "points",
+    "min": 50,
+    "max": 150,
+    "unit": "scaled score",
+    "shown": "Scores run from 50 to 150. Each jurisdiction sets its own passing score. This app shows only your own accuracy and never turns it into a scaled score.",
+    "scored_questions": 50
+  },
+  "sections": [
+    {
+      "id": "mpre",
+      "name": "MPRE",
+      "short": "MPRE",
+      "scored_sections": 1,
+      "questions_per_section": 60,
+      "scored_questions_per_test": 50,
+      "minutes": 120,
+      "seconds_per_question": 120,
+      "blocks": [
+        {
+          "name": "MPRE",
+          "questions": 60,
+          "minutes": 120
+        }
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "MPRE",
+      "minutes": 120
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, one answer",
+      "here": "yes"
+    }
+  ],
+  "missing": [
+    "There are no Smudge questions for this exam yet. This is the outline only: log practice you do elsewhere."
+  ],
+  "links": [
+    {
+      "name": "MPRE sample questions",
+      "what": "Free official samples",
+      "url": "https://www.ncbex.org/sites/default/files/2023-01/MPRE_Sample_Test_Questions.pdf",
+      "free": true
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "sitting_gap_minutes": 90,
+  "know": [
+    {
+      "text": "It has 60 questions in two hours. Only 50 count, and you cannot tell which.",
+      "url": "https://www.ncbex.org/exams/mpre/preparing-mpre",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "It tests the ABA's Model Rules and Model Code of Judicial Conduct, not your state's own version.",
+      "url": "https://www.ncbex.org/exams/mpre/preparing-mpre",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "Each state sets its own passing score.",
+      "url": "https://www.ncbex.org/exams/mpre/mpre-scores",
+      "read": "2026-12-26"
+    }
+  ],
+  "start": [
+    "mpre.client_lawyer_relationship",
+    "mpre.client_confidentiality",
+    "mpre.conflicts_of_interest",
+    "mpre.litigation_and_advocacy"
+  ]
+}

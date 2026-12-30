@@ -1,0 +1,1237 @@
+{
+ "format": 1,
+ "pack": "lsat-lr-b2",
+ "exam": "lsat",
+ "title": "Logical reasoning B2: parallel arguments and principles",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "lsat-lr-b-pa-01",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel",
+   "skills": [
+    "parallel reasoning"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If the kiln had been too hot, the glaze would have run down the sides of the pot. The glaze has not run. So the kiln was not too hot.\n\nThe pattern of reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "If the baker is ill, the shop stays shut. The baker is ill this morning. So the shop will stay shut today."
+    },
+    {
+     "id": "B",
+     "text": "If the pass were closed, there would be a notice at the inn. The pass is not closed. So there is no notice at the inn."
+    },
+    {
+     "id": "C",
+     "text": "If the milk had been left out overnight, it would be sour by now. The milk is sour. So it was left out overnight."
+    },
+    {
+     "id": "D",
+     "text": "If the letter had come by air, it would have a blue sticker on it. It has no blue sticker. So the letter did not come by air."
+    },
+    {
+     "id": "E",
+     "text": "If the bridge were weak, it would probably have been closed by now. The bridge is still open to traffic. So the bridge is probably not weak."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "If A then B; not B; so not A.",
+    "trap": "E has the right order but adds \"probably\" where the original is certain.",
+    "full": "The original denies the result and so denies the condition. D does the same with the sticker and the letter, with the same certainty.",
+    "per_choice": {
+     "A": "Sound, but it affirms the first part. The original denies the second.",
+     "B": "Denies the first part of the \"if\" sentence, not the second.",
+     "C": "Starts from the result being present. Milk can turn sour in other ways.",
+     "E": "Close, but \"probably\" makes both the rule and the conclusion weaker than in the original."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pa-02",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel",
+   "skills": [
+    "parallel reasoning"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "All of the apprentices at the boatyard have passed the swimming test. Some of the apprentices are afraid of deep water. So some people who are afraid of deep water have passed the swimming test.\n\nThe pattern of reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Every violin in the shop was made before 1900. Some violins in the shop are badly cracked. So some badly cracked instruments were made before 1900."
+    },
+    {
+     "id": "B",
+     "text": "Every clerk in the office speaks Dutch. Some people who speak Dutch also speak Frisian. So some of the clerks in the office speak Frisian."
+    },
+    {
+     "id": "C",
+     "text": "Every pear in the crate is ripe. No ripe pear will keep until the end of the week. So no pear in the crate will keep until the end of the week."
+    },
+    {
+     "id": "D",
+     "text": "No member of the rowing club is able to swim. Some of the fishermen in the town are able to swim. So some of the fishermen in the town are not members of the rowing club."
+    },
+    {
+     "id": "E",
+     "text": "Most of the lamps in the hall are made of brass. Most of the lamps in the hall are broken. So some of the brass lamps in the hall are broken."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "One group, two facts: all have X, some have Y, so some Y have X.",
+    "trap": "B has \"every\" and \"some\" in the same order, but its \"some\" is not about the clerks.",
+    "full": "Both statements in the original are about the apprentices: all are B, some are C. The ones who are C are also B, so some C are B. In A the violins play the same part.",
+    "per_choice": {
+     "B": "The people who speak both languages may include no clerks. The argument fails; the original does not.",
+     "C": "Sound, but it runs in a chain to a \"no\" conclusion.",
+     "D": "Sound, but it starts from a \"no\" statement and shows that some people are outside a group.",
+     "E": "Sound, but it rests on two overlapping majorities. The original has \"all\" and \"some\"."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pa-03",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel",
+   "skills": [
+    "parallel reasoning"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The manuscript was copied either at Tavin or at Orsk. If it had been copied at Tavin, it would very probably contain the abbreviations that the scribes there were fond of. It contains none of them. So the manuscript was probably copied at Orsk.\n\nThe pattern of reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "This wine was made either in a wet year or in a dry one. If it was made in a wet year, it is very probably thin. It was not made in a wet year. So the wine is probably not thin."
+    },
+    {
+     "id": "B",
+     "text": "The fox got in either by digging under the fence or by going through the gate. If it had dug under the fence, there would almost certainly be loose soil beside it. There is none. So the fox most likely came in through the gate."
+    },
+    {
+     "id": "C",
+     "text": "The key is either in the desk or in the coat. If it is in the desk, it is almost certainly under the letters. It is not in the coat. So the key is probably under the letters."
+    },
+    {
+     "id": "D",
+     "text": "Either the tenor or the baritone will sing the solo. If the tenor were going to sing it, he would almost certainly have come to the rehearsal. He did not come to the rehearsal. So the baritone will sing the solo."
+    },
+    {
+     "id": "E",
+     "text": "The package was sent either by rail or by road. If it was sent by road, it very probably arrived late. It did arrive late. So the package was probably sent by road."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Two options; the likely sign of one is missing; so probably the other.",
+    "trap": "D matches every step but the last, where \"probably\" has dropped out.",
+    "full": "The original has an either/or, a probable sign of the first option, the absence of that sign, and a probable conclusion for the second. B has all four, including the caution at the end.",
+    "per_choice": {
+     "A": "Denies the condition, not the sign, and draws no conclusion about which option holds from missing evidence.",
+     "C": "Rules out one option directly, then follows the other. No expected sign is found missing.",
+     "D": "The conclusion is certain, though the evidence is only probable. The original keeps \"probably\".",
+     "E": "The expected sign is present and is taken to confirm that option. In the original the sign is absent and counts against one."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pa-04",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel",
+   "skills": [
+    "parallel reasoning"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Anyone who can repair a harpsichord can repair a piano, since a harpsichord is the harder of the two to repair. Marit cannot repair a piano. So Marit cannot repair a harpsichord.\n\nThe pattern of reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Anyone who can read the small print can read the headline, since the small print is the harder of the two to read. Colm can read the small print. So Colm can read the headline."
+    },
+    {
+     "id": "B",
+     "text": "Anyone who can translate the poem can translate the letter, since the poem is the harder of the two to translate. Few people can translate the letter. So Yusuf cannot translate the letter."
+    },
+    {
+     "id": "C",
+     "text": "Anyone who can lift the anvil can lift the hammer, since the anvil is the heavier of the two. Ada cannot lift the hammer. So Ada cannot lift the anvil."
+    },
+    {
+     "id": "D",
+     "text": "Anyone who can swim the strait can swim the bay, since the strait is the wider of the two. Petra can swim the bay. So Petra can swim the strait."
+    },
+    {
+     "id": "E",
+     "text": "Anyone who can bake bread can bake cookies, since bread is the harder of the two to bake. Olle cannot bake bread. So Olle cannot bake cookies."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Cannot do the easier task, so cannot do the harder one.",
+    "trap": "E has the same words, but it starts from the harder task.",
+    "full": "In the original, the harpsichord is harder and the piano easier. Being unable to do the easier job rules out being able to do the harder one. In C the hammer is easier and the anvil harder, and the same step is taken.",
+    "per_choice": {
+     "A": "Sound, but it goes from being able to do the harder task to being able to do the easier one.",
+     "B": "Moves from \"few people\" to one person, which the original never does.",
+     "D": "Being able to do the easier task does not show that one can do the harder one.",
+     "E": "Starts from being unable to do the harder task. Olle might still manage cookies."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pa-05",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel",
+   "skills": [
+    "parallel reasoning"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In every spring after the lighthouse at Skarn was painted white, gulls have nested on it. In the three springs after it was painted gray, there were no nests. So it is probably the white paint that brings the gulls.\n\nThe pattern of reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "In every valley town where the mill has closed, the school has closed soon afterward. So it is probably the closing of the mill that brings about the closing of the school."
+    },
+    {
+     "id": "B",
+     "text": "On every night when the dog has barked, a fox has been seen near the henhouse. On the few nights when it did not bark, no fox was seen there. So the dog will probably bark if a fox comes tonight."
+    },
+    {
+     "id": "C",
+     "text": "In every winter when the pond froze hard, the fair was crowded. In the two winters when it did not, the fair was crowded too. So it is probably not the ice that draws the crowds."
+    },
+    {
+     "id": "D",
+     "text": "On every day that the kiln has been lit at dawn, its pots have come out whole. The kiln was lit at dawn today. So today's pots will probably come out whole."
+    },
+    {
+     "id": "E",
+     "text": "In every year that the choir has rehearsed in the chapel, it has won a prize at the festival. In the two years when it rehearsed in the school, it won nothing. So it is probably rehearsing in the chapel that wins the choir its prizes."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Present with it, absent without it, so probably the cause.",
+    "trap": "B gives the same two-sided evidence and then predicts. The original explains.",
+    "full": "The original compares years with white paint and years without it, finds nests only in the first, and names white paint as the probable cause. E does the same with the chapel and the school.",
+    "per_choice": {
+     "A": "Names a cause, but offers no towns where the mill stayed open.",
+     "B": "Has both halves of the comparison, but ends in a prediction about one night.",
+     "C": "The effect appears either way, so the cause is rejected.",
+     "D": "Predicts one new case. The original names a cause."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pa-06",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel",
+   "skills": [
+    "parallel reasoning"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "No one may lawfully keep a balcony on a house in the old quarter unless the balcony was built before 1950. The Ferrantes keep on their house a balcony that was built in 1962. The Ferrantes have broken no law in this matter, so their house must stand outside the old quarter.\n\nThe pattern of reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No dish on the fasting menu may rightly contain butter unless it is meant for a child. The lentil pie contains butter and is on the fasting menu. The cook has done nothing wrong, so the pie must be meant for a child."
+    },
+    {
+     "id": "B",
+     "text": "No runner in the junior race may properly wear a number unless she has registered. Ilse registered and wore a number. Ilse did nothing improper, so she must have been in the junior race."
+    },
+    {
+     "id": "C",
+     "text": "No boat may lawfully anchor in the inner harbor unless it is less than ten meters long. The captain of the Petrel has always obeyed the laws of the harbor. So the Petrel must be less than ten meters long."
+    },
+    {
+     "id": "D",
+     "text": "No guest of the inn may properly take a boat out unless a guide goes along. Rosa is a guest of the inn, and she took a boat out though no guide went along. So Rosa must have done something improper."
+    },
+    {
+     "id": "E",
+     "text": "No member of the guild may honestly sign a chair unless he made it himself. Dorn signed a chair that his son had made. Dorn did nothing dishonest in signing it, so Dorn must not be a member of the guild."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "The act was done, the condition was not met, no rule was broken: so the rule does not apply to them.",
+    "trap": "D has the same kind of rule and the same unmet condition, but it ends by finding a wrong where the original has ruled one out.",
+    "full": "The rule covers houses in one quarter. The Ferrantes did what it restricts, without meeting its condition, and lawfully. The only way out is that the rule does not cover their house. E runs the same way: Dorn did what guild members may not honestly do, and did it honestly, so he is not a member.",
+    "per_choice": {
+     "A": "Concludes that the condition was met. The original says that it was not.",
+     "B": "She met the condition, which leaves open whether the rule covers her.",
+     "C": "The Petrel may never have anchored there. The original says that the restricted thing was done.",
+     "D": "Concludes that the rule was broken. The original knows that it was not and concludes that the rule does not cover the case."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pf-01",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel_flaw",
+   "skills": [
+    "parallel flaw"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Each of the five musicians in the Larkin Quintet is the best player of his or her instrument in the country. So the Larkin Quintet must be the best quintet in the country.\n\nThe flawed reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The bakery on Mill Street sells more bread than any other. So the bread on Mill Street must be the best in the town."
+    },
+    {
+     "id": "B",
+     "text": "Each of the last five mayors was once a teacher. So the next mayor of the town will be someone who was once a teacher."
+    },
+    {
+     "id": "C",
+     "text": "Each of the ingredients in this stew is delicious when it is eaten by itself. So this stew must be delicious."
+    },
+    {
+     "id": "D",
+     "text": "The Vane Choir is the best choir in the province. So each of its singers must be one of the best singers in the province."
+    },
+    {
+     "id": "E",
+     "text": "Each of the pages in this ledger has been checked by a clerk. So the whole of this ledger must have been checked."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "What is true of every part need not be true of the whole.",
+    "trap": "E also goes from parts to whole, but there the step is safe.",
+    "full": "Five fine soloists may play badly together, and fine ingredients may make a poor stew. Both arguments assume that a quality of each part passes to the whole.",
+    "per_choice": {
+     "A": "Treats popularity as quality.",
+     "B": "Assumes that a run of cases will go on.",
+     "D": "Runs from the whole to its parts. The original runs from the parts to the whole.",
+     "E": "From parts to whole, but not flawed: checking every page is checking the ledger."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pf-02",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel_flaw",
+   "skills": [
+    "parallel flaw"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The council lends its hall only to groups that have been registered for at least a year. The Thursday chess club has been registered for three years. So the council will lend its hall to the Thursday chess club.\n\nThe flawed reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The museum lends paintings only to galleries that have a guard at night. The Lisle Gallery has no guard at night. So the museum will not lend a painting to the Lisle Gallery."
+    },
+    {
+     "id": "B",
+     "text": "Most of the ferries that stop at Vane carry cars. The ferry that is now arriving stops at Vane. So the ferry that is now arriving carries cars."
+    },
+    {
+     "id": "C",
+     "text": "The orchard by the river has flooded in each of the last four springs. So the orchard by the river will flood again this spring."
+    },
+    {
+     "id": "D",
+     "text": "Seeds of this kind cannot sprout unless they have been frozen. The seeds in this box were frozen all winter. So the seeds in this box will sprout."
+    },
+    {
+     "id": "E",
+     "text": "Whenever the harbor is open, the red lamp is lit. The harbor is not open this evening. So the red lamp is not lit this evening."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Being needed is not the same as being enough.",
+    "trap": "E also mixes up conditions, but it goes wrong by denying the condition that is enough, not by meeting the one that is needed.",
+    "full": "A year of registration is needed for a loan but does not guarantee one. Freezing is needed for sprouting but does not guarantee it. \"Only\" and \"cannot… unless\" say the same thing in different words.",
+    "per_choice": {
+     "A": "Sound. The requirement is not met, so the loan is ruled out.",
+     "B": "Ignores the word \"most\".",
+     "C": "Assumes that a pattern will hold.",
+     "E": "A different mistake: the open harbor is enough for the lamp, but the lamp may be lit for other reasons too."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pf-03",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel_flaw",
+   "skills": [
+    "parallel flaw"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Four-fifths of the chess games that Lena lost last year were games in which she had the white pieces. So if she wants to lose fewer games, Lena should play with the black pieces whenever she can.\n\nThe flawed reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Three-quarters of the letters that go missing at this post office are addressed in blue ink. So anyone who wants a letter to arrive should avoid addressing it in blue ink."
+    },
+    {
+     "id": "B",
+     "text": "One in ten of the buses on the north route runs late, while one in four of the buses on the south route does. So anyone who wants to arrive on time should take the north route."
+    },
+    {
+     "id": "C",
+     "text": "Half of the gardeners who tried the new fertilizer said that it helped their roses. So the other half must have found that it did their roses harm."
+    },
+    {
+     "id": "D",
+     "text": "Nine-tenths of the clocks in this shop run a little fast. This clock runs a little slow. So this clock must have come from some other shop."
+    },
+    {
+     "id": "E",
+     "text": "Two-thirds of the cakes sold at the fair were bought by children. So about two-thirds of the people who came to the fair must have been children."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "What share of all her games did she play with white? Without that, four-fifths does not show which color serves her worse.",
+    "trap": "B looks the same because it gives fractions and advice, but it has the rates that make the advice sensible.",
+    "full": "If Lena had white in nine games out of ten, then four-fifths of her losses would mean that she lost less often with white. In the same way, most letters may be addressed in blue ink. Both arguments use a share of the bad results where they need the rate of bad results.",
+    "per_choice": {
+     "B": "Compares the rates on both routes, which is what the original fails to do.",
+     "C": "Overlooks the possibility that it made no difference.",
+     "D": "Ignores the one clock in ten that may run slow.",
+     "E": "Confuses a share of purchases with a share of people. No advice is based on a missing rate."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pf-04",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel_flaw",
+   "skills": [
+    "parallel flaw"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "No one has ever shown that the water in the old well is unsafe to drink. So the water in the old well is safe to drink.\n\nThe flawed reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Some visitors say that the statue is made of marble, and others say limestone. So the statue is made partly of each."
+    },
+    {
+     "id": "B",
+     "text": "No one has ever proved that the portrait in the hall is a forgery. So the portrait in the hall is genuine."
+    },
+    {
+     "id": "C",
+     "text": "The mayor says that the footbridge is unsafe, but the mayor knows nothing about bridges. So the footbridge is safe."
+    },
+    {
+     "id": "D",
+     "text": "Inspectors examined every meter of the dam last week and found no cracks. So there were no cracks in the dam last week."
+    },
+    {
+     "id": "E",
+     "text": "No one has seen the garden key since Monday, when the cleaner had it. So the cleaner has the garden key."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "\"Not proved unsafe\" is not \"proved safe\".",
+    "trap": "D also reasons from finding nothing, but there somebody looked.",
+    "full": "The well may never have been tested, and the portrait may never have been studied. Each argument treats a lack of proof on one side as proof of the other.",
+    "per_choice": {
+     "A": "Assumes that the truth lies between two views.",
+     "C": "Treats the mayor's ignorance as proof of the opposite.",
+     "D": "A full search that finds nothing is good evidence. The original mentions no search.",
+     "E": "Uses the last known fact to guess where the key is."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pf-05",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel_flaw",
+   "skills": [
+    "parallel flaw"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The curator is certain that the smallest vase in the cabinet is Persian. The smallest vase in the cabinet is, as it happens, one that her own son made at school. So the curator is certain that her own son made a Persian vase at school.\n\nThe flawed reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The clerk is certain that the package was sent on Monday. The clerk is, as it happens, seldom wrong about such things. So the package was sent on Monday."
+    },
+    {
+     "id": "B",
+     "text": "The gardener is certain that the tallest tree in the park is an elm. The tallest tree in the park is in fact a beech, as anyone can see from its bark. So the gardener knows very little about the trees in the park."
+    },
+    {
+     "id": "C",
+     "text": "Pavel believes that the author of the blue pamphlet is a genius. The author of the blue pamphlet is in fact the man who has been poisoning Pavel's trees. So Pavel believes that a genius has been poisoning his trees."
+    },
+    {
+     "id": "D",
+     "text": "The captain believes that the fog will lift by noon. The captain believes this only because he wants to sail. So the fog will not lift by noon."
+    },
+    {
+     "id": "E",
+     "text": "The heaviest stone in the wall is made of granite. The heaviest stone in the wall is, as it happens, the one beside the gate. So the stone beside the gate is made of granite."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "She may not know that the vase is her son's, so nothing shows that she believes this.",
+    "trap": "E makes the same swap, but about the stone itself and not about what someone believes, so it is sound.",
+    "full": "The curator has a belief about a vase. A fact that she may not know is then added, and the result is reported as something she believes. Pavel's belief is treated in the same way: he may have no idea who wrote the pamphlet.",
+    "per_choice": {
+     "A": "Treats a usually reliable person as always right.",
+     "B": "Jumps from one mistake to general ignorance.",
+     "D": "Rejects a belief because of the motive for it.",
+     "E": "Sound. What a stone is made of does not depend on how we describe it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pf-06",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.parallel_flaw",
+   "skills": [
+    "parallel flaw"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Each of the villages along the river has a festival that its people would not miss for anything. So there is a festival that the people of all the villages along the river would not miss for anything.\n\nThe flawed reasoning in which one of the following arguments is most similar to that in the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Every farmer in the valley owns a goat. So there are at least as many goats in the valley as there are farmers in the valley."
+    },
+    {
+     "id": "B",
+     "text": "Some of the tailors in the town can sew leather, and some of the tailors in the town can sew silk. So some of the tailors in the town can sew both leather and silk."
+    },
+    {
+     "id": "C",
+     "text": "There is a bridge that every cart on its way to the market has to cross. So every cart on its way to the market has to cross a bridge."
+    },
+    {
+     "id": "D",
+     "text": "Every stall at the fair sells either bread or cheese. So there is a stall at the fair that sells bread and a stall that sells cheese."
+    },
+    {
+     "id": "E",
+     "text": "For every illness that the old nurse has treated, there is a plant that relieves it. So there is a plant that relieves every illness that the old nurse has treated."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "One for each is not the same one for all.",
+    "trap": "C uses the same words in the other order, and in that order the step is safe.",
+    "full": "Every village may have its own festival, and every illness its own plant. Both arguments go from \"each has some\" to \"some single one serves all\".",
+    "per_choice": {
+     "A": "Overlooks that farmers may share a goat. It does not conclude that all of them share one.",
+     "B": "Assumes that two groups overlap.",
+     "C": "Sound. It moves from one shared thing to one for each, the reverse of the original.",
+     "D": "All the stalls might sell bread. The mistake concerns \"either… or\"."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pr-01",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "justify",
+   "skills": [
+    "principle"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The town's swimming pool could not afford both new tiles and a ramp for wheelchairs. Far more swimmers had asked for the tiles, which would have made the pool look better. The manager nonetheless chose the ramp, since without it some residents cannot use the pool at all.\n\nWhich one of the following principles, if valid, most helps to justify the manager's decision?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A public place that cannot pay for everything should spend its money on whatever the greatest number of its users have asked for."
+    },
+    {
+     "id": "B",
+     "text": "Opening a public place to people who are shut out of it comes before improving it for those who already use it."
+    },
+    {
+     "id": "C",
+     "text": "A manager who cannot grant every request ought to grant none of them, so that everyone is treated alike."
+    },
+    {
+     "id": "D",
+     "text": "Those who pay for a change to a public place should be the ones who will benefit from the change."
+    },
+    {
+     "id": "E",
+     "text": "No public place should be made more attractive unless its users have asked for the change."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The ramp lets people in; the tiles please people already there.",
+    "trap": "A sounds fair, but it supports the choice the manager turned down.",
+    "full": "The manager's reason is that some residents cannot use the pool at all. B ranks that need above improvements for current users, which is exactly the choice made.",
+    "per_choice": {
+     "A": "This favors the tiles.",
+     "C": "Then the ramp should not have been built either.",
+     "D": "Who pays is not the issue.",
+     "E": "Users did ask for the tiles, so this does not count against them."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pr-02",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "justify",
+   "skills": [
+    "principle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Reviewer: Every recipe in this cookbook works, and I cooked from it happily for a month. But its author says in the preface that she learned the recipes in her grandmother's village. As she has since admitted, she made that up. She learned them in a restaurant in the capital, where she once worked. I cannot recommend the book.\n\nWhich one of the following principles, if valid, most helps to justify the reviewer's refusal to recommend the cookbook?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A book does not deserve to be recommended if its author deceives readers about it, however useful it is."
+    },
+    {
+     "id": "B",
+     "text": "A cookbook should be recommended only if the reviewer has cooked from it for long enough to judge its recipes."
+    },
+    {
+     "id": "C",
+     "text": "A reviewer who discovers that a book contains a false statement has a duty to tell readers what the statement is and why it is false."
+    },
+    {
+     "id": "D",
+     "text": "An author who takes recipes from a former employer ought to ask the employer's permission first."
+    },
+    {
+     "id": "E",
+     "text": "A book that contains a false statement should not be recommended if the statement makes the book less useful."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The recipes are good; the author's story about them is false.",
+    "trap": "E covers false statements, but only those that make a book less useful, and this one does not.",
+    "full": "The reviewer needs a rule that takes us from \"the author deceived readers\" to \"do not recommend\", even though the recipes work. A supplies both parts.",
+    "per_choice": {
+     "B": "The reviewer did so. The test is passed and gives no ground for refusing.",
+     "C": "Calls for telling readers, not for withholding a recommendation.",
+     "D": "Judges the author's conduct toward the restaurant. It says nothing about recommending the book.",
+     "E": "The recipes all work, and nothing suggests that the false story makes the book any less useful."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pr-03",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "justify",
+   "skills": [
+    "principle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "When the storm warning came, Captain Ruiz turned back to port, although a clinic on the island was waiting for the medicine she carried. The storm passed well to the south, and no other ship met with bad weather. The clinic's director now says that Ruiz was wrong to turn back, since the voyage would have been a safe one. The director's criticism is mistaken.\n\nWhich one of the following principles, if valid, most helps to justify the claim that the director's criticism is mistaken?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A captain who has been warned of a storm should weigh the danger to her crew against the need for her cargo."
+    },
+    {
+     "id": "B",
+     "text": "An action should be judged by the good or the harm that comes of it and not by the intention behind it."
+    },
+    {
+     "id": "C",
+     "text": "People should not criticize a decision unless they themselves have had to make one of the same kind."
+    },
+    {
+     "id": "D",
+     "text": "Whether it was right to act in a certain way depends on what the person acting had reason to believe at the time."
+    },
+    {
+     "id": "E",
+     "text": "A decision that delays help to people who are ill can be right only if no other way of helping them exists."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The director judges by hindsight; the author rejects that.",
+    "trap": "A describes what a careful captain does, but it gives no verdict on turning back.",
+    "full": "The director's only reason is that the storm missed. If a decision is judged by what the captain had reason to believe, a storm warning counts and the later calm does not. D says so.",
+    "per_choice": {
+     "A": "Tells her to weigh the two. It does not say which should win, or that the director is wrong.",
+     "B": "This helps the director, who judges by how things turned out.",
+     "C": "We are not told what the director has had to decide. And it is about who may criticize, not whether the criticism is right.",
+     "E": "This makes it harder to defend turning back."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pr-04",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "apply",
+   "skills": [
+    "principle"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Principle: One may return a gift only if the giver would not be hurt to learn the reason for its return, or keeping the gift would be a serious hardship.\n\nWhich one of the following judgments most closely conforms to the principle above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Ola should not return the coat that his aunt knitted. She would be hurt to learn that he finds it ugly, and he could easily keep it in a drawer."
+    },
+    {
+     "id": "B",
+     "text": "Bea may return the lamp that her brother gave her. He would not be at all hurt to learn that she already has one just like it."
+    },
+    {
+     "id": "C",
+     "text": "Dina should not return the vase that her cousin sent her. Sending it back would cost her more than the vase is worth."
+    },
+    {
+     "id": "D",
+     "text": "Emil should return the book that his teacher gave him. His teacher would be glad to learn that he has already finished reading it."
+    },
+    {
+     "id": "E",
+     "text": "Carl may return the dog that his neighbor gave him. Feeding it costs far more than he can afford, though the neighbor would be hurt to learn this."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "\"Only if\" can forbid a return; it can never permit one.",
+    "trap": "B reads \"only if\" as \"if\". Meeting a condition that is needed does not settle the matter.",
+    "full": "The principle names two conditions and says that at least one is needed. When both fail, returning the gift is ruled out. In A the aunt would be hurt and keeping the coat is no hardship, so both fail.",
+    "per_choice": {
+     "B": "Meets one of the conditions, but the principle says when returning is ruled out. It never says that meeting a condition is enough.",
+     "C": "The cost of sending it back is not one of the conditions.",
+     "D": "The principle never says that a gift should be returned.",
+     "E": "Hardship is present, but \"only if\" does not turn a condition into permission."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pr-05",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "illustrate",
+   "skills": [
+    "principle"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "For years the crew of the Halden ferry shouted the safety instructions, and few passengers listened. Last spring the crew began to speak so softly that passengers had to stop talking in order to hear. Now almost everyone on board can say where the life jackets are kept.\n\nThe situation described above most closely conforms to which one of the following propositions?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "People will pay attention to a message about their own safety however it is given."
+    },
+    {
+     "id": "B",
+     "text": "Passengers obey a crew more readily when the crew treats them politely."
+    },
+    {
+     "id": "C",
+     "text": "People who talk a great deal are usually poor at listening to others."
+    },
+    {
+     "id": "D",
+     "text": "People remember an instruction best when it has been repeated to them often."
+    },
+    {
+     "id": "E",
+     "text": "Making a message harder to hear can lead more people to take it in."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Quieter voice, more listeners.",
+    "trap": "B assumes that soft speech is polite speech, which the text never says.",
+    "full": "The crew made the instructions harder to hear, and afterward nearly everyone knew what they said. E states that in general terms.",
+    "per_choice": {
+     "A": "For years they did not.",
+     "B": "The change was in volume. Nothing is said about politeness or obeying.",
+     "C": "The passage does not compare people who talk a great deal with people who do not.",
+     "D": "Nothing suggests that the instructions were given more often."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pr-06",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "illustrate",
+   "skills": [
+    "principle"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "One carpenter planed every floorboard to a perfect finish before laying it. Laying the boards scratched them, so that each had to be planed again. A second carpenter left her boards rough until the floor was down and then planed the whole of it once. Her floor was just as smooth, and it took her half the time.\n\nWhich one of the following propositions is best illustrated by the passage?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The care given to each part of a job matters more than the order in which the parts are done."
+    },
+    {
+     "id": "B",
+     "text": "A rough surface can be made smooth more easily than one that has been scratched."
+    },
+    {
+     "id": "C",
+     "text": "Care spent on one stage of a job is wasted if a later stage will undo its results."
+    },
+    {
+     "id": "D",
+     "text": "It is better to do a job slowly a single time than to do it quickly and have to do it again."
+    },
+    {
+     "id": "E",
+     "text": "A worker who takes less time over a job is usually the one who has done such work before."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The first planing was undone by the laying.",
+    "trap": "D is a familiar saying, but nothing says that the carpenter who had to repeat the job had been quick.",
+    "full": "The first carpenter's careful finish was scratched off at the next step. The second did not plane until the laying was done. C is the lesson.",
+    "per_choice": {
+     "A": "The order made all the difference.",
+     "B": "The passage does not compare how hard the two are to plane.",
+     "D": "The first carpenter's trouble came from the order of the work. Nothing says that he hurried.",
+     "E": "Nothing is said about experience."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pr-07",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "justify",
+   "skills": [
+    "principle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A journalist asked Hadley and Moreau about the mayor's health. Hadley said that she would not discuss it. Moreau said, truthfully, that the mayor had been at her desk every day that week. He knew that the journalist would take this to mean that the mayor was well, and he knew that she was not. Moreau acted wrongly. Hadley did not.\n\nWhich one of the following principles, if valid, most helps to justify the judgments made about Hadley and Moreau?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "One may refuse to answer a question, but anyone who does answer it must say nothing that is not accurate."
+    },
+    {
+     "id": "B",
+     "text": "One may keep the truth from a person, but one may not knowingly bring that person to believe something false."
+    },
+    {
+     "id": "C",
+     "text": "A person who is asked about a matter that concerns the public has a duty to say truthfully what he or she knows."
+    },
+    {
+     "id": "D",
+     "text": "How wrong it is to mislead a person depends on how much harm that person will suffer by being misled."
+    },
+    {
+     "id": "E",
+     "text": "One must never state what one knows to be false, but one may state anything that one knows to be true."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "His words were true; the belief he knew they would cause was false.",
+    "trap": "A gets Hadley right but has nothing to say against Moreau, since every word he said was accurate.",
+    "full": "The principle must clear a refusal and condemn a true statement that is known to mislead. B does both. A rule against false statements alone cannot reach Moreau.",
+    "per_choice": {
+     "A": "Hadley is cleared, but nothing here counts against Moreau, whose words were accurate.",
+     "C": "This gives Hadley a duty to speak too, so it does not clear her.",
+     "D": "We are not told of any harm, so it cannot settle the case.",
+     "E": "What Moreau said was true, so this gives no ground for calling him wrong."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pr-08",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "justify",
+   "skills": [
+    "principle"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Archivist: The Lindqvist letters came to us on the condition that they stay sealed until every person named in them has died. Since we have not opened them, we cannot say who is named in them. The last of the family's known friends died ten years ago, and since then no one has asked us to keep the letters shut. We must leave them sealed all the same.\n\nWhich one of the following principles, if valid, most helps to justify the archivist's conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "An archive should not accept papers on a condition that it will never be able to know has been met."
+    },
+    {
+     "id": "B",
+     "text": "A promise to keep something private no longer binds once there is nobody left whom keeping it would protect."
+    },
+    {
+     "id": "C",
+     "text": "Papers that name living people should be kept sealed even when those who gave the papers set no such condition."
+    },
+    {
+     "id": "D",
+     "text": "Someone who has agreed to wait until a condition is met should go on waiting until it is known to have been met."
+    },
+    {
+     "id": "E",
+     "text": "Private papers should not be opened unless the family that gave them has been asked for its consent."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "They do not know that the condition is met; the principle must say what to do then.",
+    "trap": "C would settle it only if someone named were known to be alive, and that is what no one can say.",
+    "full": "The archivist admits that everyone named may be dead. The conclusion therefore needs a rule for uncertainty: keep waiting until you know. D is that rule.",
+    "per_choice": {
+     "A": "Judges whether the letters should have been accepted, not what to do with them now.",
+     "B": "If anything, this points toward opening them.",
+     "C": "It is not known whether anyone named is living, so this does not apply.",
+     "E": "The gift's terms concern the people named in the letters. Whether the family has been asked is not stated."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pr-09",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.principle",
+   "subtype": "illustrate",
+   "skills": [
+    "principle"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "To make a young hedge grow thick, a gardener must cut it back hard in each of its first three winters, though for all of that time it will look thinner than a hedge that has been left alone.\n\nWhich one of the following most closely conforms to the principle illustrated above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "To reach the coast by dark, a traveler must take the early train, though the early train is always more crowded than the later ones."
+    },
+    {
+     "id": "B",
+     "text": "To make a class quiet, a teacher must speak quietly himself, though some of his students may at first find it hard to hear him."
+    },
+    {
+     "id": "C",
+     "text": "To make a voice stronger, a singer must sing nothing but quiet exercises for some months, though during that time her voice will sound weaker than before."
+    },
+    {
+     "id": "D",
+     "text": "To sell more loaves, a baker must charge less for each one, though for as long as she does so she will earn less on each loaf."
+    },
+    {
+     "id": "E",
+     "text": "To make a soup taste rich, a cook must add the salt a little at a time, though it would be quicker to add all of it at the start."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "What you want seems to get worse before it gets better.",
+    "trap": "D has a real cost, but it is a cost in profit. The goal, more sales, is not set back.",
+    "full": "The gardener wants a thick hedge and must put up with one that looks thinner. The singer wants a strong voice and must put up with one that sounds weaker. In both, the very quality that is wanted seems to suffer for a while.",
+    "per_choice": {
+     "A": "The drawback is discomfort, not falling further from the goal.",
+     "B": "The drawback is that he is hard to hear, not that the class is noisier for a time.",
+     "D": "The drawback is in what she earns on each loaf, not in how many loaves she sells.",
+     "E": "The drawback is that it takes longer, not that the soup tastes less rich for a time."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

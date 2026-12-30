@@ -1,0 +1,1367 @@
+{
+ "format": 1,
+ "pack": "lsat-lr-d1",
+ "exam": "lsat",
+ "title": "Logical reasoning D1: main point, method and role",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "lsat-lr-d-mp-01",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.main_conclusion",
+   "subtype": "first",
+   "skills": [
+    "main point"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Many runners stretch before they set out, in the belief that it will spare them sore legs the next day. They would do better to spend those minutes walking briskly. In a trial with nine hundred runners, those who stretched first were just as sore as those who did nothing at all, while those who walked first were noticeably less sore.\n\nWhich one of the following most accurately expresses the main conclusion of the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Many runners stretch before a run because they believe that it prevents soreness."
+    },
+    {
+     "id": "B",
+     "text": "Soreness after a run can be prevented if a runner prepares for it properly."
+    },
+    {
+     "id": "C",
+     "text": "Runners should do nothing at all before they set out on a run."
+    },
+    {
+     "id": "D",
+     "text": "It is better for runners to walk briskly before a run than to stretch."
+    },
+    {
+     "id": "E",
+     "text": "Runners who stretched before a run were as sore as those who did nothing."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "\"They would do better to spend those minutes walking briskly\" is the advice; everything after it says why.",
+    "trap": "E is true and important, but it is a result offered in support of the advice.",
+    "full": "The argument reports a habit, says what runners should do in its place, and then gives a trial as the reason. The recommendation is the conclusion. D restates it.",
+    "per_choice": {
+     "A": "Background. The argument reports this belief in order to correct it.",
+     "B": "The trial found less soreness after walking. The argument never says that soreness can be prevented.",
+     "C": "Those who did nothing were as sore as the stretchers. The advice is to walk.",
+     "E": "This is evidence from the trial, not the point the evidence supports."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-mp-02",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.main_conclusion",
+   "subtype": "later",
+   "skills": [
+    "main point"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In our courts, judges read jurors the same instructions that they have read for decades. Lawyers defend the old wording on the ground that it has survived countless appeals. But what an appeal tests is whether the wording states the law correctly, not whether a juror can follow it. When people who had just served on juries were asked to put the instructions into their own words, most got at least half of them wrong. The instructions need to be rewritten in plain language.\n\nThe main conclusion of the argument is that",
+   "choices": [
+    {
+     "id": "A",
+     "text": "lawyers are wrong to think that the old wording states the law correctly"
+    },
+    {
+     "id": "B",
+     "text": "the instructions that judges read to jurors ought to be put into plain language"
+    },
+    {
+     "id": "C",
+     "text": "appeals do not test whether jurors are able to follow their instructions"
+    },
+    {
+     "id": "D",
+     "text": "jurors who misunderstand their instructions often reach the wrong verdict"
+    },
+    {
+     "id": "E",
+     "text": "most people who serve on juries do not understand their instructions well enough to restate them"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Ask what all the other sentences are there to get you to accept: the last one.",
+    "trap": "E is the strongest reason for rewriting the instructions, but it is a reason and not the advice.",
+    "full": "The lawyers' defense is set aside, the survey shows that jurors are lost, and the last sentence says what should follow. That is B.",
+    "per_choice": {
+     "A": "The argument allows that the wording may state the law correctly.",
+     "C": "This answers the lawyers' defense. It clears the way for the conclusion.",
+     "D": "A natural worry, but the argument never says it.",
+     "E": "Evidence that something needs to be done, not the claim about what to do."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-mp-03",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.main_conclusion",
+   "subtype": "rebuttal",
+   "skills": [
+    "main point"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Everyone has seen how quickly a pile of planks goes up in flames, so it is natural to be uneasy about the new apartment towers built of timber. The unease is misplaced. The beams in such a tower are thick, and the layer of char that forms on a thick beam shields the wood within. Steel does not burn, but it can lose half of its strength in the heat of an ordinary house fire. It is true that a timber tower costs more to build than a steel one. That, however, is a reason to worry about the price and not about the flames.\n\nWhich one of the following most accurately expresses the main conclusion of the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "In a fire, the new timber towers are safer for the people in them than towers built of steel."
+    },
+    {
+     "id": "B",
+     "text": "A thick timber beam is protected in a fire by the char that forms on its surface."
+    },
+    {
+     "id": "C",
+     "text": "People judge the timber towers by what they have seen happen to piles of planks."
+    },
+    {
+     "id": "D",
+     "text": "The cost of timber towers is a better reason than fire for building with steel."
+    },
+    {
+     "id": "E",
+     "text": "The danger of fire is not a good reason to be uneasy about the new timber towers."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "\"The unease is misplaced\" is the claim; work out which unease and why.",
+    "trap": "A goes one step past the text: showing that a fear is unfounded is not showing that wood beats steel.",
+    "full": "The unease is about fire. The argument says that it is misplaced, supports this with the way thick beams char, and then waves off cost as a different question. E spells out the short second sentence.",
+    "per_choice": {
+     "A": "Too strong. Steel is mentioned to put the fear of wood in proportion, and no ranking is stated.",
+     "B": "This is the main reason given, not what it is a reason for.",
+     "C": "This explains where the unease comes from.",
+     "D": "Cost is set aside as a separate matter. The argument does not recommend steel."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-mp-04",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.main_conclusion",
+   "subtype": "rebuttal",
+   "skills": [
+    "main point"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Film subtitles are often faulted for leaving out part of what the actors say. The critics compare a subtitle to a printed page, when they ought to compare it to a glance. A viewer has two or three seconds in which to read a line, and every moment spent reading is a moment not spent watching a face. A subtitler who put in every word would hand us the whole of the script and take away the film. To leave things out, then, is not to fall short in translating a film. It is part of translating one well.\n\nWhich one of the following most accurately expresses the main conclusion of the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Leaving out some of what is said is part of what it takes to subtitle a film well."
+    },
+    {
+     "id": "B",
+     "text": "Subtitles that included every word would keep viewers from watching the film."
+    },
+    {
+     "id": "C",
+     "text": "Critics who find fault with subtitles expect them to do what a printed page does."
+    },
+    {
+     "id": "D",
+     "text": "The fewer words a subtitle has, the better it serves the people who watch the film."
+    },
+    {
+     "id": "E",
+     "text": "Viewers need more time to read the subtitles of a film than they are usually given."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The last two sentences together say what leaving things out is: part of doing the job well.",
+    "trap": "D turns \"some omission is part of good work\" into \"the less, the better\".",
+    "full": "Critics call omission a fault. The argument explains how little time a viewer has and what a full subtitle would cost, and concludes with \"then\" that omission belongs to good subtitling. A says this.",
+    "per_choice": {
+     "B": "This is a reason for thinking that leaving things out is right.",
+     "C": "This diagnoses the critics' mistake. It is not what the argument sets out to establish.",
+     "D": "Too strong. Some leaving out is good; the argument does not say that less is always better.",
+     "E": "The short time is taken as a fact of the medium, not as something to be changed."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-mp-05",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.main_conclusion",
+   "subtype": "rebuttal",
+   "skills": [
+    "main point"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Visitors to Moll Creek are shown forty dinosaur tracks that all run in the same direction, and they are told that a herd passed by. They ought not to be told so. Animals that walk singly along the same lakeshore on different days will also leave tracks that run the same way. Even spacing is harder to explain without a herd, for a solitary walker has no reason to keep a steady distance from prints already in the mud, whereas the members of a herd must keep clear of one another. In deciding whether a herd was present, then, the spacing of the tracks should count for more than their direction, and at Moll Creek the spacing is anything but even.\n\nWhich one of the following most accurately expresses the main conclusion of the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Visitors to Moll Creek ought to be told that the spacing of the tracks there is not even."
+    },
+    {
+     "id": "B",
+     "text": "The tracks at Moll Creek were left by animals that walked there singly and on different days."
+    },
+    {
+     "id": "C",
+     "text": "What is found at Moll Creek does not justify telling visitors that a herd passed by."
+    },
+    {
+     "id": "D",
+     "text": "Tracks that run in the same direction can be left by animals that did not walk together."
+    },
+    {
+     "id": "E",
+     "text": "The spacing of tracks should count for more than their direction in deciding whether a herd was present."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "\"They ought not to be told so\" is the claim; the general rule about spacing is there to back it up.",
+    "trap": "E has the word \"then\" in front of it, but the argument goes on to use it against the story that visitors hear.",
+    "full": "The second sentence makes the claim. The rest explains why direction is weak evidence and spacing is better, and adds that the spacing at Moll Creek is uneven. So the site gives no good ground for the story about a herd, which is C.",
+    "per_choice": {
+     "A": "The argument says what they should not be told, and stops there.",
+     "B": "Too strong. This is one way in which such tracks could arise. The argument does not say that it happened there.",
+     "D": "A reason for giving direction less weight.",
+     "E": "\"Then\" marks this as a conclusion, but it is a step. It is used to show what is wrong with what visitors are told."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-mp-06",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.main_conclusion",
+   "subtype": "later",
+   "skills": [
+    "main point"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A historical novelist who gets a date wrong can expect letters from her readers. No one writes in when her medieval peasants fret and joke like people who work in an office today, though this is the graver fault. A wrong date puts one event out of place. A mind furnished with our own worries puts the whole age out of place. And while any reference book will correct the date, nothing on the page warns us that these peasants are strangers in their own century.\n\nWhich one of the following most accurately expresses the main conclusion of the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A historical novelist cannot give a true picture of how people thought in the distant past."
+    },
+    {
+     "id": "B",
+     "text": "It is worse for a historical novel to give its characters modern minds than to get a date wrong."
+    },
+    {
+     "id": "C",
+     "text": "Readers of historical novels should complain less about dates that the author gets wrong."
+    },
+    {
+     "id": "D",
+     "text": "Readers of historical novels seldom notice when characters think in the way that people do now."
+    },
+    {
+     "id": "E",
+     "text": "A wrong date in a historical novel does little harm, because any reader can correct it with the help of a reference book."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "\"This is the graver fault\" is the claim, and both later comparisons back it up.",
+    "trap": "E is half of the argument: the ease of correcting a date matters only because the other fault is so hard to spot.",
+    "full": "The claim sits in the middle of the second sentence. Two reasons follow: the fault spoils the whole age rather than one event, and the reader gets no warning. Both show that modern minds are the worse mistake, which is B.",
+    "per_choice": {
+     "A": "The argument calls modern minds a fault. It does not say that the fault is unavoidable.",
+     "C": "The argument notes what readers write in about. It does not advise them to stop.",
+     "D": "The passage says that no one writes in and that the page gives no warning. Both are reasons why the fault is serious, not the point itself.",
+     "E": "Part of the comparison only. It leaves out what the wrong date is being compared with."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-mp-07",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.main_conclusion",
+   "subtype": "rebuttal",
+   "skills": [
+    "main point"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "City engineer: Because the salt that we spread on icy roads ends up in the streams, several council members want us to use sand instead. That would be a mistake. Sand gives tires some grip, but it does not melt ice. Worse, it washes off the roads each spring and settles in the same streams, where it buries the gravel that trout need for their eggs.\n\nWhich one of the following most accurately expresses the main conclusion of the engineer's argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Sand that is spread on icy roads does not melt the ice that has formed there."
+    },
+    {
+     "id": "B",
+     "text": "The council members are wrong to think that road salt gets into the streams."
+    },
+    {
+     "id": "C",
+     "text": "The city should find some other way to keep its roads clear of ice in winter."
+    },
+    {
+     "id": "D",
+     "text": "Sand does as much harm to streams as the salt that is spread on roads."
+    },
+    {
+     "id": "E",
+     "text": "The city should not replace the salt that it spreads on icy roads with sand."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "\"That would be a mistake\": put the plan in place of \"that\".",
+    "trap": "D sounds like the engineer's point, but it is a comparison the engineer never makes.",
+    "full": "The council members want to swap salt for sand. The engineer says that this would be a mistake and gives two reasons: sand does not melt ice, and it buries the gravel in the streams. E states the claim in full.",
+    "per_choice": {
+     "A": "One of the two reasons for rejecting the plan.",
+     "B": "The engineer accepts that the salt gets into the streams, and never says that the council members are wrong about it.",
+     "C": "The engineer rejects one plan and proposes nothing new.",
+     "D": "The engineer says that sand does harm, but does not compare the amounts. In any case, it is a reason."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-mp-08",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.main_conclusion",
+   "subtype": "later",
+   "skills": [
+    "main point"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Who would trust a map drawn from the reports of only those travelers who had fallen in love with the country? Yet the history of the Ashdown School that the trustees have ordered is to be drawn entirely from the memoirs of its former students. People who write about their school days are nearly always people on whom the school left a deep mark. The many who were merely bored there have written nothing. So readers of the trustees' history will be given a false idea of what the school was like for most of its students.\n\nWhich one of the following most accurately expresses the main conclusion of the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The history that the trustees have ordered will mislead readers about most students' experience of the school."
+    },
+    {
+     "id": "B",
+     "text": "Most of those who wrote memoirs of the Ashdown School were very fond of the place."
+    },
+    {
+     "id": "C",
+     "text": "The memoirs of former students should not be used in writing the history of a school."
+    },
+    {
+     "id": "D",
+     "text": "A map would not be trustworthy if it was drawn from the reports of only a few travelers."
+    },
+    {
+     "id": "E",
+     "text": "Most of the students who attended the Ashdown School were bored there and have written nothing about it."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "\"So\" introduces the claim: this book will give a false idea of the school.",
+    "trap": "C turns a complaint about one book that uses only memoirs into a rule against using them at all.",
+    "full": "The opening question is a comparison. The facts about who writes memoirs are the premises. The conclusion is what follows for the readers of this book, which A says.",
+    "per_choice": {
+     "B": "\"A deep mark\" need not mean fondness. The map in the first sentence is only a comparison.",
+     "C": "Too broad. The complaint is about using nothing else.",
+     "D": "The map is there to make the point about the memoirs vivid.",
+     "E": "The passage says \"the many\", and uses their silence as a premise."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-mp-09",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.main_conclusion",
+   "subtype": "later",
+   "skills": [
+    "main point"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Why do skilled typists slow down when they are told to watch their fingers? The usual answer is that attention is limited, and that watching uses some of it up. But the same typists do not slow down when they are given sums to do in their heads, which uses up attention too. The likelier answer is that a skilled typist strikes each word as one movement, and that watching the fingers breaks the word up into letters again. This would also explain why beginners, who type letter by letter in any case, are not slowed by watching.\n\nWhich one of the following most accurately expresses the main conclusion of the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A skilled typist strikes a word in one movement, while a beginner strikes each letter separately."
+    },
+    {
+     "id": "B",
+     "text": "The limits of attention have no effect on how quickly a skilled typist can type."
+    },
+    {
+     "id": "C",
+     "text": "Skilled typists slow down when they are told to watch their fingers, although beginners do not slow down when they do so."
+    },
+    {
+     "id": "D",
+     "text": "Skilled typists probably slow down because watching their fingers makes them type letter by letter."
+    },
+    {
+     "id": "E",
+     "text": "Doing sums uses up as much of a typist's attention as watching the fingers does."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The argument opens with \"why\", so its conclusion is the answer it prefers.",
+    "trap": "A is only the first half of that answer. It says nothing about why watching slows a typist down.",
+    "full": "The usual explanation is put in doubt, because sums do not have the same effect. Another is put forward as likelier, and the fact about beginners is added in its favor. D states the favored explanation whole.",
+    "per_choice": {
+     "A": "This is part of the explanation, but it leaves out what watching does.",
+     "B": "Too strong. The argument doubts attention as the explanation of this one effect.",
+     "C": "These are the facts to be explained.",
+     "E": "The argument says only that sums use up attention too. That is part of the case against the usual answer."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-mp-10",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.main_conclusion",
+   "subtype": "first",
+   "skills": [
+    "main point"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Regulators plan to let companies mine the deep seabed on condition that a quarter of each site is left untouched. The condition will not do for the seabed what it has done for forests. In a forest, animals driven out by logging shelter in the untouched part and return when the trees grow back. Many animals of the deep seabed, however, live fixed to the very lumps of metal that the miners want, and the lumps take millions of years to form. For those animals, therefore, whatever is mined is lost for good.\n\nWhich one of the following most accurately expresses the main conclusion of the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Regulators should not let companies mine the deep seabed, even if a quarter of each site is left untouched."
+    },
+    {
+     "id": "B",
+     "text": "Leaving part of a forest untouched works because the animals that shelter there can return when the trees grow back."
+    },
+    {
+     "id": "C",
+     "text": "Leaving a quarter of each site untouched will not work as well on the deep seabed as it has worked in forests."
+    },
+    {
+     "id": "D",
+     "text": "Any part of the deep seabed that is mined will be lost for good to the animals that live fixed to the lumps of metal."
+    },
+    {
+     "id": "E",
+     "text": "The lumps of metal on the deep seabed take far longer to form than the trees of a forest take to grow back."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The second sentence makes a comparison, and each sentence after it covers one half of the comparison.",
+    "trap": "D comes last and has \"therefore\" in it. Ask what it is for: it shows why the seabed is not like a forest.",
+    "full": "The argument predicts that the condition will do less for the seabed than for forests. Then it says why it works in forests, and why many animals of the seabed cannot come back to what has been mined. The last sentence is a step toward the prediction, which is C.",
+    "per_choice": {
+     "A": "The argument says that the condition will not work as it does in forests. It does not say what regulators should do.",
+     "B": "This explains the case with which the seabed is compared.",
+     "D": "\"Therefore\" marks this as a conclusion, but it is there to show why the seabed differs from a forest.",
+     "E": "A fact that helps to explain the difference."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-mp-11",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.main_conclusion",
+   "subtype": "later",
+   "skills": [
+    "main point"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Desks at which one can stand are sold as a cure for the harm that sitting does. But the harm comes from keeping still, and a person can keep as still on her feet as in a chair. In a study of thirty offices, workers who were given such desks walked no more in a day than workers who were not. An office that wants healthier workers would therefore gain more by moving its printer to the far end of the hall than by buying the desks.\n\nWhich one of the following most accurately expresses the main conclusion of the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "An office whose printer is far from the desks will have workers who are in good health."
+    },
+    {
+     "id": "B",
+     "text": "Placing a printer far away would do more for the health of office workers than standing desks would."
+    },
+    {
+     "id": "C",
+     "text": "Offices that buy standing desks do so because they want their workers to be healthier."
+    },
+    {
+     "id": "D",
+     "text": "The harm that sitting does to office workers comes from their keeping still, which they can also do while they stand."
+    },
+    {
+     "id": "E",
+     "text": "Workers who are given standing desks walk no more than workers who are not given them."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "\"Therefore\" marks the claim, and it is a comparison of two things an office could do.",
+    "trap": "D is the idea that makes the argument work, but it is used to support the advice.",
+    "full": "Stillness does the harm, and the desks do not make people move. So something that does make them move, such as a distant printer, should do more good. B is that comparison.",
+    "per_choice": {
+     "A": "Too strong. The claim is only that the move would do more good than the desks.",
+     "C": "The argument does not say why any office buys them.",
+     "D": "A premise. It explains why standing alone does not help.",
+     "E": "The finding of the study, used as evidence."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-mp-12",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.main_conclusion",
+   "subtype": "rebuttal",
+   "skills": [
+    "main point"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "When the last native speaker of a language has died, it is said, those who learn it from old books and begin to speak it again are not reviving it but making up a new one, since they must fill its gaps with guesses and borrowed words. But every living language fills its gaps in this way. A century ago English had no words for most of what is now on a desk. If filling gaps were enough to make a language new, then no language would be more than a few years old. The Wenlish spoken in Carrick today has, admittedly, borrowed a great deal. It is Wenlish all the same.\n\nWhich one of the following most accurately expresses the main conclusion of the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A language should not be said to have died when its last native speaker has died."
+    },
+    {
+     "id": "B",
+     "text": "Every living language makes use of guesses and borrowed words to fill its gaps."
+    },
+    {
+     "id": "C",
+     "text": "If filling its gaps were enough to make a language new, there would be no language more than a few years old."
+    },
+    {
+     "id": "D",
+     "text": "The Wenlish spoken in Carrick has borrowed no more than other living languages have."
+    },
+    {
+     "id": "E",
+     "text": "The filling of its gaps has not made the Wenlish spoken in Carrick today a new language."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "\"It is Wenlish all the same\" answers the charge in the first sentence.",
+    "trap": "C is the cleverest line in the passage, but it is there to defeat the objection to revived languages like Wenlish.",
+    "full": "Some say that a revived language is a new one because its gaps were filled. The argument replies that all languages fill gaps, so this cannot make a language new, and applies the point to Wenlish. E is where it ends up.",
+    "per_choice": {
+     "A": "The argument does not dispute that such a language had died. The question is what is being spoken now.",
+     "B": "A premise, supported by the example of English.",
+     "C": "This shows what is wrong with the objection. It is a step toward the point about Wenlish.",
+     "D": "The passage admits that it borrowed a great deal and makes no such comparison."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-mp-13",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.main_conclusion",
+   "subtype": "rebuttal",
+   "skills": [
+    "main point"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "People who live beside Pell Forest object to the fires that foresters set there each year, because of the smoke. But a planned fire lasts for two days, and the foresters choose days when the wind will carry its smoke away from town. A wildfire smokes for weeks, on days that no one has chosen. And it is the planned fires that keep wildfires from spreading. So those who dislike smoke the most have the most reason to welcome the planned fires.\n\nWhich one of the following most accurately expresses the main conclusion of the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The people who are most bothered by smoke are the ones who should be most in favor of the planned fires."
+    },
+    {
+     "id": "B",
+     "text": "Wildfires would spread more often in Pell Forest if the foresters set no planned fires."
+    },
+    {
+     "id": "C",
+     "text": "The people who live beside Pell Forest have no good reason of any kind to object to the fires that foresters set there."
+    },
+    {
+     "id": "D",
+     "text": "Foresters should set planned fires only when the wind will carry the smoke away from town."
+    },
+    {
+     "id": "E",
+     "text": "Planned fires in Pell Forest produce far less smoke than wildfires in the forest do."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The last sentence, after \"so\", turns the objectors' own complaint around.",
+    "trap": "C is broader than the argument, which deals only with smoke.",
+    "full": "Planned fires make little smoke and prevent fires that make much more. So anyone who hates smoke ought to want them. A says this in other words.",
+    "per_choice": {
+     "B": "Another of the reasons.",
+     "C": "Too broad. The argument answers one objection, the smoke, and says nothing of others.",
+     "D": "The argument says that they do this already. It is a premise, not advice.",
+     "E": "One of the reasons why people who hate smoke should welcome planned fires."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-me-01",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.method",
+   "subtype": "reply",
+   "skills": [
+    "method of reasoning"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Farrow: The water that this company sells is natural. It comes out of the spring and goes straight into the bottle, and nothing is done to it. So it is bound to be good for you.\n\nImre: That makes it natural in the sense that no one has altered it. It does not make it natural in the sense that it suits the human body. There are springs whose water is full of arsenic, and no one has altered that either.\n\nImre responds to Farrow's argument by",
+   "choices": [
+    {
+     "id": "A",
+     "text": "offering a reason to believe that the water sold by the company contains a substance that does harm"
+    },
+    {
+     "id": "B",
+     "text": "arguing that things that are not natural can also be good for the human body"
+    },
+    {
+     "id": "C",
+     "text": "presenting evidence that the water sold by the company has been altered"
+    },
+    {
+     "id": "D",
+     "text": "separating two meanings of a word and giving a case in which only one of them applies"
+    },
+    {
+     "id": "E",
+     "text": "showing that what is true of most springs may not be true of this particular one"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "\"In the sense that\" appears twice: Imre is pulling one word apart.",
+    "trap": "A mistakes the example for an accusation. Arsenic springs show what \"unaltered\" does not rule out.",
+    "full": "Farrow slides from \"unaltered\" to \"good for you\" by way of \"natural\". Imre says that the word covers two different things and offers water that is unaltered and yet poisonous. D describes both moves.",
+    "per_choice": {
+     "A": "The arsenic is in other springs. Imre does not say that this water has any.",
+     "B": "Imre says that some natural things are bad, which is a different point.",
+     "C": "Imre accepts that no one has altered it.",
+     "E": "Imre makes no claim about most springs."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-me-02",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.method",
+   "subtype": "argument",
+   "skills": [
+    "method of reasoning"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many people lived in the walled town of Arzen in 1500? If we count the houses on the plan of that year and allow five people to a house, we get about 4,200. If we count the loaves in the accounts of the town ovens and allow a loaf a day to each person, we get about 4,000. Either allowance could be wrong. But it would be a strange accident if two unrelated guesses had led us astray to the same place. The town probably had a little over 4,000 people.\n\nThe argument proceeds by",
+   "choices": [
+    {
+     "id": "A",
+     "text": "choosing between two estimates on the ground that one rests on better records"
+    },
+    {
+     "id": "B",
+     "text": "defending each of two assumptions against the objection that the assumption is false"
+    },
+    {
+     "id": "C",
+     "text": "treating the agreement of two doubtful estimates as evidence for the result on which they agree"
+    },
+    {
+     "id": "D",
+     "text": "using a second method of making an estimate in order to find and correct a mistake that was made in the first"
+    },
+    {
+     "id": "E",
+     "text": "taking the average of two estimates in order to reduce the effect of errors in them"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The key sentence is the one about a \"strange accident\".",
+    "trap": "E fits the final figure, but it does not describe why we are told to believe it.",
+    "full": "Each estimate rests on a shaky allowance. The argument does not repair either one. It says that they would hardly agree if they were badly wrong, and so the agreement itself is the evidence. That is C.",
+    "per_choice": {
+     "A": "The records are not compared, and no choice between them is made.",
+     "B": "The argument admits that either allowance could be wrong.",
+     "D": "Neither estimate is used to correct the other. They are said to back each other up.",
+     "E": "\"A little over 4,000\" lies between the two, but the reason given is their agreement, not an average."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-me-03",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.method",
+   "subtype": "reply",
+   "skills": [
+    "method of reasoning"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Renard: The new reading app works. Of the students who finished all thirty of its lessons, nine in ten were reading at or above the level for their age when the year ended.\n\nOsei: Students who find reading hard tend to give up on such an app by the fifth lesson. If the app did nothing whatever, you would expect to see the same figure.\n\nOsei responds to Renard's argument by",
+   "choices": [
+    {
+     "id": "A",
+     "text": "arguing that the app is of use only to those students who already read well"
+    },
+    {
+     "id": "B",
+     "text": "showing that most of the students who began the app gave up before they finished it"
+    },
+    {
+     "id": "C",
+     "text": "questioning whether the reading level of the students was measured in the right way"
+    },
+    {
+     "id": "D",
+     "text": "giving an account of Renard's evidence that does not require Renard's conclusion to be true"
+    },
+    {
+     "id": "E",
+     "text": "presenting evidence that the app did nothing whatever to improve how well the students who used it read"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Osei keeps the figure and shows how it could arise even if the app were useless.",
+    "trap": "E overstates the reply. Osei says that the figure fails to show that the app works, not that the app fails.",
+    "full": "If the weakest readers drop out, those who finish may mostly have been good readers to begin with. The nine in ten could then appear with or without any help from the app. So Osei explains the evidence in another way, as D says.",
+    "per_choice": {
+     "A": "Osei does not say that the app helps anyone.",
+     "B": "Osei speaks of students who find reading hard, and gives no number.",
+     "C": "Osei accepts the figure and asks what it shows.",
+     "E": "Osei says what we would see if the app did nothing. That is not evidence that it did nothing."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-me-04",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.method",
+   "subtype": "argument",
+   "skills": [
+    "method of reasoning"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Tessel believes that the stone at the Lower Gate marked a boundary. Against her it has been said that the stone has a date carved on it, and that no other boundary stone in the region has one. That is so. But no milestone in the region has a date either, and neither has any gravestone, and these are the only other things for which anyone has taken the stone. The date is a puzzle. It is not a puzzle for Tessel in particular.\n\nThe argument proceeds by",
+   "choices": [
+    {
+     "id": "A",
+     "text": "arguing that a general rule may hold even though a single exception to it has been found"
+    },
+    {
+     "id": "B",
+     "text": "showing that a fact raised against a view would, if properly understood, support that view"
+    },
+    {
+     "id": "C",
+     "text": "showing that a fact raised against one view tells just as much against the views that compete with it"
+    },
+    {
+     "id": "D",
+     "text": "establishing a view by showing that each of the views that compete with it is mistaken"
+    },
+    {
+     "id": "E",
+     "text": "conceding that a view is mistaken but maintaining that its competitors are mistaken as well"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "\"Not a puzzle for Tessel in particular\": the difficulty is shared.",
+    "trap": "D is tempting because the other views are listed, but none of them is ruled out.",
+    "full": "The objection points to the carved date. The reply grants the fact and points out that the two rival views face the same difficulty. So the date cannot be a reason to prefer them. C says exactly this.",
+    "per_choice": {
+     "A": "The argument does not claim that boundary stones generally lack dates in spite of this one. It compares three views.",
+     "B": "The date is never said to favor Tessel. It is said to count equally against everyone.",
+     "D": "The other views are said to share a problem, not to be mistaken, and Tessel's view is not said to be established.",
+     "E": "The argument concedes a fact about the stone, not that Tessel is mistaken."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-me-05",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.method",
+   "subtype": "reply",
+   "skills": [
+    "method of reasoning"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Halloran: Charging drivers to park on Pell Street would be like charging shoppers at the door of a shop. No shop that did that would keep its customers.\n\nNakagawa: No shop with room to spare would. But Pell Street has ninety parking spaces and hundreds of drivers looking for one, and most of them circle the block and go home. Imagine a shop so crowded that most people cannot get in. It could charge at the door and have as many customers inside as before.\n\nNakagawa responds to Halloran's argument by",
+   "choices": [
+    {
+     "id": "A",
+     "text": "rejecting the comparison that Halloran makes on the ground that a street is not a shop"
+    },
+    {
+     "id": "B",
+     "text": "adjusting the comparison that Halloran makes so that it leads to a different conclusion"
+    },
+    {
+     "id": "C",
+     "text": "giving an example of a crowded shop that has kept its customers after charging them at the door"
+    },
+    {
+     "id": "D",
+     "text": "denying that the shops on Pell Street would lose business if they lost customers"
+    },
+    {
+     "id": "E",
+     "text": "pointing out that Halloran's conclusion contradicts one of Halloran's own premises"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Nakagawa keeps the shop, fills it with a crowd, and draws a new lesson.",
+    "trap": "A is the usual way to answer a comparison, but Nakagawa keeps it and changes one feature.",
+    "full": "Halloran compares a street to a shop. Nakagawa says that the comparison leaves out how crowded the street is, puts the crowd into the picture, and argues that a crowded shop could charge and be just as full. B describes this.",
+    "per_choice": {
+     "A": "Nakagawa goes on using the shop.",
+     "C": "The crowded shop is imagined, not a real case.",
+     "D": "Nakagawa says nothing of the kind.",
+     "E": "No contradiction in what Halloran says is claimed."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ro-01",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.role",
+   "subtype": "support",
+   "skills": [
+    "role of a statement"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An invention often ends up doing a job that its makers never had in mind. A soft putty that was sold to clean soot from wallpaper, for example, became a popular toy once people stopped heating their homes with coal. So a company should think twice before it drops a product merely because no one wants it for the job for which it was designed.\n\nThe claim that a putty once sold to clean wallpaper became a popular toy plays which one of the following roles in the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It is an illustration of the general claim on which the argument's advice is based."
+    },
+    {
+     "id": "B",
+     "text": "It is a fact that the argument's advice is meant to explain."
+    },
+    {
+     "id": "C",
+     "text": "It is the general claim that the argument's advice is meant to support."
+    },
+    {
+     "id": "D",
+     "text": "It is an objection to the advice that the argument goes on to answer."
+    },
+    {
+     "id": "E",
+     "text": "It is an exception to the general claim with which the argument begins."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "\"For example\" tells you what the sentence is doing.",
+    "trap": "C has the right parts in the wrong places: the general claim is the first sentence, and it supports the advice.",
+    "full": "The first sentence is general. The putty is an example of it. The advice about dropping products is drawn from it. A puts the putty in its place.",
+    "per_choice": {
+     "B": "The advice does not explain what became of the putty.",
+     "C": "The putty is one case, not a general claim.",
+     "D": "It speaks in favor of the advice.",
+     "E": "It fits the claim: the makers never had a toy in mind."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ro-02",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.role",
+   "subtype": "opposing",
+   "skills": [
+    "role of a statement"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The eggs of the Merrow plover are speckled in the colors of the beach on which they lie. Some biologists doubt that the speckles arose to hide the eggs, since the foxes that take most of the eggs today hunt by smell. But foxes have lived on the Merrow Islands for only three hundred years. Before that, the eggs were taken by gulls, which hunt by sight. The speckles probably arose to hide the eggs, even if they do little good now.\n\nThe statement that the foxes that take most of the eggs today hunt by smell plays which one of the following roles in the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It is a view that some biologists hold and that the argument says there is no evidence for."
+    },
+    {
+     "id": "B",
+     "text": "It is a claim made by those who doubt the argument's conclusion, and the argument shows that the claim is false."
+    },
+    {
+     "id": "C",
+     "text": "It is evidence used to show that the speckles do some good to the plover today."
+    },
+    {
+     "id": "D",
+     "text": "It is the main reason offered for the conclusion that the speckles arose to hide the eggs."
+    },
+    {
+     "id": "E",
+     "text": "It is a fact cited in support of a doubt that the argument tries to answer without denying the fact."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Whose side is the fact on, and does the author accept it? It belongs to the doubters, and yes.",
+    "trap": "B is right that the author opposes the doubters, but the reply is that foxes came late, not that they hunt by sight.",
+    "full": "The doubters reason that speckles cannot fool an animal that hunts by smell. The author agrees about the foxes and points out that they are newcomers. So the fact stands and the doubt is answered, as E says.",
+    "per_choice": {
+     "A": "The biologists' view is the doubt about the speckles. The point about foxes is their evidence.",
+     "B": "The argument accepts that the foxes hunt by smell.",
+     "C": "If anything, it suggests that they do little good now.",
+     "D": "It was offered by those who doubt that conclusion."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ro-03",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.role",
+   "subtype": "support",
+   "skills": [
+    "role of a statement"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Suppose that the worth of a painting lay wholly in how it looks. Then a perfect copy would be worth just as much as the original, and a gallery that sold off its paintings and hung perfect copies in their place would have taken nothing from its visitors. But no visitor who learned of the exchange would agree. Part of what we prize in a painting, it follows, is something that cannot be seen in it: that this is the very canvas on which the painter worked.\n\nThe claim that a gallery that hung perfect copies would have taken nothing from its visitors plays which one of the following roles in the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It is an example of the kind of harm that the argument warns against."
+    },
+    {
+     "id": "B",
+     "text": "It is a general truth on which the argument's conclusion is made to rest."
+    },
+    {
+     "id": "C",
+     "text": "It is a claim that the argument accepts and tries to explain."
+    },
+    {
+     "id": "D",
+     "text": "It is drawn from a view in order to show that the view is mistaken."
+    },
+    {
+     "id": "E",
+     "text": "It is an objection to the argument's conclusion that the argument answers."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The claim hangs on the word \"suppose\".",
+    "trap": "B misses that the author does not believe the claim: it is there to be found absurd.",
+    "full": "The author supposes that only looks matter, follows this to the claim about the gallery, and finds that no one would accept it. So looks cannot be all that matters. The claim is an unwelcome result of the view under attack, which is D.",
+    "per_choice": {
+     "A": "No gallery is being warned. The case is imagined to test a view.",
+     "B": "The argument rejects the claim. It would not rest its conclusion on it.",
+     "C": "\"No visitor would agree\" shows that it is not accepted.",
+     "E": "The claim follows from an opposing view. It is not brought as an objection."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ro-04",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.role",
+   "subtype": "support",
+   "skills": [
+    "role of a statement"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the last ten years most of the vultures in the Kerr Valley have moved from the cliffs, where they used to nest, to the electricity pylons beside the new road. They cannot have been short of room, since half of the old ledges now stand empty while the birds that stayed on the cliffs raise as many chicks as ever. Nor do the pylons give any better shelter from the wind. But animals are often killed by cars on the road. The vultures have probably moved to be close to their food.\n\nThe claim that half of the old ledges now stand empty is used in the argument as",
+   "choices": [
+    {
+     "id": "A",
+     "text": "a result that would be expected if the vultures had moved in order to be close to their food"
+    },
+    {
+     "id": "B",
+     "text": "evidence that most of the vultures have in fact moved from the cliffs to the pylons"
+    },
+    {
+     "id": "C",
+     "text": "evidence that food is easier to find near the road than it is near the cliffs"
+    },
+    {
+     "id": "D",
+     "text": "the event that the argument's conclusion is meant to explain"
+    },
+    {
+     "id": "E",
+     "text": "a reason for rejecting one possible explanation of the move, so that another may be accepted"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "\"Since\" links the empty ledges to the claim that there was no shortage of room.",
+    "trap": "B is something that empty ledges could show, but the question is how this argument uses them.",
+    "full": "The argument asks why the birds moved. It strikes out two answers, lack of room and poor shelter, and then offers food. The empty ledges are the reason for striking out the first. E says so.",
+    "per_choice": {
+     "A": "The argument uses the ledges to ask about lack of room. It does not use them to test the idea about food.",
+     "B": "The empty ledges fit the move, but the word \"since\" ties them to the claim about room.",
+     "C": "The dead animals on the road are the evidence for that.",
+     "D": "What is explained is the move. The empty ledges are used along the way."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-d-ro-05",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.role",
+   "subtype": "opposing",
+   "skills": [
+    "role of a statement"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "model",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The council should not require every new house to have a rainwater tank simply because the tanks save water. In a year, a tank saves about as much water as is lost through one leaking toilet, and it costs twenty times as much as the repair of the toilet. It may be that there is some other reason for requiring the tanks. They might, for instance, keep the drains from overflowing in a storm. But if that is the reason, let the council say so, and let it show that the tanks would do it.\n\nThe claim that the tanks might keep the drains from overflowing in a storm plays which one of the following roles in the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It is evidence that the tanks ought to be required for some reason other than saving water."
+    },
+    {
+     "id": "B",
+     "text": "It is an example of the kind of reason that the argument does not claim to have ruled out."
+    },
+    {
+     "id": "C",
+     "text": "It is a premise that supports the claim that the tanks are a costly way to save water."
+    },
+    {
+     "id": "D",
+     "text": "It is a benefit that, according to the argument, is too small to be worth the cost of the tanks."
+    },
+    {
+     "id": "E",
+     "text": "It is a claim that the argument considers and then shows to be mistaken."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "\"For instance\" ties the drains to the sentence before, which says what might still justify the tanks.",
+    "trap": "E takes the \"but\" for a rejection. What follows is a demand for proof, not a proof that the claim is false.",
+    "full": "The argument attacks one reason for the rule. It then allows that there may be a different and better reason, gives the drains as an instance, and says that the council would have to make that case. So the claim shows what the argument leaves open, as B says.",
+    "per_choice": {
+     "A": "The argument says only that they might do it, and asks the council to show that they would.",
+     "C": "The figures about the leaking toilet do that.",
+     "D": "The cost is set against the water saved. Nothing is said about what this benefit would be worth.",
+     "E": "The argument leaves the matter open and asks the council for proof."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

@@ -1,0 +1,2471 @@
+{
+ "format": 1,
+ "pack": "cpa-aud-starter-1",
+ "exam": "cpa-aud",
+ "title": "AUD starter set",
+ "licence": "CC BY 4.0",
+ "passages": [
+  {
+   "id": "cpa-aud-sim-confirmations-docs",
+   "exam": "cpa-aud",
+   "kind": "tabs",
+   "title": "Marlow Tools: receivable confirmations",
+   "parts": [
+    {
+     "id": "t1",
+     "label": "Confirmation replies",
+     "body": "| Customer | Marlow balance | Customer says | Comment on the reply |\n|---|---|---|---|\n| Alder Co. | 48,200 | 48,200 | Agrees. |\n| Birch LLC | 36,750 | 31,750 | Paid \\$5,000 by check on Dec 28. |\n| Cedar Inc. | 27,400 | 0 | We never ordered these goods. |\n| Dogwood Co. | 19,900 | 17,400 | We were charged \\$2,500 too much for freight on invoice 7731. |\n| Elm Supply | 15,600 | 0 | Goods arrived Jan 4. |"
+    },
+    {
+     "id": "t2",
+     "label": "Cash receipts",
+     "body": "| Deposit date | Customer | Amount | Note |\n|---|---|---|---|\n| Dec 30, 2026 | Alder Co. | 12,100 | Invoice 7602 |\n| Jan 3, 2027 | Birch LLC | 5,000 | Check dated Dec 28, received Jan 3 |\n| Jan 9, 2027 | Dogwood Co. | 17,400 | Invoice 7731 |"
+    },
+    {
+     "id": "t3",
+     "label": "Shipping log",
+     "body": "| Invoice | Customer | Invoice date | Shipped | Terms |\n|---|---|---|---|---|\n| 7731 | Dogwood Co. | Dec 12 | Dec 12 | FOB shipping point |\n| 7748 | Elm Supply | Dec 30 | Dec 31 | FOB destination |\n| 7750 | Cedar Inc. | Dec 31 | No entry | FOB shipping point |"
+    },
+    {
+     "id": "t4",
+     "label": "Price file",
+     "body": "Freight on invoice 7731 was billed at \\$4,100. The carrier’s contract rate for the shipment, which Marlow passes on at cost, is \\$1,600."
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   }
+  },
+  {
+   "id": "cpa-aud-sim-report-types-docs",
+   "exam": "cpa-aud",
+   "kind": "tabs",
+   "title": "Five audits: file memos",
+   "parts": [
+    {
+     "id": "t1",
+     "label": "Materiality",
+     "body": "| Client | Overall materiality |\n|---|---|\n| Fenn Foods | 90,000 |\n| Gage Motors | 250,000 |\n| Hale Clinics | 120,000 |\n| Iris Media | 60,000 |\n| Juno Freight | 400,000 |"
+    },
+    {
+     "id": "t2",
+     "label": "Fenn and Gage",
+     "body": "**Fenn Foods.** Inventory is overstated by \\$310,000 because of an error in counting one warehouse. Management will not correct it. Nothing else is affected, and inventory is a small part of total assets.\n\n**Gage Motors.** Gage did not consolidate three subsidiaries that it controls. Almost every line of the statements would change by many times materiality. Management will not correct it. All evidence was obtained."
+    },
+    {
+     "id": "t3",
+     "label": "Hale and Iris",
+     "body": "**Hale Clinics.** A system failure destroyed the billing records for the year. Revenue, receivables, bad debts and taxes could not be tested in any other way.\n\n**Iris Media.** Known misstatements total \\$9,000, and Iris corrected them. A lawsuit that could close its main site is fully described in Note 9. The partner judges that the note is fundamental to understanding the statements."
+    },
+    {
+     "id": "t4",
+     "label": "Juno",
+     "body": "**Juno Freight.** No misstatements were found. Juno shows 2025 for comparison. Another firm audited 2025, gave an unmodified opinion, and will not reissue its report."
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "cpa-aud-deficiency-letter",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.ethics",
+   "subtype": "communication_with_management_and_govern",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "During an audit of a nonissuer, the auditor finds a significant deficiency in July. Management fixes it in October, before the December 31 year end. How must the auditor communicate it?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "In writing, to those charged with governance"
+    },
+    {
+     "id": "B",
+     "text": "Not at all, since it was fixed before year end"
+    },
+    {
+     "id": "C",
+     "text": "In writing, to management only"
+    },
+    {
+     "id": "D",
+     "text": "Orally, to those charged with governance"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Significant deficiencies found during the audit are reported in writing, fixed or not.",
+    "trap": "Assuming that a fix removes the duty to report.",
+    "full": "The auditor communicates in writing to those charged with governance the significant deficiencies and material weaknesses identified during the audit, including those that were remediated during it.",
+    "per_choice": {
+     "B": "Deficiencies fixed during the audit are still communicated.",
+     "C": "Management is told too, but those charged with governance must be told in writing.",
+     "D": "An oral report does not meet the requirement, even after a fix."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 265.11",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-spouse-shares",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.ethics",
+   "subtype": "ethics_independence_and_professional_res",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A manager on the audit team of Corwell Co., a nonissuer, is married to someone who owns 40 shares of Corwell common stock worth \\$900. The holding is immaterial to both spouses and to Corwell. What is the effect under the AICPA Code of Professional Conduct?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Independence is not impaired, because the holding is immaterial"
+    },
+    {
+     "id": "B",
+     "text": "Independence is not impaired, because the manager does not own the shares"
+    },
+    {
+     "id": "C",
+     "text": "Independence is impaired until the shares are disposed of"
+    },
+    {
+     "id": "D",
+     "text": "Independence is impaired only if the spouse can influence Corwell"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "A direct financial interest of a covered member or a spouse impairs independence at any size.",
+    "trap": "Immateriality saves an indirect interest, not a direct one.",
+    "full": "A team member is a covered member, and the spouse is immediate family who must comply with the Independence Rule. Shares are a direct interest. No safeguard brings the threat down to an acceptable level. Selling the shares ends the holding, but the firm must still deal with the breach.",
+    "per_choice": {
+     "A": "Materiality matters for an indirect interest, not a direct one.",
+     "B": "The immediate family of a covered member must follow the same rule.",
+     "D": "Significant influence is not needed. Any direct interest is enough."
+    },
+    "refs": [
+     {
+      "name": "AICPA Code of Professional Conduct 1.240.010",
+      "url": "https://pub.aicpa.org/codeofconduct/ethicsresources/et-cod.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "AICPA Code of Professional Conduct 1.270.010",
+      "url": "https://pub.aicpa.org/codeofconduct/ethicsresources/et-cod.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-partner-rotation",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.ethics",
+   "subtype": "ethics_independence_and_professional_res",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "Dana, a partner at a large national firm, became lead partner on the audit of an SEC registrant for fiscal year 2022 and has served in that role every year since. Under SEC independence rules, what is the last fiscal year Dana may serve as lead partner before rotating off?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "2024"
+    },
+    {
+     "id": "B",
+     "text": "2026"
+    },
+    {
+     "id": "C",
+     "text": "2027"
+    },
+    {
+     "id": "D",
+     "text": "2028"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Count five consecutive years starting with the first: 2022 through 2026.",
+    "trap": "Seven years applies to other audit partners, not the lead partner.",
+    "full": "A lead partner or engagement quality reviewer may not serve for more than five consecutive years. Some very small firms can be exempt. Fiscal years 2022, 2023, 2024, 2025 and 2026 are the five.",
+    "per_choice": {
+     "A": "This allows three years. The limit for a lead partner is five.",
+     "C": "This counts five years after the first year, which makes six.",
+     "D": "This allows seven years, the limit for certain other audit partners."
+    },
+    "refs": [
+     {
+      "name": "17 CFR 210.2-01(c)(6)",
+      "url": "https://www.law.cornell.edu/cfr/text/17/210.2-01",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-management-responsibility",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.ethics",
+   "subtype": "terms_of_engagement",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A company asks a CPA to audit its statements. Management agrees to give full access to records but will not acknowledge that it is responsible for internal control over financial reporting. No law requires the CPA to do the audit. What should the CPA do?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Accept, and describe the refusal in an other-matter paragraph"
+    },
+    {
+     "id": "B",
+     "text": "Accept, and raise the assessed level of control risk to maximum"
+    },
+    {
+     "id": "C",
+     "text": "Decline the engagement unless management changes its position"
+    },
+    {
+     "id": "D",
+     "text": "Accept, and plan from the start to issue a qualified opinion"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Management accepting its responsibilities is a precondition for an audit.",
+    "trap": "Treating a missing precondition as a reporting problem.",
+    "full": "The preconditions include management’s agreement that it is responsible for the statements, for internal control and for giving access. If that agreement is not obtained, the auditor discusses it with management and should not accept the engagement unless law requires it.",
+    "per_choice": {
+     "A": "A paragraph in the report does not replace a missing precondition.",
+     "B": "A higher risk assessment does not supply the missing agreement.",
+     "D": "The problem comes before the opinion. The engagement should not be accepted."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 210.06-.08",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-lender-procedures",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.ethics",
+   "subtype": "nature_and_scope_of_engagements",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A bank wants a CPA to recount a borrower’s pledged inventory, compare 60 invoices with the ledger, and report exactly what was found. The bank will draw its own conclusions. Which engagement fits?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "An examination of the inventory balance"
+    },
+    {
+     "id": "B",
+     "text": "An agreed-upon procedures engagement"
+    },
+    {
+     "id": "C",
+     "text": "A compilation of the inventory schedule"
+    },
+    {
+     "id": "D",
+     "text": "A review of the inventory balance"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Findings with no opinion or conclusion point to agreed-upon procedures.",
+    "trap": "Assuming every engagement that involves testing gives assurance.",
+    "full": "In an agreed-upon procedures engagement the practitioner performs specific procedures and reports the findings, and expresses no opinion or conclusion.",
+    "per_choice": {
+     "A": "An examination ends in an opinion that gives reasonable assurance.",
+     "C": "A compilation helps present information. It does not report findings from procedures.",
+     "D": "A review ends in a conclusion that gives limited assurance."
+    },
+    "refs": [
+     {
+      "name": "AICPA AT-C section 215",
+      "url": "https://assets.ctfassets.net/rb9cdnjh59cm/5iAvJCRsZitbYGkL87ptLh/3e216f280418a4830e0faece082c39da/ps-at-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-file-assembly",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.ethics",
+   "subtype": "engagement_documentation",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "An auditor of a nonissuer released the report on March 3 and assembled the final audit file on April 20. On May 15 a staff member finds a superseded draft memo in the file. The memo was never relied on. What should be done with it?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Keep it in the file through the retention period"
+    },
+    {
+     "id": "B",
+     "text": "Discard it, because a year has not passed since the report release date"
+    },
+    {
+     "id": "C",
+     "text": "Discard it if the engagement partner signs a note explaining why"
+    },
+    {
+     "id": "D",
+     "text": "Discard it, because superseded drafts are not audit evidence"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "After the documentation completion date nothing may be deleted before the retention period ends.",
+    "trap": "Confusing cleanup during assembly with cleanup after it.",
+    "full": "The file was completed on April 20, inside the 60-day limit. From then on, the auditor should not delete or discard documentation of any nature before the retention period ends. Additions are possible if they are documented.",
+    "per_choice": {
+     "B": "The test is the completion date of the file, not one year.",
+     "C": "Partner approval does not permit deletion after completion.",
+     "D": "That cleanup is allowed only while the file is still being assembled."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 230.16-.17",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-detection-risk",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.risk",
+   "subtype": "assessing_and_responding_to_risk",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "After finding weak controls over purchasing, an auditor raises the assessed risk of material misstatement for accounts payable. Audit risk must stay at the planned level. Which change is consistent with that?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Lower acceptable detection risk and move the work to an interim date"
+    },
+    {
+     "id": "B",
+     "text": "Lower acceptable detection risk and do more work at year end"
+    },
+    {
+     "id": "C",
+     "text": "Raise acceptable detection risk and do more work at year end"
+    },
+    {
+     "id": "D",
+     "text": "Raise acceptable detection risk and rely more on analytical procedures"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Audit risk held steady: when misstatement risk rises, detection risk must fall.",
+    "trap": "Moving detection risk in the same direction as misstatement risk.",
+    "full": "Detection risk varies inversely with the assessed risk of material misstatement. Lower detection risk needs more persuasive evidence, such as testing nearer the period end and larger samples.",
+    "per_choice": {
+     "A": "Interim testing leaves a gap to roll forward, which weakens the response.",
+     "C": "Higher detection risk would call for less evidence, not more.",
+     "D": "Both changes give less evidence just when risk has gone up."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 200",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "AICPA AU-C section 330.07",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-performance-materiality",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.risk",
+   "subtype": "materiality",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A firm’s policy sets overall materiality at 5% of normalized pretax income and performance materiality at 75% of overall materiality. A client reports pretax income of \\$1,840,000, which includes a one-time gain of \\$240,000 on the sale of land. What is performance materiality under the policy?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$60,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$69,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$78,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$80,000"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Remove the one-time gain first, then apply 5% and 75%.",
+    "trap": "Stopping at overall materiality.",
+    "full": "Normalized income is \\$1,840,000 - \\$240,000 = \\$1,600,000. Overall materiality is 5%, or \\$80,000. Performance materiality is 75% of that, or \\$60,000.",
+    "per_choice": {
+     "B": "This leaves the one-time gain in the base.",
+     "C": "This adds the gain to income instead of removing it.",
+     "D": "This is overall materiality. The 75% step is missing."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 320.09-.11",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-coso-monitoring",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.risk",
+   "subtype": "internal_control_and_it",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "Each quarter, a company’s internal audit group checks whether bank reconciliations were prepared and reviewed on time and reports lapses to the audit committee. Under the COSO framework, which component does the internal audit group’s work mainly represent?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Information and communication"
+    },
+    {
+     "id": "B",
+     "text": "Risk assessment"
+    },
+    {
+     "id": "C",
+     "text": "Control activities"
+    },
+    {
+     "id": "D",
+     "text": "Monitoring activities"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "An evaluation of whether controls are working is monitoring.",
+    "trap": "Labelling the check by the control being checked.",
+    "full": "Monitoring activities are ongoing or separate evaluations of whether the components of internal control are present and working, with deficiencies reported to those responsible.",
+    "per_choice": {
+     "A": "Reporting the results is part of the job, but its purpose is to evaluate controls.",
+     "B": "Risk assessment identifies what could go wrong. It does not check that controls operate.",
+     "C": "The reconciliations are control activities. Checking that they work is a separate layer."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 315, appendix on the system of internal control",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "COSO: Internal Control",
+      "url": "https://www.coso.org/guidance-on-ic",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-override",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.risk",
+   "subtype": "assessing_and_responding_to_risk",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "An auditor of a small, closely held company has worked with its owner-manager for years and has found no sign of dishonesty. How should the risk of management override of controls be assessed?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "As a significant risk only if an incentive to misstate is found"
+    },
+    {
+     "id": "B",
+     "text": "As a control risk that testing the controls can remove"
+    },
+    {
+     "id": "C",
+     "text": "As a significant risk, as in every audit"
+    },
+    {
+     "id": "D",
+     "text": "As a low risk, given the owner’s record of honesty"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Override is present in all entities and is always a significant risk.",
+    "trap": "Letting good experience with management lower the assessment.",
+    "full": "The level of the risk varies, but it is present in all entities. Because override can happen in unpredictable ways, it is a risk of fraud and so a significant risk.",
+    "per_choice": {
+     "A": "The risk is treated as significant without waiting for a specific sign.",
+     "B": "Override defeats controls that otherwise work, so testing them does not remove it.",
+     "D": "Past honesty does not relieve the auditor of skepticism."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 240.31",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-payroll-service",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.risk",
+   "subtype": "internal_control_and_it",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A client uses an outside company to process payroll. The auditor plans to rely on the service company’s controls having worked throughout the year. Which report gives the most useful evidence?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "A SOC 1 type 2 report"
+    },
+    {
+     "id": "B",
+     "text": "A SOC 1 type 1 report"
+    },
+    {
+     "id": "C",
+     "text": "A SOC 2 type 2 report"
+    },
+    {
+     "id": "D",
+     "text": "A SOC 3 report"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Financial reporting controls means SOC 1. Working over a period means type 2.",
+    "trap": "Choosing type 1, which speaks only to a point in time.",
+    "full": "SOC 1 reports address controls at a service organization that matter to users’ financial reporting. A type 2 report adds the service auditor’s tests of operating effectiveness and their results.",
+    "per_choice": {
+     "B": "Type 1 covers design at a date. It has no tests of operating effectiveness.",
+     "C": "SOC 2 is built around security and similar criteria, not around users’ financial reporting.",
+     "D": "SOC 3 is a general use summary without the detail of tests."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 402",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "AICPA AT-C section 320",
+      "url": "https://assets.ctfassets.net/rb9cdnjh59cm/5iAvJCRsZitbYGkL87ptLh/3e216f280418a4830e0faece082c39da/ps-at-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-specialist-reference",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.risk",
+   "subtype": "using_the_work_of_others",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "An auditor hires an actuary to help evaluate a pension obligation and finds the work adequate. The auditor will issue an unmodified opinion on a nonissuer’s statements. How should the report treat the actuary?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "It should divide responsibility between the two"
+    },
+    {
+     "id": "B",
+     "text": "It should mention the actuary in an other-matter paragraph"
+    },
+    {
+     "id": "C",
+     "text": "It should name the actuary and describe the work done"
+    },
+    {
+     "id": "D",
+     "text": "It should not mention the actuary"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "An unmodified report does not refer to the auditor’s specialist.",
+    "trap": "Confusing a specialist with another audit firm that audits part of a group.",
+    "full": "The auditor has sole responsibility for the opinion, and using a specialist does not reduce it. A reference is allowed only when it is relevant to a modification of the opinion or a law requires it.",
+    "per_choice": {
+     "A": "A group auditor can refer to another audit firm’s report on part of the group, but not to a specialist.",
+     "B": "Moving the reference to another paragraph does not make it acceptable.",
+     "C": "Naming the specialist in an unmodified report is not permitted."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 620.14-.15",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-substantive-only",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.risk",
+   "subtype": "assessing_and_responding_to_risk",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "An auditor identifies a significant risk about unusual revenue contracts. The auditor will not test controls and will respond only with substantive procedures. What must those procedures include?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "External confirmations"
+    },
+    {
+     "id": "B",
+     "text": "Substantive analytical procedures"
+    },
+    {
+     "id": "C",
+     "text": "Tests of details"
+    },
+    {
+     "id": "D",
+     "text": "Procedures at an interim date"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "No controls work on a significant risk means tests of details are required.",
+    "trap": "Relying on analytical procedures alone.",
+    "full": "When the approach to a significant risk consists only of substantive procedures, those procedures should include tests of details.",
+    "per_choice": {
+     "A": "Confirmations may help, but no rule requires that form of evidence here.",
+     "B": "Analytical procedures alone are not enough for this risk.",
+     "D": "Timing nearer the period end is usually stronger, and interim work is not required."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 330.22",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-itgc",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.risk",
+   "subtype": "internal_control_and_it",
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "stem": "Which control is an information technology general control?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "The system matches each invoice to a receiving report"
+    },
+    {
+     "id": "B",
+     "text": "Program changes need approval before release"
+    },
+    {
+     "id": "C",
+     "text": "A report lists sales orders over the credit limit"
+    },
+    {
+     "id": "D",
+     "text": "An order entry screen rejects a customer number that does not exist"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "General controls support many applications. Change management is one.",
+    "trap": "Treating any automated control as a general control.",
+    "full": "General IT controls cover areas such as access, program change and operations. The other three are information processing controls for one type of transaction.",
+    "per_choice": {
+     "A": "This is an automated match inside the payables process.",
+     "C": "This is an exception report within the sales process.",
+     "D": "This is an input check inside one application."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 315",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-environmental-law",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.risk",
+   "subtype": "specific_areas_of_engagement_risk",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A chemical company must follow environmental laws that affect its operations but do not directly set amounts in its statements. Absent any sign of a violation, what does an auditor of a nonissuer do about compliance with these laws?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Obtain an opinion from outside counsel on compliance with each law"
+    },
+    {
+     "id": "B",
+     "text": "Nothing, since these laws are outside the scope of an audit"
+    },
+    {
+     "id": "C",
+     "text": "Test a sample of plant records for compliance with each law"
+    },
+    {
+     "id": "D",
+     "text": "Make inquiries and inspect correspondence with regulators"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "For laws with no direct effect, the required work is inquiry and reading correspondence.",
+    "trap": "Treating all laws the same way.",
+    "full": "The auditor asks management and, when appropriate, those charged with governance whether the entity complies, and inspects any correspondence with licensing or regulatory authorities. More is done if a violation is found or suspected.",
+    "per_choice": {
+     "A": "A legal opinion on every law goes beyond the required procedures.",
+     "B": "Some specific procedures are required, because a violation could be material.",
+     "C": "Detailed tests fit laws with a direct effect on amounts, not these."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 250",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-single-audit",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.risk",
+   "subtype": "specific_areas_of_engagement_risk",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A nonprofit has a fiscal year that ends December 31, 2026. Its spending of federal awards came from three programs: \\$410,000, \\$365,000 and \\$240,000. It also received \\$500,000 from a state, none of it federal money. Is an audit under the Uniform Guidance required?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, but only because the state award is added in"
+    },
+    {
+     "id": "B",
+     "text": "No, because no single program passed the threshold"
+    },
+    {
+     "id": "C",
+     "text": "Yes, because total federal spending passed the threshold"
+    },
+    {
+     "id": "D",
+     "text": "No, because total federal spending fell short of the threshold"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Add the federal programs: \\$1,015,000 against a \\$1,000,000 threshold.",
+    "trap": "Testing each program on its own.",
+    "full": "A non-federal entity that spends \\$1,000,000 or more in federal awards in its fiscal year must have a single or program-specific audit. Here the total is \\$1,015,000.",
+    "per_choice": {
+     "A": "State money that is not federal does not count, and it is not needed here.",
+     "B": "The threshold applies to all federal awards together.",
+     "D": "The three programs add up to more than \\$1,000,000."
+    },
+    "refs": [
+     {
+      "name": "2 CFR 200.501(a)",
+      "url": "https://www.law.cornell.edu/cfr/text/2/200.501",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-cash-evidence-rank",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.evidence",
+   "subtype": "sufficient_appropriate_evidence",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "An auditor has four pieces of evidence about the year-end balance of one bank account.\n\n1. A bank statement that the controller downloaded and emailed\n2. A reply that the auditor received through the bank’s own confirmation portal\n3. A reconciliation prepared by the cashier and reviewed by the treasurer\n4. The controller’s signed statement that the balance is right\n\nWhich order runs from most to least reliable?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "2, 1, 3, 4"
+    },
+    {
+     "id": "B",
+     "text": "2, 3, 1, 4"
+    },
+    {
+     "id": "C",
+     "text": "1, 2, 3, 4"
+    },
+    {
+     "id": "D",
+     "text": "2, 1, 4, 3"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Rank by source, then by whose hands it passed through.",
+    "trap": "Treating an outside document as equal however it arrives.",
+    "full": "Best is outside evidence received directly (2), then an outside document held by the client (1), then an internal document with a control over it (3), then management’s word (4).",
+    "per_choice": {
+     "B": "A document made by the bank ranks above one made inside the client.",
+     "C": "Item 1 passed through the client’s hands, so it ranks below item 2.",
+     "D": "A signed statement is only a representation. A reviewed reconciliation is stronger."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 500",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-dual-date",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.evidence",
+   "subtype": "subsequent_events",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "An auditor finishes gathering evidence on February 18. On March 2, before the report is released, a fire destroys a client warehouse. The client adds Note 14, and the auditor tests only that note, finishing on March 6. The report is released on March 9, dated “February 18, except as to Note 14, which is as of March 6.” Through what date is the auditor responsible for subsequent events that have nothing to do with Note 14?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "March 2"
+    },
+    {
+     "id": "B",
+     "text": "March 6"
+    },
+    {
+     "id": "C",
+     "text": "March 9"
+    },
+    {
+     "id": "D",
+     "text": "February 18"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Two dates mean the later work covers only the matter named.",
+    "trap": "Reading the later date as covering the whole audit.",
+    "full": "The auditor may add a date limited to the revised note, or move the whole report to the later date and extend procedures to it. Here the first choice was made, so everything else stops at February 18.",
+    "per_choice": {
+     "A": "The date of the fire does not set the auditor’s responsibility.",
+     "B": "The later date covers only the matter in Note 14.",
+     "C": "The release date does not extend the auditor’s procedures."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 560",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "AICPA AU-C section 700",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-attribute-size",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.evidence",
+   "subtype": "sampling",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "An auditor is planning an attributes sample to test whether purchase orders were approved. Which change, by itself, would make the sample larger?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "A lower tolerable rate of deviation"
+    },
+    {
+     "id": "B",
+     "text": "A population of 90,000 orders rather than 70,000"
+    },
+    {
+     "id": "C",
+     "text": "A lower expected rate of deviation"
+    },
+    {
+     "id": "D",
+     "text": "A higher acceptable risk of overreliance"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Less tolerance for deviations needs more evidence.",
+    "trap": "Thinking a bigger population always means a bigger sample.",
+    "full": "Sample size goes up when the tolerable rate goes down, when the expected rate goes up, or when the auditor wants more assurance.",
+    "per_choice": {
+     "B": "In a large population, a change in size has almost no effect.",
+     "C": "Expecting fewer deviations makes the sample smaller.",
+     "D": "Accepting more risk makes the sample smaller."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 530, appendix on sample size",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-upper-deviation",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.evidence",
+   "subtype": "sampling",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "An auditor tests 120 shipping documents and finds 3 without the required approval. The allowance for sampling risk is 3.7%, and the tolerable rate of deviation is 6%. What should the auditor conclude?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "The control can be relied on, because 3.7% is below 6%"
+    },
+    {
+     "id": "B",
+     "text": "The sample is invalid, because it contains deviations"
+    },
+    {
+     "id": "C",
+     "text": "The control cannot be relied on as planned"
+    },
+    {
+     "id": "D",
+     "text": "The control can be relied on, because 2.5% is below 6%"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Add the allowance to the sample rate, then compare the sum with the tolerable rate.",
+    "trap": "Comparing only the sample rate with the tolerable rate.",
+    "full": "The sample rate is 3/120 = 2.5%. Adding 3.7% gives an upper limit of 6.2%, above the tolerable rate of 6%. The auditor should reduce reliance and change the substantive work.",
+    "per_choice": {
+     "A": "The allowance is only part of the upper limit.",
+     "B": "Deviations are expected in a sample. They do not make it invalid.",
+     "D": "This compares the sample rate alone and ignores sampling risk."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 530",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-mus-projection",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.evidence",
+   "subtype": "sampling",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "An auditor uses monetary unit sampling with a sampling interval of \\$20,000. Two overstatements are found: an account recorded at \\$5,000 with an audited value of \\$4,000, and an account recorded at \\$32,000 with an audited value of \\$29,500. What is the projected misstatement, before any allowance for sampling risk?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$3,500"
+    },
+    {
+     "id": "B",
+     "text": "\\$4,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$5,562.50"
+    },
+    {
+     "id": "D",
+     "text": "\\$6,500"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Project the tainting percent only for accounts smaller than the interval.",
+    "trap": "Projecting an account that is larger than the interval.",
+    "full": "The first account is 20% overstated, and 20% of \\$20,000 is \\$4,000. The second account is larger than the interval, so its actual misstatement of \\$2,500 is used. The total is \\$6,500.",
+    "per_choice": {
+     "A": "This is the known misstatement. The smaller account must be projected.",
+     "B": "This leaves out the misstatement in the larger account.",
+     "C": "This projects the larger account too, though it exceeds the interval and is not a sample of anything else."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 530",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-negative-confirmations",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.evidence",
+   "subtype": "procedures_to_obtain_evidence",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "An auditor of a nonissuer wants to use negative confirmations as the only substantive procedure for a client’s receivables. Which fact rules that out?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "A very high exception rate is expected"
+    },
+    {
+     "id": "B",
+     "text": "The risk of misstatement was assessed as low"
+    },
+    {
+     "id": "C",
+     "text": "The population has many small, similar balances"
+    },
+    {
+     "id": "D",
+     "text": "Controls over receivables were tested and found effective"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Every condition must hold, and one of them is a very low expected exception rate.",
+    "trap": "Forgetting that low risk alone is not enough.",
+    "full": "Negative requests can stand alone only if risk is low, tests show that the controls work, the population is many small, similar items, a very low exception rate is expected, and nothing suggests that recipients will ignore the request.",
+    "per_choice": {
+     "B": "A low assessed risk is one of the conditions that allows it.",
+     "C": "Many small, similar balances is one of the conditions that allows it.",
+     "D": "Evidence that controls work is one of the conditions that allows it."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 505.15",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-completeness-direction",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.evidence",
+   "subtype": "procedures_to_obtain_evidence",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "An auditor is concerned that some goods shipped in December were never recorded as sales. Which test addresses this directly?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Trace from the sales journal to the general ledger"
+    },
+    {
+     "id": "B",
+     "text": "Vouch from the receivable ledger to customer orders"
+    },
+    {
+     "id": "C",
+     "text": "Vouch from the sales journal to shipping documents"
+    },
+    {
+     "id": "D",
+     "text": "Trace from shipping documents to the sales journal"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "To find what is missing from the books, start outside the books.",
+    "trap": "Testing from the records back to the documents.",
+    "full": "The concern is completeness of sales. The sample must come from a population that includes unrecorded sales, which is the shipping documents.",
+    "per_choice": {
+     "A": "This checks posting of sales that were already recorded.",
+     "B": "This starts with recorded items, so it cannot find missing ones.",
+     "C": "This finds recorded sales that never shipped, which is occurrence."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 500",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-interest-expectation",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.evidence",
+   "subtype": "procedures_to_obtain_evidence",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "Notes payable were \\$3,600,000 at the start of the year and \\$4,400,000 at the end, and changed evenly. The notes bear 6% interest. The client recorded interest expense of \\$312,000. The auditor will investigate any difference above \\$25,000. Which explanation best fits the result?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Some borrowings may not be recorded"
+    },
+    {
+     "id": "B",
+     "text": "The interest rate was probably below 6%"
+    },
+    {
+     "id": "C",
+     "text": "Some interest expense may not be recorded"
+    },
+    {
+     "id": "D",
+     "text": "The difference is too small to investigate"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Build the expectation from average debt, then ask which way the difference points.",
+    "trap": "Reading an excess of expense as missing expense.",
+    "full": "Average debt is \\$4,000,000, so expected interest is \\$240,000. Recorded interest is \\$72,000 higher. More interest than the recorded debt can explain suggests debt that is missing from the books.",
+    "per_choice": {
+     "B": "A lower rate would make recorded expense lower than expected.",
+     "C": "Recorded expense is above the expectation, not below it.",
+     "D": "The difference is \\$72,000, which is above the limit."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 520.05",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-lawyer-refusal",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.evidence",
+   "subtype": "matters_that_need_special_consideration",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A client’s outside lawyer will not respond to the auditor’s letter of inquiry about a large lawsuit, and other procedures do not give enough evidence. How does this affect the report?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "The opinion is modified for a departure from GAAP"
+    },
+    {
+     "id": "B",
+     "text": "The opinion is modified for a scope limitation"
+    },
+    {
+     "id": "C",
+     "text": "The opinion is unmodified with an emphasis-of-matter paragraph"
+    },
+    {
+     "id": "D",
+     "text": "The opinion is unmodified if management describes the lawsuit in writing"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Evidence that cannot be obtained is a scope limitation.",
+    "trap": "Calling missing evidence a GAAP departure.",
+    "full": "If counsel refuses to respond appropriately and other procedures do not give sufficient appropriate evidence, the auditor modifies the opinion under section 705.",
+    "per_choice": {
+     "A": "Nothing shows that the statements are wrong. The evidence is missing.",
+     "C": "An added paragraph cannot make up for evidence that is missing.",
+     "D": "Management’s own statement does not replace the lawyer’s evidence."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 501.25",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "AICPA AU-C section 705",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-no-rep-letter",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.evidence",
+   "subtype": "written_representations",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "At the end of an audit of a nonissuer, management refuses to sign a statement that it has met its responsibility for the financial statements and has given the auditor all relevant information. All other evidence is satisfactory. What may the auditor do?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Issue a qualified opinion"
+    },
+    {
+     "id": "B",
+     "text": "Issue an unmodified opinion with an other-matter paragraph"
+    },
+    {
+     "id": "C",
+     "text": "Issue an adverse opinion"
+    },
+    {
+     "id": "D",
+     "text": "Disclaim an opinion or withdraw"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Without these core representations, the only options are disclaim or withdraw.",
+    "trap": "Treating the refusal as a limited scope problem.",
+    "full": "The representation about management’s responsibilities and about information and completeness is required. Without it, the auditor disclaims an opinion or withdraws.",
+    "per_choice": {
+     "A": "The refusal reaches every part of the statements, so a qualification is not enough.",
+     "B": "Other evidence cannot take the place of these representations.",
+     "C": "An adverse opinion needs known misstatements that are pervasive."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 580.25",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-going-concern-window",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.evidence",
+   "subtype": "matters_that_need_special_consideration",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A nonissuer that follows U.S. GAAP has a December 31, 2026 year end. Its statements are issued on March 20, 2027. Through what date does the going concern evaluation look?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "December 31, 2028"
+    },
+    {
+     "id": "B",
+     "text": "December 31, 2027"
+    },
+    {
+     "id": "C",
+     "text": "March 20, 2028"
+    },
+    {
+     "id": "D",
+     "text": "March 20, 2027"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The period is one year after the statements are issued, not one year after year end.",
+    "trap": "Counting from the balance sheet date.",
+    "full": "When the framework sets the period, that period is used. Under U.S. GAAP it is one year after the date the statements are issued (or available to be issued), so March 20, 2028.",
+    "per_choice": {
+     "A": "This adds two years to the balance sheet date.",
+     "B": "This counts from the balance sheet date. Under GAAP the year runs from the date the statements are issued or available to be issued.",
+     "D": "This stops at issuance and leaves out the look-ahead period."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 570, definition of reasonable period of time",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-cam-count",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.reporting",
+   "subtype": "reports_on_audits",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "A firm audits these four issuers under PCAOB standards: a retailer that is a large accelerated filer, a bank that is a smaller reporting company but not an emerging growth company, a software maker that is an emerging growth company, and a registered mutual fund. How many of the four reports must communicate critical audit matters or state that there were none?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Three"
+    },
+    {
+     "id": "B",
+     "text": "Two"
+    },
+    {
+     "id": "C",
+     "text": "One"
+    },
+    {
+     "id": "D",
+     "text": "Four"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Only the retailer and the bank are outside the list of exclusions.",
+    "trap": "Treating a smaller reporting company as excluded.",
+    "full": "The requirement does not apply to audits of brokers and dealers reporting under Rule 17a-5, most registered investment companies, employee stock purchase, savings and similar plans, and emerging growth companies. Size alone does not exclude a company.",
+    "per_choice": {
+     "A": "Both the emerging growth company and the mutual fund are excluded.",
+     "C": "The bank counts too. Being a smaller reporting company is not an exclusion.",
+     "D": "Not every issuer is covered."
+    },
+    "refs": [
+     {
+      "name": "PCAOB AS 3101",
+      "url": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS3101",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-uncorrected-lease",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.reporting",
+   "subtype": "reports_on_audits",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A nonissuer refuses to record a lease that GAAP requires on the balance sheet. The misstatement is material, but it is confined to two line items that are a small part of the statements, and it is not fundamental to understanding them. All needed evidence was obtained. Which opinion is appropriate?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Qualified"
+    },
+    {
+     "id": "B",
+     "text": "Unmodified with an emphasis-of-matter paragraph"
+    },
+    {
+     "id": "C",
+     "text": "Disclaimer"
+    },
+    {
+     "id": "D",
+     "text": "Adverse"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Misstated, material, not pervasive: qualified.",
+    "trap": "Going straight to adverse for any material departure.",
+    "full": "With sufficient evidence, a material misstatement that is not pervasive leads to a qualified opinion. If it were pervasive, the opinion would be adverse.",
+    "per_choice": {
+     "B": "Emphasis paragraphs cover matters that are properly presented.",
+     "C": "A disclaimer is for missing evidence. Here the evidence is complete.",
+     "D": "Adverse is for misstatements that are both material and pervasive."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 705.08-.09",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-predecessor-comparative",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.reporting",
+   "subtype": "other_reporting_considerations",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A nonissuer presents comparative statements for 2025 and 2026. A former auditor audited 2025 and gave an unmodified opinion, and that report will not be reissued. The new auditor reports on 2026. How is 2025 handled?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Covered by the new auditor’s opinion on both years"
+    },
+    {
+     "id": "B",
+     "text": "Described in an other-matter paragraph"
+    },
+    {
+     "id": "C",
+     "text": "Left out of the report, since readers have the 2025 report"
+    },
+    {
+     "id": "D",
+     "text": "Described in an emphasis-of-matter paragraph"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Who audited last year is not in the statements, so it is an other matter.",
+    "trap": "Swapping emphasis-of-matter and other-matter.",
+    "full": "The paragraph states that a predecessor audited the prior period, the type of opinion, any emphasis or other-matter paragraphs in that report, and its date.",
+    "per_choice": {
+     "A": "The new auditor did not audit 2025 and cannot give an opinion on it.",
+     "C": "The report must tell readers who audited the prior year and the result.",
+     "D": "Emphasis paragraphs point to something in the statements. This is about the audit."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 700.57",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-compile-not-independent",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.reporting",
+   "subtype": "accounting_and_review_services",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A CPA owns shares in a private company and has been asked for a report on its annual statements. Which report may the CPA issue?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "A compilation report that says the CPA is not independent"
+    },
+    {
+     "id": "B",
+     "text": "A review report, if the shares are immaterial"
+    },
+    {
+     "id": "C",
+     "text": "A review report that says the CPA is not independent"
+    },
+    {
+     "id": "D",
+     "text": "A compilation report, but only if the shares are sold first"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "A compilation can be issued without independence if the report says so.",
+    "trap": "Thinking that disclosure cures a review.",
+    "full": "A compilation gives no assurance. When the accountant is not independent, the final paragraph of the report says so. A review requires independence.",
+    "per_choice": {
+     "B": "A direct interest impairs independence at any size.",
+     "C": "A review gives assurance, so independence is required. Disclosure does not fix it.",
+     "D": "Independence is not needed to compile, only to be disclosed when missing."
+    },
+    "refs": [
+     {
+      "name": "AICPA AR-C section 80.22",
+      "url": "https://assets.ctfassets.net/rb9cdnjh59cm/30H0g7T5e1Rbd00RW9YJxE/5c049a64328af917b178cb584eb5c756/ps-ar-c-sections.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "AICPA AR-C section 90",
+      "url": "https://assets.ctfassets.net/rb9cdnjh59cm/30H0g7T5e1Rbd00RW9YJxE/5c049a64328af917b178cb584eb5c756/ps-ar-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-prepare-only",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.reporting",
+   "subtype": "accounting_and_review_services",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A CPA is hired only to prepare a small company’s financial statements. No report was requested. What do the standards require on the statements?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "A note that the CPA is independent of the company"
+    },
+    {
+     "id": "B",
+     "text": "A statement on each page that no assurance is provided"
+    },
+    {
+     "id": "C",
+     "text": "The CPA firm’s name and signature on the first page"
+    },
+    {
+     "id": "D",
+     "text": "A compilation report attached to the statements"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Preparation has no report, but each page says no assurance is provided.",
+    "trap": "Mixing up a preparation engagement with a compilation.",
+    "full": "The accountant makes sure that each page carries the statement. If that is not possible, the accountant issues a disclaimer, performs a compilation or withdraws.",
+    "per_choice": {
+     "A": "Independence is not required and need not be evaluated.",
+     "C": "The firm need not be named or sign.",
+     "D": "A preparation engagement does not need a report."
+    },
+    "refs": [
+     {
+      "name": "AICPA AR-C section 70",
+      "url": "https://assets.ctfassets.net/rb9cdnjh59cm/30H0g7T5e1Rbd00RW9YJxE/5c049a64328af917b178cb584eb5c756/ps-ar-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-tax-basis",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.reporting",
+   "subtype": "other_reporting_considerations",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A partnership presents statements on the income tax basis of accounting, prepared for general use and properly described. The audit finds no misstatements. What must the auditor’s report include?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "An other-matter paragraph that limits use to the partners"
+    },
+    {
+     "id": "B",
+     "text": "An adverse opinion on conformity with GAAP"
+    },
+    {
+     "id": "C",
+     "text": "An emphasis-of-matter paragraph about the basis of accounting"
+    },
+    {
+     "id": "D",
+     "text": "A qualified opinion for the departure from GAAP"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "A tax basis is acceptable. The report draws attention to it.",
+    "trap": "Treating a non-GAAP basis as an error.",
+    "full": "The paragraph says that the statements follow a special purpose framework, refers to the note that describes it, and says that the basis differs from GAAP.",
+    "per_choice": {
+     "A": "Restriction applies to contractual and most regulatory bases, not to the tax basis.",
+     "B": "A second opinion on conformity with GAAP belongs to regulatory basis statements for general use, not to the tax basis.",
+     "D": "The tax basis is an acceptable framework, so this is not a departure."
+    },
+    "refs": [
+     {
+      "name": "AICPA AU-C section 800.19-.21",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-sim-confirmations",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.evidence",
+   "subtype": "procedures_to_obtain_evidence",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "You are auditing trade receivables of Marlow Tools at December 31, 2026. Marlow records cash when it arrives. Use the documents to finish the confirmation work. Enter 0 where the balance is not misstated.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "form",
+    "slots": [
+     {
+      "id": "alder",
+      "label": "Alder Co.: overstatement of receivables at December 31",
+      "before": "$"
+     },
+     {
+      "id": "birch",
+      "label": "Birch LLC: overstatement of receivables at December 31",
+      "before": "$"
+     },
+     {
+      "id": "cedar",
+      "label": "Cedar Inc.: overstatement of receivables at December 31",
+      "before": "$"
+     },
+     {
+      "id": "dogwood",
+      "label": "Dogwood Co.: overstatement of receivables at December 31",
+      "before": "$"
+     },
+     {
+      "id": "elm",
+      "label": "Elm Supply: overstatement of receivables at December 31",
+      "before": "$"
+     },
+     {
+      "id": "total",
+      "label": "Total overstatement in the five balances",
+      "before": "$"
+     },
+     {
+      "id": "cedar_a",
+      "label": "Main assertion affected: Cedar Inc.",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Occurrence"
+       },
+       {
+        "id": "B",
+        "text": "Completeness"
+       },
+       {
+        "id": "C",
+        "text": "Cutoff"
+       },
+       {
+        "id": "D",
+        "text": "Accuracy"
+       },
+       {
+        "id": "E",
+        "text": "No misstatement"
+       }
+      ]
+     },
+     {
+      "id": "elm_a",
+      "label": "Main assertion affected: Elm Supply",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Occurrence"
+       },
+       {
+        "id": "B",
+        "text": "Completeness"
+       },
+       {
+        "id": "C",
+        "text": "Cutoff"
+       },
+       {
+        "id": "D",
+        "text": "Accuracy"
+       },
+       {
+        "id": "E",
+        "text": "No misstatement"
+       }
+      ]
+     },
+     {
+      "id": "dogwood_a",
+      "label": "Main assertion affected: Dogwood Co.",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Occurrence"
+       },
+       {
+        "id": "B",
+        "text": "Completeness"
+       },
+       {
+        "id": "C",
+        "text": "Cutoff"
+       },
+       {
+        "id": "D",
+        "text": "Accuracy"
+       },
+       {
+        "id": "E",
+        "text": "No misstatement"
+       }
+      ]
+     },
+     {
+      "id": "birch_a",
+      "label": "Main assertion affected: Birch LLC",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Occurrence"
+       },
+       {
+        "id": "B",
+        "text": "Completeness"
+       },
+       {
+        "id": "C",
+        "text": "Cutoff"
+       },
+       {
+        "id": "D",
+        "text": "Accuracy"
+       },
+       {
+        "id": "E",
+        "text": "No misstatement"
+       }
+      ]
+     }
+    ]
+   },
+   "passage": "cpa-aud-sim-confirmations-docs",
+   "key": {
+    "alder": {
+     "value": "0",
+     "tolerance": 1
+    },
+    "birch": {
+     "value": "0",
+     "tolerance": 1
+    },
+    "cedar": {
+     "value": "27400",
+     "tolerance": 1
+    },
+    "dogwood": {
+     "value": "2500",
+     "tolerance": 1
+    },
+    "elm": {
+     "value": "15600",
+     "tolerance": 1
+    },
+    "total": {
+     "value": "45500",
+     "tolerance": 1
+    },
+    "cedar_a": "A",
+    "elm_a": "C",
+    "dogwood_a": "D",
+    "birch_a": "E"
+   },
+   "explanation": {
+    "key_step": "For each difference, ask whether the customer owed the money at December 31.",
+    "trap": "Counting a payment in transit as an error in the receivable.",
+    "full": "Alder agrees. Birch mailed a check that reached Marlow on January 3, so the balance was right at year end. Cedar has no order and no shipment, so \\$27,400 did not occur. Dogwood was billed \\$4,100 for freight that should be \\$1,600, an overstatement of \\$2,500. Elm’s goods were FOB destination and arrived on January 4, so the \\$15,600 sale belongs to 2027. The total is \\$45,500.",
+    "refs": [
+     {
+      "name": "AICPA AU-C section 505",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "AICPA AU-C section 330",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-aud-sim-report-types",
+   "exam": "cpa-aud",
+   "section": "aud",
+   "type": "aud.reporting",
+   "subtype": "reports_on_audits",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A firm is finishing five audits of nonissuers for 2026. Overall materiality for each client is in the first tab. Use the memos to choose the opinion for each client, and the added paragraph for two of them.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "form",
+    "slots": [
+     {
+      "id": "fenn",
+      "label": "Fenn Foods: opinion",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Unmodified"
+       },
+       {
+        "id": "B",
+        "text": "Qualified"
+       },
+       {
+        "id": "C",
+        "text": "Adverse"
+       },
+       {
+        "id": "D",
+        "text": "Disclaimer of opinion"
+       }
+      ]
+     },
+     {
+      "id": "gage",
+      "label": "Gage Motors: opinion",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Unmodified"
+       },
+       {
+        "id": "B",
+        "text": "Qualified"
+       },
+       {
+        "id": "C",
+        "text": "Adverse"
+       },
+       {
+        "id": "D",
+        "text": "Disclaimer of opinion"
+       }
+      ]
+     },
+     {
+      "id": "hale",
+      "label": "Hale Clinics: opinion",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Unmodified"
+       },
+       {
+        "id": "B",
+        "text": "Qualified"
+       },
+       {
+        "id": "C",
+        "text": "Adverse"
+       },
+       {
+        "id": "D",
+        "text": "Disclaimer of opinion"
+       }
+      ]
+     },
+     {
+      "id": "iris",
+      "label": "Iris Media: opinion",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Unmodified"
+       },
+       {
+        "id": "B",
+        "text": "Qualified"
+       },
+       {
+        "id": "C",
+        "text": "Adverse"
+       },
+       {
+        "id": "D",
+        "text": "Disclaimer of opinion"
+       }
+      ]
+     },
+     {
+      "id": "iris_p",
+      "label": "Iris Media: added paragraph",
+      "choices": [
+       {
+        "id": "A",
+        "text": "None"
+       },
+       {
+        "id": "B",
+        "text": "Emphasis-of-matter"
+       },
+       {
+        "id": "C",
+        "text": "Other-matter"
+       }
+      ]
+     },
+     {
+      "id": "juno",
+      "label": "Juno Freight: opinion",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Unmodified"
+       },
+       {
+        "id": "B",
+        "text": "Qualified"
+       },
+       {
+        "id": "C",
+        "text": "Adverse"
+       },
+       {
+        "id": "D",
+        "text": "Disclaimer of opinion"
+       }
+      ]
+     },
+     {
+      "id": "juno_p",
+      "label": "Juno Freight: added paragraph",
+      "choices": [
+       {
+        "id": "A",
+        "text": "None"
+       },
+       {
+        "id": "B",
+        "text": "Emphasis-of-matter"
+       },
+       {
+        "id": "C",
+        "text": "Other-matter"
+       }
+      ]
+     }
+    ]
+   },
+   "passage": "cpa-aud-sim-report-types-docs",
+   "key": {
+    "fenn": "B",
+    "gage": "C",
+    "hale": "D",
+    "iris": "A",
+    "iris_p": "B",
+    "juno": "A",
+    "juno_p": "C"
+   },
+   "explanation": {
+    "key_step": "Ask first whether the statements are wrong or the evidence is missing, then whether the effect is pervasive.",
+    "trap": "Using an added paragraph where the opinion must change, or the reverse.",
+    "full": "Fenn has a material misstatement in one area: qualified. Gage’s misstatement is material and pervasive: adverse. Hale’s missing evidence could affect much of the statements: disclaimer. Iris is fairly stated, and the note deserves attention: unmodified with an emphasis-of-matter paragraph. Juno is fairly stated, and the prior auditor’s work is explained in an other-matter paragraph.",
+    "refs": [
+     {
+      "name": "AICPA AU-C section 705.08-.10",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "AICPA AU-C section 706",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "AICPA AU-C section 700.57",
+      "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/27be333e0476fba3717242ca5a5ecc7b/ps-au-c-sections.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

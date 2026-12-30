@@ -1,0 +1,1072 @@
+{
+ "format": 1,
+ "pack": "gmat-quant-problems-4",
+ "exam": "gmat",
+ "title": "Problem solving, set 4",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "gmat-ps4-prime-sum",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "number_properties",
+   "skills": [
+    "the only even prime"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $p$ and $q$ are prime numbers and $p + q = 63$, what is the value of $pq$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "62"
+    },
+    {
+     "id": "B",
+     "text": "122"
+    },
+    {
+     "id": "C",
+     "text": "180"
+    },
+    {
+     "id": "D",
+     "text": "290"
+    },
+    {
+     "id": "E",
+     "text": "392"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "An odd sum needs one even number, and the only even prime is 2.",
+    "trap": "1 is not a prime number.",
+    "full": "$2 + 61 = 63$, and 61 is prime. $2 \\times 61 = 122$.",
+    "per_choice": {
+     "A": "Uses 1 and 62. The number 1 is not prime.",
+     "C": "Uses 3 and 60. The number 60 is not prime.",
+     "D": "Uses 5 and 58. The number 58 is not prime.",
+     "E": "Uses 7 and 56. The number 56 is not prime."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps4-even-expression",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "number_properties",
+   "skills": [
+    "odd and even"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $m$ and $n$ are integers and $m^2 + 3n$ is odd, which of the following must be even?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$m$"
+    },
+    {
+     "id": "B",
+     "text": "$n$"
+    },
+    {
+     "id": "C",
+     "text": "$m + n$"
+    },
+    {
+     "id": "D",
+     "text": "$mn$"
+    },
+    {
+     "id": "E",
+     "text": "$m^2 + n^2$"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "$m^2$ has the same parity as $m$, and $3n$ the same as $n$.",
+    "trap": "You cannot tell which of the two is odd.",
+    "full": "One of $m$ and $n$ is odd and the other is even. So their product is even.",
+    "per_choice": {
+     "A": "$m$ can be odd, with $n$ even.",
+     "B": "$n$ can be odd, with $m$ even.",
+     "C": "Exactly one of $m$ and $n$ is odd, so the sum is odd.",
+     "E": "Exactly one of the squares is odd, so the sum is odd."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps4-zeros",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "digits",
+   "skills": [
+    "make tens"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many digits does the number $2^{12} \\times 5^{9}$ have when it is written out?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "9"
+    },
+    {
+     "id": "B",
+     "text": "10"
+    },
+    {
+     "id": "C",
+     "text": "11"
+    },
+    {
+     "id": "D",
+     "text": "12"
+    },
+    {
+     "id": "E",
+     "text": "21"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Pair the 5s with 2s: $2^9 \\times 5^9 = 10^9$.",
+    "trap": "Three 2s are left over.",
+    "full": "$2^{12} \\times 5^9 = 8 \\times 10^9$: an 8 and nine zeros, 10 digits.",
+    "per_choice": {
+     "A": "Counts only the zeros.",
+     "C": "Counts ten zeros. There are nine 5s to pair.",
+     "D": "This is the exponent of 2.",
+     "E": "Adds the exponents."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps4-units-diff",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "digits",
+   "skills": [
+    "cycle and borrow"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "What is the units digit of $17^{23} - 13^{10}$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "6"
+    },
+    {
+     "id": "E",
+     "text": "8"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Only the units digits matter: $7^{23}$ and $3^{10}$.",
+    "trap": "$3 - 9$ needs a borrow: the units digit is $13 - 9$.",
+    "full": "7, 9, 3, 1 repeats: 23 leaves 3, so 3. 3, 9, 7, 1 repeats: 10 leaves 2, so 9. The first number is far larger, so the units digit is $13 - 9 = 4$.",
+    "per_choice": {
+     "A": "Would need the two units digits to be equal.",
+     "B": "Goes one place too far in the cycle of 7 and uses 1.",
+     "D": "Takes 3 from 9. The first number is the larger one.",
+     "E": "Uses 7 for the first units digit."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps4-root-nested",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "exponents",
+   "skills": [
+    "simplify roots"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "$\\sqrt{48} + \\sqrt{75} - \\sqrt{12} =$",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$\\sqrt{111}$"
+    },
+    {
+     "id": "B",
+     "text": "$5\\sqrt{3}$"
+    },
+    {
+     "id": "C",
+     "text": "$7\\sqrt{3}$"
+    },
+    {
+     "id": "D",
+     "text": "$9\\sqrt{3}$"
+    },
+    {
+     "id": "E",
+     "text": "$11\\sqrt{3}$"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Take the square out of each root: $4\\sqrt3$, $5\\sqrt3$ and $2\\sqrt3$.",
+    "trap": "Roots add only when the number under them is the same.",
+    "full": "$4\\sqrt3 + 5\\sqrt3 - 2\\sqrt3 = 7\\sqrt3$.",
+    "per_choice": {
+     "A": "You cannot add the numbers under the roots.",
+     "B": "This is only $\\sqrt{75}$.",
+     "D": "Does not take away $\\sqrt{12}$.",
+     "E": "Adds $\\sqrt{12}$ in place of taking it away."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps4-exponent-compare",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "exponents",
+   "skills": [
+    "one exponent"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which of the following is greatest?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$2^{60}$"
+    },
+    {
+     "id": "B",
+     "text": "$3^{36}$"
+    },
+    {
+     "id": "C",
+     "text": "$5^{24}$"
+    },
+    {
+     "id": "D",
+     "text": "$7^{12}$"
+    },
+    {
+     "id": "E",
+     "text": "$30^{12}$"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Write each as something to the power 12.",
+    "trap": "A big base does not beat a big exponent by itself.",
+    "full": "$2^{60} = 32^{12}$, $3^{36} = 27^{12}$ and $5^{24} = 25^{12}$. The greatest base is 32.",
+    "per_choice": {
+     "B": "This is $27^{12}$.",
+     "C": "This is $25^{12}$.",
+     "D": "Already a power of 12, and the smallest.",
+     "E": "30 is less than 32."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps4-ineq-integers",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "flip the signs"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How many integers $n$ satisfy both $-7 < 3 - 2n \\le 9$ and $n^2 > 1$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "6"
+    },
+    {
+     "id": "E",
+     "text": "8"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Solve the first: $-3 \\le n < 5$.",
+    "trap": "Dividing by $-2$ turns the signs around, and only one end is included.",
+    "full": "The integers are $-3$ to 4. $n^2 > 1$ takes out $-1$, 0 and 1. That leaves $-3, -2, 2, 3$ and 4.",
+    "per_choice": {
+     "A": "Counts only the positive ones.",
+     "B": "Leaves out $-3$, where $3 - 2n$ is exactly 9.",
+     "D": "Counts 5 as well, where $3 - 2n$ is exactly $-7$.",
+     "E": "Does not use $n^2 > 1$."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps4-ineq-fraction",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "inequalities",
+   "skills": [
+    "sign before you multiply"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "If $x \\ne 0$ and $\\dfrac{6}{x} > 2$, which of the following describes all possible values of $x$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$x < 3$"
+    },
+    {
+     "id": "B",
+     "text": "$x > 3$"
+    },
+    {
+     "id": "C",
+     "text": "$0 < x < 3$"
+    },
+    {
+     "id": "D",
+     "text": "$x < 0$ or $x > 3$"
+    },
+    {
+     "id": "E",
+     "text": "$-3 < x < 3$"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "$\\frac6x$ is greater than 2, so it is positive, and so is $x$.",
+    "trap": "You may multiply by $x$ only once you know its sign.",
+    "full": "$x > 0$, so multiply: $6 > 2x$ and $x < 3$. Together, $0 < x < 3$.",
+    "per_choice": {
+     "A": "This lets in 0 and negative numbers.",
+     "B": "The sign is the wrong way round.",
+     "D": "These are the values that do not work.",
+     "E": "A negative $x$ makes the fraction negative."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps4-abs-range",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "absolute_value",
+   "skills": [
+    "middle and distance"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A machine accepts a bolt if its length $x$, in millimeters, is at least 24.6 and at most 25.8. Which of the following describes the lengths that it accepts?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$|x - 24.6| \\le 1.2$"
+    },
+    {
+     "id": "B",
+     "text": "$|x - 25.2| \\le 0.6$"
+    },
+    {
+     "id": "C",
+     "text": "$|x - 25.2| \\le 1.2$"
+    },
+    {
+     "id": "D",
+     "text": "$|x + 25.2| \\le 0.6$"
+    },
+    {
+     "id": "E",
+     "text": "$|x - 25.8| \\le 0.6$"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Find the middle and the distance to each end.",
+    "trap": "The distance is half of the range.",
+    "full": "The middle is $\\frac{24.6 + 25.8}{2} = 25.2$, and each end is 0.6 away.",
+    "per_choice": {
+     "A": "This reaches down to 23.4.",
+     "C": "This reaches 1.2 each way. The whole range is 1.2.",
+     "D": "This is centered on $-25.2$.",
+     "E": "This leaves out 24.6 and reaches up to 26.4."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps4-func-operation",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "functions",
+   "skills": [
+    "follow the rule"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The operation $\\diamond$ is defined by $a \\diamond b = ab - a - b$ for all numbers $a$ and $b$. If $3 \\diamond x = 9$, what is the value of $x \\diamond 4$?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6"
+    },
+    {
+     "id": "B",
+     "text": "9"
+    },
+    {
+     "id": "C",
+     "text": "10"
+    },
+    {
+     "id": "D",
+     "text": "14"
+    },
+    {
+     "id": "E",
+     "text": "24"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Put the numbers in for $a$ and $b$: $3x - 3 - x = 9$.",
+    "trap": "Finding $x$ is not the end. The question asks for $x \\diamond 4$.",
+    "full": "$2x = 12$, so $x = 6$. $6 \\times 4 - 6 - 4 = 14$.",
+    "per_choice": {
+     "A": "This is the value of $x$.",
+     "B": "This is the value of $3 \\diamond x$.",
+     "C": "This is $6 + 4$.",
+     "E": "This is $6 \\times 4$. Take 6 and 4 away."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps4-func-formula",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.algebra",
+   "subtype": "functions",
+   "skills": [
+    "find the constant"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The cost, in dollars, of printing $n$ posters is $C(n) = 120 + kn$, where $k$ is a constant. Printing 200 posters costs 1.5 times as much as printing 100. How much does it cost to print 300 posters?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$240"
+    },
+    {
+     "id": "B",
+     "text": "\\$360"
+    },
+    {
+     "id": "C",
+     "text": "\\$480"
+    },
+    {
+     "id": "D",
+     "text": "\\$540"
+    },
+    {
+     "id": "E",
+     "text": "\\$720"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "$120 + 200k = 1.5(120 + 100k)$.",
+    "trap": "The \\$120 does not grow with the number of posters.",
+    "full": "$120 + 200k = 180 + 150k$, so $k = 1.2$. $120 + 300 \\times 1.2 = 480$.",
+    "per_choice": {
+     "A": "This is the cost of 100 posters.",
+     "B": "This is the cost of 200 posters.",
+     "D": "Multiplies by 1.5 again. The cost rises by a fixed amount.",
+     "E": "Triples the cost of 100. The \\$120 is paid only once."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps4-rate-headstart",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.word_rates",
+   "subtype": "rates",
+   "skills": [
+    "gap and closing speed"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two trains leave stations that are 420 kilometers apart and travel toward each other on parallel tracks. The first leaves at noon at 80 kilometers per hour. The second leaves at 1:30 p.m. at 70 kilometers per hour. At what time do they pass each other?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2:00 p.m."
+    },
+    {
+     "id": "B",
+     "text": "2:48 p.m."
+    },
+    {
+     "id": "C",
+     "text": "3:30 p.m."
+    },
+    {
+     "id": "D",
+     "text": "4:18 p.m."
+    },
+    {
+     "id": "E",
+     "text": "5:15 p.m."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "By 1:30 the first train has covered 120 kilometers.",
+    "trap": "The speeds add only while both trains are moving.",
+    "full": "The gap at 1:30 is 300 kilometers. It closes at 150 kilometers per hour, so they pass 2 hours later, at 3:30.",
+    "per_choice": {
+     "A": "This is 2 hours after noon. Count from 1:30.",
+     "B": "This takes both trains to start at noon.",
+     "D": "Keeps the gap at 420 kilometers at 1:30.",
+     "E": "Uses only the speed of the first train."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps4-rate-round",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.word_rates",
+   "subtype": "rates",
+   "skills": [
+    "total distance over total time"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Lea ran the first half of the distance of a race at 12 kilometers per hour. At what speed, in kilometers per hour, must she run the second half to average 15 kilometers per hour for the whole race?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "16"
+    },
+    {
+     "id": "B",
+     "text": "18"
+    },
+    {
+     "id": "C",
+     "text": "20"
+    },
+    {
+     "id": "D",
+     "text": "24"
+    },
+    {
+     "id": "E",
+     "text": "30"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Pick a distance, such as 120 kilometers, 60 for each half.",
+    "trap": "The plain average works only when the times are equal.",
+    "full": "The whole takes $120 \\div 15 = 8$ hours. The first half took $60 \\div 12 = 5$. The second must take 3 hours: $60 \\div 3 = 20$.",
+    "per_choice": {
+     "A": "This is too slow: the average would be about 13.7.",
+     "B": "The plain average of 12 and 18 is 15, but she spends longer at 12.",
+     "D": "The average would be 16.",
+     "E": "This doubles the target."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps4-interest-two",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.word_rates",
+   "subtype": "interest",
+   "skills": [
+    "start from the lower rate"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Omar put part of \\$9,000 in a bond that pays 4 percent simple annual interest and the rest in a fund that paid 7 percent. After one year the two together had earned \\$480. How much did he put in the fund?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$2,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$4,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$4,500"
+    },
+    {
+     "id": "D",
+     "text": "\\$5,000"
+    },
+    {
+     "id": "E",
+     "text": "\\$6,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "If all of it had earned 4 percent, he would have \\$360.",
+    "trap": "Answer for the fund, not the bond.",
+    "full": "The extra \\$120 comes from the 3 percent more that the fund pays. $120 \\div 0.03 = 4{,}000$.",
+    "per_choice": {
+     "A": "This earns \\$420.",
+     "C": "Half in each earns \\$495.",
+     "D": "This is what he put in the bond.",
+     "E": "This earns \\$540."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps4-sets-three",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "sets",
+   "skills": [
+    "count the extras"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Each of 100 students takes at least one of art, biology and chemistry. 50 take art, 45 take biology and 40 take chemistry. If 25 students take exactly two of the subjects, how many take all three?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "text": "10"
+    },
+    {
+     "id": "C",
+     "text": "15"
+    },
+    {
+     "id": "D",
+     "text": "35"
+    },
+    {
+     "id": "E",
+     "text": "70"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The three groups add up to 135, which is 35 more than there are students.",
+    "trap": "A student with all three is counted three times, so two of those are extra.",
+    "full": "$25 \\times 1 + 2t = 35$, so $t = 5$.",
+    "per_choice": {
+     "B": "Stops at $35 - 25$. Each student with all three adds two extras.",
+     "C": "Takes the 25 from the 40 in chemistry.",
+     "D": "This is the number of extra places.",
+     "E": "This is the number who take exactly one."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps4-sets-percent",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "sets",
+   "skills": [
+    "pick 100"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a building, 70 percent of the apartments have a balcony, 60 percent have a parking place, and 15 percent have neither. What percent of the apartments with a balcony also have a parking place?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "40%"
+    },
+    {
+     "id": "B",
+     "text": "45%"
+    },
+    {
+     "id": "C",
+     "text": "$64\\frac27$%"
+    },
+    {
+     "id": "D",
+     "text": "75%"
+    },
+    {
+     "id": "E",
+     "text": "85%"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Take 100 apartments. $70 + 60 + 15 - 100 = 45$ have both.",
+    "trap": "The question is about the 70 with a balcony, not all 100.",
+    "full": "$\\frac{45}{70} = \\frac{9}{14} = 64\\frac27$ percent.",
+    "per_choice": {
+     "A": "Takes away from 100 only the 60 percent.",
+     "B": "This is the percent of all the apartments.",
+     "D": "This is the percent of apartments with parking that have a balcony.",
+     "E": "This is the percent that have at least one."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps4-seq-arith",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.counting_prob",
+   "subtype": "sequences",
+   "skills": [
+    "step, ends, average"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The 4th term of an arithmetic sequence is 17 and the 10th term is 47. What is the sum of the first 20 terms?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "97"
+    },
+    {
+     "id": "B",
+     "text": "940"
+    },
+    {
+     "id": "C",
+     "text": "950"
+    },
+    {
+     "id": "D",
+     "text": "990"
+    },
+    {
+     "id": "E",
+     "text": "1,980"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Six steps make 30, so each step is 5.",
+    "trap": "The sum is the number of terms times the average of the first and last.",
+    "full": "The first term is $17 - 15 = 2$ and the 20th is $2 + 95 = 97$. The sum is $20 \\times \\frac{2 + 97}{2} = 990$.",
+    "per_choice": {
+     "A": "This is the 20th term.",
+     "B": "Uses the 10th term, 47, as the average.",
+     "C": "Leaves out the first term's share: $5 \\times 190$.",
+     "E": "Forgets to halve."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  },
+  {
+   "id": "gmat-ps4-fraction-chain",
+   "exam": "gmat",
+   "section": "quant",
+   "type": "quant.arithmetic_number",
+   "subtype": "fractions",
+   "skills": [
+    "difference of fractions"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A tank was $\\frac{3}{5}$ full. After 18 liters were taken out, it was $\\frac{3}{8}$ full. How many liters does the tank hold when it is full?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "30"
+    },
+    {
+     "id": "B",
+     "text": "48"
+    },
+    {
+     "id": "C",
+     "text": "72"
+    },
+    {
+     "id": "D",
+     "text": "80"
+    },
+    {
+     "id": "E",
+     "text": "90"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "18 liters is the difference: $\\frac35 - \\frac38$ of the tank.",
+    "trap": "Neither fraction alone is 18 liters.",
+    "full": "$\\frac{24}{40} - \\frac{15}{40} = \\frac{9}{40}$. If $\\frac{9}{40}$ is 18, the whole is $18 \\times \\frac{40}{9} = 80$.",
+    "per_choice": {
+     "A": "Takes 18 as $\\frac35$ of the tank.",
+     "B": "Takes 18 as $\\frac38$ of the tank.",
+     "C": "Takes 18 as $\\frac14$ of the tank.",
+     "E": "Takes 18 as $\\frac15$ of the tank."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "computed",
+    "detail": "Solved, then checked by testing every case or by a second method."
+   }
+  }
+ ]
+}

@@ -1,0 +1,3281 @@
+{
+ "format": 1,
+ "pack": "sie-starter-1",
+ "exam": "sie",
+ "title": "SIE starter set",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "sie-sipc-limits",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.capital_markets",
+   "subtype": "regulators",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A SIPC-member broker-dealer fails and customer assets are missing. One customer, in a single individual account, is owed \\$180,000 of securities and \\$290,000 of cash held to buy securities. What is the most that SIPC can advance to this customer?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$250,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$430,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$470,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$500,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Cap the cash at \\$250,000 first, then apply the \\$500,000 total.",
+    "trap": "Going straight to the \\$500,000 total and forgetting the smaller limit on cash.",
+    "full": "Cash counts up to \\$250,000. Add the \\$180,000 of securities: \\$430,000. That is under the \\$500,000 total limit, so \\$430,000 is the most SIPC can advance.",
+    "per_choice": {
+     "A": "This is the cash limit alone. Securities are covered as well.",
+     "C": "This pays all the cash. Only \\$250,000 of a cash claim is covered.",
+     "D": "This is the overall ceiling. The cash limit stops the claim below it."
+    },
+    "refs": [
+     {
+      "name": "15 U.S.C. 78fff-3, SIPC advances",
+      "url": "https://www.law.cornell.edu/uscode/text/15/78fff-3",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "SIPC, What SIPC protects",
+      "url": "https://www.sipc.org/for-investors/what-sipc-protects",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-msrb-enforcement",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.capital_markets",
+   "subtype": "regulators",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A FINRA member firm breaks an MSRB rule on municipal bond pricing. Which body would examine the firm for this and could discipline it?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "FINRA"
+    },
+    {
+     "id": "B",
+     "text": "The MSRB"
+    },
+    {
+     "id": "C",
+     "text": "The state's bond bank"
+    },
+    {
+     "id": "D",
+     "text": "The Municipal Advisory Council"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "The MSRB writes municipal rules; others enforce them.",
+    "trap": "Assuming that the body that wrote the rule also enforces it.",
+    "full": "Congress gave the MSRB the job of writing rules for municipal dealers. Examining and enforcing is left to the SEC, to FINRA for its member firms, and to bank regulators for bank dealers.",
+    "per_choice": {
+     "B": "The MSRB writes the rules but has no power to examine or discipline firms.",
+     "C": "A bond bank helps local governments borrow. It does not police dealers.",
+     "D": "This is not a regulator of dealers."
+    },
+    "refs": [
+     {
+      "name": "15 U.S.C. 78o-4, Municipal securities",
+      "url": "https://www.law.cornell.edu/uscode/text/15/78o-4",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-accredited-net-worth",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.capital_markets",
+   "subtype": "participants",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An unmarried investor earns \\$150,000 a year. The investor lives in a \\$900,000 house with a \\$400,000 mortgage taken out when buying it, \\$700,000 of securities and \\$200,000 in cash, and no other debts. Is the investor accredited on the basis of these finances?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Yes, because net worth for this test is \\$1,800,000"
+    },
+    {
+     "id": "B",
+     "text": "Yes, because net worth for this test is \\$1,400,000"
+    },
+    {
+     "id": "C",
+     "text": "No, because net worth for this test is \\$500,000"
+    },
+    {
+     "id": "D",
+     "text": "No, because net worth for this test is \\$900,000"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Leave out the main home and the mortgage on it, then compare with \\$1,000,000.",
+    "trap": "Counting home equity toward net worth.",
+    "full": "The test needs net worth above \\$1,000,000 without the primary residence. A mortgage up to the home's value is generally not counted as a debt either, unless it was added in the 60 days before the sale. That leaves \\$700,000 + \\$200,000 = \\$900,000. Income is also under the \\$200,000 test.",
+    "per_choice": {
+     "A": "This counts the full value of the home and ignores both the rule and the mortgage.",
+     "B": "This adds the home equity. The main home is left out.",
+     "C": "This subtracts the mortgage from other assets. A mortgage no larger than the home's value is left out too."
+    },
+    "refs": [
+     {
+      "name": "17 CFR 230.501, Definitions used in Regulation D",
+      "url": "https://www.ecfr.gov/current/title-17/section-230.501",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-fourth-market",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.capital_markets",
+   "subtype": "market_structure",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Two pension funds trade a block of an exchange-listed stock directly with each other over an electronic network, with no broker-dealer in between. This trade took place in the",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "fourth market"
+    },
+    {
+     "id": "B",
+     "text": "primary market"
+    },
+    {
+     "id": "C",
+     "text": "third market"
+    },
+    {
+     "id": "D",
+     "text": "first market"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Institution to institution, no broker-dealer: fourth market.",
+    "trap": "Mixing it up with the third market, where listed stock also trades off the exchange but through dealers.",
+    "full": "Direct trading between institutions is called the fourth market. If a broker-dealer had made an over-the-counter market in the listed stock, it would be the third market.",
+    "per_choice": {
+     "B": "The primary market is where an issuer sells new securities.",
+     "C": "The third market is broker-dealers trading listed stock off the exchange.",
+     "D": "This is the trading of listed stock on an exchange."
+    },
+    "refs": [
+     {
+      "name": "FINRA, Corporate Securities outline (defines both markets)",
+      "url": "https://www.finra.org/sites/default/files/Series%2062%20Update%2012-24-15.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-fed-buys",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.capital_markets",
+   "subtype": "economics",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The Federal Reserve buys a large amount of Treasury securities in the open market. All else equal, what is the most likely result?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Bank reserves rise and short-term rates fall"
+    },
+    {
+     "id": "B",
+     "text": "Bank reserves fall and short-term rates fall"
+    },
+    {
+     "id": "C",
+     "text": "Bank reserves rise and short-term rates rise"
+    },
+    {
+     "id": "D",
+     "text": "Bank reserves fall and short-term rates rise"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "When the Fed buys, it pays out money, so reserves grow.",
+    "trap": "Thinking of the securities leaving the banks and forgetting the cash that comes in.",
+    "full": "The Fed pays for the securities by crediting banks' reserves. With more reserves to lend, the price of overnight money tends to fall. That is the textbook link the exam asks about. When reserves are already plentiful, as in recent years, the Fed steers short-term rates mainly through the rates it pays.",
+    "per_choice": {
+     "B": "The Fed pays for what it buys, which adds reserves to banks.",
+     "C": "More reserves make overnight money easier to get, which pushes rates down.",
+     "D": "This is what follows when the Fed sells securities."
+    },
+    "refs": [
+     {
+      "name": "Federal Reserve, Open market operations",
+      "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-weak-dollar",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.capital_markets",
+   "subtype": "economics",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The U.S. dollar falls sharply against the euro. Which group is most likely to benefit?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "U.S. tourists on a trip through Europe"
+    },
+    {
+     "id": "B",
+     "text": "European manufacturers that sell to U.S. buyers"
+    },
+    {
+     "id": "C",
+     "text": "U.S. retailers that import goods from Europe"
+    },
+    {
+     "id": "D",
+     "text": "U.S. manufacturers that sell to buyers in Europe"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "A weaker dollar makes U.S. goods cheaper for people who hold euros.",
+    "trap": "Reading a weak dollar as bad for every U.S. business.",
+    "full": "Buyers who pay in euros need fewer of them to buy goods priced in dollars. That helps U.S. exporters and hurts anyone who buys in euros with dollars.",
+    "per_choice": {
+     "A": "Each dollar buys fewer euros, so the trip costs more.",
+     "B": "Their goods look more expensive in dollars, so they tend to sell less.",
+     "C": "Their goods now cost more dollars."
+    },
+    "refs": [
+     {
+      "name": "Federal Reserve Bank of St. Louis, Is a strong dollar better than a weak dollar?",
+      "url": "https://www.stlouisfed.org/publications/page-one-economics/2015/03/01/is-a-strong-dollar-better-than-a-weak-dollar",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-firm-commitment",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.capital_markets",
+   "subtype": "offerings",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An underwriting syndicate buys an entire new issue from the company under a firm commitment, then manages to resell only 80% of it to the public. Who is left with the risk of the other 20%?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "The syndicate, which now owns the unsold shares"
+    },
+    {
+     "id": "B",
+     "text": "The issuer, which must take back the unsold shares"
+    },
+    {
+     "id": "C",
+     "text": "The investors, whose purchases are cancelled"
+    },
+    {
+     "id": "D",
+     "text": "The selling group, which agreed to sell the shares"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "In a firm commitment the underwriters buy the issue, so they bear the loss.",
+    "trap": "Mixing up firm commitment with best efforts.",
+    "full": "The issuer has already sold everything to the syndicate and has its money. Whatever the public does not buy belongs to the syndicate. In a best efforts deal the underwriter acts as an agent and unsold shares stay with the issuer.",
+    "per_choice": {
+     "B": "That is close to a best efforts deal, where unsold shares stay with the issuer.",
+     "C": "That would describe an all-or-none deal that failed.",
+     "D": "Selling group firms help sell the issue but do not commit their own money to it."
+    },
+    "refs": [
+     {
+      "name": "FINRA Regulatory Notice 16-08, footnote 2",
+      "url": "https://www.finra.org/rules-guidance/notices/16-08",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-rule-144a",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.capital_markets",
+   "subtype": "offerings",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Under SEC Rule 144A, unregistered securities can be resold right away to a qualified institutional buyer. For most institutions, what is the minimum amount of securities of unaffiliated issuers that they must own and invest?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$1 million"
+    },
+    {
+     "id": "B",
+     "text": "\\$10 million"
+    },
+    {
+     "id": "C",
+     "text": "\\$100 million"
+    },
+    {
+     "id": "D",
+     "text": "\\$500 million"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Most qualified institutional buyers need \\$100 million; registered dealers need \\$10 million.",
+    "trap": "Mixing up a qualified institutional buyer with an accredited investor.",
+    "full": "Rule 144A lets holders resell unregistered securities to large institutions. The general test is at least \\$100 million of unaffiliated issuers' securities that the institution owns and invests. A registered dealer generally needs \\$10 million.",
+    "per_choice": {
+     "A": "This is close to the net worth test for an accredited person, a different standard.",
+     "B": "This is the lower figure for registered dealers.",
+     "D": "The rule sets a lower amount."
+    },
+    "refs": [
+     {
+      "name": "17 CFR 230.144A, Private resales to institutions",
+      "url": "https://www.ecfr.gov/current/title-17/section-230.144A",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-indication-of-interest",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.capital_markets",
+   "subtype": "offerings",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Before an IPO's registration statement is effective, a client gives a representative an indication of interest in 500 shares. The statement becomes effective, and the client changes their mind. What does the client owe?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Nothing"
+    },
+    {
+     "id": "B",
+     "text": "The underwriting spread on 500 shares"
+    },
+    {
+     "id": "C",
+     "text": "The offering price of 500 shares"
+    },
+    {
+     "id": "D",
+     "text": "A cancellation fee set by the SEC"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "An indication of interest is not an order and binds neither side.",
+    "trap": "Treating an indication of interest as an order.",
+    "full": "Section 5 of the Securities Act bars sales until the registration statement is effective. An indication of interest only helps the underwriters judge demand. The client must confirm a purchase after the effective date.",
+    "per_choice": {
+     "B": "The spread is paid by the issuer out of the offering, not by someone who does not buy.",
+     "C": "No sale could be made before the effective date, so there is no order to pay for.",
+     "D": "There is no such fee."
+    },
+    "refs": [
+     {
+      "name": "15 U.S.C. 77e, Section 5 of the Securities Act",
+      "url": "https://www.law.cornell.edu/uscode/text/15/77e",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-premium-yields",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "debt",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A noncallable bond with a 5% coupon trades at 108. Which list puts its yields in order from lowest to highest?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Current yield, yield to maturity, coupon rate"
+    },
+    {
+     "id": "B",
+     "text": "Yield to maturity, coupon rate, current yield"
+    },
+    {
+     "id": "C",
+     "text": "Coupon rate, current yield, yield to maturity"
+    },
+    {
+     "id": "D",
+     "text": "Yield to maturity, current yield, coupon rate"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Above par, every yield is below the coupon, and yield to maturity is the lowest.",
+    "trap": "Using the order for a discount bond.",
+    "full": "Current yield is 5 / 108, about 4.63%. Yield to maturity also counts the 8 points lost when the bond pays back par, so it is lower still. The coupon rate stays at 5%.",
+    "per_choice": {
+     "A": "Current yield ignores the premium lost by maturity, so it is higher than yield to maturity here.",
+     "B": "At a price above par, current yield is below the coupon rate.",
+     "C": "This is the order for a bond trading at a discount."
+    },
+    "refs": [
+     {
+      "name": "FINRA, Bonds",
+      "url": "https://www.finra.org/investors/investing/investment-products/bonds",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-liquidation-order",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "equity",
+   "skills": [],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A corporation is liquidated. Who is paid last?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Common stockholders"
+    },
+    {
+     "id": "B",
+     "text": "Preferred stockholders"
+    },
+    {
+     "id": "C",
+     "text": "General creditors"
+    },
+    {
+     "id": "D",
+     "text": "Holders of subordinated debentures"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Lenders first, then preferred stock, then common stock.",
+    "trap": "Reading the word subordinated as last of all.",
+    "full": "Every kind of debt, even subordinated debt, is paid before stock. Preferred stock is paid before common. Common stockholders get what is left, if anything.",
+    "per_choice": {
+     "B": "They come after lenders but before common stock.",
+     "C": "They are paid before any stockholder.",
+     "D": "They rank below other lenders but ahead of all stockholders."
+    },
+    "refs": [
+     {
+      "name": "FINRA, Bonds",
+      "url": "https://www.finra.org/investors/investing/investment-products/bonds",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-cumulative-preferred",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "equity",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company has 6% cumulative preferred stock with a \\$100 par value. It paid half of the preferred dividend two years ago and none last year. This year it wants to pay a dividend on its common stock. How much must it first pay on each preferred share?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$6.00"
+    },
+    {
+     "id": "B",
+     "text": "\\$9.00"
+    },
+    {
+     "id": "C",
+     "text": "\\$15.00"
+    },
+    {
+     "id": "D",
+     "text": "\\$18.00"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Add every missed amount to this year's dividend.",
+    "trap": "Forgetting either the current year or the part that was already paid.",
+    "full": "The yearly dividend is 6% of \\$100, or \\$6. The company owes \\$3 from two years ago, \\$6 from last year and \\$6 for this year: \\$15.",
+    "per_choice": {
+     "A": "This is only this year's dividend. Missed amounts must be made up too.",
+     "B": "This covers what was missed but leaves out this year's dividend.",
+     "D": "Half of the first year's dividend was paid, so only \\$3.00 is owed for it."
+    },
+    "refs": [
+     {
+      "read": "2026-12-26",
+      "name": "Duke Energy, prospectus supplement for cumulative preferred stock (SEC filing)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326160/000104746919001620/a2238219z424b5.htm"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-tips-payment",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "debt",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An investor holds a \\$10,000 TIPS with a 2% interest rate. Inflation has raised its principal by 3%. How much is the next semiannual interest payment?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$100.00"
+    },
+    {
+     "id": "B",
+     "text": "\\$103.00"
+    },
+    {
+     "id": "C",
+     "text": "\\$206.00"
+    },
+    {
+     "id": "D",
+     "text": "\\$250.00"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Adjust the principal first, then take half of a year's interest.",
+    "trap": "Adding inflation to the rate instead of the principal.",
+    "full": "Principal becomes \\$10,300. A year's interest at 2% is \\$206, so one payment is \\$103.",
+    "per_choice": {
+     "A": "This uses the original principal. Interest is paid on the adjusted amount.",
+     "C": "This is a full year of interest.",
+     "D": "This adds the 3% to the interest rate. Inflation changes the principal, not the rate."
+    },
+    "refs": [
+     {
+      "name": "TreasuryDirect, TIPS",
+      "url": "https://www.treasurydirect.gov/marketable-securities/tips/",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-go-or-revenue",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "debt",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An analyst is judging a city's general obligation bond. Which fact matters most for this type of bond?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "The toll income expected from a new city bridge"
+    },
+    {
+     "id": "B",
+     "text": "The lease payments owed by the airport's airlines"
+    },
+    {
+     "id": "C",
+     "text": "The coverage ratio of the city's water system"
+    },
+    {
+     "id": "D",
+     "text": "The tax base and how well the city collects taxes"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "General obligation bonds rest on taxing power.",
+    "trap": "Applying revenue bond tests to a general obligation bond.",
+    "full": "A general obligation bond is backed by the issuer's full faith and credit, usually its power to tax. A revenue bond depends on a named source of income, such as the tolls or fees of a project or system.",
+    "per_choice": {
+     "A": "Project income backs a revenue bond.",
+     "B": "Lease income backs a revenue bond.",
+     "C": "Coverage from a system's income is a test for revenue bonds."
+    },
+    "refs": [
+     {
+      "name": "FINRA, Bonds",
+      "url": "https://www.finra.org/investors/investing/investment-products/bonds",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-long-put",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "options",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An investor who owns no other position buys 1 XYZ June 45 put at 3. What are the breakeven price at expiration and the greatest possible loss?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Breakeven 42, greatest loss \\$4,200"
+    },
+    {
+     "id": "B",
+     "text": "Breakeven 48, greatest loss unlimited"
+    },
+    {
+     "id": "C",
+     "text": "Breakeven 42, greatest loss \\$300"
+    },
+    {
+     "id": "D",
+     "text": "Breakeven 48, greatest loss \\$300"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "For a long put, subtract the premium from the strike.",
+    "trap": "Adding the premium, which is right for calls only.",
+    "full": "The put gains value as the stock falls. The investor recovers the \\$3 premium when the stock is at 45 - 3 = 42. If the put expires worthless, the loss is the \\$300 premium.",
+    "per_choice": {
+     "A": "\\$4,200 is the greatest gain, reached if the stock goes to zero.",
+     "B": "A buyer of an option can lose no more than the premium.",
+     "D": "48 is the breakeven for a 45 call bought at 3."
+    },
+    "refs": [
+     {
+      "name": "FINRA, Options",
+      "url": "https://www.finra.org/investors/investing/investment-products/options",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-covered-call-goal",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "options",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer owns 100 shares of a stock, expects its price to stay flat for a few months and would like some income from it. Which option position fits best?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Buy one straddle"
+    },
+    {
+     "id": "B",
+     "text": "Sell one call"
+    },
+    {
+     "id": "C",
+     "text": "Buy one call"
+    },
+    {
+     "id": "D",
+     "text": "Buy one put"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Selling an option brings in a premium, and the shares cover the call.",
+    "trap": "Choosing the hedge when the goal is income.",
+    "full": "The customer collects the premium for selling a call. Because the customer owns the shares, the call is covered. The price is that gains above the strike are given up.",
+    "per_choice": {
+     "A": "This costs two premiums and needs a large move.",
+     "C": "This costs a premium and gains only if the stock rises past the strike by more than that premium.",
+     "D": "This protects against a fall but costs money, so it adds no income."
+    },
+    "refs": [
+     {
+      "name": "FINRA, Options",
+      "url": "https://www.finra.org/investors/investing/investment-products/options",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-index-settlement",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "options",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A holder of a cash-settled S&P 500 index call exercises it with the index 20 points above the strike. The multiplier is \\$100. What does the holder receive?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$2,000 in cash"
+    },
+    {
+     "id": "B",
+     "text": "\\$2,000 of an S&P 500 fund"
+    },
+    {
+     "id": "C",
+     "text": "One share of each stock in the index"
+    },
+    {
+     "id": "D",
+     "text": "The strike price times \\$100 in cash"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Points in the money times the multiplier, paid in cash.",
+    "trap": "Expecting shares, as with an option on a stock.",
+    "full": "Index options settle in cash because there is no single share to deliver. The amount is 20 points x \\$100 = \\$2,000, before the premium that was paid.",
+    "per_choice": {
+     "B": "Nothing is delivered. An index option settles in cash.",
+     "C": "No shares change hands with an index option.",
+     "D": "The holder receives only the amount by which the option is in the money."
+    },
+    "refs": [
+     {
+      "name": "Cboe Exchange rule book (index options)",
+      "url": "https://cdn.cboe.com/resources/regulation/rule_book/C1_Exchange_Rule_Book.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-offering-price",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "packaged",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A mutual fund has a net asset value of \\$19.00 per share and a front-end sales charge of 5%. What is its public offering price?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$18.05"
+    },
+    {
+     "id": "B",
+     "text": "\\$19.00"
+    },
+    {
+     "id": "C",
+     "text": "\\$19.95"
+    },
+    {
+     "id": "D",
+     "text": "\\$20.00"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Divide the net asset value by 1 minus the sales charge.",
+    "trap": "Taking the percent of the net asset value and not of the offering price.",
+    "full": "\\$19.00 / (1 - 0.05) = \\$20.00. Check: 5% of \\$20.00 is \\$1.00, which leaves \\$19.00 for the fund.",
+    "per_choice": {
+     "A": "This takes the charge off the net asset value.",
+     "B": "This is what an investor gets when selling, not the price to buy.",
+     "C": "This adds 5% of the net asset value. The charge is a percent of the offering price."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 2341, Investment company securities",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2341",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-breakpoint-sale",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "packaged",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A fund cuts its sales charge for purchases of \\$50,000 or more. A customer plans to invest \\$49,000. The representative says nothing about the lower charge and enters the order. What is this called?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "A letter of intent, which is permitted"
+    },
+    {
+     "id": "B",
+     "text": "Selling dividends, which is permitted"
+    },
+    {
+     "id": "C",
+     "text": "A breakpoint sale, which is prohibited"
+    },
+    {
+     "id": "D",
+     "text": "Late trading, which is prohibited"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Selling just under a discount level to keep the higher sales charge is a violation.",
+    "trap": "Assuming that following the customer's stated amount settles the matter.",
+    "full": "FINRA Rule 2342 bars selling fund shares in amounts just below the point where the sales charge falls in order to earn the higher charge. The representative should tell the customer about the \\$50,000 level.",
+    "per_choice": {
+     "A": "A letter of intent is the customer's written plan to reach a breakpoint. None was offered here.",
+     "B": "Selling dividends means presenting a coming dividend as a reason to buy now, and it is also improper.",
+     "D": "Late trading is taking an order after the fund's price is set and still giving it that price."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 2342, Breakpoint sales",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2342",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-uit-features",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "packaged",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How does a unit investment trust differ from a mutual fund?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "The trust has no board of directors"
+    },
+    {
+     "id": "B",
+     "text": "The trust has no redeemable units"
+    },
+    {
+     "id": "C",
+     "text": "The trust has an adviser who trades daily"
+    },
+    {
+     "id": "D",
+     "text": "The trust is exempt from the 1940 Act"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "A unit investment trust has no board and no active manager.",
+    "trap": "Thinking that a fixed portfolio means that units cannot be redeemed.",
+    "full": "The Investment Company Act says a unit investment trust is set up under a trust indenture or a similar agreement, has no board of directors and issues only redeemable securities in a specified group of securities.",
+    "per_choice": {
+     "B": "Its units are redeemable, as mutual fund shares are.",
+     "C": "A trust holds a fixed portfolio. Active trading describes a managed fund.",
+     "D": "It is one of the kinds of investment company that Act defines."
+    },
+    "refs": [
+     {
+      "name": "15 U.S.C. 80a-4, Classification of investment companies",
+      "url": "https://www.law.cornell.edu/uscode/text/15/80a-4",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-variable-annuity-risk",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "packaged",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In a variable annuity, who bears the investment risk of the money in the separate account?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "The state guaranty fund"
+    },
+    {
+     "id": "B",
+     "text": "The contract owner"
+    },
+    {
+     "id": "C",
+     "text": "The broker-dealer"
+    },
+    {
+     "id": "D",
+     "text": "The insurance company"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Variable means that the owner's value moves with the investments.",
+    "trap": "Assuming that insurance always means a guarantee.",
+    "full": "The owner picks from investment choices, and the value goes up and down with them. The insurer carries investment risk only where it makes a guarantee, such as a fixed rate or a minimum benefit.",
+    "per_choice": {
+     "A": "Such funds deal with failed insurers, not market losses.",
+     "C": "A firm that sells the contract does not take on its market risk.",
+     "D": "It bears the risk in a fixed annuity, where it guarantees a rate."
+    },
+    "refs": [
+     {
+      "name": "FINRA, Annuities",
+      "url": "https://www.finra.org/investors/investing/investment-products/annuities",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-limited-partner",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "dpp",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A limited partner in a real estate program wants to keep limited liability. Which action puts that most at risk?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Suing the general partner for misconduct"
+    },
+    {
+     "id": "B",
+     "text": "Running the program's daily business"
+    },
+    {
+     "id": "C",
+     "text": "Putting money into a competing program"
+    },
+    {
+     "id": "D",
+     "text": "Reading the program's books and records"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Limited partners stay passive; managers take on liability.",
+    "trap": "Thinking that any involvement at all is barred.",
+    "full": "A limited partner risks only the money put in, in return for leaving management to the general partner. Under the traditional rule, which the exam follows, taking part in daily control can cost that protection. Some states have since dropped it.",
+    "per_choice": {
+     "A": "A limited partner may bring a claim without becoming a manager.",
+     "C": "Limited partners may invest in competitors; the limit is on the general partner.",
+     "D": "Limited partners have the right to look at the books."
+    },
+    "refs": [
+     {
+      "name": "Delaware Limited Partnership Act, section 17-303",
+      "url": "https://delcode.delaware.gov/title6/c017/sc03/index.html",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-etn-credit",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "etps",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An investor compares an exchange-traded note with an exchange-traded fund that follows the same index. Which risk belongs to the note but not to the fund?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "The index could fall in value"
+    },
+    {
+     "id": "B",
+     "text": "The dollar could lose buying power"
+    },
+    {
+     "id": "C",
+     "text": "The issuing bank could fail to pay its debts"
+    },
+    {
+     "id": "D",
+     "text": "The market price could change during the day"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "A note is the bank's unsecured debt; a fund owns assets.",
+    "trap": "Judging the two only by the index they follow.",
+    "full": "An exchange-traded note holds no underlying assets. It is a promise by a financial institution, so the investor takes that institution's credit risk. A fund holds a portfolio.",
+    "per_choice": {
+     "A": "Both products lose value when the index falls.",
+     "B": "Inflation affects both.",
+     "D": "Both trade on an exchange with changing prices."
+    },
+    "refs": [
+     {
+      "name": "FINRA, Exchange-traded funds and products",
+      "url": "https://www.finra.org/investors/investing/investment-products/exchange-traded-funds-and-products",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-hedge-fund-features",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "hedge_funds",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Which feature is typical of a hedge fund and not of a mutual fund?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "A low minimum open to any retail investor"
+    },
+    {
+     "id": "B",
+     "text": "Daily pricing with redemption on any business day"
+    },
+    {
+     "id": "C",
+     "text": "A ban on borrowing to increase returns"
+    },
+    {
+     "id": "D",
+     "text": "Limits on when investors can withdraw money"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Hedge funds are private and hard to get out of.",
+    "trap": "Assuming that every pooled fund can be sold back daily.",
+    "full": "Hedge funds are usually private partnerships for wealthy or institutional investors. They often have lock-up periods, so the money is illiquid.",
+    "per_choice": {
+     "A": "Hedge funds usually need high minimums and wealthy investors.",
+     "B": "That is a mutual fund.",
+     "C": "Hedge funds often borrow, and more freely than mutual funds."
+    },
+    "refs": [
+     {
+      "name": "SEC Investor Bulletin, Hedge funds",
+      "url": "https://www.sec.gov/files/ib_hedgefunds.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-prepayment-risk",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "risks",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Mortgage rates fall by two percentage points. What is the main problem this creates for an investor in mortgage-backed securities?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Borrowers default more, so the principal is lost"
+    },
+    {
+     "id": "B",
+     "text": "Principal comes back late, while better rates go unused"
+    },
+    {
+     "id": "C",
+     "text": "Principal comes back early and must earn lower rates"
+    },
+    {
+     "id": "D",
+     "text": "Interest payments rise, so more income is taxed"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "When rates fall, homeowners refinance and pay off old loans early.",
+    "trap": "Mixing up prepayment risk and extension risk.",
+    "full": "Homeowners refinance when rates drop. The security pays back principal sooner than planned, and the investor can only reinvest it at the new, lower rates.",
+    "per_choice": {
+     "A": "Lower rates let borrowers refinance into smaller payments. Default is a separate risk.",
+     "B": "This is extension risk, which comes when rates rise.",
+     "D": "The interest on fixed-rate loans does not rise when rates fall."
+    },
+    "refs": [
+     {
+      "name": "FINRA, Bonds",
+      "url": "https://www.finra.org/investors/investing/investment-products/bonds",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-systematic-risk",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "risks",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An investor spreads a portfolio over 60 stocks in many industries. Which risk has the investor done the least to reduce?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "A price war among grocery chains"
+    },
+    {
+     "id": "B",
+     "text": "A broad fall in the stock market"
+    },
+    {
+     "id": "C",
+     "text": "A lawsuit against one drug maker"
+    },
+    {
+     "id": "D",
+     "text": "A strike at one airline"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Diversification lowers company and industry risk, not market risk.",
+    "trap": "Thinking that enough stocks remove every risk.",
+    "full": "Risk tied to one company or industry shrinks as holdings are spread out. Market risk, also called systematic risk, moves nearly all stocks together and stays.",
+    "per_choice": {
+     "A": "This hits one industry, and the portfolio spans many.",
+     "C": "This is company risk, which diversification reduces.",
+     "D": "This hits one company or industry."
+    },
+    "refs": [
+     {
+      "name": "Federal Reserve Bank of Atlanta, Financial Asset Pricing Theory",
+      "url": "https://fraser.stlouisfed.org/files/docs/publications/frbatlreview/pages/67199_1985-1989.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "FINRA, Risk",
+      "url": "https://www.finra.org/investors/investing/investing-basics/risk",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-treasury-bill-payment",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "debt",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An investor buys a 26-week Treasury bill with a \\$10,000 face value for \\$9,800 and holds it until it matures. How much does the Treasury pay the investor at maturity?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$9,800"
+    },
+    {
+     "id": "B",
+     "text": "\\$10,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$10,200"
+    },
+    {
+     "id": "D",
+     "text": "\\$10,400"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "A bill pays its face value, and the discount is the interest.",
+    "trap": "Looking for a separate interest payment.",
+    "full": "Treasury bills make no periodic interest payments. They pay face value at maturity. The \\$200 difference between \\$10,000 and \\$9,800 is the investor's interest.",
+    "per_choice": {
+     "A": "This is the price paid. The investor also earns the discount.",
+     "C": "The discount is already part of the face value. It is not added again.",
+     "D": "This adds the discount twice."
+    },
+    "refs": [
+     {
+      "name": "TreasuryDirect, Treasury bills",
+      "url": "https://www.treasurydirect.gov/marketable-securities/treasury-bills/",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-next-computed-nav",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "packaged",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A mutual fund works out its net asset value each business day at 4 p.m. ET. It was \\$20.10 on Monday, \\$20.40 on Tuesday and \\$20.05 on Wednesday. At 11 a.m. on Tuesday the fund's holdings were worth \\$20.25 a share. A customer's order to redeem shares reached the fund at that moment. With no redemption fee, what price does the customer get?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$20.05"
+    },
+    {
+     "id": "B",
+     "text": "\\$20.10"
+    },
+    {
+     "id": "C",
+     "text": "\\$20.25"
+    },
+    {
+     "id": "D",
+     "text": "\\$20.40"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Mutual fund orders get the next price worked out after the order arrives.",
+    "trap": "Expecting a live price, as with an exchange-traded fund.",
+    "full": "SEC Rule 22c-1 requires the price to be based on the net asset value next computed after the order is received. The order came in at 11 a.m. on Tuesday, so it gets the 4 p.m. Tuesday value.",
+    "per_choice": {
+     "A": "Tuesday's price was the first one set after the order arrived.",
+     "B": "This price was set before the order arrived.",
+     "C": "The fund does not price orders at the moment they arrive."
+    },
+    "refs": [
+     {
+      "name": "17 CFR 270.22c-1, Pricing of redeemable securities",
+      "url": "https://www.ecfr.gov/current/title-17/section-270.22c-1",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-529-nonqualified",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "municipal_funds",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A 529 savings plan holds \\$30,000: \\$18,000 of contributions and \\$12,000 of earnings. The owner withdraws \\$10,000 to buy a car. How much of the withdrawal is included in income for federal tax?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$0"
+    },
+    {
+     "id": "B",
+     "text": "\\$4,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$6,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$10,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Only the earnings part is taxed, in proportion.",
+    "trap": "Taxing the whole withdrawal, or treating contributions as coming out first.",
+    "full": "Earnings are \\$12,000 / \\$30,000 = 40% of the account, so 40% of the \\$10,000 is earnings: \\$4,000. A car is not a qualified education expense, so that part is income. It generally also faces a 10% additional tax.",
+    "per_choice": {
+     "A": "A car is not a qualified expense, so the earnings part is taxed.",
+     "C": "This is the part that comes from contributions.",
+     "D": "Contributions were made with taxed money and are not taxed again."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. 529, Qualified tuition programs",
+      "url": "https://www.law.cornell.edu/uscode/text/26/529",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "26 U.S.C. 72, Annuities (section 72(e)(9))",
+      "url": "https://www.law.cornell.edu/uscode/text/26/72",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-reit-distribution",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.products",
+   "subtype": "reits",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A REIT has taxable income of \\$50 million this year, none of it from capital gains or foreclosure property. To be taxed as a REIT, what is the least it generally must pay out in dividends for the year?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$37.5 million"
+    },
+    {
+     "id": "B",
+     "text": "\\$45.0 million"
+    },
+    {
+     "id": "C",
+     "text": "\\$47.5 million"
+    },
+    {
+     "id": "D",
+     "text": "\\$50.0 million"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The minimum payout is 90% of taxable income.",
+    "trap": "Mixing up the payout test with the 75% tests on assets and income.",
+    "full": "Section 857 requires a REIT to distribute at least 90% of its taxable income, not counting net capital gain. 90% of \\$50 million is \\$45 million.",
+    "per_choice": {
+     "A": "This is 75%, the share used in REIT asset and income tests.",
+     "C": "This is 95%, the figure that applied before 2001.",
+     "D": "Paying out everything can remove the regular corporate tax on this income, but it is not the minimum."
+    },
+    "refs": [
+     {
+      "name": "26 U.S.C. 857, Taxation of REITs",
+      "url": "https://www.law.cornell.edu/uscode/text/26/857",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-settle-holiday",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.trading",
+   "subtype": "settlement",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer buys 200 shares of a listed stock in a regular-way trade on Friday, January 15, 2027. Monday, January 18, is a market and bank holiday. When does the trade settle?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Friday, January 15"
+    },
+    {
+     "id": "B",
+     "text": "Monday, January 18"
+    },
+    {
+     "id": "C",
+     "text": "Tuesday, January 19"
+    },
+    {
+     "id": "D",
+     "text": "Wednesday, January 20"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Regular-way stock trades settle one business day after the trade.",
+    "trap": "Counting two days, or counting the holiday.",
+    "full": "SEC Rule 15c6-1 sets settlement at one business day after the trade date. Saturday, Sunday and the Monday holiday do not count, so it is Tuesday.",
+    "per_choice": {
+     "A": "Same-day settlement is a cash trade, not a regular-way trade.",
+     "B": "A holiday is not a business day.",
+     "D": "This counts two business days, the cycle that ended in May 2024."
+    },
+    "refs": [
+     {
+      "name": "17 CFR 240.15c6-1, Settlement cycle",
+      "url": "https://www.ecfr.gov/current/title-17/section-240.15c6-1",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-ex-date",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.trading",
+   "subtype": "returns",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company declares an ordinary cash dividend of about 1% of its share price. The record date is Thursday, March 11, a business day. What is the last day an investor can buy the stock regular way and still receive the dividend?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Tuesday, March 9"
+    },
+    {
+     "id": "B",
+     "text": "Wednesday, March 10"
+    },
+    {
+     "id": "C",
+     "text": "Thursday, March 11"
+    },
+    {
+     "id": "D",
+     "text": "Friday, March 12"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Under one-day settlement, the ex-dividend date is the record date itself.",
+    "trap": "Using the old rule that put the ex-dividend date one day before the record date.",
+    "full": "A Wednesday purchase settles on Thursday, so the buyer is on the books on the record date. FINRA Rule 11140 now makes the ex-dividend date the same day as the record date for dividends under 25% of the share price.",
+    "per_choice": {
+     "A": "This was the answer when trades took two business days to settle.",
+     "C": "This is the ex-dividend date. A purchase that day settles after the record date.",
+     "D": "This is after the record date."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 11140, Ex-dividend dates",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/11140",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-sell-stop",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.trading",
+   "subtype": "orders",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A stock trades at 52. A customer who owns it enters a sell stop order at 48. Bad news comes out overnight. The next trades are 50, then 47.25, then 46.90. What happens to the order?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "It is triggered at 47.25 and sells at the next available price"
+    },
+    {
+     "id": "B",
+     "text": "It is not triggered, because no trade took place at 48"
+    },
+    {
+     "id": "C",
+     "text": "It is triggered at 50 and sells at the next available price"
+    },
+    {
+     "id": "D",
+     "text": "It is triggered at 47.25 and sells at 48 or better"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "A sell stop becomes a market order at or below the stop price.",
+    "trap": "Reading the stop price as a promised selling price.",
+    "full": "The trade at 47.25 is the first at or below 48, so it turns the order into a market order. The customer gets the next available price, which may be well under 48.",
+    "per_choice": {
+     "B": "A trade at or below the stop price is enough.",
+     "C": "50 is still above the stop price of 48.",
+     "D": "That describes a stop-limit order, and it might not sell at all."
+    },
+    "refs": [
+     {
+      "name": "FINRA, Order types",
+      "url": "https://www.finra.org/investors/investing/investment-products/stocks/order-types",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-split-basis",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.trading",
+   "subtype": "corporate_actions",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An investor owns 200 shares with a cost basis of \\$60 a share. The company carries out a 3-for-2 stock split. What does the investor hold afterward?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "600 shares with a basis of \\$20 each"
+    },
+    {
+     "id": "B",
+     "text": "133 shares with a basis of \\$90 each"
+    },
+    {
+     "id": "C",
+     "text": "300 shares with a basis of \\$60 each"
+    },
+    {
+     "id": "D",
+     "text": "300 shares with a basis of \\$40 each"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Multiply the shares by 3/2 and divide the basis by 3/2.",
+    "trap": "Changing the share count and leaving the basis per share alone.",
+    "full": "200 x 3/2 = 300 shares. The total cost is still \\$12,000, so each share has a basis of \\$12,000 / 300 = \\$40.",
+    "per_choice": {
+     "A": "This is a 3-for-1 split.",
+     "B": "This treats it as a reverse split.",
+     "C": "The total cost has not changed, so the basis per share must fall."
+    },
+    "refs": [
+     {
+      "name": "FINRA, Stock splits",
+      "url": "https://www.finra.org/investors/investing/investment-products/stocks/stock-splits",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-ctr",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.trading",
+   "subtype": "aml",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer brings a brokerage firm \\$11,500 in currency to deposit in an account. Nothing about it seems suspicious. What must the firm do?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "File a currency transaction report"
+    },
+    {
+     "id": "B",
+     "text": "File nothing, since nothing is suspicious"
+    },
+    {
+     "id": "C",
+     "text": "File a suspicious activity report"
+    },
+    {
+     "id": "D",
+     "text": "File both kinds of report"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "More than \\$10,000 in currency triggers a report by itself.",
+    "trap": "Tying every anti-money laundering report to suspicion.",
+    "full": "A financial institution must report each transaction in currency of more than \\$10,000. It is routine. A suspicious activity report is separate and depends on what the firm knows or suspects.",
+    "per_choice": {
+     "B": "The currency report depends on the amount, not on suspicion.",
+     "C": "That report depends on suspicion, and there is none here.",
+     "D": "Only the currency report is called for by these facts."
+    },
+    "refs": [
+     {
+      "name": "31 CFR 1010.311, Reports of transactions in currency",
+      "url": "https://www.ecfr.gov/current/title-31/section-1010.311",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-sar-secrecy",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.trading",
+   "subtype": "aml",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A firm has filed a suspicious activity report about a customer. The customer asks the representative whether any reports have been made about the account. What should the representative do?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Say that no report has been filed"
+    },
+    {
+     "id": "B",
+     "text": "Decline to say whether a report exists"
+    },
+    {
+     "id": "C",
+     "text": "Confirm it, but only if asked in writing"
+    },
+    {
+     "id": "D",
+     "text": "Confirm it, since the account belongs to the customer"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Anything that would reveal a suspicious activity report is confidential.",
+    "trap": "Putting openness with customers ahead of the secrecy rule.",
+    "full": "No broker-dealer, officer or employee may disclose a suspicious activity report, or anything that would reveal that one exists, except to FinCEN, law enforcement and others the rule names.",
+    "per_choice": {
+     "A": "This is false. The rule calls for silence, not a lie.",
+     "C": "The form of the request makes no difference.",
+     "D": "The subject of a report may not be told of it."
+    },
+    "refs": [
+     {
+      "name": "31 CFR 1023.320, Reports by brokers or dealers of suspicious transactions",
+      "url": "https://www.ecfr.gov/current/title-31/section-1023.320",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-structuring",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.trading",
+   "subtype": "aml",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Over four days a customer deposits \\$9,500 in currency each day, and remarks that this 'keeps the paperwork away.' What is the customer doing?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Integration"
+    },
+    {
+     "id": "B",
+     "text": "Freeriding"
+    },
+    {
+     "id": "C",
+     "text": "Structuring"
+    },
+    {
+     "id": "D",
+     "text": "Layering"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Splitting cash to stay under the reporting level is structuring.",
+    "trap": "Naming a later stage of money laundering.",
+    "full": "Breaking up currency transactions to avoid a report is illegal in itself, even when the money is clean. A broker-dealer must also file a suspicious activity report when it suspects this and \\$5,000 or more is involved, as here.",
+    "per_choice": {
+     "A": "Integration is bringing cleaned money back as if it were lawful.",
+     "B": "Freeriding is buying stock and paying for it with the money from selling it.",
+     "D": "Layering is moving money through many transactions to hide where it came from."
+    },
+    "refs": [
+     {
+      "name": "31 CFR 1010.314, Structured transactions",
+      "url": "https://www.ecfr.gov/current/title-31/section-1010.314",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-hold-mail",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.trading",
+   "subtype": "records",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer asks a firm in writing to hold all account mail for five months. When may the firm agree?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "If the customer has a large enough balance"
+    },
+    {
+     "id": "B",
+     "text": "If the customer says that it is more convenient"
+    },
+    {
+     "id": "C",
+     "text": "Never, because the limit is three months"
+    },
+    {
+     "id": "D",
+     "text": "If the customer gives a reason such as safety"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Past three months in a row, the firm needs an acceptable reason.",
+    "trap": "Treating three months as an absolute limit.",
+    "full": "Rule 3150 allows a hold on written instructions that state the period. If it runs past three consecutive months, the instructions must give an acceptable reason, such as safety or security.",
+    "per_choice": {
+     "A": "The size of the account is not a factor.",
+     "B": "The rule says that convenience is not an acceptable reason past three months.",
+     "C": "Three months is where a reason becomes necessary, not a ban."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 3150, Holding of customer mail",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3150",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-time-price",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.trading",
+   "subtype": "account_types",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A customer with an ordinary account calls and says, 'Buy 500 shares of ABC today, whenever you think the price is right.' No written authority is on file. The representative may",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "choose another stock, because the customer left it to the representative"
+    },
+    {
+     "id": "B",
+     "text": "not place the order, because any discretion needs written authority"
+    },
+    {
+     "id": "C",
+     "text": "place the order that day, because only time and price were left open"
+    },
+    {
+     "id": "D",
+     "text": "place the order at any time that week, because the shares were named"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Security, amount and side fixed by the customer: only time and price are left.",
+    "trap": "Treating every choice by the representative as full discretion.",
+    "full": "Rule 3260 needs prior written authority for discretionary trading. It excepts discretion over only the time or price of an order for a definite amount of a stated security, good until the end of that business day.",
+    "per_choice": {
+     "A": "Choosing the security needs written authority and an accepted discretionary account.",
+     "B": "Discretion over time and price alone is an exception.",
+     "D": "Without signed written instructions, this authority ends with that business day."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 3260, Discretionary accounts",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3260",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-front-running",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.trading",
+   "subtype": "manipulation",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A trader learns that the firm is about to execute a large block order for a client that will probably move the stock. The trader first buys the stock for the firm's own account. This is",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "front running"
+    },
+    {
+     "id": "B",
+     "text": "backing away"
+    },
+    {
+     "id": "C",
+     "text": "interpositioning"
+    },
+    {
+     "id": "D",
+     "text": "marking the close"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Trading ahead of a block you know about is front running.",
+    "trap": "Choosing another named abuse because it also involves a customer order.",
+    "full": "Rule 5270 bars trading a security while holding nonpublic, market-moving knowledge of an imminent block transaction in it.",
+    "per_choice": {
+     "B": "This is a dealer failing to honor its own firm quote.",
+     "C": "This is putting an unneeded third party between a customer and the best market.",
+     "D": "This is trading near the close to affect the closing price."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 5270, Front running of block transactions",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5270",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-insider-tippee",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.trading",
+   "subtype": "insider",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A company's lawyer tells a friend, as a favor, about a merger that has not been announced. The friend knows where the news came from and buys the stock. The lawyer does not trade. Who may have broken insider trading law?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Only the friend"
+    },
+    {
+     "id": "B",
+     "text": "Only the lawyer"
+    },
+    {
+     "id": "C",
+     "text": "Both the lawyer and the friend"
+    },
+    {
+     "id": "D",
+     "text": "Neither, as neither works for the company"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The person who tips and the person who trades can both be liable.",
+    "trap": "Thinking that only employees, or only those who trade, are at risk.",
+    "full": "The lawyer had a duty to keep the news secret and gave it away as a benefit to a friend. The friend knew that it came from the company's own lawyer, so probably knew it was improperly passed on, and traded anyway. Both can face civil and criminal penalties.",
+    "per_choice": {
+     "A": "The person who gives the tip can be liable without trading.",
+     "B": "A person who trades on a tip known to be improper can be liable as well.",
+     "D": "Outside advisers and the people they tip can be covered."
+    },
+    "refs": [
+     {
+      "name": "17 CFR 240.10b5-1, Trading on the basis of material nonpublic information",
+      "url": "https://www.ecfr.gov/current/title-17/section-240.10b5-1",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "15 U.S.C. 78u-1, Civil penalties for insider trading",
+      "url": "https://www.law.cornell.edu/uscode/text/15/78u-1",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-telemarketing-hours",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.trading",
+   "subtype": "communications",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A representative in New York wants to cold call the home of a person in California who has no relationship with the firm. In New York time, what is the earliest the call may be made?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "8 a.m."
+    },
+    {
+     "id": "B",
+     "text": "9 a.m."
+    },
+    {
+     "id": "C",
+     "text": "11 a.m."
+    },
+    {
+     "id": "D",
+     "text": "Noon"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The 8 a.m. to 9 p.m. window runs on the called person's clock.",
+    "trap": "Using the caller's own time zone.",
+    "full": "FINRA Rule 3230 bars calls to a home before 8 a.m. or after 9 p.m. local time at the called party's location. 8 a.m. in California is 11 a.m. in New York.",
+    "per_choice": {
+     "A": "This is 5 a.m. for the person being called.",
+     "B": "This is 6 a.m. in California.",
+     "D": "This is allowed, but it is an hour later than the earliest time."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 3230, Telemarketing",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3230",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-retail-communication",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.trading",
+   "subtype": "communications",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A representative emails the same market letter to 40 individual investors over two weeks. How does FINRA classify it?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "As a retail communication"
+    },
+    {
+     "id": "B",
+     "text": "As an institutional communication"
+    },
+    {
+     "id": "C",
+     "text": "As an internal communication"
+    },
+    {
+     "id": "D",
+     "text": "As correspondence"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "More than 25 retail investors within 30 days makes it a retail communication.",
+    "trap": "Calling any email correspondence.",
+    "full": "Rule 2210 sorts written communications by audience. One sent to more than 25 retail investors within any 30-calendar-day period is a retail communication, which generally needs a principal's approval first.",
+    "per_choice": {
+     "B": "That goes only to institutional investors.",
+     "C": "It went outside the firm to the public.",
+     "D": "Correspondence reaches 25 or fewer retail investors in 30 days."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 2210, Communications with the public",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2210",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-temporary-hold",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.trading",
+   "subtype": "other_prohibited",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A firm reasonably believes that a relative is tricking a 78-year-old customer into wiring money out, and it places a temporary hold under FINRA Rule 2165. If the hold is not extended, when must it end?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "After 2 business days"
+    },
+    {
+     "id": "B",
+     "text": "After 10 business days"
+    },
+    {
+     "id": "C",
+     "text": "After 15 business days"
+    },
+    {
+     "id": "D",
+     "text": "After 30 business days"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "15 business days first, then extensions of 10 and 30.",
+    "trap": "Mixing up the first hold and its extensions.",
+    "full": "Rule 2165 covers customers 65 or older, and some younger adults with an impairment. The first hold lasts up to 15 business days. It can be extended by 10 more if the firm's review supports it, and by 30 more if the review still supports it and the firm has reported to a state regulator, agency or court.",
+    "per_choice": {
+     "A": "This is the time to notify the account's authorized parties and trusted contact.",
+     "B": "This is the length of the first extension.",
+     "D": "This is the length of a later extension, once a state authority has been told."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 2165, Financial exploitation of specified adults",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2165",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-u4-update",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.framework",
+   "subtype": "employee_conduct",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A registered representative is sued by a customer over sales practices, which must be disclosed on Form U4. In general, how long does the firm have to file the update after learning of it?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "45 days"
+    },
+    {
+     "id": "B",
+     "text": "10 days"
+    },
+    {
+     "id": "C",
+     "text": "Until the next yearly renewal"
+    },
+    {
+     "id": "D",
+     "text": "30 days"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Thirty days in general, ten for a statutory disqualification.",
+    "trap": "Applying the ten-day limit to every event.",
+    "full": "FINRA's By-Laws, Article V, Section 2(c), require an amendment within 30 days after learning of the facts. When the event is a statutory disqualification, the limit is ten days after it occurs.",
+    "per_choice": {
+     "A": "FINRA's by-laws set a shorter limit.",
+     "B": "This shorter limit is for events that cause a statutory disqualification.",
+     "C": "Updates cannot wait for renewal."
+    },
+    "refs": [
+     {
+      "name": "FINRA By-Laws, Article V, Section 2",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/corporate-organization/application-registration",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-gift-limit",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.framework",
+   "subtype": "reportable",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Under FINRA's rule on gifts, as amended in 2026, how much may a representative give each year to an employee of another firm in connection with that firm's business?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$100"
+    },
+    {
+     "id": "B",
+     "text": "\\$250"
+    },
+    {
+     "id": "C",
+     "text": "\\$300"
+    },
+    {
+     "id": "D",
+     "text": "\\$500"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The limit is now \\$300 per person per year.",
+    "trap": "Using the old \\$100 limit, which many study guides still print.",
+    "full": "Rule 3220 limits gifts to \\$300 per individual per year, effective March 30, 2026. It was \\$100 before. Ordinary business entertainment that the host attends is treated separately.",
+    "per_choice": {
+     "A": "This was the limit before March 30, 2026.",
+     "B": "This is the MSRB's figure for some political contributions.",
+     "D": "The rule sets a lower amount."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 3220, Influencing or rewarding employees of others",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3220",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-private-securities",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.framework",
+   "subtype": "reportable",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A representative wants to help a friend's startup sell shares to investors for a 3% fee. The sales will not go through the representative's firm. What must happen first?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "The firm must acknowledge notice, but need not approve"
+    },
+    {
+     "id": "B",
+     "text": "The firm must approve it in writing"
+    },
+    {
+     "id": "C",
+     "text": "Nothing, since the shares are not the firm's product"
+    },
+    {
+     "id": "D",
+     "text": "The firm must be told once the sales are complete"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Selling away for pay needs written notice and written approval first.",
+    "trap": "Mixing up the paid and unpaid cases.",
+    "full": "Rule 3280 requires written notice before taking part. If the person will be paid for selling, the firm must approve or refuse in writing. If it approves, it records and supervises the sales as its own.",
+    "per_choice": {
+     "A": "That is enough only when no selling compensation is paid.",
+     "C": "Sales away from the firm are just what the rule covers.",
+     "D": "Notice has to come before taking part."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 3280, Private securities transactions of an associated person",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3280",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-regulatory-element",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.framework",
+   "subtype": "registration",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "How often must a registered representative complete the Regulatory Element of continuing education?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Only once, within 120 days of registration"
+    },
+    {
+     "id": "B",
+     "text": "Every two years, by the month of registration"
+    },
+    {
+     "id": "C",
+     "text": "Every three years, after the second anniversary"
+    },
+    {
+     "id": "D",
+     "text": "Every year, by December 31"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The Regulatory Element is yearly, with a December 31 deadline.",
+    "trap": "Remembering the older three-year cycle.",
+    "full": "Rule 1240 requires the Regulatory Element for each registration a person holds, each year by December 31, starting the year after registration. The Firm Element is separate training that the firm plans itself.",
+    "per_choice": {
+     "A": "It continues for as long as the person is registered.",
+     "B": "The rule sets a yearly deadline.",
+     "C": "This was the old schedule, which ended with 2022."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 1240, Continuing education",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1240",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-muni-contribution",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.framework",
+   "subtype": "reportable",
+   "skills": [],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A municipal finance professional lives and votes in Cedar City. What is the most this person can give to a candidate for mayor there, per election, without triggering the ban on business with the city?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$0"
+    },
+    {
+     "id": "B",
+     "text": "\\$250"
+    },
+    {
+     "id": "C",
+     "text": "\\$300"
+    },
+    {
+     "id": "D",
+     "text": "\\$1,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Up to \\$250 per election, and only to officials the person can vote for.",
+    "trap": "Mixing up the contribution limit and the gift limit.",
+    "full": "MSRB Rule G-37 bars a dealer from municipal securities business with an issuer for two years after certain contributions. It leaves out contributions of up to \\$250 per election to officials the person is entitled to vote for.",
+    "per_choice": {
+     "A": "A person entitled to vote for the official may give a small amount.",
+     "C": "This is the yearly limit on gifts, a different rule.",
+     "D": "This is well above the MSRB's small-contribution exception."
+    },
+    "refs": [
+     {
+      "name": "MSRB Rule G-37 (rule book, October 1, 2026)",
+      "url": "https://www.msrb.org/sites/default/files/MSRB-Rule-Book-Current-Version.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-disqualification",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.framework",
+   "subtype": "registration",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An applicant for registration was convicted of a felony that had nothing to do with money six years ago. How does this affect the application?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "It has no effect, since it was not a financial crime"
+    },
+    {
+     "id": "B",
+     "text": "It is a permanent ban with no way to apply"
+    },
+    {
+     "id": "C",
+     "text": "It is a statutory disqualification"
+    },
+    {
+     "id": "D",
+     "text": "It has no effect, since more than five years have passed"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Any felony conviction within ten years is disqualifying.",
+    "trap": "Limiting the rule to financial crimes.",
+    "full": "Under Section 3(a)(39) of the Exchange Act, a conviction for any felony within ten years of the application is a statutory disqualification. A firm may apply to FINRA to employ the person anyway.",
+    "per_choice": {
+     "A": "Any felony counts, not only financial ones.",
+     "B": "The period is ten years, and a firm can ask FINRA for permission sooner.",
+     "D": "The period is ten years."
+    },
+    "refs": [
+     {
+      "name": "15 U.S.C. 78c, Definitions, paragraph (a)(39)",
+      "url": "https://www.law.cornell.edu/uscode/text/15/78c",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "FINRA, Eligibility requirements",
+      "url": "https://www.finra.org/rules-guidance/guidance/eligibility-requirements",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-outside-account",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.framework",
+   "subtype": "employee_conduct",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A registered representative wants to open a brokerage account at a different broker-dealer. What does FINRA require?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "A yearly report to FINRA that lists every trade in it"
+    },
+    {
+     "id": "B",
+     "text": "Written consent from the employer before opening it"
+    },
+    {
+     "id": "C",
+     "text": "Nothing, provided that no new issues are bought in it"
+    },
+    {
+     "id": "D",
+     "text": "Written notice to the employer within 30 days after opening it"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "The employer must agree in writing before the account is opened.",
+    "trap": "Using the 30-day limit meant for accounts opened before joining the firm.",
+    "full": "Rule 3210 requires the employer's prior written consent, and the person must tell the other firm in writing about the job. For an account that was already open when the person joined, consent is due within 30 calendar days.",
+    "per_choice": {
+     "A": "No such report to FINRA is required.",
+     "C": "Skipping new issues is not one of the rule's exceptions.",
+     "D": "Thirty days is the time to get consent for an account that existed before the job began."
+    },
+    "refs": [
+     {
+      "name": "FINRA Rule 3210, Accounts at other broker-dealers and financial institutions",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3210",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "sie-unregistered-assistant",
+   "exam": "sie",
+   "section": "sie",
+   "type": "sie.framework",
+   "subtype": "registration",
+   "skills": [],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "An unregistered assistant works for a registered representative. Which task may the assistant do?",
+   "passage": null,
+   "focus": null,
+   "figure": null,
+   "choices": [
+    {
+     "id": "A",
+     "text": "Tell a client the date a statement was mailed"
+    },
+    {
+     "id": "B",
+     "text": "Call strangers to recommend a new fund"
+    },
+    {
+     "id": "C",
+     "text": "Receive a share of commissions for referrals"
+    },
+    {
+     "id": "D",
+     "text": "Accept a client's order and enter it for the day"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Clerical help is fine; orders, advice and commissions are not.",
+    "trap": "Allowing an order because the client started the call.",
+    "full": "Unregistered staff may do clerical work. Accepting orders, recommending securities or being paid from commissions needs registration. Rule 2040 bars paying a person who should be registered and is not.",
+    "per_choice": {
+     "B": "Recommending securities needs registration.",
+     "C": "Pay tied to transactions is barred for a person who should be registered and is not.",
+     "D": "Accepting and entering orders needs registration. An assistant may now and then write down the details when the representative is out, but the representative must confirm them with the client before the order is entered."
+    },
+    "refs": [
+     {
+      "read": "2026-12-22",
+      "name": "FINRA Rule 2040, Payments to unregistered persons",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2040"
+     },
+     {
+      "read": "2026-12-26",
+      "name": "FINRA Rule 1230, Associated persons exempt from registration",
+      "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1230"
+     }
+    ]
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

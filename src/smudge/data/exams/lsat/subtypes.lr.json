@@ -1,0 +1,90 @@
+{
+  "lr.weaken": [
+    {"id": "other_cause", "name": "Causal argument", "about": "The conclusion names a cause. Weaken it with another cause, cause and effect the other way round, the cause without the effect, or the effect without the cause."},
+    {"id": "comparison", "name": "Comparison or analogy", "about": "The conclusion carries something over from one case to another. Weaken it with a difference that matters."},
+    {"id": "evidence", "name": "Sample or data", "about": "The conclusion rests on a survey, a count or a study. Weaken it by showing that the people asked or the measure cannot be trusted."},
+    {"id": "plan", "name": "Plan or prediction", "about": "The conclusion says that a plan will work or a thing will happen. Weaken it with an obstacle or a cost."},
+    {"id": "overlooked", "name": "Other gap", "about": "Any other step from evidence to conclusion. Weaken it with a fact that the argument overlooks."}
+  ],
+  "lr.strengthen": [
+    {"id": "other_cause", "name": "Causal argument: rules out another cause", "about": "The right answer removes a rival cause, or shows the effect missing where the cause is missing."},
+    {"id": "clue", "name": "Explanation: adds evidence that fits it", "about": "The right answer is something you would expect to see if the explanation is true, and not if it is false."},
+    {"id": "comparison", "name": "Comparison or analogy", "about": "The right answer shows that the two cases are alike where it matters."},
+    {"id": "evidence", "name": "Sample or data", "about": "The right answer shows that the sample, the count or the source can be trusted."},
+    {"id": "plan", "name": "Plan or prediction", "about": "The right answer shows that the plan can be carried out, or removes an obstacle or a cost."},
+    {"id": "link", "name": "Other gap", "about": "The right answer ties the evidence more tightly to the conclusion in some other way."}
+  ],
+  "lr.evaluate": [
+    {"id": "other_cause", "name": "Causal argument", "about": "The answer would show whether something else is the cause."},
+    {"id": "comparison", "name": "Comparison or analogy", "about": "The answer would show whether the two cases are alike where it matters."},
+    {"id": "evidence", "name": "Sample or data", "about": "The answer would show whether the sample, count or measure holds up."},
+    {"id": "plan", "name": "Plan or prediction", "about": "The answer would show whether the plan would work, and at what cost."}
+  ],
+  "lr.flaw": [
+    {"id": "causal", "name": "Correlation taken for cause", "about": "Two things go together, or one follows the other, so one is said to cause the other. Another cause, the reverse order or chance is not ruled out."},
+    {"id": "conditional", "name": "Necessary and sufficient confused", "about": "What is needed for a result is treated as enough for it, or what is enough as needed. The same slip: reading an if-then rule backward."},
+    {"id": "overlooks", "name": "Unstated assumption or overlooked possibility", "about": "The evidence does not reach the conclusion, and no other name here fits. The choice often begins “takes for granted” or “fails to consider”. It is one of the most common kinds."},
+    {"id": "false_choice", "name": "False dichotomy", "about": "Two options are treated as the only ones, though there are others."},
+    {"id": "sample", "name": "Unrepresentative or small sample", "about": "A group that may not be typical, or just a few cases, stands for everyone. The second is also called a hasty generalization."},
+    {"id": "ad_hominem", "name": "Ad hominem: attacks the source", "about": "A claim is turned down because of who makes it, their motives or their conduct, not because of what is wrong with it."},
+    {"id": "no_evidence", "name": "Lack of evidence taken as proof", "about": "No proof of a claim, or a bad argument for it, is treated as showing that the claim is false. Or no disproof is treated as proof."},
+    {"id": "numbers", "name": "Percent and number confused", "about": "A share is treated as an amount, or an amount as a share. Averages and rates are misread in the same way."},
+    {"id": "analogy", "name": "Faulty analogy", "about": "Two cases are treated as alike, though they may differ where it matters."},
+    {"id": "part_whole", "name": "Part and whole confused", "about": "What is true of each part is said of the whole, or what is true of the whole of each part."},
+    {"id": "equivocation", "name": "Equivocation: a word changes meaning", "about": "A key word is used in one sense in the evidence and in another in the conclusion."},
+    {"id": "straw_man", "name": "Straw man: misses or distorts the point", "about": "It answers a claim that the other side did not make, or argues for something other than what is in dispute."},
+    {"id": "circular", "name": "Circular reasoning", "about": "The evidence already assumes the conclusion, often in other words."},
+    {"id": "time_shift", "name": "Time shift", "about": "What was so in the past is taken to be so now or later, as if nothing could have changed."},
+    {"id": "belief", "name": "Belief and fact confused", "about": "What someone thinks or knows is taken for what is so, or the other way round."},
+    {"id": "certainty", "name": "Possible taken for certain", "about": "What could or probably will happen is treated as what must happen, or what is unlikely as impossible."},
+    {"id": "relative", "name": "Relative and absolute confused", "about": "Being better, safer or cheaper than something else is treated as being good, safe or cheap."},
+    {"id": "appeal", "name": "Improper appeal", "about": "It leans on someone who is no expert on the subject, on what most people think, on feelings, or on a source it has given reason to doubt."}
+  ],
+  "lr.necessary_assumption": [
+    {"id": "link", "name": "Bridge: links the evidence to the conclusion", "about": "The conclusion brings in an idea that the evidence never mentions. The argument needs the two to be tied together."},
+    {"id": "defend", "name": "Defender: rules out a problem", "about": "The argument needs some objection, rival cause or obstacle to be absent."}
+  ],
+  "lr.sufficient_assumption": [
+    {"id": "new_idea", "name": "New term in the conclusion", "about": "The conclusion uses a term that the evidence never mentions. The answer ties it in."},
+    {"id": "if_then", "name": "Missing step in a chain of rules", "about": "The evidence is made of rules about if, all, most or some. The answer supplies the step that completes the chain."}
+  ],
+  "lr.must_be_true": [
+    {"id": "if_then", "name": "Conditional logic", "about": "Follow the rules forward, or backward from what did not happen."},
+    {"id": "amounts", "name": "Quantifiers and numbers", "about": "All, most and some, shares and totals."},
+    {"id": "must_be_false", "name": "Must be false", "about": "Four choices could be true. The right one clashes with the statements."}
+  ],
+  "lr.most_strongly_supported": [
+    {"id": "inference", "name": "Best supported claim", "about": "The statements make the right answer very likely, even if they do not prove it."},
+    {"id": "complete", "name": "Complete the argument", "about": "A blank ends the argument. Most often it is the conclusion that the rest leads to. After “since” or “because”, it is a reason."}
+  ],
+  "lr.point_at_issue": [
+    {"id": "disagree", "name": "Point of disagreement", "about": "One speaker is committed to the claim, and the other to its denial."},
+    {"id": "agree", "name": "Point of agreement", "about": "Both speakers are committed to the claim."}
+  ],
+  "lr.method": [
+    {"id": "argument", "name": "How one argument proceeds", "about": "Say in general words how the evidence is used to reach the conclusion."},
+    {"id": "reply", "name": "How a reply works", "about": "Two speakers. Say what the second does with the first one's argument."}
+  ],
+  "lr.role": [
+    {"id": "conclusion", "name": "Main conclusion", "about": "The rest of the argument supports it."},
+    {"id": "intermediate", "name": "Intermediate conclusion", "about": "It is supported by one part and supports another. Also called a subsidiary conclusion."},
+    {"id": "support", "name": "Premise or example", "about": "It gives a reason to believe the conclusion and gets no support itself."},
+    {"id": "opposing", "name": "Opposing view or concession", "about": "A view that the argument rejects, an objection it answers, or a point it admits."}
+  ],
+  "lr.parallel": [],
+  "lr.parallel_flaw": [],
+  "lr.main_conclusion": [
+    {"id": "rebuttal", "name": "Rejects another view", "about": "Someone else's claim comes first. The conclusion says that it is wrong."},
+    {"id": "first", "name": "Conclusion comes first", "about": "The claim opens the argument, and the support follows."},
+    {"id": "later", "name": "Conclusion comes later", "about": "The claim sits in the middle or at the end, with support around it."}
+  ],
+  "lr.principle": [
+    {"id": "justify", "name": "Principle that justifies an argument", "about": "An argument or a judgment is given. Find the general rule that, if valid, supports it."},
+    {"id": "apply", "name": "Apply a stated principle", "about": "A principle is given. Find the case or judgment that it supports."},
+    {"id": "illustrate", "name": "Principle illustrated", "about": "A case is given. Find the general statement it illustrates, or a second case that shows the same one."}
+  ],
+  "lr.resolve_paradox": [
+    {"id": "conflict", "name": "Resolve a conflict", "about": "Two facts seem to clash. The answer shows how both can be true."},
+    {"id": "explain", "name": "Explain one result", "about": "One surprising fact needs a cause. The answer supplies it."}
+  ]
+}

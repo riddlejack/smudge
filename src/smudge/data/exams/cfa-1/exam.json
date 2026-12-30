@@ -1,0 +1,205 @@
+{
+  "id": "cfa-1",
+  "name": "CFA Level I",
+  "full_name": "CFA Program Level I exam",
+  "group": "Finance",
+  "family": {
+    "id": "cfa",
+    "name": "CFA Program",
+    "order": 1
+  },
+  "aliases": [
+    "chartered financial analyst",
+    "cfa level 1",
+    "cfa level one",
+    "cfa 1",
+    "cfa institute"
+  ],
+  "status": "ready",
+  "knowledge": true,
+  "edition": {
+    "year": "2027",
+    "checked": "2026-12-26"
+  },
+  "body": {
+    "name": "CFA Institute",
+    "url": "https://www.cfainstitute.org/programs/cfa-program"
+  },
+  "links": [
+    {
+      "name": "CFA Level I sample questions",
+      "what": "10 sample questions with answers, one for each topic, on the page. 20 more ask for your contact details",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/cfa-program-level-i-sample-questions",
+      "free": true
+    },
+    {
+      "name": "CFA Program Learning Ecosystem",
+      "what": "The curriculum, practice questions and mock exams. For registered candidates",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam",
+      "free": false,
+      "account": true
+    },
+    {
+      "name": "2027 Level I topic outlines",
+      "what": "Every learning outcome in the 2027 curriculum (PDF)",
+      "url": "https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf",
+      "free": true
+    },
+    {
+      "name": "Standards of Practice Handbook, 12th edition",
+      "what": "The Code and Standards with guidance and worked cases (PDF)",
+      "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/code/code-ethics-standards/standards-practice-handbook-12th-edition.pdf",
+      "free": true
+    }
+  ],
+  "question_formats": [
+    {
+      "name": "Multiple choice, three choices, one answer, each question on its own",
+      "share": "100%",
+      "here": "yes"
+    },
+    {
+      "name": "Practical Skills Module",
+      "here": "no",
+      "note": "Not part of the exam, but you must finish one at each level before your result is released. It takes 10 to 20 hours on CFA Institute's site."
+    }
+  ],
+  "missing": [
+    "No teacher or candidate has judged these questions yet. They were checked at their sources and by three AI solvers.",
+    "About half of the word questions can be guessed from the choices alone, about as often as the official ones. Do not read a high score on them as mastery.",
+    "No question on four small points, because no free source states them well: a company's primary and secondary sources of liquidity, securities backed by solar loans, pricing by a dominant firm, and ratios used in one industry only.",
+    "This is enough for one full practice exam and about 140 questions besides. CFA Institute's own site has mock exams once you register.",
+    "There are no chapters to read. You need the CFA Institute curriculum or another course as well.",
+    "We could not confirm whether the 2027 curriculum uses the new IFRS rule on interest and dividends in the cash flow statement. The card gives both.",
+    "The app cannot turn your percent into a CFA scale score.",
+    "The Practical Skills Module has to be done on CFA Institute's site."
+  ],
+  "scale": {
+    "kind": "points",
+    "min": 1000,
+    "max": 1900,
+    "pass": 1600,
+    "unit": "scale score",
+    "shown": "CFA Institute reports pass or did not pass, plus a scale score from 1000 to 1900 with 1600 to pass, and your results by topic. It alone can turn right answers into that score, so this app shows only your percent right here, which does not say whether you will pass.",
+    "scored_questions": 180
+  },
+  "sections": [
+    {
+      "id": "session1",
+      "name": "Session 1: ethics, quant, economics, statements, corporate finance",
+      "short": "Session 1",
+      "scored_sections": 1,
+      "questions_per_section": 90,
+      "scored_questions_per_test": 90,
+      "minutes": 135,
+      "seconds_per_question": 90,
+      "blocks": [
+        {
+          "name": "Session 1: ethics, quant, economics, statements, corporate finance",
+          "questions": 90,
+          "minutes": 135
+        }
+      ],
+      "tools": [
+        "calculator"
+      ]
+    },
+    {
+      "id": "session2",
+      "name": "Session 2: equities, fixed income, derivatives, alternatives, portfolios",
+      "short": "Session 2",
+      "scored_sections": 1,
+      "questions_per_section": 90,
+      "scored_questions_per_test": 90,
+      "minutes": 135,
+      "seconds_per_question": 90,
+      "blocks": [
+        {
+          "name": "Session 2: equities, fixed income, derivatives, alternatives, portfolios",
+          "questions": 90,
+          "minutes": 135
+        }
+      ],
+      "tools": [
+        "calculator"
+      ]
+    }
+  ],
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Session 1 (90 questions)",
+      "minutes": 135
+    },
+    {
+      "kind": "break",
+      "label": "Optional break",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "Session 2 (90 questions)",
+      "minutes": 135
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "full_test": {
+    "order": "fixed",
+    "parts": [
+      {
+        "section": "session1"
+      },
+      {
+        "section": "session2"
+      }
+    ],
+    "breaks": [
+      {
+        "after": 1,
+        "minutes": 30
+      }
+    ],
+    "says": "The break is optional. The real exam may include some unscored questions, and it does not say which."
+  },
+  "know": [
+    {
+      "text": "180 questions, three choices each, in two sessions of 2 hours 15 minutes: 90 seconds a question. A wrong answer costs nothing extra, so never leave a blank.",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "Accounting follows IFRS unless the question says US GAAP.",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "Bring a valid international travel passport and one of the two calculators allowed: Texas Instruments BA II Plus or Hewlett Packard 12C. Practice on that calculator from the first day.",
+      "url": "https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "When a score is on the edge of passing, the ethics result can move it to either side. Start ethics early and read it again in the last week.",
+      "url": "https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/cfa_understanding_your_exam_results.pdf",
+      "read": "2026-12-26"
+    }
+  ],
+  "start": [
+    "session1.quant",
+    "session1.ethics",
+    "session1.fsa",
+    "session2.equity",
+    "session2.fixed",
+    "session1.econ",
+    "session1.corp",
+    "session2.deriv",
+    "session2.alts",
+    "session2.portfolio"
+  ],
+  "last_week": "Read the ethics cards again"
+}

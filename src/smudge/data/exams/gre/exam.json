@@ -1,0 +1,431 @@
+{
+  "id": "gre",
+  "name": "GRE",
+  "full_name": "GRE General Test",
+  "scale": {
+    "min": 260,
+    "max": 340,
+    "unit": "combined scaled score (130-170 per section)",
+    "scored_questions": 54,
+    "kind": "points",
+    "shown": "ETS reports Verbal and Quant from 130 to 170 each, in 1-point steps, and Analytical Writing from 0 to 6 in half-point steps. There is no passing score. This app counts what you got right. It cannot turn that into a GRE score."
+  },
+  "sections": [
+    {
+      "id": "quant",
+      "name": "Quantitative Reasoning",
+      "short": "Quant",
+      "scored_sections": 2,
+      "questions_per_section": 12,
+      "scored_questions_per_test": 27,
+      "minutes": 21,
+      "seconds_per_question": 104,
+      "blocks": [
+        {
+          "name": "Quant 1",
+          "questions": 12,
+          "minutes": 21,
+          "shape": {
+            "says": "About 4 quantity comparisons first, then the rest in no order",
+            "order": "first",
+            "parts": [
+              {
+                "name": "comparisons",
+                "formats": [
+                  "comparison"
+                ],
+                "questions": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "questions on one graph or table",
+                "types": [
+                  "quant.data_analysis"
+                ],
+                "sets": [
+                  0,
+                  1
+                ],
+                "each": [
+                  3,
+                  3
+                ]
+              },
+              {
+                "name": "typed and pick-several questions",
+                "formats": [
+                  "number",
+                  "many"
+                ],
+                "questions": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "name": "other questions",
+                "formats": [
+                  "one"
+                ],
+                "questions": [
+                  2,
+                  6
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Quant 2",
+          "questions": 15,
+          "minutes": 26,
+          "shape": {
+            "says": "About 5 quantity comparisons first, then the rest in no order",
+            "order": "first",
+            "parts": [
+              {
+                "name": "comparisons",
+                "formats": [
+                  "comparison"
+                ],
+                "questions": [
+                  5,
+                  5
+                ]
+              },
+              {
+                "name": "questions on one graph or table",
+                "types": [
+                  "quant.data_analysis"
+                ],
+                "sets": [
+                  0,
+                  1
+                ],
+                "each": [
+                  3,
+                  3
+                ]
+              },
+              {
+                "name": "typed and pick-several questions",
+                "formats": [
+                  "number",
+                  "many"
+                ],
+                "questions": [
+                  3,
+                  3
+                ]
+              },
+              {
+                "name": "other questions",
+                "formats": [
+                  "one"
+                ],
+                "questions": [
+                  4,
+                  7
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "tools": [
+        "calculator"
+      ],
+      "unlike": [
+        "On the real GRE the second section is harder or easier depending on the first. Here it does not change.",
+        "Some real sections have a set of 3 questions on one graph or table. We have only a few such sets, so most of ours stand alone."
+      ]
+    },
+    {
+      "id": "verbal",
+      "name": "Verbal Reasoning",
+      "short": "Verbal",
+      "scored_sections": 2,
+      "questions_per_section": 12,
+      "scored_questions_per_test": 27,
+      "minutes": 18,
+      "seconds_per_question": 91,
+      "blocks": [
+        {
+          "name": "Verbal 1",
+          "questions": 12,
+          "minutes": 18,
+          "shape": {
+            "says": "About half reading, the rest text completion and sentence equivalence",
+            "order": "blocks",
+            "parts": [
+              {
+                "name": "text completions",
+                "types": [
+                  "verbal.tc_single",
+                  "verbal.tc_multi"
+                ],
+                "questions": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "sentence equivalences",
+                "types": [
+                  "verbal.se"
+                ],
+                "questions": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "name": "passages",
+                "types": [
+                  "verbal.rc"
+                ],
+                "sets": [
+                  2,
+                  4
+                ],
+                "each": [
+                  1,
+                  6
+                ],
+                "questions": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Verbal 2",
+          "questions": 15,
+          "minutes": 23,
+          "shape": {
+            "says": "About half reading, the rest text completion and sentence equivalence",
+            "order": "blocks",
+            "parts": [
+              {
+                "name": "text completions",
+                "types": [
+                  "verbal.tc_single",
+                  "verbal.tc_multi"
+                ],
+                "questions": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "name": "sentence equivalences",
+                "types": [
+                  "verbal.se"
+                ],
+                "questions": [
+                  3,
+                  3
+                ]
+              },
+              {
+                "name": "passages",
+                "types": [
+                  "verbal.rc"
+                ],
+                "sets": [
+                  3,
+                  5
+                ],
+                "each": [
+                  1,
+                  6
+                ],
+                "questions": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "unlike": [
+        "On the real GRE the second section is harder or easier depending on the first. Here it does not change."
+      ]
+    }
+  ],
+  "essay": {
+    "name": "Analytical Writing",
+    "minutes": 30,
+    "url": "https://www.ets.org/gre/test-takers/general-test/prepare/content/analytical-writing.html"
+  },
+  "test_day_timer": [
+    {
+      "kind": "section",
+      "label": "Analytical Writing, one essay",
+      "minutes": 30
+    },
+    {
+      "kind": "section",
+      "label": "First Verbal section, 12 questions",
+      "minutes": 18
+    },
+    {
+      "kind": "section",
+      "label": "First Quant section, 12 questions",
+      "minutes": 21
+    },
+    {
+      "kind": "section",
+      "label": "Second Verbal section, 15 questions",
+      "minutes": 23
+    },
+    {
+      "kind": "section",
+      "label": "Second Quant section, 15 questions",
+      "minutes": 26
+    }
+  ],
+  "difficulty_levels": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hard_level_min": 4,
+  "group": "Graduate school",
+  "aliases": [
+    "grad school",
+    "graduate school",
+    "ets",
+    "graduate record examinations"
+  ],
+  "status": "ready",
+  "edition": {
+    "year": "2026-27",
+    "checked": "2026-12-26"
+  },
+  "body": {
+    "name": "ETS",
+    "url": "https://www.ets.org/gre/test-takers/general-test/prepare/test-structure.html"
+  },
+  "question_formats": [
+    {
+      "name": "Reading comprehension: one answer, one or more answers, select-in-passage",
+      "share": "about half of Verbal",
+      "here": "yes"
+    },
+    {
+      "name": "Text completion, one to three blanks",
+      "here": "yes"
+    },
+    {
+      "name": "Sentence equivalence",
+      "here": "yes"
+    },
+    {
+      "name": "Quantitative comparison",
+      "here": "yes"
+    },
+    {
+      "name": "Multiple choice, one answer or one or more",
+      "here": "yes"
+    },
+    {
+      "name": "Numeric entry",
+      "here": "yes"
+    },
+    {
+      "name": "Data interpretation sets",
+      "here": "yes"
+    },
+    {
+      "name": "Analytical Writing: one Issue task, 30 minutes",
+      "here": "no",
+      "note": "ETS publishes every Issue topic it uses, with scored sample essays. Nothing here grades your essay."
+    }
+  ],
+  "missing": [
+    "The second Verbal and Quant sections of the real test get harder or easier depending on how you did in the first. A timed section here does not change.",
+    "No essay is graded here. The writing task counts toward its own 0 to 6 score, not toward 260 to 340.",
+    "The word list has 500 words we chose. ETS publishes no official list.",
+    "How hard each question is has been guessed. No students have tested them yet."
+  ],
+  "know": [
+    {
+      "text": "Inside a section you can skip a question, mark it, come back and change your answer.",
+      "url": "https://www.ets.org/gre/test-takers/general-test/prepare/test-structure.html",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "How you do in the first Verbal and Quant sections sets how hard the second ones are.",
+      "url": "https://www.ets.org/gre/test-takers/general-test/prepare/test-structure.html",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "Every question in a section counts the same, so do not spend five minutes on one.",
+      "url": "https://www.ets.org/gre/test-takers/general-test/scores/understand-scores.html",
+      "read": "2026-12-26"
+    },
+    {
+      "text": "There is no part credit: a question with several answers needs all of them.",
+      "url": "https://www.ets.org/gre/test-takers/general-test/prepare/content/verbal-reasoning.html",
+      "read": "2026-12-26"
+    }
+  ],
+  "start": [
+    "quant.arithmetic",
+    "verbal.tc_single",
+    "quant.algebra",
+    "verbal.rc",
+    "verbal.se",
+    "quant.word_problems",
+    "quant.data_analysis",
+    "verbal.tc_multi",
+    "quant.geometry"
+  ],
+  "links": [
+    {
+      "name": "POWERPREP Online",
+      "what": "Two free full tests that adapt like the real one, with the real screen",
+      "url": "https://www.ets.org/gre/test-takers/general-test/prepare/powerprep.html",
+      "free": true,
+      "account": true
+    },
+    {
+      "name": "GRE Math Review",
+      "what": "Every Quant topic, with exercises and answers",
+      "url": "https://www.ets.org/pdfs/gre/gre-math-review.pdf",
+      "free": true
+    },
+    {
+      "name": "Analytical Writing",
+      "what": "The full pool of Issue topics, scoring guide and scored sample essays",
+      "url": "https://www.ets.org/gre/test-takers/general-test/prepare/content/analytical-writing.html",
+      "free": true
+    }
+  ],
+  "full_test": {
+    "order": "any",
+    "parts": [
+      {
+        "section": "verbal"
+      },
+      {
+        "section": "quant"
+      },
+      {
+        "section": "verbal"
+      },
+      {
+        "section": "quant"
+      }
+    ],
+    "breaks": [],
+    "says": "Verbal and maths come in any order, with no break. The real one opens with a 30-minute essay, which is not here."
+  }
+}

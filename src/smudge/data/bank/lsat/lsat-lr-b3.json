@@ -1,0 +1,1072 @@
+{
+ "format": 1,
+ "pack": "lsat-lr-b3",
+ "exam": "lsat",
+ "title": "Logical reasoning B3: paradoxes, points at issue and evaluation",
+ "licence": "CC BY 4.0",
+ "passages": [],
+ "items": [
+  {
+   "id": "lsat-lr-b-px-01",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "explain",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "After the town of Varne planted trees along its main street, the temperature on the street on summer afternoons fell by several degrees. Thermometers in the shops along the street showed a small fall as well. Yet the people who work in those shops say that the heat of a summer afternoon has been harder to bear since the trees went in.\n\nWhich one of the following, if true, most helps to explain what the shop workers say?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The shade of the trees has led many of the shops to keep their electric lights on all afternoon."
+    },
+    {
+     "id": "B",
+     "text": "Shop workers in nearby towns that have no trees along their streets also find the summer heat hard to bear."
+    },
+    {
+     "id": "C",
+     "text": "Many of the shop workers walk to work along streets where no trees have been planted."
+    },
+    {
+     "id": "D",
+     "text": "The trees keep out the breeze that used to blow through the shops on summer afternoons."
+    },
+    {
+     "id": "E",
+     "text": "Some of the shops have moved their counters to a place where the afternoon sun does not reach."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "The air got cooler, so find another way that heat can feel worse.",
+    "trap": "A would warm the shops if it did anything, yet the thermometers in them went down.",
+    "full": "How heat feels depends on moving air as well as on temperature. If the trees stop the breeze, the shops can feel worse even though the thermometer has gone down. D fits both the thermometers and the workers.",
+    "per_choice": {
+     "A": "Lights give off some heat, but nothing says that it reached the workers, and the air in the shops became cooler all the same.",
+     "B": "Gives no reason why Varne's workers are worse off than before.",
+     "C": "Nothing suggests that their walk has changed since the trees went in.",
+     "E": "This should make the heat easier to bear, not harder."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-px-02",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "conflict",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Records from the soap dispensers show that nurses on the night ward wash their hands twice as often as they did a year ago. Washing hands is known to stop many infections from spreading. The number of patients on the ward is the same as it was then. Nonetheless, more infections have spread there in the past few months than in the same months of last year.\n\nWhich one of the following, if true, most helps to resolve the apparent discrepancy described above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Last winter the ward began to take in patients whose illnesses leave them with little resistance to infection."
+    },
+    {
+     "id": "B",
+     "text": "Last winter the ward was moved to a larger building in which there is room for twice as many patients."
+    },
+    {
+     "id": "C",
+     "text": "Nurses who work on the day ward wash their hands even more often than those who work on the night ward do."
+    },
+    {
+     "id": "D",
+     "text": "Some of the people who visit patients on the night ward do not wash their hands when they arrive."
+    },
+    {
+     "id": "E",
+     "text": "Some of the infections that spread on the ward travel through the air and are not stopped by washing hands."
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Something else changed that pushes infections up.",
+    "trap": "E shows why washing cannot stop every infection, but not why there are more than last year.",
+    "full": "More washing should mean fewer infections unless something else got worse. Patients with little resistance catch infections far more easily, so the number can rise in spite of the washing. A gives a change of the right kind at the right time.",
+    "per_choice": {
+     "B": "There is room for more, but the number of patients has stayed the same.",
+     "C": "Compares two wards. It says nothing about the change on this one.",
+     "D": "Nothing suggests that this is new, so it cannot explain a rise.",
+     "E": "Presumably just as true a year ago, so it does not explain why the number rose."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-px-03",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "explain",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A grower fenced one of her two apple orchards to keep out deer, which eat the lower shoots of the trees. The two orchards have the same soil and the same kind of tree, and they are given the same care. Deer fed in the unfenced orchard all year. Nevertheless, at harvest it was the unfenced orchard that gave the heavier crop.\n\nWhich one of the following, if true, most helps to explain the result described above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Deer that feed in an apple orchard eat not only the shoots of the trees but also any apples that they can reach."
+    },
+    {
+     "id": "B",
+     "text": "An apple tree that has lost lower shoots sends more of its strength to the fruit on its upper branches."
+    },
+    {
+     "id": "C",
+     "text": "The apples from the fenced orchard were, on average, neither larger nor smaller than those from the other orchard."
+    },
+    {
+     "id": "D",
+     "text": "Many growers in the district have found that a fence around an orchard costs more than the crop that it saves."
+    },
+    {
+     "id": "E",
+     "text": "During a storm, a part of the fence came down, and some deer fed in the fenced orchard for a week."
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Look for a way that losing shoots could help the crop.",
+    "trap": "E brings deer into the fenced orchard, but for a week only, and the other orchard had them all year.",
+    "full": "One difference between the orchards is that deer ate the shoots in only one of them. If losing shoots sends more of a tree's strength into its fruit, the browsed trees could give the heavier crop. B says that.",
+    "per_choice": {
+     "A": "Makes the result more surprising.",
+     "C": "Says that the apples were alike in size. It gives no reason why one crop was heavier.",
+     "D": "About cost. It does not explain why the fenced trees gave less.",
+     "E": "This would make the two orchards more alike. It gives no reason for the unfenced one to do better."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-px-04",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "conflict",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Last year every string player in the Aldmoor Orchestra was given a raise, and so was every wind player. The orchestra has no other players, and no one's pay was cut. Yet the average pay of the orchestra's players was lower at the end of the year than at the beginning.\n\nWhich one of the following, if true, most helps to resolve the apparent conflict in the statements above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The raises that the wind players were given were much smaller than those of the string players."
+    },
+    {
+     "id": "B",
+     "text": "Several of the orchestra's lowest-paid players retired in the middle of the year."
+    },
+    {
+     "id": "C",
+     "text": "Prices in Aldmoor rose faster last year than the pay of the orchestra's players did."
+    },
+    {
+     "id": "D",
+     "text": "The orchestra gave fewer concerts last year than it had in any of the previous five years."
+    },
+    {
+     "id": "E",
+     "text": "During the year the orchestra took on a number of new players at the lowest rate of pay."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "The average can fall if the group changes.",
+    "trap": "B also changes who is in the group, but in the wrong direction.",
+    "full": "If the players stayed the same and all got raises, the average had to rise. So the group must have changed. New players on the lowest pay pull the average down, which is E.",
+    "per_choice": {
+     "A": "Small raises still raise the average.",
+     "B": "This would push the average up.",
+     "C": "This is about what the pay can buy. The average itself fell.",
+     "D": "The number of concerts does not change the figures given."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-px-05",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "conflict",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Once a search has begun for a hiker lost in the Sorrel Mountains, those who carry a radio beacon are found alive far more often than those who do not. Ten years ago hardly any hikers there carried a beacon, and now most of them do. But the proportion of hikers in the mountains who die on their trips is the same as it was ten years ago.\n\nWhich one of the following, if true, contributes most to an explanation of the unchanged proportion of deaths?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A search for a hiker who has no beacon usually lasts longer than a search for one who has a beacon."
+    },
+    {
+     "id": "B",
+     "text": "More than a quarter of the hikers in the Sorrel Mountains still do not carry a beacon."
+    },
+    {
+     "id": "C",
+     "text": "Nearly all of the hikers who die in the mountains are killed at once by a fall or by falling rock."
+    },
+    {
+     "id": "D",
+     "text": "Many more people hike in the Sorrel Mountains now than did so ten years ago."
+    },
+    {
+     "id": "E",
+     "text": "Winters in the Sorrel Mountains have been milder in recent years than they were ten years ago."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Beacons help people who are waiting to be found.",
+    "trap": "B explains why the fall might be small, not why there was none.",
+    "full": "A beacon can help only a hiker who is lost but alive. If nearly everyone who dies is killed at once, there is hardly anyone for it to save. Beacons can then work very well in searches and still leave the proportion of deaths where it was. That is C.",
+    "per_choice": {
+     "A": "Another way in which beacons help. It makes the puzzle harder.",
+     "B": "Most now do, and hardly any did before. If beacons prevented many deaths, the proportion should have fallen at least somewhat.",
+     "D": "More hikers can mean more deaths, but the proportion need not change.",
+     "E": "If anything, milder winters should have brought deaths down."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-px-06",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "explain",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In the year after the city of Brannock stopped charging admission to its art museum, the number of visits rose by half. Yet the museum's shop, which only visitors to the museum can enter, took in less money that year than it had in the year before.\n\nEach of the following, if true, helps to explain the fall in the shop's revenue EXCEPT:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Part of the shop was closed for most of the year so that a coat room could be built."
+    },
+    {
+     "id": "B",
+     "text": "Many people who used to make one long visit a year now make several short ones and no longer stop at the shop."
+    },
+    {
+     "id": "C",
+     "text": "Visitors who have paid for admission have less money left to spend in the shop."
+    },
+    {
+     "id": "D",
+     "text": "Early that year a large shop selling the same prints and postcards opened across the street from the museum."
+    },
+    {
+     "id": "E",
+     "text": "Visitors who have paid for admission are more inclined to want a souvenir of the occasion."
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Four choices push sales down; look for the one that would push them up.",
+    "trap": "E and C both talk about paying visitors, but they point in opposite directions.",
+    "full": "If paying for admission leaves people with less to spend, then free admission should help the shop. C makes the fall harder to explain. Each of the others gives a reason why sales fell despite more visits.",
+    "per_choice": {
+     "A": "Helps. A smaller shop sells less.",
+     "B": "Helps. The count of visits goes up while these people stop buying.",
+     "D": "Helps. Sales went to a rival.",
+     "E": "Helps. Once nobody pays, visitors are less inclined to buy a souvenir."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-px-07",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "conflict",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Tenants in Kessel may challenge an eviction in court. Before last year, tenants who hired a lawyer won three times as often as tenants who did not. Last year the city began to provide every tenant who goes to court with a lawyer, free of charge. These lawyers are as able as the ones whom tenants used to hire, and they give each case as much time. But the proportion of tenants who win has hardly changed.\n\nWhich one of the following, if true, most helps to account for the fact that the proportion has hardly changed?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Some tenants who are offered a lawyer by the city would rather have chosen one for themselves."
+    },
+    {
+     "id": "B",
+     "text": "Before last year, most of the tenants who went to court to challenge an eviction did not have a lawyer."
+    },
+    {
+     "id": "C",
+     "text": "Landlords in Kessel have nearly always been represented in court by experienced lawyers of their own."
+    },
+    {
+     "id": "D",
+     "text": "The lawyers whom the city provides handle many more cases in a year than the lawyers whom tenants used to hire."
+    },
+    {
+     "id": "E",
+     "text": "Before last year, tenants seldom paid for a lawyer unless they had good reason to think that they would win."
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "Maybe strong cases drew lawyers, and lawyers did not make cases strong.",
+    "trap": "B seems relevant because it is about who had lawyers, but it only sharpens the puzzle.",
+    "full": "The old figures suggest that lawyers win cases. But if tenants hired a lawyer mainly when the case was already strong, the strength of the case may have done most of the work. Then giving everyone a lawyer would change little. That is E.",
+    "per_choice": {
+     "A": "They still have an able lawyer. Nothing suggests that their wish affects the outcome.",
+     "B": "This makes it more surprising that lawyers for all changed so little.",
+     "C": "True both before and after, and no reason is given why it would cancel the help of a lawyer.",
+     "D": "We are told that each case still gets as much time."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-px-08",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.resolve_paradox",
+   "subtype": "conflict",
+   "skills": [
+    "resolve or explain"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The terns that nest on the cliffs at Orrin fly south across the sea each fall. The last to leave are also the heaviest, having had the longest time to feed, and the heavier a tern is, the likelier it is to survive the crossing. Terns that survive the winter nearly always return to Orrin in spring. Yet the last to leave are the least likely to return.\n\nWhich one of the following, if true, most helps to resolve the apparent paradox?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Terns that are heavy when they set out lose more weight in the crossing than light ones do."
+    },
+    {
+     "id": "B",
+     "text": "The terns that leave Orrin first are mostly those that were the first to nest there in spring."
+    },
+    {
+     "id": "C",
+     "text": "Some of the terns that survive the winter in the south spend the next summer on other cliffs."
+    },
+    {
+     "id": "D",
+     "text": "The last terns to leave Orrin find the best feeding places in the south already taken."
+    },
+    {
+     "id": "E",
+     "text": "The weather over the sea is no worse when the last terns cross than when the first ones do."
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "They do best in the crossing, so look for trouble that comes after it.",
+    "trap": "A gives heavy birds a problem, but they start out heavier, so nothing shows that they land in worse condition.",
+    "full": "The late birds do well in the crossing, and birds that survive the winter nearly always come back. So the late birds are probably being lost between arrival and spring. If the good feeding places are gone when they land, that is what one would expect. D supplies this.",
+    "per_choice": {
+     "A": "They still survive the crossing more often. And since they start out heavier, losing more need not leave them lighter than the rest.",
+     "B": "Explains who leaves early, not who comes back.",
+     "C": "The passage says nearly all survivors return, and this does not single out the late ones.",
+     "E": "Removes one possible explanation."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 26 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pi-01",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "disagree",
+   "skills": [
+    "point at issue"
+   ],
+   "difficulty": 1,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Devi: The school should give up its vegetable garden. Every year the garden costs more than its vegetables would cost at the market.\n\nStellan: The garden was never meant to save money. Children who have pulled a carrot out of the ground learn something that no textbook teaches, and that is worth what we pay.\n\nDevi and Stellan disagree with each other over whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the school should keep its garden"
+    },
+    {
+     "id": "B",
+     "text": "the garden costs more than its vegetables would cost at the market"
+    },
+    {
+     "id": "C",
+     "text": "the vegetables that the school buys at the market are as good as its own"
+    },
+    {
+     "id": "D",
+     "text": "textbooks teach children what they need to know about vegetables"
+    },
+    {
+     "id": "E",
+     "text": "children learn something from working in the garden"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Test each choice: one speaker must say yes and the other no.",
+    "trap": "B is Devi's fact, and Stellan does not dispute it.",
+    "full": "Devi says to give up the garden. Stellan says it is worth its cost, so he would keep it. On A one says no and the other yes.",
+    "per_choice": {
+     "B": "Stellan does not dispute the cost. He says it is worth paying.",
+     "C": "Neither speaks of quality.",
+     "D": "Stellan says they leave something out. Devi says nothing about textbooks.",
+     "E": "Stellan says they do. Devi does not mention it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pi-02",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "disagree",
+   "skills": [
+    "point at issue"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Marchetti: The mural on the customs house was painted over last week, and nobody asked the artist. That was wrong. An artist has a right to a say in what becomes of her work, whoever owns the wall.\n\nQuill: Artists do have that right. But ten years ago this artist told the city in writing that it could do as it liked with the wall. She had already had her say.\n\nMarchetti and Quill disagree with each other about whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the artist would have objected to having the mural painted over last week"
+    },
+    {
+     "id": "B",
+     "text": "it was wrong to paint over the mural without asking the artist last week"
+    },
+    {
+     "id": "C",
+     "text": "an artist has a right to a say in what becomes of her work"
+    },
+    {
+     "id": "D",
+     "text": "the owner of a wall may paint over any picture that has been painted on it"
+    },
+    {
+     "id": "E",
+     "text": "the artist gave the city permission in writing to do as it liked with the wall"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "They share the principle and differ about this case.",
+    "trap": "C is Marchetti's main reason, but Quill accepts it.",
+    "full": "Marchetti calls the painting-over wrong because no one asked. Quill says the artist had already had her say, so there was no need to ask again. They are divided on B.",
+    "per_choice": {
+     "A": "Neither says what she would have answered.",
+     "C": "They agree. Quill says, \"Artists do have that right.\"",
+     "D": "Neither goes so far. Both think the artist has a say.",
+     "E": "Quill says so. Marchetti does not mention it."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pi-03",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "disagree",
+   "skills": [
+    "point at issue"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Adeyemi: The poet Sorabel burned her early poems, so we should not print the copies that her sister kept. She made her wishes plain, and the dead cannot change their minds.\n\nBrandt: But the living can, and Sorabel lived for thirty years after the fire. She knew that her sister had copies, and she never asked for them. Burning the poems shows what she wished on one afternoon.\n\nThe dialogue most supports the claim that Adeyemi and Brandt disagree with each other about whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the burning of the poems shows what should now be taken to be Sorabel's wishes"
+    },
+    {
+     "id": "B",
+     "text": "Sorabel knew for many years that her sister had kept copies of the early poems"
+    },
+    {
+     "id": "C",
+     "text": "the wishes of a poet who has died should be considered in deciding whether to print her work"
+    },
+    {
+     "id": "D",
+     "text": "Sorabel wished to be rid of her early poems at the time when she burned them"
+    },
+    {
+     "id": "E",
+     "text": "the early poems that Sorabel burned are good enough to deserve being printed"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Both care about her wishes; they differ on whether the fire settles them.",
+    "trap": "C assumes that Brandt sets the poet's wishes aside, but Brandt's whole reply is about what she wished.",
+    "full": "Adeyemi: the burning made her wishes plain. Brandt: it shows only what she wished that day, and she never asked for the copies that she knew of. A is the step that one takes and the other refuses.",
+    "per_choice": {
+     "B": "Brandt says that she did. Adeyemi does not say.",
+     "C": "Adeyemi relies on this. Brandt argues about what her wishes were and never says they do not count.",
+     "D": "Both accept this. Brandt limits it to \"one afternoon\".",
+     "E": "Neither speaks of how good the poems are."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pi-04",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "agree",
+   "skills": [
+    "point at issue"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Faro: The new speed limit on the coast road has done nothing. There were forty crashes there in the year before the limit was lowered, and there have been forty in the year since.\n\nIlves: But the new resort has doubled the traffic on that road. With the old limit, forty crashes would have been eighty.\n\nThe statements above provide the most support for holding that Faro and Ilves agree about whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "a speed limit that does not reduce the number of crashes on a road should be abolished"
+    },
+    {
+     "id": "B",
+     "text": "the number of crashes on a road tends to rise when the traffic on it rises"
+    },
+    {
+     "id": "C",
+     "text": "the opening of the new resort has added to the traffic on the coast road"
+    },
+    {
+     "id": "D",
+     "text": "the lower speed limit has made the coast road safer than it would otherwise be"
+    },
+    {
+     "id": "E",
+     "text": "the number of crashes on the coast road has gone down since the speed limit was lowered"
+    }
+   ],
+   "key": "E",
+   "explanation": {
+    "key_step": "To agree, both must give the same answer, and here the answer is no.",
+    "trap": "D is the heart of their quarrel, so it is what they do not agree on.",
+    "full": "Faro says there were forty crashes before and forty after. Ilves does not challenge the count and only says that it would have been higher. Both would answer that the number has not gone down, so they agree about E.",
+    "per_choice": {
+     "A": "Neither says what should be done.",
+     "B": "Ilves relies on this. Faro says nothing about it.",
+     "C": "Ilves says that it has. Faro does not mention the resort.",
+     "D": "This is what they disagree about."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-pi-05",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.point_at_issue",
+   "subtype": "disagree",
+   "skills": [
+    "point at issue"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Okafor: Our high court should publish the names of the judges who dissent from its rulings. Judges who know that their dissent will be seen will take more care over their reasons.\n\nLindgren: More care, certainly. But a judge whose dissent is seen is a judge who can be leaned on, and in this country the ministry decides every four years which judges to keep. I would rather have careless dissents than none.\n\nOkafor and Lindgren disagree with each other over whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "a careless dissent from a ruling does more harm than no dissent at all"
+    },
+    {
+     "id": "B",
+     "text": "it is better for the court not to reveal which of its judges have dissented"
+    },
+    {
+     "id": "C",
+     "text": "the ministry should have the power to decide which judges are kept"
+    },
+    {
+     "id": "D",
+     "text": "some judges would stop dissenting if the names of dissenters were published"
+    },
+    {
+     "id": "E",
+     "text": "judges would take more care over their reasons if their dissents were seen"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Okafor would publish; Lindgren would not.",
+    "trap": "D is Lindgren's main worry, but Okafor has not said whether it is real.",
+    "full": "Okafor wants the names published. Lindgren grants the benefit and still prefers secrecy because judges could be put under pressure. So Lindgren says yes to B, and Okafor says no.",
+    "per_choice": {
+     "A": "Lindgren prefers careless dissents to none. Okafor does not compare them.",
+     "C": "Lindgren mentions the power as a fact. Neither says whether it is right.",
+     "D": "Lindgren fears this. Okafor does not address it.",
+     "E": "They agree: \"More care, certainly.\""
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-ev-01",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "other_cause",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "In March the glassworks at Holm began to give its glassblowers an extra ten minutes of rest every hour. The works has made as many glasses as ever since then, but a fifth fewer of them have broken before they could be sent out. The manager concludes that the extra rest has made the glassblowers more careful.\n\nThe answer to which one of the following questions would be most useful in evaluating the manager's conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Has the glassworks been making fewer glasses since March than it did before?"
+    },
+    {
+     "id": "B",
+     "text": "Had the glassblowers at Holm been asking for more rest before the change was made?"
+    },
+    {
+     "id": "C",
+     "text": "Was the wrapping that is put around finished glasses changed in March?"
+    },
+    {
+     "id": "D",
+     "text": "Do other glassworks of about the same size give their glassblowers as much rest as Holm does?"
+    },
+    {
+     "id": "E",
+     "text": "Does the glassworks save more by breaking fewer glasses than it spends on the extra rest?"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Look for something else that could have cut the breakage.",
+    "trap": "A would matter if the passage had not already answered it.",
+    "full": "The manager sees two things happen together and calls one the cause. If better wrapping also came in March, that could explain the change without more careful glassblowers. If it did not, the manager's case is stronger. The answer to C matters either way.",
+    "per_choice": {
+     "A": "The passage says that it makes as many as ever.",
+     "B": "Who asked for the rest does not affect whether it worked.",
+     "D": "Without their breakage figures, this tells us nothing about Holm.",
+     "E": "About whether the rest is worth paying for, not whether it made anyone more careful."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-ev-02",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "comparison",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "To find out whether its readers like a new typeface, a newspaper printed half of the copies of one Saturday's issue in the new typeface and half in the old. The two versions were otherwise the same, and they were sent to different districts. More letters of complaint came from the districts that got the new typeface. The editor concludes that readers in general prefer the old one.\n\nWhich one of the following would it be most useful to know in order to evaluate the editor's reasoning?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "whether the articles printed in the new typeface differed in any way from those printed in the old"
+    },
+    {
+     "id": "B",
+     "text": "whether the newspaper would save money by printing every copy in the new typeface"
+    },
+    {
+     "id": "C",
+     "text": "whether more copies were printed in the new typeface than were printed in the old"
+    },
+    {
+     "id": "D",
+     "text": "whether those districts ordinarily send in more letters of complaint than the others do"
+    },
+    {
+     "id": "E",
+     "text": "whether the editor had expected readers to like the new typeface better than the old"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Were those districts already the ones that complain more?",
+    "trap": "A would be a good question if the passage had not already answered it.",
+    "full": "If the first set of districts always complains more, the letters may show nothing about the typeface. If it usually complains no more than the others, the result is real evidence. Since the answer to D could go either way and matters both ways, it is the thing to find out.",
+    "per_choice": {
+     "A": "The passage says that the two versions were otherwise the same.",
+     "B": "Cost has nothing to do with which typeface readers prefer.",
+     "C": "The passage says that each was used for half of the copies.",
+     "E": "What the editor expected does not change what the letters show."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-ev-03",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "other_cause",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "The museum in Treve dates its wooden mask to about 1450, because a carbon test shows that the tree it was carved from died at about that time. But as the marks on it show, the mask was carved with a steel rasp of a kind that was first made in 1700. A dealer who has studied the marks concludes that the museum's carbon test must have given a false result.\n\nThe answer to which one of the following questions would be most useful in evaluating the dealer's conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Are there other wooden masks in the museum's collection that were carved with a rasp of the same kind?"
+    },
+    {
+     "id": "B",
+     "text": "Would the museum have bought the mask if it had been thought to date from after 1700?"
+    },
+    {
+     "id": "C",
+     "text": "Did carvers after 1700 ever work with wood from trees that had died long before?"
+    },
+    {
+     "id": "D",
+     "text": "Did carvers who used a rasp of this kind usually go over the marks with a finer tool?"
+    },
+    {
+     "id": "E",
+     "text": "How long did it take after 1700 for this kind of rasp to come into common use among carvers?"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The test dates the tree. The rasp dates the carving.",
+    "trap": "E helps to date the carving more closely, but the dealer's claim is about the test.",
+    "full": "If carvers sometimes used very old wood, the test and the marks can both be right: an old tree, carved much later. If they never did, one of the two must be wrong. So the answer to C bears directly on whether the test has to be false. It also shows the museum's own slip in dating the carving by the tree.",
+    "per_choice": {
+     "A": "Other masks do not tell us whether the test on this one was wrong.",
+     "B": "The museum's reasons for buying it do not affect the test.",
+     "D": "What carvers usually did about the marks tells us nothing about the age of the wood.",
+     "E": "This might narrow the date of carving. It does not bear on whether the test was right about the tree."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-ev-04",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "evidence",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "A rare inflammation of the lungs is four times as common in the Rill Valley as in the rest of the country. Health officials blame dust from the valley's only quarry. As evidence, they point out that nine-tenths of the people in the valley who have the illness live within five kilometers of the quarry.\n\nThe answer to which one of the following questions would be most helpful in evaluating the officials' argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "What proportion of all the people in the valley live within five kilometers of the quarry?"
+    },
+    {
+     "id": "B",
+     "text": "How much would it cost the quarry to reduce by nine-tenths the dust that reaches the valley's homes?"
+    },
+    {
+     "id": "C",
+     "text": "What proportion of the people who have the illness believe that it was caused by the quarry's dust?"
+    },
+    {
+     "id": "D",
+     "text": "What proportion of the people in the valley who have the illness live more than five kilometers from the quarry?"
+    },
+    {
+     "id": "E",
+     "text": "How much more common is the illness among people in the valley than it is among people elsewhere?"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Nine-tenths of the sick means little until you know the share of everyone.",
+    "trap": "D looks like the missing number, but it is only the other tenth of the same figure.",
+    "full": "If nine-tenths of all the valley's people live that close, the sick are simply where the people are. If only a tenth do, the figure is striking. A asks for the number that tells the two apart.",
+    "per_choice": {
+     "B": "About what to do if the officials are right, not whether they are.",
+     "C": "What the sick believe is not evidence of what made them sick.",
+     "D": "The passage already tells us: one-tenth.",
+     "E": "The passage already tells us: four times."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "lsat-lr-b-ev-05",
+   "exam": "lsat",
+   "section": "lr",
+   "type": "lr.evaluate",
+   "subtype": "plan",
+   "skills": [
+    "evaluate the argument"
+   ],
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "response": {
+    "kind": "one"
+   },
+   "stem": "Trucks now wait an average of three hours to be inspected at the border crossing at Lune, which has a single inspection lane. The director of the crossing plans to add a second lane, with a newly hired team of inspectors, that will work exactly as fast as the first. Since twice as many trucks will be inspected in an hour, she argues, the wait will be cut at least in half.\n\nWhich one of the following would it be most useful to determine in order to evaluate the director's argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "whether the drivers who use the crossing would be willing to pay a fee for a shorter wait"
+    },
+    {
+     "id": "B",
+     "text": "whether many trucks that now use other crossings would come to Lune if the wait there were shorter"
+    },
+    {
+     "id": "C",
+     "text": "whether each inspection in the second lane would take longer than an inspection in the first lane does"
+    },
+    {
+     "id": "D",
+     "text": "whether trucks wait longer to be inspected at Lune than they do at the other crossings on that border"
+    },
+    {
+     "id": "E",
+     "text": "whether inspectors would have to be moved from the first lane in order to run the second"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Her sum works only if the number of trucks stays about the same.",
+    "trap": "D compares crossings, but it does not ask what trucks would do once the wait changed.",
+    "full": "The director assumes that the same number of trucks will come. If a shorter wait draws many trucks from elsewhere, the line could grow back. The answer to B shows whether her figure can be trusted.",
+    "per_choice": {
+     "A": "No fee is proposed, and this does not bear on how long the wait will be.",
+     "C": "The passage says that the second lane will be as fast as the first.",
+     "D": "The plan is judged against the present wait at Lune, not against other crossings.",
+     "E": "The passage says that the second lane will have a newly hired team."
+    }
+   },
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original"
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

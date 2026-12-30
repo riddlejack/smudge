@@ -1,0 +1,2420 @@
+{
+ "format": 1,
+ "pack": "cpa-far-starter-1",
+ "exam": "cpa-far",
+ "title": "FAR starter set",
+ "licence": "CC BY 4.0",
+ "passages": [
+  {
+   "id": "cpa-far-sim-cash-flow-docs",
+   "exam": "cpa-far",
+   "kind": "tabs",
+   "title": "Tarrant Supply: 2026 cash flow documents",
+   "parts": [
+    {
+     "id": "t1",
+     "label": "Balance sheets",
+     "body": "|  | Dec 31, 2025 | Dec 31, 2026 |\n|---|---|---|\n| Cash | 82,000 | to be found |\n| Accounts receivable, net | 140,000 | 171,000 |\n| Inventory | 205,000 | 188,000 |\n| Prepaid expenses | 12,000 | 15,000 |\n| Equipment, at cost | 600,000 | 690,000 |\n| Accumulated depreciation | (210,000) | (235,000) |\n| Accounts payable | 96,000 | 118,000 |\n| Wages payable | 22,000 | 17,000 |\n| Notes payable | 250,000 | 300,000 |\n| Common stock | 300,000 | 340,000 |\n| Retained earnings | 161,000 | 239,000 |"
+    },
+    {
+     "id": "t2",
+     "label": "Income data",
+     "body": "| 2026 | Amount |\n|---|---|\n| Net income | 126,000 |\n| Depreciation expense | 61,000 |\n| Gain on sale of equipment | to be found |"
+    },
+    {
+     "id": "t3",
+     "label": "Equipment file",
+     "body": "One machine was sold for cash of \\$40,000. It had cost \\$70,000 and had accumulated depreciation of \\$36,000. All other changes in the equipment account are purchases for cash."
+    },
+    {
+     "id": "t4",
+     "label": "Minutes and bank letters",
+     "body": "- The board declared and paid dividends of \\$48,000.\n- Tarrant repaid \\$90,000 of old notes. The rest of the change in notes payable is new cash borrowing.\n- Common stock was issued for cash."
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   }
+  },
+  {
+   "id": "cpa-far-sim-year-end-docs",
+   "exam": "cpa-far",
+   "kind": "tabs",
+   "title": "Penrose Labs: closing file",
+   "parts": [
+    {
+     "id": "t1",
+     "label": "Receivables",
+     "body": "The allowance for credit losses opened 2026 with a credit balance of \\$6,400. During the year Penrose wrote off \\$9,100 and later collected \\$1,200 of accounts written off in an earlier year. Gross receivables at year end are \\$486,000. The expected loss model shows that \\$22,700 will not be collected."
+    },
+    {
+     "id": "t2",
+     "label": "Equipment",
+     "body": "A centrifuge was placed in service on April 1, 2026.\n\n| Item | Amount |\n|---|---|\n| Invoice price | 90,000 |\n| Delivery | 2,500 |\n| Installation and testing | 3,500 |\n| One-year service contract, from April 1 | 4,800 |\n\nLife: 5 years. Residual value: \\$6,000. Method: straight-line, by month."
+    },
+    {
+     "id": "t3",
+     "label": "Insurance",
+     "body": "On June 1, 2026, Penrose paid \\$30,000 for 24 months of cover starting that day and debited prepaid insurance."
+    },
+    {
+     "id": "t4",
+     "label": "Legal letter",
+     "body": "**Case 1.** A former supplier is suing. A loss is probable. The best estimate is \\$52,000, in a range of \\$40,000 to \\$75,000.\n\n**Case 2.** A customer claims \\$200,000. A loss is reasonably possible but not probable."
+    }
+   ],
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "cpa-far-current-liabilities",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.reporting",
+   "subtype": "business_financial_statements",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "At December 31, 2026, Orrin Co. owes accounts payable of \\$180,000, income tax payable of \\$35,000, a \\$400,000 note due June 2027, and bonds of \\$900,000, of which \\$100,000 is due in 2027. On February 10, 2027, before issuing its statements, Orrin replaced \\$250,000 of the note with a new loan due in 2030. Under U.S. GAAP, what are total current liabilities at December 31, 2026?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$315,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$365,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$465,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$715,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Take out of current debt only the part actually refinanced long term before the statements are issued.",
+    "trap": "Removing the full note.",
+    "full": "Refinancing on a long-term basis after year end but before issuance supports noncurrent classification up to the amount refinanced. \\$180,000 + \\$35,000 + (\\$400,000 - \\$250,000) + \\$100,000 = \\$465,000.",
+    "per_choice": {
+     "A": "This removes the whole note, though only part was refinanced.",
+     "B": "This leaves out the part of the bonds due in 2027.",
+     "D": "This ignores the long-term refinancing completed before issuance."
+    },
+    "refs": [
+     {
+      "name": "FASB Statement 6 (now Topic 470)",
+      "url": "https://storage.fasb.org/fas6.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-continuing-operations",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.reporting",
+   "subtype": "business_financial_statements",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "In 2026 a company had sales of \\$2,400,000, cost of sales of \\$1,500,000 and operating expenses of \\$520,000. A component that qualifies as a discontinued operation lost \\$90,000 before tax and was sold at a pretax gain of \\$30,000. None of these discontinued amounts is in the other figures. The tax rate is 25%. What is income from continuing operations?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$217,500"
+    },
+    {
+     "id": "B",
+     "text": "\\$240,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$285,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$380,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Stop before discontinued operations, and take tax off.",
+    "trap": "Going one step too far, to net income.",
+    "full": "Pretax income from continuing operations is \\$380,000. After 25% tax it is \\$285,000. The discontinued loss, net of tax, is shown on its own line below.",
+    "per_choice": {
+     "A": "This subtracts the operating loss of the discontinued component.",
+     "B": "This is net income. Discontinued operations come after continuing operations.",
+     "D": "This is before tax."
+    },
+    "refs": [
+     {
+      "name": "FASB Statement 144 (now Topic 360)",
+      "url": "https://storage.fasb.org/fas144.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-oci-total",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.reporting",
+   "subtype": "business_financial_statements",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "For 2026 a company has these pretax items: an unrealized loss of \\$18,000 on available-for-sale debt securities with no credit loss, a gain of \\$26,000 from translating a foreign subsidiary, an unrealized loss of \\$11,000 on trading debt securities, and an actuarial loss of \\$7,000 on a pension plan that it does not recognize at once in income. Ignoring tax, what is other comprehensive income?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "(\\$10,000)"
+    },
+    {
+     "id": "B",
+     "text": "\\$1,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$8,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$19,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Trading gains and losses go to net income. The other three go to OCI.",
+    "trap": "Putting every unrealized item in OCI.",
+    "full": "\\$26,000 - \\$18,000 - \\$7,000 = \\$1,000. The trading loss of \\$11,000 is in net income.",
+    "per_choice": {
+     "A": "Trading losses belong in net income.",
+     "C": "This leaves out the pension loss.",
+     "D": "This leaves out the available-for-sale loss."
+    },
+    "refs": [
+     {
+      "name": "FASB Statement 130 (now Topic 220)",
+      "url": "https://storage.fasb.org/fas130.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "FASB Statement 115 (now Topic 320)",
+      "url": "https://storage.fasb.org/fas115.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-operating-cash",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.reporting",
+   "subtype": "statement_of_cash_flows",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A company reports net income of \\$310,000, depreciation of \\$64,000 and a gain of \\$12,000 on the sale of equipment for \\$40,000. During the year accounts receivable rose \\$28,000, inventory fell \\$9,000 and accounts payable fell \\$15,000. What is net cash from operating activities?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$328,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$352,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$358,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$368,000"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Take out the gain, add back depreciation, then adjust for each working capital change.",
+    "trap": "Getting the sign of the gain or of payables wrong.",
+    "full": "\\$310,000 + \\$64,000 - \\$12,000 - \\$28,000 + \\$9,000 - \\$15,000 = \\$328,000.",
+    "per_choice": {
+     "B": "This adds the gain instead of subtracting it.",
+     "C": "This adds the fall in accounts payable instead of subtracting it.",
+     "D": "This includes the sale proceeds, which are an investing inflow."
+    },
+    "refs": [
+     {
+      "name": "FASB Statement 95 (now Topic 230)",
+      "url": "https://storage.fasb.org/fas95.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-financing-cash",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.reporting",
+   "subtype": "statement_of_cash_flows",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "During 2026 a company borrowed \\$500,000 from a bank, repaid \\$120,000 of loan principal, paid \\$38,000 of interest, declared dividends of \\$60,000 and paid \\$45,000 of them, and issued stock worth \\$200,000 in exchange for land. What is net cash from financing activities under U.S. GAAP?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$297,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$320,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$335,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$535,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Count cash with lenders’ principal and owners only.",
+    "trap": "Placing interest paid in financing.",
+    "full": "\\$500,000 - \\$120,000 - \\$45,000 = \\$335,000. Interest is operating, and the land exchange is disclosed as a noncash transaction.",
+    "per_choice": {
+     "A": "Interest paid is an operating outflow under U.S. GAAP.",
+     "B": "Use dividends paid, not dividends declared.",
+     "D": "Stock issued for land involves no cash."
+    },
+    "refs": [
+     {
+      "name": "FASB Statement 95 (now Topic 230)",
+      "url": "https://storage.fasb.org/fas95.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-intercompany-profit",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.reporting",
+   "subtype": "consolidated_statements",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "Parent sold goods to its wholly owned subsidiary for \\$600,000 during 2026, at a markup of 25% on cost. At year end the subsidiary still held 40% of the goods. By how much must consolidated inventory be reduced in the elimination?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$48,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$60,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$120,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$240,000"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Turn the markup on cost into profit, then take only the share still in inventory.",
+    "trap": "Using 25% of the selling price.",
+    "full": "Cost was \\$600,000 / 1.25 = \\$480,000, so profit was \\$120,000. The 40% still on hand carries \\$48,000 of profit the group has not earned.",
+    "per_choice": {
+     "B": "This applies 25% to the selling price. The markup is on cost.",
+     "C": "This removes profit on goods that were already sold to outsiders.",
+     "D": "This removes the whole transfer price, not just the profit."
+    },
+    "refs": [
+     {
+      "name": "FASB Statement 160 (now Topic 810)",
+      "url": "https://storage.fasb.org/fas160.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-nci-income",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.reporting",
+   "subtype": "consolidated_statements",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "Parent owns 80% of Sub. For 2026 Parent’s own income, before any income from Sub, is \\$700,000. Sub reports net income of \\$150,000. Amortization of fair value adjustments from the acquisition is \\$20,000 for the year and is not on Sub’s books. There are no other intercompany items. What net income is attributable to the noncontrolling interest?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$10,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$26,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$30,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$104,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Adjust the subsidiary’s income first, then take 20%.",
+    "trap": "Applying 20% to the subsidiary’s book income.",
+    "full": "Sub’s adjusted income is \\$150,000 - \\$20,000 = \\$130,000. The noncontrolling interest gets 20%, or \\$26,000.",
+    "per_choice": {
+     "A": "This charges all of the amortization to the noncontrolling interest.",
+     "C": "This leaves out the amortization of fair value adjustments.",
+     "D": "This is the parent’s share."
+    },
+    "refs": [
+     {
+      "name": "FASB Statement 160 (now Topic 810)",
+      "url": "https://storage.fasb.org/fas160.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-nfp-release",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.reporting",
+   "subtype": "not_for_profit_financial_statements",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "In 2026 a nongovernmental nonprofit received \\$300,000 of gifts with no donor limits and \\$120,000 restricted to a youth program. It spent \\$80,000 of the restricted money on that program in 2026. Total expenses, including that program, were \\$330,000. By how much did net assets without donor restrictions change?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "(\\$110,000)"
+    },
+    {
+     "id": "B",
+     "text": "(\\$30,000)"
+    },
+    {
+     "id": "C",
+     "text": "\\$50,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$90,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Money released from restriction moves into the unrestricted class, where all expenses are reported.",
+    "trap": "Forgetting the release.",
+    "full": "\\$300,000 of gifts + \\$80,000 released - \\$330,000 of expenses = \\$50,000. The other \\$40,000 stays in net assets with donor restrictions.",
+    "per_choice": {
+     "A": "This subtracts the program cost a second time.",
+     "B": "This leaves out the release of restricted money that was spent.",
+     "D": "This counts all of the restricted gifts, spent or not."
+    },
+    "refs": [
+     {
+      "name": "ASU 2016-14, Topic 958",
+      "url": "https://storage.fasb.org/ASU%202016-14.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-conditional-gift",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.transactions",
+   "subtype": "nfp_contributions",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A foundation sends a nonprofit clinic \\$200,000 in November 2026. The agreement says that the clinic must treat 1,000 patients in 2027 and must return the money if it does not. At December 31, 2026, how does the clinic report the \\$200,000?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "As revenue without donor restrictions"
+    },
+    {
+     "id": "B",
+     "text": "Only in the notes, with no entry"
+    },
+    {
+     "id": "C",
+     "text": "As revenue with donor restrictions"
+    },
+    {
+     "id": "D",
+     "text": "As a liability"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "A barrier plus a right of return makes the gift conditional.",
+    "trap": "Confusing a condition with a restriction.",
+    "full": "The agreement has a measurable barrier (1,000 patients) and a right of return. Until the barrier is overcome, cash received in advance is a refundable advance, which is a liability.",
+    "per_choice": {
+     "A": "No revenue is recognized until the barrier is overcome.",
+     "B": "Cash was received, so an entry is needed.",
+     "C": "A restriction limits how money is used. This is a condition on keeping it."
+    },
+    "refs": [
+     {
+      "name": "ASU 2018-08, Topic 958",
+      "url": "https://storage.fasb.org/ASU%202018-08.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-fund-basis",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.reporting",
+   "subtype": "state_and_local_government_concepts",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A city runs a water utility that charges customers fees meant to cover its costs. Which fund type and basis of accounting apply in the fund statements?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Special revenue fund, modified accrual basis"
+    },
+    {
+     "id": "B",
+     "text": "Enterprise fund, modified accrual basis"
+    },
+    {
+     "id": "C",
+     "text": "Internal service fund, accrual basis"
+    },
+    {
+     "id": "D",
+     "text": "Enterprise fund, accrual basis"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Fees from the public that cover costs mean an enterprise fund, a proprietary type.",
+    "trap": "Using modified accrual for every government fund.",
+    "full": "Enterprise funds are proprietary. They use the economic resources measurement focus and the accrual basis. Modified accrual belongs to governmental funds.",
+    "per_choice": {
+     "A": "Special revenue funds hold revenue limited to a purpose, not a business run on fees.",
+     "B": "Proprietary funds use the accrual basis.",
+     "C": "Internal service funds sell mainly to other departments of the government."
+    },
+    "refs": [
+     {
+      "name": "GASB Statement No. 34",
+      "url": "https://storage.gasb.org/GASBS%2034.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-filing-deadline",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.reporting",
+   "subtype": "public_company_reporting",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A large accelerated filer has a December 31, 2026 fiscal year end. It is a domestic company. How many days after year end is its Form 10-K due?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "45"
+    },
+    {
+     "id": "B",
+     "text": "60"
+    },
+    {
+     "id": "C",
+     "text": "75"
+    },
+    {
+     "id": "D",
+     "text": "90"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Largest companies have the shortest time: 60 days.",
+    "trap": "Using the 75 days given to other accelerated filers.",
+    "full": "Form 10-K is due 60 days after year end for large accelerated filers, 75 days for accelerated filers and 90 days for all others.",
+    "per_choice": {
+     "A": "This is not a deadline for an annual report.",
+     "C": "This is the time given to an accelerated filer that is not large.",
+     "D": "This is the time given to filers that are not accelerated."
+    },
+    "refs": [
+     {
+      "name": "17 CFR 249.310",
+      "url": "https://www.law.cornell.edu/cfr/text/17/249.310",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-cash-to-accrual",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.reporting",
+   "subtype": "special_purpose_frameworks",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A dental practice keeps its books on the cash basis. In 2026 it collected \\$520,000 from patients. Accounts receivable were \\$64,000 at the start of the year and \\$81,000 at the end. Advance payments from patients were \\$15,000 at the start and \\$9,000 at the end. What is accrual basis revenue for 2026?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$509,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$531,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$537,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$543,000"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Add the rise in receivables and the fall in advances.",
+    "trap": "Reversing the sign for advance payments.",
+    "full": "\\$520,000 + (\\$81,000 - \\$64,000) + (\\$15,000 - \\$9,000) = \\$543,000.",
+    "per_choice": {
+     "A": "This subtracts the rise in receivables, which is revenue not yet collected.",
+     "B": "This subtracts the fall in advances. Using up advances means that they were earned.",
+     "C": "This ignores the change in advance payments."
+    },
+    "refs": [
+     {
+      "name": "ASU 2014-09, Topic 606",
+      "url": "https://storage.fasb.org/ASU%202014-09_Section%20A.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-current-ratio",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.reporting",
+   "subtype": "ratios_and_performance_metrics",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A company has a current ratio of 1.6 and a quick ratio of 0.9. It uses cash to pay off \\$50,000 of accounts payable. What happens to the two ratios?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Both ratios rise"
+    },
+    {
+     "id": "B",
+     "text": "The current ratio falls and the quick ratio rises"
+    },
+    {
+     "id": "C",
+     "text": "Both ratios fall"
+    },
+    {
+     "id": "D",
+     "text": "The current ratio rises and the quick ratio falls"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Taking the same amount off top and bottom moves a ratio away from 1.",
+    "trap": "Assuming that both ratios always move together.",
+    "full": "With current assets 160 and liabilities 100, paying 10 gives 150/90 = 1.67. With quick assets 90, it gives 80/90 = 0.89. Above 1 rises, below 1 falls.",
+    "per_choice": {
+     "A": "Only a ratio that starts above 1 goes up.",
+     "B": "This has the two effects the wrong way round.",
+     "C": "The current ratio starts above 1, so it goes up."
+    }
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-basic-eps",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.reporting",
+   "subtype": "public_company_reporting",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "A company had 200,000 common shares outstanding on January 1, 2026. It issued 60,000 shares for cash on April 1 and distributed a 10% stock dividend on October 1. Net income was \\$880,000, and dividends on cumulative preferred stock for the year were \\$66,000. What is basic earnings per share?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$2.85"
+    },
+    {
+     "id": "B",
+     "text": "\\$3.02"
+    },
+    {
+     "id": "C",
+     "text": "\\$3.27"
+    },
+    {
+     "id": "D",
+     "text": "\\$3.32"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Weight shares by time, and treat the stock dividend as if it had always existed.",
+    "trap": "Weighting the stock dividend only from October.",
+    "full": "Weighted shares: (200,000 × 3/12 + 260,000 × 9/12) × 1.10 = 269,500. Income for common holders is \\$880,000 - \\$66,000 = \\$814,000. The result is \\$3.02 a share.",
+    "per_choice": {
+     "A": "This uses year-end shares instead of the weighted average.",
+     "C": "This does not take out the preferred dividends.",
+     "D": "This leaves out the stock dividend."
+    },
+    "refs": [
+     {
+      "name": "FASB Statement 128 (now Topic 260)",
+      "url": "https://storage.fasb.org/fas128.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-equity-securities",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.balance",
+   "subtype": "investments",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "In 2026 a company bought shares of a listed company for \\$80,000, a stake of less than 1%. At year end they are worth \\$71,000. The company plans to hold them for years. Under U.S. GAAP, where does the \\$9,000 decline go?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Net income, but only if the decline is not temporary"
+    },
+    {
+     "id": "B",
+     "text": "Other comprehensive income"
+    },
+    {
+     "id": "C",
+     "text": "Nowhere, until the shares are sold"
+    },
+    {
+     "id": "D",
+     "text": "Net income"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Marketable equity securities are at fair value through net income, whatever the plan.",
+    "trap": "Using the available-for-sale rule for shares.",
+    "full": "Topic 321 requires equity securities with readily determinable fair values, other than equity method and consolidated holdings, to be measured at fair value with changes in net income.",
+    "per_choice": {
+     "A": "The old test for a lasting decline no longer applies to these shares.",
+     "B": "That treatment is for available-for-sale debt securities, not shares.",
+     "C": "Shares with a readily determinable fair value are remeasured each period."
+    },
+    "refs": [
+     {
+      "name": "ASU 2016-01, Topic 321",
+      "url": "https://storage.fasb.org/ASU%202016-01.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-patent-defense",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.balance",
+   "subtype": "intangible_assets",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A company bought a patent on January 1, 2022 for \\$360,000 and amortizes it over 12 years with no residual value. On January 1, 2026, it paid \\$54,000 in legal fees and won a suit defending the patent. The useful life did not change. Under U.S. GAAP, what is amortization expense for 2026?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$30,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$34,500"
+    },
+    {
+     "id": "C",
+     "text": "\\$36,750"
+    },
+    {
+     "id": "D",
+     "text": "\\$84,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Add the winning legal cost to book value, then spread it over the years left.",
+    "trap": "Going back to the original 12 years.",
+    "full": "Book value on January 1, 2026 is \\$240,000. Adding \\$54,000 gives \\$294,000, spread over 8 remaining years: \\$36,750.",
+    "per_choice": {
+     "A": "This leaves out the cost of the successful defense.",
+     "B": "This adds the legal fees to the original cost and spreads that over the original 12 years.",
+     "D": "This expenses the legal fees at once, the treatment for a lost suit."
+    },
+    "refs": [
+     {
+      "name": "FASB Statement 142 (now Topic 350)",
+      "url": "https://storage.fasb.org/fas142.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-bank-rec",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.balance",
+   "subtype": "cash_and_cash_equivalents",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A bank statement shows \\$41,800 at year end. Deposits in transit are \\$8,600 and outstanding checks are \\$5,200. The bank returned a customer’s \\$1,450 check for insufficient funds and charged a \\$60 fee, and the company has recorded neither. What cash balance should the company report?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$36,600"
+    },
+    {
+     "id": "B",
+     "text": "\\$38,400"
+    },
+    {
+     "id": "C",
+     "text": "\\$43,690"
+    },
+    {
+     "id": "D",
+     "text": "\\$45,200"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "From the bank side, only timing items need adjusting.",
+    "trap": "Subtracting the returned check and fee from the bank balance again.",
+    "full": "\\$41,800 + \\$8,600 - \\$5,200 = \\$45,200. The returned check and fee are corrections to the company’s books.",
+    "per_choice": {
+     "A": "This leaves out the deposits in transit.",
+     "B": "This reverses the signs of the two timing items.",
+     "C": "The bank balance already reflects the returned check and the fee."
+    }
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-credit-loss-expense",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.balance",
+   "subtype": "trade_receivables",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A company estimates expected credit losses with an aging schedule at December 31, 2026: current \\$420,000 at 1%, 1 to 60 days late \\$110,000 at 6%, and more than 60 days late \\$50,000 at 30%. Before adjustment the allowance has a debit balance of \\$3,800. What credit loss expense is recorded?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$22,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$25,800"
+    },
+    {
+     "id": "C",
+     "text": "\\$29,600"
+    },
+    {
+     "id": "D",
+     "text": "\\$33,400"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "The schedule gives the ending allowance. The expense is whatever gets you there.",
+    "trap": "Treating the debit balance as if it were a credit.",
+    "full": "The required allowance is \\$25,800. Starting from a debit of \\$3,800, the expense is \\$25,800 + \\$3,800 = \\$29,600.",
+    "per_choice": {
+     "A": "A debit balance is a shortfall. It adds to the expense.",
+     "B": "This ignores the balance already in the allowance.",
+     "D": "This adds the debit balance twice."
+    },
+    "refs": [
+     {
+      "name": "ASU 2016-13, Topic 326",
+      "url": "https://storage.fasb.org/ASU%202016-13.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-lower-nrv",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.balance",
+   "subtype": "inventory",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A company uses FIFO and applies the inventory measurement rule item by item. At year end it holds the items below. What amount should it report for inventory?\n\n| Item | Units | Cost per unit | Net realizable value per unit | Replacement cost per unit |\n|---|---|---|---|---|\n| A | 400 | \\$22.00 | \\$19.00 | \\$18.00 |\n| B | 300 | \\$35.00 | \\$41.00 | \\$33.00 |\n| C | 500 | \\$14.00 | \\$12.50 | \\$13.00 |",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$23,350"
+    },
+    {
+     "id": "B",
+     "text": "\\$24,350"
+    },
+    {
+     "id": "C",
+     "text": "\\$26,150"
+    },
+    {
+     "id": "D",
+     "text": "\\$26,300"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Under FIFO, take the lower of cost and net realizable value for each item.",
+    "trap": "Using replacement cost. It matters only under LIFO and the retail method, where it is held between a ceiling and a floor.",
+    "full": "A at \\$19.00, B at \\$35.00 and C at \\$12.50 give \\$7,600 + \\$10,500 + \\$6,250 = \\$24,350.",
+    "per_choice": {
+     "A": "This uses replacement cost for items A and B, which FIFO companies no longer do.",
+     "C": "This marks item B up above its cost.",
+     "D": "This is cost for every item, though A and C are worth less."
+    },
+    "refs": [
+     {
+      "name": "ASU 2015-11, Topic 330",
+      "url": "https://storage.fasb.org/ASU%202015-11.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-goods-in-transit",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.balance",
+   "subtype": "inventory",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A year-end count shows \\$365,000 of goods at cost in the warehouse. That count includes \\$31,000 of goods held on consignment for another company. Not counted are \\$24,000 of goods bought FOB shipping point, still on the way, and goods costing \\$17,000 sold FOB destination, also on the way. What is the correct inventory?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$351,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$358,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$375,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$406,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Ask who owns each item at year end.",
+    "trap": "Counting consigned goods because they are on the shelf.",
+    "full": "\\$365,000 - \\$31,000 held for others + \\$24,000 bought and shipped + \\$17,000 sold but not delivered = \\$375,000.",
+    "per_choice": {
+     "A": "This leaves out goods bought FOB shipping point.",
+     "B": "This leaves out goods sold FOB destination that have not arrived.",
+     "D": "This keeps the goods that belong to another company."
+    },
+    "refs": [
+     {
+      "name": "OpenStax, Principles of Financial Accounting 10.1",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/10-1-describe-and-demonstrate-the-basic-inventory-valuation-methods-and-their-cost-flow-assumptions",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-impairment",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.balance",
+   "subtype": "property_plant_and_equipment",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A machine that is held and used has a carrying amount of \\$900,000. It is expected to bring in undiscounted future cash flows of \\$860,000. Its fair value is \\$710,000, and it would cost \\$25,000 to sell. What impairment loss is recognized?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$0"
+    },
+    {
+     "id": "B",
+     "text": "\\$40,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$190,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$215,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Test with undiscounted cash flows. Measure with fair value.",
+    "trap": "Measuring the loss with the undiscounted cash flows.",
+    "full": "\\$860,000 is less than \\$900,000, so the amount is not recoverable. The loss is \\$900,000 - \\$710,000 = \\$190,000. Selling costs are ignored for an asset held and used.",
+    "per_choice": {
+     "A": "Cash flows are below the carrying amount, so the asset fails the test.",
+     "B": "Undiscounted cash flows decide whether there is a loss, not how much.",
+     "D": "Selling costs count only for assets held for sale."
+    },
+    "refs": [
+     {
+      "name": "FASB Statement 144 (now Topic 360)",
+      "url": "https://storage.fasb.org/fas144.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-capitalized-interest",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.balance",
+   "subtype": "property_plant_and_equipment",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A company built its own plant during all of 2026. Average accumulated expenditures were \\$1,500,000. It had a \\$1,000,000 construction loan at 8% and \\$2,000,000 of other debt at 5%, both outstanding all year. How much interest is capitalized?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$75,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$105,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$120,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$180,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Use the construction loan rate up to the loan, then the rate on other debt for the rest.",
+    "trap": "Capitalizing all interest incurred.",
+    "full": "\\$1,000,000 × 8% + \\$500,000 × 5% = \\$105,000. That is below the actual interest of \\$180,000, so all of it is capitalized.",
+    "per_choice": {
+     "A": "This leaves out the higher rate on the construction loan.",
+     "C": "This applies the construction loan rate to spending beyond that loan.",
+     "D": "This is all interest for the year, more than the project could have avoided."
+    },
+    "refs": [
+     {
+      "name": "FASB Statement 34 (now Subtopic 835-20)",
+      "url": "https://storage.fasb.org/fas34.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-held-to-maturity",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.balance",
+   "subtype": "investments",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "On January 1, 2026, a company paid \\$463,202 for bonds with a face amount of \\$500,000 and a 6% coupon paid each December 31. The yield is 8%. It will hold them to maturity. No credit loss is expected. Rounded to the dollar, what is the carrying amount at December 31, 2026?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$456,146"
+    },
+    {
+     "id": "B",
+     "text": "\\$463,202"
+    },
+    {
+     "id": "C",
+     "text": "\\$470,258"
+    },
+    {
+     "id": "D",
+     "text": "\\$473,202"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Interest income minus cash received is added to a discount bond.",
+    "trap": "Applying the yield to face.",
+    "full": "Interest income is \\$463,202 × 8% = \\$37,056.16. Cash received is \\$30,000. The difference, \\$7,056.16, brings the carrying amount to \\$470,258.",
+    "per_choice": {
+     "A": "This subtracts the amortization. The carrying amount of a discount bond grows toward face.",
+     "B": "This skips the discount amortization for the year.",
+     "D": "This applies 8% to the face amount instead of the carrying amount."
+    },
+    "refs": [
+     {
+      "name": "FASB Statement 115 (now Topic 320)",
+      "url": "https://storage.fasb.org/fas115.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-equity-method",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.balance",
+   "subtype": "investments",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "On January 1, 2026, Investor paid \\$900,000 for 30% of Investee and gained significant influence. Investee’s net assets had a book value of \\$2,400,000. The whole excess of cost relates to equipment with 10 years left. In 2026 Investee earned \\$400,000 and paid dividends of \\$150,000. What is the investment’s carrying amount at December 31, 2026?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$957,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$975,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$1,002,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$1,047,000"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Add the share of income, subtract dividends and the amortization of the excess.",
+    "trap": "Forgetting to amortize the excess tied to equipment.",
+    "full": "The excess is \\$900,000 - 30% × \\$2,400,000 = \\$180,000, or \\$18,000 a year. \\$900,000 + \\$120,000 - \\$45,000 - \\$18,000 = \\$957,000.",
+    "per_choice": {
+     "B": "This leaves out the extra depreciation on the equipment.",
+     "C": "Dividends reduce the investment. This leaves them out.",
+     "D": "This adds dividends instead of subtracting them."
+    },
+    "refs": [
+     {
+      "name": "APB Opinion 18, as amended (now Topic 323)",
+      "url": "https://storage.fasb.org/APB%2018.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-bond-issue-costs",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.balance",
+   "subtype": "debt",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A company issues bonds with a face amount of \\$2,000,000 at 97 and pays \\$24,000 to underwriters and lawyers for the issue. What is the bonds’ carrying amount right after issue?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$1,916,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$1,940,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$1,964,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$1,976,000"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Subtract both the discount and the issue costs from face.",
+    "trap": "Showing issue costs as an asset.",
+    "full": "\\$2,000,000 × 97% - \\$24,000 = \\$1,916,000. Issue costs are shown as a direct deduction from the debt, like a discount.",
+    "per_choice": {
+     "B": "Issue costs are not a separate asset. They reduce the debt.",
+     "C": "This adds the issue costs to the debt.",
+     "D": "This leaves out the discount."
+    },
+    "refs": [
+     {
+      "name": "ASU 2015-03, Subtopic 835-30",
+      "url": "https://storage.fasb.org/ASU%202015-03.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-treasury-stock",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.balance",
+   "subtype": "equity",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A company that uses the cost method bought 10,000 of its own shares at \\$30. It later reissued 4,000 at \\$36, then 5,000 at \\$25. There was no earlier paid-in capital from treasury stock. What did the last sale do to retained earnings?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "Did not change it"
+    },
+    {
+     "id": "B",
+     "text": "Reduced it by \\$25,000"
+    },
+    {
+     "id": "C",
+     "text": "Reduced it by \\$4,000"
+    },
+    {
+     "id": "D",
+     "text": "Reduced it by \\$1,000"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "Shortfalls use up paid-in capital from treasury stock first, then retained earnings.",
+    "trap": "Charging the whole shortfall to retained earnings.",
+    "full": "The first sale put 4,000 × \\$6 = \\$24,000 in paid-in capital. The second fell short by 5,000 × \\$5 = \\$25,000. Paid-in capital absorbs \\$24,000, and retained earnings the last \\$1,000.",
+    "per_choice": {
+     "A": "The shortfall is larger than the paid-in capital available.",
+     "B": "The \\$24,000 credited to paid-in capital by the first sale is used up before retained earnings.",
+     "C": "This does not use the right amount of paid-in capital from the first sale."
+    },
+    "refs": [
+     {
+      "name": "OpenStax, Principles of Financial Accounting 14.2",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/14-2-analyze-and-record-transactions-for-the-issuance-and-repurchase-of-stock",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-loss-range",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.transactions",
+   "subtype": "contingencies_and_commitments",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A company is being sued. Its lawyers say a loss is probable and will be between \\$400,000 and \\$900,000, with no amount in that range more likely than another. The lawyers’ fees will be about \\$60,000 more, and the company expenses legal fees as incurred. Under U.S. GAAP, what liability does it accrue for the lawsuit?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$400,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$460,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$650,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$900,000"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Probable, with no best estimate in the range: accrue the low end.",
+    "trap": "Using the midpoint.",
+    "full": "When no amount in the range is a better estimate than another, the minimum is accrued. The exposure to an additional \\$500,000 is disclosed if it is at least reasonably possible.",
+    "per_choice": {
+     "B": "Fees are expensed as the work is done under this company’s policy.",
+     "C": "The middle is used only if it is the best estimate.",
+     "D": "GAAP does not require the worst case."
+    },
+    "refs": [
+     {
+      "name": "FASB Interpretation 14 (now Subtopic 450-20)",
+      "url": "https://storage.fasb.org/fin%2014.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-estimate-change",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.transactions",
+   "subtype": "accounting_changes_and_error_corrections",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "Equipment bought on January 1, 2022 for \\$500,000 was depreciated straight-line over 10 years with a residual value of \\$20,000. At the start of 2026 the company decides that it will last only 3 more years, with a residual value of \\$8,000. What is depreciation for 2026?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$68,571"
+    },
+    {
+     "id": "B",
+     "text": "\\$70,286"
+    },
+    {
+     "id": "C",
+     "text": "\\$100,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$102,667"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Take today’s book value less the new residual, over the years left.",
+    "trap": "Going back to correct earlier years.",
+    "full": "Book value after 4 years is \\$308,000. (\\$308,000 - \\$8,000) / 3 = \\$100,000. A change in estimate affects the current and future years only.",
+    "per_choice": {
+     "A": "This uses original cost and the old residual value.",
+     "B": "This restarts from original cost over a 7-year total life.",
+     "D": "This leaves out the new residual value."
+    },
+    "refs": [
+     {
+      "name": "FASB Statement 154 (now Topic 250)",
+      "url": "https://storage.fasb.org/fas154.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-error-correction",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.transactions",
+   "subtype": "accounting_changes_and_error_corrections",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "In 2026 a company finds that its inventory at December 31, 2024 was overstated by \\$48,000, and that depreciation of \\$30,000 for 2025 was never recorded. Inventory at December 31, 2025 was correct. Only 2026 statements are presented. The tax rate is 25%. What adjustment is made to retained earnings at January 1, 2026?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "A decrease of \\$30,000"
+    },
+    {
+     "id": "B",
+     "text": "A decrease of \\$58,500"
+    },
+    {
+     "id": "C",
+     "text": "A decrease of \\$36,000"
+    },
+    {
+     "id": "D",
+     "text": "A decrease of \\$22,500"
+    }
+   ],
+   "key": "D",
+   "explanation": {
+    "key_step": "An ending inventory error reverses in the next year. Missing depreciation does not.",
+    "trap": "Correcting an error that has already washed out.",
+    "full": "The 2024 inventory error overstated 2024 income and understated 2025 income by the same amount. Only the depreciation remains: \\$30,000 × 75% = \\$22,500.",
+    "per_choice": {
+     "A": "This leaves out the tax effect.",
+     "B": "The inventory error reversed itself in 2025, so it no longer affects retained earnings.",
+     "C": "This corrects the inventory error, which has already reversed, and misses the depreciation."
+    },
+    "refs": [
+     {
+      "name": "FASB Statement 154 (now Topic 250)",
+      "url": "https://storage.fasb.org/fas154.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-allocate-price",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.transactions",
+   "subtype": "revenue_recognition",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A company sells a machine, two years of service and training together for \\$127,500. Sold alone, they cost \\$90,000, \\$40,000 and \\$20,000. Nothing suggests that the discount belongs to one item. The machine is delivered on December 1, 2026. How much revenue is recognized for the machine?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$42,500"
+    },
+    {
+     "id": "B",
+     "text": "\\$67,500"
+    },
+    {
+     "id": "C",
+     "text": "\\$76,500"
+    },
+    {
+     "id": "D",
+     "text": "\\$90,000"
+    }
+   ],
+   "key": "C",
+   "explanation": {
+    "key_step": "Share the price in proportion to standalone selling prices.",
+    "trap": "Loading the discount onto one item.",
+    "full": "Standalone prices add up to \\$150,000. The machine is 60% of that, so it gets \\$76,500.",
+    "per_choice": {
+     "A": "This splits the price evenly, ignoring standalone prices.",
+     "B": "This gives the machine the whole discount.",
+     "D": "This gives the machine none of the discount."
+    },
+    "refs": [
+     {
+      "name": "ASU 2014-09, Topic 606",
+      "url": "https://storage.fasb.org/ASU%202014-09_Section%20A.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-cost-to-cost",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.transactions",
+   "subtype": "revenue_recognition",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A builder recognizes revenue over time by comparing costs incurred with total expected costs. The contract price is \\$6,000,000. In 2025 it spent \\$1,200,000 and expected total costs of \\$4,800,000. In 2026 it spent \\$2,650,000 more and raised its estimate of total costs to \\$5,500,000. What revenue is recognized in 2026?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$2,700,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$2,890,909"
+    },
+    {
+     "id": "C",
+     "text": "\\$3,312,500"
+    },
+    {
+     "id": "D",
+     "text": "\\$4,200,000"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Find revenue to date with the new estimate, then subtract 2025 revenue.",
+    "trap": "Reporting cumulative revenue as the year’s revenue.",
+    "full": "2025: \\$1,200,000/\\$4,800,000 = 25%, or \\$1,500,000. To date: \\$3,850,000/\\$5,500,000 = 70%, or \\$4,200,000. For 2026: \\$2,700,000.",
+    "per_choice": {
+     "B": "This uses only 2026 costs, so the change in estimate for 2025 is missed.",
+     "C": "This uses the old estimate of total costs.",
+     "D": "This is revenue to date. Take off what was recognized in 2025."
+    },
+    "refs": [
+     {
+      "name": "ASU 2014-09, Topic 606",
+      "url": "https://storage.fasb.org/ASU%202014-09_Section%20A.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-agent-revenue",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.transactions",
+   "subtype": "revenue_recognition",
+   "difficulty": 2,
+   "difficulty_basis": "guess",
+   "stem": "A website lets bakeries sell to the public. Each bakery sets its own prices, bakes the goods, ships them and handles refunds. The site collected \\$850,000 from buyers in 2026 and kept 12%. What revenue does the site report?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$0"
+    },
+    {
+     "id": "B",
+     "text": "\\$102,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$748,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$850,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "A seller that never controls the goods is an agent and reports its fee.",
+    "trap": "Reporting everything that passes through the bank account.",
+    "full": "The bakeries are the principals: they are responsible for the goods, hold the inventory and set prices. The site reports \\$850,000 × 12% = \\$102,000.",
+    "per_choice": {
+     "A": "The commission is the site’s own revenue.",
+     "C": "This is the amount passed on to the bakeries.",
+     "D": "This is gross. The site never controls the goods."
+    },
+    "refs": [
+     {
+      "name": "ASU 2014-09, Topic 606",
+      "url": "https://storage.fasb.org/ASU%202014-09_Section%20A.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-deferred-tax-expense",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.transactions",
+   "subtype": "income_taxes",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "For its first year a company has pretax book income of \\$800,000. That includes \\$30,000 of tax-exempt municipal interest and \\$40,000 of warranty expense that is not deductible until paid. Tax depreciation is \\$120,000 more than book depreciation. The tax rate is 25% for all years. What is deferred tax expense, net?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$20,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$27,500"
+    },
+    {
+     "id": "C",
+     "text": "\\$30,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$40,000"
+    }
+   ],
+   "key": "A",
+   "explanation": {
+    "key_step": "Only differences that reverse create deferred tax. Net the asset against the liability.",
+    "trap": "Including the permanent difference.",
+    "full": "Depreciation creates a liability of \\$30,000. Warranties create an asset of \\$10,000. The net expense is \\$20,000. Current tax is 25% × \\$690,000 = \\$172,500.",
+    "per_choice": {
+     "B": "Municipal interest never reverses, so it has no deferred tax.",
+     "C": "This leaves out the deferred tax asset for warranties.",
+     "D": "This adds the warranty asset to the depreciation liability."
+    },
+    "refs": [
+     {
+      "name": "FASB Statement 109 (now Topic 740)",
+      "url": "https://storage.fasb.org/fas109.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-principal-market",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.transactions",
+   "subtype": "fair_value_measurements",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A company holds an asset that trades in two markets it can reach. Market 1, where most of the trading takes place, has a price of \\$52, and it costs \\$3 to sell there. Market 2 has a price of \\$54, and it costs \\$2 to sell there. What is the asset’s fair value per unit?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$49"
+    },
+    {
+     "id": "B",
+     "text": "\\$52"
+    },
+    {
+     "id": "C",
+     "text": "\\$52.50"
+    },
+    {
+     "id": "D",
+     "text": "\\$54"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Use the price in the principal market, with no deduction for selling costs.",
+    "trap": "Choosing the better price even though a principal market exists.",
+    "full": "If there is a principal market, its price is fair value even if another market pays more. Costs to sell belong to the transaction, not the asset.",
+    "per_choice": {
+     "A": "Transaction costs are not part of fair value.",
+     "C": "Markets are not averaged.",
+     "D": "This is the higher price, but Market 2 is not the principal market."
+    },
+    "refs": [
+     {
+      "name": "ASU 2011-04, Topic 820",
+      "url": "https://storage.fasb.org/ASU2011-04.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-lease-rou",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.transactions",
+   "subtype": "lessee_accounting",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "On January 1, 2026, a company leases equipment for 5 years. Payments of \\$60,000 are due each January 1, starting at once. The implicit rate is not known, and the company’s incremental borrowing rate is 6%. The company pays \\$8,000 of initial direct costs and receives a \\$15,000 cash incentive from the lessor at signing. The present value factor for an annuity due of 5 payments at 6% is 4.46511. What is the right-of-use asset at the start?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$200,906"
+    },
+    {
+     "id": "B",
+     "text": "\\$260,906"
+    },
+    {
+     "id": "C",
+     "text": "\\$267,906"
+    },
+    {
+     "id": "D",
+     "text": "\\$275,906"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Start with the present value of all payments, add direct costs, subtract incentives.",
+    "trap": "Dropping the payment made on the first day.",
+    "full": "The payments are worth \\$60,000 × 4.46511, about \\$267,906. Adding \\$8,000 and subtracting \\$15,000 gives about \\$260,906.",
+    "per_choice": {
+     "A": "This leaves out the first payment, which is part of the asset.",
+     "C": "This leaves out the direct costs and the incentive.",
+     "D": "This does not subtract the incentive."
+    },
+    "refs": [
+     {
+      "name": "ASU 2016-02, Topic 842",
+      "url": "https://storage.fasb.org/ASU%202016-02_Section%20A.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-subsequent-event",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.transactions",
+   "subtype": "subsequent_events",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "A company’s year ends December 31, 2026. These events happen before its statements are issued on March 5, 2027.\n\n- A customer that had been failing since the fall goes bankrupt. The company will lose \\$80,000 of its December 31 receivable, and had no allowance for it.\n- A January flood destroys \\$300,000 of uninsured inventory.\n- A 2025 injury lawsuit settles for \\$120,000. The company had accrued \\$90,000.\n- Shares held at fair value drop \\$25,000 in February.\n\nBy how much do these events reduce 2026 pretax income?",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "one"
+   },
+   "choices": [
+    {
+     "id": "A",
+     "text": "\\$80,000"
+    },
+    {
+     "id": "B",
+     "text": "\\$110,000"
+    },
+    {
+     "id": "C",
+     "text": "\\$200,000"
+    },
+    {
+     "id": "D",
+     "text": "\\$410,000"
+    }
+   ],
+   "key": "B",
+   "explanation": {
+    "key_step": "Adjust only for conditions that already existed at the balance sheet date.",
+    "trap": "Adjusting for every large event before issue.",
+    "full": "The bankruptcy (\\$80,000) and the settlement (\\$120,000 - \\$90,000 = \\$30,000) confirm conditions that existed at year end. The flood and the February price drop arose later. They are disclosed if leaving them out would mislead.",
+    "per_choice": {
+     "A": "The settlement also shows what was owed at year end: \\$30,000 more.",
+     "C": "Only the part of the settlement not yet accrued counts.",
+     "D": "The flood happened after year end, so it is only disclosed."
+    },
+    "refs": [
+     {
+      "name": "FASB Statement 165 (now Topic 855)",
+      "url": "https://storage.fasb.org/fas165.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-sim-cash-flow",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.reporting",
+   "subtype": "statement_of_cash_flows",
+   "difficulty": 4,
+   "difficulty_basis": "guess",
+   "stem": "Use the documents to prepare Tarrant Supply’s 2026 statement of cash flows by the indirect method. Enter cash outflows as negative numbers.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "form",
+    "slots": [
+     {
+      "id": "gain",
+      "label": "Gain on the sale of the machine",
+      "before": "$"
+     },
+     {
+      "id": "cfo",
+      "label": "Net cash from operating activities",
+      "before": "$"
+     },
+     {
+      "id": "buy",
+      "label": "Cash paid for equipment (as a negative number)",
+      "before": "$"
+     },
+     {
+      "id": "cfi",
+      "label": "Net cash from investing activities",
+      "before": "$"
+     },
+     {
+      "id": "new",
+      "label": "Cash from new notes",
+      "before": "$"
+     },
+     {
+      "id": "cff",
+      "label": "Net cash from financing activities",
+      "before": "$"
+     },
+     {
+      "id": "end",
+      "label": "Cash at December 31, 2026",
+      "before": "$"
+     }
+    ]
+   },
+   "passage": "cpa-far-sim-cash-flow-docs",
+   "key": {
+    "gain": {
+     "value": "6000",
+     "tolerance": 1
+    },
+    "cfo": {
+     "value": "181000",
+     "tolerance": 1
+    },
+    "buy": {
+     "value": "-160000",
+     "tolerance": 1
+    },
+    "cfi": {
+     "value": "-120000",
+     "tolerance": 1
+    },
+    "new": {
+     "value": "140000",
+     "tolerance": 1
+    },
+    "cff": {
+     "value": "42000",
+     "tolerance": 1
+    },
+    "end": {
+     "value": "185000",
+     "tolerance": 1
+    }
+   },
+   "explanation": {
+    "key_step": "Rebuild the equipment and notes accounts first. Both hide two cash flows in one net change.",
+    "trap": "Using the net change in equipment as the amount bought.",
+    "full": "Gain: \\$40,000 - (\\$70,000 - \\$36,000) = \\$6,000. Operating: \\$126,000 + \\$61,000 - \\$6,000 - \\$31,000 + \\$17,000 - \\$3,000 + \\$22,000 - \\$5,000 = \\$181,000. Equipment bought: \\$690,000 - \\$600,000 + \\$70,000 = \\$160,000. Investing: \\$40,000 - \\$160,000 = (\\$120,000). New notes: \\$50,000 + \\$90,000 = \\$140,000. Financing: \\$140,000 - \\$90,000 + \\$40,000 - \\$48,000 = \\$42,000. Ending cash: \\$82,000 plus the three totals = \\$185,000.",
+    "refs": [
+     {
+      "name": "FASB Statement 95 (now Topic 230)",
+      "url": "https://storage.fasb.org/fas95.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  },
+  {
+   "id": "cpa-far-sim-year-end",
+   "exam": "cpa-far",
+   "section": "far",
+   "type": "far.balance",
+   "subtype": "trade_receivables",
+   "difficulty": 3,
+   "difficulty_basis": "guess",
+   "stem": "You are closing the 2026 books of Penrose Labs, which has a December 31 year end. Use the documents to find each amount or treatment.",
+   "source": {
+    "name": "Smudge",
+    "licence": "CC BY 4.0",
+    "origin": "original",
+    "rule_year": "2026"
+   },
+   "response": {
+    "kind": "form",
+    "slots": [
+     {
+      "id": "exp",
+      "label": "Credit loss expense for 2026",
+      "before": "$"
+     },
+     {
+      "id": "net",
+      "label": "Receivables, net, at December 31, 2026",
+      "before": "$"
+     },
+     {
+      "id": "dep",
+      "label": "Depreciation on the centrifuge for 2026",
+      "before": "$"
+     },
+     {
+      "id": "ins",
+      "label": "Insurance expense for 2026",
+      "before": "$"
+     },
+     {
+      "id": "pre",
+      "label": "Prepaid insurance at December 31, 2026",
+      "before": "$"
+     },
+     {
+      "id": "c1",
+      "label": "Case 1: liability to accrue",
+      "before": "$"
+     },
+     {
+      "id": "c2",
+      "label": "Case 2: treatment",
+      "choices": [
+       {
+        "id": "A",
+        "text": "Accrue a liability"
+       },
+       {
+        "id": "B",
+        "text": "Disclose only"
+       },
+       {
+        "id": "C",
+        "text": "Do nothing"
+       }
+      ]
+     }
+    ]
+   },
+   "passage": "cpa-far-sim-year-end-docs",
+   "key": {
+    "exp": {
+     "value": "24200",
+     "tolerance": 1
+    },
+    "net": {
+     "value": "463300",
+     "tolerance": 1
+    },
+    "dep": {
+     "value": "13500",
+     "tolerance": 1
+    },
+    "ins": {
+     "value": "8750",
+     "tolerance": 1
+    },
+    "pre": {
+     "value": "21250",
+     "tolerance": 1
+    },
+    "c1": {
+     "value": "52000",
+     "tolerance": 1
+    },
+    "c2": "B"
+   },
+   "explanation": {
+    "key_step": "Work out the allowance balance before the adjustment, and keep the service contract out of the machine’s cost.",
+    "trap": "Accruing the low end of the range even though a best estimate exists.",
+    "full": "Allowance before adjustment: \\$6,400 - \\$9,100 + \\$1,200 = (\\$1,500), a debit. The expense is \\$22,700 + \\$1,500 = \\$24,200. Net receivables are \\$486,000 - \\$22,700 = \\$463,300. The centrifuge cost \\$96,000: (\\$96,000 - \\$6,000) / 5 × 9/12 = \\$13,500. Insurance used is 7 of 24 months: \\$8,750, which leaves \\$21,250. Case 1 is accrued at the best estimate, \\$52,000. Case 2 is disclosed only.",
+    "refs": [
+     {
+      "name": "ASU 2016-13, Topic 326",
+      "url": "https://storage.fasb.org/ASU%202016-13.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "FASB Statement 5 (now Subtopic 450-20)",
+      "url": "https://storage.fasb.org/fas5.pdf",
+      "read": "2026-12-22"
+     },
+     {
+      "name": "FASB Interpretation 14 (now Subtopic 450-20)",
+      "url": "https://storage.fasb.org/fin%2014.pdf",
+      "read": "2026-12-22"
+     }
+    ]
+   },
+   "key_origin": {
+    "method": "blind_solves",
+    "detail": "Claude Sonnet 5.6, GPT-6.2 Sol and Gemini 4 Neon each solved it without the key on 22 December 2026. All agreed, and none found a second answer."
+   }
+  }
+ ]
+}

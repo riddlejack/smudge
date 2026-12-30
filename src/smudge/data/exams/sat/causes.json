@@ -1,0 +1,13 @@
+{
+  "stages": ["reading", "understanding", "setup", "working", "evaluating_choices", "pacing"],
+  "causes": [
+    {"id": "GRAMMAR_BOUNDARY", "label": "Did not know the punctuation or grammar rule", "stage": "understanding", "sections": ["rw"], "description": "Missed where one sentence ends, a comma, colon or semicolon rule, agreement, verb form, possessive, or what an opening phrase describes."},
+    {"id": "TRANSITION_LOGIC", "label": "Misread how two sentences relate", "stage": "reading", "sections": ["rw"], "description": "Picked a transition for contrast, result, addition, detail or order when the sentences relate in another way."},
+    {"id": "EVIDENCE_SCOPE", "label": "Answer goes beyond the text, table or graph", "stage": "evaluating_choices", "sections": ["rw"], "description": "Chose something the text does not say, a claim larger than its evidence, or a number that the table or graph does not show."},
+    {"id": "WORD_CONTEXT", "label": "Word does not fit the text", "stage": "understanding", "sections": ["rw"], "description": "Did not know the word, missed the clue to its meaning, or chose another of its meanings."},
+    {"id": "WRONG_TARGET_M", "label": "Answered something other than what was asked", "stage": "reading", "sections": ["rw", "math"], "description": "Math: gave x instead of 3x + 1, the wrong unit, or the solution not asked for. Reading and Writing: chose a true statement that does not do the job in the question."},
+    {"id": "ALGEBRA_SIGN", "label": "Algebra, arithmetic or typing slip", "stage": "working", "sections": ["math"], "description": "Lost a negative sign, did not multiply every term, squared a sum wrongly, or typed something wrong into the calculator or the answer box."},
+    {"id": "CONCEPT_GAP", "label": "Did not know the math rule or formula", "stage": "setup", "sections": ["math"], "description": "Did not know, or used wrongly, a rule such as the discriminant, a circle's equation, sine and cosine, percent change or margin of error."},
+    {"id": "RUSHED", "label": "Ran short of time", "stage": "pacing", "sections": ["rw", "math"], "description": "Spent too long earlier in the module, then hurried or guessed at the end."}
+  ]
+}
