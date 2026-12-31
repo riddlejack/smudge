@@ -6,9 +6,9 @@ Written from `src/smudge/data/sites.json` by `python tools/sites/doc.py`. Change
 
 ## Is an extension needed?
 
-No. Paste, a file or typed totals cover every site here, and a site that is not here. The extension only saves some copying, on the 3 sites whose terms we read and found no limit on it: 7Sage, Target Test Prep, e-GMAT. Most big sites forbid automated reading, and several forbid screenshots or copying too. There you type right and total by topic; next time you type the new totals and only the difference is added.
+No. Paste, a file or typed totals cover every site here, and a site that is not here. The extension only saves some copying, on the 5 sites whose terms we read and found no limit on it: 7Sage, LSAT Demon, GregMat, Target Test Prep, e-GMAT. Most big sites forbid automated reading, and several forbid screenshots or copying too. There you type right and total by topic; next time you type the new totals and only the difference is added.
 
-Ways in: file 2, paste 14, screenshot 9, extension 3, typing all 44.
+Ways in: file 2, paste 14, screenshot 9, extension 5, typing all 44.
 
 ## LSAT
 
@@ -16,7 +16,7 @@ Ways in: file 2, paste 14, screenshot 9, extension 3, typing all 44.
 |---|---|---|---|---|
 | [LSAC LawHub](https://app.lawhub.org) | File, Paste, Type totals | Each question number, your answer, right or wrong, time, type and level, when the report has the detailed table | The right answer; Drill sets, as far as we know | Forbids it ([terms](https://www.lsac.org/about/lsac-policies/terms-conditions-use), dated April 4, 2025) |
 | [7Sage](https://7sage.com) | Paste, Extension, Screenshot, Type totals | Right or wrong, topic, difficulty and time for each question on the page | The date, unless the page shows it: you add it | Does not mention it ([terms](https://7sage.com/pages/subscriptions-terms-of-service)) |
-| [LSAT Demon](https://lsatdemon.com) | Type totals | Right and total for each topic | Single questions and their times | Forbids it ([terms](https://lsatdemon.com/terms), dated September 29, 2026) |
+| [LSAT Demon](https://lsatdemon.com) | Extension, Type totals | With the extension: every answer, with its topic, date, time and the right answer; By hand: right and total for each topic | The questions themselves | Forbids it ([terms](https://lsatdemon.com/terms), dated September 29, 2026) |
 | [LSAT Lab](https://www.lsatlab.com) | Paste, Type totals | What the page lists about your answers | We have not confirmed what its results page lists | Forbids it ([terms](https://www.lsatlab.com/terms-of-service), dated December 15, 2026) |
 | [Blueprint Prep](https://blueprintprep.com/lsat) | Type totals | Right and total for each topic. Test scores go under Progress | Single questions and their times | Forbids it ([terms](https://blueprintprep.com/terms-of-use), dated January 1, 2021) |
 | [PowerScore](https://www.powerscore.com) | Type totals | Right and total for each topic. Test scores go under Progress | Single questions and their times | Not read ([terms](https://powerscore.com/documents/38240/78461/Subscription-LSAT-Testing-and-Analytics-Package-Purchase-Agreement.pdf/1db224bd-eaca-1902-7a09-4250d2f103a6?t=1706600277437), dated updated 6/30/23) |
@@ -31,7 +31,7 @@ Ways in: file 2, paste 14, screenshot 9, extension 3, typing all 44.
 | [Kaplan](https://www.kaptest.com) | Type totals | Right and total for each topic. Test scores go under Progress | Single questions and their times | Forbids it ([terms](https://kaplan.com/terms-of-use), dated September, 2026) |
 | [Manhattan Prep](https://www.manhattanprep.com) | Type totals | Right and total for each topic. Test scores go under Progress | Single questions and their times | Not read ([terms](https://www.manhattanprep.com/terms/)) |
 | [ETS POWERPREP](https://www.ets.org/gre) | Paste, Screenshot, Type totals | Right or wrong for each question the page lists; Scaled scores, typed | Topics and times: the page may not show them | Does not mention it ([terms](https://www.ets.org/legal/terms.html), dated July 21, 2011) |
-| [GregMat](https://www.gregmat.com) | Paste, Screenshot, Type totals | What the results page lists: question number, right or wrong | We have not confirmed what its history keeps | Not read ([terms](https://www.gregmat.com/privacy)) |
+| [GregMat](https://www.gregmat.com) | Extension, Paste, Screenshot, Type totals | With the extension: every GRE answer, with its topic, date, time and the right answer; Pasted: what the results page lists | Vocabulary quizzes, and the questions themselves | Not read ([terms](https://www.gregmat.com/privacy)) |
 | [Magoosh](https://magoosh.com) | Paste, Screenshot, Type totals | Right or wrong, topic, difficulty and time for each question listed | The date, unless the page shows it: you add it | Forbids it ([terms](https://gre.magoosh.com/terms)) |
 | [Target Test Prep](https://www.targettestprep.com) | Paste, Extension, Screenshot, Type totals | Topics with right and total, and single questions where the page lists them | We have not confirmed which pages list single questions | Does not mention it ([terms](https://gre.targettestprep.com/terms), dated April 25, 2025) |
 | [The Princeton Review](https://www.princetonreview.com) | Paste, Screenshot, Type totals | Your answer, the right answer and the topic, where the report lists them | Time for each question | Forbids it ([terms](https://www.princetonreview.com/terms), dated December 10, 2025) |
@@ -126,7 +126,7 @@ LSAC limits automated reading, so there is no button for it. Its own report come
 
 ### LSAT Demon
 
-Its terms ban copying its pages, by hand or by software. Type your totals.
+The extension can read your whole history. LSAT Demon’s terms forbid automated reading, so it could close your account. Your call. Typing your totals is always fine.
 
 - **Dashboard and Question Types stats** (page; site says so, 2026-10-28). Totals only as documented: Score range (last five timed tests), Variance, Accuracy, LR and RC Mastery, Time Split (time on questions got right, got wrong, and review), Study Quality rated Great/Good/Okay/Meh, Test Progress. Accuracy per question type, split into timed practice and drilling. Drill accuracy leaves out questions above your level, so it is not a plain percent correct. [Source](https://lsatdemon.com/resources/frequently-asked-questions/what-do-my-lsat-demon-stats-mean)
 - **Test Import (into Demon, not out)** (none; site says so, 2026-02-13). Brings LawHub sections and tests in. No export described. [Source](https://lsatdemon.com/resources/Features/test-import)
@@ -196,7 +196,7 @@ It runs on Kaplan, whose terms ban copying, and its own terms page would not ope
 
 ### GregMat
 
-We found no terms to check, so there is no button for it.
+The extension can read your whole GRE history. GregMat publishes no terms we could find, so we cannot say it allows this. It could close your account. Your call. Pasting one quiz is the quiet way.
 
 - **Quizzes, diagnostic tests and progress** (page; site says so). Privacy page says it tracks progress on the platform. The Quant Foundation Test gives section breakdowns and one overall figure (search extract). No attempt history, per-question time or export found: not confirmed. [Source](https://www.gregmat.com/privacy)
 - Terms (we could not read them): no clause quoted [Source](https://www.gregmat.com/privacy) No terms-of-use page found: common addresses returned 404 and the home and privacy pages show no terms link. Only the privacy page was read. An open robots.txt is not permission.

@@ -8,7 +8,7 @@ Open Sources and pick your site. It shows that site's own steps and only the way
 - **Files.** CSV, TSV, .xlsx, JSON, a saved page, or the report LawHub prints.
 - **Screenshots.** The AI you are signed in to reads the picture, and you check each row before it counts.
 - **Totals.** Type right and total by topic. Next time type the new totals: only the difference is added.
-- **Browser extension.** Optional, on three sites. See [connectors/browser](../connectors/browser/README.md).
+- **Browser extension.** Optional, on five sites. On LSAT Demon and GregMat it reads the whole history, and says first what that could cost. See [connectors/browser](../connectors/browser/README.md).
 
 Any CSV with one line per answer works, on Sources or from a terminal:
 

@@ -1,7 +1,8 @@
 """The prep sites we have looked at: what each lets a student take out, what its terms say, and the ways in that respect them.
 
 data/sites.json holds the facts, with a link and a date for each. docs/SITES.md is written from it: `python tools/sites/doc.py`.
-A way that a site's terms rule out is not in its `ways`, and the page and the server both go by that list.
+A way that a site's terms rule out is not in its `ways`, and the page and the server both go by that list. The one exception is the extension: where
+the terms forbid it, `why` says so and what it could cost, and the student decides.
 """
 from __future__ import annotations
 

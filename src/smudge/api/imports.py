@@ -92,13 +92,13 @@ OTHER = "In another list on the page, laid out in another way. Copy it by itself
 
 
 @routes.post("/api/imports/paste")
-def paste(req: Request) -> dict[str, Any]:
+def paste(req: Request, way: str = "paste") -> dict[str, Any]:
     """{text, tables?, source?}. `tables` is what reader.js found in the copied page; the plain text is the fallback."""
     b = req.json()
     source, text = str(b.get("source") or "").strip() or None, str(b.get("text") or "")
-    if source and not prep_sites.allows(source, "paste"):
+    if source and not prep_sites.allows(source, way):
         raise ApiError(409, f"{source} does not allow copying its pages.", "Type your totals instead.", code="terms")
-    name = f"Pasted from {source}" if source else "Pasted"
+    name = f"{'Read' if way == 'extension' else 'Pasted'} from {source}" if source else "Pasted"
     if rows := incoming.tallies(text):
         with sets.opened(req.store) as rec:
             return _sums(rec, rows)
@@ -240,7 +240,7 @@ def results(req: Request) -> dict[str, Any]:
     mine = str((req.store.get_profile() or {}).get("exam_id") or "")
     if away := importer.other_site(mine, url) or (None if any(s["id"] == site["id"] for s in prep_sites.for_exam(mine)) else site["name"]):
         raise ApiError(409, f"That page is for {'the ' if away.isupper() else ''}{away}, and the app is set for the {mine.split('-')[0].upper()}.", "Switch tests in the app first.", code="exam")
-    got = paste(Request(req.app, "POST", "/api/imports/paste", {}, {}, req.headers, json.dumps({"source": site["name"], "tables": tables}).encode(), "own"))
+    got = paste(Request(req.app, "POST", "/api/imports/paste", {}, {}, req.headers, json.dumps({"source": site["name"], "tables": tables}).encode(), "own"), "extension")
     return {"id": got["draft"]["id"]}
 
 

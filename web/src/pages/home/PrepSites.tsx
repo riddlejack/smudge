@@ -108,6 +108,14 @@ function OneSite({ s, open, refresh }: { s: PrepSite; open: (d: ImportDraft) => 
     } finally { setNote(undefined); }
   });
 
+  // Listed first, the extension reads a whole history and is the way to do it. Listed later, it only saves copying one page.
+  const whole = s.ways[0] === 'extension';
+  const extension = can('extension') && <Fold title={whole ? 'Bring in your whole history, with the browser extension' : 'Skip the copying: browser extension, optional'}><ol className="ps-steps">
+    <li>Get the folder <code>connectors/browser</code> from <a href={brand.repo} target="_blank" rel="noreferrer">the project page</a>.</li>
+    <li>In Chrome or Edge, open <code>chrome://extensions</code>, turn on Developer mode, press Load unpacked, and choose it.</li>
+    <li>Give it this key. Then switch on {s.name}, open {whole ? 'the site where you are signed in and press Read all my results' : 'your results there and press Read'}.{key ? <Copy text={key} /> : <Button disabled={busy} onClick={() => run(async () => setKey((await api.extensionKey()).key))}>Show the key</Button>}</li></ol>
+    <p className="muted small">{whole ? 'It takes a few minutes. You see every row before you send it, and it goes' : 'It reads only the page in front of you, only when you press Read, and sends it'} only to this computer.</p></Fold>;
+
   return (
     <div className={over ? 'ps-one over' : 'ps-one'} onDragOver={(e) => { if (e.dataTransfer.types.includes('Files')) { e.preventDefault(); setOver(true); } }} onDragLeave={() => setOver(false)}
       onDrop={(e) => { e.preventDefault(); setOver(false); void bring(e.dataTransfer.files[0]); }}>
@@ -115,6 +123,7 @@ function OneSite({ s, open, refresh }: { s: PrepSite; open: (d: ImportDraft) => 
         <p className="muted num">{s.last_at ? `${count(s.answers, 'answer')} here. Last came in ${ago(s.last_at)}${s.upto ? `, up to ${shortDay(s.upto)}` : ''}.` : s.id === OTHER ? 'Works for any place you practise.' : 'Nothing from here yet.'}</p></header>
       {s.id === OTHER && <Field label="What is it called?"><input className="input" value={name} onChange={(e) => setName(e.target.value)} maxLength={60} placeholder="So you can tell its results apart" /></Field>}
       {s.why && <p className="ps-why">{s.why}{s.terms_url && <> <a href={s.terms_url} target="_blank" rel="noreferrer">Its terms</a></>}</p>}
+      {whole && extension}
       {s.steps.length > 0 && <ol className="ps-steps">{s.steps.map((x) => <li key={x}>{x}</li>)}</ol>}
       {can('paste') && <textarea className="input ps-paste" rows={2} aria-label="Paste your results here" placeholder="Paste your results here" value="" readOnly={busy} onChange={() => undefined}
         onPaste={(e) => { e.preventDefault(); const f = e.clipboardData.files[0]; const h = e.clipboardData.getData('text/html'), t = e.clipboardData.getData('text/plain'); if (f && !t) void bring(f); else if (h || t) void paste(h, t); }} />}
@@ -133,11 +142,7 @@ function OneSite({ s, open, refresh }: { s: PrepSite; open: (d: ImportDraft) => 
         {s.missing.length > 0 && <div><h4>Does not</h4><ul>{s.missing.map((x) => <li key={x}>{x}</li>)}</ul></div>}
       </div>
       {s.listed && !s.tried && <p className="muted small">We wrote these steps from the site's public pages and have not tried them with a real account.</p>}
-      {can('extension') && <Fold title="Skip the copying: browser extension, optional"><ol className="ps-steps">
-        <li>Get the folder <code>connectors/browser</code> from <a href={brand.repo} target="_blank" rel="noreferrer">the project page</a>.</li>
-        <li>In Chrome or Edge, open <code>chrome://extensions</code>, turn on Developer mode, press Load unpacked, and choose it.</li>
-        <li>Give it this key. Then switch on {s.name}, open your results there and press Read.{key ? <Copy text={key} /> : <Button disabled={busy} onClick={() => run(async () => setKey((await api.extensionKey()).key))}>Show the key</Button>}</li></ol>
-        <p className="muted small">It reads only the page in front of you, only when you press Read, and sends it only to this computer.</p></Fold>}
+      {!whole && extension}
       {typing && <TotalsSheet site={source} first={typing.first} running={s.id !== OTHER} onClose={() => { setTyping(undefined); refresh(); }} />}
     </div>
   );

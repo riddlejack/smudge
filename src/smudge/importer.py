@@ -791,10 +791,15 @@ def words_of(rec: Record, rows: list[dict[str, str]], m: dict[str, Any], results
         said = [str(r.get(cols[field]) or "").strip() for r in rows]
         told = {v: b if b is None or not results.flip else not b for v, b in results.means.items()} if field == "correct" else {}
         same = one_spelling(said) if field == "type" else {}
+        beside: dict[str, set[str]] = {}                        # the sections a word comes under: "Inference" is clear when its row says which section it is
+        for x, r in zip(said, rows if field == "type" and cols.get("section") else []):
+            beside.setdefault(same.get(x, x), set()).add(str(r.get(cols["section"]) or "").strip())
         for v, n in Counter(same.get(x, x) for x in said).most_common():
             if v and not (field == "correct" and verdict.blank(v)):
                 mine = (vals.get(field) or {}).get(v)
                 to, sure = (mine, True) if mine else guess_type(rec, v) if field == "type" else (None if told.get(v) is None else str(told[v]).lower(), True)
+                if not mine and not sure and (each := [guess_type(rec, v, h) for h in sorted(beside.get(v, ()))]) and all(t and ok for t, ok in each):
+                    to, sure = each[0]
                 out.append({"field": field, "value": v, "to": to, "rows": n, "sure": sure})
     return out
 

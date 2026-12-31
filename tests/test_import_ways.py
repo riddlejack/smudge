@@ -367,7 +367,8 @@ class Sites(Base):
             with self.subTest(s["id"]):
                 self.assertTrue(s["ways"] and set(s["ways"]) <= set(prep_sites.WAYS) and s["steps"] and s["comes"] and "type" in s["ways"])
                 if "extension" in s["ways"]:
-                    self.assertTrue(all(t["read"] and t["automated"] == "silent" and t["own_extension"] == "not addressed" for t in s["terms"]))
+                    free = all(t["read"] and t["automated"] == "silent" and t["own_extension"] == "not addressed" for t in s["terms"])
+                    self.assertTrue(free or "could close your account. Your call." in s["why"], s["name"])      # where the terms say no, the student is told first
         import re
         from pathlib import Path
         root = Path(__file__).resolve().parents[1] / "connectors" / "browser"

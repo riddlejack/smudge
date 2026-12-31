@@ -17,7 +17,7 @@ from smudge.exams import ExamPackError, load_exam, shown, validate_exam_dir
 from smudge.mcp import serve_stdio
 from smudge.api.http import ApiError
 from smudge.server import run_server
-from smudge.store import Store
+from smudge.store import Store, now_utc_iso
 
 
 def _address(text: str) -> str:
@@ -68,6 +68,8 @@ def cmd_init(args: argparse.Namespace) -> int:
         tz_name=args.timezone or local_zone(),
         is_sample=False,
     )
+    with store.connect() as con:              # set here means set: the app does not ask again
+        con.execute("UPDATE profile SET stage = COALESCE(stage, 'starting'), onboarded_at = COALESCE(onboarded_at, ?)", (now_utc_iso(),))
     print(f"{brand.NAME} is set for the {prof['exam_id'].upper()}. Records are in {store.data_dir}")
     return 0
 
