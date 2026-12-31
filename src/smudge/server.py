@@ -15,6 +15,7 @@ import traceback
 import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from socketserver import TCPServer
 from typing import Any
 from urllib.parse import parse_qsl, unquote, urlsplit
 from urllib.request import urlopen
@@ -158,6 +159,11 @@ class Server(ThreadingHTTPServer):
     def handle_error(self, request: Any, client_address: Any) -> None:
         if not isinstance(sys.exc_info()[1], (BrokenPipeError, ConnectionResetError, ConnectionAbortedError)):
             super().handle_error(request, client_address)
+
+    def server_bind(self) -> None:
+        """Python's own looks up this computer's network name first, which can take half a minute where the network is slow to answer. Nothing here uses it."""
+        TCPServer.server_bind(self)
+        self.server_name, self.server_port = self.server_address[:2]
 
 
 def create_server(store: Store, port: int = 8765, allow_demo_switch: bool = False) -> tuple[ThreadingHTTPServer, dict[str, str]]:

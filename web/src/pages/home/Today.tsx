@@ -30,7 +30,7 @@ function Ready({ t, r, p }: { t: TodayData; r?: RecordData; p?: Progress }) {
     <div className="page today">
       <header className="day-head"><p className="num muted">{longDay(t.date)}</p><h1 id="plan">Today</h1>
             <p className="num">{mine.length ? `${count(mine.length, 'answer')} so far, ${share(mine).right} right.` : started ? 'Nothing done yet today.' : 'Start here, or pick another way in.'}{done > 0 && ` ${done} of ${list.length} on the list done.`}</p></header>
-      <div className="top-band"><Cost p={p} exam={exam.name} questions={t.days_left} /><Lead a={t.main} why={t.why} /></div>
+      <div className="top-band"><Cost p={p} exam={exam.name} questions={t.days_left} filled={r?.all.length ?? 0} /><Lead a={t.main} why={t.why} /></div>
       <div className="day">
         <section aria-label="Also today">
           {t.more.length > 0 && <ul className="day-list">{t.more.map((a, i) => <More key={a.id} a={a} letter={'ABCDE'[i] ?? ''} />)}</ul>}
@@ -55,13 +55,13 @@ function Lead({ a, why }: { a: Action; why: string }) {
     </div>
   );
 }
-/** What a test costs now, filled in on the sheet. Until there are enough answers, the days left; with no date, a sheet with nothing on it. */
-function Cost({ p, exam, questions: days }: { p?: Progress; exam: string; questions: number | null }) {
+/** What a test costs now, filled in on the sheet. Until there are enough answers, the days left; with no date, how many are answered, or an empty sheet. */
+function Cost({ p, exam, questions: days, filled }: { p?: Progress; exam: string; questions: number | null; filled: number }) {
   const m = p?.misses_a_test, left = !m && days !== null && days >= 0 ? days : null;
   return (
     <div className="top-count num">
-      <BubbleFigure text={m ? tenth(m.mid) : left !== null ? String(left) : ''} label={m ? `${tenth(m.mid)} likely misses a test` : left !== null ? `${count(left, 'day')} to test day` : 'An empty answer sheet'} />
-      <p>{m ? <><strong>likely misses a test</strong> Range {tenth(m.low)} to {tenth(m.high)}</> : left !== null ? <strong>{left === 1 ? 'day' : 'days'} to the {exam}</strong> : <strong>Nothing filled in yet</strong>}</p>
+      <BubbleFigure text={m ? tenth(m.mid) : left !== null ? String(left) : filled ? String(filled) : ''} label={m ? `${tenth(m.mid)} likely misses a test` : left !== null ? `${count(left, 'day')} to test day` : filled ? `${count(filled, 'answer')} so far` : 'An empty answer sheet'} />
+      <p>{m ? <><strong>likely misses a test</strong> Range {tenth(m.low)} to {tenth(m.high)}</> : left !== null ? <strong>{left === 1 ? 'day' : 'days'} to the {exam}</strong> : filled ? <><strong>{filled === 1 ? 'answer' : 'answers'} so far</strong> A few more show what a test costs you</> : <strong>Nothing filled in yet</strong>}</p>
     </div>
   );
 }

@@ -136,7 +136,7 @@ def _answers(con: Any, pack: ExamPack, rnd: random.Random, now: datetime) -> Non
                 at, right, key = day + timedelta(minutes=2 * k), rnd.random() < .8, json.loads(m["key_json"])
                 key = key["value"] if isinstance(key, dict) and "value" in key else key
                 con.execute("INSERT INTO answers(id, question_id, family, exam_id, session_id, answered_at, given_json, correct, seconds, clock, mode, first_sight, source) VALUES (?,?,?,?,?,?,?,?,?,'untimed','drill',0,'app')",
-                            (f"sample-r{back}-{k}", m["question_id"], m["family"], pack.id, f"r{back}", iso_utc(at), json.dumps(key if right or not isinstance(key, str) else next(c["id"] for c in json.loads(m["choices_json"])[::-1] if c["id"] != key)), int(right), m["seconds"]))
+                            (f"sample-r{back}-{k}", m["question_id"], m["family"], pack.id, f"r{back}", iso_utc(at), json.dumps(key if right or not isinstance(key, str) else next((c["id"] for c in json.loads(m["choices_json"])[::-1] if c["id"] != key), "1" if key != "1" else "2")), int(right), m["seconds"]))
                 con.execute("INSERT INTO exposures(family, question_id, at, kind, correct) VALUES (?,?,?,'answered',?)", (m["family"], m["question_id"], iso_utc(at), int(right)))
             continue
         if back % 7 == 0:                                                   # a timed section a week. Two of them are one "full test" split over two days

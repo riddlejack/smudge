@@ -3,6 +3,7 @@ import shutil
 import subprocess
 import tempfile
 import unittest
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from smudge import plan, sets
@@ -25,6 +26,13 @@ class TestDemoAndPrivacyGate(unittest.TestCase):
                 self.assertGreater(p["topics"][0]["misses_a_test"]["mid"], 0)
                 self.assertEqual(len(p["scores"]), 2)
                 self.assertTrue(day["main"]["title"])
+
+    def test_a_sample_student_can_be_made_on_any_day(self):
+        # A typed-in answer has no choices to pick a wrong one from. December 31, 2026: the SAT and GRE students failed on about half of all days.
+        for exam_id, days in (("sat", range(1, 5)), ("gre", (5, 8, 10))):
+            for d in days:
+                with self.subTest(exam=exam_id, day=d), tempfile.TemporaryDirectory() as tmp:
+                    seed_demo_store(Store(Path(tmp), db_name=f"{exam_id}.db"), exam_id=exam_id, reference_now=datetime(2026, 12, 30, 23, 55, tzinfo=timezone.utc) + timedelta(days=d))
 
     def test_the_sample_student_gets_questions_that_came_later_the_same_day(self):
         with tempfile.TemporaryDirectory() as tmp:

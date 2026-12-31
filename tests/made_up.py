@@ -66,5 +66,6 @@ def write(root, pack=None):
 def shipped(root, pack=None):
     """Only this exam is in the app."""
     e, b = write(root, pack)
+    (e.parent / "shown.json").write_bytes((exams.BUILTIN_EXAMS_DIR.parent / "shown.json").read_bytes())
     with mock.patch.object(exams, "BUILTIN_EXAMS_DIR", e), mock.patch.object(moved, "BUILTIN_EXAMS_DIR", e), mock.patch.object(bank, "BANK_DIR", b):
         yield
