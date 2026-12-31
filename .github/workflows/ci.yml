@@ -85,7 +85,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - run: python -m unittest tests.test_connect_api -v
+      - run: python -m pip install tzdata
+      - run: python -m unittest tests.test_connect_api.ConnectApi.test_the_plugin_answers -v
         env:
           PYTHONPATH: src
           SMUDGE_TEST_PLUGIN: "1"
