@@ -74,7 +74,7 @@ def refresh(s: "store.Store", create: bool = False) -> Path | None:
     all_files = list(files())
     stamp = hashlib.sha256("\n".join(f"{n} {f.stat().st_size} {f.stat().st_mtime_ns}" for n, f in all_files).encode()).hexdigest()
     mark = to / "stamp"
-    if not mark.is_file() or mark.read_text() != stamp:
+    if not mark.is_file() or mark.read_text(encoding="utf-8") != stamp:
         for name, f in all_files:
             (to / name).parent.mkdir(parents=True, exist_ok=True)
             part = to / f"{name}.part"

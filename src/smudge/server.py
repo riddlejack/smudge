@@ -217,7 +217,7 @@ class Running:
         """Where the copy that holds the folder is, once it has said."""
         for _ in range(20):
             try:
-                url = json.loads(self.note.read_text())["url"]
+                url = json.loads(self.note.read_text(encoding="utf-8"))["url"]
                 with urlopen(url + "api/health", timeout=2) as r:
                     return url if r.status == 200 else None
             except (OSError, ValueError, KeyError):

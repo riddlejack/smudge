@@ -235,7 +235,7 @@ class Stdio(Base):
 class Start(unittest.TestCase):
     """Someone who installed only the plugin: no page has ever been open, and no test is chosen."""
     def setUp(self):
-        self.tmp = tempfile.TemporaryDirectory()
+        self.tmp = tempfile.TemporaryDirectory(ignore_cleanup_errors=True)
         self.store = Store(Path(self.tmp.name))
         self.store.load_packs()
 
@@ -279,7 +279,7 @@ class Start(unittest.TestCase):
             self.assertFalse(bad, said)
             self.assertIn(f"end process {ran[0].pid}", said)
             try:
-                url = json.loads((Path(self.tmp.name) / "running.json").read_text())["url"]
+                url = json.loads((Path(self.tmp.name) / "running.json").read_text(encoding="utf-8"))["url"]
                 with urlopen(url) as r:
                     self.assertIn(b"<html", r.read())
                 self.assertNotIn("end process", self.call("start", page=True)[1])           # a second ask finds the first

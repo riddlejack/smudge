@@ -70,7 +70,7 @@ def choose(store: Any, exam: Any, test_date: Any = None) -> str:
 
 def _answers(folder: Path) -> str | None:
     try:
-        url = json.loads((folder / "running.json").read_text())["url"]
+        url = json.loads((folder / "running.json").read_text(encoding="utf-8"))["url"]
         with urlopen(url + "api/health", timeout=2) as r:
             return url if r.status == 200 else None
     except (OSError, ValueError, KeyError):

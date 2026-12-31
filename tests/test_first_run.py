@@ -100,7 +100,7 @@ class FirstRun(Http):
         there.mkdir()
         for f in src.iterdir():
             (there / f.name).write_bytes(f.read_bytes())
-        d = json.loads((there / "exam.json").read_text())
+        d = json.loads((there / "exam.json").read_text(encoding="utf-8"))
         (there / "exam.json").write_text(json.dumps(d | {"know": [{"text": "No source"}]}))
         with self.assertRaises(ExamPackError):
             validate_exam_dir(there)

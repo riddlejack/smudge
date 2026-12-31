@@ -64,7 +64,7 @@ def ask_sheet(job: tuple[str, int, list[dict], str], raw: Path) -> tuple[str, in
     saved = raw / f"{hashlib.sha256((solver + prompt).encode()).hexdigest()[:16]}.json"
     for _ in range(4):
         if saved.exists():
-            got = json.loads(saved.read_text())
+            got = json.loads(saved.read_text(encoding="utf-8"))
         else:
             try:
                 got = ask(solver, GUESS, prompt, schema(GUESS_SCHEMA))

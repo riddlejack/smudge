@@ -242,7 +242,7 @@ def run(what: str, solver: str, spares: list[str], items: list[dict], plants: li
         saved = raw / f"{hashlib.sha256((who + prompt).encode()).hexdigest()[:12]}-{what}-{who.split(':')[0]}.json"
         try:
             if saved.exists():  # the same sheet to the same solver: no need to pay twice
-                got = json.loads(saved.read_text())
+                got = json.loads(saved.read_text(encoding="utf-8"))
             else:
                 got = ask(who, system, prompt, schema(fields))
                 saved.write_text(json.dumps({"solver": who, **got, "prompt": prompt}, ensure_ascii=False, indent=1))

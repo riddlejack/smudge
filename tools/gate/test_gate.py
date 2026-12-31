@@ -19,7 +19,7 @@ from similar import Official  # noqa: E402
 from solvers import SolverError, _json, name_of  # noqa: E402
 
 EX = Path(__file__).resolve().parent / "examples"
-GRE, LSAT = (json.loads((EX / f"{x}.json").read_text()) for x in ("gre", "lsat"))
+GRE, LSAT = (json.loads((EX / f"{x}.json").read_text(encoding="utf-8")) for x in ("gre", "lsat"))
 PASSAGES = {p["id"]: p for p in GRE["passages"]}
 
 
@@ -61,8 +61,8 @@ class Fake:
             f = Path(d, "draft.json")
             f.write_text(json.dumps(data))
             code = gate.main([str(f), *extra])
-            read = lambda n: json.loads(Path(d, "draft.gate", n).read_text())
-            return code, read("accepted.json"), read("rejects.json"), Path(d, "draft.gate", "report.txt").read_text()
+            read = lambda n: json.loads(Path(d, "draft.gate", n).read_text(encoding="utf-8"))
+            return code, read("accepted.json"), read("rejects.json"), Path(d, "draft.gate", "report.txt").read_text(encoding="utf-8")
 
 
 class Sheets(unittest.TestCase):
