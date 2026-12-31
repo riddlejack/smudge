@@ -76,7 +76,7 @@ function Listed({ r }: { r: RecordData }) {
         {slow.length > 0 && <button type="button" className="rv-at rv-clock num" aria-pressed={show === 'clock'} onClick={() => setShow(show === 'clock' ? undefined : 'clock')}><b><Roll text={String(slow.length)} /></b><span><strong>{CLOCK.name}</strong>{CLOCK.what}</span></button>}
         <div className="actions">
           {redo > 0 && <Button look="primary" disabled={s.busy} onClick={() => s.set({ intent: 'redo', scope: scope || undefined, n: redo })}>Redo {redo}</Button>}
-          {next > 0 && <Button look={redo ? 'quiet' : 'primary'} disabled={p.busy} onClick={() => p.prove(p2.ready.map((m) => m.id), next)}>Try {next} new ones like them</Button>}
+          {next > 0 && <Button look={redo ? 'quiet' : 'primary'} disabled={p.busy} onClick={() => p.prove(p2.ready.map((m) => m.id), next)}>{next === 1 ? 'Try a new one like it' : `Try ${next} new ones like them`}</Button>}
           {timed && <Button look={redo || next ? 'quiet' : 'primary'} disabled={s.busy} onClick={() => s.section({ section: timed })}>Timed {r.exam.sections.find((x) => x.id === timed)?.name}</Button>}
           {held.length > 0 && <LinkButton to={`/set/${held.at(-1)!.set}`} look={redo || next ? undefined : 'primary'}>Go on with {held.length} you started</LinkButton>}
           {!redo && !next && !held.length && !timed && (n('resting') || !n('prove')) && <p className="muted">{n('resting') ? 'Nothing is ready today. The resting ones come back on their own.' : rows.length ? (n('redo') ? 'Nothing here can be dealt now.' : 'Everything here is fixed.') : 'No misses here.'}</p>}
@@ -114,7 +114,7 @@ function Missed({ rows, show }: { rows: Row[]; show?: Station }) {
     <section aria-label="Your misses on one sheet">
       <BubbleSheet title="Your misses" side="Pick a row to open it" named cols={mine.length > 16 ? 3 : mine.length > 7 ? 2 : 1} onRow={(i) => go(`/review/${mine[i]!.id}`)} rows={mine.map((m, i) => {
         const s = at.get(m.id)!, x = hid(s) ? m.sheet! : fill(m)!, given = hid(s) ? [] : x.given, answer = hid(s) ? [] : x.answer;
-        return { key: m.id, name: m.topic_name, letters: x.letters.length || x.said ? x.letters : ['A', 'B', 'C', 'D', 'E'], given, answer, wrong: (!hid(s) && s !== 'clock' && !x.letters.length && !!x.said) || undefined, late: s === 'clock', part: i === 0 || at.get(mine[i - 1]!.id) !== s ? part(s) : undefined, said: hid(s) ? 'answer hidden until you redo it' : given.length ? `you picked ${given.join(' and ')}, the answer is ${answer.join(' and ')}` : (x.said ?? `the answer is ${answer.join(' and ')}`) };
+        return { key: m.id, name: m.topic_name, begins: m.playable ? titleOf(m) : placeOf(m), letters: x.letters.length || x.said ? x.letters : ['A', 'B', 'C', 'D', 'E'], given, answer, wrong: (!hid(s) && s !== 'clock' && !x.letters.length && !!x.said) || undefined, late: s === 'clock', part: i === 0 || at.get(mine[i - 1]!.id) !== s ? part(s) : undefined, said: hid(s) ? 'answer hidden until you redo it' : given.length ? `you picked ${given.join(' and ')}, the answer is ${answer.join(' and ')}` : (x.said ?? `the answer is ${answer.join(' and ')}`) };
       })} />
       {bare > 0 && <p className="muted small" style={{ marginTop: 10 }}>{bare} more came from another site without {bare === 1 ? 'its letter' : 'their letters'}, so {bare === 1 ? 'it is' : 'they are'} only in the list below.</p>}
       {list.length > SHEET && !all && <p className="actions" style={{ marginTop: 12 }}><Button look="ghost" onClick={() => setAll(true)}>Show all {Math.min(100, list.length)}</Button></p>}
@@ -156,7 +156,7 @@ function Group({ g, r, start, s, most, hover }: { most: number; hover: (m: Mark)
         {g.text && <p>{g.text}</p>}
         <div className="actions">
           {ready.length > 0 && <Button disabled={s.busy} onClick={() => s.set({ intent: 'pick', ids: ready.map((m) => m.question_id) })}>Redo {ready.length}</Button>}
-          {can > 0 && <Button disabled={p.busy} onClick={() => p.prove(prove.map((m) => m.id), can)}>Try {can} new ones like them</Button>}
+          {can > 0 && <Button disabled={p.busy} onClick={() => p.prove(prove.map((m) => m.id), can)}>{can === 1 ? 'Try a new one like it' : `Try ${can} new ones like them`}</Button>}
           {!page && g.key && g.key !== 'clock' && !g.to && g.text && <Button look="ghost" onClick={() => ask(`I keep missing questions this way: ${g.name}. Ask me about one of them and help me find what to do differently.`)}>Work on it with the tutor</Button>}
           {g.to && <LinkButton to={g.to} look="ghost">Open topic</LinkButton>}
         </div>

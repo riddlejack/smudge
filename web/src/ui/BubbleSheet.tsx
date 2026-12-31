@@ -6,6 +6,8 @@ export interface SheetRow {
   key: string;
   /** What stands at the start of the row: its number, or its topic. */
   name: string;
+  /** How the question begins, so it can be recognised. Shown where there is no room for names beside the letters. */
+  begins?: ReactNode;
   letters: string[];
   given: string[];
   /** Empty while it must stay hidden. */
@@ -34,7 +36,7 @@ export function BubbleSheet({ title, side, rows, cols = 1, named = false, onRow,
           const wrong = missed(r), known = r.answer.length > 0, open = !!onPick && !known;
           return [r.part && <p key={`${r.key}p`} className="bs-sec">{r.part}</p>, (
             <div key={r.key} className="bs-row" data-now={r.now || undefined}>
-              <button type="button" className="bs-no" aria-current={r.now ? 'true' : undefined} aria-label={`${named ? r.name : `Question ${r.name}`}, ${r.said}`} title={named ? r.name : undefined} onClick={() => onRow(i)}>{r.name}</button>
+              <button type="button" className="bs-no" aria-current={r.now ? 'true' : undefined} aria-label={`${named ? r.name : `Question ${r.name}`}, ${r.said}`} title={named ? r.name : undefined} onClick={() => onRow(i)}>{r.begins && <span className="bs-begins">{r.begins}</span>}<span className="bs-name">{r.name}</span></button>
               {r.letters.length ? <div className="bs-let" role={open ? (r.many ? 'group' : 'radiogroup') : undefined} aria-label={open ? `Question ${r.name}` : undefined} aria-hidden={open ? undefined : true}>{r.letters.map((l) => {
                 const on = r.given.includes(l), right = r.answer.includes(l), marks = { 'data-f': (on && (!known || right)) || undefined, 'data-w': (on && known && !right) || undefined, 'data-k': (!on && right) || undefined };
                 return open ? <button key={l} type="button" role={r.many ? 'checkbox' : 'radio'} aria-checked={on} aria-label={l} className="bb" {...marks} onClick={() => onPick(i, l)}>{l}</button> : <i key={l} className="bb" style={{ fontStyle: 'normal' }} {...marks}>{l}</i>;

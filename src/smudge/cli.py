@@ -8,6 +8,7 @@ import sqlite3
 import sys
 import tempfile
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from smudge import brand
 from smudge.contract import ContractError
@@ -17,6 +18,14 @@ from smudge.mcp import serve_stdio
 from smudge.api.http import ApiError
 from smudge.server import run_server
 from smudge.store import Store
+
+
+def _address(text: str) -> str:
+    """An https address with nothing after the name and port."""
+    u = urlsplit(text.strip().rstrip("/").lower())
+    if u.scheme != "https" or not u.hostname or u.path or u.query or u.fragment or u.username:
+        raise argparse.ArgumentTypeError("give it like https://my-mac.example.com:8450")
+    return f"https://{u.netloc}"
 
 
 def _make_store(data_dir: str | None) -> Store:
@@ -30,12 +39,12 @@ def cmd_demo(args: argparse.Namespace) -> int:
         store = Store(demo_dir, db_name="demo.db")
         if not store.get_profile():
             seed_demo_store(store, exam_id=args.exam)
-        return run_server(store, port=args.port, open_browser=not args.no_open, allow_demo_switch=True)
+        return run_server(store, port=args.port, open_browser=not args.no_open, allow_demo_switch=True, also=args.also_at)
 
     with tempfile.TemporaryDirectory(prefix="smudge-demo-") as tmp:
         store = Store(Path(tmp), db_name="demo.db")
         seed_demo_store(store, exam_id=args.exam)
-        return run_server(store, port=args.port, open_browser=not args.no_open, allow_demo_switch=True)
+        return run_server(store, port=args.port, open_browser=not args.no_open, allow_demo_switch=True, also=args.also_at)
 
 
 def local_zone() -> str:
@@ -65,7 +74,7 @@ def cmd_init(args: argparse.Namespace) -> int:
 
 def cmd_serve(args: argparse.Namespace) -> int:
     store = _make_store(args.data_dir)
-    return run_server(store, port=args.port, open_browser=not args.no_open, allow_demo_switch=False)
+    return run_server(store, port=args.port, open_browser=not args.no_open, allow_demo_switch=False, also=args.also_at)
 
 
 def cmd_import(args: argparse.Namespace) -> int:
@@ -171,13 +180,14 @@ def trouble(exc: Exception, folder: Path) -> str:
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog=brand.SLUG, description=f"{brand.TAGLINE} With no command it opens the app.")
     p.add_argument("--data-dir", help=f"Where records are kept (default: ~/{brand.HOME_DIR} or ${brand.HOME_ENV})")
-    p.set_defaults(func=cmd_serve, port=8765, no_open=False)       # no command: open the app
+    p.set_defaults(func=cmd_serve, port=8765, no_open=False, also_at=None)       # no command: open the app
     sub = p.add_subparsers(dest="command")
 
     p_demo = sub.add_parser("demo", help="Open the app as a made-up student")
     p_demo.add_argument("--exam", default="lsat", help="Exam id, such as lsat, gre, mcat or cpa-far")
     p_demo.add_argument("--port", type=int, default=8765)
     p_demo.add_argument("--no-open", action="store_true")
+    p_demo.add_argument("--also-at", type=_address, metavar="ADDRESS", help="One more address to answer at, such as a private Tailscale link for your phone. Anyone who can open it can use your record and your tutor")
     p_demo.set_defaults(func=cmd_demo)
 
     p_init = sub.add_parser("init", help="Set your test without opening the app")
@@ -192,6 +202,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_serve = sub.add_parser("serve", help="Open the app (the default)")
     p_serve.add_argument("--port", type=int, default=8765)
     p_serve.add_argument("--no-open", action="store_true")
+    p_serve.add_argument("--also-at", type=_address, metavar="ADDRESS", help="One more address to answer at, such as a private Tailscale link for your phone. Anyone who can open it can use your record and your tutor")
     p_serve.set_defaults(func=cmd_serve)
 
     p_imp = sub.add_parser("import", help="Add results from a CSV file")

@@ -396,7 +396,7 @@ button.tp-turn:hover { background: var(--fill-hover); color: var(--ink); } i.tp-
 .qs i[data-st='missed'] { border-color: var(--missed); background: var(--missed); }
 .qs i[data-st='rest'] { border-style: dashed; }
 .qs-main { min-width: 0; }
-.qs-main .rich, .qs-main .rich p { display: block; margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qs-main .rich { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; } .qs-main .rich p { display: inline; margin: 0; }
 .qs-main b { font-weight: 500; }
 .qs small { display: block; font-size: var(--t-caption); color: var(--ink-muted); }
 .qs-state { text-align: right; font-size: var(--t-small); color: var(--ink-secondary); }

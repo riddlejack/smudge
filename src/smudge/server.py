@@ -35,7 +35,7 @@ mimetypes.add_type("text/css", ".css")                                  # Window
 mimetypes.add_type("font/woff2", ".woff2")
 
 
-def make_handler(app: App) -> type[BaseHTTPRequestHandler]:
+def make_handler(app: App, also: str | None = None) -> type[BaseHTTPRequestHandler]:
     routes = all_routes()
 
     class Handler(BaseHTTPRequestHandler):
@@ -45,6 +45,10 @@ def make_handler(app: App) -> type[BaseHTTPRequestHandler]:
             """Host stops DNS rebinding. Origin and Sec-Fetch-Site stop other sites, and other apps on this computer's ports."""
             port = self.server.server_address[1]
             hosts = {f"127.0.0.1:{port}", f"localhost:{port}"}
+            origins = {f"http://{h}" for h in hosts}
+            if also:                            # one more address the student named when starting it, such as their own private link to a phone
+                hosts.add(urlsplit(also).netloc)
+                origins.add(also)
             if (self.headers.get("Host") or "").strip() not in hosts:
                 return False
             if not api:
@@ -55,7 +59,7 @@ def make_handler(app: App) -> type[BaseHTTPRequestHandler]:
             site = self.headers.get("Sec-Fetch-Site")
             if site == "none" and self.headers.get("Sec-Fetch-Mode") != "navigate" and not extension:
                 return False                    # "none" is an address someone typed, or a browser extension reading in the background, which sends no Origin
-            return (origin is None or origin.strip() in {f"http://{h}" for h in hosts}) and site in (None, "same-origin", "none")
+            return (origin is None or origin.strip() in origins) and site in (None, "same-origin", "none")
 
         def reply(self, r: Reply) -> None:
             self.send_response(r.status)
@@ -166,14 +170,14 @@ class Server(ThreadingHTTPServer):
         self.server_name, self.server_port = self.server_address[:2]
 
 
-def create_server(store: Store, port: int = 8765, allow_demo_switch: bool = False) -> tuple[ThreadingHTTPServer, dict[str, str]]:
+def create_server(store: Store, port: int = 8765, allow_demo_switch: bool = False, also: str | None = None) -> tuple[ThreadingHTTPServer, dict[str, str]]:
     """Ready but not serving. Port 0 picks a free one."""
     secrets = load_or_create_secrets(store.data_dir)
     store.load_packs()
     bundle.refresh(store)                                               # the copy other apps start: never older than this one
     jobs.fail_stale(store)
     app = App(store, secrets, sample=allow_demo_switch or bool((store.get_profile() or {}).get("is_sample")))
-    srv = Server(("127.0.0.1", port), make_handler(app))
+    srv = Server(("127.0.0.1", port), make_handler(app, also))
     app.port = srv.server_address[1]
     srv.app = app                                                       # type: ignore[attr-defined]
     return srv, secrets
@@ -238,7 +242,7 @@ def show(url: str) -> None:
         pass                                                            # none here. The address is printed
 
 
-def run_server(store: Store, port: int = 8765, open_browser: bool = True, allow_demo_switch: bool = False) -> int:
+def run_server(store: Store, port: int = 8765, open_browser: bool = True, allow_demo_switch: bool = False, also: str | None = None) -> int:
     running = Running(store.data_dir)
     if not running.ours:
         url = running.url()
@@ -248,9 +252,9 @@ def run_server(store: Store, port: int = 8765, open_browser: bool = True, allow_
             webbrowser.open(url)
         return 0 if url else 1
     try:
-        srv, _ = create_server(store, port, allow_demo_switch)
+        srv, _ = create_server(store, port, allow_demo_switch, also)
     except OSError:
-        srv, _ = create_server(store, 0, allow_demo_switch)             # taken: use a free port and say which
+        srv, _ = create_server(store, 0, allow_demo_switch, also)             # taken: use a free port and say which
     url = f"http://127.0.0.1:{srv.server_address[1]}/"
     running.note.write_text(json.dumps({"url": url}))
     print(f"{brand.NAME} is running at {url}\nYour records are in {store.data_dir}\n"

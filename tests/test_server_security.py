@@ -1,3 +1,4 @@
+import argparse
 import http.client
 import json
 import tempfile
@@ -6,6 +7,7 @@ import unittest
 from pathlib import Path
 
 from smudge import brand
+from smudge.cli import _address
 from smudge.demo import seed_demo_store
 from smudge.server import create_server
 from smudge.store import Store
@@ -46,6 +48,26 @@ class TestServerSecurityAndApi(unittest.TestCase):
                 self.assertEqual(self._req(method, path, headers=headers)[0], 403, headers)
         self.assertEqual(self._req("GET", "/api/state", headers={"Host": here, "Origin": f"http://{here}", "Sec-Fetch-Site": "same-origin"})[0], 200)
         self.assertEqual(self._req("GET", "/", headers={"Host": here, "Sec-Fetch-Site": "cross-site"})[0], 200)      # a link may open the page
+
+    def test_one_more_address_and_no_other(self):
+        host, home = "my-mac.example.com:8450", "https://my-mac.example.com:8450"
+        self.assertEqual(self._req("GET", "/", headers={"Host": host})[0], 403)          # only when the student named it
+        self.srv.shutdown()
+        self.srv.server_close()
+        self.srv, self.secrets = create_server(self.store, port=0, allow_demo_switch=True, also=home)
+        self.port = self.srv.server_address[1]
+        threading.Thread(target=self.srv.serve_forever, daemon=True).start()
+        same = {"Host": host, "Origin": home, "Sec-Fetch-Site": "same-origin"}
+        self.assertEqual(self._req("GET", "/api/state", headers=same)[0], 200)
+        for wrong in ({"Host": "other.example.com:8450"}, {"Origin": "https://attacker.evil"}, {"Origin": home.replace("https", "http")}, {"Sec-Fetch-Site": "cross-site"}):
+            self.assertEqual(self._req("GET", "/api/state", headers=same | wrong)[0], 403, wrong)
+        self.assertEqual(self._req("GET", "/api/state", headers={"Host": f"127.0.0.1:{self.port}"})[0], 200)
+
+    def test_the_extra_address_is_https_with_nothing_after_it(self):
+        self.assertEqual(_address("https://My-Mac.example.com:8450/"), "https://my-mac.example.com:8450")
+        for bad in ("http://my-mac.example.com", "my-mac.example.com", "https://", "https://a.example.com/x", "https://me@a.example.com"):
+            with self.assertRaises(argparse.ArgumentTypeError):
+                _address(bad)
 
     def test_mcp_needs_its_token(self):
         ask = {"jsonrpc": "2.0", "id": 1, "method": "tools/list"}
