@@ -121,6 +121,19 @@ describe('player', () => {
   });
   afterEach(async () => { await act(async () => root.unmount()); box.remove(); vi.restoreAllMocks(); });
 
+  test('it asks once about an answer before the choices, and keeps what they said', async () => {
+    const keep = vi.spyOn(api, 'settings').mockResolvedValue(state), wordy = (p: number) => card(p, { question: { ...q({ kind: 'one' }, { id: `w${p}` }), predict: true } });
+    const pick = (t: string) => tap([...box.querySelectorAll('button')].find((b) => b.textContent === t));
+    await draw(set({ cards: [wordy(0), wordy(1)] }));
+    expect(box.querySelector('.pl-once')).not.toBeNull();
+    expect(main().disabled).toBe(true);
+    await key('a');
+    expect(main().disabled).toBe(true);                                // no choice is picked behind the question
+    await pick('No, just show the choices');
+    expect(keep).toHaveBeenCalledWith({ predict: 'off' });
+    expect(box.querySelector('.pl-once, .pl-expect')).toBeNull();
+    expect(main().disabled).toBe(false);
+  });
   test('Check without an answer says what is missing and sends nothing', async () => {
     const send = vi.spyOn(api, 'answer');
     await draw(set());

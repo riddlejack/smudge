@@ -44,6 +44,7 @@ export function Settings() {
         {(state.exam?.scale?.kind ?? 'points') === 'points' && <Line label="Target score"><Typed value={p.goal ?? ''} inputMode="numeric" onSave={(v) => save({ goal: v || null })} /></Line>}
         <Line label="Hours a week"><Typed type="number" min="1" max="80" value={String(p.hours)} onSave={(v) => { if (Number(v) > 0) save({ hours: Number(v) }); }} /></Line>
         <Line label="Time on timed sections" group><Segmented label="Time on timed sections" value={String(s.time_factor) as '1'} options={[...TIMES]} onChange={(v) => save({ time_factor: Number(v) as SettingsData['time_factor'] })} /></Line>
+        <Line label="Your answer before the choices" hint="On wordy questions, when you are not timed." group><Segmented label="Your answer before the choices" value={s.predict ?? ('' as 'on')} options={[{ id: 'on', name: 'Ask me' }, { id: 'off', name: 'Skip' }]} onChange={(predict) => save({ predict })} /></Line>
       </Group>
 
       <Group title="Look">

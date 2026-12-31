@@ -20,7 +20,7 @@ Shapes are the TypeScript types in [`web/src/api/types.ts`](../web/src/api/types
 | `GET /api/health` | | `{ok, version}` |
 | `GET /api/state` | | `State`. The page asks once at start and after any change to it. `start` is the command that starts the app again: keep it, to show when the server stops answering |
 | `POST /api/onboarding` | `{exam, stage, test_date, timezone, site?, goal?, hours?}`; `stage` is `starting`, `own`, `site` or `again` | `State`. Safe to send again |
-| `PATCH /api/settings` | any of `Settings` (not `data_dir`) and `Profile` | `State`. Changing `exam` keeps every record |
+| `PATCH /api/settings` | any of `Settings` (not `data_dir`) and `Profile` | `State`. Changing `exam` keeps every record. `predict` is null until the student has been asked, once, if they want to say an answer before the choices show |
 | `POST /api/sample` | `{on}` | `State`. Shows a made-up student from a separate file, or goes back |
 | `GET /api/export` | | a zip of the student's records |
 | `GET /api/jobs/:id` | | `JobState` |

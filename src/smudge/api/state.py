@@ -21,7 +21,7 @@ from smudge.store import Store, now_utc_iso
 routes = Routes()
 STAGES = ("starting", "own", "site", "again")
 # Settings the page may change, with their defaults. Add a key here and in docs/API.md.
-SETTINGS: dict[str, Any] = {"theme": "light", "time_factor": 1.0, "provider": None, "model": None, "effort": None, "chat_open": False}
+SETTINGS: dict[str, Any] = {"theme": "light", "time_factor": 1.0, "provider": None, "model": None, "effort": None, "chat_open": False, "predict": None}
 
 
 _swap = threading.Lock()
@@ -150,6 +150,8 @@ def patch_settings(req: Request) -> dict[str, Any]:
         raise ApiError(400, "Theme is system, light or dark.")
     if "time_factor" in b and b["time_factor"] not in (1, 1.25, 1.5, 2):
         raise ApiError(400, "Extra time is 1, 1.25, 1.5 or 2.")
+    if b.get("predict") not in (None, "on", "off"):
+        raise ApiError(400, "Your answer before the choices is on, off or not asked yet.")
     if req.whose == "sample" and b.get("exam"):
         show_sample(req.app, True, load_exam(b["exam"]).id)
     save_profile(req, b)

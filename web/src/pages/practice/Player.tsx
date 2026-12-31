@@ -63,7 +63,7 @@ function Live({ first, startAt }: { first: PracticeSet; startAt: number }) {
 /* ---------- one question ---------- */
 
 function Question({ run, onLast, busy, error }: { run: Run; onLast: () => void; busy: boolean; error: unknown }) {
-  const { state } = useApp();
+  const { state, setState } = useApp();
   const [, go] = useLocation();
   const ask = useAsk(), report = useReport();
   const { set, mode, at, card, given } = run, q = card.question, n = set.cards.length;
@@ -78,8 +78,10 @@ function Question({ run, onLast, busy, error }: { run: Run; onLast: () => void; 
   const [hideClock, setHideClock] = useState(() => recall('player.clock', '1') === '0');
   const [pane, setPane] = useState<'passage' | 'question'>('passage');
   const right = useRef<HTMLDivElement>(null), found = useRef<HTMLDivElement>(null), body = useRef<HTMLDivElement>(null);
-  const [hides, setHides] = useState(() => recall('player.predict', '1') === '1'), [, seen] = useState(0);
-  const waits = !!q.predict && hides && mode === 'untimed' && !guide && !done && given === null && !card.struck.length && !expected.has(q.id);
+  // Asked once, on the first question it suits, and kept with their settings. Someone who turned it off before it was asked is not asked.
+  const [hides, setHides] = useState(() => state.settings.predict ?? (recall('player.predict', '1') === '0' ? 'off' : null)), [, seen] = useState(0);
+  const choose = (v: 'on' | 'off') => { setHides(v); void api.settings({ predict: v }).then(setState, () => undefined); };
+  const waits = !!q.predict && hides !== 'off' && mode === 'untimed' && !guide && !done && given === null && !card.struck.length && !expected.has(q.id), asks = waits && !hides;
   const foresee = (text: string) => { expected.set(q.id, text.trim()); setHint(''); seen((x) => x + 1); };
   const foreseen = expected.get(q.id);
   const passage = q.passage ?? null, brief = !!passage && short(passage);
@@ -120,7 +122,7 @@ function Question({ run, onLast, busy, error }: { run: Run; onLast: () => void; 
   const strike = (struck: string[], g: typeof given) => { setHint(''); run.patch({ struck }); if (JSON.stringify(g) !== JSON.stringify(given)) run.answer(g); };
   const next = mode === 'untimed' ? nextOpen(set.cards, at, mode) : at + 1 < n ? at + 1 : -1;
   const primary = () => {
-    if (busy) return;
+    if (busy || asks) return;
     if (waits) { setPane('question'); return foresee(right.current?.querySelector<HTMLTextAreaElement>('.pl-expect textarea')?.value ?? ''); }
     if (mode === 'untimed' && !done && !stepped) return setHint(guide?.how === 'worked' ? 'Read every step first.' : 'Do the steps first.');
     if (mode === 'untimed' && !done && guide?.how === 'worked') { void run.giveUp(); return; }
@@ -129,10 +131,10 @@ function Question({ run, onLast, busy, error }: { run: Run; onLast: () => void; 
     if (next < at) setHint(`Back to one you skipped.`);
     run.go(next);
   };
-  const name = waits ? 'Show the choices' : mode === 'untimed' ? (done ? (next < 0 ? 'See result' : 'Next') : guide?.how === 'worked' ? 'Show the answer' : 'Check') : next >= 0 ? 'Next' : mode === 'timed' ? 'Finish' : mode === 'blind' ? 'See result' : 'Back to result';
+  const name = asks ? 'Check' : waits ? 'Show the choices' : mode === 'untimed' ? (done ? (next < 0 ? 'See result' : 'Next') : guide?.how === 'worked' ? 'Show the answer' : 'Check') : next >= 0 ? 'Next' : mode === 'timed' ? 'Finish' : mode === 'blind' ? 'See result' : 'Back to result';
 
   const later = useRef<{ i: number; letter: string }>(undefined);
-  const fill = (i: number, letter: string) => { if (i !== at) { later.current = { i, letter }; run.go(i); } else if (waits) setHint('Show the choices first, then fill one in.'); else if (!done && !stepped) setHint('Do the steps first.'); else if (!done) { const t = targets(q).find((x) => x.letter === letter); if (t) { const p = pick(q, given, t.id, t.slot); answer(p.given, p.note); } } };
+  const fill = (i: number, letter: string) => { if (i !== at) { later.current = { i, letter }; run.go(i); } else if (waits) setHint(asks ? 'Pick yes or no first.' : 'Show the choices first, then fill one in.'); else if (!done && !stepped) setHint('Do the steps first.'); else if (!done) { const t = targets(q).find((x) => x.letter === letter); if (t) { const p = pick(q, given, t.id, t.slot); answer(p.given, p.note); } } };
   useEffect(() => { const l = later.current; if (l?.i === at) { later.current = undefined; fill(at, l.letter); } }, [at]);      // eslint-disable-line
   const sheet = !passage && set.cards.length > 1 && set.cards.some((c) => targets(c.question).length);
 
@@ -181,7 +183,7 @@ function Question({ run, onLast, busy, error }: { run: Run; onLast: () => void; 
             {menu && <Menu onClose={() => setMenu(false)}>
               <p>Text size</p>
               <Segmented label="Text size" value={size} options={[...SIZES]} onChange={(v) => { setSize(v); keep('player.size', v); }} />
-              {q.predict && <><p>Your answer before the choices</p><Segmented label="Your answer before the choices" value={hides ? 'on' : 'off'} options={[{ id: 'on', name: 'Ask me' }, { id: 'off', name: 'Skip' }]} onChange={(v) => { setHides(v === 'on'); keep('player.predict', v === 'on' ? '1' : '0'); }} /></>}
+              {q.predict && <><p>Your answer before the choices</p><Segmented label="Your answer before the choices" value={hides ?? ('' as 'on')} options={[{ id: 'on', name: 'Ask me' }, { id: 'off', name: 'Skip' }]} onChange={choose} /></>}
               <div className="pl-keys"><p>Keys</p>
               <dl>{([['A to E', 'pick'], ['Shift A', 'strike out'], ['Enter', name.toLowerCase()], ['← →', 'move'], ['F', 'flag'], ['H', 'highlight selected words']] as const).map(([k, v]) => <div key={k}><dt><kbd>{k}</kbd></dt><dd>{v}</dd></div>)}</dl></div>
               <hr />
@@ -202,7 +204,7 @@ function Question({ run, onLast, busy, error }: { run: Run; onLast: () => void; 
           <Marked key={q.id} name="stem" text={q.stem} marks={marks('stem')} slots={q.response.kind === 'blanks' ? blankSlots(q, given) : undefined} />
           {q.figure && <FigureView spec={q.figure} />}
           {guide && <GuidePanel key={`g${q.id}`} guide={guide} set={set.id} pos={card.pos} done={done} onReady={setStepped} />}
-          {waits ? <Expect key={`x${q.id}`} blanks={q.response.kind === 'blanks' ? q.response.slots.length : /_{2,}|word or phrase/i.test(q.stem) ? 1 : 0} onReady={foresee} onStop={() => { setHides(false); keep('player.predict', '0'); }} /> : <Answer q={q} given={given} struck={card.struck} locked={done || !stepped || guide?.how === 'worked'} reveal={card.reveal} was={mode === 'blind' ? card.given : undefined} onGiven={answer} onStruck={strike} />}
+          {asks ? <AskOnce onPick={choose} /> : waits ? <Expect key={`x${q.id}`} blanks={q.response.kind === 'blanks' ? q.response.slots.length : /_{2,}|word or phrase/i.test(q.stem) ? 1 : 0} onReady={foresee} onStop={() => choose('off')} /> : <Answer q={q} given={given} struck={card.struck} locked={done || !stepped || guide?.how === 'worked'} reveal={card.reveal} was={mode === 'blind' ? card.given : undefined} onGiven={answer} onStruck={strike} />}
           {mode === 'untimed' && !waits && guide?.how !== 'worked' && <SureRow value={run.sure} locked={done} onChange={run.setSure} />}
           {!page && mode === 'untimed' && !done && !guide && <p className="pl-talk"><button type="button" className="link" onClick={() => ask(TALK)}>Stuck? Talk it through</button></p>}
           {foreseen && (done || given !== null) && <p className="pl-foreseen"><b>You expected</b> {foreseen}</p>}
@@ -221,11 +223,23 @@ function Question({ run, onLast, busy, error }: { run: Run; onLast: () => void; 
         <p className="pl-line" role="status" data-bad={(done && card.correct === false) || undefined} data-good={(done && card.correct === true) || undefined}>{line}</p>
         {mode === 'untimed' && !guide && <Button look="ghost" className="pl-give" style={{ visibility: done ? 'hidden' : undefined }} disabled={busy} onClick={() => run.giveUp()}>Show answer</Button>}
         {mode === 'blind' && next >= 0 && <Button look="ghost" className="pl-give" disabled={busy} onClick={onLast}>See result</Button>}
-        <Button look="primary" className="pl-go" aria-busy={busy} onClick={(e) => { if (e.detail < 2) primary(); }}>{name}</Button>
+        <Button look="primary" className="pl-go" aria-busy={busy} disabled={asks} onClick={(e) => { if (e.detail < 2) primary(); }}>{name}</Button>
       </footer>
       {calc && !done && tools.length > 0 && <Calculator graphing={tools.includes('graphing')} onClose={() => setCalc(false)} onUse={q.response.kind === 'number' && q.response.form !== 'fraction' ? (v) => answer(v) : undefined} />}
       {mode !== 'back' && <MarkBar get={marks} set={setMarks} />}
       {list && <Sheet title={set.title} onClose={() => setList(false)}><div className="pl-all">{set.cards.some((c) => targets(c.question).length) ? <OwnSheet run={run} onPick={fill} onGo={() => setList(false)} /> : <Numbers run={run} onGo={() => setList(false)} />}</div></Sheet>}
+    </div>
+  );
+}
+
+/** The one time it is asked. Either way it is remembered, and Settings changes it. */
+function AskOnce({ onPick }: { onPick: (v: 'on' | 'off') => void }) {
+  return (
+    <div className="pl-expect pl-once" role="group" aria-label="Your answer before the choices">
+      <p><b>Want to say your own answer before you see the choices?</b></p>
+      <p>On questions like this, a wrong choice is easier to spot when you already have an answer in mind. It adds a few seconds, and never happens when you are timed.</p>
+      <div className="actions"><Button look="primary" onClick={() => onPick('on')}>Yes, ask me first</Button><Button onClick={() => onPick('off')}>No, just show the choices</Button></div>
+      <p className="muted small">We only ask this once. You can change it in Settings.</p>
     </div>
   );
 }

@@ -79,6 +79,8 @@ export interface Settings {
   model: string | null;
   effort: string | null;
   chat_open: boolean;
+  /** Say your own answer before you see the choices. Null until the student has been asked, once. */
+  predict: 'on' | 'off' | null;
   /** Read only. Where the records are. */
   data_dir: string;
 }

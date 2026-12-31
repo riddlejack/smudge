@@ -32,7 +32,7 @@ export const GRE: T.Exam = {
     { id: 'HALF_RIGHT', label: 'Took a half-right choice', stage: 'evaluating_choices', sections: ['verbal'], description: 'Part of the choice fits and part does not.' },
   ],
 };
-const settings: T.Settings = { theme: 'light', time_factor: 1, provider: null, model: null, effort: null, chat_open: false, data_dir: `~/.${brand.slug}` };
+const settings: T.Settings = { theme: 'light', time_factor: 1, provider: null, model: null, effort: null, chat_open: false, predict: null, data_dir: `~/.${brand.slug}` };
 const profile: T.Profile = { exam: 'gre', test_date: day(47), stage: 'own', site: null, goal: '325', hours: 8, timezone: 'America/Chicago' };
 const db = keep('home', () => ({
   state: { version: '0', name: brand.name, profile: isFresh ? null : profile, exam: isFresh ? null : GRE, exams: EXAMS, today: day(0), days_left: isFresh ? null : 47, sample: false, settings } as State,

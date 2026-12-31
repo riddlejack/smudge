@@ -501,6 +501,8 @@ button.tp-turn:hover { background: var(--fill-hover); color: var(--ink); } i.tp-
 
 /* say it first, then see the choices */
 .pl-expect { display: grid; gap: 8px; margin-top: 20px; }
+.pl-once { padding: 16px; border: 1px solid var(--divider); gap: 10px; }
+.pl-once p { margin: 0; }
 .pl-expect textarea { width: 100%; resize: vertical; }
 .pl-talk { margin: 12px 0 0; }
 .pl-foreseen { margin: 20px 0 0; color: var(--ink-secondary); overflow-wrap: anywhere; }
