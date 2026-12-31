@@ -8,7 +8,7 @@ Smudge goes through the practice you've done, on a site you already pay for or h
 
 ![The Today page of a made-up GRE student. The number 10, their likely misses a test, is filled in on a bubble sheet. Beside it: 5 new questions on data analysis, which costs them the most.](docs/img/cost.webp)
 
-- **Bring what you already use.** Paste your results from a prep site, or bring a file or screenshots. Or start from zero with the free questions here.
+- **Bring what you already use.** Paste your results from a prep site, or bring a file or screenshots. Or start from zero with what's here: real official tests for the LSAT, GRE and ACT, downloaded free from their publishers, and our own practice questions. AI wrote ours, and no teacher has reviewed them yet.
 - **Use the AI you already pay for.** The tutor runs on your Claude, ChatGPT or Gemini subscription. It can draw, and it knows what you've missed.
 - **It remembers.** Your answers, misses, words, notes and the chats you bring in stay in one record on your computer. The tutor looks things up there, so you don't have to explain yourself again.
 - **Fixed means fixed.** Redoing a question mostly shows you remember it. Here a miss closes when you get a new one like it right on a later day.
