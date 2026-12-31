@@ -118,7 +118,7 @@ def make_handler(app: App, also: str | None = None) -> type[BaseHTTPRequestHandl
 
         def page(self, path: str) -> None:
             if path in ("/mine.css", "/mine.js"):                    # the student's own changes: mine.py
-                text = mine.css(app.store) if path.endswith(".css") else mine.js(app.store)
+                text = mine.css(app.store) if path.endswith(".css") else mine.js(app.store, dict(parse_qsl(urlsplit(self.path).query)).get("of", ""))
                 return self.reply(Reply(text.encode(), type=f"text/{'css' if path.endswith('.css') else 'javascript'}; charset=utf-8", headers={"Cache-Control": "no-store", "Content-Security-Policy": CSP}))
             root = WEB_DIR.resolve()
             f = (root / unquote(path).lstrip("/")).resolve()

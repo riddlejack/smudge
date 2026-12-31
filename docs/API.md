@@ -21,7 +21,7 @@ Shapes are the TypeScript types in [`web/src/api/types.ts`](../web/src/api/types
 | `GET /api/state` | | `State`. The page asks once at start and after any change to it. `start` is the command that starts the app again: keep it, to show when the server stops answering |
 | `POST /api/onboarding` | `{exam, stage, test_date, timezone, site?, goal?, hours?}`; `stage` is `starting`, `own`, `site` or `again` | `State`. Safe to send again |
 | `PATCH /api/settings` | any of `Settings` (not `data_dir`) and `Profile` | `State`. Changing `exam` keeps every record. `predict` is null until the student has been asked, once, if they want to say an answer before the choices show |
-| `POST /api/sample` | `{on}` | `State`. Shows a made-up student from a separate file, or goes back |
+| `POST /api/sample` | `{on, exam?}` | `State`. Shows a made-up student from a separate file, for the exam named, or goes back. The page does the same when it is opened with `?look=sie` |
 | `GET /api/export` | | a zip of the student's records |
 | `GET /api/jobs/:id` | | `JobState` |
 
@@ -108,7 +108,8 @@ Rules the server keeps: `scope` left out means the whole test. A `variant` set w
 | `GET /api/questions/:id` | | `QuestionPage`. 409 `not_met` for a question never shown and in no set |
 | `POST /api/questions/:id/like` | `{request}` | `{set}` (a one-card `PracticeSet`) when there is one, else `{job}` whose result is `{set_id}` |
 | `GET /api/progress` | | `Progress`. `look` is what stands out in the whole record (`src/smudge/look.py`): each finding compares one kind of question with the student's own other answers and stays only when luck is unlikely. Rates use first looks without help in the last `window_days` (45), and need 10. `recent` is how many of `answered` those are. `needs` says which sections the estimate waits for. A topic has `left` (new ones here), `all` and `months` over the whole record, and `short`: one line when too few are left here to say more or to close the gap, with where the rest are |
-| `GET /api/mine` | | `{changes, trying}`: the student's own changes to the app (`src/smudge/mine.py`). Not in the page yet |
+| `GET /api/mine` | | `{changes, trying, draft}`: the student's own changes to the app (`src/smudge/mine.py`). `draft` is one the tutor made that is not tried yet |
+| `POST /api/mine/page` | `{path, outline}` | `{ok}`. An outline of the open page for the tutor, kept in memory |
 | `GET /api/mine/:id` | | One change |
 | `POST /api/mine/:id/:do` | | `do` is `try`, `keep` or `undo` |
 | `POST /api/scores` | `{date, name, total?, sections?}` | `Score`. Official tests only |

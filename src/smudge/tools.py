@@ -158,4 +158,15 @@ def act(store: Store, do: str = "", by: str = "tutor", thread_id: str | None = N
     return {"job": make.start(store, f"{it['type']}.{it['subtype']}" if it["subtype"] else it["type"], 1, tap, like=it)}
 
 
-TOOLS: dict[str, Callable[..., dict[str, Any]]] = {"screen": screen, "search": search, "read": read, "progress": progress, "act": act}
+def change(store: Store, say: str, css: str = "", js: str = "", replaces: str | None = None) -> dict[str, Any]:
+    """A change to the app itself, asked for by the student. Kept as a draft: nothing runs until they press Try it."""
+    if sets.tutor_off(store):
+        raise ApiError(409, "A timed section is running. The tutor is off until it ends.", code="timed")
+    from smudge import mine
+    if not css.strip() and not js.strip():
+        return {"map": mine.MAP, "open": mine.seen(store), "kept": [{"id": v["id"], "say": v["say"], "css": v["css"], "js": v["js"]} for v in mine.live(store)]}
+    v = mine.draft(store, say, css, js, replaces)
+    return {"change": v["id"], "say": v["say"], "state": "draft", "next": "Tell them to press Try it. Then they keep it or undo it."}
+
+
+TOOLS: dict[str, Callable[..., dict[str, Any]]] = {"screen": screen, "search": search, "read": read, "progress": progress, "act": act, "change": change}

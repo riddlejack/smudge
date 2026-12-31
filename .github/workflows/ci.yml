@@ -96,3 +96,36 @@ jobs:
         env:
           PYTHONPATH: src
           SMUDGE_TEST_PLUGIN: "1"
+
+  windows:
+    # What the README tells someone on Windows to paste, then the app in Edge. The pictures are kept with the run
+    if: ${{ github.ref == 'refs/heads/main' }}
+    runs-on: windows-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: The README's line, without its last step, which would not return
+        shell: pwsh
+        run: |
+          $line = ([regex]'(?s)```powershell\r?\n(.+?)\r?\n```').Match((Get-Content README.md -Raw)).Groups[1].Value
+          $install, $open = $line -split '; (?=& "\$HOME\\.local\\bin\\smudge.exe")'
+          if (-not $open) { throw "The README's line does not end by opening the app" }
+          Invoke-Expression $install
+      - name: Open it in Edge
+        shell: pwsh
+        run: |
+          $p = Start-Process "$HOME\.local\bin\smudge.exe" -ArgumentList 'demo','--exam','sie','--port','8790','--no-open' -PassThru
+          $ok = $false
+          foreach ($i in 1..40) { Start-Sleep 1; try { if ((Invoke-WebRequest http://127.0.0.1:8790/ -UseBasicParsing).StatusCode -eq 200) { $ok = $true; break } } catch {} }
+          if (-not $ok) { throw 'The app did not answer' }
+          $edge = "${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe"
+          foreach ($at in 'sie','mcat') {
+            Start-Process $edge -Wait -ArgumentList '--headless=new','--disable-gpu','--hide-scrollbars','--window-size=1280,900','--virtual-time-budget=20000',"--user-data-dir=$env:RUNNER_TEMP\edge","--screenshot=$PWD\$at.png","http://127.0.0.1:8790/?look=$at"
+            if ((Get-Item "$at.png").Length -lt 40000) { throw "$at looks empty" }
+          }
+          Stop-Process $p
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows
+          path: "*.png"

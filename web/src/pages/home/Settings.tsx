@@ -13,6 +13,7 @@ import { useApp, useScreen } from '../../shell/app-state';
 import { Icon } from '../../shell/icons';
 import { Button, LinkButton, Page, Problem, Segmented, Sheet, useAct, useLoad } from '../../ui';
 import { WriteFirst } from './AddExam';
+import { doTo } from '../../shell/Mine';
 import { SwitchExam } from './SwitchExam';
 import { shortDay } from '../../ui/format';
 import { canWrite } from './facts';
@@ -36,7 +37,7 @@ export function Settings() {
       {(error ?? other) !== undefined && <Problem error={error ?? other} />}
 
       <Group title="Your exam">
-        <Line label="Exam" hint={page ? undefined : 'Each exam keeps its own record.'} group>{page ? <span>{state.exam?.name}</span> : <Button onClick={() => setPicking(true)}>{state.exam?.name ?? p.exam}<Icon name="down" /></Button>}</Line>
+        <Line label="Exam" hint={page && state.exams.length === 1 ? undefined : 'Each exam keeps its own record.'} group>{page && state.exams.length === 1 ? <span>{state.exam?.name}</span> : <Button onClick={() => setPicking(true)}>{state.exam?.name ?? p.exam}<Icon name="down" /></Button>}</Line>
         {state.exam && <Line label={`About the ${state.exam.name}`} hint="What it is, how it is scored, and what is here." group><LinkButton to="/about">Open</LinkButton></Line>}
         {!page && state.exam && canWrite(state.exam) && <Line label="Questions for this exam" hint="Written by your AI, then checked by a second one." group><Button onClick={() => setWriting(true)}>Write some</Button></Line>}
         {state.exams.filter((e) => e.own && e.id !== p.exam).map((e) => <Line key={e.id} label={e.name} hint="You added this one. Removing it keeps your answers." group><Button disabled={busy} onClick={() => run(async () => { await api.dropExam(e.id); setState(await api.state()); })}>Remove</Button></Line>)}
@@ -52,6 +53,7 @@ export function Settings() {
       </Group>
 
       {!page && <Tutor />}
+      {!page && <Changes />}
 
       <Group title="Your records">
         {page ? <Kept /> : <>
@@ -64,6 +66,21 @@ export function Settings() {
       {writing && state.exam && <Sheet title={`Questions for ${state.exam.name}`} onClose={() => { setWriting(false); void api.state().then(setState, () => {}); }}><WriteFirst exam={state.exam} onDone={() => { setWriting(false); void api.state().then(setState, () => {}); }} /></Sheet>}
       <p className="muted small num">{brand.name} {state.version}. Free and open source. <a href={brand.repo} target="_blank" rel="noreferrer">Code</a></p>
     </Page>
+  );
+}
+
+/** What the tutor changed for them, newest first. An undone one can come back. */
+function Changes() {
+  const m = useLoad(api.mine);
+  const { run, busy, error } = useAct();
+  const all = m.data?.changes ?? [];
+  return (
+    <Group title="Your changes">
+      {error !== undefined && <Problem error={error} />}
+      {!all.length && <Line label="None yet" hint="Ask the tutor to change this app: move something, hide it, or add a page of your own numbers. You try it before you keep it." group>{null}</Line>}
+      {all.map((c) => <Line key={c.id} label={c.say} hint={c.state === 'undone' ? 'Off' : c.state === 'trying' ? 'Trying it' : 'On'} group><Button disabled={busy} onClick={() => run(() => doTo(c, c.state === 'undone' ? 'try' : 'undo'))}>{c.state === 'undone' ? 'Try again' : 'Undo'}</Button></Line>)}
+      {all.some((c) => c.state !== 'undone') && <Line label="Something looks wrong?" hint="Opens the app once without your changes." group><a className="btn quiet" href="/?plain">Open without them</a></Line>}
+    </Group>
   );
 }
 

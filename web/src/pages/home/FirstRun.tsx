@@ -61,9 +61,9 @@ export function FirstRun() {
         <h1 id="first-h1" tabIndex={-1}>{brand.tagline}</h1>
         <p className="first-lede">Bring the practice you’ve done elsewhere, or start with the free questions here. It works out what’s costing you points and what to study next. Free, and your record stays {page ? 'in this browser' : 'on this computer'}.{page && ' Don’t use a private window, because it forgets everything when you close it.'}</p>
         {error !== undefined && <Problem error={error} />}
-        {page ? <div className="actions"><Button look="primary" disabled={busy} onClick={() => pick(state.exams[0]!.id)}>Start with the {state.exams[0]!.name}</Button></div> : <><h2>What are you studying for?</h2>
+        {page && state.exams.length === 1 ? <div className="actions"><Button look="primary" disabled={busy} onClick={() => pick(state.exams[0]!.id)}>Start with the {state.exams[0]!.name}</Button></div> : <><h2>What are you studying for?</h2>
         {picker(at.view)}</>}
-        <p className="first-look">Want to see it first? <Button look="ghost" disabled={busy} onClick={look}>Look around as a made-up LSAT student</Button></p>
+        <p className="first-look">Want to see it first? <Button look="ghost" disabled={busy} onClick={look}>Look around as a made-up student</Button></p>
       </div>
       <Fixed />
     </Frame>

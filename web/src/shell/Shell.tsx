@@ -1,3 +1,4 @@
+import { MineBar } from './Mine';
 import { page } from '../here';
 import './shell.css';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
@@ -94,6 +95,7 @@ export function Shell({ children, bare }: { children: ReactNode; bare?: boolean 
       )}
       {menu && <Sheet title={brand.name} onClose={() => setMenu(false)}><div className="menu">{[...links.filter((l) => !l.tab), SETTINGS].map(item)}{wrong}</div></Sheet>}
       {exams && <SwitchExam onClose={() => setExams(false)} />}
+      <MineBar />
       {report && <ReportSheet about={report} onClose={() => setReport(undefined)} />}
     </div>
   );
@@ -101,12 +103,15 @@ export function Shell({ children, bare }: { children: ReactNode; bare?: boolean 
 
 /** Never let made-up numbers pass for yours. */
 function SampleLine() {
-  const { setState } = useApp();
+  const { state, setState } = useApp();
   const [, go] = useLocation();
   const { run, busy } = useAct();
+  const all = state.exams.filter((e) => !e.own), at = state.profile?.exam;
   return (
     <div className="sample" role="note">
-      This is a made-up student.
+      {all.length > 1 && at
+        ? <label>Made-up student: <select value={at} disabled={busy} onChange={(e) => { const id = e.target.value; void run(async () => { const s = await api.sample(true, id); go('/'); setState(s); }); }}>{all.map((e) => <option key={e.id} value={e.id}>{e.name}</option>)}</select></label>
+        : 'This is a made-up student.'}
       <Button disabled={busy} onClick={() => run(async () => { const s = await api.sample(false); go('/'); setState(s); })}>Use my own</Button>
     </div>
   );

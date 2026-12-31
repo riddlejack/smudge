@@ -94,6 +94,30 @@ def css(store: Store) -> str:
     return "\n".join(f"/* {v['id']} */\n{v['css']}" for v in live(store) if v["css"].strip())
 
 
-def js(store: Store) -> str:
-    """Each in its own function, so one that fails does not stop the next. The page hears about a failure and offers to undo it."""
-    return READ_ONLY + "\n".join(f"try {{ ((fetch) => {{\n{v['js']}\n}})(readOnly); }} catch (e) {{ window.dispatchEvent(new CustomEvent('mine-failed', {{ detail: {json.dumps(v['id'])} }})); }}" for v in live(store) if v["js"].strip())
+def js(store: Store, cid: str) -> str:
+    """One change's script, on its own, so one that cannot even be read does not stop the others. The page hears about a failure and offers to undo it."""
+    v = next((v for v in live(store) if v["id"] == cid), None)
+    if not v or not v["js"].strip():
+        return ""
+    return "{ " + READ_ONLY + f"try {{ ((fetch) => {{\n{v['js']}\n}})(readOnly); }} catch (e) {{ window.dispatchEvent(new CustomEvent('mine-failed', {{ detail: {json.dumps(v['id'])} }})); }} }}"
+
+
+SEEN: dict[str, dict[str, str]] = {}          # the pages they opened since the app started, as outlines, by record
+
+
+def saw(store: Store, path: str, outline: str) -> None:
+    SEEN.setdefault(str(store.data_dir), {})[path[:80]] = outline[:5000]
+
+
+def seen(store: Store) -> dict[str, str]:
+    return dict(list(SEEN.get(str(store.data_dir), {}).items())[-4:])
+
+
+# What the tutor is told before it writes a change: where things are, so a change uses the app's own numbers and look
+MAP = """Call change again with css and/or js. What the page is made of:
+Pages: / (Today), /practice, /practice/TOPIC, /review, /progress, /words, /sources, /settings, /about, /set/ID (answering). It is one page: links do not reload it, and it redraws itself. So put a change back when it is missing (MutationObserver on document.body), give what you add an id, check location.pathname, and remove it on other pages.
+Layout: .sidebar, main#main, h1 in main. `open` holds an outline of the pages they have opened, with the words on them: match the words they use to it, and take your selectors from there, never from a guess. The top of a page is just after the block that holds its h1 (h1.parentElement), so what you add lines up with the rest; never the first child of main.
+Their numbers, by fetch(url).then(r => r.json()), GET only, never made up or asked for again: /api/state {days_left, profile:{exam,test_date,goal,hours}, exam:{name,types:[{id,name}]}}, /api/today {main:{title,why}, more:[...], week:{answered,right,days:[{date,answered}]}} where days is the last seven only, so a longer run reads "7 or more", /api/progress {answered (in all), recent:{days,answered}, misses_a_test:{mid,low,high}, topics:[{scope,name,section,answered,right,accuracy,open_misses}], weeks:[{start,answered,right}]}, /api/practice {cards:{total,due,new}, costs:[{scope,name,misses}]}, /api/review?state=due. A figure they do not hold is not known: say so to the student, do not guess it.
+Look: use the app's own variables, never fixed colors: --paper --paper-raised --ink --ink-secondary --ink-muted --divider --hairline --accent --on-accent --accent-wash --missed --right --t-display --t-title --t-body --t-small --t-figure --radius-control. Flat, thin blue rules, no gradients or emoji. Fit a 390 px phone.
+localStorage may hold a small preference. Nothing here may answer, save, delete, show an answer early, or call another site.
+"""

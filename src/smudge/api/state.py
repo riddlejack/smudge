@@ -14,7 +14,7 @@ from zoneinfo import available_timezones
 
 from smudge import __version__, brand, jobs
 from smudge.api.http import App, ApiError, Reply, Request, Routes
-from smudge.exams import ExamPackError, load_exam
+from smudge.exams import ExamPackError, load_exam, shown
 from smudge.record import zone
 from smudge.store import Store, now_utc_iso
 
@@ -170,8 +170,11 @@ def job(req: Request) -> dict[str, Any]:
 
 @routes.post("/api/sample")
 def sample(req: Request) -> dict[str, Any]:
-    on = bool(req.json().get("on"))
-    show_sample(req.app, on)
+    b = req.json()
+    on, exam = bool(b.get("on")), b.get("exam")
+    if exam is not None and exam not in shown():
+        raise ApiError(404, "There is no made-up student for that test.")
+    show_sample(req.app, on, exam)
     req.record = "sample" if on else "own"
     return state(req)
 

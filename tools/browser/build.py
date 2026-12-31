@@ -1,6 +1,6 @@
 """The app as plain files for a web host: python3 tools/browser/build.py OUT_FOLDER [exam ...]
 
-Copies the built page (web/), the Python code with only the exams named (lsat), and Pyodide's own files, so the page loads nothing from other sites. Publishes nothing.
+Copies the built page (web/), the Python code with only the exams named (those a new student is offered), and Pyodide's own files, so the page loads nothing from other sites. Publishes nothing.
 The host has to send index.html for an address with no file, as Cloudflare Pages does when there is no 404.html."""
 import hashlib
 import json
@@ -33,7 +33,7 @@ def fetched(name: str, sha: str | None = None) -> Path:
 
 
 def main() -> None:
-    out, exams = Path(sys.argv[1]).resolve(), sys.argv[2:] or ["lsat"]
+    out, exams = Path(sys.argv[1]).resolve(), sys.argv[2:] or json.loads((SRC / "data/shown.json").read_text())
     if out.exists() and not (out / "bridge-build").exists():
         raise SystemExit(f"{out} is there and was not made by this.")
     shutil.rmtree(out, ignore_errors=True)

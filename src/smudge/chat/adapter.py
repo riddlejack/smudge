@@ -51,6 +51,8 @@ TOOLS = [
     _tool("show", SHOW, ["spec"], spec={"type": "object"}, title={"type": "string"}),
     _tool("act", "words{words:[{word,meaning}]} set{scope,n,intent:new|redo} like{question_id}, a checked one like it note{text,kind:note|learned} cause{id,cause} report{question_id,text}", ["do", "args"],
           do={"type": "string"}, args={"type": "object"}),
+    _tool("change", "Change this app when they ask for it. First with only say, one line on what they want: it answers with a map of the page and the changes they kept. Then again with css and/or js. A draft until they press Try it. replaces: id of the change it improves.", ["say"],
+          say={"type": "string"}, css={"type": "string"}, js={"type": "string"}, replaces={"type": "string"}),
 ]
 ACTS = {"words": "Add words", "set": "Make a set", "answer": "Check an answer", "note": "Save a note", "forget": "Forget a note", "cause": "Note why it was missed", "log": "Log answers",
         "report": "Report a problem", "like": "Find one like it"}

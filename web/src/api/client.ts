@@ -62,7 +62,7 @@ export const api = {
   /** An API key for the tutor, null to remove it. It stays on this computer and is never sent back. */
   providerKey: (id: string, key: string | null): Promise<unknown> => send('POST', `/api/chat/providers/${id}/key`, { key }),
   settings: (b: Partial<Omit<T.Settings, 'data_dir'> & T.Profile>): Promise<T.State> => send('PATCH', '/api/settings', b).then(know),
-  sample: (on: boolean): Promise<T.State> => send('POST', '/api/sample', { on }).then(know),
+  sample: (on: boolean, exam?: string): Promise<T.State> => send('POST', '/api/sample', { on, exam }).then(know),
   job: (j: string): Promise<T.JobState> => send('GET', `/api/jobs/${id(j)}`),
 
   // exams
@@ -120,6 +120,9 @@ export const api = {
   question: (x: string): Promise<T.QuestionPage> => send('GET', `/api/questions/${id(x)}`),
   like: (x: string, request: string): Promise<{ set: T.PracticeSet } | T.Job> => send('POST', `/api/questions/${id(x)}/like`, { request }),
   progress: (): Promise<T.Progress> => send('GET', '/api/progress'),
+  mine: (): Promise<T.Mine> => send('GET', '/api/mine'),
+  minePage: (path: string, outline: string): Promise<unknown> => send('POST', '/api/mine/page', { path, outline }),
+  mineDo: (id: string, what: 'try' | 'keep' | 'undo'): Promise<unknown> => send('POST', `/api/mine/${id}/${what}`, {}),
   addScore: (b: { date: string; name: string; total?: number; sections?: Record<string, number> }): Promise<T.Score> => send('POST', '/api/scores', b),
   dropScore: (s: string): Promise<Ok> => send('DELETE', `/api/scores/${id(s)}`),
   words: (o: { state?: string; list?: string; q?: string } & Page = {}): Promise<T.Words> => send('GET', `/api/words${q(o)}`),

@@ -27,7 +27,8 @@ class Shown(unittest.TestCase):
         for e in shown():
             pack = load_exam(e)
             real = {t["id"] for t in pack.types} | {f"{t['id']}.{s['id']}" for t in pack.types for s in t.get("subtypes") or []}
-            self.assertTrue(predicts(e) and predicts(e) <= real, (e, predicts(e) - real))
+            self.assertLessEqual(predicts(e), real, e)
+            self.assertEqual(bool(predicts(e)), e != "sie", e)          # a test of facts has nothing to say first
 
 
 if __name__ == "__main__":

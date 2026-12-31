@@ -656,3 +656,7 @@ export interface Client {
 export interface Connect { clients: Client[]; chats: { id?: string; source: string; threads: number; imported_at: string }[]; ask?: string }
 /** What a chat export holds, before anything is saved. `study`: looks like studying, so tick it for them. `have`: already saved here. */
 export interface ChatExport { id: string; source: 'Claude' | 'ChatGPT'; chats: { id: string; title: string; at: string | null; messages: number; first: string; study: boolean; have: boolean }[]; skipped: number }
+
+/** The student's own changes to the app. */
+export interface MyChange { id: string; say: string; state: 'draft' | 'trying' | 'kept' | 'undone'; at: string }
+export interface Mine { live: string[]; changes: MyChange[]; trying: MyChange | null; draft: MyChange | null }

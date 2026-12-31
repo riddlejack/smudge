@@ -12,7 +12,18 @@ DOES = {"try": "trying", "keep": "kept", "undo": "undone"}
 
 @routes.get("/api/mine")
 def every(req: Request) -> dict[str, Any]:
-    return {"changes": [v for v in reversed(mine.every(req.store)) if v["state"] != "draft"], "trying": next((v for v in mine.every(req.store) if v["state"] == "trying"), None)}
+    all_ = mine.every(req.store)
+    slim = lambda v: v and {k: v[k] for k in ("id", "say", "state", "at")}  # noqa: E731
+    return {"live": [v["id"] for v in mine.live(req.store) if v["js"].strip()], "changes": [slim(v) for v in reversed(all_) if v["state"] != "draft"], "trying": slim(next((v for v in all_ if v["state"] == "trying"), None)),
+            "draft": slim(all_[-1]) if all_ and all_[-1]["state"] == "draft" else None}
+
+
+@routes.post("/api/mine/page")
+def page(req: Request) -> dict[str, Any]:
+    """An outline of the page that is open, so the tutor can name its parts. Kept in memory only."""
+    b = req.json()
+    mine.saw(req.store, str(b.get("path") or "/"), str(b.get("outline") or ""))
+    return {"ok": True}
 
 
 @routes.get("/api/mine/:id")

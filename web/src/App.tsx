@@ -27,8 +27,17 @@ const Review = lazy(() => import('./pages/practice/Review').then((m) => ({ defau
 const Question = lazy(() => import('./pages/practice/Review').then((m) => ({ default: m.Question })));
 const Words = lazy(() => import('./pages/practice/Words').then((m) => ({ default: m.Words })));
 
+/** A link with `?look=sie` opens on that exam's made-up student. Their own record stays as it is. */
+async function start(): Promise<State> {
+  const q = new URLSearchParams(location.search), exam = q.get('look');
+  if (!exam) return api.state();
+  q.delete('look');
+  history.replaceState(null, '', location.pathname + (q.size ? `?${q}` : ''));
+  return api.sample(true, exam).catch(() => api.state());
+}
+
 export function App() {
-  const first = useLoad(api.state);
+  const first = useLoad(start);
   return <Loaded of={first}>{(s) => <Ready first={s} />}</Loaded>;
 }
 

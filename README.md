@@ -55,6 +55,8 @@ Keep it. Paste your results, bring a file, or type your totals, and they count h
 
 ![A missed circle question with its key step and trap. Beside it the tutor has drawn the sector and says the picked answer added the radius to the arc.](docs/img/tutor.webp)
 
+**Don't like something? Ask the tutor to change it.** "Hide the misses number, it stresses me out." It rewrites that part of the page, you try it, then you keep it or undo it. Your changes stay when the app updates.
+
 **Keep missing a math topic and it looks underneath.** Miss three of your last five on percents, and it offers ratios, because percents build on them. (GRE, GMAT and SAT.)
 
 **On reasoning questions, you answer before you see the choices.** You say what the right answer should do, then look. You can turn that off.
