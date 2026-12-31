@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "smudge",
+  "version": "0.1.0",
+  "description": "LSAT, GRE, GMAT, SAT, ACT and MCAT practice in the AI app you already pay for. New questions with checked answers, a tutor that asks before it tells, and your results saved on this computer.",
+  "author": { "name": "Smudge", "url": "https://github.com/riddlejack/smudge" },
+  "homepage": "https://github.com/riddlejack/smudge",
+  "repository": "https://github.com/riddlejack/smudge",
+  "license": "MIT",
+  "keywords": ["lsat", "gre", "gmat", "sat", "act", "mcat", "study"],
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "onboardingSkill": "./skills/set-up/SKILL.md",
+      "interface": {
+        "displayName": "Smudge",
+        "shortDescription": "Test prep that finds what costs you points",
+        "longDescription": "Type \"quiz me\" and questions come up in the chat. Your answers are saved on this computer, so it knows what you miss and what to practice next. Bring in results from a prep site you already use.",
+        "developerName": "Smudge",
+        "category": "Education",
+        "websiteURL": "https://github.com/riddlejack/smudge",
+        "defaultPrompt": ["Quiz me", "What should I work on next?", "Set me up for my test"],
+        "brandColor": "#1F3BDB",
+        "composerIcon": "./src/smudge/connect/icon.png",
+        "logo": "./src/smudge/connect/icon.png"
+      }
+    }
+  }
+}

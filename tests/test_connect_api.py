@@ -1,4 +1,6 @@
 import json
+import os
+import subprocess
 import tempfile
 import threading
 import time
@@ -58,7 +60,7 @@ class ConnectApi(unittest.TestCase):
     def test_steps_and_status(self):
         self.assertIsNone(bundle.refresh(self.store))                           # nothing is copied until someone looks at the steps
         c = {x["id"]: x for x in self.send("GET", "/api/connect")[1]["clients"]}
-        self.assertEqual(list(c), ["claude-code", "codex", "claude-desktop", "chatgpt"])
+        self.assertEqual(list(c), ["claude-code", "codex", "claude-desktop", "chatgpt", "antigravity"])
         self.assertIn(str(self.store.data_dir / "connector"), c["codex"]["steps"][0]["command"])
         self.assertFalse(any(x["connected"] or x["last_used_at"] for x in c.values()))
         (self.home / "cc").mkdir(), (self.home / "cx").mkdir()
@@ -66,8 +68,29 @@ class ConnectApi(unittest.TestCase):
         (self.home / "cx/config.toml").write_text("[mcp_servers.smudge]\ncommand = 'x'\n", encoding="utf-8")
         c = {x["id"]: x for x in self.send("GET", "/api/connect")[1]["clients"]}
         self.assertTrue(c["claude-code"]["connected"] and c["codex"]["connected"])
+        (self.home / "cx/config.toml").write_text('[plugins."smudge@smudge"]\nenabled = true\n', encoding="utf-8")
+        self.assertTrue({x["id"]: x for x in self.send("GET", "/api/connect")[1]["clients"]}["codex"]["connected"])      # as a plugin
         (self.home / "cx/config.toml").write_text("not toml [", encoding="utf-8")
         self.assertEqual(self.send("GET", "/api/connect")[0], 200)
+
+    def test_the_plugin_starts_the_same_file_in_every_app(self):
+        root = Path(clients.__file__).parents[3]
+        starts = [json.loads((root / f).read_text(encoding="utf-8"))["mcpServers"]["smudge"]["command"] for f in ("mcp.json", "mcp_config.json", ".claude-plugin/plugin.json")]
+        self.assertEqual({x.split("connectors/")[1] for x in starts}, {"plugin/start"})
+        self.assertTrue((root / "connectors/plugin/start").is_file() and (root / "connectors/plugin/start.cmd").is_file())
+        if os.name != "nt":
+            self.assertTrue(os.access(root / "connectors/plugin/start", os.X_OK))
+        a, b = (json.loads((root / f).read_text(encoding="utf-8")) for f in ("plugin.json", ".claude-plugin/plugin.json"))
+        self.assertEqual((a["name"], a["version"]), (b["name"], b["version"]))
+
+    @unittest.skipUnless(os.environ.get("SMUDGE_TEST_PLUGIN"), "fetches uv and Python when they are missing")
+    def test_the_plugin_answers(self):
+        at = Path(clients.__file__).parents[3] / "connectors/plugin" / ("start.cmd" if os.name == "nt" else "start")
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
+            asks = [{"id": 1, "method": "initialize", "params": {"protocolVersion": "2025-06-18", "capabilities": {}, "clientInfo": {"name": "t", "version": "1"}}}, {"id": 2, "method": "tools/list", "params": {}}]
+            r = subprocess.run([str(at)], input="".join(json.dumps({"jsonrpc": "2.0"} | x) + "\n" for x in asks), capture_output=True, encoding="utf-8", timeout=300, env=os.environ | {"SMUDGE_HOME": d})
+            last = json.loads(r.stdout.strip().splitlines()[-1]) if r.stdout.strip() else self.fail(r.stderr)
+            self.assertIn("submit_answer", {t["name"] for t in last["result"]["tools"]})
 
     def test_file(self):
         code, data, head = self.send("GET", "/api/connect/claude-desktop/file")

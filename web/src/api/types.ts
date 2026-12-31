@@ -641,7 +641,7 @@ export interface OfficialSource {
 }
 export interface Sources { official: OfficialSource[]; sites: { name: string; url: string; note: string }[] }
 export interface Client {
-  id: 'claude-code' | 'codex' | 'claude-desktop' | 'chatgpt';
+  id: 'claude-code' | 'codex' | 'claude-desktop' | 'chatgpt' | 'antigravity';
   name: string;
   installed: boolean;
   connected: boolean;

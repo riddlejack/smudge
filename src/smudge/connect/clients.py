@@ -42,11 +42,21 @@ def _claude_code() -> bool:
     d = os.environ.get("CLAUDE_CONFIG_DIR")
     servers = _read(Path(d) / ".claude.json" if d else HOME / ".claude.json", json.loads).get("mcpServers") or {}
     plugins = _read((Path(d) if d else HOME / ".claude") / "settings.json", json.loads).get("enabledPlugins") or {}
-    return brand.SLUG in servers or any(k.split("@")[0] == brand.SLUG and v for k, v in plugins.items())
+    return brand.SLUG in servers or _plugin(plugins)
 
 
 def _codex() -> bool:
-    return brand.SLUG in (_read(Path(os.environ.get("CODEX_HOME") or HOME / ".codex") / "config.toml", tomllib.loads).get("mcp_servers") or {})
+    c = _read(Path(os.environ.get("CODEX_HOME") or HOME / ".codex") / "config.toml", tomllib.loads)
+    return brand.SLUG in (c.get("mcp_servers") or {}) or _plugin(c.get("plugins") or {})
+
+
+def _antigravity() -> bool:
+    d = HOME / ".gemini" / "config"
+    return brand.SLUG in (_read(d / "mcp_config.json", json.loads).get("mcpServers") or {}) or (d / "plugins" / brand.SLUG / "plugin.json").is_file()
+
+
+def _plugin(on: dict[str, Any]) -> bool:
+    return any(k.split("@")[0] == brand.SLUG and (v.get("enabled", True) if isinstance(v, dict) else v) for k, v in on.items())
 
 
 def _claude_app() -> bool:
@@ -80,6 +90,7 @@ def clients(store: Any) -> list[dict[str, Any]]:
     run, used = start_command(store), _used(store)
     n = brand.SLUG
     codex_cli = _find("codex", "/opt/homebrew/bin/codex", "~/.local/bin/codex")
+    agy = _find("agy", "~/.local/bin/agy", "/opt/homebrew/bin/agy")
     inside = "Practice, answers and what you learn are saved here."
     rows = [
         ("claude-code", "Claude Code", bool(_find("claude", "~/.local/bin/claude", "/opt/homebrew/bin/claude")), _claude_code(), [
@@ -94,6 +105,10 @@ def clients(store: Any) -> list[dict[str, Any]]:
         ("chatgpt", "ChatGPT app", _app("ChatGPT.app", "Programs/ChatGPT"), _codex() and _app("ChatGPT.app", "Programs/ChatGPT"), [
             {"text": "In the ChatGPT desktop app, open Settings, MCP servers, Add server, and choose STDIO."},
             {"text": f"Name it {n}. Paste this as the command, then restart ChatGPT.", "command": shell(run)}], "On this computer only, not on chatgpt.com or your phone."),
+        ("antigravity", "Gemini, in Antigravity", bool(agy) or _app("Antigravity.app", "Programs/Antigravity"), _antigravity(), [
+            {"text": "Run this once in a terminal.", "command": shell(["agy", "mcp", "add", n, "--", *run])} if agy else
+            {"text": "Paste this in a new chat in Antigravity.", "command": ask()},
+            {"text": "Quit Antigravity, open it again and type: quiz me."}], "On this computer only, not on gemini.google.com or your phone."),
     ]
     return [{"id": i, "name": name, "installed": on, "connected": bool(set_up), "last_used_at": used.get(i), "steps": steps, "note": note}
             for i, name, on, set_up, steps, note in rows]

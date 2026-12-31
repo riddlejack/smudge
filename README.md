@@ -78,13 +78,15 @@ You can, and the tutor here is one of them. A plain chat doesn't know what you m
 
 It runs the Claude Code, Codex or Antigravity you are signed in to, or an Anthropic, OpenAI or Gemini API key. Practice works without one.
 
-You can also practice from inside Claude Code, Codex, or the Claude and ChatGPT desktop apps. Sources in the app has the steps. Then type "quiz me": questions come up in the chat, and your answers land in the same record. In Claude Code you can install it as a plugin instead of the app:
+You can also practice inside the AI app itself: the ChatGPT desktop app, Claude Code, or Gemini in Google's Antigravity app. Open a new chat there and paste:
 
 ```
-/plugin install smudge --marketplace riddlejack/smudge
+Set up Smudge for me. Read https://raw.githubusercontent.com/riddlejack/smudge/main/skills/set-up/SKILL.md and follow it.
 ```
 
-Then type "set up Smudge". Claude asks which test you are taking, gives you a first question in the chat, and opens the app in your browser when you want it. It needs uv, the small tool from [Get it](#get-it). If you do not have it, Claude installs it, and then you open a new terminal window and start Claude Code again.
+When it's done, quit the app, open it again and type "quiz me with Smudge" in a new chat. It asks which test you are taking, gives you a question, checks your answer and saves it. Ask it to open the app whenever you want the full page. For the Claude desktop app, Sources in Smudge has a file to open.
+
+This works in the desktop apps, because your record stays on your computer. It doesn't work on chatgpt.com, claude.ai, gemini.google.com or a phone.
 
 ## What it can't do yet
 

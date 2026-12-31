@@ -9,6 +9,6 @@
   "license": "MIT",
   "keywords": ["lsat", "gre", "gmat", "sat", "act", "study"],
   "mcpServers": {
-    "smudge": { "command": "uv", "args": ["run", "--script", "${CLAUDE_PLUGIN_ROOT}/src/smudge/connect/run.py"] }
+    "smudge": { "command": "${CLAUDE_PLUGIN_ROOT}/connectors/plugin/start" }
   }
 }

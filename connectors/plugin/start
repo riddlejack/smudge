@@ -1,0 +1,29 @@
+#!/bin/sh
+# How an AI app starts Smudge from the plug-in. Apps opened from the Dock do not see the terminal's PATH, and most
+# students have never heard of uv, so this looks where uv and Python usually are and, if there is neither, fetches
+# uv for Smudge alone into ~/.smudge/tools. It changes nothing else on the computer. Delete that folder to undo it.
+run="$(cd "$(dirname "$0")/../.." && pwd)/src/smudge/connect/run.py"
+tools="${SMUDGE_HOME:-$HOME/.smudge}/tools"
+own() { export UV_PYTHON_INSTALL_DIR="$tools/python" UV_CACHE_DIR="$tools/cache" UV_PYTHON_PREFERENCE=only-managed; }
+say() { echo "smudge: $*" >&2; }
+
+for uv in "$(command -v uv)" "$HOME/.local/bin/uv" /opt/homebrew/bin/uv /usr/local/bin/uv "$HOME/.cargo/bin/uv"; do
+  [ -x "$uv" ] && exec "$uv" run --quiet --script "$run"
+done
+[ -x "$tools/uv" ] && own && exec "$tools/uv" run --quiet --script "$run"
+for py in /opt/homebrew/bin/python3 /usr/local/bin/python3 /Library/Frameworks/Python.framework/Versions/Current/bin/python3 "$(command -v python3)"; do
+  # /usr/bin/python3 on a Mac without Apple's developer tools opens a window asking to install them
+  [ "$py" = /usr/bin/python3 ] && [ "$(uname)" = Darwin ] && ! xcode-select -p >/dev/null 2>&1 && continue
+  [ -x "$py" ] && "$py" -c 'import sys; sys.exit(sys.version_info < (3, 11))' 2>/dev/null && exec "$py" "$run"
+done
+
+say "first start: fetching uv, which runs Smudge, into $tools. This happens once."
+mkdir -p "$tools" || { say "could not make $tools"; exit 1; }
+# On its own, so an app that gives up waiting does not stop it halfway: the next chat finds it ready.
+own
+(trap '' HUP TERM INT PIPE
+ curl -LsSf https://astral.sh/uv/install.sh 2>>"$tools/first-start.log" | env UV_UNMANAGED_INSTALL="$tools" sh >>"$tools/first-start.log" 2>&1
+ "$tools/uv" python install --no-bin 3.13 >>"$tools/first-start.log" 2>&1) </dev/null >/dev/null 2>&1 &
+wait $!
+[ -x "$tools/uv" ] || { say "could not fetch uv. Check the internet connection, then start a new chat. Details: $tools/first-start.log"; exit 1; }
+exec "$tools/uv" run --quiet --script "$run"

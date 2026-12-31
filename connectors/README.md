@@ -6,12 +6,22 @@
 |---|---|---|---|
 | Claude app | `.mcpb` file from Sources | yes | this computer |
 | Claude Code | one command, or the plugin below | no, text | this computer |
-| Codex, ChatGPT desktop app | one command or Settings, MCP servers | no, text | this computer |
+| ChatGPT desktop app, Codex | the plugin below, or one command | no, text | this computer |
+| Gemini, in Google's Antigravity app or CLI | the plugin below, or one command | no, text | this computer |
 
-claude.ai, chatgpt.com and the phone apps need a server with a public address and sign-in. That is not built.
+claude.ai, chatgpt.com, gemini.google.com and the phone apps need a server with a public address and sign-in. That is not built.
 Your chats stay in those apps. What comes here is your answers and what you learned.
 
-**Claude Code plugin** (the connector and the skills): type `/plugin install smudge --marketplace riddlejack/smudge` in Claude Code. It needs `uv`. Use this or the one command, not both.
+**The plugin** is the connector and the skills together, and this repository is it. It needs nothing installed first: `plugin/start` looks for uv or Python 3.11, and if there is neither it fetches uv for Smudge alone into `~/.smudge/tools`. Use the plugin or the one command, not both.
+
+| App | Add it |
+|---|---|
+| Any of them | Paste into a new chat: `Set up Smudge for me. Read https://raw.githubusercontent.com/riddlejack/smudge/main/skills/set-up/SKILL.md and follow it.` |
+| Claude Code | `/plugin install smudge --marketplace riddlejack/smudge` |
+| Codex | `codex plugin marketplace add riddlejack/smudge`, then `codex plugin add smudge@smudge` |
+| Antigravity | `agy plugin install https://github.com/riddlejack/smudge` |
+
+`plugin.json` and `mcp.json` are the shared plugin format ChatGPT and Codex read, `mcp_config.json` is Antigravity's, and `.claude-plugin` is Claude Code's. All three start the same file.
 
 **Release file.** `smudge connect bundle smudge.mcpb`
 
