@@ -7,6 +7,7 @@ from datetime import date
 from typing import Any
 
 from smudge import db, record, sets
+from smudge.look import look
 from smudge.api.http import ApiError, Request, Routes
 
 routes = Routes()
@@ -15,7 +16,7 @@ routes = Routes()
 @routes.get("/api/progress")
 def progress(req: Request) -> dict[str, Any]:
     with sets.opened(req.store) as rec:
-        return rec.progress()
+        return rec.progress() | {"look": look(rec)}
 
 
 @routes.post("/api/scores")

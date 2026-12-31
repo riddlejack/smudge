@@ -18,6 +18,7 @@ from smudge.deal import REDO_AFTER
 from smudge.exams import ExamPack, load_exam
 from smudge.mastery import RULE, build_mastery_ledger, wilson
 
+KEEP = 1500                 # judgment: the latest this many answers are read however old they are
 RULE_LINE = "A gap closes on new questions, right on 3 different days, at least one on the clock. A redo never closes one."
 STATES = {"never": "new", "shaky": "open", "learning": "open", "secure": "secure", "due": "due"}
 _kept: dict[tuple, tuple] = {}             # (file, exam, zone) -> (count, last rowid, last id, rows, edits)
@@ -131,7 +132,7 @@ class Record:
         same = bool(old) and old[2] == last(old[1]) and n - old[0] == self.con.execute("SELECT count(*) FROM answers WHERE rowid > ?", (old[1],)).fetchone()[0]
         got = self.con.execute(
             "SELECT a.id, a.question_id, a.family, a.session_id, a.answered_at, a.correct, a.seconds, a.clock, a.mode, a.first_sight, a.aided, a.confidence,"
-            " q.section, q.type, q.subtype, q.difficulty, q.p_takers, a.set_id, q.playable, CASE WHEN q.origin = 'logged' THEN json_extract(q.source_json, '$.undated') END,"
+            " q.section, q.type, q.subtype, CASE q.difficulty_basis WHEN 'none' THEN NULL ELSE q.difficulty END, q.p_takers, a.set_id, q.playable, CASE WHEN q.origin = 'logged' THEN json_extract(q.source_json, '$.undated') END,"
             " a.correct = 0 AND a.clock = 'section' AND EXISTS (SELECT 1 FROM answers b WHERE b.question_id = a.question_id AND b.set_id = a.set_id AND b.mode = 'blind' AND b.correct = 1 AND b.confidence IS NOT 'guess')"
             " FROM answers a JOIN questions q ON q.id = a.question_id WHERE a.exam_id = ? AND a.mode != 'blind' AND a.correct IS NOT NULL AND a.rowid > ?", (self.pack.id, old[1] if same else 0)).fetchall()
         out = list(old[3]) if same else []
@@ -164,7 +165,8 @@ class Record:
         # Older than twice the window only moves a prior, so the count of old answers never slows a page down.
         old = iso_utc(now - timedelta(days=2 * RULE["window_days"]))
         end = self.midnight(now.astimezone(self.tz).date() + timedelta(days=1)) if whole_day else at
-        rows = self.rows[bisect_left(self.rows, old, key=lambda r: r["answered_at"]):bisect_left(self.rows, end, key=lambda r: r["answered_at"])]
+        last = bisect_left(self.rows, end, key=lambda r: r["answered_at"])
+        rows = self.rows[min(bisect_left(self.rows, old, key=lambda r: r["answered_at"]), max(0, last - KEEP)):last]          # a history that stopped months ago still counts
         key = (self.file, self.edits, rows[0]["id"] if rows else "", rows[-1]["id"] if rows else "", len(rows), self.pack.id, self.pack.path, self.profile.get("test_date"), at[:13])
         with _lock:
             if key in _ledgers and _ledgers[key][0] is self.pack:           # an outline of your own can change under the same path

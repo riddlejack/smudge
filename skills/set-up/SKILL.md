@@ -23,6 +23,12 @@ CODEX=$(command -v codex || echo /Applications/ChatGPT.app/Contents/Resources/co
 mkdir -p ~/.gemini/config/plugins/smudge && curl -LsSf https://github.com/riddlejack/smudge/archive/refs/heads/main.tar.gz | tar xz --strip-components 1 -C ~/.gemini/config/plugins/smudge
 ```
 
+On Windows, in PowerShell, with `$to` set to `"$HOME\.smudge\plugin"` for ChatGPT and Codex (then the same two `codex plugin` commands) or `"$HOME\.gemini\config\plugins\smudge"` for Antigravity:
+
+```powershell
+mkdir $to -Force; curl.exe -LsSf https://github.com/riddlejack/smudge/archive/refs/heads/main.tar.gz -o "$env:TEMP\smudge.tgz"; tar.exe xzf "$env:TEMP\smudge.tgz" --strip-components 1 -C $to
+```
+
 Claude Code: they type `/plugin install smudge --marketplace riddlejack/smudge` themselves.
 
 Then they quit the app fully, open it again, start a new chat and type "quiz me with Smudge". The app asks once if Smudge may be used: they allow it. The very first start fetches a small tool into `~/.smudge/tools` and can take half a minute. If Smudge's tools are not there yet, a second new chat has them. Stop here unless they want the app on its own as well.

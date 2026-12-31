@@ -465,7 +465,7 @@ def read_rows(rec: Record, rows: list[dict[str, str]], mapping: dict[str, Any], 
             bad.append({"row": i, "field": "id", "value": get("id"), "why": f"The same line as row {first}. Counted once."})
             continue
         lvl = get("difficulty").lower()
-        diff = HARD.get(lvl) or (min(4, max(1, round((float(lvl) - 1) * .75 + 1) if five else round(float(lvl)))) if re.fullmatch(r"\d(\.\d+)?", lvl) else 2)
+        diff = HARD.get(lvl) or (min(4, max(1, round((float(lvl) - 1) * .75 + 1) if five else round(float(lvl)))) if re.fullmatch(r"\d(\.\d+)?", lvl) else None)
         clock = get("timed").lower()
         good.append({"site": source, "scope": scope, "correct": ok, "given": given, "key": key, "difficulty": diff, "seconds": seconds_of(get("seconds"), unit), "at": iso_utc(at),
                      "timed": clock in ("section", "timed", "full_test", "test") or yes_no(clock) is True, "url": get("url") or None, "note": get("note") or None, "set": (get("set") if norm(get("set")) not in EXAMS else "") or str(said.get("set") or "").strip()[:80] or None, "ref": get("id") or None, "section": get("section") or None,
@@ -592,7 +592,7 @@ def save(rec: Record, rows: list[dict[str, Any]], import_id: str | None = None) 
         type_, sub, about = _about(rec, r)
         qid = "log-" + (hashlib.sha256(f"{r['site']}|{r['ref']}|{r['set'] or ''}|{r.get('section') or ''}|{r['scope']}{'' if pinned(r['ref'], r['set']) else '|' + r.get('day', r['at'][:10])}".encode()).hexdigest()[:16] if r["ref"] else r["aid"])
         fam = f"i:{qid}"
-        qs[qid] = (qid, exam, rec.names.section[r["scope"]], type_, sub, r["difficulty"], json.dumps(r["key"]) if r["key"] else None, about, fam, fam, now)
+        qs[qid] = (qid, exam, rec.names.section[r["scope"]], type_, sub, r["difficulty"] or 2, "guess" if r["difficulty"] else "none", json.dumps(r["key"]) if r["key"] else None, about, fam, fam, now)
         given = json.dumps(r["given"]) if r["given"] else None
         ans.append((r["aid"], qid, fam, exam, f"{r['site']}:{r['set'] or r['at'][:10]}", r["at"], given, int(r["correct"]), r["seconds"], "section" if r["timed"] else "untimed",
                     "section" if r["timed"] else "drill", int(fam not in met), r["site"], import_id))
@@ -600,8 +600,8 @@ def save(rec: Record, rows: list[dict[str, Any]], import_id: str | None = None) 
         met.add(fam)
         if r["note"] or r.get("cause"):
             rev.append((r["aid"], r.get("cause"), r["note"], now))
-    con.executemany("INSERT OR IGNORE INTO families(id, exam_id, kind) VALUES (?, ?, 'item')", [(q[8], exam) for q in qs.values()])
-    con.executemany("INSERT OR IGNORE INTO questions(id, exam_id, section, type, subtype, difficulty, key_json, origin, source_json, family, hash, playable, created_at) VALUES (?,?,?,?,?,?,?,'logged',?,?,?,0,?)", qs.values())
+    con.executemany("INSERT OR IGNORE INTO families(id, exam_id, kind) VALUES (?, ?, 'item')", [(q[9], exam) for q in qs.values()])
+    con.executemany("INSERT OR IGNORE INTO questions(id, exam_id, section, type, subtype, difficulty, difficulty_basis, key_json, origin, source_json, family, hash, playable, created_at) VALUES (?,?,?,?,?,?,?,?,'logged',?,?,?,0,?)", qs.values())
     con.executemany("INSERT INTO answers(id, question_id, family, exam_id, session_id, answered_at, given_json, correct, seconds, clock, mode, first_sight, source, import_id) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)", ans)
     con.executemany("INSERT INTO exposures(family, question_id, at, kind, correct, import_id) VALUES (?, ?, ?, 'external', ?, ?)", exp)
     con.executemany("INSERT INTO reviews(answer_id, cause, note, created_at) VALUES (?, ?, ?, ?)", rev)
@@ -624,7 +624,7 @@ def log(rec: Record, answers: list[dict[str, Any]]) -> dict[str, int]:
             rec.pack.require_cause(cause, rec.names.section[scope])
         diff = a.get("difficulty")
         out.append({"site": str(a.get("site") or "Logged").strip()[:60], "scope": scope, "correct": a["correct"], "given": a.get("given") or None, "key": a.get("key") or None, "seconds": a.get("seconds") or None,
-                    "difficulty": diff if diff in rec.pack.difficulty_levels else 2, "at": iso_utc(at), "timed": bool(a.get("timed")), "url": a.get("url") or None, "note": a.get("note") or None, "set": None,
+                    "difficulty": diff if diff in rec.pack.difficulty_levels else None, "at": iso_utc(at), "timed": bool(a.get("timed")), "url": a.get("url") or None, "note": a.get("note") or None, "set": None,
                     "ref": a.get("ref") or None, "cause": cause, "aid": "l" + secrets.token_hex(9) if not a.get("ref") else "l" + hashlib.sha256(f"{a.get('site')}|{a['ref']}|{iso_utc(at)}".encode()).hexdigest()[:18]})
     iid = _entry(rec, str(out[0]["site"]), "Typed in: " + ", ".join(list(dict.fromkeys(rec.names(r["scope"]) or r["scope"] for r in out))[:3])) if out else None
     return _close(rec, iid, save(rec, out, iid), len(out)) if iid else {"added": 0, "missed": 0}
@@ -673,7 +673,7 @@ def totals(rec: Record, site: str, rows: list[dict[str, Any]], at: str | None = 
                 continue
         else:
             new_right, new_wrong = right, n - right                                                                        # type: ignore[operator]
-        out += [{"site": site, "scope": scope, "correct": k < new_right, "given": None, "key": None, "seconds": None, "difficulty": 2, "at": iso_utc(day), "timed": timed, "url": None, "note": None, "set": None,
+        out += [{"site": site, "scope": scope, "correct": k < new_right, "given": None, "key": None, "seconds": None, "difficulty": None, "at": iso_utc(day), "timed": timed, "url": None, "note": None, "set": None,
                  "ref": None, "undated": True, "so_far": so_far, "aid": "t" + secrets.token_hex(9)} for k in range(new_right + new_wrong)]
     if minutes and out and not so_far:
         each = round(minutes * 60 / len(out))
@@ -888,8 +888,8 @@ def commit(rec: Record, iid: str, mapping: dict[str, Any] | None, keep: bool, re
 def _reread(rec: Record, a: Any, g: dict[str, Any]) -> None:
     """An answer already here, as the new reading has it. It stays the same answer, so notes, reviews and cards stay with it."""
     con, (type_, sub, about) = rec.con, _about(rec, g)
-    con.execute("UPDATE questions SET section = ?, type = ?, subtype = ?, difficulty = ?, key_json = ?, source_json = ? WHERE id = ? AND origin = 'logged'",
-                (rec.names.section[g["scope"]], type_, sub, g["difficulty"], json.dumps(g["key"]) if g["key"] else None, about, a["question_id"]))
+    con.execute("UPDATE questions SET section = ?, type = ?, subtype = ?, difficulty = ?, difficulty_basis = ?, key_json = ?, source_json = ? WHERE id = ? AND origin = 'logged'",
+                (rec.names.section[g["scope"]], type_, sub, g["difficulty"] or 2, "guess" if g["difficulty"] else "none", json.dumps(g["key"]) if g["key"] else None, about, a["question_id"]))
     con.execute("UPDATE exposures SET at = ?, correct = ? WHERE id = (SELECT id FROM exposures WHERE import_id = ? AND question_id = ? AND at = ? AND correct = ? LIMIT 1)", (g["at"], int(g["correct"]), a["import_id"], a["question_id"], a["answered_at"], a["correct"]))
     con.execute("UPDATE answers SET answered_at = ?, given_json = ?, correct = ?, seconds = ?, clock = ?, mode = ?, session_id = ? WHERE id = ?",
                 (g["at"], json.dumps(g["given"]) if g["given"] else None, int(g["correct"]), g["seconds"], "section" if g["timed"] else "untimed", "section" if g["timed"] else "drill", f"{g['site']}:{g['set'] or g['at'][:10]}", a["id"]))

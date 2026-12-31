@@ -123,3 +123,13 @@ section > .note, section > .fold { margin-top: 16px; }
 @media (max-width: 560px) { .kept-line { flex-direction: column; align-items: flex-start; } }
 .kept { padding: 16px 0 20px; }
 .kept .actions { margin-top: 16px; }
+
+/* what stands out in the whole record */
+.spots { margin-top: 28px; }
+.spots ol { margin: 12px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--divider); }
+.spots li { padding: 12px 0; border-bottom: 1px solid var(--divider); }
+.spots li p { margin: 0; max-width: 68ch; }
+.spots li p + p { margin-top: 4px; color: var(--ink-secondary); }
+.spots li .link { margin-left: 8px; padding: 0; border: 0; background: none; color: var(--ink-secondary); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.spots > p { margin: 12px 0 0; }
+.spots .actions { margin-top: 14px; }

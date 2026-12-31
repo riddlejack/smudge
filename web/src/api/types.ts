@@ -491,6 +491,8 @@ export interface Progress {
   needs?: { section: string; name: string; need: number; left: number }[];
   /** The answers the rates are made of. Fewer than `answered` once a record is older than the window. */
   recent?: { days: number; answered: number; older?: number };
+  /** What stands out in the whole record, against the student's own average and tested against luck. */
+  look?: { answers: number; need?: number; compared?: number; findings: { kind: string; what: string; weak: boolean; wrong: number; of: number; rest_wrong: number; rest_of: number; says: string; extra_misses: number; luck: string; ids: string[] }[] };
   misses_a_test: Range | null;
   topics: TopicProgress[];
   weeks: { start: string; answered: number; right: number }[];

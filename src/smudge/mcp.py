@@ -58,7 +58,7 @@ TOOLS: list[dict[str, Any]] = [
     _tool("search", "Search the record", "Find questions they have met, misses, notes, words and past chats.",
           {"query": TEXT, "kind": {"enum": ["question", "miss", "note", "word", "chat"]}, "limit": {"type": "integer"}}, ["query"]),
     _tool("read", "Read one item", "One thing search found, in full. A question's key is withheld until it is answered, and while a redo is due.", {"id": TEXT}, ["id"]),
-    _tool("progress", "See progress", "What is costing them points, with counts and what is due.", {"topic": TEXT}),
+    _tool("progress", "See progress", "What is costing them points, with counts and what is due. deep: what stands out in their whole record, tested against luck, with examples to read.", {"topic": TEXT, "deep": {"type": "boolean"}}),
     _tool("act", "Do something in the app", "words {words:[{word,meaning}], list}. set {topic, n, intent:new|redo}: a set to do in the app. note {text, question_id}. "
           "log {answers:[{site, topic, correct, given, key, seconds, at}]}: from another site. cause {id, cause, note}: why a miss happened. forget {id}: delete a note. "
           "report {text, question_id}: something is wrong.", {

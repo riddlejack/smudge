@@ -4,7 +4,8 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Link, useLocation } from 'wouter';
 import { api, once } from '../../api/client';
 import type { Progress as ProgressData, Score, TopicProgress } from '../../api/types';
-import { useApp, useScreen } from '../../shell/app-state';
+import { useApp, useAsk, useScreen } from '../../shell/app-state';
+import { page } from '../../here';
 import { Icon } from '../../shell/icons';
 import { Button, Field, LinkButton, Loaded, Page, Problem, Segmented, Sheet, useAct, useLoad } from '../../ui';
 import { Columns, Meter, Plot, Roll, ScorePath, TimeMap, TrendLine, type Mark } from '../../ui/charts';
@@ -53,6 +54,7 @@ function Ready({ d, r, reload }: { d: ProgressData; r: RecordData; reload: () =>
           {narrowed && <Button look="ghost" onClick={() => { setSection('all'); setPeriod(usual); setLevel('all'); setTiming('all'); }}>Reset</Button>}
         </div>
         <Totals mine={mine} open={open} />
+        {!narrowed && <StandsOut d={d} open={open} />}
         <Glance mine={mine} wide={wide} r={r} open={open} />
         <Points mine={mine} d={d} r={r} section={section} open={open} />
         <Weeks mine={wide} r={r} open={open} />
@@ -109,6 +111,26 @@ function Shares({ rows, enough, open }: { rows: Bar3[]; enough: number; open: Op
 }
 
 const SAID = { up: 'Getting better.', down: 'Down lately.', flat: 'Holding steady.', thin: 'Too early to say.' };
+/** What stands out in everything they have done, worked out by code. The tutor reads the misses behind it. */
+function StandsOut({ d, open }: { d: ProgressData; open: Open }) {
+  const ask = useAsk(), l = d.look, weak = l?.findings.filter((f) => f.weak) ?? [], strong = l?.findings.filter((f) => !f.weak) ?? [];
+  if (!l || l.need) return null;
+  return (
+    <section className="spots" aria-labelledby="spots-h">
+      <h2 id="spots-h">What stands out</h2>
+      {weak.length ? <ol>{weak.slice(0, 4).map((f) => <li key={f.kind + f.what}>
+        <p><strong>{TITLE[f.kind]?.(f.what) ?? f.what}</strong> <button type="button" className="link" onClick={() => open({ title: TITLE[f.kind]?.(f.what) ?? f.what, lines: [`${f.wrong} wrong of ${f.of}`], ids: f.ids })}>See the {count(f.wrong, 'miss', 'misses')}</button></p>
+        <p>{f.says} About {count(Math.max(1, Math.round(f.extra_misses)), 'extra miss', 'extra misses')}.</p></li>)}</ol>
+        : <p>Nothing is clearly worse than the rest. Your misses are spread about evenly over {count(l.answers, 'answer')}.</p>}
+      {strong.length > 0 && <p className="muted">Better than your average: {strong.slice(0, 3).map((f) => (TITLE[f.kind]?.(f.what) ?? f.what)).join('; ')}.</p>}
+      <p className="muted small">Compared {l.compared} ways with your own other answers. Only gaps too big to be luck are here.</p>
+      {weak.length > 0 && !page && <div className="actions"><Button look="primary" onClick={() => ask(FIRST_LOOK)}>Go through them with the tutor</Button></div>}
+    </section>
+  );
+}
+const TITLE: Record<string, (w: string) => string> = { fast: (w) => `Quick answers in ${w}`, slow: (w) => `Questions you spend long on in ${w}`, clock: (w) => `${w} on the clock`, late: () => 'Late in a long sitting', after_miss: () => 'The question after a miss', trend: (w) => `${w}, lately` };
+const FIRST_LOOK = 'Go through what stands out in my whole record. Start with the biggest one: read some of the misses behind it, tell me what they have in common, and check it with me before you save it. Then say what to practice first.';
+
 /** Three small answers: lately, by difficulty, by time. */
 function Glance({ mine, wide, r, open }: { wide: Answer[]; mine: Answer[]; r: RecordData; open: Open }) {
   const t = trend(wide, r.today), firsts = wide.filter((a) => a.first), now = firsts.filter((a) => a.day > plus(r.today, -28)), before = firsts.filter((a) => a.day > plus(r.today, -56) && a.day <= plus(r.today, -28));
@@ -117,7 +139,7 @@ function Glance({ mine, wide, r, open }: { wide: Answer[]; mine: Answer[]; r: Re
   return (
     <div className="glance">
       <section aria-labelledby="g-now"><h2 id="g-now">Right on the first try</h2><Shares enough={r.d.enough} open={open} rows={[bar('now', 'Last 4 weeks', now), bar('before', '4 weeks before', before)]} /><p><strong>{SAID[t.way]}</strong>{t.way === 'flat' && ' A gap this size can be luck.'}{t.way === 'thin' && ' It takes 20 first tries in each month.'}</p></section>
-      <section aria-labelledby="g-level"><h2 id="g-level">By difficulty</h2><p className="muted small">Our estimate, not measured on real students yet.</p><Shares enough={r.d.enough} open={open} rows={by('level')} /></section>
+      <section aria-labelledby="g-level"><h2 id="g-level">By difficulty</h2>{mine.length > 0 && mine.every((a) => a.level === null) ? <p className="muted">The site these came from didn’t say how hard each one was.</p> : <><p className="muted small">Our estimate, not measured on real students yet.</p><Shares enough={r.d.enough} open={open} rows={by('level')} /></>}</section>
       <section aria-labelledby="g-time"><h2 id="g-time">By time spent</h2><Shares enough={r.d.enough} open={open} rows={by('time')} /><p>How long you took, against the section’s average.</p></section>
     </div>
   );

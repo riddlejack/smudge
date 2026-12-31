@@ -47,7 +47,7 @@ TOOLS = [
     _tool("screen", "What is open now."),
     _tool("search", "Questions met, misses, notes, words, past chats.", ["query"], query={"type": "string"}),
     _tool("read", "One item, with its key once answered.", ["id"], id={"type": "string"}, asked_twice={"type": "boolean"}),
-    _tool("progress", "Their record.", scope={"type": "string"}),
+    _tool("progress", "Their record. deep: what stands out in all of it, tested against luck, with examples.", scope={"type": "string"}, deep={"type": "boolean"}),
     _tool("show", SHOW, ["spec"], spec={"type": "object"}, title={"type": "string"}),
     _tool("act", "words{words:[{word,meaning}]} set{scope,n,intent:new|redo} like{question_id}, a checked one like it note{text,kind:note|learned} cause{id,cause} report{question_id,text}", ["do", "args"],
           do={"type": "string"}, args={"type": "object"}),

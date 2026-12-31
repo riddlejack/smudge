@@ -13,6 +13,7 @@ from __future__ import annotations
 from typing import Any, Callable
 
 from smudge import make, sets, study
+from smudge.look import look
 from smudge.api.http import ApiError
 from smudge.record import Record
 from smudge.store import Store
@@ -28,7 +29,7 @@ def _open(store: Store) -> Any:
 
 def _slim(q: dict[str, Any]) -> dict[str, Any]:
     p = q["passage"]
-    keep = {k: q[k] for k in ("id", "topic_name", "difficulty", "directions", "stem", "choices", "figure") if q[k]}
+    keep = {k: q[k] for k in ("id", "topic_name", "difficulty", "directions", "stem", "choices", "figure") if q[k] and not (k == "difficulty" and q.get("difficulty_basis") == "none")}
     kind = q["response"]["kind"]
     if kind != "one":
         keep["response"] = q["response"]
@@ -111,11 +112,15 @@ def read(store: Store, id: str = "", **_: Any) -> dict[str, Any]:
     raise ApiError(404, "Nothing here has that id.", "Use search to find it.")
 
 
-def progress(store: Store, scope: str | None = None, **_: Any) -> dict[str, Any]:
+def progress(store: Store, scope: str | None = None, deep: bool = False, **_: Any) -> dict[str, Any]:
     with sets.opened(store) as rec:
         if scope and not rec.names(scope):
             raise ApiError(404, "That topic is not in this test.", "Topics: " + ", ".join(t["id"] for t in rec.pack.types))
-        return study.about(rec, scope)
+        out = study.about(rec, scope)
+        if deep:
+            found = look(rec)
+            out["look"] = found | {"findings": [{k: v for k, v in f.items() if k != "ids"} for f in found["findings"]]}
+        return out
 
 
 def act(store: Store, do: str = "", by: str = "tutor", thread_id: str | None = None, request: str | None = None, **a: Any) -> dict[str, Any]:

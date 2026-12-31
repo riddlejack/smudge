@@ -326,7 +326,7 @@ def like(rec: Record, qid: str, request: str) -> dict[str, Any] | None:
     bank = sets.bank_of(rec)
     for scope, intent in ((f"{r['type']}.{r['subtype']}" if r["subtype"] else None, "new"), (r["type"], "variant"), (r["type"], "new")):
         pool = [q for q in bank.pool(scope, intent) if q.id != qid and (intent == "new" or q.family == r["family"])] if scope else []
-        if best := next(iter(sets.written(rec, sorted(pool, key=lambda q: (abs(q.difficulty - r["difficulty"]), q.id))[:1])), None):
+        if best := next(iter(sets.written(rec, sorted(pool, key=lambda q: (abs(q.difficulty - (r["difficulty"] or 2)), q.id))[:1])), None):
             return sets.start(rec, intent="pick", ids=[best.id], request=request)
     return None
 
