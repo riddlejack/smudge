@@ -4,10 +4,10 @@
 """
 from __future__ import annotations
 
-from smudge.api import chat, connect, exams, imports, notes, practice, progress, review, sets, sources, state, today, ways, words
+from smudge.api import chat, connect, exams, imports, mine, notes, practice, progress, review, sets, sources, state, today, ways, words
 from smudge.api.http import Route
 
-MODULES = (state, today, practice, sets, review, progress, words, notes, imports, sources, connect, chat, exams, ways)
+MODULES = (state, today, practice, sets, review, progress, words, notes, imports, sources, connect, chat, exams, ways, mine)
 
 
 def all_routes() -> list[Route]:

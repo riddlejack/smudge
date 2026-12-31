@@ -108,6 +108,9 @@ Rules the server keeps: `scope` left out means the whole test. A `variant` set w
 | `GET /api/questions/:id` | | `QuestionPage`. 409 `not_met` for a question never shown and in no set |
 | `POST /api/questions/:id/like` | `{request}` | `{set}` (a one-card `PracticeSet`) when there is one, else `{job}` whose result is `{set_id}` |
 | `GET /api/progress` | | `Progress`. `look` is what stands out in the whole record (`src/smudge/look.py`): each finding compares one kind of question with the student's own other answers and stays only when luck is unlikely. Rates use first looks without help in the last `window_days` (45), and need 10. `recent` is how many of `answered` those are. `needs` says which sections the estimate waits for. A topic has `left` (new ones here), `all` and `months` over the whole record, and `short`: one line when too few are left here to say more or to close the gap, with where the rest are |
+| `GET /api/mine` | | `{changes, trying}`: the student's own changes to the app (`src/smudge/mine.py`). Not in the page yet |
+| `GET /api/mine/:id` | | One change |
+| `POST /api/mine/:id/:do` | | `do` is `try`, `keep` or `undo` |
 | `POST /api/scores` | `{date, name, total?, sections?}` | `Score`. Official tests only |
 | `DELETE /api/scores/:id` | | `{ok}` |
 | `GET /api/words?state=&list=&q=&limit=50&offset=0` | | `Words` |

@@ -154,7 +154,7 @@ def sine_is_cosine(r):
 @gre("quant.geometry.similar", 3, "area grows with the square of the scale")
 def similar_areas(r):
     p, q0 = r.choice([(2, 3), (2, 5), (3, 4), (3, 5), (4, 5), (1, 3), (5, 6)])
-    u, per = r.randrange(2, 9), r.randrange(4, 9)
+    u, per = r.randrange(2, 9), r.randrange(4, 9) * 3      # long enough to hold the area: a square of this perimeter holds more
     small, big = p * p * u, q0 * q0 * u
     return Q(f"Two similar polygons have perimeters of {p * per} centimeters and {q0 * per} centimeters. The area of the smaller one is {small} square centimeters. What is the area of the larger one, in square centimeters?", F(big), only(x for x in range(1, 3000) if x * (p * per) ** 2 == small * (q0 * per) ** 2), ok=WHOLE,
              wrong=[(F(small * q0, p), "Scales the area by the ratio of the perimeters. Area uses its square."), (F(small + (q0 - p) * per), "Adds the difference of the perimeters."), (F(small * q0**3, p**3), "Uses the cube of the ratio."), (F(small + q0 * q0 - p * p), "Adds the difference of the squares."),

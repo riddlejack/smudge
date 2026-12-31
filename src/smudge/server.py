@@ -20,7 +20,7 @@ from typing import Any
 from urllib.parse import parse_qsl, unquote, urlsplit
 from urllib.request import urlopen
 
-from smudge import brand, db, jobs
+from smudge import brand, db, jobs, mine
 from smudge.connect import bundle
 from smudge.api import all_routes
 from smudge.api.http import MAX_JSON, MAX_UPLOAD, ApiError, App, Reply, Request
@@ -117,6 +117,9 @@ def make_handler(app: App, also: str | None = None) -> type[BaseHTTPRequestHandl
             self.reply(out) if isinstance(out, Reply) else self.json(out)
 
         def page(self, path: str) -> None:
+            if path in ("/mine.css", "/mine.js"):                    # the student's own changes: mine.py
+                text = mine.css(app.store) if path.endswith(".css") else mine.js(app.store)
+                return self.reply(Reply(text.encode(), type=f"text/{'css' if path.endswith('.css') else 'javascript'}; charset=utf-8", headers={"Cache-Control": "no-store", "Content-Security-Policy": CSP}))
             root = WEB_DIR.resolve()
             f = (root / unquote(path).lstrip("/")).resolve()
             if root not in f.parents or not f.is_file():
