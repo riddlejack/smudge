@@ -10,12 +10,17 @@ on:
         description: Run only the Windows tests
         type: boolean
         default: false
+      only_plugin:
+        description: Run only the plug-in check
+        type: boolean
+        default: false
 
 permissions:
   contents: read
 
 jobs:
   test:
+    if: ${{ !inputs.only_plugin }}
     strategy:
       fail-fast: false
       matrix:
@@ -35,7 +40,7 @@ jobs:
       - run: python -m unittest discover -s tests -v
 
   page:
-    if: ${{ !inputs.only_windows }}
+    if: ${{ !inputs.only_windows && !inputs.only_plugin }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     defaults:
@@ -56,6 +61,7 @@ jobs:
       - run: git diff --exit-code --stat -- ../src/smudge/web && test -z "$(git status --porcelain -- ../src/smudge/web)"
 
   install:
+    if: ${{ !inputs.only_plugin }}
     # The way people start it: one command, from a wheel, with the page inside. Then once more, and through another app
     strategy:
       fail-fast: false

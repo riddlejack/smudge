@@ -89,7 +89,7 @@ class ConnectApi(unittest.TestCase):
         with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
             asks = [{"id": 1, "method": "initialize", "params": {"protocolVersion": "2025-06-18", "capabilities": {}, "clientInfo": {"name": "t", "version": "1"}}}, {"id": 2, "method": "tools/list", "params": {}}]
             r = subprocess.run([str(at)], input="".join(json.dumps({"jsonrpc": "2.0"} | x) + "\n" for x in asks), capture_output=True, encoding="utf-8", timeout=300, env=os.environ | {"SMUDGE_HOME": d})
-            last = json.loads(r.stdout.strip().splitlines()[-1]) if r.stdout.strip() else self.fail(r.stderr)
+            last = json.loads(r.stdout.strip().splitlines()[-1]) if r.stdout.strip() else self.fail(r.stderr + "".join(f.read_text(encoding="utf-8", errors="replace") for f in Path(d).glob("tools/*.log")))
             self.assertIn("submit_answer", {t["name"] for t in last["result"]["tools"]})
 
     def test_file(self):
