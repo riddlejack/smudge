@@ -32,6 +32,7 @@ from smudge.exams import ExamPack
 
 RULE: dict[str, Any] = {
     "id": "smudge-mastery-v1",
+    "look_back": 20,                # judgment: with too few recent answers, the latest this many count, however old
     "enough": 10,                   # judgment: fewer recent answers than this and no rate is claimed
     "window_days": 45,              # judgment: recent evidence window; older attempts only shift the prior
     "prior_rate": 0.75,             # judgment: starting prior before student's own timed rate blends in
@@ -421,7 +422,11 @@ def build_mastery_ledger(
         state, facts = judge_type_cell(evs, ref_now, prior_rate=prior, has_hard=hard_in_type[tid] > 0, rule=rule)
         weight = float(qt["test_weight"])
         cutoff = ref_now - timedelta(days=rule["window_days"])
-        first = [e for e in evs if e["fresh"] and not e.get("aided") and e["dt"] >= cutoff]
+        looks = sorted((e for e in evs if e["fresh"] and not e.get("aided")), key=lambda e: e["dt"])
+        first = [e for e in looks if e["dt"] >= cutoff]
+        recent = len(first)
+        if recent < rule["enough"]:                        # a history brought in from months ago is still the best evidence there is, until newer answers take over
+            first = looks[-rule["look_back"]:]
         n, k_miss, k_clock = len(first), sum(1 for e in first if e["correct"] is False), sum(1 for e in first if e.get("clock_miss"))
         enough = n >= rule["enough"]
         lo, hi = wilson(k_miss, n)
@@ -440,6 +445,7 @@ def build_mastery_ledger(
                 "clock_misses": k_clock,            # of those, right without the clock
                 "own_misses_per_test": round(weight * (k_miss - k_clock) / n, 2) if enough else None,          # what more of the topic could win back
                 "first_looks": n,
+                "recent_looks": recent,            # of those, inside the window
                 "first_right": n - k_miss,
                 "need": max(0, rule["enough"] - n),
                 "stake": round(weight * (1.0 - facts["estimate"]), 3),          # for ordering only. Holds a prior, so never shown

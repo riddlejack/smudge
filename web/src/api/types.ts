@@ -490,7 +490,7 @@ export interface Progress {
   /** Which sections the missing answers are in: "5 more Quant answers". */
   needs?: { section: string; name: string; need: number; left: number }[];
   /** The answers the rates are made of. Fewer than `answered` once a record is older than the window. */
-  recent?: { days: number; answered: number };
+  recent?: { days: number; answered: number; older?: number };
   misses_a_test: Range | null;
   topics: TopicProgress[];
   weeks: { start: string; answered: number; right: number }[];

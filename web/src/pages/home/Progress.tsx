@@ -13,7 +13,7 @@ import { OnTheTest, rightOf, useBehind, useRecord, type RecordData } from './Beh
 import { anyNew, between, cut, goalOf, official, pace, pct, plus, range, share, spots, trend, weeksOf, type Answer, type Cut } from './facts';
 
 /** What the estimate is made of. Redos, helped answers and old ones are on record and not in it. */
-export const basis = (d: Pick<ProgressData, 'answered' | 'recent'>) => (d.recent && d.recent.answered < d.answered ? `${count(d.recent.answered, 'first try', 'first tries')} in the last ${d.recent.days} days` : count(d.answered, 'answer'));
+export const basis = (d: Pick<ProgressData, 'answered' | 'recent'>) => (d.recent?.older && !d.recent.answered ? `your latest ${count(d.recent.older, 'first try', 'first tries')}, all over ${d.recent.days} days old` : d.recent && d.recent.answered < d.answered ? `${count(d.recent.answered, 'first try', 'first tries')} in the last ${d.recent.days} days${d.recent.older ? `, and ${d.recent.older} older where there were few` : ''}` : count(d.answered, 'answer'));
 type Open = (m: Mark) => void;
 
 export function Progress() {
@@ -25,10 +25,12 @@ export function Progress() {
 
 function Ready({ d, r, reload }: { d: ProgressData; r: RecordData; reload: () => void }) {
   const sections = r.exam.sections, [section, setSection] = useState('all'), { open, sheet } = useBehind();
-  const [period, setPeriod] = useState('45'), [level, setLevel] = useState('all'), [timing, setTiming] = useState('all');
+  // An older history brought in from another site would open on an empty page, so it opens on all of it.
+  const usual = r.answers.length && !r.answers.some((a) => a.day > plus(r.today, -45)) ? 'all' : '45';
+  const [period, setPeriod] = useState(usual), [level, setLevel] = useState('all'), [timing, setTiming] = useState('all');
   const wide = r.answers.filter((a) => (section === 'all' || a.section === section) && (level === 'all' || String(a.level) === level) && (timing === 'all' || a.timed === (timing === 'timed')));
   const mine = period === 'all' ? wide : wide.filter((a) => a.day > plus(r.today, -Number(period)));
-  const levels = [...new Set(r.answers.map((a) => a.level))].filter((x): x is number => x !== null).sort(), narrowed = section !== 'all' || period !== '45' || level !== 'all' || timing !== 'all';
+  const levels = [...new Set(r.answers.map((a) => a.level))].filter((x): x is number => x !== null).sort(), narrowed = section !== 'all' || period !== usual || level !== 'all' || timing !== 'all';
   useEffect(() => { if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView(); }, []);
   if (!d.answered && !d.scores.length) {
     return (
@@ -48,7 +50,7 @@ function Ready({ d, r, reload }: { d: ProgressData; r: RecordData; reload: () =>
           <Pick label="Period" value={period} onChange={setPeriod} options={[['45', 'Last 45 days'], ['28', 'Last 4 weeks'], ['7', 'Last 7 days'], ['all', 'All time']]} />
           {levels.length > 1 && <Pick label="Difficulty" value={level} onChange={setLevel} options={[['all', 'Every difficulty'], ...levels.map((x): [string, string] => [String(x), LEVELS[x] ?? `Level ${x}`])]} />}
           <Pick label="Timing" value={timing} onChange={setTiming} options={[['all', 'Timed and untimed'], ['timed', 'Timed only'], ['untimed', 'Untimed only']]} />
-          {narrowed && <Button look="ghost" onClick={() => { setSection('all'); setPeriod('45'); setLevel('all'); setTiming('all'); }}>Reset</Button>}
+          {narrowed && <Button look="ghost" onClick={() => { setSection('all'); setPeriod(usual); setLevel('all'); setTiming('all'); }}>Reset</Button>}
         </div>
         <Totals mine={mine} open={open} />
         <Glance mine={mine} wide={wide} r={r} open={open} />

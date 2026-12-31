@@ -302,7 +302,7 @@ def _why(rec: Record, scope: str, left: int, planned: bool) -> str:
     if cost is None:
         w = round(rec.pack.type_by_id[scope]["test_weight"])
         have = c["first_looks"]
-        return f"{name} is about {w} question{'s' if w != 1 else ''} a test. " + (f"{c['need']} more answers show what it costs you." if have and left >= c["need"] else "" if have else "You have not tried it yet.")
+        return f"{name} is about {w} question{'s' if w != 1 else ''} a test. " + (f"{c['need']} more answers show what it costs you." if have and left >= c["need"] else "" if have or rec.tally[scope][1] else "You have not tried it yet.")
     top = max((x["own_misses_per_test"] or 0) for x in rec.cells.values())
     about = f"about {cost:.0f} misses" if cost >= 1.5 else "about 1 miss" if cost >= .75 else "under 1 miss"
     return f"{name} costs you {'the most: ' if cost == top else ''}{about} a test{', not counting what you got right without the clock' if slow else ''}."

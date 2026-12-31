@@ -200,7 +200,7 @@ class HonestProgress(unittest.TestCase):
             rec = type(rec).of(store, rec.con, NOW)
             p = rec.progress()
             t = next(t for t in p["topics"] if t["scope"] == "lr.flaw")
-            self.assertEqual((p["answered"], p["recent"], t["answered"], t["all"]), (20, {"days": 45, "answered": 5}, 5, {"right": 10, "answered": 20}))
+            self.assertEqual((p["answered"], p["recent"], t["answered"], t["all"]), (20, {"days": 45, "answered": 5, "older": 15}, 20, {"right": 10, "answered": 20}))
             self.assertEqual([m["month"] for m in t["months"]], ["2026-07", "2026-09"])
             about = study.about(rec, None)
             self.assertIn("10 wrong of 20", about["whole_record"]["most_missed"][0])

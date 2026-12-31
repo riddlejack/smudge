@@ -347,7 +347,7 @@ class Record:
         needs = [{"section": s["id"], "name": s["short"], "need": k, "left": bank.count(s["id"])} for s in self.pack.sections if not s.get("optional")
                  and (k := max(0, RULE["enough"] - sum(c["first_looks"] for c in self.cells.values() if c["section"] == s["id"])))]
         topics = sorted((self.topic(t, bank) for t in self.pack.types), key=lambda t: (t["misses_a_test"] is None, -(t["misses_a_test"] or {"mid": 0})["mid"], -t["answered"], t["name"]))
-        return {"answered": len(self.rows), "need": need, "needs": needs, "recent": {"days": RULE["window_days"], "answered": sum(c["first_looks"] for c in self.cells.values())}, "misses_a_test": rng, "topics": topics, "weeks": self.weeks(), "scores": scores(self.con, self.pack.id), "rule": RULE_LINE}
+        return {"answered": len(self.rows), "need": need, "needs": needs, "recent": {"days": RULE["window_days"], "answered": sum(c["recent_looks"] for c in self.cells.values()), "older": sum(c["first_looks"] - c["recent_looks"] for c in self.cells.values())}, "misses_a_test": rng, "topics": topics, "weeks": self.weeks(), "scores": scores(self.con, self.pack.id), "rule": RULE_LINE}
 
 
 def scores(con: sqlite3.Connection, exam: str) -> list[dict[str, Any]]:
