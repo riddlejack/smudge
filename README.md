@@ -1,14 +1,19 @@
 # <img src="web/public/mark.svg" alt="" width="34"> Smudge
 
-**Find what's costing you points. Prove you fixed it.**
+**Free, open-source test prep that finds your blind spots.**
 
-You miss a question, read the explanation, redo it and get it right. Mostly that shows you remember the answer. Then the same idea gets you again on test day.
+Good test prep shouldn't depend on what you can pay. And if you've been studying for months and your score won't move, more questions may not be the answer. You need to know what's costing you points.
 
-Smudge doesn't count a miss as fixed until you get a *new* question like it right on a later day.
+Smudge goes through the practice you've done, on a site you already pay for or here, and works out where the points are going. Then it plans what to study next, so you spend your time on that.
 
-![A made-up student's misses. Four boxes in a row: 0 just missed, 2 ready to redo, 26 to try a new one of, 38 fixed. Under them, an answer sheet with each wrong pick crossed out in red and the right answer ringed.](docs/img/fixed.webp)
+![The Today page of a made-up GRE student. The number 10, their likely misses a test, is filled in on a bubble sheet. Beside it: 5 new questions on data analysis, which costs them the most.](docs/img/cost.webp)
 
-Free practice for the GRE, LSAT, GMAT, SAT and ACT, and a starting set for the MCAT. It runs on your own computer. No account.
+- **Bring what you already use.** Paste your results from a prep site, or bring a file or screenshots. Or start from zero with the free questions here.
+- **Use the AI you already pay for.** The tutor runs on your Claude, ChatGPT or Gemini subscription. It can draw, and it knows what you've missed.
+- **It remembers.** Your answers, misses, words, notes and the chats you bring in stay in one record on your computer. The tutor looks things up there, so you don't have to explain yourself again.
+- **Fixed means fixed.** Redoing a question mostly shows you remember it. Here a miss closes when you get a new one like it right on a later day.
+
+For the LSAT, GRE, GMAT, SAT and ACT, with a starting set for the MCAT. It runs on your own computer. No account.
 
 ## Get it
 
@@ -33,13 +38,17 @@ irm https://astral.sh/uv/install.ps1 | iex; & "$HOME\.local\bin\uv.exe" tool ins
 
 </details>
 
+## If you pay for a prep site
+
+Keep it. Paste your results, bring a file, or type your totals, and they count here too. The steps for each site come from its public pages; none has been tried with a real account yet. See [how imports work](docs/IMPORT.md), or write [a small connector](connectors/README.md) for the site.
+
 ## What it's like to use
 
 **Start with a 15 minute set.** It makes a first guess at your level in each section, and your answers correct it from there.
 
 **Then it tells you what to do next.** Each topic gets a cost in misses a test, and the costliest comes first. With too few answers to know, it says how many more it needs.
 
-![The Today page of a made-up GRE student. The number 10, their likely misses a test, is filled in on a bubble sheet. Beside it: 5 new questions on data analysis, which costs them the most.](docs/img/cost.webp)
+![A made-up student's misses. Four boxes in a row: 0 just missed, 2 ready to redo, 26 to try a new one of, 38 fixed. Under them, an answer sheet with each wrong pick crossed out in red and the right answer ringed.](docs/img/fixed.webp)
 
 **Miss one and find out why.** You see the key step and the trap you fell for. A tutor can draw it for you. It holds the answer back until you have tried.
 
@@ -76,10 +85,6 @@ You can also practice from inside Claude Code, Codex, or the Claude and ChatGPT 
 ```
 
 Then type "set up Smudge". Claude asks which test you are taking, gives you a first question in the chat, and opens the app in your browser when you want it. It needs uv, the small tool from [Get it](#get-it). If you do not have it, Claude installs it, and then you open a new terminal window and start Claude Code again.
-
-## If you pay for a prep site
-
-Keep it. Paste your results, bring a file, or type your totals, and they count here too. The steps for each site come from its public pages; none has been tried with a real account yet. See [how imports work](docs/IMPORT.md), or write [a small connector](connectors/README.md) for the site.
 
 ## What it can't do yet
 

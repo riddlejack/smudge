@@ -59,7 +59,7 @@ export function FirstRun() {
     <Frame n={0} wide back0={been.current}>
       <div className="first-pitch">
         <h1 id="first-h1" tabIndex={-1}>{brand.tagline}</h1>
-        <p className="first-lede">Miss a question and you get a new one like it on a later day. It counts as fixed only when you get that one right. Free, and your record stays {page ? 'in this browser' : 'on this computer'}.{page && ' Don’t use a private window, because it forgets everything when you close it.'}</p>
+        <p className="first-lede">Bring the practice you’ve done elsewhere, or start with the free questions here. It works out what’s costing you points and what to study next. Free, and your record stays {page ? 'in this browser' : 'on this computer'}.{page && ' Don’t use a private window, because it forgets everything when you close it.'}</p>
         {error !== undefined && <Problem error={error} />}
         {page ? <div className="actions"><Button look="primary" disabled={busy} onClick={() => pick(state.exams[0]!.id)}>Start with the {state.exams[0]!.name}</Button></div> : <><h2>What are you studying for?</h2>
         {picker(at.view)}</>}
