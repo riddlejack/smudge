@@ -24,7 +24,7 @@ export const message = () => met()
   : `Set up the tutor for ${brand.name}, my study app, on this computer. It lets the page I have open use the plan I am signed in to here. It only listens on this computer, and only that page can use it. The code is at ${SOURCE}
 
 1. If uv is missing, install it: https://docs.astral.sh/uv/getting-started/installation/
-2. Run: uv tool install ${PACK}
+2. Run: uv tool install --reinstall ${PACK}
 3. Run: ${startLine()}
 
 If a command is not found, look in ~/.local/bin. If step 3 says no AI is signed in, help me sign in to Claude Code or Codex in a terminal, then run step 3 again. Then tell me to go back to the page.`;

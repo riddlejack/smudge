@@ -126,6 +126,17 @@ jobs:
             if ((Get-Item "$at.png").Length -lt 40000) { throw "$at looks empty" }
           }
           Stop-Process $p
+      - name: The tutor for the web version starts, stays and answers only its own page
+        shell: pwsh
+        run: |
+          & "$HOME\.local\bin\smudge.exe" tutor abc123 --for https://study.example     # exits 2: no AI is signed in here
+          if ($LASTEXITCODE -ne 2) { throw "It said $LASTEXITCODE" }
+          Start-Sleep 3
+          $r = Invoke-WebRequest http://127.0.0.1:8764/api/page/hello -UseBasicParsing -Headers @{ Origin = 'https://study.example'; 'X-Tutor-Code' = 'abc123' }
+          if ($r.StatusCode -ne 200) { throw 'The tutor did not answer' }
+          $no = Invoke-WebRequest http://127.0.0.1:8764/api/page/hello -UseBasicParsing -SkipHttpErrorCheck -Headers @{ Origin = 'https://evil.example'; 'X-Tutor-Code' = 'abc123' }
+          if ($no.StatusCode -ne 403) { throw 'It answered another site' }
+          exit 0
       - uses: actions/upload-artifact@v4
         if: always()
         with:
