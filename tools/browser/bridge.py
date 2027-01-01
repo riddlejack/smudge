@@ -32,12 +32,45 @@ store.load_packs()
 app, routes = App(store, {}), all_routes()
 
 
+def tutor(method, path, body, record):
+    """What the page's own tutor needs: the words it starts with, its tools, and a way to run one. The AI itself is called by the page (web/src/chat/page.ts), with the student's key, never through here."""
+    from smudge.chat import figures
+    from smudge.chat.adapter import SmudgeHost
+    host = SmudgeHost(app.store if record == "sample" else app.extra.get("own") or app.store)
+    if method == "GET":
+        return {"system": host.system(), "tools": [t for t in host.tools() if t["name"] != "change"], "locked": host.locked()}
+    b = json.loads(body.to_bytes())
+    if "method" in b:                                   # the tutor runs on the student's computer and asks about the record here: src/smudge/chat/remote.py
+        if b["method"] not in ("locked", "system", "call", "label", "question", "answer", "default"):
+            raise ApiError(404, "Not here.")
+        try:
+            return {"value": getattr(host, b["method"])(*b.get("args", []))}
+        except ApiError as e:
+            return {"error": e.body()["error"] | {"status": e.status}}
+    name, args, thread = b["name"], b.get("args") or {}, {"id": b["thread"], "last_screen": b.get("screen"), "about_json": None}
+    try:
+        if name == "show":
+            spec = args.get("spec")
+            if isinstance(spec, dict) and set(spec) == {"kind"} and spec["kind"] in figures.SHAPES:
+                return {"text": f"{spec['kind']}: {figures.SHAPES[spec['kind']]}"}
+            wrong = figures.check(spec)
+            return {"text": wrong, "failed": True} if wrong else {"text": "Shown.", "show": spec}
+        text, failed = host.call(name, args, thread)
+        return {"text": text, "failed": failed}
+    except ApiError as e:
+        return {"text": e.body()["error"]["message"], "failed": True}
+    except (TypeError, KeyError, ValueError) as e:
+        return {"text": f"That did not work: {e}", "failed": True}
+
+
 def call(method, url, body, headers):
     u, sent = urlsplit(url), Message()                  # looks a header up whatever its capitals, as the server does
     for k, v in json.loads(headers):
         sent[k] = v
     r, m = next(((r, m) for r in routes if r.method == method and (m := r.regex.match(u.path))), (None, None))
     try:
+        if u.path == "/api/page/tutor":
+            return 200, "application/json", json.dumps(tutor(method, u.path, body, sent.get("X-Record")), ensure_ascii=False, default=str).encode()
         if not r or u.path.startswith("/api/chat"):
             raise ApiError(404, "Not here.")
         out = r.handler(Request(app, method, u.path, {k: unquote(v) for k, v in m.groupdict().items()}, dict(parse_qsl(u.query)), sent, body.to_bytes()))

@@ -123,6 +123,11 @@ def progress(store: Store, scope: str | None = None, deep: bool = False, **_: An
         return out
 
 
+def _link(set_id: str | None) -> dict[str, str]:
+    """A set made in the chat has to be one press away."""
+    return {"end_your_reply_with": f"[Start the set](/set/{set_id})"} if set_id else {}
+
+
 def act(store: Store, do: str = "", by: str = "tutor", thread_id: str | None = None, request: str | None = None, **a: Any) -> dict[str, Any]:
     """do=words {words, list?} · set {intent?, scope?, n?, ids?} · answer {set_id, pos, given, seconds?} · note {text, kind?, question_id?, topic?} · forget {id}
     cause {id, cause?, note?} · log {answers} · report {text, question_id?} · like {question_id}"""
@@ -138,7 +143,7 @@ def act(store: Store, do: str = "", by: str = "tutor", thread_id: str | None = N
             return {"added": r["added"], "already": r["already"]}
         if do == "set":
             s = sets.start(rec, intent=a.get("intent") or ("pick" if a.get("ids") else "new"), scope=a.get("scope"), n=a.get("n") or 10, ids=a.get("ids"), request=request, by=by)
-            return {"set_id": s["id"] or None, "title": s["title"], "questions": [c["question"]["id"] for c in s["cards"]], "short": s["short"], "next": s["next"]}
+            return {"set_id": s["id"] or None, "title": s["title"], "questions": [c["question"]["id"] for c in s["cards"]], "short": s["short"], "next": s["next"], **_link(s["id"])}
         if do == "answer":
             return sets.answer(rec, str(a.get("set_id")), pos=int(a.get("pos") or 0), given=a.get("given"), seconds=a.get("seconds"), confidence=a.get("confidence"), request=request)
         if do == "note":
@@ -153,7 +158,7 @@ def act(store: Store, do: str = "", by: str = "tutor", thread_id: str | None = N
             return study.add_feedback(rec, "question" if a.get("question_id") else "app", a.get("text"), a.get("question_id"), by=by, thread_id=thread_id)
         qid, tap = str(a.get("question_id")), request or make.secrets_id()
         if found := study.like(rec, qid, tap):
-            return {"set_id": found["id"], "questions": [c["question"]["id"] for c in found["cards"]]}
+            return {"set_id": found["id"], "questions": [c["question"]["id"] for c in found["cards"]], **_link(found["id"])}
     it = store.get_item(qid)
     return {"job": make.start(store, f"{it['type']}.{it['subtype']}" if it["subtype"] else it["type"], 1, tap, like=it)}
 

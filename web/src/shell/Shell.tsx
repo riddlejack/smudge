@@ -45,7 +45,7 @@ export function Shell({ children, bare }: { children: ReactNode; bare?: boolean 
     if (quiet) return;
     const key = (e: KeyboardEvent) => {
       if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey || (e.target as HTMLElement).closest('input, textarea, select, [contenteditable], dialog')) return;
-      if (page) return; e.preventDefault(); askTutor();
+      e.preventDefault(); askTutor();
     };
     addEventListener('keydown', key);
     return () => removeEventListener('keydown', key);
@@ -57,7 +57,8 @@ export function Shell({ children, bare }: { children: ReactNode; bare?: boolean 
   );
   const links = LINKS.filter((l) => !l.cards || !!state.exam?.cards || state.profile?.exam === 'gre').map((l) => (l.cards && state.profile?.exam === 'gre' ? { ...l, name: 'Words' } : l));
   const exam = state.exam && <><b>{state.exam.name}</b>{at !== '/' && state.days_left !== null && state.days_left >= 0 && <span className="num">{state.days_left === 0 ? 'today' : count(state.days_left, 'day')}</span>}<Icon name="down" /></>;
-  const change = exam && !page && <button type="button" className="side-exam" aria-label={`${state.exam!.name}. Switch exam`} onClick={() => setExams(true)}>{exam}</button>;
+  useEffect(() => { if (page && !bare && sessionStorage.getItem('tutor-open')) { sessionStorage.removeItem('tutor-open'); askTutor(); } }, [bare]);      // just back from signing in to an AI
+  const change = exam && (!page || state.exams.length > 1) && <button type="button" className="side-exam" aria-label={`${state.exam!.name}. Switch exam`} onClick={() => setExams(true)}>{exam}</button>;
   const wrong = <button type="button" className="nav-item" onClick={() => { setMenu(false); setReport({}); }}><Icon name="flag" />Something wrong?</button>;
 
   return (
@@ -66,7 +67,7 @@ export function Shell({ children, bare }: { children: ReactNode; bare?: boolean 
       {!alone && (
         <nav className="side" aria-label="Main">
           <Link href="/" className="side-brand"><img src="/mark.svg" alt="" width="26" height="26" />{brand.name}</Link>
-          {!page && <button type="button" className="side-ask" onClick={() => askTutor()}><Icon name="chat" />Ask the tutor<kbd>/</kbd></button>}
+          {<button type="button" className="side-ask" onClick={() => askTutor()}><Icon name="chat" />Ask the tutor<kbd>/</kbd></button>}
           {links.map(item)}
           <div className="side-end">
             {change}
@@ -86,11 +87,11 @@ export function Shell({ children, bare }: { children: ReactNode; bare?: boolean 
         {state.sample && !alone && <SampleLine />}
         {children}
       </main>
-      {!bare && !page && <Dock key={String(state.sample)} />}
+      {!bare && <Dock key={String(state.sample)} />}
       {!alone && (
         <nav className="tabs" aria-label="Main">
           {links.filter((l) => l.tab).map(item)}
-          {!page && <button type="button" className="nav-item" onClick={() => askTutor()}><Icon name="chat" />Tutor</button>}
+          {<button type="button" className="nav-item" onClick={() => askTutor()}><Icon name="chat" />Tutor</button>}
         </nav>
       )}
       {menu && <Sheet title={brand.name} onClose={() => setMenu(false)}><div className="menu">{[...links.filter((l) => !l.tab), SETTINGS].map(item)}{wrong}</div></Sheet>}

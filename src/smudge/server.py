@@ -35,8 +35,8 @@ mimetypes.add_type("text/css", ".css")                                  # Window
 mimetypes.add_type("font/woff2", ".woff2")
 
 
-def make_handler(app: App, also: str | None = None) -> type[BaseHTTPRequestHandler]:
-    routes = all_routes()
+def make_handler(app: App, also: str | None = None, routes: list[Any] | None = None) -> type[BaseHTTPRequestHandler]:
+    routes = all_routes() if routes is None else routes
 
     class Handler(BaseHTTPRequestHandler):
         protocol_version = "HTTP/1.1"

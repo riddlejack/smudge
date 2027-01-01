@@ -126,6 +126,19 @@ def cmd_connect(args: argparse.Namespace) -> int:
     return connect.run(args.rest)
 
 
+def _site(text: str) -> str:
+    """A site's address, or this computer's own while trying it out."""
+    u = urlsplit(text.strip().rstrip("/").lower())
+    if u.scheme == "http" and u.hostname in ("127.0.0.1", "localhost") and not u.path:
+        return f"http://{u.netloc}"
+    return _address(text)
+
+
+def cmd_tutor(args: argparse.Namespace) -> int:
+    from smudge.chat import remote
+    return remote.stay() if args.stay else remote.run(args.site, args.code)
+
+
 def cmd_mcp(args: argparse.Namespace) -> int:
     store = _make_store(args.data_dir)
     return serve_stdio(store)
@@ -224,6 +237,12 @@ def build_parser() -> argparse.ArgumentParser:
     p_con = sub.add_parser("connect", help="Use your record inside other apps, bring chats in, pull results from a prep site", add_help=False)
     p_con.add_argument("rest", nargs=argparse.REMAINDER)
     p_con.set_defaults(func=cmd_connect)
+
+    p_tu = sub.add_parser("tutor", help="Let the app on the web use the Claude or ChatGPT plan you are signed in to on this computer")
+    p_tu.add_argument("code", nargs="?", help="The code the page gives you")
+    p_tu.add_argument("--for", dest="site", type=_site, metavar="SITE", help="The page's address. No other site may use it")
+    p_tu.add_argument("--stay", action="store_true", help=argparse.SUPPRESS)
+    p_tu.set_defaults(func=cmd_tutor)
 
     p_mcp = sub.add_parser("mcp", help="Serve your record to Claude, Codex or another MCP client")
     p_mcp.set_defaults(func=cmd_mcp)

@@ -19,6 +19,9 @@
 .cq-say { display: grid; gap: 8px; justify-items: start; }
 
 /* no AI yet */
+.setup-msg { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13px; line-height: 1.5; margin: 0; }
+.setup-others { display: grid; gap: 12px; }
+
 .setup { display: grid; gap: 14px; margin-top: auto; padding: 4px; }
 .setup h2 { font-size: 21px; letter-spacing: -.018em; }
 .setup form { flex-wrap: nowrap; }
