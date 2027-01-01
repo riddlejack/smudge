@@ -85,14 +85,14 @@
     "kind": "plot",
     "functions": [
      {
-      "expr": "1",
+      "expr": "0",
       "domain": [
        0,
        0.5
       ]
      },
      {
-      "expr": "1+57*(x-0.5)/0.55",
+      "expr": "58*(x-0.5)/0.55",
       "domain": [
        0.5,
        1.05
@@ -125,7 +125,7 @@
    "id": "mcat-p-cellcycle",
    "exam": "mcat",
    "kind": "prose",
-   "body": "Researchers compared how human cells respond to drugs and DNA damage at different points in the cell cycle. Untransformed epithelial cells with normal p53 (p53+) and a matched line in which the p53 gene had been deleted (p53−) were grown in culture. Cells were left untreated or given one of three treatments for 18 h: nocodazole, which prevents microtubule polymerization; RO-3306, a selective inhibitor of the kinase CDK1, which is dissolved in dimethyl sulfoxide (DMSO); or 5 Gy of X-rays, which breaks DNA strands.\n\nAfter treatment, the DNA in each cell was stained with a fluorescent dye and measured by flow cytometry. Cells with the unreplicated amount of DNA were scored as G1, cells with twice that amount as G2 or M (G2/M), and cells in between as S phase. Because G2 and mitotic cells have the same DNA content, the researchers also stained for phosphorylated histone H3, a mark found only on condensed mitotic chromosomes, and reported the percentage of all cells carrying it (mitotic index).\n\nFigure 1 shows the results. The mitotic index was 3% in untreated p53+ cells, 61% after nocodazole, 1% after RO-3306 and under 1% after X-rays in either line. Untreated cells were used as the control for every treatment.",
+   "body": "Researchers compared how human cells respond to drugs and DNA damage at different points in the cell cycle. Untransformed epithelial cells with normal p53 (p53+) and a matched line in which the p53 gene had been deleted (p53−) were grown in culture. Cells were left untreated or given one of three treatments for 18 h: nocodazole, which prevents microtubule polymerization; RO-3306, a selective inhibitor of the kinase CDK1, which is dissolved in dimethyl sulfoxide (DMSO); or 5 Gy of X-rays, which breaks DNA strands.\n\nAfter treatment, the DNA in each cell was stained with a fluorescent dye and measured by flow cytometry. Cells with the unreplicated amount of DNA were scored as G1, cells with twice that amount as G2 or M (G2/M), and cells in between as S phase. Because G2 and mitotic cells have the same DNA content, the researchers also stained for phosphorylated histone H3, a mark that is strong on condensed mitotic chromosomes, and reported the percentage of all cells carrying it (mitotic index).\n\nFigure 1 shows the results. The mitotic index was 3% in untreated p53+ cells, 61% after nocodazole, 1% after RO-3306 and under 1% after X-rays in either line. Untreated cells were used as the control for every treatment.",
    "source": {
     "name": "Smudge",
     "licence": "CC BY 4.0",
@@ -572,7 +572,7 @@
    ],
    "key": "B",
    "explanation": {
-    "key_step": "Imaging itself fades the label everywhere, so an unbleached reference shows how much of the signal loss to subtract.",
+    "key_step": "Imaging itself fades the label everywhere, so an unbleached reference shows what share of the signal was lost that way.",
     "trap": "The reference region does not show immobile molecules; those are read from the plateau in the bleached spot.",
     "full": "Each image taken during recovery bleaches the label a little, all over the cell. Without a correction, that slow fading would lower the plateau and look like a smaller mobile fraction. Brightness in a region the laser never hit falls mainly because of this fading, so the bleached spot can be normalized to it.",
     "per_choice": {
@@ -690,11 +690,11 @@
     },
     {
      "id": "B",
-     "text": "About 27, because each infected cell releases phage steadily before it lyses"
+     "text": "About 26, because each infected cell releases phage steadily before it lyses"
     },
     {
      "id": "C",
-     "text": "About 27, because infected cells burst at different times during the rise period"
+     "text": "About 26, because infected cells burst at different times during the rise period"
     },
     {
      "id": "D",
@@ -703,9 +703,9 @@
    ],
    "key": "C",
    "explanation": {
-    "key_step": "0.75 h is 0.25 h into the 0.55 h rise, so the curve stands near 1 + 57 × 0.25/0.55 ≈ 27; the rise is gradual because cells lyse at different times.",
+    "key_step": "0.75 h is 0.25 h into the 0.55 h rise, so the curve stands near 58 × 0.25/0.55 ≈ 26; the rise is gradual because cells lyse at different times.",
     "trap": "A gradual rise tempts the idea that each cell leaks phage, but a lytic phage releases its progeny all at once when the cell bursts.",
-    "full": "The curve in Figure 1 stays at 1 through the 0.5 h latent period, then climbs in a straight line to 58 at 1.05 h. At 0.75 h the line has covered 0.25/0.55 of its climb, about 27. The climb is spread out because individual cells lyse at different times, which is why the authors let the latent period vary among cells; each cell releases its progeny in one burst.",
+    "full": "The curve in Figure 1 stays at 0 through the 0.5 h latent period, then climbs in a straight line to 58 at 1.05 h. At 0.75 h the line has covered 0.25/0.55 of its climb, about 26. The climb is spread out because individual cells lyse at different times, which is why the authors let the latent period vary among cells; each cell releases its progeny in one burst.",
     "per_choice": {
      "A": "About 14 would be roughly a quarter of the way up the rise; 0.75 h is nearly halfway.",
      "B": "The number is right, but a lytic phage releases its progeny all at once when the cell lyses.",
@@ -986,7 +986,7 @@
     "per_choice": {
      "B": "58 is the yield per lysed cell, but lysogenized cells add no free phage, so the average per infected cell drops.",
      "C": "A prophage is copied inside the host genome; it does not release phage unless the cell switches to the lytic cycle.",
-     "D": "A prophage protects its cell from a second infection, but that is not what lowers the plateau. These cells never release phage at all."
+     "D": "A prophage protects its cell from a second infection, but that is not what lowers the plateau. These cells add no phage while the prophage stays in the chromosome."
     },
     "refs": [
      {
