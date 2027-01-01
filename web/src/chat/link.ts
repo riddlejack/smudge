@@ -54,6 +54,8 @@ async function run(w: { id: string; record: string; method: string; args: unknow
   await fetch(`${at()}/api/page/done`, { method: 'POST', headers: { 'Content-Type': 'application/json', ...head() }, body: JSON.stringify({ id: w.id, ...out }) }).catch(() => {});
   if (w.method === 'call' && w.args[0] === 'act') dispatchEvent(new Event('tutor:acted'));
 }
+/** Stop using this computer's AI. The small program there stays until it restarts, but this page no longer calls it. */
+export function leave() { keep({ asked: false }); work?.close(); work = null; api = null; port = 0; }
 /** They want it: look until it is there, or `stop` says so. */
 export async function wait(stop: AbortSignal): Promise<boolean> {
   keep({ asked: true });

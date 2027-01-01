@@ -1,5 +1,8 @@
 /* Every change saves itself. Nothing here needs an account. */
 import { page } from '../../here';
+import { leave, webApi } from '../../chat/link';
+import { dropKey, WAYS } from '../../chat/page';
+import { Computer } from '../../chat/Setup';
 import { Kept } from './Kept';
 import './home.css';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
@@ -52,7 +55,7 @@ export function Settings() {
         <Line label="Theme" group><Segmented label="Theme" value={s.theme} options={[...THEMES]} onChange={(theme) => save({ theme })} /></Line>
       </Group>
 
-      {!page && <Tutor />}
+      {page ? <WebTutor /> : <Tutor />}
       {!page && <Changes />}
 
       <Group title="Your records">
@@ -111,6 +114,20 @@ function Tutor() {
       {!providers.data && providers.error === undefined && <Line label="Looking for your AI apps" group>{null}</Line>}
       {list.map((p) => KEYED.includes(p.id) ? <Key key={p.id} p={p} on={ready(p)} onDone={() => { providers.reload(); dispatchEvent(new Event('tutor:providers')); }} /> : <Line key={p.id} label={p.name} group>{ready(p) ? <span className="ready"><Icon name="check" />Ready</span> : <span className="muted"><Inline text={p.fix ?? (p.installed ? 'Not signed in' : 'Not on this computer')} /></span>}</Line>)}
       <Learned />
+    </Group>
+  );
+}
+
+/** In the browser version: what the tutor runs on, and a way to stop using it. */
+function WebTutor() {
+  const got = useLoad(() => webApi.providers()), on = (got.data ?? []).filter((p) => p.signed_in);
+  const keyed = on.filter((p) => WAYS.some((w) => w.id === p.id)), near = on.filter((p) => !keyed.includes(p));
+  const again = () => { got.reload(); dispatchEvent(new Event('tutor:providers')); };
+  return (
+    <Group title="Tutor">
+      {near.length > 0 && <Line label="Your computer" hint={`Uses ${near.map((p) => p.name).join(', ')}, as signed in there.`} group><Button onClick={() => { leave(); again(); }}>Disconnect</Button></Line>}
+      {keyed.map((p) => <Line key={p.id} label={p.name} hint="The key is kept in this browser." group><Button onClick={() => { dropKey(p.id); again(); }}>Remove key</Button></Line>)}
+      {got.data && !near.length && <div className="setup-others"><Computer onDone={again} /></div>}
     </Group>
   );
 }

@@ -93,7 +93,7 @@ This works in the desktop apps, because your record stays on your computer. It d
 
 ## What it can't do yet
 
-- The question bank is still small: about 430 to 640 different questions an exam. After that you need the official ones.
+- The question bank is still small: about 280 to 640 different questions an exam. After that you need the official ones.
 - AI models wrote the questions. Code or other AI models checked the keys, and no teacher has reviewed them. If one looks wrong, "Something wrong?" in the app is the way to say so.
 - Outside the LSAT, many of our reading and reasoning questions are easier to guess from the choices than real ones. Use official tests to judge your level.
 - Difficulty is our estimate, and the math is mostly medium. For a top score, use the official tests as well.

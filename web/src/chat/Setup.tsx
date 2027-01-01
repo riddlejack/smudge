@@ -34,37 +34,45 @@ function HomeSetup({ chat }: { chat: Chat }) {
   );
 }
 
+const narrow = () => matchMedia('(pointer: coarse)').matches && innerWidth < 900;
 /** On the web: the plan they already have first, through their own agent. A key or a free sign-in for everyone else. */
 function PageSetup({ chat }: { chat: Chat }) {
-  const phone = matchMedia('(pointer: coarse)').matches && innerWidth < 900;
-  const [waiting, setWaiting] = useState(false), [late, setLate] = useState(false);
-  const quit = useRef<AbortController>(null);
-  useEffect(() => () => quit.current?.abort(), []);
+  const phone = narrow();
   const near = chat.providers.filter((p) => ['claude', 'codex', 'agy'].includes(p.id));      // it is running, but nothing is signed in
-  const go = () => {
-    void navigator.clipboard.writeText(message());
-    quit.current?.abort();
-    const mine = quit.current = new AbortController();
-    setWaiting(true);
-    setTimeout(() => { if (!mine.signal.aborted) setLate(true); }, 90_000);
-    void wait(mine.signal).then(async (ok) => { if (ok) { mine.abort(); await chat.refresh(); setWaiting(false); } });
-  };
   return (
     <div className="setup">
       <h2>Use the AI you already pay for</h2>
       {phone ? <p>Your Claude or ChatGPT plan can be the tutor when you open this page on your computer. On a phone, use one of these.</p>
         : near.length ? <><p>Your computer is connected. Now sign in to one of these there.</p><dl>{near.map((p) => <div key={p.id}><dt>{p.name}</dt><dd><Inline text={p.fix ?? 'Not signed in.'} /></dd></div>)}</dl>
             <div><Button onClick={() => void chat.refresh()}>I signed in</Button></div></>
-        : <>
-          <p>{met() ? 'Your tutor stopped when this computer restarted. Give Claude Code or Codex this message to start it again.' : 'Your Claude or ChatGPT plan can be the tutor. Give this message to Claude Code or Codex on this computer, and it sets everything up.'}</p>
-          <div><Button look="primary" onClick={go}>{waiting ? 'Copy it again' : 'Copy the message'}</Button></div>
-          {waiting && <p role="status">Copied. Paste it there and come back: the tutor opens here by itself. If your browser asks to reach apps on this computer, allow it.</p>}
-          {waiting && late && <p className="muted small">Not connected yet. Safari cannot do this, so use Chrome, Edge or Firefox there.</p>}
-          <Fold title="See the message"><pre className="setup-msg">{message()}</pre></Fold>
-        </>}
+        : <Computer onDone={chat.refresh} />}
       <Others chat={chat} open={phone} />
       {!phone && <p className="muted small">What you ask goes from your computer to Claude or ChatGPT, not to us. To keep chats out of AI training, turn that off in your account there.</p>}
     </div>
+  );
+}
+
+/** One message for their agent, then this page waits for their computer to answer. */
+export function Computer({ onDone }: { onDone: () => unknown }) {
+  const [waiting, setWaiting] = useState(false), [late, setLate] = useState(false);
+  const quit = useRef<AbortController>(null);
+  useEffect(() => () => quit.current?.abort(), []);
+  const go = () => {
+    void navigator.clipboard.writeText(message());
+    quit.current?.abort();
+    const mine = quit.current = new AbortController();
+    setWaiting(true);
+    setTimeout(() => { if (!mine.signal.aborted) setLate(true); }, 90_000);
+    void wait(mine.signal).then(async (ok) => { if (ok) { mine.abort(); await onDone(); setWaiting(false); } });
+  };
+  return (
+    <>
+      <p>{met() ? 'The tutor on this computer is not connected. It stops when the computer restarts. Give Claude Code or Codex this message to start it again.' : 'Your Claude or ChatGPT plan can be the tutor. Give this message to Claude Code or Codex on this computer, and it sets everything up.'}</p>
+      <div><Button look="primary" onClick={go}>{waiting ? 'Copy it again' : 'Copy the message'}</Button></div>
+      {waiting && <p role="status">Copied. Paste it there and come back: the tutor opens here by itself. If your browser asks to reach apps on this computer, allow it.</p>}
+      {waiting && late && <p className="muted small">Not connected yet. If you use Safari, try Chrome, Edge or Firefox there.</p>}
+      <Fold title="See the message"><pre className="setup-msg">{message()}</pre></Fold>
+    </>
   );
 }
 

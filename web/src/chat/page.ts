@@ -17,6 +17,7 @@ export const WAYS = [ROUTER, ...KEYS];
 const read = <T,>(k: string, or: T): T => { try { return JSON.parse(localStorage.getItem(k) ?? 'null') ?? or; } catch { return or; } };
 const write = (k: string, v: unknown) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* a full disk loses the chat, not the answers */ } };
 const keys = () => read<Record<string, string>>('tutor-keys', {});
+export const dropKey = (id: string) => { const { [id]: _, ...rest } = keys(); write('tutor-keys', rest); };
 export const saveKey = async (id: string, key: string) => write('tutor-keys', { ...keys(), [id]: key });
 
 /* ---- OpenRouter: sign in there, come back with a code, swap it for a key of the student's own */

@@ -442,7 +442,7 @@
    "explanation": {
     "key_step": "Ask whose side each one is on. Only the municipal advisor is hired to act for the city.",
     "trap": "Thinking that the underwriter must put the city first because the city chose it.",
-    "full": "A municipal advisor to a city has a fiduciary duty, which includes a duty of loyalty and a duty of care. An underwriter must tell the issuer that it does not have this duty and that it has its own financial interests.",
+    "full": "A municipal advisor to a city has a fiduciary duty, which includes a duty of loyalty and a duty of care. In a negotiated sale, the underwriter must tell the issuer that it does not have this duty and that it has its own financial interests.",
     "per_choice": {
      "A": "A dealer in the selling group helps sell the bonds for a fee. It is not the city's adviser.",
      "B": "The trustee acts for the bondholders, who are on the other side from the city.",
@@ -1557,7 +1557,7 @@
    "explanation": {
     "key_step": "Look for the person with no part in sales, money, securities or the records of them.",
     "trap": "Thinking that only registered representatives are fingerprinted.",
-    "full": "Broker-dealer partners, directors, officers and employees are fingerprinted unless an exemption applies. The main one is for people who do not sell, do not regularly handle money, securities or their original records, and do not directly supervise anyone who does.",
+    "full": "Broker-dealer partners, directors, officers and employees are fingerprinted unless an exemption applies. The main one is for people who do not sell, do not regularly have access to money, securities or their original records, and do not directly supervise anyone who does.",
     "per_choice": {
      "A": "A cashier handles money.",
      "B": "A person who directly supervises people who sell securities is not exempt.",
@@ -2148,7 +2148,7 @@
     "per_choice": {
      "A": "One year is too short. The ban lasts twice as long.",
      "C": "Four years is how long the SIE lasts, not this ban.",
-     "D": "Five years is the longest that a person can keep a lapsed qualification through FINRA's program."
+     "D": "Five years is the longest that a person who leaves the business can keep a qualification through FINRA's program."
     },
     "refs": [
      {
@@ -2790,7 +2790,7 @@
    "explanation": {
     "key_step": "Ask who is on the other side: the company or another investor.",
     "trap": "Seeing that both let the holder buy stock at a set price and stopping there.",
-    "full": "A warrant is the right to buy additional shares from the issuer, so exercise adds shares and brings XYZ cash. A listed call is a contract with another investor. The assigned writer delivers shares that are already outstanding, and XYZ is not involved.",
+    "full": "A warrant is the right to buy additional shares from the issuer, so exercise adds shares and brings XYZ cash. A listed call is written by another investor, not by XYZ. The assigned writer delivers shares that are already outstanding, and XYZ is not involved.",
     "per_choice": {
      "A": "A warrant holder buys from the company, which issues more shares.",
      "B": "Only the warrants are a deal with XYZ. The call options bring in no new shares.",
@@ -6320,7 +6320,7 @@
    "explanation": {
     "key_step": "A short is closed by buying, and an order to buy only after a rise is a buy stop above the market.",
     "trap": "Picking a buy limit above the market, which can fill right away.",
-    "full": "To close a short position, the customer must buy. The order should wait until the price rises, so it sits above the market as a buy stop. If the stock trades at \\$48 or higher, it becomes a market order to buy and locks in most of the gain, though the exact price is not certain.",
+    "full": "To close a short position, the customer must buy. The order should wait until the price rises, so it sits above the market as a buy stop. If the stock trades at \\$48 or higher, it becomes a market order to buy. That would usually keep most of the gain, but a sudden jump could fill it at a much higher price.",
     "per_choice": {
      "A": "This would sell more shares if the price fell. It does nothing if the price climbs.",
      "B": "This takes a profit if the price falls further. It does nothing if the price climbs.",
@@ -7517,7 +7517,7 @@
    "explanation": {
     "key_step": "Two signatures open a discretionary account: the customer's and the firm's.",
     "trap": "Starting to trade as soon as the customer has signed.",
-    "full": "A representative may use discretion only after the customer has given prior written authority and the firm has accepted the account in writing. After that, the firm approves each discretionary order promptly and reviews the account often.",
+    "full": "A representative may use discretion only after the customer has given prior written authority and the firm has accepted the account in writing. After that, the firm approves each discretionary order promptly and reviews the account often. Choosing only the time or price of an order the customer gave that day does not need this.",
     "per_choice": {
      "A": "A trusted contact is someone the firm may call with concerns. That person approves nothing.",
      "B": "Firms keep this record themselves. It is not filed.",
@@ -7782,7 +7782,7 @@
     "trap": "Letting the person who will get the money give the orders.",
     "full": "The trustee makes the decisions about a trust's property. With a revocable living trust, the person who creates it is often the trustee too, and can change or cancel it. The firm needs to know who has authority to act for the account.",
     "per_choice": {
-     "A": "This describes a joint account. A trust account is run by its trustee.",
+     "A": "Sharing control is how a joint account works. A trust account is run by its trustee.",
      "B": "A beneficiary receives the benefit of the assets. That gives no power to trade.",
      "D": "A successor trustee steps in only when the trustee can no longer serve."
     },
@@ -8043,7 +8043,7 @@
    ],
    "key": "C",
    "explanation": {
-    "key_step": "Blocked property goes to the office that keeps the list, and faster than the reports to FinCEN.",
+    "key_step": "The report goes to the office that keeps the list. Its limit is counted in business days, and FinCEN's are in calendar days.",
     "trap": "Using the time limit for a CTR or a SAR.",
     "full": "Property of a person on the SDN list that comes into a U.S. firm's hands must be blocked, which means frozen. The firm may not return it. It reports the blocked property to OFAC within 10 business days.",
     "per_choice": {
@@ -8845,7 +8845,7 @@
     "per_choice": {
      "A": "This is one times the profit, the same as the amount given back.",
      "B": "This is two times the profit.",
-     "D": "This figure belongs to the penalty for a person who controlled the trader, such as an employer."
+     "D": "This is the base figure in the law for a person who controlled the trader, such as an employer. Inflation has raised it since."
     },
     "refs": [
      {
@@ -8970,7 +8970,7 @@
    "explanation": {
     "key_step": "Test each relative against the rule's list of immediate family.",
     "trap": "Thinking that every relative is barred, or that no one is barred if no money changes hands.",
-    "full": "FINRA's new issue rule covers a representative's immediate family when his own firm sells the shares: parents, spouse, siblings, children, parents-in-law, brothers- and sisters-in-law, and sons- and daughters-in-law. Aunts, uncles, cousins and grandparents are not on the list, unless there is material support.",
+    "full": "FINRA's new issue rule covers a representative's immediate family when his own firm sells the shares: parents, spouse, siblings, children, parents-in-law, brothers- and sisters-in-law, and sons- and daughters-in-law. Aunts, uncles, cousins and grandparents are not on the list. They count only if the representative gives them material support.",
     "per_choice": {
      "A": "Children are immediate family under the rule, whatever their age.",
      "B": "A spouse's parents are immediate family under the rule.",
@@ -11069,7 +11069,7 @@
    "explanation": {
     "key_step": "Look for the fund that holds only very short-term debt.",
     "trap": "Treating a short-term bond fund as if it were cash.",
-    "full": "Money market funds hold very short-term debt, such as Treasury bills and commercial paper. They aim for a steady \\$1 share price. This is a goal, not a promise, and the FDIC does not insure them.",
+    "full": "Money market funds hold very short-term debt, such as Treasury bills and commercial paper. Those sold to ordinary investors aim for a steady \\$1 share price. This is a goal, not a promise, and the FDIC does not insure them.",
     "per_choice": {
      "A": "It holds stocks and bonds, so its price moves with both.",
      "C": "Its price moves a little when interest rates change.",
@@ -12498,7 +12498,7 @@
    "explanation": {
     "key_step": "Look at the delivery date: now means spot, later means forward.",
     "trap": "Calling any exchange rate the spot rate.",
-    "full": "A forward contract fixes today the price for an exchange at a later date. It removes the risk that the euro costs more by then. A trade for delivery within two business days uses the spot rate.",
+    "full": "A forward contract fixes today the price for an exchange at a later date. It removes the risk that the euro is worth less in dollars by then. A trade for delivery within two business days uses the spot rate.",
     "per_choice": {
      "B": "The spot rate is for delivery now, normally within two business days.",
      "C": "This is what banks charge each other for overnight loans.",
@@ -13039,7 +13039,7 @@
     "full": "A reverse split turns several shares into one, so the price per share rises. That can keep a stock above the minimum price an exchange asks for. The total value of each holding does not change because of the split.",
     "per_choice": {
      "A": "This is a reason for a forward split, which lowers the price per share.",
-     "B": "This is what a cash dividend does. No cash is paid out in a split.",
+     "B": "This is what a cash dividend does. In a split, the most a holder gets is cash for a leftover part of a share.",
      "D": "This is the aim of a rights offering. No money comes in from a split."
     },
     "refs": [
@@ -13168,7 +13168,7 @@
     "full": "FINRA bars firms and their people from guaranteeing a customer against loss. A promise to buy back at the original price is such a guarantee, because the customer can no longer lose.",
     "per_choice": {
      "A": "A firm quote is a dealer's current price to the market, not a promise about a customer's past price.",
-     "C": "Sharing means taking part of the gains and losses in an account, with written approval and money put in.",
+     "C": "Sharing means taking part of the gains and losses in an account. It is allowed only with written approval and, for most people, in proportion to the money they put in.",
      "D": "A repo is a short-term loan in which securities are sold and bought back at an agreed higher price."
     },
     "refs": [
@@ -13297,7 +13297,7 @@
     "full": "When a partial tender offer is oversubscribed, SEC rules make the bidder take shares pro rata, so each holder sells the same fraction. If no more than 500,000 had been tendered, the bidder would normally take every share.",
     "per_choice": {
      "A": "A lottery is one way to pick which bonds are redeemed in a partial call.",
-     "B": "The size of a holding gives no priority.",
+     "B": "Large holders get no priority.",
      "D": "First come, first served would push holders to rush, which the pro rata rule prevents."
     },
     "refs": [
