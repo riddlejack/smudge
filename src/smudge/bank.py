@@ -81,6 +81,9 @@ def check_pack(data: Any, seen_ids: dict[str, str] | None = None, seen_text: dic
         err += [f"{name}: {m}" for m in problems]
         if name in passages:
             err.append(f"{name}: passage id used twice")
+        elif f"passage {name}" in seen_ids:                 # the later pack would put its text under the other one's questions
+            err.append(f"{name}: passage id already used in {seen_ids[f'passage {name}']}")
+        seen_ids[f"passage {name}"] = data["pack"]
         if not problems:
             passages[name] = p
     used = set()

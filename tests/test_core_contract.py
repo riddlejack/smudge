@@ -75,6 +75,13 @@ class Items(unittest.TestCase):
         self.assertTrue(any("same question" in e for e in bank.check_pack(pack)[0]))
         self.assertEqual(bank.main(["check"]), 0)
 
+    def test_two_packs_cannot_share_a_passage_id(self):
+        packs = [{"pack": n, "exam": "gre", "title": "T", "licence": "CC BY 4.0", "format": 1, "passages": [{"id": "gre-p-1", "exam": "gre", "kind": "prose", "body": n * 50}], "items": [item(id=f"gre-{n}-1", stem=f"What is {k} + 4?")]} for k, n in enumerate("ab")]
+        ids, text = {}, {}
+        first, second = (bank.check_pack(p, ids, text)[0] for p in packs)
+        self.assertFalse(any("already used" in e for e in first), first)
+        self.assertTrue(any("gre-p-1: passage id already used in a" in e for e in second), second)
+
     def test_one_question_may_serve_two_exams_of_a_family_only_with_one_answer(self):
         def pack(exam, **more):
             t = load_exam(exam).types[0]

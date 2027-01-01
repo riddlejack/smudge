@@ -557,12 +557,12 @@
    ],
    "key": "A",
    "explanation": {
-    "key_step": "Phenylalanine, a large hydrophobic ring with no N–H, keeps the most activity; histidine, with N–H donors, keeps little.",
+    "key_step": "Phenylalanine, a large hydrophobic ring with no N–H, keeps the most activity; histidine, with an N–H donor, keeps little.",
     "trap": "Histidine has a ring too, but it is smaller and polar, so it does not test the ring alone.",
-    "full": "Tryptophan's indole is a large, mostly hydrophobic ring with one N–H. W120F keeps the large ring but loses the N–H, and keeps about 17% of wild-type $k_\\text{cat}/K_\\text{M}$. W120H keeps polar N–H groups on a small ring and falls below 1%, and W120A, with no ring, is below detection. So bulk and hydrophobic surface at position 120 matter more than hydrogen bonding through the ring N–H.",
+    "full": "Tryptophan's indole is a large, mostly hydrophobic ring with one N–H. W120F keeps the large ring but loses the N–H, and keeps about 17% of wild-type $k_\\text{cat}/K_\\text{M}$. W120H keeps an N–H on a small, polar ring and falls below 1%, and W120A, with no ring, is below detection. So bulk and hydrophobic surface at position 120 matter more than hydrogen bonding through the ring N–H.",
     "per_choice": {
      "B": "W120F has no N–H yet is the most active of the three mutants, which argues the other way.",
-     "C": "W120H keeps hydrogen-bond donors but has only 943 M⁻¹ min⁻¹, far below W120F.",
+     "C": "W120H keeps a hydrogen-bond donor but has only 943 M⁻¹ min⁻¹, far below W120F.",
      "D": "W120A, with the side chain cut back to a methyl group, is the least active of all."
     },
     "refs": [
@@ -1233,7 +1233,7 @@
     "per_choice": {
      "A": "Glu111Asp is also in the extracellular domain and also folds in the ER lumen, yet it left the ER.",
      "C": "Most variants failed to signal, including ones in the kinase domain inside the cell; failing to signal does not say where a receptor is held.",
-     "D": "Calnexin meets every new receptor in the ER, including normal ALK1 and Glu111Asp, which leave."
+     "D": "Calnexin also helps normal proteins fold, so binding it does not explain why only some receptors stay in the ER."
     },
     "refs": [
      {
@@ -1300,11 +1300,11 @@
    ],
    "key": "B",
    "explanation": {
-    "key_step": "Mutant alleles make no protein at the cell surface, so they cannot interfere; the disease must come from too little normal receptor.",
+    "key_step": "The mutant alleles put little or no receptor at the cell surface, which points to a shortage of working receptor.",
     "trap": "A dominant disorder is not always caused by a harmful protein; losing half the dose can be enough.",
-    "full": "If mutant mRNA is degraded and misfolded mutant protein is kept in the ER, the only receptors at the surface come from the normal allele. A dominant phenotype then means one normal copy cannot supply enough receptor, a situation called haploinsufficiency. Interference would need mutant protein at the surface, and a gain of function would need signaling, which most variants lacked.",
+    "full": "If mutant mRNA is degraded and misfolded mutant protein is kept in the ER, the only receptors at the surface come from the normal allele. A dominant phenotype then means one normal copy cannot supply enough receptor, a situation called haploinsufficiency. Interference at the surface would need mutant protein there, and a gain of function would need signaling, which most variants lacked.",
     "per_choice": {
-     "A": "Interference requires mutant receptor at the cell surface, but most mutant protein stayed in the ER or was never made.",
+     "A": "This needs mutant receptor at the cell surface, but most mutant protein stayed in the ER or was never made.",
      "C": "Most variants gave no response at all to BMP9 in the reporter test, the opposite of overactivity.",
      "D": "This describes recessive inheritance, but HHT appears with one mutant allele."
     },
@@ -1368,12 +1368,12 @@
    ],
    "key": "B",
    "explanation": {
-    "key_step": "A change that keeps the amino acid can still matter only through the mRNA, as c.733A>G did.",
-    "trap": "Tests of the protein cannot detect a change that alters splicing but not the amino acid.",
-    "full": "A synonymous change leaves the protein made from cDNA identical to normal, so every protein test will look normal. Its only possible effects are on the pre-mRNA, such as creating or weakening a splice site. A minigene carrying the exon with its introns is the test that can reveal such an effect, just as it did for c.733A>G.",
+    "key_step": "A change that keeps the amino acid can still do harm through the mRNA, as c.733A>G did.",
+    "trap": "Tests that start from cDNA cannot detect a change that alters splicing but not the amino acid.",
+    "full": "A synonymous change leaves the protein made from cDNA identical to normal, so the protein tests in this study should look normal. The likeliest harm is to the pre-mRNA, such as creating or weakening a splice site. A minigene carrying the exon with its introns is the test that can reveal such an effect, just as it did for c.733A>G.",
     "per_choice": {
-     "A": "The protein made from this cDNA is identical to normal ALK1, so no BMP9 dose can reveal a difference.",
-     "C": "The protein sequence is unchanged, so its trafficking will match normal ALK1.",
+     "A": "The protein made from this cDNA is identical to normal ALK1, so a higher dose of BMP9 is unlikely to reveal a difference.",
+     "C": "The protein sequence is unchanged, so it should reach the surface as normal ALK1 does.",
      "D": "Confirming the construct does not test what the change does in the patient's pre-mRNA."
     },
     "refs": [
@@ -1501,10 +1501,10 @@
    "explanation": {
     "key_step": "Changing 10 bp drops activity from 12 to 1.3, almost back to P alone.",
     "trap": "Losing a repressor site would raise activity, not lower it.",
-    "full": "A short sequence whose change wipes out the element's effect is most likely where a protein binds. Because the effect lost is activation, the protein is an activator, a transcription factor with a DNA-binding domain for that sequence. The TATA box lies in the promoter near the start site, and E sits 3 kb upstream, far from both the start site and the mRNA.",
+    "full": "A short sequence whose change wipes out the element's effect is most likely where a protein binds. Because the effect lost is activation, the protein is an activator, a transcription factor with a DNA-binding domain for that sequence. A TATA box lies in the promoter near the start site, and E sits 3 kb upstream, far from both the start site and the mRNA.",
     "per_choice": {
      "B": "If a repressor had been unable to bind, Emut + P would be above E + P, not near 1.",
-     "C": "E lies 3 kb upstream and P alone still works, so the TATA box is in P.",
+     "C": "E lies 3 kb upstream and P alone still works, so any TATA box would be in P.",
      "D": "Sequence 3 kb upstream of the start site is not transcribed into this mRNA."
     },
     "refs": [
@@ -1765,7 +1765,7 @@
     "trap": "Squaring the T frequency gives only TT, which would be right if LP were recessive.",
     "full": "A dominant phenotype appears in everyone with at least one T, so its frequency is $1 - q_C^2$, where $q_C = 0.944$. That is $1 - 0.891 = 0.109$, about 11%, close to the 12.2% seen in herders. So the modern LP frequency is what this allele frequency predicts, and no second variant or strong selection is needed to explain it.",
     "per_choice": {
-     "B": "About 6% treats the allele frequency as the phenotype frequency, ignoring heterozygotes.",
+     "B": "About 6% takes the allele frequency as the share of people with LP. Most LP people carry one T, so the share is nearly twice that.",
      "C": "About 0.3% is $p_T^2$, the TT share, which would apply only if LP were recessive.",
      "D": "About 89% is the share of CC people, who are not lactase persistent."
     },
@@ -2370,7 +2370,7 @@
    "explanation": {
     "key_step": "Insulin did not differ between groups, and low insulin suppresses, rather than promotes, fat synthesis in the liver.",
     "trap": "Steatosis can come from too much fat arriving or too little being burned; it does not require new synthesis.",
-    "full": "The liver took up much more fatty acid in DKO mice. Fatty acids that are not oxidized are esterified with glycerol into triglyceride and stored. Fewer carriers to move acyl groups into mitochondria, L-carnitine and coenzyme A, would also leave more fatty acid for storage. Making new fat from glucose is promoted by insulin, which is low in fasting and did not differ between the groups.",
+    "full": "The liver took up much more fatty acid in DKO mice. Fatty acids that are not oxidized are esterified with glycerol into triglyceride and stored. Less L-carnitine, which carries acyl groups into mitochondria, and less coenzyme A, which activates them, would also leave more fatty acid for storage. Making new fat from glucose is promoted by insulin, which is low in fasting and did not differ between the groups.",
     "per_choice": {
      "A": "Fatty acid uptake into DKO livers was markedly increased, so supply outran use.",
      "C": "Stored triglyceride is made by joining fatty acids to glycerol.",
@@ -2440,7 +2440,7 @@
     "trap": "Each O₂ molecule is two oxygen atoms, so dividing by O₂ gives twice the true ratio.",
     "full": "The fast phase runs from 2 to 6 min, when O₂ drops by 100 nmol. That is 200 nmol of oxygen atoms reduced to water while 300 nmol ADP became ATP, an ADP/O ratio of 1.5. This fits electrons from succinate, which enter at complex II and skip the protons pumped by complex I.",
     "per_choice": {
-     "A": "This divides oxygen atoms by ADP, inverting the ratio.",
+     "A": "This is 300 / 400, which counts four oxygen atoms in each O₂ instead of two.",
      "B": "About 2.5 is expected for NADH-linked substrates, but these electrons came from succinate and the data give 1.5.",
      "D": "This divides ADP by O₂ molecules rather than by oxygen atoms."
     },
@@ -2506,7 +2506,7 @@
    "explanation": {
     "key_step": "Blocking ATP synthase removes a route for protons back into the matrix, and the larger gradient slows pumping and electron flow.",
     "trap": "The ADP was gone before 8 min, which explains the rate of 5 but not the further fall to 2.",
-    "full": "Complexes I, III and IV pump protons only against a gradient they can overcome. Even with no ADP, a little proton flow through ATP synthase continues; oligomycin blocks it, so protons return only by leaks, the gradient grows, and electron flow to O₂ slows further. FCCP later restored fast O₂ use, showing the chain itself still worked.",
+    "full": "Complexes I, III and IV pump protons only against a gradient they can overcome. Even after the added ADP is used up, a little proton flow through ATP synthase continues; oligomycin blocks it, so protons return only by leaks, the gradient grows, and electron flow to O₂ slows further. FCCP later restored fast O₂ use, showing the chain itself still worked.",
     "per_choice": {
      "A": "The ADP ran out at about 6 min, which set the rate of 5 nmol/min; the drop at 8 min needs another cause.",
      "B": "A steady supply of electrons would keep O₂ use going, not slow it.",
@@ -2780,7 +2780,7 @@
     "trap": "Forgetting the free ends of the chain, or the Asp, gives the wrong total.",
     "full": "At pH 7 the free α-amino group and both lysine side chains (pKa about 10.5) are protonated, giving +3. The aspartate side chain and the free α-carboxyl group are deprotonated, giving −2. The net charge is +1, so the peptide moves toward the negative electrode, the cathode.",
     "per_choice": {
-     "B": "This drops the N-terminus or a lysine; the positive groups outnumber the negative ones by one.",
+     "B": "This leaves out two positive groups, such as both lysines. In fact the positive groups outnumber the negative ones by one.",
      "C": "This counts the three positive groups but leaves out the Asp and the C-terminus.",
      "D": "Three positive and two negative groups do not cancel."
     },
@@ -3122,7 +3122,7 @@
     "per_choice": {
      "A": "An affected father passes his X to every daughter, so all three daughters would be affected.",
      "B": "An affected woman would pass the trait to all her sons, but her daughters would be only carriers unless their father were affected too, which is unlikely for a rare disorder.",
-     "C": "Affected men would be expected to pass the trait to about half their children."
+     "C": "Each child of an affected parent would have a 50% chance of getting the allele, whichever parent it was. That does not fit all 6 of the woman's children and none of the men's."
     },
     "refs": [
      {
@@ -3162,7 +3162,7 @@
    "response": {
     "kind": "one"
    },
-   "stem": "A boy with Klinefelter syndrome (47,XXY) has red-green color blindness, an X-linked recessive trait. His mother is a carrier with normal vision, and his father has normal vision. Where did nondisjunction most likely occur?",
+   "stem": "A boy with Klinefelter syndrome (47,XXY) has red-green color blindness, an X-linked recessive trait. His mother is a carrier with normal vision, and his father has normal vision. If there was no crossing over between this gene and the centromere, where did nondisjunction occur?",
    "passage": null,
    "choices": [
     {
@@ -3186,7 +3186,7 @@
    "explanation": {
     "key_step": "To be color-blind he needs two copies of the mother's mutant X, which means sister chromatids failed to separate.",
     "trap": "An extra X from the father or from homologs separating badly in the mother would bring a normal X.",
-    "full": "The boy must have no normal X. The father's X is normal, so neither X came from him. If the mother's homologs failed to separate at meiosis I, the egg would carry one normal and one mutant X, and he would see normally. Only failure of the mutant X's sister chromatids to separate at meiosis II gives an egg with two mutant X chromosomes.",
+    "full": "The boy must have no normal X. The father's X is normal, so neither X came from him. If the mother's homologs failed to separate at meiosis I, the egg would carry one normal and one mutant X, and he would see normally. Without crossing over, only failure of the mutant X's sister chromatids to separate at meiosis II gives an egg with two mutant X chromosomes.",
     "per_choice": {
      "B": "Meiosis I nondisjunction in the mother gives one normal and one mutant X, so he would not be color-blind.",
      "C": "An XY sperm would bring the father's normal X, so he would not be color-blind.",

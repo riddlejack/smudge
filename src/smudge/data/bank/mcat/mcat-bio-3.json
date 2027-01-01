@@ -122,7 +122,7 @@
    }
   },
   {
-   "id": "mcat-p-cycle",
+   "id": "mcat-p-cellcycle",
    "exam": "mcat",
    "kind": "prose",
    "body": "Researchers compared how human cells respond to drugs and DNA damage at different points in the cell cycle. Untransformed epithelial cells with normal p53 (p53+) and a matched line in which the p53 gene had been deleted (p53−) were grown in culture. Cells were left untreated or given one of three treatments for 18 h: nocodazole, which prevents microtubule polymerization; RO-3306, a selective inhibitor of the kinase CDK1, which is dissolved in dimethyl sulfoxide (DMSO); or 5 Gy of X-rays, which breaks DNA strands.\n\nAfter treatment, the DNA in each cell was stained with a fluorescent dye and measured by flow cytometry. Cells with the unreplicated amount of DNA were scored as G1, cells with twice that amount as G2 or M (G2/M), and cells in between as S phase. Because G2 and mitotic cells have the same DNA content, the researchers also stained for phosphorylated histone H3, a mark found only on condensed mitotic chromosomes, and reported the percentage of all cells carrying it (mitotic index).\n\nFigure 1 shows the results. The mitotic index was 3% in untreated p53+ cells, 61% after nocodazole, 1% after RO-3306 and under 1% after X-rays in either line. Untreated cells were used as the control for every treatment.",
@@ -574,7 +574,7 @@
    "explanation": {
     "key_step": "Imaging itself fades the label everywhere, so an unbleached reference shows how much of the signal loss to subtract.",
     "trap": "The reference region does not show immobile molecules; those are read from the plateau in the bleached spot.",
-    "full": "Each image taken during recovery bleaches the label a little, all over the cell. Without a correction, that slow fading would lower the plateau and look like a smaller mobile fraction. Brightness in a region the laser never hit falls only because of this fading, so the bleached spot can be normalized to it.",
+    "full": "Each image taken during recovery bleaches the label a little, all over the cell. Without a correction, that slow fading would lower the plateau and look like a smaller mobile fraction. Brightness in a region the laser never hit falls mainly because of this fading, so the bleached spot can be normalized to it.",
     "per_choice": {
      "A": "The loss in the spot is read from the spot itself, before and just after the pulse.",
      "C": "The immobile fraction comes from the plateau in the bleached spot, not from an unbleached region.",
@@ -705,7 +705,7 @@
    "explanation": {
     "key_step": "0.75 h is 0.25 h into the 0.55 h rise, so the curve stands near 1 + 57 × 0.25/0.55 ≈ 27; the rise is gradual because cells lyse at different times.",
     "trap": "A gradual rise tempts the idea that each cell leaks phage, but a lytic phage releases its progeny all at once when the cell bursts.",
-    "full": "Free phage stay at about 1 per infected cell through the 0.5 h latent period, then climb in a straight line to 58 at 1.05 h. At 0.75 h the line has covered 0.25/0.55 of its climb, about 27. The climb is spread out because individual cells lyse at different times, which is why the authors let the latent period vary among cells; each cell releases its progeny in one burst.",
+    "full": "The curve in Figure 1 stays at 1 through the 0.5 h latent period, then climbs in a straight line to 58 at 1.05 h. At 0.75 h the line has covered 0.25/0.55 of its climb, about 27. The climb is spread out because individual cells lyse at different times, which is why the authors let the latent period vary among cells; each cell releases its progeny in one burst.",
     "per_choice": {
      "A": "About 14 would be roughly a quarter of the way up the rise; 0.75 h is nearly halfway.",
      "B": "The number is right, but a lytic phage releases its progeny all at once when the cell lyses.",
@@ -986,7 +986,7 @@
     "per_choice": {
      "B": "58 is the yield per lysed cell, but lysogenized cells add no free phage, so the average per infected cell drops.",
      "C": "A prophage is copied inside the host genome; it does not release phage unless the cell switches to the lytic cycle.",
-     "D": "Lysogens block a second infection by the same phage; they do not destroy free phage in the medium."
+     "D": "A prophage protects its cell from a second infection, but that is not what lowers the plateau. These cells never release phage at all."
     },
     "refs": [
      {
@@ -1027,7 +1027,7 @@
     "kind": "one"
    },
    "stem": "About what percentage of all nocodazole-treated p53+ cells were in G2 rather than in mitosis?",
-   "passage": "mcat-p-cycle",
+   "passage": "mcat-p-cellcycle",
    "choices": [
     {
      "id": "A",
@@ -1095,7 +1095,7 @@
     "kind": "one"
    },
    "stem": "How does the share of irradiated p53− cells in G2/M compare with that of irradiated p53+ cells, and what does it suggest?",
-   "passage": "mcat-p-cycle",
+   "passage": "mcat-p-cellcycle",
    "choices": [
     {
      "id": "A",
@@ -1163,7 +1163,7 @@
     "kind": "one"
    },
    "stem": "Viewed under a microscope, most nocodazole-treated cells would show:",
-   "passage": "mcat-p-cycle",
+   "passage": "mcat-p-cellcycle",
    "choices": [
     {
      "id": "A",
@@ -1231,7 +1231,7 @@
     "kind": "one"
    },
    "stem": "Which change to the design would most strengthen the conclusion that RO-3306 acts by inhibiting CDK1?",
-   "passage": "mcat-p-cycle",
+   "passage": "mcat-p-cellcycle",
    "choices": [
     {
      "id": "A",
@@ -2140,7 +2140,7 @@
     "trap": "Measuring ADH would show whether release differs, but it cannot show whether the cells respond less to the same signal.",
     "full": "If knockout females concentrate less even when both genotypes get the same receptor stimulus, the defect lies downstream of the hormone, in the duct cells, which fits their low AQP2. If the difference disappears, the problem was in how much ADH they released. Measuring plasma ADH alone tests only half the question.",
     "per_choice": {
-     "A": "This tests release only; equal ADH levels would still leave the response question open.",
+     "A": "This tests release. Equal levels would argue against a release problem, but the response itself would still be untested.",
      "B": "Dilution after drinking tests the opposite process, when ADH falls.",
      "D": "A longer deprivation changes the stimulus but cannot separate hormone release from hormone response."
     },
@@ -2308,7 +2308,7 @@
    "response": {
     "kind": "one"
    },
-   "stem": "A drug blocks the integrase of a retrovirus. In a newly infected culture, which step would fail?",
+   "stem": "A drug blocks the integrase of a retrovirus. In a newly infected culture, which step does the drug block directly?",
    "passage": null,
    "choices": [
     {
