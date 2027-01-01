@@ -1428,7 +1428,7 @@
     "trap": "Forgetting the taxable income limit.",
     "full": "20% of \\$90,000 is \\$18,000. 20% of (\\$84,000 - \\$14,000) is \\$14,000. The lesser is the deduction.",
     "per_choice": {
-     "B": "Capital gain is taken out of taxable income, not business income.",
+     "B": "The \\$90,000 is business income, which never includes capital gain. The gain is taken out of taxable income.",
      "C": "Net capital gain must be taken out first.",
      "D": "The income limit is lower than this."
     },
@@ -1453,7 +1453,7 @@
    "subtype": "adjustments_and_deductions",
    "difficulty": 3,
    "difficulty_basis": "guess",
-   "stem": "The deduction for qualified tips is at most \\$25,000. It falls by \\$100 for each \\$1,000, or part of \\$1,000, of modified adjusted gross income above \\$150,000 for a single filer. In 2026 a single server had \\$30,000 of qualified tips and modified adjusted gross income of \\$168,000. What is the deduction?",
+   "stem": "The deduction for qualified tips is at most \\$25,000. It falls by \\$100 for each full \\$1,000 of modified adjusted gross income above \\$150,000 for a single filer. In 2026 a single server had \\$30,000 of qualified tips and modified adjusted gross income of \\$168,000. What is the deduction?",
    "source": {
     "name": "Smudge",
     "licence": "CC BY 4.0",
@@ -1745,7 +1745,7 @@
     "per_choice": {
      "B": "The deduction is limited by taxable income unless it creates a loss, and here it does not.",
      "C": "65% is for ownership of 20% or more.",
-     "D": "A full deduction is for affiliated corporations."
+     "D": "\\$80,000 deducts all taxable income. The limit here is 50% of it."
     },
     "refs": [
      {
@@ -1868,7 +1868,7 @@
     "per_choice": {
      "A": "The loss cannot wipe out all income.",
      "B": "This uses all of the loss, more than the yearly limit.",
-     "C": "This applies 80% to the loss instead of to income."
+     "C": "This is the 20% of the loss left after taking 80% of it. The 80% applies to income, not to the loss."
     },
     "refs": [
      {
@@ -2147,7 +2147,7 @@
    "subtype": "adjustments_and_deductions",
    "difficulty": 4,
    "difficulty_basis": "guess",
-   "stem": "Robin is single, age 41, has no dependents, and was employed all year. Use the documents to work out the 2026 return items below. Robin does not materially participate in anything that would limit these amounts. Ignore the qualified business income deduction.",
+   "stem": "Robin is single, age 41, has no dependents, and was employed all year. Use the documents to work out the 2026 return items below. No passive loss limits apply to these amounts. Ignore the qualified business income deduction.",
    "source": {
     "name": "Smudge",
     "licence": "CC BY 4.0",

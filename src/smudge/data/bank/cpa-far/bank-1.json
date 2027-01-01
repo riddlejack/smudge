@@ -1248,7 +1248,7 @@
    ],
    "key": "D",
    "explanation": {
-    "key_step": "The loss is cash paid less carrying amount. Add it back, because all the cash paid to retire debt is financing.",
+    "key_step": "The loss is cash paid less carrying amount. Add it back, because the cash paid to call these bonds is financing.",
     "trap": "Putting the call premium in operating activities. Debt prepayment costs are financing outflows.",
     "full": "The loss is \\$515,000 - \\$490,000 = \\$25,000. It lowered net income but belongs with financing, so operating cash flow is \\$300,000 + \\$25,000 = \\$325,000. The whole \\$515,000 is a financing outflow, including the \\$15,000 premium.",
     "per_choice": {
@@ -2134,7 +2134,7 @@
    ],
    "key": "C",
    "explanation": {
-    "key_step": "All expenses reduce net assets without donor restrictions, and a release of the same amount comes in from the restricted class.",
+    "key_step": "Operating expenses reduce net assets without donor restrictions, and a release of the same amount comes in from the restricted class.",
     "trap": "Recording the expense in one class without the release that pays for it.",
     "full": "The \\$45,000 expense belongs in net assets without donor restrictions. Meeting the restriction also moves \\$45,000 into that class, so the net effect is zero. The board cannot create a donor restriction, so the \\$30,000 gift adds to this class. The corrected increase is \\$70,000 + \\$30,000 = \\$100,000.",
     "per_choice": {
@@ -4023,7 +4023,7 @@
    ],
    "key": "C",
    "explanation": {
-    "key_step": "Use the tax return's rule for every line, even when GAAP has a different one.",
+    "key_step": "Use the tax return's rule for when and how much to record, even when GAAP has a different one.",
     "trap": "Assuming that the accrual method for tax gives the same answers as GAAP.",
     "full": "Income is \\$200,000 + \\$18,000 = \\$218,000, because advance rent is taxed when it is received. Deductions are the \\$4,000 written off, tax depreciation of \\$45,000 and other expenses of \\$80,000. Net income is \\$218,000 - \\$129,000 = \\$89,000.",
     "per_choice": {
@@ -4416,7 +4416,7 @@
     "per_choice": {
      "A": "This stops at earnings before interest and taxes. Depreciation and amortization are also added back.",
      "B": "This leaves out the interest expense.",
-     "D": "This also adds back the dividends. Dividends are never subtracted in net income, so there is nothing to add back."
+     "D": "This also adds back the dividends. Dividends on shares are paid out of net income, not subtracted in reaching it, so there is nothing to add back."
     },
     "refs": [
      {
@@ -5012,7 +5012,7 @@
     "trap": "Using the usual signs for timing items when the bank balance is the unknown.",
     "full": "Correct cash is \\$28,600 + \\$3,000 - \\$40 = \\$31,560. The bank has not seen the \\$4,200 deposit, so subtract it. The bank has not paid the \\$6,900 of checks, so add them. The statement shows \\$34,260.",
     "per_choice": {
-     "A": "This adds the deposits in transit and subtracts the outstanding checks. That is the step from bank to books, and here we go the other way.",
+     "A": "This adds the deposits in transit and subtracts the outstanding checks. That step takes the bank balance to correct cash, and here we go the other way.",
      "B": "This starts from the unadjusted ledger balance and leaves out the note and the fee.",
      "C": "This is the correct cash balance. The bank statement still differs by the timing items."
     },
@@ -6618,7 +6618,7 @@
     "full": "Equity securities with a readily determinable fair value are measured at fair value through net income. The gain is 2,000 x \\$4 = \\$8,000 and the dividend is \\$2,000, for a total of \\$10,000.",
     "per_choice": {
      "A": "This is only the dividend. Gains on shares like these also go to net income, even while unsold.",
-     "B": "This subtracts the dividend from the gain. A dividend reduces the investment only under the equity method.",
+     "B": "This subtracts the dividend from the gain. An ordinary dividend on a stake this small is income. It would reduce the investment under the equity method.",
      "C": "This is only the rise in value. The dividend is income too."
     },
     "refs": [
@@ -7646,7 +7646,7 @@
     "per_choice": {
      "A": "This deducts a \\$33,000 bonus and takes 10% of the rest. The actual bonus is smaller than \\$33,000.",
      "C": "This is 10% of income before the bonus. The contract deducts the bonus first.",
-     "D": "This divides \\$330,000 by 0.9 and takes 10%. That treats \\$330,000 as income after the bonus."
+     "D": "This divides \\$330,000 by 0.9 and takes 10%. That adds the bonus to income instead of deducting it."
     },
     "refs": [
      {
@@ -7807,7 +7807,7 @@
    "response": {
     "kind": "one"
    },
-   "stem": "Usher Co. has issued 60,000 common shares and holds 10,000 of them in treasury. On December 15, 2026, it declared a common dividend of \\$1 a share and this year's \\$8,000 preferred dividend, both payable in January 2027. Preferred dividends of \\$12,000 from 2025 are in arrears and have not been declared. What is dividends payable at December 31, 2026?",
+   "stem": "Usher Co. has issued 60,000 common shares and holds 10,000 of them in treasury. On December 15, 2026, it declared a common dividend of \\$1 a share and this year's \\$8,000 preferred dividend, both payable in January 2027. On January 20, 2027, it declared a further preferred dividend of \\$12,000. What is dividends payable at December 31, 2026?",
    "passage": null,
    "focus": null,
    "figure": null,
@@ -7831,13 +7831,13 @@
    ],
    "key": "B",
    "explanation": {
-    "key_step": "A dividend is a liability once declared, and only on outstanding shares.",
-    "trap": "Accruing cumulative preferred dividends that were never declared.",
-    "full": "Common: 50,000 outstanding shares x \\$1 = \\$50,000. Preferred: \\$8,000 declared. The total is \\$58,000. The \\$12,000 of arrears goes in the notes.",
+    "key_step": "A cash dividend is a liability once declared, and only on outstanding shares.",
+    "trap": "Recording a dividend before the board has declared it.",
+    "full": "Common: 50,000 outstanding shares x \\$1 = \\$50,000. Preferred: \\$8,000 declared. The total is \\$58,000. The \\$12,000 declared in January is a liability of 2027.",
     "per_choice": {
      "A": "This leaves out the preferred dividend declared for 2026.",
      "C": "This pays a dividend on treasury shares. Only outstanding shares receive one.",
-     "D": "This includes the arrears. They are disclosed, and become a liability only when declared."
+     "D": "This includes the dividend declared in January 2027, which was not a liability at year end."
     },
     "refs": [
      {
@@ -9074,7 +9074,7 @@
    ],
    "key": "B",
    "explanation": {
-    "key_step": "Only a change in principle and an error correction reach back to opening retained earnings.",
+    "key_step": "Of these changes, only a change in principle and an error correction reach back to opening retained earnings.",
     "trap": "Reaching back for a new depreciation method.",
     "full": "The change to FIFO is a change in principle, and the omitted sales are an error. Both adjust opening retained earnings: \\$40,000 + \\$9,000 = \\$49,000. The other two changes are prospective.",
     "per_choice": {
@@ -10059,11 +10059,11 @@
    ],
    "key": "C",
    "explanation": {
-    "key_step": "Amortize over the whole time the customer is expected to stay.",
+    "key_step": "Renewals bring no new commission, so amortize over the whole time the customer is expected to stay.",
     "trap": "Stopping at the signed term when renewals bring no new commission.",
     "full": "The commission was paid only because the contract was won, so it is an asset. It relates to five years of service, including expected renewals. After one year: \\$24,000 x 4/5 = \\$19,200.",
     "per_choice": {
-     "A": "This expenses the commission at once. That is allowed only if the amortization period is one year or less.",
+     "A": "This expenses the commission at once. For a cost the company expects to recover, that is allowed only if the amortization period is one year or less.",
      "B": "This spreads the cost over three years. The commission also relates to the two years of expected renewal.",
      "D": "This leaves out the first year's amortization."
     },
@@ -10131,7 +10131,7 @@
     "full": "The design and the data move relate directly to the contract, prepare for future service and are recoverable: \\$30,000 + \\$12,000 = \\$42,000. Waste and general costs are expensed as incurred.",
     "per_choice": {
      "B": "This includes the wasted materials. Waste that is not in the price is an expense.",
-     "C": "This includes the general office costs, which are expensed unless the customer is billed for them.",
+     "C": "This includes the general office costs, which are expensed here because the contract does not charge them to the customer.",
      "D": "This includes everything. Waste and general costs are expenses."
     },
     "refs": [
@@ -10445,7 +10445,7 @@
     "trap": "Recording a promise that depends on a future event.",
     "full": "Pledges due within a year may be measured at net realizable value: \\$200,000 x 90% = \\$180,000. The other promise has a barrier and a right of release, so it is not yet recognized.",
     "per_choice": {
-     "B": "This leaves out the pledges that will not be collected.",
+     "B": "This counts all of the pledges, including the 10% not expected to be collected.",
      "C": "This includes the conditional promise and takes 10% off everything.",
      "D": "This adds the conditional promise. It is not revenue until the site opens."
     },
@@ -10575,7 +10575,7 @@
     "full": "The gift is measured at its fair value when received, \\$40,000. The later rise of \\$3,000 is a gain on investments, not a contribution.",
     "per_choice": {
      "A": "This is the donor's cost, which does not matter to the library.",
-     "B": "This is the donor's gain up to the sale. The library received the whole value of the shares.",
+     "B": "This is the rise in value from the donor's purchase to the library's sale. The library received the whole value of the shares.",
      "D": "This is the sale price. The \\$3,000 rise after the gift is an investment gain."
     },
     "refs": [
@@ -11092,7 +11092,7 @@
    ],
    "key": "C",
    "explanation": {
-    "key_step": "Only permanent differences change the effective rate.",
+    "key_step": "With one tax rate for all years, permanent differences change the effective rate and timing differences do not.",
     "trap": "Dividing taxes payable, not total tax expense, by book income.",
     "full": "Total tax expense is (\\$400,000 - \\$60,000 + \\$20,000) x 25% = \\$90,000. The rate is \\$90,000 / \\$400,000 = 22.5%. The depreciation lowers current tax and raises deferred tax by the same amount.",
     "per_choice": {
@@ -11670,7 +11670,7 @@
    ],
    "key": "D",
    "explanation": {
-    "key_step": "Add every cost of the lease and divide by the term.",
+    "key_step": "Add the rent payments and initial direct costs, then divide by the term.",
     "trap": "Using the rent paid in the year.",
     "full": "An operating lease has one straight-line cost. Total cost is \\$40,000 + \\$44,000 + \\$48,000 + \\$6,000 = \\$138,000. Over three years, that is \\$46,000 a year.",
     "per_choice": {
@@ -11984,7 +11984,7 @@
     "trap": "Splitting the liability evenly over the payments.",
     "full": "Interest is \\$100,000 x 8% = \\$8,000. The other \\$17,046 of the payment reduces the liability, to \\$82,954. The lease asset is amortized in a separate entry.",
     "per_choice": {
-     "A": "This treats the first payment as made on January 1. It was made at year end, so the full \\$100,000 earned interest all year.",
+     "A": "This takes the payment off the liability before working out interest. The payment came at year end, so the full \\$100,000 earned interest all year.",
      "B": "This takes 8% of the payment. Interest is 8% of the liability.",
      "C": "This spreads total interest evenly over five years. Interest follows the balance owed."
     },

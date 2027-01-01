@@ -290,7 +290,7 @@
    ],
    "key": "C",
    "explanation": {
-    "key_step": "For gift loans up to \\$100,000, imputed interest cannot exceed the borrower’s net investment income.",
+    "key_step": "For gift loans between individuals of up to \\$100,000 in all, with no tax-avoidance purpose, imputed interest cannot exceed the borrower’s net investment income.",
     "trap": "Imputing the full market interest.",
     "full": "Interest at the federal rate is \\$3,200. The child’s net investment income is \\$2,100, above \\$1,000, so it caps the amount.",
     "per_choice": {
@@ -378,7 +378,7 @@
    "subtype": "income_deductions_and_estimated_tax",
    "difficulty": 3,
    "difficulty_basis": "guess",
-   "stem": "An investor owns stock worth \\$30,000 with a basis of \\$6,000, held for three years. The investor will give \\$30,000 to a public charity this year, either by giving the stock or by selling it and giving cash. The rates are 35% on ordinary income and 20% on long-term gains. The charitable deduction is the same size either way and is fully used. How much tax does giving the stock save, compared with selling it and giving cash?",
+   "stem": "An investor owns stock worth \\$30,000 with a basis of \\$6,000, held for three years. The investor will give \\$30,000 to a public charity this year, either by giving the stock or by selling it and giving cash. The rates are 35% on ordinary income and 20% on long-term gains. Ignore the 0.5% of AGI floor on charitable gifts. Then the deduction is the same either way and is fully used. How much tax does giving the stock save, compared with selling it and giving cash?",
    "source": {
     "name": "Smudge",
     "licence": "CC BY 4.0",
@@ -408,13 +408,13 @@
    ],
    "key": "A",
    "explanation": {
-    "key_step": "Giving the stock avoids tax on its gain. The deduction is the same.",
+    "key_step": "Giving the stock avoids tax on its gain. The question sets the deduction equal.",
     "trap": "Counting the deduction as a saving of only one plan.",
     "full": "For stock held over a year, the deduction starts from full value and the gain is never taxed. The saving is 20% × \\$24,000 = \\$4,800.",
     "per_choice": {
      "B": "Tax applies to the gain, not to the whole value.",
      "C": "A gain on stock held over a year is taxed at the lower rate.",
-     "D": "This is 35% of the whole gift. Both plans give the same deduction, so it is not a difference."
+     "D": "This is 35% of the whole gift. The question makes both deductions equal, so it is not a difference."
     },
     "refs": [
      {
@@ -471,7 +471,7 @@
     "trap": "Taking the reduction from the loss.",
     "full": "\\$25,000 - 50% × \\$18,000 = \\$16,000. The other \\$15,000 is suspended.",
     "per_choice": {
-     "A": "The allowance is gone only at income of \\$150,000.",
+     "A": "For this taxpayer, the allowance is gone only at modified AGI of \\$150,000.",
      "C": "The reduction comes off the \\$25,000, not off the loss.",
      "D": "The \\$25,000 is reduced once income passes \\$100,000."
     },
@@ -1461,7 +1461,7 @@
     "full": "Plan 1: \\$63,000 + 20% × \\$237,000 = \\$110,400. Plan 2: 35% × \\$300,000 = \\$105,000. The saving is \\$5,400.",
     "per_choice": {
      "B": "The dividend can be only what is left after corporate tax.",
-     "C": "This leaves out the corporate tax on Plan 1.",
+     "C": "This uses only the owner's two rates. Then Plan 2 would cost \\$45,000 more, not less.",
      "D": "This leaves out the tax on the owner."
     },
     "refs": [
